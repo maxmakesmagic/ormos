@@ -522,7 +522,7 @@ Kyle Lerch made it to Day 2 with his Green-White Tokens deck that made tokens of
 
 While Jack and Quinn Kiefer are on the same team most of the time (Team Cardhoarder, that is), Day 1 of GP Pittsburgh saw the two pitted against one another in a battle mirrored many others across the tournament hall this weekend - Mono-Red Aggro, piloted by Quinn, versus White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), piloted by Jack.
 
-![](http://media.wizards.com/2018/events/gppit18/kvs.jpg)
+![](https://i.ormos.uk/2f/dc/2fdc1df7294745819494bdd2d03f8d8891942e4d2fc136237afbfd1be9e95715.jpg)
 
 It was a tense and competitive match, because while they're family, they're also fierce competitors who have been playing Magic for roughly half their lives.
 

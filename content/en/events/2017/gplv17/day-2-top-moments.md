@@ -74,7 +74,7 @@ As with last Grand Prix Vegas, there were journeyers from all corners of the glo
 
 *South Africans*
 
-![](http://media.wizards.com/2017/events/gplv17/m_south_africans.jpg)  
+![](https://i.ormos.uk/e8/c1/e8c1615eda52cd455ab481feb673d8f4f89f66d9e5d6b6146e8f8ff6f310f058.jpg)\
 *Johan Wong, David Reinecke, Scott Field, Gaventhiran Govender, Steven Gerson, James Combrink, Peter Gerson, Darren Fox, Richard Soldin (not pictured: Keraan Chetty and Theins Prinsco)*
 
 Some of you may remember the South African clan from [Grand Prix Vegas 2015](/en/events/2015/gpveg15-1/traveling-with-friends-no-matter-how-far-away). Well the group expanded, greatly. The nine pictured here are still missing a few who were competing to a Grand Prix Day 2 at the time.

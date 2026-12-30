@@ -89,6 +89,6 @@ Finally, that brings us to the new kid on the block, [Abzan Beastmaster](https:/
 
 ![](http://media.wizards.com/2015/images/daily/EN_card_EcGW7POkyr.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_5REXeZSBsx.jpg)
+![](https://i.ormos.uk/31/38/3138e37f12140250dee83c33d4e7923b7edbc5d8b0d3537605a8de21d45cbc2a.jpg)
 
 [Abzan Beastmaster](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Beastmaster) Promo | Art by [Scott Murphy](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Scott%20Murphy%22%5D)
