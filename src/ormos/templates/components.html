@@ -29,3 +29,11 @@
 {{ link("/" ~ lang ~ "/authors/" ~ person.slug, person.credited_name if use_byline else person.name) }}{% if not loop.last %}, {% endif %}
 {%- endfor -%}
 {%- endmacro %}
+
+{% macro edition_links(editions, current=none) -%}
+<span class="edition-links">
+{%- for edition in editions -%}
+<a href="{{ edition.path }}" hreflang="{{ edition.lang }}" lang="{{ edition.lang }}" title="{{ edition.title | escape_html }}"{% if edition == current %} aria-current="page"{% endif %}>{{ config.languages.get(edition.lang, edition.lang | upper) }}</a>
+{%- endfor -%}
+</span>
+{%- endmacro %}

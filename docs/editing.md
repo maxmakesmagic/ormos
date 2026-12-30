@@ -24,6 +24,12 @@ We recovered the grid and all 76 clues.
 
 The builder adds the label “Archivist:” and excludes the box from search.
 
+## Language editions
+
+For a confirmed translation, set `translation_of` to the original article’s permanent ID. For example, [Stämme im Heim](../content/de/articles/makingmagic/2002/09-23-tribals-in-your-court.md) uses `translation_of: xdfv89sn` to link to [Tribal’s in Your Court](../content/en/articles/makingmagic/2002/09-23-tribals-in-your-court.md). Keep each edition’s own ID, language, title, credits and publication date.
+
+Ormos links the editions on each page. Browse lists group only the editions that belong in that list. Each edition stays in the search index for its language.
+
 ## Article credits and dates
 
 List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.

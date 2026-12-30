@@ -133,6 +133,18 @@ h3 { font-size: 1.33rem; }
   gap: .25rem 1rem;
   align-items: baseline;
 }
+.edition-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .85rem;
+  font: .88rem/1.65 var(--sans);
+}
+.article-editions { margin-top: .75rem; }
+.article-editions [aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
 .reprint-note, .presentation-note { margin: .75rem 0 0; color: var(--muted); }
 .author-profile { margin: 0 0 1.5rem; }
 .author-profile blockquote { margin: 0; font: 1.12rem/1.55 var(--serif); overflow-wrap: anywhere; }
@@ -579,6 +591,10 @@ button:disabled { opacity: .72; cursor: wait; }
 @media (max-width: 32rem) {
   .site-header-inner { flex-direction: column; align-items: start; }
   .site-header ul { column-gap: .75rem; }
+  .table-scroll:has(> .column-table) { margin-inline: -.625rem; max-width: none; }
+  .column-table { font-size: .875rem; }
+  .column-table :is(td, [data-sort-label], [data-sort-key]) { padding-inline: .35rem; }
+  .column-table td:first-child, .column-table td:last-child { width: 31%; }
   .records > li > a { font-size: 1.08rem; }
   .article-browse ul { grid-template-columns: minmax(0, 1fr); }
 }

@@ -18,10 +18,10 @@
 {%- endif %}
 {%- if written -%}
   {% if translations %}<h2>Written by</h2>{% endif %}
-  {{- entries_table(title, written, false, "column") }}
+  {{- entries_table(title, written, false, "column", written_editions) }}
 {%- endif -%}
 {%- if translations -%}
   <h2>Translated by</h2>
-  {{ entries_table("Translated by " ~ title, translations, false, "author") }}
+  {{ entries_table("Translated by " ~ title, translations, false, "author", translated_editions) }}
 {%- endif -%}
 {%- endblock %}
