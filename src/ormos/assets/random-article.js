@@ -1,16 +1,22 @@
-function choose(items) {
-  return items[Math.floor(Math.random() * items.length)];
+function chooseGroup(groups) {
+  const total = Object.values(groups).reduce((sum, size) => sum + size, 0);
+  let ticket = Math.floor(Math.random() * total);
+  for (const [name, size] of Object.entries(groups)) {
+    if (ticket < size) return name;
+    ticket -= size;
+  }
 }
 
 const message = document.getElementById("random-article");
-const prefix = choose(message.dataset.prefixes);
-message.textContent = "Choosing an article…";
+message.textContent = "Choosing a page…";
 try {
+  const prefix = chooseGroup(JSON.parse(message.dataset.groups));
   const response = await fetch(`/assets/random-articles/${prefix}.json`);
   if (!response.ok) throw new Error(response.statusText);
-  const id = choose(await response.json());
-  if (!id) throw new Error("Missing article");
-  location.replace(`/id/${id}`);
+  const pages = await response.json();
+  const page = pages[Math.floor(Math.random() * pages.length)];
+  if (!page) throw new Error("Missing page");
+  location.replace(prefix === "sites" ? page : `/id/${page}`);
 } catch {
-  message.textContent = "Couldn’t load a random article. Reload the page to try again.";
+  message.textContent = "Couldn’t load a random page. Reload the page to try again.";
 }

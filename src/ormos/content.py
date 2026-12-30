@@ -45,7 +45,26 @@ _TITLE_ITALICS = re.compile(
 )
 _UNKNOWN_PUBLICATION_DAYS = frozenset({date(1969, 12, 31), date(1970, 1, 1)})
 _RAW_TABLE = re.compile(r"<table\b[^>]*>.*?</table\s*>", re.IGNORECASE | re.DOTALL)
+_RAW_DECK = re.compile(r'<section class="archive-deck"[^>]*>.*?</section>', re.DOTALL)
 _TABLE_INTERRUPTION = re.compile(r"\n[ \t]*\n")
+_LISTING_COLUMNS = {
+    "decks",
+    "decks-of-the-week",
+    "magic-online-results",
+    "mtgo-standings",
+}
+_EVENT_LISTING = re.compile(
+    r"\bstandings\b"
+    r"|(?:\bround|\dround|\bopen|\bgrand prix)\b.*\b(?:pairings?|results?)\b"
+    r"|finals? (?:pairings?|results?)\b"
+    r"|\b(?:pairings?|results?)\b.*\bround\b"
+    r"|^(?:pairings|results)$|\bdraft results$"
+    r"|\b(?:player list|team list|team rosters?|draft pods|pods by table)\b"
+    r"|^grand prix .+ byes$"
+    r"|\btop \d+ (?:\w+ )*deck(?:s| ?lists?)$"
+    r"|\b(?:daily|premier) #\d+",
+    re.IGNORECASE,
+)
 _FLASH_MARKER = re.compile(
     rf'<p><img loading="lazy" decoding="async" src="{re.escape(FLASH_ROUTE)}/'
     r'([0-9a-f]{64})" alt="([^"]*)"(?: title="[^"]*")?></p>'
@@ -408,6 +427,7 @@ class Document:
     duelist_online: bool = False
     encyclopedia_slug: str = ""
     translation_of: str = ""
+    has_article_body: bool = True
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -530,6 +550,18 @@ class Document:
         return self.kind in {"article", "story", "site"}
 
     @property
+    def in_random(self) -> bool:
+        """Skip tournament records filed as articles, even in editorial columns."""
+        return (
+            self.kind in {"article", "story"}
+            and not self.search_exclusion
+            and self.has_article_body
+            and self.column_slug not in _LISTING_COLUMNS
+            and not self.column_slug.endswith("-top-8-decklists")
+            and not _EVENT_LISTING.search(self.title)
+        )
+
+    @property
     def rendered_title(self) -> Markup:
         """Escape title text and retain italics and line breaks within italic spans."""
         if not self.display_title:
@@ -600,6 +632,26 @@ class Document:
         return ""
 
 
+def _has_article_body(markdown: str, title: str) -> bool:
+    """Skip placeholders and lists with no accompanying article in Random."""
+    body = markdown.strip()
+    if body == title or re.fullmatch(r"/\S+", body):
+        return False
+    # Keep photo galleries laid out in tables and articles that discuss decks.
+    if body.endswith(("</table>", "</section>")) and "<img" not in body:
+        body = _RAW_DECK.sub("", _RAW_TABLE.sub("", body))
+    # Some Sideboard captures identify the round only in the opening headings.
+    for paragraph in body.split("\n\n"):
+        text = paragraph.strip()
+        if not text or text == "* * *" or text.startswith("[Complete coverage of "):
+            continue
+        if not text.startswith("#"):
+            return True
+        if _EVENT_LISTING.search(" ".join(text.lstrip("# ").split())):
+            return False
+    return False
+
+
 @dataclass(frozen=True, slots=True)
 class ArticleSource:
     """Store article Markdown, page metadata, and source links."""
@@ -641,8 +693,15 @@ class ArticleSource:
             )
         description = metadata.get("description")
         image_url = metadata.get("image")
+        document = Document.read(metadata)
+        if (
+            document.kind == "article"
+            and document.in_random
+            and not _has_article_body(markdown, document.title)
+        ):
+            document = replace(document, has_article_body=False)
         return cls(
-            Document.read(metadata),
+            document,
             markdown,
             wayback_url=str(archive_source.get("wayback_url") or ""),
             event_code=str(metadata.get("event_code") or ""),

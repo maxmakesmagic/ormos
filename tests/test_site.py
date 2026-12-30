@@ -74,18 +74,93 @@ def test_random_article_prefixes(tmp_path: Path) -> None:
         assert "random-article.js" not in page
     random_page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
     assert 'src="/assets/random-article.js"' in random_page
-    assert 'data-prefixes="fi"' in random_page
+    assert """data-groups='{"f": 2, "i": 1}'""" in random_page
     directory = tmp_path / "assets" / "random-articles"
     assert sorted(p.name for p in directory.iterdir()) == ["f.json", "i.json"]
     assert json.loads((directory / "f.json").read_text()) == [last.id, first.id]
     assert json.loads((directory / "i.json").read_text()) == [intro.id]
 
 
-def test_no_random_article_without_articles(tmp_path: Path) -> None:
+def test_random_skips_event_lists_in_article_columns(tmp_path: Path) -> None:
+    """Keep reports and unrelated articles while removing standings from Random."""
+    listings = [
+        ("feature", "Round Fifteen Team Standings"),
+        ("daily-deck", "Grand Prix Richmond Coverage Round 7 White Standings"),
+        ("event-coverage", "ROUND 14 RESULTS"),
+        ("feature", "Pro Tour-Los Angeles 2000Round 1 Results"),
+        ("feature", "Pro Tour Return to Ravnica - Pairings Round 6"),
+        ("uncategorised", "2013-14 Rookie of the Year Standings"),
+        ("mtgo-standings", "Magic Online Championship"),
+        ("magic-online-results", "Pauper Constructed League"),
+        ("rptq-top-8-decklists", "Magic Origins RPTQ Madrid"),
+        ("feature", "Top 8 Standard Decklists"),
+        ("decks", "White-Blue Control"),
+    ]
+    excluded = [
+        replace(_document(f"list{i}", "2014-03-08"), column_slug=column, title=title)
+        for i, (column, title) in enumerate(listings)
+    ]
+    excluded.append(replace(_document("missing", ""), search_exclusion="Missing pool"))
+    report = replace(
+        _document("report", ""),
+        column_slug="event-coverage",
+        title="Round 6 Feature Match",
+    )
+    article = replace(_document("read", ""), title="The Build Around Contest Results!")
+    _write_navigation(tmp_path, [*excluded, report, article])
+    directory = tmp_path / "assets" / "random-articles"
+    assert sorted(directory.iterdir()) == [directory / "r.json"]
+    assert json.loads((directory / "r.json").read_text()) == [article.id, report.id]
+    listing = site_file(tmp_path, "/articles/all").read_text()
+    assert all(f'href="{doc.path}"' in listing for doc in excluded)
+
+
+def test_random_uses_opening_headings_for_generic_event_titles(tmp_path: Path) -> None:
+    """Tell a table from a match report when both have the same page title."""
+    source = tmp_path / "article.md"
+    header = (
+        "---\nid: sample\nkind: article\npath: /en/articles/sample\n"
+        "title: Sideboard Online Event Coverage\n---\n"
+    )
+    table = "<table><tr><td>Rank</td></tr></table>"
+    deck = '<section class="archive-deck" data-deck>Deck</section>'
+    for body, eligible in (
+        ("* * *", False),
+        ("Sideboard Online Event Coverage", False),
+        ("/default.asp?x=mtgevent/ptpra06/welcome", False),
+        ("## Junior Super Series\n\n### Round 6 Standings\n\n" + table, False),
+        ("## Round 13  \n Pairings per table\n\n" + table, False),
+        ("## Round 8  \n Feature match\n\nThe standings were close.", True),
+        (table, False),
+        ("[Complete coverage of the Cup](/cup)\n\n# Round 4\n\n" + table, False),
+        ("The finalists won every round.\n\n" + table, True),
+        ('<table><tr><td><img src="/photo.jpg"></td></tr></table>', True),
+        (deck, False),
+        (deck + "\n\nHow the deck works.", True),
+        (deck + "\n\nHow the decks differ.\n\n" + deck, True),
+    ):
+        source.write_text(header + body)
+        assert ArticleSource.read(source).document.in_random is eligible
+
+
+def test_random_minisites_without_articles(tmp_path: Path) -> None:
+    """Use minisite paths even when there are no permanent article IDs."""
+    site = Site(tmp_path)
+    site.page("/books", "<h1>Books</h1>")
+    site.navigation(VideoLibrary((), {}), minisites=[("/books", "Books")])
+    page = site_file(tmp_path, "/random").read_text()
+    assert """data-groups='{"sites": 1}'""" in page
+    assert 'src="/assets/random-article.js"' in page
+    assert json.loads((tmp_path / "assets/random-articles/sites.json").read_text()) == [
+        "/books"
+    ]
+
+
+def test_no_random_page_without_destinations(tmp_path: Path) -> None:
     """Keep the Random link usable when the archive only contains events."""
     _write_navigation(tmp_path, [_document("event", "2004-02-07", "event")])
     page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
-    assert "There are no articles" in page
+    assert "There are no pages to choose from." in page
     assert "random-article.js" not in page
 
 
