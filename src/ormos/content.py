@@ -407,6 +407,7 @@ class Document:
     duelist_page: int | None = None
     duelist_online: bool = False
     encyclopedia_slug: str = ""
+    translation_of: str = ""
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -446,6 +447,9 @@ class Document:
         return cls(
             id=component(metadata["id"]),
             kind=component(metadata["kind"]),
+            translation_of=component(metadata["translation_of"])
+            if metadata.get("translation_of")
+            else "",
             lang=component(str(metadata.get("lang") or "en")),
             path=route(metadata["path"]),
             title=title,
@@ -492,6 +496,11 @@ class Document:
             if presentation_date
             else None,
         )
+
+    @property
+    def original_id(self) -> str:
+        """Keep a shared identity even when the original is absent from a list."""
+        return self.translation_of or self.id
 
     @property
     def byline(self) -> str:

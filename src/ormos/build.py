@@ -21,6 +21,7 @@ from .content import (
     render_document,
 )
 from .duelist import Duelist
+from .editions import link_editions
 from .flash import FlashLibrary, FlashReferences
 from .histories import write_histories
 from .html import (
@@ -228,6 +229,9 @@ class ArchiveBuilder:
                 replace(media_links, video_pages=library.article_links()),
                 card_links,
                 sealed_decks.by_article(),
+            )
+            link_editions(
+                site.output, site.entries, data / "redirects.jsonl", site.html_digests
             )
             write_histories(site.output, site.entries.values(), site.html_digests)
             sealed_paths = sealed_decks.write(site)

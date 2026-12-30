@@ -19,6 +19,7 @@ from .content import (
     render_content_page,
     web_url,
 )
+from .editions import browse_rows
 from .flash import FlashItem, FlashLibrary, FlashReferences
 from .html import (
     FLASH_ROUTE,
@@ -55,6 +56,11 @@ def publication_order(entry: Document) -> tuple[bool, str]:
     """Sort documents from earliest to latest, with undated documents last."""
     key = entry.publication_key
     return not key, key
+
+
+def _row_count(records: list[Document]) -> int:
+    """Count each work once within this directory entry."""
+    return len(browse_rows(records)[0])
 
 
 def _page_path(path: str, index: int) -> str:
@@ -442,6 +448,7 @@ class Site:
                 ),
                 reverse=True,
             )
+        entries, editions = browse_rows(entries)
         page_size = PAGE_SIZE if paginate else max(1, len(entries))
         pages = max(1, (len(entries) + page_size - 1) // page_size)
         for index in range(1, pages + 1):
@@ -460,6 +467,7 @@ class Site:
                     else "",
                     heading=title,
                     records=selected,
+                    editions=editions,
                     event_labels=event_labels,
                     table_column=table_column,
                     history_series=history_series,
@@ -532,7 +540,7 @@ class Site:
                 history_series=history_series,
                 paginate=False,
             )
-            choices.append((lang, (path, title, len(language_records))))
+            choices.append((lang, (path, title, _row_count(language_records))))
         return choices
 
     def column_navigation(self, columns: dict[str, list[Document]]) -> None:
@@ -545,7 +553,10 @@ class Site:
         self.groups_page(
             "/columns",
             "Columns",
-            [(f"/columns/{slug}", names[slug], len(columns[slug])) for slug in slugs],
+            [
+                (f"/columns/{slug}", names[slug], _row_count(columns[slug]))
+                for slug in slugs
+            ],
             column_directory=True,
         )
         language_columns = defaultdict(list)
@@ -572,7 +583,7 @@ class Site:
                 "Articles",
                 "/articles",
                 all_path=all_path,
-                count=len(articles),
+                count=_row_count(articles),
             ),
         )
 
@@ -631,7 +642,7 @@ class Site:
                 event_labels[group] = title
             self.entries_page(group, title, records, lang=lang)
             label = title if lang == "en" else f"{title} · {lang}"
-            event_choices.append((group, label, len(records)))
+            event_choices.append((group, label, _row_count(records)))
         if event_choices:
             self.groups_page("/events/by-event", "Browse by event", event_choices)
 
@@ -658,11 +669,11 @@ class Site:
                         matches,
                         event_labels=event_labels,
                     )
-                    formats.append((format_path, format_title, len(matches)))
+                    formats.append((format_path, format_title, _row_count(matches)))
             self.entries_page(
                 path, title, records, formats=formats, event_labels=event_labels
             )
-            sections.append((path, title, len(records), formats))
+            sections.append((path, title, _row_count(records), formats))
 
         links = [("/events/all", "All event documents")]
         if event_choices:
@@ -706,10 +717,14 @@ class Site:
         directory = []
         for (lang, slug), profile in profiles.items():
             path = f"/{lang}/authors/{slug}" if lang else f"/authors/{slug}"
-            written = self._grouped_rows(profile.written)
-            translations = self._grouped_rows(profile.translations)
+            written, written_editions = browse_rows(self._grouped_rows(profile.written))
+            translations, translated_editions = browse_rows(
+                self._grouped_rows(profile.translations)
+            )
             if not lang:
-                count = len({entry.id for entry in written + translations})
+                count = _row_count(
+                    list({d.id: d for d in written + translations}.values())
+                )
                 directory.append((path, names[slug], count))
             self.page(
                 path,
@@ -722,6 +737,8 @@ class Site:
                     profile=self.author_profiles.get(slug),
                     written=sorted(written, key=publication_order),
                     translations=sorted(translations, key=publication_order),
+                    written_editions=written_editions,
+                    translated_editions=translated_editions,
                 ),
             )
 
@@ -783,7 +800,7 @@ class Site:
             "/years",
             "Years",
             [
-                (f"/years/{year}", year, len(records))
+                (f"/years/{year}", year, _row_count(records))
                 for year, records in sorted(years.items(), reverse=True)
             ],
         )
@@ -791,14 +808,14 @@ class Site:
             self.entries_page(f"/years/{year}", year, year_records)
 
         choices = [
-            ("/articles", "Articles", len(articles)),
+            ("/articles", "Articles", _row_count(articles)),
             ("/columns", "Columns", len(columns)),
             ("/authors", "Authors", author_count),
             ("/years", "Years", len(years)),
-            ("/events", "Events", len(events)),
+            ("/events", "Events", _row_count(events)),
         ]
         if decks:
-            choices.append(("/decks", "Decks", len(decks)))
+            choices.append(("/decks", "Decks", _row_count(decks)))
         media: list[CountedLink] = []
         if videos:
             library.write(self)

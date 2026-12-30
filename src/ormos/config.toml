@@ -22,6 +22,20 @@ landing_route = "/media"
 flash_route = "/flash"
 podcast_route = "/podcasts"
 
+[languages]
+cs = "Čeština"
+de = "Deutsch"
+en = "English"
+es = "Español"
+fr = "Français"
+it = "Italiano"
+ja = "日本語"
+nl = "Nederlands"
+pt = "Português"
+ru = "Русский"
+th = "ไทย"
+zh = "中文"
+
 [story_directories]
 "/story/multiverse" = "The Magic Multiverse"
 "/story/planes" = "All Planes"
