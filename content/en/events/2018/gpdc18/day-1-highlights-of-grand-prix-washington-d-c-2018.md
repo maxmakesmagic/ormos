@@ -116,7 +116,7 @@ Reappearing in DC is the team of Dave Goldfarb, Edgar Magalhaes, and Jacob Baugh
 
 In his GP Columbus Top 4 profile, Goldfarb mentioned he was playing with “one of my best friends . . . and Jacob," though it looks like their win in Columbus was enough to garner at least a little loyalty between the teammates, since they're back again in DC.
 
-Check the Day 1 standings to see how your favorite team did [here](/nob/events/2018/gpdc18/round-8-standings)!
+Check the Day 1 standings to see how your favorite team did [here](/en/events/2018/gpdc18/round-8-standings)!
 
 # The Families that Play Together
 

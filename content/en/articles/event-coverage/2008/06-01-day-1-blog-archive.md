@@ -109,7 +109,7 @@ render_recovery: []
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2008/05-31-day-1-player-list): Day 1 Playerlist
+*   [Info](/en/articles/event-coverage/2008/05-31-day-1-player-list): Day 1 Playerlist
 
     *by Event Coverage Staff*
 

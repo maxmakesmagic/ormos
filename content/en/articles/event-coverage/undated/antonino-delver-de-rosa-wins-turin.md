@@ -163,47 +163,47 @@ Thiel, Michael 2-0
 
 ## pairings, results, standings
 
-[Final](/it/events/2012/gptur12/grand-prix-turin-final-standings)
+[Final](/en/events/2012/gptur12/grand-prix-turin-final-standings)
 
 Pairings
 
-[15](/it/events/2012/gptur12/grand-prix-turin-round-15-pairings) [14](/it/events/2012/gptur12/grand-prix-turin-round-14-pairings) [13](/it/events/2012/gptur12/grand-prix-turin-round-13-pairings) [12](/it/events/2012/gptur12/grand-prix-turin-round-12-pairings) [11](/it/events/2012/gptur12/grand-prix-turin-round-11-pairings) [10](/it/events/2012/gptur12/grand-prix-turin-round-10-pairings)
+[15](/en/events/2012/gptur12/grand-prix-turin-round-15-pairings) [14](/en/events/2012/gptur12/grand-prix-turin-round-14-pairings) [13](/en/events/2012/gptur12/grand-prix-turin-round-13-pairings) [12](/en/events/2012/gptur12/grand-prix-turin-round-12-pairings) [11](/en/events/2012/gptur12/grand-prix-turin-round-11-pairings) [10](/en/events/2012/gptur12/grand-prix-turin-round-10-pairings)
 
 Results
 
-[15](/it/events/2012/gptur12/grand-prix-turin-round-15-results) [14](/it/events/2012/gptur12/grand-prix-turin-round-14-results) [13](/it/events/2012/gptur12/grand-prix-turin-round-13-results) [12](/it/events/2012/gptur12/grand-prix-turin-round-12-results) [11](/it/events/2012/gptur12/grand-prix-turin-round-11-results) [10](/it/events/2012/gptur12/grand-prix-turin-round-10-results)
+[15](/en/events/2012/gptur12/grand-prix-turin-round-15-results) [14](/en/events/2012/gptur12/grand-prix-turin-round-14-results) [13](/en/events/2012/gptur12/grand-prix-turin-round-13-results) [12](/en/events/2012/gptur12/grand-prix-turin-round-12-results) [11](/en/events/2012/gptur12/grand-prix-turin-round-11-results) [10](/en/events/2012/gptur12/grand-prix-turin-round-10-results)
 
 Standings
 
-[15](/it/events/2012/gptur12/grand-prix-turin-round-15-standings) [14](/it/events/2012/gptur12/grand-prix-turin-round-14-standings) [13](/it/events/2012/gptur12/grand-prix-turin-round-13-standings) [12](/it/events/2012/gptur12/grand-prix-turin-round-12-standings) [11](/it/events/2012/gptur12/grand-prix-turin-round-11-standings) [10](/it/events/2012/gptur12/grand-prix-turin-round-10-standings)
+[15](/en/events/2012/gptur12/grand-prix-turin-round-15-standings) [14](/en/events/2012/gptur12/grand-prix-turin-round-14-standings) [13](/en/events/2012/gptur12/grand-prix-turin-round-13-standings) [12](/en/events/2012/gptur12/grand-prix-turin-round-12-standings) [11](/en/events/2012/gptur12/grand-prix-turin-round-11-standings) [10](/en/events/2012/gptur12/grand-prix-turin-round-10-standings)
 
 Green Bracket
 
 Pairings
 
-[9](/it/events/2012/gptur12/grand-prix-turin-round-9-pairings-green) [8](/it/events/2012/gptur12/grand-prix-turin-round-8-pairings-green) [7](/it/events/2012/gptur12/grand-prix-turin-round-7-pairings-green) [6](/it/events/2012/gptur12/grand-prix-turin-round-6-pairings-green) [5](/it/events/2012/gptur12/grand-prix-turin-round-5-pairings-green) [4](/it/events/2012/gptur12/grand-prix-turin-round-4-pairings-green) [3](/it/events/2012/gptur12/grand-prix-turin-round-3-pairings-green) [2](/it/events/2012/gptur12/grand-prix-turin-round-2-pairings-green) [1](/it/events/2012/gptur12/grand-prix-turin-round-1-pairings-green)
+[9](/en/events/2012/gptur12/grand-prix-turin-round-9-pairings-green) [8](/en/events/2012/gptur12/grand-prix-turin-round-8-pairings-green) [7](/en/events/2012/gptur12/grand-prix-turin-round-7-pairings-green) [6](/en/events/2012/gptur12/grand-prix-turin-round-6-pairings-green) [5](/en/events/2012/gptur12/grand-prix-turin-round-5-pairings-green) [4](/en/events/2012/gptur12/grand-prix-turin-round-4-pairings-green) [3](/en/events/2012/gptur12/grand-prix-turin-round-3-pairings-green) [2](/en/events/2012/gptur12/grand-prix-turin-round-2-pairings-green) [1](/en/events/2012/gptur12/grand-prix-turin-round-1-pairings-green)
 
 Results
 
-[9](/it/events/2012/gptur12/grand-prix-turin-round-9-results-green) [8](/it/events/2012/gptur12/grand-prix-turin-round-8-results-green) [7](/it/events/2012/gptur12/grand-prix-turin-round-7-results-green) [6](/it/events/2012/gptur12/grand-prix-turin-round-6-results-green) [5](/it/events/2012/gptur12/grand-prix-turin-round-5-results-green) [4](/it/events/2012/gptur12/grand-prix-turin-round-4-results-green) [3](/it/events/2012/gptur12/grand-prix-turin-round-3-results-green) [2](/it/events/2012/gptur12/grand-prix-turin-round-2-results-green) [1](/it/events/2012/gptur12/grand-prix-turin-round-1-results-green)
+[9](/en/events/2012/gptur12/grand-prix-turin-round-9-results-green) [8](/en/events/2012/gptur12/grand-prix-turin-round-8-results-green) [7](/en/events/2012/gptur12/grand-prix-turin-round-7-results-green) [6](/en/events/2012/gptur12/grand-prix-turin-round-6-results-green) [5](/en/events/2012/gptur12/grand-prix-turin-round-5-results-green) [4](/en/events/2012/gptur12/grand-prix-turin-round-4-results-green) [3](/en/events/2012/gptur12/grand-prix-turin-round-3-results-green) [2](/en/events/2012/gptur12/grand-prix-turin-round-2-results-green) [1](/en/events/2012/gptur12/grand-prix-turin-round-1-results-green)
 
 Standings
 
-[9](/it/events/2012/gptur12/grand-prix-turin-round-9-standings-green) [8](/it/events/2012/gptur12/grand-prix-turin-round-8-standings-green) [7](/it/events/2012/gptur12/grand-prix-turin-round-7-standings-green) [6](/it/events/2012/gptur12/grand-prix-turin-round-6-standings-green) [5](/it/events/2012/gptur12/grand-prix-turin-round-5-standings-green) [4](/it/events/2012/gptur12/grand-prix-turin-round-4-standings-green) [3](/it/events/2012/gptur12/grand-prix-turin-round-3-standings-green) [2](/it/events/2012/gptur12/grand-prix-turin-round-2-standings-green) [1](/it/events/2012/gptur12/grand-prix-turin-round-1-standings-green)
+[9](/en/events/2012/gptur12/grand-prix-turin-round-9-standings-green) [8](/en/events/2012/gptur12/grand-prix-turin-round-8-standings-green) [7](/en/events/2012/gptur12/grand-prix-turin-round-7-standings-green) [6](/en/events/2012/gptur12/grand-prix-turin-round-6-standings-green) [5](/en/events/2012/gptur12/grand-prix-turin-round-5-standings-green) [4](/en/events/2012/gptur12/grand-prix-turin-round-4-standings-green) [3](/en/events/2012/gptur12/grand-prix-turin-round-3-standings-green) [2](/en/events/2012/gptur12/grand-prix-turin-round-2-standings-green) [1](/en/events/2012/gptur12/grand-prix-turin-round-1-standings-green)
 
 Blue Bracket
 
 Pairings
 
-[9](/it/events/2012/gptur12/grand-prix-turin-round-9-pairings-blue) [8](/it/events/2012/gptur12/grand-prix-turin-round-8-pairings-blue) [7](/it/events/2012/gptur12/grand-prix-turin-round-7-pairings-blue) [6](/it/events/2012/gptur12/grand-prix-turin-round-6-pairings-blue) [5](/it/events/2012/gptur12/grand-prix-turin-round-5-pairings-blue) [4](/it/events/2012/gptur12/grand-prix-turin-round-4-pairings-blue) [3](/it/events/2012/gptur12/grand-prix-turin-round-3-pairings-blue) [2](/it/events/2012/gptur12/grand-prix-turin-round-2-pairings-blue) [1](/it/events/2012/gptur12/grand-prix-turin-round-1-pairings-blue)
+[9](/en/events/2012/gptur12/grand-prix-turin-round-9-pairings-blue) [8](/en/events/2012/gptur12/grand-prix-turin-round-8-pairings-blue) [7](/en/events/2012/gptur12/grand-prix-turin-round-7-pairings-blue) [6](/en/events/2012/gptur12/grand-prix-turin-round-6-pairings-blue) [5](/en/events/2012/gptur12/grand-prix-turin-round-5-pairings-blue) [4](/en/events/2012/gptur12/grand-prix-turin-round-4-pairings-blue) [3](/en/events/2012/gptur12/grand-prix-turin-round-3-pairings-blue) [2](/en/events/2012/gptur12/grand-prix-turin-round-2-pairings-blue) [1](/en/events/2012/gptur12/grand-prix-turin-round-1-pairings-blue)
 
 Results
 
-[9](/it/events/2012/gptur12/grand-prix-turin-round-9-results-blue) [8](/it/events/2012/gptur12/grand-prix-turin-round-8-results-blue) [7](/it/events/2012/gptur12/grand-prix-turin-round-7-results-blue) [6](/it/events/2012/gptur12/grand-prix-turin-round-6-results-blue) [5](/it/events/2012/gptur12/grand-prix-turin-round-5-results-blue) [4](/it/events/2012/gptur12/grand-prix-turin-round-4-results-blue) [3](/it/events/2012/gptur12/grand-prix-turin-round-3-results-blue) [2](/it/events/2012/gptur12/grand-prix-turin-round-2-results-blue) [1](/it/events/2012/gptur12/grand-prix-turin-round-1-results-blue)
+[9](/en/events/2012/gptur12/grand-prix-turin-round-9-results-blue) [8](/en/events/2012/gptur12/grand-prix-turin-round-8-results-blue) [7](/en/events/2012/gptur12/grand-prix-turin-round-7-results-blue) [6](/en/events/2012/gptur12/grand-prix-turin-round-6-results-blue) [5](/en/events/2012/gptur12/grand-prix-turin-round-5-results-blue) [4](/en/events/2012/gptur12/grand-prix-turin-round-4-results-blue) [3](/en/events/2012/gptur12/grand-prix-turin-round-3-results-blue) [2](/en/events/2012/gptur12/grand-prix-turin-round-2-results-blue) [1](/en/events/2012/gptur12/grand-prix-turin-round-1-results-blue)
 
 Standings
 
-[9](/it/events/2012/gptur12/grand-prix-turin-round-7-standings-blue-2) [8](/it/events/2012/gptur12/grand-prix-turin-round-8-standings-blue) [7](/it/events/2012/gptur12/grand-prix-turin-round-7-standings-blue) [6](/it/events/2012/gptur12/grand-prix-turin-round-6-standings-blue) [5](/it/events/2012/gptur12/grand-prix-turin-round-5-standings-blue) [4](/it/events/2012/gptur12/grand-prix-turin-round-4-standings-blue) [3](/it/events/2012/gptur12/grand-prix-turin-round-3-standings-blue) [2](/it/events/2012/gptur12/grand-prix-turin-round-2-standings-blue) [1](/it/events/2012/gptur12/grand-prix-turin-round-1-standings-blue)
+[9](/en/events/2012/gptur12/grand-prix-turin-round-7-standings-blue-2) [8](/en/events/2012/gptur12/grand-prix-turin-round-8-standings-blue) [7](/en/events/2012/gptur12/grand-prix-turin-round-7-standings-blue) [6](/en/events/2012/gptur12/grand-prix-turin-round-6-standings-blue) [5](/en/events/2012/gptur12/grand-prix-turin-round-5-standings-blue) [4](/en/events/2012/gptur12/grand-prix-turin-round-4-standings-blue) [3](/en/events/2012/gptur12/grand-prix-turin-round-3-standings-blue) [2](/en/events/2012/gptur12/grand-prix-turin-round-2-standings-blue) [1](/en/events/2012/gptur12/grand-prix-turin-round-1-standings-blue)
 
 ## Top 8 Player profiles
 

@@ -74,7 +74,7 @@ Last weekend was a historic one for **Magic** pro play. By now, you almost certa
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
 *   [Aichi, Japan](https://web.archive.org/web/20130628000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-theros-qualifier-season-top-8-standard-decklists-2013-06-27)
-*   [Anchorage, Alaska](/dan/articles/event-coverage/2013/06-27-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
+*   [Anchorage, Alaska](/en/articles/event-coverage/2013/06-27-pro-tour-theros-qualifier-season-top-8-standard-decklists-2-2)
 *   [Johnson City, New York](https://web.archive.org/web/20130628000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/theros13ptq/0623johnsoncity)
 *   [Kyoto, Japan](/en/articles/event-coverage/2013/06-27-pro-tour-theros-qualifier-season-top-8-standard-decklists)
 *   [Little Rock, Arkansas](/en/articles/event-coverage/2013/06-27-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)

@@ -128,7 +128,7 @@ It's Halloween, so the crew from VSL are out trick-or-treating as the scariest t
 
 # Deck of the Day
 
-1.  [Standard White-Blue God-Pharaoh's Gift](/dan/events/2022/standard-ptq-2017-10-29/standard-ptq)
+1.  [Standard White-Blue God-Pharaoh's Gift](/en/events/2022/standard-ptq-2017-10-29/standard-ptq)
 
 We've come almost full-circle with this [God-Pharaoh's Gift](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) thing, as the latest variations ditch trying to search it up with [Gate to the Afterlife](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife) and go straight to [Refurbish](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refurbish)-ing it out of the graveyard. That lets the deck play fewer enablers ([Minister of Inquiries](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Inquiries) is no one's idea of a good *Magic* card) and more—[Sacred Cat](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Cat)s? You know, for a 1/1 lifelink creature, [Sacred Cat](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Cat) sure is seeing a lot of play these days between this and token strategies.
 

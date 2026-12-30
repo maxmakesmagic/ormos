@@ -109,7 +109,7 @@ S.S.D., 2-1
 
     *by Josh Bennett*
 
-*   [Player List](/tgl/articles/event-coverage/2002/05-10-grand-prix-nagoya-player-list)
+*   [Player List](/en/articles/event-coverage/2002/05-10-grand-prix-nagoya-player-list)
 
     *by Sideboard Staff*
 

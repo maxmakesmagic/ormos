@@ -81,7 +81,7 @@ The world of Premier Events on **Magic Online** continues to march forward as we
 *   [Houston](/en/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists-3)
 *   [Iselin](/en/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists-6)
 *   [Kanazawa](/en/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists-5)
-*   [Los Angeles](/fr/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists)
+*   [Los Angeles](/en/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists-9)
 *   [Oklahoma City](/en/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists)
 *   [Orlando](/en/articles/event-coverage/2009/04-07-pro-tourhonolulu-qualifying-season-top-8-decklists-7)
 *   [Osaka](/en/articles/event-coverage/2009/04-08-pro-tourhonolulu-qualifying-season-top-8-decklists-5)

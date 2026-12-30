@@ -259,7 +259,7 @@ Uh-oh. Reigning Team Champions the Brockafellers are in a spot of trouble after 
 The family that plays together…  
  The Swans are made up of three members of the same family. Brad and Greg Swan are brothers and their third member is their father Tom. While many kids would groan at the thought of playing Magic with their pops, Tom does have a Grand Prix title to his credit (he won Grand Prix Boston in 2001). Brad has a few GP Top 8s to his credit and made the Top 8 of Pro Tour Barcelona. Greg has a little catching up to do although he is an accomplished JSS player with tremendous upside. 
 
-For all you SaberMagicians out there, there is a neat little feature in the Tournament Center that lets you access all the Top 8 performances from [Grand Prix](/en/articles/event-coverage/undated/grand-prix-top-8-lists) and from [Pro Tour](/en/articles/event-coverage/undated/pro-tour-top-8-lists). There is also a link to the [lifetime money winnings](/de/articles/event-coverage/undated/lifetime-winnings-leaders) list. 
+For all you SaberMagicians out there, there is a neat little feature in the Tournament Center that lets you access all the Top 8 performances from [Grand Prix](/en/articles/event-coverage/undated/grand-prix-top-8-lists) and from [Pro Tour](/en/articles/event-coverage/undated/pro-tour-top-8-lists). There is also a link to the [lifetime money winnings](/en/articles/event-coverage/undated/lifetime-winnings-leaders-6) list. 
 
   
 

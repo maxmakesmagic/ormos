@@ -89,7 +89,7 @@ render_recovery: []
 
     *by Keita Mori*
 
-*   [Info](/tgl/events/2008/gpoka08/day-2-player-list): Day 2 Player List
+*   [Info](/en/events/2008/gpoka08/day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 

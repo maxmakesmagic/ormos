@@ -235,7 +235,7 @@ Gabe Walls, 3-1
 
     *by Brian David-Marshall*
 
-*   [Draft 2](/nob/articles/event-coverage/2003/06-28-draft-2-pods): Pods
+*   [Draft 2](/en/articles/event-coverage/2003/06-28-draft-2-pods): Pods
 
     *by Sideboard Staff*
 

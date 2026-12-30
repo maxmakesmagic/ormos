@@ -96,48 +96,48 @@ Are you looking to see what events are coming up? Check out the event schedule t
 [Portland](http://coverage.channelfireball.com/event/46) | **[Final Standings](/en/events/2021/gpportland19/grand-prix-portland-2019-final-standings)** (December 21 - 22 2019) - Standard  
 [Oklahoma City](http://coverage.channelfireball.com/event/45) | **[Final Standings](/en/events/2020/gpoklahomacity19/grand-prix-oklahoma-city-2019-final-standings)** (December 14 -15 2019) - Standard  
 [Brisbane](http://coverage.channelfireball.com/event/44) | **[Final Standings](/en/events/2020/gpbrisbane19/grand-prix-brisbane-2019-final-standings)** (December 7 - 8 2019) - Standard  
-[Bologna](http://coverage.channelfireball.com/event/43) | **[Final Standings](/it/events/2021/gpbologna19/grand-prix-bologna-2019-final-standings)** (November 29 - December 1, 2019) - Legacy  
+[Bologna](http://coverage.channelfireball.com/event/43) | **[Final Standings](/en/events/2021/gpbologna19/grand-prix-bologna-2019-final-standings)** (November 29 - December 1, 2019) - Legacy  
 [Columbus](http://coverage.channelfireball.com/event/42) | **[Final Standings](/en/events/2021/gpcolumbus19/grand-prix-columbus-2019-final-standings)** (November 23 - 24, 2019) - Modern  
-[São Paulo (November)](http://coverage.channelfireball.com/event/41) | **[Final Standings](/it/events/2021/gpsaopaulonovember19/grand-prix-sao-paulo-november-2019-final-standings)** (November 16 - 17, 2019) - Standard  
-[Richmond](http://coverage.channelfireball.com/event/40) | **[Final Standings](/nob/events/2019/gprichmond19/grand-prix-richmond-2019-final-standings)** (November 8 - 10, 2019) - Standard  
-[Nagoya](http://coverage.channelfireball.com/event/39) | **[Final Standings](/tgl/events/2021/gpnagoya19/grand-prix-nagoya-2019-final-standings)** (November 2 - 3, 2019) - Standard  
-[Lyon](http://coverage.channelfireball.com/event/38) | **[Final Standings](/it/events/2021/gplyon19/grand-prix-lyon-2019-final-standings)** (November 2 - 3, 2019) - Standard  
+[São Paulo (November)](http://coverage.channelfireball.com/event/41) | **[Final Standings](/en/events/2021/gpsaopaulonovember19/grand-prix-sao-paulo-november-2019-final-standings)** (November 16 - 17, 2019) - Standard  
+[Richmond](http://coverage.channelfireball.com/event/40) | **[Final Standings](/en/events/2019/gprichmond19/grand-prix-richmond-2019-final-standings)** (November 8 - 10, 2019) - Standard  
+[Nagoya](http://coverage.channelfireball.com/event/39) | **[Final Standings](/en/events/2021/gpnagoya19/grand-prix-nagoya-2019-final-standings)** (November 2 - 3, 2019) - Standard  
+[Lyon](http://coverage.channelfireball.com/event/38) | **[Final Standings](/en/events/2021/gplyon19/grand-prix-lyon-2019-final-standings)** (November 2 - 3, 2019) - Standard  
 [Phoenix](http://coverage.channelfireball.com/event/37) | **[Final Standings](/en/events/2021/gpphoenix19/grand-prix-phoenix-2019-final-standings)** (October 26 - 27, 2019) - Limited  
-[Bangkok](http://coverage.channelfireball.com/event/36) | **[Final Standings](/jav/events/2021/gpbangkok19/grand-prix-bangkok-2019-final-standings)** (October 12 - 13, 2019) - Limited  
-[Utrecht](http://coverage.channelfireball.com/event/35) | **[Final Standings](/de/events/2021/gputrecht19/grand-prix-utrecht-2019-final-standings)** (October 12 - 13, 2019) - Limited  
+[Bangkok](http://coverage.channelfireball.com/event/36) | **[Final Standings](/en/events/2021/gpbangkok19/grand-prix-bangkok-2019-final-standings)** (October 12 - 13, 2019) - Limited  
+[Utrecht](http://coverage.channelfireball.com/event/35) | **[Final Standings](/en/events/2021/gputrecht19/grand-prix-utrecht-2019-final-standings)** (October 12 - 13, 2019) - Limited  
 [Montreal](http://coverage.channelfireball.com/event/34) | **[Final Standings](/en/events/2021/gpmontreal19/grand-prix-montreal-2019-final-standings)** (October 5 - 6, 2019) - Limited  
 [Atlanta](http://coverage.channelfireball.com/event/33) | **[Final Standings](/en/events/2021/gpatlanta19/grand-prix-atlanta-2019-final-standings)** (September 21 - 22, 2019) - Legacy  
-[Ghent](http://coverage.channelfireball.com/event/32) | **[Final Standings](/nl/events/2021/gpghent19/grand-prix-ghent-2019-final-standings)** (September 14 - 15, 2019) - Team Modern  
+[Ghent](http://coverage.channelfireball.com/event/32) | **[Final Standings](/en/events/2021/gpghent19/grand-prix-ghent-2019-final-standings)** (September 14 - 15, 2019) - Team Modern  
 [Indianapolis](http://coverage.channelfireball.com/event/31) | **[Final Standings](/en/events/2021/gpindianapolis19/grand-prix-indianapolis-2019-final-standings)** (September 7 - 8, 2019) - Team Modern  
-[Las Vegas (Limited)](http://coverage.channelfireball.com/event/30) | **[Final Standings](/de/events/2021/gplasvegas19limited/grand-prix-las-vegas-2019-limited-final-standings)** (August 24 - 25, 2019) - Limited  
+[Las Vegas (Limited)](http://coverage.channelfireball.com/event/30) | **[Final Standings](/en/events/2021/gplasvegas19limited/grand-prix-las-vegas-2019-limited-final-standings)** (August 24 - 25, 2019) - Limited  
 [Las Vegas (Modern)](http://coverage.channelfireball.com/event/30) | **[Final Standings](/en/events/2021/gplasvegas19modern/grand-prix-las-vegas-2019-modern-final-standings)** (August 24 - 25, 2019) - Modern  
 [Birmingham](http://coverage.channelfireball.com/event/29) | **[Final Standings](/en/events/2021/gpbirmingham19/grand-prix-birmingham-2019-final-standings)** (August 17 - 18, 2019) - Modern  
-[Minneapolis](http://coverage.channelfireball.com/event/28) | **[Final Standings](/nl/events/2021/gpminneapolis19/grand-prix-minneapolis-2019-final-standings)** (August 10 - 11, 2019) - Modern  
-[Chiba](http://coverage.channelfireball.com/event/27) | **[Final Standings](/tgl/events/2021/gpchiba19/grand-prix-chiba-2019-final-standings)** (August 3 - 4, 2019) - Limited  
-[Barcelona](http://coverage.channelfireball.com/event/26) | **[Final Standings](/it/events/2021/gpbarcelona19/grand-prix-barcelona-2019-final-standings)** (July 27 - 28, 2019) - Modern  
+[Minneapolis](http://coverage.channelfireball.com/event/28) | **[Final Standings](/en/events/2021/gpminneapolis19/grand-prix-minneapolis-2019-final-standings)** (August 10 - 11, 2019) - Modern  
+[Chiba](http://coverage.channelfireball.com/event/27) | **[Final Standings](/en/events/2021/gpchiba19/grand-prix-chiba-2019-final-standings)** (August 3 - 4, 2019) - Limited  
+[Barcelona](http://coverage.channelfireball.com/event/26) | **[Final Standings](/en/events/2021/gpbarcelona19/grand-prix-barcelona-2019-final-standings)** (July 27 - 28, 2019) - Modern  
 [Denver](http://coverage.channelfireball.com/event/25) | **[Final Standings](/en/events/2021/gpdenver19/grand-prix-denver-2019-final-standings)** (July 20 - 21, 2019) - Standard  
-[Detroit](http://coverage.channelfireball.com/event/24) | **[Final Standings](/nl/events/2021/gpdetroit19/grand-prix-detroit-2019-final-standings)** (July 13 - 14, 2019) - Limited  
-[Krakow](http://coverage.channelfireball.com/event/23) | **[Final Standings](/it/events/2021/gpkrakow19/grand-prix-krakow-2019-final-standings)** (July 13 - 14, 2019) - Limited  
+[Detroit](http://coverage.channelfireball.com/event/24) | **[Final Standings](/en/events/2021/gpdetroit19/grand-prix-detroit-2019-final-standings)** (July 13 - 14, 2019) - Limited  
+[Krakow](http://coverage.channelfireball.com/event/23) | **[Final Standings](/en/events/2021/gpkrakow19/grand-prix-krakow-2019-final-standings)** (July 13 - 14, 2019) - Limited  
 [Dallas-Fort Worth](http://coverage.channelfireball.com/event/22) | **[Final Standings](/en/events/2021/gpdallasfortworth19/grand-prix-dallas-fort-worth-2019-final-standings)** (June 29 - 30, 2019) - Modern  
 [Seattle](http://coverage.channelfireball.com/event/21) | **[Final Standings](/en/events/2019/gpseattle19/grand-prix-seattle-2019-final-standings)** (June 22 - 23, 2019) - Limited  
-[Washington DC](http://coverage.channelfireball.com/event/20) | **[Final Standings](/nob/events/2021/gpwashingtondc19/grand-prix-washington-dc-2019)** (June 15 - 16, 2019) - Limited  
-[Copenhagen](http://coverage.channelfireball.com/event/19) | **[Final Standings](/de/events/2021/gpcopenhagen19/grand-prix-copenhagen-2019)** (June 15 - 16, 2019) - Limited  
-[Taipei](http://coverage.channelfireball.com/event/18) | **[Final Standings](/sna/events/2021/gptaipei19/grand-prix-taipei-2019-final-standings)** (June 8 - 9, 2019) - Standard  
+[Washington DC](http://coverage.channelfireball.com/event/20) | **[Final Standings](/en/events/2021/gpwashingtondc19/grand-prix-washington-dc-2019)** (June 15 - 16, 2019) - Limited  
+[Copenhagen](http://coverage.channelfireball.com/event/19) | **[Final Standings](/en/events/2021/gpcopenhagen19/grand-prix-copenhagen-2019)** (June 15 - 16, 2019) - Limited  
+[Taipei](http://coverage.channelfireball.com/event/18) | **[Final Standings](/en/events/2021/gptaipei19/grand-prix-taipei-2019-final-standings)** (June 8 - 9, 2019) - Standard  
 [Kansas City](http://coverage.channelfireball.com/event/17) | **[Final Standings](/en/events/2020/gpkansascity19/grand-prix-kansas-city-2019-final-standings)** (June 1 - 2, 2019) - Standard  
-[Providence](http://coverage.channelfireball.com/event/16) | **[Final Standings](/it/events/2021/gpprovidence19/grand-prix-providence-2019-final-standings)** (May 25 - 26, 2019) - Team Limited  
-[Madison](http://coverage.channelfireball.com/event/15) | **[Final Standings](/de/events/2021/gpmadison19/grand-prix-madison-2019-final-standings)** (May 11 - 12, 2019) - Limited  
-[London](http://coverage.channelfireball.com/event/14) | **[Final Standings](/it/events/2021/gplondon19/grand-prix-london-2019-final-standings)** (April 27 - 28, 2019) - Limited  
+[Providence](http://coverage.channelfireball.com/event/16) | **[Final Standings](/en/events/2021/gpprovidence19/grand-prix-providence-2019-final-standings)** (May 25 - 26, 2019) - Team Limited  
+[Madison](http://coverage.channelfireball.com/event/15) | **[Final Standings](/en/events/2021/gpmadison19/grand-prix-madison-2019-final-standings)** (May 11 - 12, 2019) - Limited  
+[London](http://coverage.channelfireball.com/event/14) | **[Final Standings](/en/events/2021/gplondon19/grand-prix-london-2019-final-standings)** (April 27 - 28, 2019) - Limited  
 [Niagara Falls](http://coverage.channelfireball.com/event/12) | **[Final Standings](/en/events/2020/gpniagarafalls19/grand-prix-niagara-falls-2019-final-standings)** (April 20 - 21, 2019) - Legacy  
-[Yokohama](http://coverage.channelfireball.com/event/11) | **[Final Standings](/tgl/events/2021/gpyokohama19/grand-prix-yokohama-2019-final-standings)** (April 20 - 21, 2019) - Modern  
-[São Paulo (April)](http://coverage.channelfireball.com/event/10) | **[Final Standings](/pt/events/2021/gpsaopaulo19/grand-prix-sao-paulo-2019-final-standings)** (April 13 - 14, 2019) - Modern  
+[Yokohama](http://coverage.channelfireball.com/event/11) | **[Final Standings](/en/events/2021/gpyokohama19/grand-prix-yokohama-2019-final-standings)** (April 20 - 21, 2019) - Modern  
+[São Paulo (April)](http://coverage.channelfireball.com/event/10) | **[Final Standings](/en/events/2021/gpsaopaulo19/grand-prix-sao-paulo-2019-final-standings)** (April 13 - 14, 2019) - Modern  
 [Calgary](http://coverage.channelfireball.com/event/9) | **[Final Standings](/en/events/2021/gpcalgary2019/grand-prix-calgary-2019-final-standings)** (March 30 - 31, 2019) - Modern  
-[Kyoto](http://coverage.channelfireball.com/event/8) | **[Final Standings](/tgl/events/2021/gpkyoto19/grand-prix-kyoto-2019-final-standings)** (March 23 - 24, 2019) - Standard  
-[Tampa Bay](http://coverage.channelfireball.com/event/7) | **[Final Standings](/swe/events/2021/gptampabay19/grand-prix-tampa-bay-2019-final-standings)** (March 16 - 17, 2019) - Modern  
-[Bilbao](http://coverage.channelfireball.com/event/6) | **[Final Standings](/it/events/2021/gpbilbao19/grand-prix-bilbao-2019-final-standings)** (March 16 - 17, 2019) - Modern  
+[Kyoto](http://coverage.channelfireball.com/event/8) | **[Final Standings](/en/events/2021/gpkyoto19/grand-prix-kyoto-2019-final-standings)** (March 23 - 24, 2019) - Standard  
+[Tampa Bay](http://coverage.channelfireball.com/event/7) | **[Final Standings](/en/events/2021/gptampabay19/grand-prix-tampa-bay-2019-final-standings)** (March 16 - 17, 2019) - Modern  
+[Bilbao](http://coverage.channelfireball.com/event/6) | **[Final Standings](/en/events/2021/gpbilbao19/grand-prix-bilbao-2019-final-standings)** (March 16 - 17, 2019) - Modern  
 [Los Angeles](http://coverage.channelfireball.com/event/5) | **[Final Standings](/en/events/2021/gplosangeles19/grand-prix-los-angeles-2019-final-standings)** (March 2 - 3, 2019) - Modern  
-[Cleveland](http://coverage.channelfireball.com/event/4) | **[Final Standings](/nob/events/2021/gpcleveland19/final-standings)** (February 23 - 24, 2019) - Limited  
-[Memphis](http://coverage.channelfireball.com/event/3) | **[Final Standings](/nob/events/2021/gpmemphis19/grand-prix-memphis-2019-final-standings)** (February 16 - 17, 2019) - Standard  
-[Strasbourg](http://coverage.channelfireball.com/event/2) | **[Final Standings](/de/events/2021/gpstrasbourg19/grand-prix-strasbourg-2019-final-standings)** (February 16 - 17, 2019) - Limited  
+[Cleveland](http://coverage.channelfireball.com/event/4) | **[Final Standings](/en/events/2021/gpcleveland19/final-standings)** (February 23 - 24, 2019) - Limited  
+[Memphis](http://coverage.channelfireball.com/event/3) | **[Final Standings](/en/events/2021/gpmemphis19/grand-prix-memphis-2019-final-standings)** (February 16 - 17, 2019) - Standard  
+[Strasbourg](http://coverage.channelfireball.com/event/2) | **[Final Standings](/en/events/2021/gpstrasbourg19/grand-prix-strasbourg-2019-final-standings)** (February 16 - 17, 2019) - Limited  
 [Toronto](http://coverage.channelfireball.com/event/1) | **[Final Standings](/en/events/2021/gptoronto19/grand-prix-toronto-2019-final-standings)** (February 9 - 10, 2019) - Modern  
 [Sydney](https://web.archive.org/web/20200712070850/https://magic.wizards.com/events/coverage/gpsyd19) (February 2 - 3, 2019) - Limited  
 [New Jersey](https://web.archive.org/web/20200712070850/https://magic.wizards.com/events/coverage/gpnj19) (January 26 - 27, 2019) - Limited  

@@ -131,7 +131,7 @@ Rene Kraft, 2-1
 
     *by Craig Jones*
 
-*   [Decks](/nob/articles/event-coverage/2004/03-28-2004-grand-prix-birmingham-top-8-decks): The Top 8 Decks
+*   [Decks](/en/articles/event-coverage/2004/03-28-2004-grand-prix-birmingham-top-8-decks): The Top 8 Decks
 
     *by Event Coverage Staff*
 
@@ -215,7 +215,7 @@ Rene Kraft, 2-1
 
     *by Event Coverage Staff*
 
-*   [Decks](/nob/articles/event-coverage/2004/03-27-decks): Day One Undefeated Decks
+*   [Decks](/en/articles/event-coverage/2004/03-27-decks-2): Day One Undefeated Decks
 
     *by Event Coverage Staff*
 
@@ -259,7 +259,7 @@ Rene Kraft, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/nob/articles/event-coverage/2004/03-27-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/03-27-player-list): Player List
 
     *by Event Coverage Staff*
 

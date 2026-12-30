@@ -68,6 +68,6 @@ Rating used: Constructed, May 19, 2004
 
 To find the number of byes you have for Grand Prix-Nagoya, go to the appropriate list below (sorted by last name):
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20090604034241/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/byes/apla1">A-G</a>&#10;      </td>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20090604034241/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/byes/apla2">H-N</a>&#10;      </td>&#10;      <td>&#10;        <a href="/it/articles/event-coverage/undated/grand-prix-byes-pro-tour-honolulu">O-Z</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20090604034241/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/byes/apla1">A-G</a>&#10;      </td>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20090604034241/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/byes/apla2">H-N</a>&#10;      </td>&#10;      <td>&#10;        <a href="/en/articles/event-coverage/undated/grand-prix-byes-pro-tour-honolulu">O-Z</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 For questions about this page, please email John Grant at jgrant@wizards.com

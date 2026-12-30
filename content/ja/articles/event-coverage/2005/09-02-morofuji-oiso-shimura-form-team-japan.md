@@ -221,7 +221,7 @@ render_recovery: []
 
     *by Keita Mori*
 
-*   [Round 8](/sna/articles/event-coverage/2005/09-02-round-8-pods): Pods
+*   [Round 8](/en/articles/event-coverage/2005/09-02-round-8-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -287,22 +287,22 @@ render_recovery: []
 
 ## 組合, 結果, 順位
 
-[最終](/sna/articles/event-coverage/2005/09-04-final-standings)
+[最終](/en/articles/event-coverage/2005/09-04-final-standings-2)
 
 組合
 
-[14](/sna/articles/event-coverage/2005/09-03-round-14-pairings) [13](/sna/articles/event-coverage/2005/09-03-round-13-pairings) [12](/sna/articles/event-coverage/2005/09-03-round-12-pairings) [11](/sna/articles/event-coverage/2005/09-02-round-11-pairings) [10](/sna/articles/event-coverage/2005/09-02-round-10-pairings) [9](/sna/articles/event-coverage/2005/09-02-round-9-pairings) [8](/sna/articles/event-coverage/2005/09-02-round-8-pairings)
+[14](/en/articles/event-coverage/2005/09-03-round-14-pairings) [13](/en/articles/event-coverage/2005/09-03-round-13-pairings) [12](/en/articles/event-coverage/2005/09-03-round-12-pairings) [11](/en/articles/event-coverage/2005/09-02-round-11-pairings) [10](/en/articles/event-coverage/2005/09-02-round-10-pairings) [9](/en/articles/event-coverage/2005/09-02-round-9-pairings) [8](/en/articles/event-coverage/2005/09-02-round-8-pairings)
 
-[7](/sna/articles/event-coverage/2005/09-02-round-7-pairings) [6](/sna/articles/event-coverage/2005/09-02-round-6-pairings) [5](/sna/articles/event-coverage/2005/09-02-round-5-pairings) [4](/sna/articles/event-coverage/2005/09-02-round-4-pairings) [3](/sna/articles/event-coverage/2005/09-02-round-3-pairings) [2](/sna/articles/event-coverage/2005/09-02-round-2-pairings) [1](/sna/articles/event-coverage/2005/09-02-round-1-pairings)
+[7](/en/articles/event-coverage/2005/09-02-round-7-pairings) [6](/en/articles/event-coverage/2005/09-02-round-6-pairings) [5](/en/articles/event-coverage/2005/09-02-round-5-pairings) [4](/en/articles/event-coverage/2005/09-02-round-4-pairings) [3](/en/articles/event-coverage/2005/09-02-round-3-pairings) [2](/en/articles/event-coverage/2005/09-02-round-2-pairings) [1](/en/articles/event-coverage/2005/09-02-round-1-pairings)
 
 結果
 
-[14](/sna/articles/event-coverage/2005/09-03-round-14-results) [13](/sna/articles/event-coverage/2005/09-03-round-13-results) [12](/sna/articles/event-coverage/2005/09-03-round-12-results) [11](/sna/articles/event-coverage/2005/09-03-round-11-results) [10](/sna/articles/event-coverage/2005/09-02-round-10-results) [9](/sna/articles/event-coverage/2005/09-02-round-9-results) [8](/sna/articles/event-coverage/2005/09-02-round-8-results)
+[14](/en/articles/event-coverage/2005/09-03-round-14-results) [13](/en/articles/event-coverage/2005/09-03-round-13-results) [12](/en/articles/event-coverage/2005/09-03-round-12-results) [11](/en/articles/event-coverage/2005/09-03-round-11-results) [10](/en/articles/event-coverage/2005/09-02-round-10-results) [9](/en/articles/event-coverage/2005/09-02-round-9-results) [8](/en/articles/event-coverage/2005/09-02-round-8-results)
 
-[7](/sna/articles/event-coverage/2005/09-02-round-7-results) [6](/sna/articles/event-coverage/2005/09-02-round-6-results) [5](/tgl/articles/event-coverage/2005/09-02-round-5-results) [4](/sna/articles/event-coverage/2005/09-02-round-4-results) [3](/sna/articles/event-coverage/2005/09-02-round-3-results) [2](/sna/articles/event-coverage/2005/09-02-round-2-results) [1](/sna/articles/event-coverage/2005/09-02-round-1-results)
+[7](/en/articles/event-coverage/2005/09-02-round-7-results) [6](/en/articles/event-coverage/2005/09-02-round-6-results) [5](/en/articles/event-coverage/2005/09-02-round-5-results) [4](/en/articles/event-coverage/2005/09-02-round-4-results) [3](/en/articles/event-coverage/2005/09-02-round-3-results) [2](/en/articles/event-coverage/2005/09-02-round-2-results) [1](/en/articles/event-coverage/2005/09-02-round-1-results)
 
 順位
 
-[14](/sna/articles/event-coverage/2005/09-03-round-14-standings) [13](/sna/articles/event-coverage/2005/09-03-round-13-standings) [12](/sna/articles/event-coverage/2005/09-03-round-12-standings) [11](/sna/articles/event-coverage/2005/09-03-round-11-standings) [10](/sna/articles/event-coverage/2005/09-02-round-10-standings) [9](/sna/articles/event-coverage/2005/09-02-round-9-standings) [8](/sna/articles/event-coverage/2005/09-02-round-8-standings)
+[14](/en/articles/event-coverage/2005/09-03-round-14-standings) [13](/en/articles/event-coverage/2005/09-03-round-13-standings) [12](/en/articles/event-coverage/2005/09-03-round-12-standings) [11](/en/articles/event-coverage/2005/09-03-round-11-standings) [10](/en/articles/event-coverage/2005/09-02-round-10-standings) [9](/en/articles/event-coverage/2005/09-02-round-9-standings) [8](/en/articles/event-coverage/2005/09-02-round-8-standings)
 
-[7](/sna/articles/event-coverage/2005/09-02-round-7-standings) [6](/sna/articles/event-coverage/2005/09-02-round-6-standings) [5](/sna/articles/event-coverage/2005/09-02-round-5-standings) [4](/sna/articles/event-coverage/2005/09-02-round-4-standings) [3](/sna/articles/event-coverage/2005/09-02-round-3-standings) [2](/sna/articles/event-coverage/2005/09-02-round-2-standings) [1](/sna/articles/event-coverage/2005/09-02-round-1-standings)
+[7](/en/articles/event-coverage/2005/09-02-round-7-standings) [6](/en/articles/event-coverage/2005/09-02-round-6-standings) [5](/en/articles/event-coverage/2005/09-02-round-5-standings) [4](/en/articles/event-coverage/2005/09-02-round-4-standings) [3](/en/articles/event-coverage/2005/09-02-round-3-standings) [2](/en/articles/event-coverage/2005/09-02-round-2-standings) [1](/en/articles/event-coverage/2005/09-02-round-1-standings)

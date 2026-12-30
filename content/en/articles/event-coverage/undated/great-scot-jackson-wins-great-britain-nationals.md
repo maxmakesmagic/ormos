@@ -194,7 +194,7 @@ Jonathan Randle
 
 Pairings
 
-[14](/en/articles/event-coverage/2010/08-21-round-14-pairings) [13](/en/articles/event-coverage/2010/08-21-round-13-pairings) [12](/en/articles/event-coverage/2010/08-21-round-12-pairings) [11](/en/articles/event-coverage/2010/08-21-round-11-pairings-2) [10](/en/articles/event-coverage/2010/08-21-round-10-pairings)[9](/de/events/2010/gernat10/round-9-pairings)[8](/nob/articles/event-coverage/2010/08-21-round-8-pairings)
+[14](/en/articles/event-coverage/2010/08-21-round-14-pairings) [13](/en/articles/event-coverage/2010/08-21-round-13-pairings) [12](/en/articles/event-coverage/2010/08-21-round-12-pairings) [11](/en/articles/event-coverage/2010/08-21-round-11-pairings-2) [10](/en/articles/event-coverage/2010/08-21-round-10-pairings)[9](/en/events/2010/gernat10/round-9-pairings)[8](/en/articles/event-coverage/2010/08-21-round-8-pairings)
 
 [7](/en/events/2010/gbnat10/round-7-pairings) [6](/en/events/2010/gbnat10/round-6-pairings) [5](/en/articles/event-coverage/2010/08-20-round-5-pairings) [4](/en/events/2010/gbnat10/round-4-pairings) [3](/en/events/2010/gbnat10/round-3-pairings) [2](/en/events/2010/gbnat10/round-2-pairings) [1](/en/events/2010/gbnat10/round-1-pairings)
 

@@ -54,7 +54,7 @@ render_recovery:
 ### 
 
 **[North American Qualifiers](/en/events/2003/amsterdam04/2004-pro-touramsterdam-qualifiers-3)  
-[Japan Qualifiers](/jav/events/2003/amsterdam04/2004-pro-touramsterdam-qualifiers)  
+[Japan Qualifiers](/en/events/2003/amsterdam04/2004-pro-touramsterdam-qualifiers-4)  
 [Australia and New Zealand Qualifiers](/en/events/2003/amsterdam04/2004-pro-touramsterdam-qualifiers-2)**
 
 ### ENTRY FEE

@@ -168,7 +168,7 @@ Mario Pascoli, 3-2
 
     *by Event Coverage Staff*
 
-*   [Top 8 Draft](/nob/articles/event-coverage/2008/02-15-top-8-draft-pack-list): Pack Lists
+*   [Top 8 Draft](/en/articles/event-coverage/2008/02-15-top-8-draft-pack-list): Pack Lists
 
     *by Event Coverage Staff*
 
@@ -286,7 +286,7 @@ Mario Pascoli, 3-2
 
     *by Brian David-Marshall*
 
-*   [Info](/jav/articles/event-coverage/2008/02-14-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2008/02-14-day-1-player-list-2): Day 1 Player List
 
     *by Event Coverage Staff*
 

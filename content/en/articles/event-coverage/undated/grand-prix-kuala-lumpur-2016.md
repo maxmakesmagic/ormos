@@ -929,27 +929,27 @@ TERUYA KAKUMAE
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/jav/events/2016/gpkl16/final-standings)
+[FINAL STANDINGS](/en/events/2016/gpkl16/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/jav/events/2016/gpkua16/round-1-pairings)  [2](https://web.archive.org/web/20220813224153/https://magic.wizards.com/en/events/coverage/gpkua16/round-2-pairings-2016-10-22)  [3](/ind/events/2016/gpkua16/round-3-pairings)  [4](/jav/events/2016/gpkua16/round-4-pairings)  [5](/jav/events/2016/gpkua16/round-5-pairings)  [6](/jav/events/2016/gpkua16/round-6-pairings)  [7](/jav/events/2016/gpkua16/round-7-pairings)  [8](/jav/events/2016/gpkua16/round-8-pairings)  [9](/jav/events/2016/gpkua16/round-9-pairings) 
+DAY ONE:   [1](/en/events/2016/gpkua16/round-1-pairings)  [2](https://web.archive.org/web/20220813224153/https://magic.wizards.com/en/events/coverage/gpkua16/round-2-pairings-2016-10-22)  [3](/en/events/2016/gpkua16/round-3-pairings)  [4](/en/events/2016/gpkua16/round-4-pairings)  [5](/en/events/2016/gpkua16/round-5-pairings)  [6](/en/events/2016/gpkua16/round-6-pairings)  [7](/en/events/2016/gpkua16/round-7-pairings)  [8](/en/events/2016/gpkua16/round-8-pairings)  [9](/en/events/2016/gpkua16/round-9-pairings) 
 
-DAY TWO:   [10](/jav/events/2016/gpkua16/round-10-pairings)  [11](/jav/events/2016/gpkua16/round-11-pairings)  [12](/jav/events/2016/gpkua16/round-12-pairings)  [13](/jav/events/2016/gpkua16/round-13-pairings)  [14](/jav/events/2016/gpkua16/round-14-pairings)  [15](/jav/events/2016/gpkua16/round-15-pairings) 
+DAY TWO:   [10](/en/events/2016/gpkua16/round-10-pairings)  [11](/en/events/2016/gpkua16/round-11-pairings)  [12](/en/events/2016/gpkua16/round-12-pairings)  [13](/en/events/2016/gpkua16/round-13-pairings)  [14](/en/events/2016/gpkua16/round-14-pairings)  [15](/en/events/2016/gpkua16/round-15-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](https://web.archive.org/web/20220813224205/https://magic.wizards.com/en/events/coverage/gpkua16/round-1-results-2016-10-22)  [2](/jav/events/2016/gpkua16/round-2-results)  [3](/ind/events/2016/gpkua16/round-3-results)  [4](/jav/events/2016/gpkua16/round-4-results)  [5](/jav/events/2016/gpkua16/round-5-results)  [6](/jav/events/2016/gpkua16/round-6-results)  [7](/jav/events/2016/gpkua16/round-7-results)  [8](/jav/events/2016/gpkua16/round-8-results)  [9](/jav/events/2016/gpkua16/round-9-results) 
+DAY ONE:   [1](https://web.archive.org/web/20220813224205/https://magic.wizards.com/en/events/coverage/gpkua16/round-1-results-2016-10-22)  [2](/en/events/2016/gpkua16/round-2-results)  [3](/en/events/2016/gpkua16/round-3-results)  [4](/en/events/2016/gpkua16/round-4-results)  [5](/en/events/2016/gpkua16/round-5-results)  [6](/en/events/2016/gpkua16/round-6-results)  [7](/en/events/2016/gpkua16/round-7-results)  [8](/en/events/2016/gpkua16/round-8-results)  [9](/en/events/2016/gpkua16/round-9-results) 
 
-DAY TWO:   [10](/jav/events/2016/gpkua16/round-10-results)  [11](/jav/events/2016/gpkua16/round-11-results)  [12](/jav/events/2016/gpkua16/round-12-results)  [13](/jav/events/2016/gpkua16/round-13-results)  [14](/jav/events/2016/gpkua16/round-14-results)  [15](/jav/events/2016/gpkua16/round-15-results) 
+DAY TWO:   [10](/en/events/2016/gpkua16/round-10-results)  [11](/en/events/2016/gpkua16/round-11-results)  [12](/en/events/2016/gpkua16/round-12-results)  [13](/en/events/2016/gpkua16/round-13-results)  [14](/en/events/2016/gpkua16/round-14-results)  [15](/en/events/2016/gpkua16/round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/jav/events/2016/gpkua16/round-1-standings)  [2](/jav/events/2016/gpkua16/round-2-standings)  [3](/jav/events/2016/gpkua16/round-3-standings)  [4](/jav/events/2016/gpkua16/round-4-standings)  [5](/jav/events/2016/gpkua16/round-5-standings)  [6](/jav/events/2016/gpkua16/round-6-standings)  [7](/jav/events/2016/gpkua16/round-7-standings)  [8](/jav/events/2016/gpkua16/round-8-standings)  [9](/jav/events/2016/gpkua16/round-9-standings) 
+DAY ONE:   [1](/en/events/2016/gpkua16/round-1-standings)  [2](/en/events/2016/gpkua16/round-2-standings)  [3](/en/events/2016/gpkua16/round-3-standings)  [4](/en/events/2016/gpkua16/round-4-standings)  [5](/en/events/2016/gpkua16/round-5-standings)  [6](/en/events/2016/gpkua16/round-6-standings)  [7](/en/events/2016/gpkua16/round-7-standings)  [8](/en/events/2016/gpkua16/round-8-standings)  [9](/en/events/2016/gpkua16/round-9-standings) 
 
-DAY TWO:   [10](/jav/events/2016/gpkua16/round-10-standings)  [11](/jav/events/2016/gpkua16/round-11-standings)  [12](/jav/events/2016/gpkua16/round-12-standings)  [13](/jav/events/2016/gpkua16/round-13-standings)  [14](/jav/events/2016/gpkua16/round-14-standings)  [15](/jav/events/2016/gpkua16/round-15-standings) 
+DAY TWO:   [10](/en/events/2016/gpkua16/round-10-standings)  [11](/en/events/2016/gpkua16/round-11-standings)  [12](/en/events/2016/gpkua16/round-12-standings)  [13](/en/events/2016/gpkua16/round-13-standings)  [14](/en/events/2016/gpkua16/round-14-standings)  [15](/en/events/2016/gpkua16/round-15-standings) 
 
 ## SOCIAL MEDIA
 

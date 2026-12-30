@@ -72,7 +72,7 @@ November 10: [Roanoke, Virginia](/en/events/2007/kualalumpur08ptq/pro-tourkuala-
  November 10: [Vancouver, British Columbia](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-6): Terry Lau (Attendance: 121)  
   
  November 17: [Albuquerque, New Mexico](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-19): Nathan Bertelsen (Attendance: 64)  
- November 17: [Daytona, Florida](/nob/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-4): Jurgen Hahn (Attendance: 228)  
+ November 17: [Daytona, Florida](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-4-2): Jurgen Hahn (Attendance: 228)  
  November 17: [Edison, New Jersey](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-14): Michael Mains (Attendance: 227)  
 November 17: [Kansas City, Missouri](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-16): Brandon Scheel (Attendance: 93)  
  November 17: [Montreal, Quebec](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-21): Ryan Jones (Attendance: 94)  
@@ -83,12 +83,12 @@ November 17: [Kansas City, Missouri](/en/events/2007/kualalumpur08ptq/pro-tourku
   
  December 1: [Chicago, Illinois](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists): Matt Hansen (Attendance: 155)  
  December 1: [Fort Worth, Texas](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-9): Taylor Webb (Attendance: 122)  
- December 1: [Philadelphia, Pennsylvania](/nob/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-6): Andy Jacks (Attendance: 171)  
+ December 1: [Philadelphia, Pennsylvania](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-6-2): Andy Jacks (Attendance: 171)  
   
  December 8: [Lafayette, Louisiana](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-13): Tom Ross (Attendance: 79)  
   
  December 15: [Houston, Texas](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-24): Brent Kaskel (Attendance: 108)  
- December 15: [Minneapolis, Minnesota](/nob/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists): Nate Siftar (Attendance: 163)  
+ December 15: [Minneapolis, Minnesota](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-32): Nate Siftar (Attendance: 163)  
  December 15: [Salt Lake City, Utah](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-17): Jacob Johnson (Attendance: 88)  
  December 15: [Seattle, Washington](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-31): Sebastian Denno (Attendance: 196)  
  December 16: [Rochester, New York](/en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-26): Chris Trembley (Attendance: 49)

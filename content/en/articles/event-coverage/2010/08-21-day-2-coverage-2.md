@@ -150,7 +150,7 @@ Join us when we meet again in Aschaffenburg to find out who will become Germany'
 
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/gernat10/day-1-playerlist):
+    [Info](/en/events/2010/gernat10/day-1-playerlist):
 
     Day 1 Playerlist
 

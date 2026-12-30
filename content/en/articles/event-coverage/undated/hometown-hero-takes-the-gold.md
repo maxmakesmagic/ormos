@@ -201,7 +201,7 @@ Vidugiris, Gaudenis 2-1
 
 ## pairings, results, standings
 
-[Final](/de/events/2009/gphan09/grand-prix-hanover-final-standings)
+[Final](/en/events/2009/gphan09/grand-prix-hanover-final-standings)
 
 Pairings
 
@@ -213,35 +213,35 @@ Results
 
 Standings
 
-[15](/de/events/2009/gphan09/grand-prix-hanover-round-15-standings) [14](/de/events/2009/gphan09/grand-prix-hanover-round-14-standings) [13](/de/events/2009/gphan09/grand-prix-hanover-round-13-standings) [12](/de/events/2009/gphan09/grand-prix-hanover-round-12-standings) [11](/de/events/2009/gphan09/grand-prix-hanover-round-11-standings) [10](/de/events/2009/gphan09/grand-prix-hanover-round-10-standings)
+[15](/en/events/2009/gphan09/grand-prix-hanover-round-15-standings) [14](/en/events/2009/gphan09/grand-prix-hanover-round-14-standings) [13](/en/events/2009/gphan09/grand-prix-hanover-round-13-standings) [12](/en/events/2009/gphan09/grand-prix-hanover-round-12-standings) [11](/en/events/2009/gphan09/grand-prix-hanover-round-11-standings) [10](/en/events/2009/gphan09/grand-prix-hanover-round-10-standings)
 
 Blue Bracket
 
 Pairings
 
-[9](/de/events/2009/gphan09/grand-prix-hanover-round-9-pairings-blue-bracket) [8](/de/events/2009/gphan09/grand-prix-hanover-round-8-pairings-blue-bracket) [7](/de/events/2009/gphan09/grand-prix-hanover-round-7-pairings-blue-bracket) [6](/de/events/2009/gphan09/grand-prix-hanover-round-6-pairings-blue-bracket) [5](/de/events/2009/gphan09/grand-prix-hanover-round-5-pairings-blue-bracket) [4](/de/events/2009/gphan09/grand-prix-hanover-round-4-pairings-blue-bracket) [3](/de/events/2009/gphan09/grand-prix-hanover-round-3-pairings-blue-bracket) [2](/de/events/2009/gphan09/grand-prix-hanover-round-2-pairings-blue-bracket) [1](/de/events/2009/gphan09/grand-prix-hanover-round-1-pairings-blue-bracket)
+[9](/en/events/2009/gphan09/grand-prix-hanover-round-9-pairings-blue-bracket) [8](/en/events/2009/gphan09/grand-prix-hanover-round-8-pairings-blue-bracket) [7](/en/events/2009/gphan09/grand-prix-hanover-round-7-pairings-blue-bracket) [6](/en/events/2009/gphan09/grand-prix-hanover-round-6-pairings-blue-bracket) [5](/en/events/2009/gphan09/grand-prix-hanover-round-5-pairings-blue-bracket) [4](/en/events/2009/gphan09/grand-prix-hanover-round-4-pairings-blue-bracket) [3](/en/events/2009/gphan09/grand-prix-hanover-round-3-pairings-blue-bracket) [2](/en/events/2009/gphan09/grand-prix-hanover-round-2-pairings-blue-bracket) [1](/en/events/2009/gphan09/grand-prix-hanover-round-1-pairings-blue-bracket)
 
 Results
 
-[9](/de/events/2009/gphan09/grand-prix-hanover-round-9-results-blue-bracket) [8](/de/events/2009/gphan09/grand-prix-hanover-round-8-results-blue-bracket) [7](/de/events/2009/gphan09/grand-prix-hanover-round-7-results-blue-bracket) [6](/de/events/2009/gphan09/grand-prix-hanover-round-6-results-blue-bracket) [5](/de/events/2009/gphan09/grand-prix-hanover-round-5-results-blue-bracket) [4](/de/events/2009/gphan09/grand-prix-hanover-round-4-results-blue-bracket) [3](/de/events/2009/gphan09/grand-prix-hanover-round-3-results-blue-bracket) [2](/de/events/2009/gphan09/grand-prix-hanover-round-2-results-blue-bracket) [1](/de/events/2009/gphan09/grand-prix-hanover-round-1-results-blue-bracket)
+[9](/en/events/2009/gphan09/grand-prix-hanover-round-9-results-blue-bracket) [8](/en/events/2009/gphan09/grand-prix-hanover-round-8-results-blue-bracket) [7](/en/events/2009/gphan09/grand-prix-hanover-round-7-results-blue-bracket) [6](/en/events/2009/gphan09/grand-prix-hanover-round-6-results-blue-bracket) [5](/en/events/2009/gphan09/grand-prix-hanover-round-5-results-blue-bracket) [4](/en/events/2009/gphan09/grand-prix-hanover-round-4-results-blue-bracket) [3](/en/events/2009/gphan09/grand-prix-hanover-round-3-results-blue-bracket) [2](/en/events/2009/gphan09/grand-prix-hanover-round-2-results-blue-bracket) [1](/en/events/2009/gphan09/grand-prix-hanover-round-1-results-blue-bracket)
 
 Standings
 
-[9](/de/events/2009/gphan09/grand-prix-hanover-round-9-standings-blue-bracket) [8](/de/events/2009/gphan09/grand-prix-hanover-round-8-standings-blue-bracket) [7](/de/events/2009/gphan09/grand-prix-hanover-round-7-standings-blue-bracket) [6](/de/events/2009/gphan09/grand-prix-hanover-round-6-standings-blue-bracket) [5](/de/events/2009/gphan09/grand-prix-hanover-round-5-standings-blue-bracket) [4](/de/events/2009/gphan09/grand-prix-hanover-round-4-standings-blue-bracket) [3](/de/events/2009/gphan09/grand-prix-hanover-round-3-standings-blue-bracket) [2](/de/events/2009/gphan09/grand-prix-hanover-round-2-standings-blue-bracket) [1](/de/events/2009/gphan09/grand-prix-hannover-round-1-standings-blue-bracket)
+[9](/en/events/2009/gphan09/grand-prix-hanover-round-9-standings-blue-bracket) [8](/en/events/2009/gphan09/grand-prix-hanover-round-8-standings-blue-bracket) [7](/en/events/2009/gphan09/grand-prix-hanover-round-7-standings-blue-bracket) [6](/en/events/2009/gphan09/grand-prix-hanover-round-6-standings-blue-bracket) [5](/en/events/2009/gphan09/grand-prix-hanover-round-5-standings-blue-bracket) [4](/en/events/2009/gphan09/grand-prix-hanover-round-4-standings-blue-bracket) [3](/en/events/2009/gphan09/grand-prix-hanover-round-3-standings-blue-bracket) [2](/en/events/2009/gphan09/grand-prix-hanover-round-2-standings-blue-bracket) [1](/en/events/2009/gphan09/grand-prix-hannover-round-1-standings-blue-bracket)
 
 Green Bracket
 
 Pairings
 
-[9](/nob/events/2009/gphan09/grand-prix-hanover-round-9-pairings-green-bracket) [8](/de/events/2009/gphan09/grand-prix-hanover-round-8-pairings-green-bracket) [7](/de/events/2009/gphan09/grand-prix-hanover-round-7-pairings-green-bracket) [6](https://web.archive.org/web/20221003174217/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hanover-round-6-pairings-green-bracket-2009-02-21) [5](/de/events/2009/gphan09/grand-prix-hanover-round-5-pairings-green-bracket) [4](/de/events/2009/gphan09/grand-prix-hanover-round-4-pairings-green-bracket) [3](/de/events/2009/gphan09/grand-prix-hanover-round-3-pairings-green-bracket) [2](/de/events/2009/gphan09/grand-prix-hanover-round-2-pairings-green-bracket) [1](/de/events/2009/gphan09/grand-prix-hanover-round-1-pairings-green-bracket)
+[9](/en/events/2009/gphan09/grand-prix-hanover-round-9-pairings-green-bracket) [8](/en/events/2009/gphan09/grand-prix-hanover-round-8-pairings-green-bracket) [7](/en/events/2009/gphan09/grand-prix-hanover-round-7-pairings-green-bracket) [6](https://web.archive.org/web/20221003174217/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hanover-round-6-pairings-green-bracket-2009-02-21) [5](/en/events/2009/gphan09/grand-prix-hanover-round-5-pairings-green-bracket) [4](/en/events/2009/gphan09/grand-prix-hanover-round-4-pairings-green-bracket) [3](/en/events/2009/gphan09/grand-prix-hanover-round-3-pairings-green-bracket) [2](/en/events/2009/gphan09/grand-prix-hanover-round-2-pairings-green-bracket) [1](/en/events/2009/gphan09/grand-prix-hanover-round-1-pairings-green-bracket)
 
 Results
 
-[9](/nob/events/2009/gphan09/grand-prix-hanover-round-9-results-green-bracket) [8](/de/events/2009/gphan09/grand-prix-hanover-round-8-results-green-bracket) [7](/de/events/2009/gphan09/grand-prix-hanover-round-7-results-green-bracket) [6](/nob/articles/event-coverage/2009/02-21-grand-prix-hanover-round-6-results-green-bracket) [5](/de/events/2009/gphan09/grand-prix-hanover-round-5-results-green-bracket) [4](https://web.archive.org/web/20220808205057/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphan09/res4g) [3](/de/events/2009/gphan09/grand-prix-hanover-round-3-results-green-bracket) [2](/de/events/2009/gphan09/grand-prix-hanover-round-2-results-green-bracket) [1](/de/events/2009/gphan09/grand-prix-hanover-round-1-results-green-bracket)
+[9](/en/events/2009/gphan09/grand-prix-hanover-round-9-results-green-bracket) [8](/en/events/2009/gphan09/grand-prix-hanover-round-8-results-green-bracket) [7](/en/events/2009/gphan09/grand-prix-hanover-round-7-results-green-bracket) [6](/en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-6-results-green-bracket) [5](/en/events/2009/gphan09/grand-prix-hanover-round-5-results-green-bracket) [4](https://web.archive.org/web/20220808205057/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphan09/res4g) [3](/en/events/2009/gphan09/grand-prix-hanover-round-3-results-green-bracket) [2](/en/events/2009/gphan09/grand-prix-hanover-round-2-results-green-bracket) [1](/en/events/2009/gphan09/grand-prix-hanover-round-1-results-green-bracket)
 
 Standings
 
-[9](/de/events/2009/gphan09/grand-prix-hanover-round-9-standings-green-bracket) [8](/de/events/2009/gphan09/grand-prix-hanover-round-8-standings-green-bracket) [7](/de/events/2009/gphan09/grand-prix-hanover-round-7-standings-green-bracket) [6](/de/events/2009/gphan09/grand-prix-hanover-round-6-standings-green-bracket) [5](/de/events/2009/gphan09/grand-prix-hanover-round-5-standings-green-bracket) [4](https://web.archive.org/web/20220808205057/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphan09/stand4g) [3](/de/events/2009/gphan09/grand-prix-hanover-round-3-standings-green-bracket) [2](/de/events/2009/gphan09/grand-prix-hanover-round-2-standings-green-bracket) [1](/de/events/2009/gphan09/grand-prix-hanover-round-1-standings-green-bracket)
+[9](/en/events/2009/gphan09/grand-prix-hanover-round-9-standings-green-bracket) [8](/en/events/2009/gphan09/grand-prix-hanover-round-8-standings-green-bracket) [7](/en/events/2009/gphan09/grand-prix-hanover-round-7-standings-green-bracket) [6](/en/events/2009/gphan09/grand-prix-hanover-round-6-standings-green-bracket) [5](/en/events/2009/gphan09/grand-prix-hanover-round-5-standings-green-bracket) [4](https://web.archive.org/web/20220808205057/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphan09/stand4g) [3](/en/events/2009/gphan09/grand-prix-hanover-round-3-standings-green-bracket) [2](/en/events/2009/gphan09/grand-prix-hanover-round-2-standings-green-bracket) [1](/en/events/2009/gphan09/grand-prix-hanover-round-1-standings-green-bracket)
 
   
 

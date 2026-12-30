@@ -89,7 +89,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Los Angeles, CA. Th
 *   [Artist Appearances](#artists)
 *   [Side Event Schedule](#sides)
 *   [Player Contact](#contact)
-*   [Invitation List](/es/events/2005/la05/2005-pro-tourlos-angeles)
+*   [Invitation List](/en/events/2005/la05/2005-pro-tourlos-angeles-2)
 
 ###  Tournament Location
 

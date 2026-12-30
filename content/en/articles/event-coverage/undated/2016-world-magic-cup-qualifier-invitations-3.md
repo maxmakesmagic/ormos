@@ -44,7 +44,7 @@ render_recovery:
 ---
 ## 2016 WORLD MAGIC CUP QUALIFIER INVITATIONS
 
-**UNITED STATES - [A-G](/en/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-2) H-P [Q-Z](https://web.archive.org/web/20160611210940/http://magic.wizards.com/en/events/instoreplay/2016wmcqs/invitations-3) | **[ARGENTINA - DOMINICAN REPUBLIC](/lat/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-5) | [ECUADOR - LUXEMBOURG](/lat/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations) | [MACEDONIA - WALES](/lat/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-4)****
+**UNITED STATES - [A-G](/en/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-2) H-P [Q-Z](https://web.archive.org/web/20160611210940/http://magic.wizards.com/en/events/instoreplay/2016wmcqs/invitations-3) | **[ARGENTINA - DOMINICAN REPUBLIC](/en/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-5) | [ECUADOR - LUXEMBOURG](/en/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-6) | [MACEDONIA - WALES](/en/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-4)****
 
  
 

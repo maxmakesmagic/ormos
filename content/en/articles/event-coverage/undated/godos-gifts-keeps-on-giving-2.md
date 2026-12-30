@@ -129,25 +129,25 @@ Tomohiro Aridome, 2-0
 
 ## pairings, results, standings
 
-[Final](/tgl/articles/event-coverage/2005/07-24-final-standings)
+[Final](/en/articles/event-coverage/2005/07-24-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2005/07-23-round-14-pairings) [13](/en/articles/event-coverage/2005/07-23-round-13-pairings) [12](/en/articles/event-coverage/2005/07-23-round-12-pairings) [11](/en/articles/event-coverage/2005/07-23-round-11-pairings) [10](/en/articles/event-coverage/2005/07-23-round-10-pairings) [9](/en/articles/event-coverage/2005/07-23-round-9-pairings)
 
-[8](https://web.archive.org/web/20220705060627/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2005-07-23) [7](/tgl/articles/event-coverage/2005/07-23-round-7-pairings) [6](/tgl/articles/event-coverage/2005/07-23-round-6-pairings) [5](/tgl/articles/event-coverage/2005/07-23-round-5-pairings) [4](/tgl/articles/event-coverage/2005/07-22-round-4-pairings) [3](/sna/articles/event-coverage/2005/07-22-round-3-pairings) [2](https://web.archive.org/web/20220703050809/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2005-07-22) [1](/sna/articles/event-coverage/2005/07-22-round-1-pairings)
+[8](https://web.archive.org/web/20220705060627/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2005-07-23) [7](/en/articles/event-coverage/2005/07-23-round-7-pairings) [6](/en/articles/event-coverage/2005/07-23-round-6-pairings) [5](/en/articles/event-coverage/2005/07-23-round-5-pairings) [4](/en/articles/event-coverage/2005/07-22-round-4-pairings) [3](/en/articles/event-coverage/2005/07-22-round-3-pairings) [2](https://web.archive.org/web/20220703050809/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2005-07-22) [1](/en/articles/event-coverage/2005/07-22-round-1-pairings)
 
 Results
 
 [14](/en/articles/event-coverage/2005/07-24-round-14-results) [13](/en/articles/event-coverage/2005/07-23-round-13-results) [12](/en/articles/event-coverage/2005/07-23-round-12-results) [11](/en/articles/event-coverage/2005/07-23-round-11-results) [10](/en/articles/event-coverage/2005/07-23-round-10-results) [9](/en/articles/event-coverage/2005/07-23-round-9-results)
 
-[8](https://web.archive.org/web/20220625112701/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2005-07-23) [7](/tgl/articles/event-coverage/2005/07-23-round-7-results) [6](/tgl/articles/event-coverage/2005/07-23-round-6-results) [5](/tgl/articles/event-coverage/2005/07-23-round-5-results) [4](/jav/articles/event-coverage/2005/07-23-round-4-results) [3](/jav/articles/event-coverage/2005/07-22-round-3-results) [2](/jav/articles/event-coverage/2005/07-22-round-2-results) [1](/jav/articles/event-coverage/2005/07-22-round-1-results)
+[8](https://web.archive.org/web/20220625112701/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2005-07-23) [7](/en/articles/event-coverage/2005/07-23-round-7-results) [6](/en/articles/event-coverage/2005/07-23-round-6-results) [5](/en/articles/event-coverage/2005/07-23-round-5-results) [4](/en/articles/event-coverage/2005/07-23-round-4-results) [3](/en/articles/event-coverage/2005/07-22-round-3-results) [2](/en/articles/event-coverage/2005/07-22-round-2-results) [1](/en/articles/event-coverage/2005/07-22-round-1-results)
 
 Standings
 
-[14](/tgl/articles/event-coverage/2005/07-24-round-14-standings) [13](/tgl/articles/event-coverage/2005/07-23-round-13-standings) [12](/tgl/articles/event-coverage/2005/07-23-round-12-standings) [11](/tgl/articles/event-coverage/2005/07-23-round-11-standings) [10](/tgl/articles/event-coverage/2005/07-23-round-10-standings) [9](/tgl/articles/event-coverage/2005/07-23-round-9-standings)
+[14](/en/articles/event-coverage/2005/07-24-round-14-standings) [13](/en/articles/event-coverage/2005/07-23-round-13-standings) [12](/en/articles/event-coverage/2005/07-23-round-12-standings) [11](/en/articles/event-coverage/2005/07-23-round-11-standings) [10](/en/articles/event-coverage/2005/07-23-round-10-standings) [9](/en/articles/event-coverage/2005/07-23-round-9-standings)
 
-[8](/tgl/articles/event-coverage/2005/07-23-round-8-standings) [7](/tgl/articles/event-coverage/2005/07-23-round-7-standings) [6](/tgl/articles/event-coverage/2005/07-23-round-6-standings) [5](/tgl/articles/event-coverage/2005/07-23-round-5-standings) [4](/tgl/articles/event-coverage/2005/07-23-round-4-standings) [3](/tgl/articles/event-coverage/2005/07-22-round-3-standings) [2](/tgl/articles/event-coverage/2005/07-22-round-2-standings) [1](/tgl/articles/event-coverage/2005/07-22-round-1-standings)
+[8](/en/articles/event-coverage/2005/07-23-round-8-standings) [7](/en/articles/event-coverage/2005/07-23-round-7-standings) [6](/en/articles/event-coverage/2005/07-23-round-6-standings) [5](/en/articles/event-coverage/2005/07-23-round-5-standings) [4](/en/articles/event-coverage/2005/07-23-round-4-standings) [3](/en/articles/event-coverage/2005/07-22-round-3-standings) [2](/en/articles/event-coverage/2005/07-22-round-2-standings) [1](/en/articles/event-coverage/2005/07-22-round-1-standings)
 
 ## BLOG
 

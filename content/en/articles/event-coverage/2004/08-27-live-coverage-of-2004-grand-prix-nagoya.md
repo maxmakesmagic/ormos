@@ -53,7 +53,7 @@ It was inevitable that with Affinity dominating the top tables throughout the to
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Masahiko Morita</b></td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Kwan Ching Yuen</b></td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Zhen X Gao</b></td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Tsuyoshi Fujita</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Han How Sim</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Cheng Wee Pek</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Bernard Chan</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Khang Jong Kuan</b></td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/ind/articles/event-coverage/2004/07-25-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/07-25-final-standings) for complete final standings)
 
 He had a little help along the way when his countryman Tsuyoshi Fujita conceded in the semifinals to give his friend a chance to taste victory this weekend.
 
@@ -137,7 +137,7 @@ Kwan Ching Yuen, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/ind/articles/event-coverage/2004/07-23-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/07-23-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -151,25 +151,25 @@ Kwan Ching Yuen, 2-0
 
 ## pairings, results, standings
 
-[Final](/ind/articles/event-coverage/2004/07-25-final-standings)
+[Final](/en/articles/event-coverage/2004/07-25-final-standings)
 
 Pairings
 
-[13](/en/articles/event-coverage/2004/07-25-round-13-pairings) [12](/en/articles/event-coverage/2004/07-25-round-12-pairings) [11](/en/articles/event-coverage/2004/07-24-round-11-pairings) [10](/ind/articles/event-coverage/2004/07-24-round-10-pairings) [9](/en/articles/event-coverage/2004/07-24-round-9-pairings) [8](/en/articles/event-coverage/2004/07-24-round-8-pairings)
+[13](/en/articles/event-coverage/2004/07-25-round-13-pairings) [12](/en/articles/event-coverage/2004/07-25-round-12-pairings) [11](/en/articles/event-coverage/2004/07-24-round-11-pairings) [10](/en/articles/event-coverage/2004/07-24-round-10-pairings) [9](/en/articles/event-coverage/2004/07-24-round-9-pairings) [8](/en/articles/event-coverage/2004/07-24-round-8-pairings)
 
-[7](/en/articles/event-coverage/2004/07-24-round-7-pairings) [6](https://web.archive.org/web/20210503080612/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2004-07-24) [5](/ind/articles/event-coverage/2004/07-24-round-5-pairings) [4](/ind/articles/event-coverage/2004/07-24-round-4-pairings) [3](/ind/articles/event-coverage/2004/07-23-round-3-pairings) [2](/ind/articles/event-coverage/2004/07-23-round-2-pairings)
+[7](/en/articles/event-coverage/2004/07-24-round-7-pairings) [6](https://web.archive.org/web/20210503080612/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2004-07-24) [5](/en/articles/event-coverage/2004/07-24-round-5-pairings) [4](/en/articles/event-coverage/2004/07-24-round-4-pairings) [3](/en/articles/event-coverage/2004/07-23-round-3-pairings) [2](/en/articles/event-coverage/2004/07-23-round-2-pairings)
 
 Results
 
 [13](/en/articles/event-coverage/2004/07-25-round-13-results) [12](/en/articles/event-coverage/2004/07-25-round-12-results) [11](/en/articles/event-coverage/2004/07-25-round-11-results) [10](/en/articles/event-coverage/2004/07-24-round-10-results) [9](/en/articles/event-coverage/2004/07-24-round-9-results) [8](/en/articles/event-coverage/2004/07-24-round-8-results)
 
-[7](/en/articles/event-coverage/2004/07-24-round-7-results) [6](/en/articles/event-coverage/2004/07-24-round-6-results) [5](/ind/articles/event-coverage/2004/07-24-round-5-results) [4](/ind/articles/event-coverage/2004/07-24-round-4-results) [3](/ind/articles/event-coverage/2004/07-24-round-3-results) [2](/ind/articles/event-coverage/2004/07-23-round-2-results) [1](/ind/articles/event-coverage/2004/07-23-round-1-results)
+[7](/en/articles/event-coverage/2004/07-24-round-7-results) [6](/en/articles/event-coverage/2004/07-24-round-6-results) [5](/en/articles/event-coverage/2004/07-24-round-5-results) [4](/en/articles/event-coverage/2004/07-24-round-4-results) [3](/en/articles/event-coverage/2004/07-24-round-3-results) [2](/en/articles/event-coverage/2004/07-23-round-2-results) [1](/en/articles/event-coverage/2004/07-23-round-1-results)
 
 Standings
 
-[13](/ind/articles/event-coverage/2004/07-25-round-13-standings) [12](/ind/articles/event-coverage/2004/07-25-round-12-standings) [11](/ind/articles/event-coverage/2004/07-25-round-11-standings) [10](/ind/articles/event-coverage/2004/07-24-round-10-standings) [9](/ind/articles/event-coverage/2004/07-24-round-9-standings) [8](/ind/articles/event-coverage/2004/07-24-round-8-standings)
+[13](/en/articles/event-coverage/2004/07-25-round-13-standings) [12](/en/articles/event-coverage/2004/07-25-round-12-standings) [11](/en/articles/event-coverage/2004/07-25-round-11-standings) [10](/en/articles/event-coverage/2004/07-24-round-10-standings) [9](/en/articles/event-coverage/2004/07-24-round-9-standings) [8](/en/articles/event-coverage/2004/07-24-round-8-standings)
 
-[7](/ind/articles/event-coverage/2004/07-24-round-7-standings) [6](/ind/articles/event-coverage/2004/07-24-round-6-standings) [5](/ind/articles/event-coverage/2004/07-24-round-5-standings) [4](/ind/articles/event-coverage/2004/07-24-round-4-standings) [3](/ind/articles/event-coverage/2004/07-24-round-3-standings) [2](/ind/articles/event-coverage/2004/07-23-round-2-standings) [1](/ind/articles/event-coverage/2004/07-23-round-1-standings)
+[7](/en/articles/event-coverage/2004/07-24-round-7-standings) [6](/en/articles/event-coverage/2004/07-24-round-6-standings) [5](/en/articles/event-coverage/2004/07-24-round-5-standings) [4](/en/articles/event-coverage/2004/07-24-round-4-standings) [3](/en/articles/event-coverage/2004/07-24-round-3-standings) [2](/en/articles/event-coverage/2004/07-23-round-2-standings) [1](/en/articles/event-coverage/2004/07-23-round-1-standings)
 
 ## BLOG
 

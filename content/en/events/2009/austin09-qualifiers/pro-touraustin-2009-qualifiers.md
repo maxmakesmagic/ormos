@@ -67,10 +67,10 @@ render_recovery:
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Play the Game, See the World</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [North America](/en/events/2009/austin09-northamerica/pro-tour-austin-2009-qualifiers)
-*   [Latin America](/es/events/2009/austin09-latinamerica/pro-tour-austin-2009-qualifiers)
+*   [Latin America](/en/events/2009/austin09-latinamerica/pro-tour-austin-2009-qualifiers)
 *   [Asia](/en/events/2009/austin09-asia/pro-tour-austin-2009-qualifiers)
 *   [Japan](/ja/events/2009/austin09-japan/pro-tour-austin-2009-qualifiers)
-*   [Europe](/de/events/2009/austin09-europe/pro-tour-austin-2009-qualifiers)
+*   [Europe](/en/events/2009/austin09-europe/pro-tour-austin-2009-qualifiers)
 *   [Australia and New Zealand](/en/events/2009/austin09-aunz/pro-tour-austin-2009-qualifiers)  
   
 

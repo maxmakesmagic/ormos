@@ -116,7 +116,7 @@ render_recovery:
 
     *by Event Coverage Staff*
 
-*   [Info](/nl/events/2007/gpstu07/day-2-player-list): Day 2 Player List
+*   [Info](/en/events/2007/gpstu07/day-2-player-list-2): Day 2 Player List
 
     *by Event Coverage Staff*
 

@@ -47,7 +47,7 @@ In a top 8 containing the current Pro Player of the Year, current World Champion
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Jelger Wiegersma</b></td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Tommi Hovi</b></td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Daniel Bertelsen</b></td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Kai Budde</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Sam Gomersall</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Daniel Zink</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>David Linder</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Benjamin Lindqvist</b></td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/nob/articles/event-coverage/2003/11-23-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2003/11-23-final-standings) for complete final standings)
 
  
 
@@ -243,7 +243,7 @@ Tommi Hovi, 2-1
 
     *by Sideboard Staff*
 
-*   [Info](/de/articles/event-coverage/2003/11-22-player-list): Player List
+*   [Info](/en/articles/event-coverage/2003/11-22-player-list): Player List
 
     *by Sideboard Staff*
 
@@ -251,22 +251,22 @@ Tommi Hovi, 2-1
 
     *by Sideboard Staff*
 
-[Final](/nob/articles/event-coverage/2003/11-23-final-standings)
+[Final](/en/articles/event-coverage/2003/11-23-final-standings)
 
 Pairings
 
-[14](/nob/articles/event-coverage/2003/11-23-round-14-pairings) [13](/en/articles/event-coverage/2003/11-23-round-13-pairings) [12](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2003-11-23) [11](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2003-11-23) [10](/en/articles/event-coverage/2003/11-23-round-10-pairings) [9](/en/articles/event-coverage/2003/11-23-round-9-pairings)
+[14](/en/articles/event-coverage/2003/11-23-round-14-pairings) [13](/en/articles/event-coverage/2003/11-23-round-13-pairings) [12](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2003-11-23) [11](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2003-11-23) [10](/en/articles/event-coverage/2003/11-23-round-10-pairings) [9](/en/articles/event-coverage/2003/11-23-round-9-pairings)
 
-[8](/nob/articles/event-coverage/2003/11-22-round-8-pairings) [7](/dan/articles/event-coverage/2003/11-22-round-7-pairings) [6](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2003-11-22) [5](/nob/articles/event-coverage/2003/11-22-round-5-pairings) [4](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2003-11-22) [3](/de/articles/event-coverage/2003/11-22-round-3-pairings) [2](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2003-11-22) [1](/de/articles/event-coverage/2003/11-22-round-1-pairings)
+[8](/en/articles/event-coverage/2003/11-22-round-8-pairings) [7](/en/articles/event-coverage/2003/11-22-round-7-pairings) [6](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2003-11-22) [5](/en/articles/event-coverage/2003/11-22-round-5-pairings) [4](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2003-11-22) [3](/en/articles/event-coverage/2003/11-22-round-3-pairings) [2](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2003-11-22) [1](/en/articles/event-coverage/2003/11-22-round-1-pairings)
 
 Results
 
-[14](/nob/articles/event-coverage/2003/11-23-round-14-results) [13](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2003-11-23) [12](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2003-11-23) [11](/en/articles/event-coverage/2003/11-23-round-11-results) [10](/en/articles/event-coverage/2003/11-23-round-10-results) [9](/en/articles/event-coverage/2003/11-23-round-9-results)
+[14](/en/articles/event-coverage/2003/11-23-round-14-results) [13](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2003-11-23) [12](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2003-11-23) [11](/en/articles/event-coverage/2003/11-23-round-11-results) [10](/en/articles/event-coverage/2003/11-23-round-10-results) [9](/en/articles/event-coverage/2003/11-23-round-9-results)
 
-[8](/nob/articles/event-coverage/2003/11-22-round-8-results) [7](/dan/articles/event-coverage/2003/11-22-round-7-results) [6](/nob/articles/event-coverage/2003/11-22-round-6-results) [5](/nob/articles/event-coverage/2003/11-22-round-5-results) [4](/nob/articles/event-coverage/2003/11-22-round-4-results) [3](/de/articles/event-coverage/2003/11-22-round-3-results) [2](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2003-11-22) [1](/de/articles/event-coverage/2003/11-22-round-1-results)
+[8](/en/articles/event-coverage/2003/11-22-round-8-results) [7](/en/articles/event-coverage/2003/11-22-round-7-results) [6](/en/articles/event-coverage/2003/11-22-round-6-results) [5](/en/articles/event-coverage/2003/11-22-round-5-results) [4](/en/articles/event-coverage/2003/11-22-round-4-results) [3](/en/articles/event-coverage/2003/11-22-round-3-results) [2](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2003-11-22) [1](/en/articles/event-coverage/2003/11-22-round-1-results)
 
 Standings
 
-[14](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2003-11-23) [13](/de/articles/event-coverage/2003/11-23-round-13-standings) [12](/de/articles/event-coverage/2003/11-23-round-12-standings) [11](/de/articles/event-coverage/2003/11-23-round-11-standings) [10](/de/articles/event-coverage/2003/11-23-round-10-standings) [9](/de/articles/event-coverage/2003/11-23-round-9-standings)
+[14](https://web.archive.org/web/20200803160625/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2003-11-23) [13](/en/articles/event-coverage/2003/11-23-round-13-standings) [12](/en/articles/event-coverage/2003/11-23-round-12-standings) [11](/en/articles/event-coverage/2003/11-23-round-11-standings) [10](/en/articles/event-coverage/2003/11-23-round-10-standings) [9](/en/articles/event-coverage/2003/11-23-round-9-standings)
 
-[8](/de/articles/event-coverage/2003/11-22-round-8-standings) [7](/de/articles/event-coverage/2003/11-22-round-7-standings) [6](/de/articles/event-coverage/2003/11-22-round-6-standings) [5](/de/articles/event-coverage/2003/11-22-round-5-standings) [4](/de/articles/event-coverage/2003/11-22-round-4-standings) [3](/de/articles/event-coverage/2003/11-22-round-3-standings) [2](/de/articles/event-coverage/2003/11-22-round-2-standings) [1](/de/articles/event-coverage/2003/11-22-round-1-standings)
+[8](/en/articles/event-coverage/2003/11-22-round-8-standings) [7](/en/articles/event-coverage/2003/11-22-round-7-standings) [6](/en/articles/event-coverage/2003/11-22-round-6-standings) [5](/en/articles/event-coverage/2003/11-22-round-5-standings) [4](/en/articles/event-coverage/2003/11-22-round-4-standings) [3](/en/articles/event-coverage/2003/11-22-round-3-standings) [2](/en/articles/event-coverage/2003/11-22-round-2-standings) [1](/en/articles/event-coverage/2003/11-22-round-1-standings)

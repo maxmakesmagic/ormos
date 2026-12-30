@@ -69,9 +69,9 @@ Congratulations to Reid Duke, who won his second Grand Prix last weekend in [Mia
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
-*   [Boise, Idaho](/dan/articles/event-coverage/2013/07-03-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Boise, Idaho](/en/articles/event-coverage/2013/07-03-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 *   [Edmonton, Alberta](/en/articles/event-coverage/2013/07-03-pro-tour-theros-qualifier-season-top-8-standard-decklists)
-*   [Omaha, Nebraska](/dan/articles/event-coverage/2013/07-03-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
+*   [Omaha, Nebraska](/en/articles/event-coverage/2013/07-03-pro-tour-theros-qualifier-season-top-8-standard-decklists-2-2)
 *   [S. Attleboro, Massachusetts](/en/articles/event-coverage/2013/07-03-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
 
 *   **Magic Online Pro Tour *Theros* Qualifier**

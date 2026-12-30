@@ -66,7 +66,7 @@ Last weekend saw two Constructed formats represented in exciting Grand Prix: Sta
 
 *   [Concord, New Hampshire](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-35)
 *   [Knoxville, Tennessee](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-25)
-*   [Mesa, Arizona](/cat/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists)
+*   [Mesa, Arizona](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-51)
 *   [Spokane, Washington](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-12)
 *   [Springfield, Missouri](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-27)
 

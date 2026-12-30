@@ -57,7 +57,7 @@ A vous les studios.
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Olivier Ruel</b></td>&#10;			<td>€ 3,200</td>&#10;		</tr><tr><td>2. <b>Gabriel Nassif</b></td>&#10;			<td>€ 2,400</td>&#10;		</tr><tr><td>3. <b>Alexandre Peset</b></td>&#10;			<td>€ 1,300</td>&#10;		</tr><tr><td>4. <b>Damien Reaubourg</b></td>&#10;			<td>€ 1,050</td>&#10;		</tr><tr><td>5. <b>Sylvain Lauriol</b></td>&#10;			<td>€ 800</td>&#10;		</tr><tr><td>6. <b>Mathias Veron</b></td>&#10;			<td>€ 750</td>&#10;		</tr><tr><td>7. <b>Farid Meraghni</b></td>&#10;			<td>€ 600</td>&#10;		</tr><tr><td>8. <b>Pierre Baussaron</b></td>&#10;			<td>€ 550</td>&#10;		</tr></tbody></table>
 
-(Click [here](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-11) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-11-2) for complete final standings)
 
 ## top 8 bracket
 
@@ -209,7 +209,7 @@ Damien Reaubourg
 
     *by Emilie Goldberg*
 
-*   [Round 7](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-7): Pods
+*   [Round 7](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-7-2): Pods
 
     *by Event Coverage Staff*
 
@@ -245,7 +245,7 @@ Damien Reaubourg
 
     *by Emilie Goldberg*
 
-*   [Round 4](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-5): Pods
+*   [Round 4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-5-2): Pods
 
     *by Event Coverage Staff*
 
@@ -277,7 +277,7 @@ Damien Reaubourg
 
     *by Emilie Goldberg*
 
-*   [Info](/dan/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-16): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -287,22 +287,22 @@ Damien Reaubourg
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-11)
+[Final](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-11-2)
 
 Pairings
 
-[12](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-19) [11](https://web.archive.org/web/20211027233037/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-16) [10](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-15) [9](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-3) [8](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-19) [7](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals)
+[12](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-19) [11](https://web.archive.org/web/20211027233037/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-16) [10](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-15) [9](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-3-2) [8](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-19) [7](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-20)
 
-[6](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-6) [5](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-7) [4](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-3) [3](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-8) [2](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-10) [1](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-17-12)
+[6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-6-2) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-7-2) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-3-2) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-8-2) [2](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-10-2) [1](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-17-12)
 
 Results
 
 [12](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-2) [11](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-15) [10](https://web.archive.org/web/20211128203347/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-france-nationals-2004-07-18-27) [9](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-4) [8](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-5) [7](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-12)
 
-[6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-13) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-11) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-9) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-15) [2](/nl/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals) [1](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals)
+[6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-13) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-11) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-9) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-15) [2](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-17) [1](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals)
 
 Standings
 
-[12](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-2) [11](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-4) [10](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-10) [9](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-9) [8](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-6) [7](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-5)
+[12](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-2-2) [11](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-4-2) [10](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-10-2) [9](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-9-2) [8](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-6-2) [7](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-5-2)
 
-[6](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-11) [5](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals) [4](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-9) [3](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-2) [2](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-12) [1](/it/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-4)
+[6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-11-2) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-18) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-9-2) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-2-2) [2](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-12-2) [1](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-4-2)

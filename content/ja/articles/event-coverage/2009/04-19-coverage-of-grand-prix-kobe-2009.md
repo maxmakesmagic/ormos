@@ -215,25 +215,25 @@ Yuuya Watanabe, 2-1
 
 ## pairings, results, standings
 
-[Final](/tgl/events/2009/gpkob09/grand-prix-kobe-final-standings)
+[Final](/en/events/2009/gpkob09/grand-prix-kobe-final-standings)
 
 Pairings
 
-[14](/tgl/events/2009/gpkob09/grand-prix-kobe-round-14-pairings) [13](/tgl/events/2009/gpkob09/grand-prix-kobe-round-13-pairings) [12](/tgl/events/2009/gpkob09/grand-prix-kobe-round-12-pairings) [11](https://web.archive.org/web/20090419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair11) [10](/tgl/events/2009/gpkob09/grand-prix-kobe-round-10-pairings) [9](/tgl/events/2009/gpkob09/grand-prix-kobe-round-9-pairings) 
+[14](/en/events/2009/gpkob09/grand-prix-kobe-round-14-pairings) [13](/en/events/2009/gpkob09/grand-prix-kobe-round-13-pairings) [12](/en/events/2009/gpkob09/grand-prix-kobe-round-12-pairings) [11](https://web.archive.org/web/20090419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair11) [10](/en/events/2009/gpkob09/grand-prix-kobe-round-10-pairings) [9](/en/events/2009/gpkob09/grand-prix-kobe-round-9-pairings) 
 
-[8](/tgl/events/2009/gpkob09/grand-prix-kobe-round-8-pairings) [7](/tgl/events/2009/gpkob09/grand-prix-kobe-round-7-pairings) [6](/tgl/events/2009/gpkob09/grand-prix-kobe-round-6-pairings) [5](/tgl/events/2009/gpkob09/grand-prix-kobe-round-5-pairings) [4](/tgl/events/2009/gpkob09/grand-prix-kobe-round-4-pairings) [3](/tgl/events/2009/gpkob09/grand-prix-kobe-round-3-pairings) [2](/tgl/events/2009/gpkob09/grand-prix-kobe-round-2-pairings) [1](https://web.archive.org/web/20090419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair1) 
+[8](/en/events/2009/gpkob09/grand-prix-kobe-round-8-pairings) [7](/en/events/2009/gpkob09/grand-prix-kobe-round-7-pairings) [6](/en/events/2009/gpkob09/grand-prix-kobe-round-6-pairings) [5](/en/events/2009/gpkob09/grand-prix-kobe-round-5-pairings) [4](/en/events/2009/gpkob09/grand-prix-kobe-round-4-pairings) [3](/en/events/2009/gpkob09/grand-prix-kobe-round-3-pairings) [2](/en/events/2009/gpkob09/grand-prix-kobe-round-2-pairings) [1](https://web.archive.org/web/20090419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair1) 
 
 Results
 
-[13](/tgl/events/2009/gpkob09/grand-prix-kobe-round-13-results) [12](/tgl/events/2009/gpkob09/grand-prix-kobe-round-12-results) [12](/tgl/events/2009/gpkob09/grand-prix-kobe-round-12-results) [11](/tgl/events/2009/gpkob09/grand-prix-kobe-round-11-results) [10](/tgl/events/2009/gpkob09/grand-prix-kobe-round-10-results) [9](/tgl/events/2009/gpkob09/grand-prix-kobe-round-9-results) 
+[13](/en/events/2009/gpkob09/grand-prix-kobe-round-13-results) [12](/en/events/2009/gpkob09/grand-prix-kobe-round-12-results) [12](/en/events/2009/gpkob09/grand-prix-kobe-round-12-results) [11](/en/events/2009/gpkob09/grand-prix-kobe-round-11-results) [10](/en/events/2009/gpkob09/grand-prix-kobe-round-10-results) [9](/en/events/2009/gpkob09/grand-prix-kobe-round-9-results) 
 
-[8](/tgl/events/2009/gpkob09/grand-prix-kobe-round-8-results) [7](/tgl/events/2009/gpkob09/grand-prix-kobe-round-7-results) [6](/tgl/events/2009/gpkob09/grand-prix-kobe-round-6-results) [5](/tgl/events/2009/gpkob09/grand-prix-kobe-round-5-results) [4](/tgl/events/2009/gpkob09/grand-prix-kobe-round-4-results) [3](/tgl/events/2009/gpkob09/grand-prix-kobe-round-3-results) [2](https://web.archive.org/web/20090419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/res2) [1](/tgl/events/2009/gpkob09/grand-prix-kobe-round-1-results) 
+[8](/en/events/2009/gpkob09/grand-prix-kobe-round-8-results) [7](/en/events/2009/gpkob09/grand-prix-kobe-round-7-results) [6](/en/events/2009/gpkob09/grand-prix-kobe-round-6-results) [5](/en/events/2009/gpkob09/grand-prix-kobe-round-5-results) [4](/en/events/2009/gpkob09/grand-prix-kobe-round-4-results) [3](/en/events/2009/gpkob09/grand-prix-kobe-round-3-results) [2](https://web.archive.org/web/20090419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/res2) [1](/en/events/2009/gpkob09/grand-prix-kobe-round-1-results) 
 
 Standings
 
-[14](/tgl/events/2009/gpkob09/grand-prix-kobe-round-14-standings) [13](/tgl/events/2009/gpkob09/grand-prix-kobe-round-13-standings) [12](/tgl/events/2009/gpkob09/grand-prix-kobe-round-12-standings) [11](/tgl/events/2009/gpkob09/grand-prix-kobe-round-11-standings) [10](/tgl/events/2009/gpkob09/grand-prix-kobe-round-10-standings) [9](/tgl/events/2009/gpkob09/grand-prix-kobe-round-9-standings) 
+[14](/en/events/2009/gpkob09/grand-prix-kobe-round-14-standings) [13](/en/events/2009/gpkob09/grand-prix-kobe-round-13-standings) [12](/en/events/2009/gpkob09/grand-prix-kobe-round-12-standings) [11](/en/events/2009/gpkob09/grand-prix-kobe-round-11-standings) [10](/en/events/2009/gpkob09/grand-prix-kobe-round-10-standings) [9](/en/events/2009/gpkob09/grand-prix-kobe-round-9-standings) 
 
-[8](/tgl/events/2009/gpkob09/grand-prix-kobe-round-8-standings) [7](/tgl/events/2009/gpkob09/grand-prix-kobe-round-7-standings) [6](/tgl/events/2009/gpkob09/grand-prix-kobe-round-6-standings) [5](/tgl/events/2009/gpkob09/grand-prix-kobe-round-5-standings) [4](/tgl/events/2009/gpkob09/grand-prix-kobe-round-4-standings) [3](/tgl/events/2009/gpkob09/grand-prix-kobe-round-3-standings) [2](/tgl/events/2009/gpkob09/grand-prix-kobe-round-2-standings) [1](/tgl/events/2009/gpkob09/grand-prix-kobe-round-1-standings) 
+[8](/en/events/2009/gpkob09/grand-prix-kobe-round-8-standings) [7](/en/events/2009/gpkob09/grand-prix-kobe-round-7-standings) [6](/en/events/2009/gpkob09/grand-prix-kobe-round-6-standings) [5](/en/events/2009/gpkob09/grand-prix-kobe-round-5-standings) [4](/en/events/2009/gpkob09/grand-prix-kobe-round-4-standings) [3](/en/events/2009/gpkob09/grand-prix-kobe-round-3-standings) [2](/en/events/2009/gpkob09/grand-prix-kobe-round-2-standings) [1](/en/events/2009/gpkob09/grand-prix-kobe-round-1-standings) 
 
   
 

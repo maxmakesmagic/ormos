@@ -57,8 +57,8 @@ render_recovery: []
 *   [North America Qualifiers](/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-4)
 *   [Latin America Qualifiers](/es/events/2006/kobe06/pro-tourkobe-06-qualifiers)
 *   [Japan Qualifiers](/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-2)
-*   [European Qualifiers](/de/events/2006/kobe06/pro-tourkobe-06-qualifiers)
-*   [Australia and New Zealand Qualifiers](/fr/events/2006/kobe06/pro-tourkobe-06-qualifiers)
+*   [European Qualifiers](/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-7)
+*   [Australia and New Zealand Qualifiers](/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-6)
 *   [UK and Ireland](/en/events/2006/kobe06/pro-tourkobe-06-qualifiers)
 
 ### Entry Fee

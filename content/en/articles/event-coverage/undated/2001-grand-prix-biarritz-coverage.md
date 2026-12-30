@@ -49,7 +49,7 @@ Kai Budde, it turns out, is not unstoppable. Nicolas Labarre defeated Budde in t
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td> 1.  <b>Nicolas Labarre</b> (France)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td> 2.  <b>Kai Budde</b> (Germany)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td> 3.  <b>Lucio Moratinos</b> (Spain)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td> 4.  <b>Joost Vollebregt</b> (Netherlands)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td> 5.  <b>Ferran Vila</b> (Spain)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 6.  <b>Alexander Witt</b> (Netherlands)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 7.  <b>Alexis Dumay</b> (France)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 8.  <b>Olivier Ruel</b> (France)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/it/articles/event-coverage/2015/12-18-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2015/12-18-final-standings-3) for complete final standings)
 
  
 
@@ -154,7 +154,7 @@ Kai Budde, 2-0
 *   [The "Tuga" who qualified twice](/en/articles/event-coverage/2015/12-18-the-tuga-who-qualified-twice)
 *   [Introduction](/en/articles/event-coverage/2015/12-18-introduction)
 *   [Attendance Breakdown](/en/articles/event-coverage/2015/12-18-attendance-breakdown)
-*   [Player List](/it/articles/event-coverage/2015/12-18-player-list)
+*   [Player List](/en/articles/event-coverage/2015/12-18-player-list)
 *   [Fact Sheet](https://web.archive.org/web/20171030010507/https://magic.wizards.com/en/articles/archive/event-coverage/2001-grand-prix-biarritz-coverage-2015-12-18)
 
 ## Español
@@ -185,14 +185,14 @@ pairings
 *   [Round 10](/en/articles/event-coverage/2015/12-18-round-10-pairings)
 *   [Round 9](/en/articles/event-coverage/2015/12-18-round-9-pairings-2)
 *   [Draft 1 Pods](/en/articles/event-coverage/2015/12-18-draft-1-pods-2)
-*   [Round 8](/it/articles/event-coverage/2015/12-18-round-8-pairings)
-*   [Round 7](/it/articles/event-coverage/2015/12-18-round-7-pairings)
-*   [Round 6](/it/articles/event-coverage/2015/12-18-round-6-pairings)
-*   [Round 5](/it/articles/event-coverage/2015/12-18-round-5-pairings)
-*   [Round 4](/it/articles/event-coverage/2015/12-18-round-4-pairings)
-*   [Round 3](/it/articles/event-coverage/2015/12-18-round-3-pairings)
-*   [Round 2](/it/articles/event-coverage/2015/12-18-round-2-pairings)
-*   [Round 1](/it/articles/event-coverage/2015/12-18-round-1-pairings)
+*   [Round 8](/en/articles/event-coverage/2015/12-18-round-8-pairings-2)
+*   [Round 7](/en/articles/event-coverage/2015/12-18-round-7-pairings-2)
+*   [Round 6](/en/articles/event-coverage/2015/12-18-round-6-pairings-2)
+*   [Round 5](/en/articles/event-coverage/2015/12-18-round-5-pairings-2)
+*   [Round 4](/en/articles/event-coverage/2015/12-18-round-4-pairings-2)
+*   [Round 3](/en/articles/event-coverage/2015/12-18-round-3-pairings-2)
+*   [Round 2](/en/articles/event-coverage/2015/12-18-round-2-pairings-2)
+*   [Round 1](/en/articles/event-coverage/2015/12-18-round-1-pairings-2)
 
 results
 
@@ -205,29 +205,29 @@ results
 *   [Round 11](/en/articles/event-coverage/2015/12-18-round-11-results)
 *   [Round 10](/en/articles/event-coverage/2015/12-18-round-10-results-2)
 *   [Round 9](/en/articles/event-coverage/2015/12-18-round-9-results-2)
-*   [Round 8](/it/articles/event-coverage/2015/12-18-round-8-results)
-*   [Round 7](/it/articles/event-coverage/2015/12-18-round-7-results)
-*   [Round 6](/it/articles/event-coverage/2015/12-18-round-6-results)
-*   [Round 5](/it/articles/event-coverage/2015/12-18-round-5-results)
-*   [Round 4](/it/articles/event-coverage/2015/12-18-round-4-results)
-*   [Round 3](/it/articles/event-coverage/2015/12-18-round-3-results)
-*   [Round 2](/it/articles/event-coverage/2015/12-18-round-2-results)
-*   [Round 1](/it/articles/event-coverage/2015/12-18-round-1-results)
+*   [Round 8](/en/articles/event-coverage/2015/12-18-round-8-results-3)
+*   [Round 7](/en/articles/event-coverage/2015/12-18-round-7-results-3)
+*   [Round 6](/en/articles/event-coverage/2015/12-18-round-6-results-3)
+*   [Round 5](/en/articles/event-coverage/2015/12-18-round-5-results-3)
+*   [Round 4](/en/articles/event-coverage/2015/12-18-round-4-results-3)
+*   [Round 3](/en/articles/event-coverage/2015/12-18-round-3-results-3)
+*   [Round 2](/en/articles/event-coverage/2015/12-18-round-2-results-3)
+*   [Round 1](/en/articles/event-coverage/2015/12-18-round-1-results-3)
 
 standings
 
-*   [Final Standings](/it/articles/event-coverage/2015/12-18-final-standings)
-*   [Round 14](/it/articles/event-coverage/2015/12-18-round-14-standings)
-*   [Round 13](/it/articles/event-coverage/2015/12-18-round-13-standings)
-*   [Round 12](/it/articles/event-coverage/2015/12-18-round-12-standings)
-*   [Round 11](/it/articles/event-coverage/2015/12-18-round-11-standings)
-*   [Round 10](/it/articles/event-coverage/2015/12-18-round-10-standings)
-*   [Round 9](/it/articles/event-coverage/2015/12-18-round-9-standings)
-*   [Round 8](/it/articles/event-coverage/2015/12-18-round-8-standings)
-*   [Round 7](/it/articles/event-coverage/2015/12-18-round-7-standings)
-*   [Round 6](/it/articles/event-coverage/2015/12-18-round-6-standings)
-*   [Round 5](/it/articles/event-coverage/2015/12-18-round-5-standings)
-*   [Round 4](/it/articles/event-coverage/2015/12-18-round-4-standings)
-*   [Round 3](/it/articles/event-coverage/2015/12-18-round-3-standings)
-*   [Round 2](/it/articles/event-coverage/2015/12-18-round-2-standings)
-*   [Round 1](/it/articles/event-coverage/2015/12-18-round-1-standings)
+*   [Final Standings](/en/articles/event-coverage/2015/12-18-final-standings-3)
+*   [Round 14](/en/articles/event-coverage/2015/12-18-round-14-standings)
+*   [Round 13](/en/articles/event-coverage/2015/12-18-round-13-standings-2)
+*   [Round 12](/en/articles/event-coverage/2015/12-18-round-12-standings-2)
+*   [Round 11](/en/articles/event-coverage/2015/12-18-round-11-standings-2)
+*   [Round 10](/en/articles/event-coverage/2015/12-18-round-10-standings-2)
+*   [Round 9](/en/articles/event-coverage/2015/12-18-round-9-standings-3)
+*   [Round 8](/en/articles/event-coverage/2015/12-18-round-8-standings-3)
+*   [Round 7](/en/articles/event-coverage/2015/12-18-round-7-standings-3)
+*   [Round 6](/en/articles/event-coverage/2015/12-18-round-6-standings-3)
+*   [Round 5](/en/articles/event-coverage/2015/12-18-round-5-standings-3)
+*   [Round 4](/en/articles/event-coverage/2015/12-18-round-4-standings-3)
+*   [Round 3](/en/articles/event-coverage/2015/12-18-round-3-standings-3)
+*   [Round 2](/en/articles/event-coverage/2015/12-18-round-2-standings-3)
+*   [Round 1](/en/articles/event-coverage/2015/12-18-round-1-standings-2)

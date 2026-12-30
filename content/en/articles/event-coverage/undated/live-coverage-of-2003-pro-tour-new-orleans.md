@@ -57,7 +57,7 @@ The finals were another tight contest, but the star of the weekend, [Mindslaver]
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Rickard Österberg</b> (Sweden)</td>&#10;			<td>$30,000</td>&#10;		</tr><tr><td>2. <b>Gabriel Nassif</b> (France)</td>&#10;			<td>$20,000</td>&#10;		</tr><tr><td>3. <b>Yann Hamon</b> (France)</td>&#10;			<td>$15,000</td>&#10;		</tr><tr><td>4. <b>Masashi Oiso</b> (Japan)</td>&#10;			<td>$13,000</td>&#10;		</tr><tr><td>5. <b>Hans Joachim Höh</b> (Germany)</td>&#10;			<td>$9,500</td>&#10;		</tr><tr><td>6. <b>Eugene Harvey</b> (USA)</td>&#10;			<td>$8,500</td>&#10;		</tr><tr><td>7. <b>Tomohiro Yokosuka</b> (Japan)</td>&#10;			<td>$7,500</td>&#10;		</tr><tr><td>8. <b>Nicolas Labarre</b> (France)</td>&#10;			<td>$6,500</td>&#10;		</tr></tbody></table>
 
-(Click [here](/it/articles/event-coverage/2003/11-02-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2003/11-02-final-standings) for complete final standings)
 
 ## top 8 bracket
 
@@ -147,13 +147,13 @@ Nassif, 3-2
 
     *by Brian David-Marshall*
 
-[Final](/it/articles/event-coverage/2003/11-02-final-standings)
+[Final](/en/articles/event-coverage/2003/11-02-final-standings)
 
 Pairings
 
 [16](/en/articles/event-coverage/2003/11-01-round-16-pairings) [15](/en/articles/event-coverage/2003/11-01-round-15-pairings) [14](/en/articles/event-coverage/2003/11-01-round-14-pairings) [13](/en/articles/event-coverage/2003/11-01-round-13-pairings) [12](/en/articles/event-coverage/2003/11-01-round-12-pairings) [11](/en/articles/event-coverage/2003/11-01-round-11-pairings) [10](/en/articles/event-coverage/2003/11-01-round-10-pairings) [9](/en/articles/event-coverage/2003/11-01-round-9-pairings)
 
-[8](/en/articles/event-coverage/2003/10-31-round-8-pairings) [7](/en/articles/event-coverage/2003/10-31-round-7-pairings) [6](/de/articles/event-coverage/2003/10-31-round-6-pairings) [5](/en/articles/event-coverage/2003/10-31-round-5-pairings) [4](/it/articles/event-coverage/2003/10-31-round-4-pairings) [3](/it/articles/event-coverage/2003/10-31-round-3-pairings) [2](/it/articles/event-coverage/2003/10-31-round-2-pairings) [1](/it/articles/event-coverage/2003/10-31-round-1-pairings)
+[8](/en/articles/event-coverage/2003/10-31-round-8-pairings) [7](/en/articles/event-coverage/2003/10-31-round-7-pairings) [6](/en/articles/event-coverage/2003/10-31-round-6-pairings) [5](/en/articles/event-coverage/2003/10-31-round-5-pairings) [4](/en/articles/event-coverage/2003/10-31-round-4-pairings) [3](/en/articles/event-coverage/2003/10-31-round-3-pairings) [2](/en/articles/event-coverage/2003/10-31-round-2-pairings) [1](/en/articles/event-coverage/2003/10-31-round-1-pairings)
 
 Results
 
@@ -163,6 +163,6 @@ Results
 
 Standings
 
-[16](/it/articles/event-coverage/2003/11-01-round-16-standings) [15](/it/articles/event-coverage/2003/11-01-round-15-standings) [14](/it/articles/event-coverage/2003/11-01-round-14-standings) [13](/it/articles/event-coverage/2003/11-01-round-13-standings) [12](/it/articles/event-coverage/2003/11-01-round-12-standings) [11](/it/articles/event-coverage/2003/11-01-round-11-standings) [10](/it/articles/event-coverage/2003/11-01-round-10-standings) [9](/it/articles/event-coverage/2003/11-01-round-9-standings)
+[16](/en/articles/event-coverage/2003/11-01-round-16-standings) [15](/en/articles/event-coverage/2003/11-01-round-15-standings) [14](/en/articles/event-coverage/2003/11-01-round-14-standings) [13](/en/articles/event-coverage/2003/11-01-round-13-standings) [12](/en/articles/event-coverage/2003/11-01-round-12-standings) [11](/en/articles/event-coverage/2003/11-01-round-11-standings) [10](/en/articles/event-coverage/2003/11-01-round-10-standings) [9](/en/articles/event-coverage/2003/11-01-round-9-standings)
 
-[8](/it/articles/event-coverage/2003/10-31-round-8-standings) [7](/it/articles/event-coverage/2003/10-31-round-7-standings) [6](/it/articles/event-coverage/2003/10-31-round-6-standings) [5](/it/articles/event-coverage/2003/10-31-round-5-standings) [4](/it/articles/event-coverage/2003/10-31-round-4-standings) [3](/it/articles/event-coverage/2003/10-31-round-3-standings) [2](/it/articles/event-coverage/2003/10-31-round-2-standings) [1](/it/articles/event-coverage/2003/10-31-round-1-standings)
+[8](/en/articles/event-coverage/2003/10-31-round-8-standings) [7](/en/articles/event-coverage/2003/10-31-round-7-standings) [6](/en/articles/event-coverage/2003/10-31-round-6-standings) [5](/en/articles/event-coverage/2003/10-31-round-5-standings) [4](/en/articles/event-coverage/2003/10-31-round-4-standings) [3](/en/articles/event-coverage/2003/10-31-round-3-standings) [2](/en/articles/event-coverage/2003/10-31-round-2-standings) [1](/en/articles/event-coverage/2003/10-31-round-1-standings)

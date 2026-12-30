@@ -91,7 +91,7 @@ The early-summer Premier Event schedule came to a close last weekend at [Grand P
 
 *   [Chubu (6/12)](/en/articles/event-coverage/2010/06-16-2010-national-qualifiers-standard-2)
 *   [Kansai (6/12)](https://web.archive.org/web/20100617000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/natqual10/0612kansai)
-*   [Kanto (6/12)](/dan/articles/event-coverage/2010/06-16-2010-national-qualifiers-standard)
+*   [Kanto (6/12)](/en/articles/event-coverage/2010/06-16-2010-national-qualifiers-standard-5)
 *   [Kanto (6/12)](/en/articles/event-coverage/2010/06-16-2010-national-qualifiers-standard-3)
 *   [Kanto (6/13)](/en/articles/event-coverage/2010/06-16-2010-national-qualifiers-standard)
 *   [Chugoku (6/13)](/en/articles/event-coverage/2010/06-16-2010-national-qualifiers-standard-4)

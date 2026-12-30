@@ -124,7 +124,7 @@ Sometimes the internet does my work for me.
 
 # Deck of the Day
 
-1.  [Antoniocfa's Four Color No-Cat](/nob/events/2017/competitive-standard-constructed-league-2017-05-04/competitive-standard-constructed-league)
+1.  [Antoniocfa's Four Color No-Cat](/en/events/2017/competitive-standard-constructed-league-2017-05-04/competitive-standard-constructed-league)
 
 Want to know the reason why the Copy Cat deck was so strong? It was because the combo was almost an incidental way to win. Often the deck could grind through everything with planeswalkers, creatures, and some Oaths.
 

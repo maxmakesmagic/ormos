@@ -71,8 +71,8 @@ Congratulations to Simon Görtzen, your [Pro Tour–San Diego](https://web.archi
 
 *   **Pro Tour–San Diego (Standard)**
 
-*   [Top 8](/nob/articles/event-coverage/2010/02-20-pro-toursan-diego-top-8-decks)
-*   [Top Deck Lists (18 points or higher)](/nob/articles/event-coverage/2010/02-20-pro-toursan-diego-top-standard-decks)
+*   [Top 8](/en/articles/event-coverage/2010/02-20-pro-toursan-diego-top-8-decks)
+*   [Top Deck Lists (18 points or higher)](/en/articles/event-coverage/2010/02-20-pro-toursan-diego-top-standard-decks)
 
 *   **Pro Tour–San Diego Public Events**
 

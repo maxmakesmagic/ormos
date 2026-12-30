@@ -44,7 +44,7 @@ archive_source:
   sha256: 14df30ed6949c5ae7bbb2fc081325f71bb272f2159c0b2b9fd9d89541604c1ea
 render_recovery: []
 ---
-[Grand Prix—Yokohama Trials](/jav/events/2004/yokohama04/grand-prix-yokohama-trials)  
+[Grand Prix—Yokohama Trials](/en/events/2004/yokohama04/grand-prix-yokohama-trials-2)  
 [Grand Prix—Yokohama Fact Sheet](/en/events/2004/yokohama04/grand-prix-yokohama)
 
 *   グランプリ横浜トライアル大会のフォーマットは、すべてシールドデッキです。（決勝戦のみはロチェスタードラフトです。）９月中に開催される大会はミラディンブロックで、１０月以降の大会は神河物語を使用します。

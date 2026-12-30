@@ -135,7 +135,7 @@ Stardust Crusaders, 2-1
 
     *by Daisuke Kawasaki*
 
-*   [Info](/tgl/articles/event-coverage/2006/04-08-day-2-player-list-team-roster): Day 2 Player List / Team Roster
+*   [Info](/en/articles/event-coverage/2006/04-08-day-2-player-list-team-roster): Day 2 Player List / Team Roster
 
     *by Event Coverage Staff*
 
@@ -147,7 +147,7 @@ Stardust Crusaders, 2-1
 
     *by Daisuke Kawasaki*
 
-*   [Info](/tgl/articles/event-coverage/2006/04-08-day-1-player-list-team-roster): Day 1 Player List / Team Roster
+*   [Info](/en/articles/event-coverage/2006/04-08-day-1-player-list-team-roster): Day 1 Player List / Team Roster
 
     *by Event Coverage Staff*
 

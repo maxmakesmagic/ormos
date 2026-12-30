@@ -81,7 +81,7 @@ Last week, Amsterdam played host to Worlds Week, a five-day **event** that combi
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
 *   [Fargo, North Dakota](/en/articles/event-coverage/2013/08-08-pro-tour-theros-qualifier-season-top-8-standard-decklists)
-*   [Springfield, Missouri](/dan/articles/event-coverage/2013/08-08-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Springfield, Missouri](/en/articles/event-coverage/2013/08-08-pro-tour-theros-qualifier-season-top-8-standard-decklists-4)
 *   [Tampa, Florida](/en/articles/event-coverage/2013/08-08-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
 *   [West Jordan, Utah](/en/articles/event-coverage/2013/08-08-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 

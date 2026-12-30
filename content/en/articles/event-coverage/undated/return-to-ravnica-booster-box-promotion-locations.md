@@ -11929,7 +11929,7 @@ render_recovery:
   - Email
   occurrences: 1
 ---
-### [United States](#us) | [Canada](#canada) | [Other](/it/articles/event-coverage/undated/return-to-ravnica-booster-box-promotion-locations)
+### [United States](#us) | [Canada](#canada) | [Other](/en/articles/event-coverage/undated/return-to-ravnica-booster-box-promotion-locations-2)
 
  
 

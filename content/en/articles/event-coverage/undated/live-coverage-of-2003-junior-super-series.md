@@ -201,7 +201,7 @@ Sam Stein, 2-1
 
     *by Mary Van Tyne*
 
-*   [Info](/it/articles/event-coverage/2003/06-28-player-list): Player List
+*   [Info](/en/articles/event-coverage/2003/06-28-player-list): Player List
 
     *by Sideboard Staff*
 

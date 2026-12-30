@@ -154,7 +154,7 @@ deck_sources:
 
 *   *by Event Coverage Staff*
 
-    [Info](/de/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-day-1-playerlist): Day 1 Player List
+    [Info](/en/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-day-1-playerlist): Day 1 Player List
 
 ## Saturday, 11:45 a.m. – Close to Home
 

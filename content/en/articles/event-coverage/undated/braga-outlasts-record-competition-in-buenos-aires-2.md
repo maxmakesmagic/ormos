@@ -194,7 +194,7 @@ Felipe Alves Pellegrini, 2-1.
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2008/06-28-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2008/06-28-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -208,25 +208,25 @@ Felipe Alves Pellegrini, 2-1.
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2008/06-29-final-standings)
+[Final](/en/articles/event-coverage/2008/06-29-final-standings)
 
 Pairings
 
-[14](/es/articles/event-coverage/2008/06-29-round-14-pairings) [13](/es/articles/event-coverage/2008/06-29-round-13-pairings) [12](/es/articles/event-coverage/2008/06-29-round-12-pairings) [11](/es/articles/event-coverage/2008/06-29-round-11-pairings) [10](/es/articles/event-coverage/2008/06-29-round-10-pairings) [9](/es/articles/event-coverage/2008/06-29-round-9-pairings)
+[14](/en/articles/event-coverage/2008/06-29-round-14-pairings) [13](/en/articles/event-coverage/2008/06-29-round-13-pairings) [12](/en/articles/event-coverage/2008/06-29-round-12-pairings) [11](/en/articles/event-coverage/2008/06-29-round-11-pairings) [10](/en/articles/event-coverage/2008/06-29-round-10-pairings) [9](/en/articles/event-coverage/2008/06-29-round-9-pairings)
 
-[8](/it/articles/event-coverage/2008/06-28-round-8-pairings) [7](/it/articles/event-coverage/2008/06-28-round-7-pairings) [6](/es/articles/event-coverage/2008/06-28-round-6-pairings) [5](https://web.archive.org/web/20220519111653/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2008-06-28) [4](/it/articles/event-coverage/2008/06-28-round-4-pairings) [3](/it/articles/event-coverage/2008/06-28-round-3-pairings) [2](/it/articles/event-coverage/2008/06-28-round-2-pairings) [1](/it/articles/event-coverage/2008/06-28-round-1-pairings)
+[8](/en/articles/event-coverage/2008/06-28-round-8-pairings) [7](/en/articles/event-coverage/2008/06-28-round-7-pairings) [6](/en/articles/event-coverage/2008/06-28-round-6-pairings) [5](https://web.archive.org/web/20220519111653/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2008-06-28) [4](/en/articles/event-coverage/2008/06-28-round-4-pairings) [3](/en/articles/event-coverage/2008/06-28-round-3-pairings) [2](/en/articles/event-coverage/2008/06-28-round-2-pairings) [1](/en/articles/event-coverage/2008/06-28-round-1-pairings)
 
 Results
 
-[14](/es/articles/event-coverage/2008/06-29-round-14-results) [13](/es/articles/event-coverage/2008/06-29-round-13-results) [12](/es/articles/event-coverage/2008/06-29-round-12-results) [11](/es/articles/event-coverage/2008/06-29-round-11-results) [10](/es/articles/event-coverage/2008/06-29-round-10-results) [9](/es/articles/event-coverage/2008/06-29-round-9-results)
+[14](/en/articles/event-coverage/2008/06-29-round-14-results) [13](/en/articles/event-coverage/2008/06-29-round-13-results) [12](/en/articles/event-coverage/2008/06-29-round-12-results) [11](/en/articles/event-coverage/2008/06-29-round-11-results) [10](/en/articles/event-coverage/2008/06-29-round-10-results) [9](/en/articles/event-coverage/2008/06-29-round-9-results)
 
-[8](/it/articles/event-coverage/2008/06-28-round-8-results) [7](/es/articles/event-coverage/2008/06-28-round-7-results) [6](/es/articles/event-coverage/2008/06-28-round-6-results) [5](/es/articles/event-coverage/2008/06-28-round-5-results) [4](/it/articles/event-coverage/2008/06-28-round-4-results) [3](/es/articles/event-coverage/2008/06-28-round-3-results) [2](/es/articles/event-coverage/2008/06-28-round-2-results) [1](/es/articles/event-coverage/2008/06-28-round-1-results)
+[8](/en/articles/event-coverage/2008/06-28-round-8-results) [7](/en/articles/event-coverage/2008/06-28-round-7-results) [6](/en/articles/event-coverage/2008/06-28-round-6-results) [5](/en/articles/event-coverage/2008/06-28-round-5-results) [4](/en/articles/event-coverage/2008/06-28-round-4-results) [3](/en/articles/event-coverage/2008/06-28-round-3-results) [2](/en/articles/event-coverage/2008/06-28-round-2-results) [1](/en/articles/event-coverage/2008/06-28-round-1-results)
 
 Standings
 
-[14](/it/articles/event-coverage/2008/06-29-round-14-standings) [13](/it/articles/event-coverage/2008/06-29-round-13-standings) [12](/it/articles/event-coverage/2008/06-29-round-12-standings) [11](/it/articles/event-coverage/2008/06-29-round-11-standings) [10](/it/articles/event-coverage/2008/06-29-round-10-standings) [9](/it/articles/event-coverage/2008/06-29-round-9-standings)
+[14](/en/articles/event-coverage/2008/06-29-round-14-standings) [13](/en/articles/event-coverage/2008/06-29-round-13-standings) [12](/en/articles/event-coverage/2008/06-29-round-12-standings) [11](/en/articles/event-coverage/2008/06-29-round-11-standings) [10](/en/articles/event-coverage/2008/06-29-round-10-standings) [9](/en/articles/event-coverage/2008/06-29-round-9-standings)
 
-[8](/it/articles/event-coverage/2008/06-28-round-8-standings) [7](/it/articles/event-coverage/2008/06-28-round-7-standings) [6](/it/articles/event-coverage/2008/06-28-round-6-standings) [5](/it/articles/event-coverage/2008/06-28-round-5-standings) [4](/it/articles/event-coverage/2008/06-28-round-4-standings) [3](/it/articles/event-coverage/2008/06-28-round-3-standings) [2](/it/articles/event-coverage/2008/06-28-round-2-standings) [1](/it/articles/event-coverage/2008/06-28-round-1-standings)
+[8](/en/articles/event-coverage/2008/06-28-round-8-standings) [7](/en/articles/event-coverage/2008/06-28-round-7-standings) [6](/en/articles/event-coverage/2008/06-28-round-6-standings) [5](/en/articles/event-coverage/2008/06-28-round-5-standings) [4](/en/articles/event-coverage/2008/06-28-round-4-standings) [3](/en/articles/event-coverage/2008/06-28-round-3-standings) [2](/en/articles/event-coverage/2008/06-28-round-2-standings) [1](/en/articles/event-coverage/2008/06-28-round-1-standings)
 
 ## Feature Match: Round 9 - Santiago Guzzetti vs Olivier Ruel
 

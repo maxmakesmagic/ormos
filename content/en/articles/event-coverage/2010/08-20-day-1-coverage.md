@@ -171,7 +171,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/usnat10/day-1-playerlist)
+    [Info](/en/events/2010/usnat10/day-1-playerlist)
 
     Day 1 Playerlist
 

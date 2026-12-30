@@ -51,7 +51,7 @@ He would draft in seventh seat. When none of the players in front of him took wh
 
 <table><thead></thead><tbody><tr><td>1</td>&#10;			<td>Hashimoto, Rei</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2</td>&#10;			<td>Nakamura, Shuhei</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3</td>&#10;			<td>Fujita, Tsuyoshi</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4</td>&#10;			<td>Oiso, Masashi</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5</td>&#10;			<td>Nomura, Eiji</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6</td>&#10;			<td>Kobayashi, Masanori</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7</td>&#10;			<td>Okamoto, Jin</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8</td>&#10;			<td>Kinoshita, Junichi</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/tgl/articles/event-coverage/2002/10-13-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2002/10-13-final-standings) for complete final standings)
 
 ## top 8 bracket
 

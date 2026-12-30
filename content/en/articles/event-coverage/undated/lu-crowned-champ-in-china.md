@@ -196,7 +196,7 @@ Lu Jia Chong
 
 Pairings
 
-[12](https://web.archive.org/web/20171030202236/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16) [11](/fr/articles/event-coverage/2010/08-16-round-11-pairings) [10](/en/articles/event-coverage/2010/08-16-round-10-pairings) [9](/en/articles/event-coverage/2010/08-16-round-9-pairings) [8](/en/articles/event-coverage/2010/08-16-round-8-pairings)
+[12](https://web.archive.org/web/20171030202236/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16) [11](/en/articles/event-coverage/2010/08-16-round-11-pairings) [10](/en/articles/event-coverage/2010/08-16-round-10-pairings) [9](/en/articles/event-coverage/2010/08-16-round-9-pairings) [8](/en/articles/event-coverage/2010/08-16-round-8-pairings)
 
 [7](/en/articles/event-coverage/2010/08-14-round-7-pairings) [6](/en/articles/event-coverage/2010/08-14-round-6-pairings) [5](/en/articles/event-coverage/2010/08-14-round-5-pairings) [4](/en/articles/event-coverage/2010/08-14-round-4-pairings) [3](/en/articles/event-coverage/2010/08-14-round-3-pairings) [2](/en/articles/event-coverage/2010/08-14-round-2-pairings) [1](/en/articles/event-coverage/2010/08-14-round-1-pairings)
 

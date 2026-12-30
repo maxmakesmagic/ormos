@@ -53,7 +53,7 @@ render_recovery:
 
 El Campeonato Nacional de Argentina de **Magic: The Gathering** es un evento por invitación, abierto a todos los ciudadanos o residentes permanentes de Argentina que reciban invitaciones al Nacional a través de los puntajes DCI o clasificando en eventos como los Clasificatorios al Nacional.
 
-*   [Invitation List](/es/articles/event-coverage/undated/2010-national-championship-invitations)
+*   [Invitation List](/en/articles/event-coverage/undated/2010-national-championship-invitations-2)
 *   [Informacion de Clasificatorios al Nacional](http://domo-sur.com/index.php?option=com_eventlist&view=categoryevents&id=6)
 
 ### Requisitos de inscripción

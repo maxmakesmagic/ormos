@@ -204,7 +204,7 @@ render_recovery:
 
     *by Kenji Matsui*
 
-*   [Round 12](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-10): Pods
+*   [Round 12](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-10): Pods
 
     *by Event Coverage Staff*
 
@@ -232,7 +232,7 @@ render_recovery:
 
     *by Yukio Kozakai*
 
-*   [Round 9](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama): Pods
+*   [Round 9](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-13): Pods
 
     *by Event Coverage Staff*
 
@@ -316,7 +316,7 @@ render_recovery:
 
     *by Keita Mori*
 
-*   [Info](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-8): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-8): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -330,25 +330,25 @@ render_recovery:
 
 ## 組合, 結果, 順位
 
-[最終](/tgl/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-2)
+[最終](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-2-3)
 
 組合
 
-[14](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-3) [13](/sna/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-2) [12](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-4) [11](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-5) [10](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-2) [9](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-3)
+[14](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-3) [13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-2-2) [12](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-4) [11](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-5) [10](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-2) [9](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-3)
 
-[8](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-6) [7](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-9) [6](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-2) [5](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-8) [4](https://web.archive.org/web/20041119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpyok04/pair4) [3](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-3) [2](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-2) [1](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-7)
+[8](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-6-2) [7](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-9) [6](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-2-2) [5](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-8) [4](https://web.archive.org/web/20041119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpyok04/pair4) [3](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-3-2) [2](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-2) [1](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-7)
 
 結果
 
-[14](/sna/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-3) [13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama) [12](https://web.archive.org/web/20200928121958/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-21-2) [11](https://web.archive.org/web/20220925030329/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12) [10](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-7) [9](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-4)
+[14](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-3-2) [13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama) [12](https://web.archive.org/web/20200928121958/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-21-2) [11](https://web.archive.org/web/20220925030329/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12) [10](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-7) [9](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-4-2)
 
-[8](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-12) [7](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-7) [6](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-3) [5](/sna/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-5) [4](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-8) [3](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-4) [2](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-6) [1](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-9)
+[8](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-12) [7](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-7-2) [6](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-3-3) [5](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-5-2) [4](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-8-2) [3](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-4) [2](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-6) [1](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-9)
 
 順位
 
-[14](/tgl/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-3) [13](/tgl/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-4) [12](/tgl/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama) [11](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-5) [10](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-9) [9](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-7)
+[14](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-3-3) [13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-4-2) [12](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-6) [11](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-5-3) [10](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-9-2) [9](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-7-3)
 
-[8](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-6) [7](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-10) [6](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-4) [5](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama) [4](/tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-2) [3](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-3) [2](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama) [1](/tgl/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-5)
+[8](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-6-3) [7](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-10-2) [6](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-4-3) [5](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-14) [4](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-2-3) [3](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-3) [2](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama) [1](/en/articles/event-coverage/2004/11-19-live-coverage-of-2004-grand-prix-yokohama-5)
 
 ## BLOG
 

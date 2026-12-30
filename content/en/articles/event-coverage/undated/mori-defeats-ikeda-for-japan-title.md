@@ -153,7 +153,7 @@ Ryouichi Tamada
 
 *   *by Event Coverage Staff*
 
-    [Top 8](/dan/articles/event-coverage/2010/07-03-top-8-decklists): Decklists
+    [Top 8](/en/articles/event-coverage/2010/07-03-top-8-decklists): Decklists
       
 *   *by Event Coverage Staff*
 
@@ -177,23 +177,23 @@ Ryouichi Tamada
 
 ## pairings, results, standings
 
-[Final](/sna/events/2010/jpnat10/final-standings)
+[Final](/en/events/2010/jpnat10/final-standings)
 
 Pairings
 
-[14](/sna/events/2010/jpnat10/round-14-pairings) [13](/sna/events/2010/jpnat10/round-13-pairings) [12](/sna/events/2010/jpnat10/round-12-pairings) [11](/sna/events/2010/jpnat10/round-11-pairings) [10](/sna/events/2010/jpnat10/round-10-pairings) [9](/sna/events/2010/jpnat10/round-9-pairings) [8](/sna/events/2010/jpnat10/round-8-pairings)
+[14](/en/events/2010/jpnat10/round-14-pairings) [13](/en/events/2010/jpnat10/round-13-pairings) [12](/en/events/2010/jpnat10/round-12-pairings) [11](/en/events/2010/jpnat10/round-11-pairings) [10](/en/events/2010/jpnat10/round-10-pairings) [9](/en/events/2010/jpnat10/round-9-pairings) [8](/en/events/2010/jpnat10/round-8-pairings)
 
 [7](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-7-pairings-2010-07-02) [6](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-6-pairings-2010-07-02) [5](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-5-pairings-2010-07-02) [4](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-4-pairings-2010-07-02) [3](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-3-pairings-2010-07-02) [2](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-2-pairings-2010-07-02) [1](https://web.archive.org/web/20220706092948/http://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-1-pairings-2010-07-02)
 
 Results
 
-[14](/sna/events/2010/jpnat10/round-14-results) [13](/sna/events/2010/jpnat10/round-13-results) [12](/sna/events/2010/jpnat10/round-12-results) [11](/sna/articles/event-coverage/2010/07-03-round-11-results) [10](/sna/events/2010/jpnat10/round-10-results) [9](/sna/events/2010/jpnat10/round-9-results) [8](/sna/events/2010/jpnat10/round-8-results)
+[14](/en/events/2010/jpnat10/round-14-results) [13](/en/events/2010/jpnat10/round-13-results) [12](/en/events/2010/jpnat10/round-12-results) [11](/en/articles/event-coverage/2010/07-03-round-11-results) [10](/en/events/2010/jpnat10/round-10-results) [9](/en/events/2010/jpnat10/round-9-results) [8](/en/events/2010/jpnat10/round-8-results)
 
 [7](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-7-results-2010-07-02) [6](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-6-results-2010-07-02) [5](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-5-results-2010-07-02) [4](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-4-results-2010-07-02) [3](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-3-results-2010-07-02) [2](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-2-results-2010-07-02) [1](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-1-results-2010-07-02)
 
 Standings
 
-[14](/sna/events/2010/jpnat10/round-14-standings) [13](/sna/events/2010/jpnat10/round-13-standings) [12](/sna/events/2010/jpnat10/round-12-standings) [11](/sna/events/2010/jpnat10/round-11-standings) [10](/sna/events/2010/jpnat10/round-10-standings) [9](/sna/events/2010/jpnat10/round-9-standings) [8](/sna/events/2010/jpnat10/round-8-standings)
+[14](/en/events/2010/jpnat10/round-14-standings) [13](/en/events/2010/jpnat10/round-13-standings) [12](/en/events/2010/jpnat10/round-12-standings) [11](/en/events/2010/jpnat10/round-11-standings) [10](/en/events/2010/jpnat10/round-10-standings) [9](/en/events/2010/jpnat10/round-9-standings) [8](/en/events/2010/jpnat10/round-8-standings)
 
 [7](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-7-standings-2010-07-02) [6](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-6-standings-2010-07-02) [5](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-5-standings-2010-07-02) [4](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-4-standings-2010-07-02) [3](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-3-standings-2010-07-02) [2](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-2-standings-2010-07-02) [1](https://web.archive.org/web/20220706092948/https://magic.wizards.com/en/articles/archive/event-coverage/2010-japan-national-championship-round-1-standings-2010-07-02)
 

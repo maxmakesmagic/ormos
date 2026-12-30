@@ -148,7 +148,7 @@ Olivier Ruel, 2-1
 
 ## pairings, results, standings
 
-[Final](/fr/articles/event-coverage/2008/08-17-final-standings)
+[Final](/en/articles/event-coverage/2008/08-17-final-standings-2)
 
 Pairings
 
@@ -156,7 +156,7 @@ Results
 
 Standings
 
-[13](/fr/articles/event-coverage/2008/08-03-round-13-standings) [12](/fr/articles/event-coverage/2008/08-03-round-12-standings) [11](/fr/articles/event-coverage/2008/08-03-round-11-standings) [10](/fr/articles/event-coverage/2008/08-03-round-10-standings) [8](/fr/articles/event-coverage/2008/08-03-round-8-standings)
+[13](/en/articles/event-coverage/2008/08-03-round-13-standings) [12](/en/articles/event-coverage/2008/08-03-round-12-standings) [11](/en/articles/event-coverage/2008/08-03-round-11-standings) [10](/en/articles/event-coverage/2008/08-03-round-10-standings) [8](/en/articles/event-coverage/2008/08-03-round-8-standings)
 
 ## Feature Match Pierre Malherbaud contre Alexandre Rivière quart de finale.
 

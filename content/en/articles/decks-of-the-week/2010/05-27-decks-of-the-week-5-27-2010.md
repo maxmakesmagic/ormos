@@ -99,11 +99,11 @@ Another week, another dose of top Standard decks from around the world. First an
 *   [Syracuse, New York](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-syracuse-new-york-play-the-game-read-the-story): Play the Game Read the Story
 *   [Canton, Ohio](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-universal-comics-canton-ohio): Universal Comics
 *   [Norman, Oklahoma](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-wizards-asylum-norman-oklahoma): Wizards Asylum
-*   [Toronto, Ontario](/nob/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-401-games-toronto-ontario): 401 Games
+*   [Toronto, Ontario](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-401-games-toronto-ontario): 401 Games
 *   [Portland, Oregon](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-guardian-games-portland-oregon): Guardian Games
 *   [Austin, Texas](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-pats-games-austin-texas): Pat's Games
 *   [Virginia Beach, Virginia](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-comic-chest-virginia-beach-virginia): Comic Chest
-*   [Jyväskylä, Finland](/nob/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-fantasiapelit-jyvaskyla-jyvaskyla-finland): Fantasiapelit Jyvaskyla
+*   [Jyväskylä, Finland](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-fantasiapelit-jyvaskyla-jyvaskyla-finland): Fantasiapelit Jyvaskyla
 *   [Paris, France](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-magic-corporation-paris-france): Magic Corporation
 *   [Rome, Italy](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-games-academy-roma-roma-italy): Games Academy Roma
 *   [Linda a Velha, Portugal](/en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-white-dragon-linda-a-velha-portugal): White Dragon

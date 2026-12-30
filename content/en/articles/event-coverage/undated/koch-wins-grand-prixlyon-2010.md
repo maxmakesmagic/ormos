@@ -156,47 +156,47 @@ Tobias Gräfensteiner (2-0)
 
 ## pairings, results, standings
 
-[Final](/it/events/2010/gplyon10/grand-prixlyon-final-standings)
+[Final](/en/events/2010/gplyon10/grand-prixlyon-final-standings)
 
 Pairings
 
-[16](/it/events/2010/gplyon10/grand-prixlyon-round-16-pairings) [15](/it/events/2010/gplyon10/grand-prixlyon-round-15-pairings) [14](/it/events/2010/gplyon10/grand-prixlyon-round-14-pairings) [13](/it/events/2010/gplyon10/grand-prixlyon-round-13-pairings) [12](/it/events/2010/gplyon10/grand-prixlyon-round-12-pairings) [11](/it/events/2010/gplyon10/grand-prixlyon-round-11-pairings)
+[16](/en/events/2010/gplyon10/grand-prixlyon-round-16-pairings) [15](/en/events/2010/gplyon10/grand-prixlyon-round-15-pairings) [14](/en/events/2010/gplyon10/grand-prixlyon-round-14-pairings) [13](/en/events/2010/gplyon10/grand-prixlyon-round-13-pairings) [12](/en/events/2010/gplyon10/grand-prixlyon-round-12-pairings) [11](/en/events/2010/gplyon10/grand-prixlyon-round-11-pairings)
 
 Results
 
-[16](/it/events/2010/gplyon10/grand-prixlyon-round-16-results) [15](/it/events/2010/gplyon10/grand-prixlyon-round-15-results) [14](/it/events/2010/gplyon10/grand-prixlyon-round-14-results) [13](/it/events/2010/gplyon10/grand-prixlyon-round-13-results) [12](/it/events/2010/gplyon10/grand-prixlyon-round-12-results) [11](/it/events/2010/gplyon10/grand-prixlyon-round-11-results)
+[16](/en/events/2010/gplyon10/grand-prixlyon-round-16-results) [15](/en/events/2010/gplyon10/grand-prixlyon-round-15-results) [14](/en/events/2010/gplyon10/grand-prixlyon-round-14-results) [13](/en/events/2010/gplyon10/grand-prixlyon-round-13-results) [12](/en/events/2010/gplyon10/grand-prixlyon-round-12-results) [11](/en/events/2010/gplyon10/grand-prixlyon-round-11-results)
 
 Standings
 
-[16](/it/events/2010/gplyon10/grand-prixlyon-round-16-standings) [15](/it/events/2010/gplyon10/grand-prixlyon-round-15-standings) [14](/it/events/2010/gplyon10/grand-prixlyon-round-14-standings) [13](/it/events/2010/gplyon10/grand-prixlyon-round-13-standings) [12](/it/events/2010/gplyon10/grand-prixlyon-round-12-standings) [11](/it/events/2010/gplyon10/grand-prixlyon-round-11-standings)
+[16](/en/events/2010/gplyon10/grand-prixlyon-round-16-standings) [15](/en/events/2010/gplyon10/grand-prixlyon-round-15-standings) [14](/en/events/2010/gplyon10/grand-prixlyon-round-14-standings) [13](/en/events/2010/gplyon10/grand-prixlyon-round-13-standings) [12](/en/events/2010/gplyon10/grand-prixlyon-round-12-standings) [11](/en/events/2010/gplyon10/grand-prixlyon-round-11-standings)
 
 Green Bracket
 
 Pairings
 
-[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-green-pairings) [9](/it/events/2010/gplyon10/grand-prixlyon-round-9-green-pairings) [8](/it/events/2010/gplyon10/grand-prixlyon-round-8-green-pairings) [7](/it/events/2010/gplyon10/grand-prixlyon-round-7-green-pairings) [6](/it/events/2010/gplyon10/grand-prixlyon-round-6-green-pairings) [5](/it/events/2010/gplyon10/grand-prixlyon-round-5-green-pairings) [4](/it/events/2010/gplyon10/grand-prixlyon-round-4-green-pairings) [3](/it/events/2010/gplyon10/grand-prixlyon-round-3-green-pairings) [2](/it/events/2010/gplyon10/grand-prixlyon-round-2-green-pairings) [1](/it/events/2010/gplyon10/grand-prixlyon-round-1-green-pairings)
+[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-green-pairings) [9](/en/events/2010/gplyon10/grand-prixlyon-round-9-green-pairings) [8](/en/events/2010/gplyon10/grand-prixlyon-round-8-green-pairings) [7](/en/events/2010/gplyon10/grand-prixlyon-round-7-green-pairings) [6](/en/events/2010/gplyon10/grand-prixlyon-round-6-green-pairings) [5](/en/events/2010/gplyon10/grand-prixlyon-round-5-green-pairings) [4](/en/events/2010/gplyon10/grand-prixlyon-round-4-green-pairings) [3](/en/events/2010/gplyon10/grand-prixlyon-round-3-green-pairings) [2](/en/events/2010/gplyon10/grand-prixlyon-round-2-green-pairings) [1](/en/events/2010/gplyon10/grand-prixlyon-round-1-green-pairings)
 
 Results
 
-[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-green-results) [9](/it/events/2010/gplyon10/grand-prixlyon-round-9-green-results) [8](/it/events/2010/gplyon10/grand-prixlyon-round-8-green-results) [7](/it/events/2010/gplyon10/grand-prixlyon-round-7-green-results) [6](/it/events/2010/gplyon10/grand-prixlyon-round-6-green-results) [5](/it/events/2010/gplyon10/grand-prixlyon-round-5-green-results) [4](/it/events/2010/gplyon10/grand-prixlyon-round-4-green-results) [3](/it/events/2010/gplyon10/grand-prixlyon-round-3-green-results) [2](/it/events/2010/gplyon10/grand-prixlyon-round-2-green-results) [1](/it/events/2010/gplyon10/grand-prixlyon-round-1-green-results)
+[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-green-results) [9](/en/events/2010/gplyon10/grand-prixlyon-round-9-green-results) [8](/en/events/2010/gplyon10/grand-prixlyon-round-8-green-results) [7](/en/events/2010/gplyon10/grand-prixlyon-round-7-green-results) [6](/en/events/2010/gplyon10/grand-prixlyon-round-6-green-results) [5](/en/events/2010/gplyon10/grand-prixlyon-round-5-green-results) [4](/en/events/2010/gplyon10/grand-prixlyon-round-4-green-results) [3](/en/events/2010/gplyon10/grand-prixlyon-round-3-green-results) [2](/en/events/2010/gplyon10/grand-prixlyon-round-2-green-results) [1](/en/events/2010/gplyon10/grand-prixlyon-round-1-green-results)
 
 Standings
 
-[10](/it/events/2010/gplyon10/grand-prixlyon-round-10-green-standings) [9](/it/events/2010/gplyon10/grand-prixlyon-round-9-green-standings) [8](/it/events/2010/gplyon10/grand-prixlyon-round-8-green-standings) [7](/it/events/2010/gplyon10/grand-prixlyon-round-7-green-standings) [6](/it/events/2010/gplyon10/grand-prixlyon-round-6-green-standings) [5](/it/events/2010/gplyon10/grand-prixlyon-round-5-green-standings) [4](https://web.archive.org/web/20220929082100/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93lyon-round-4-green-standings-2010-05-08) [3](/it/events/2010/gplyon10/grand-prixlyon-round-3-green-standings) [2](/it/events/2010/gplyon10/grand-prixlyon-round-2-green-standings) [1](/it/events/2010/gplyon10/grand-prixlyon-round-1-green-standings)
+[10](/en/events/2010/gplyon10/grand-prixlyon-round-10-green-standings) [9](/en/events/2010/gplyon10/grand-prixlyon-round-9-green-standings) [8](/en/events/2010/gplyon10/grand-prixlyon-round-8-green-standings) [7](/en/events/2010/gplyon10/grand-prixlyon-round-7-green-standings) [6](/en/events/2010/gplyon10/grand-prixlyon-round-6-green-standings) [5](/en/events/2010/gplyon10/grand-prixlyon-round-5-green-standings) [4](https://web.archive.org/web/20220929082100/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93lyon-round-4-green-standings-2010-05-08) [3](/en/events/2010/gplyon10/grand-prixlyon-round-3-green-standings) [2](/en/events/2010/gplyon10/grand-prixlyon-round-2-green-standings) [1](/en/events/2010/gplyon10/grand-prixlyon-round-1-green-standings)
 
 Blue Bracket
 
 Pairings
 
-[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-blue-pairings) [9](/it/events/2010/gplyon10/grand-prixlyon-round-9-blue-pairings) [8](/it/events/2010/gplyon10/grand-prixlyon-round-8-blue-pairings) [7](/it/events/2010/gplyon10/grand-prixlyon-round-7-blue-pairings) [6](/it/events/2010/gplyon10/grand-prixlyon-round-6-blue-pairings) [5](/it/events/2010/gplyon10/grand-prixlyon-round-5-blue-pairings) [4](/it/events/2010/gplyon10/grand-prixlyon-round-4-blue-pairings) [3](/it/events/2010/gplyon10/grand-prixlyon-round-3-blue-pairings) [2](/it/events/2010/gplyon10/grand-prixlyon-round-2-blue-pairings) [1](/it/events/2010/gplyon10/grand-prixlyon-round-1-blue-pairings)
+[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-blue-pairings) [9](/en/events/2010/gplyon10/grand-prixlyon-round-9-blue-pairings) [8](/en/events/2010/gplyon10/grand-prixlyon-round-8-blue-pairings) [7](/en/events/2010/gplyon10/grand-prixlyon-round-7-blue-pairings) [6](/en/events/2010/gplyon10/grand-prixlyon-round-6-blue-pairings) [5](/en/events/2010/gplyon10/grand-prixlyon-round-5-blue-pairings) [4](/en/events/2010/gplyon10/grand-prixlyon-round-4-blue-pairings) [3](/en/events/2010/gplyon10/grand-prixlyon-round-3-blue-pairings) [2](/en/events/2010/gplyon10/grand-prixlyon-round-2-blue-pairings) [1](/en/events/2010/gplyon10/grand-prixlyon-round-1-blue-pairings)
 
 Results
 
-[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-blue-results) [9](/it/events/2010/gplyon10/grand-prixlyon-round-9-blue-results) [8](/it/events/2010/gplyon10/grand-prixlyon-round-8-blue-results) [7](/it/events/2010/gplyon10/grand-prixlyon-round-7-blue-results) [6](/it/events/2010/gplyon10/grand-prixlyon-round-6-blue-results) [5](/it/events/2010/gplyon10/grand-prixlyon-round-5-blue-results) [4](/it/events/2010/gplyon10/grand-prixlyon-round-4-blue-results) [3](/it/events/2010/gplyon10/grand-prixlyon-round-3-blue-results) [2](/it/events/2010/gplyon10/grand-prixlyon-round-2-blue-results) [1](/it/events/2010/gplyon10/grand-prixlyon-round-1-blue-results)
+[10](/en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-blue-results) [9](/en/events/2010/gplyon10/grand-prixlyon-round-9-blue-results) [8](/en/events/2010/gplyon10/grand-prixlyon-round-8-blue-results) [7](/en/events/2010/gplyon10/grand-prixlyon-round-7-blue-results) [6](/en/events/2010/gplyon10/grand-prixlyon-round-6-blue-results) [5](/en/events/2010/gplyon10/grand-prixlyon-round-5-blue-results) [4](/en/events/2010/gplyon10/grand-prixlyon-round-4-blue-results) [3](/en/events/2010/gplyon10/grand-prixlyon-round-3-blue-results) [2](/en/events/2010/gplyon10/grand-prixlyon-round-2-blue-results) [1](/en/events/2010/gplyon10/grand-prixlyon-round-1-blue-results)
 
 Standings
 
-[10](/it/events/2010/gplyon10/grand-prixlyon-round-10-blue-standings) [9](/it/events/2010/gplyon10/grand-prixlyon-round-9-blue-standings) [8](/it/events/2010/gplyon10/grand-prixlyon-round-8-blue-standings) [7](/it/events/2010/gplyon10/grand-prixlyon-round-7-blue-standings) [6](/it/events/2010/gplyon10/grand-prixlyon-round-6-blue-standings) [5](/it/events/2010/gplyon10/grand-prixlyon-round-5-blue-standings) [4](/it/events/2010/gplyon10/grand-prixlyon-round-4-blue-standings) [3](/it/events/2010/gplyon10/grand-prixlyon-round-3-blue-standings) [2](/it/events/2010/gplyon10/grand-prixlyon-round-2-blue-standings) [1](/it/events/2010/gplyon10/grand-prixlyon-round-1-blue-standings)
+[10](/en/events/2010/gplyon10/grand-prixlyon-round-10-blue-standings) [9](/en/events/2010/gplyon10/grand-prixlyon-round-9-blue-standings) [8](/en/events/2010/gplyon10/grand-prixlyon-round-8-blue-standings) [7](/en/events/2010/gplyon10/grand-prixlyon-round-7-blue-standings) [6](/en/events/2010/gplyon10/grand-prixlyon-round-6-blue-standings) [5](/en/events/2010/gplyon10/grand-prixlyon-round-5-blue-standings) [4](/en/events/2010/gplyon10/grand-prixlyon-round-4-blue-standings) [3](/en/events/2010/gplyon10/grand-prixlyon-round-3-blue-standings) [2](/en/events/2010/gplyon10/grand-prixlyon-round-2-blue-standings) [1](/en/events/2010/gplyon10/grand-prixlyon-round-1-blue-standings)
 
 ## Top 8 Player profiles
 

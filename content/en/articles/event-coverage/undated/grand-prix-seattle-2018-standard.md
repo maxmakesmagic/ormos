@@ -121,15 +121,15 @@ Saturday meant the start of the Standard Grand Prix on one side of the hall, whe
 
 [Learn More](/en/articles/event-coverage/2018/04-08-day-two-highlights-of-grand-prix-seattle-2018)
 
-[Article](/dan/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard)
+[Article](/en/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard)
 
 April 7 2018 
 
-[Friday Last Chance Trial Winners - Standard](/dan/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard) [by Meghan Wolff](/dan/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard)
+[Friday Last Chance Trial Winners - Standard](/en/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard) [by Meghan Wolff](/en/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard)
 
 Below are a sampling of the Friday Standard Last Chance Trial winners at Grand Prix Seattle. Congratulations to all the weekend's trial winners! ...
 
-[Learn More](/dan/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard)
+[Learn More](/en/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard)
 
 [Article](https://web.archive.org/web/20220518120812/https://magic.wizards.com/en/events/coverage/gpsea18/fact-sheet)
 

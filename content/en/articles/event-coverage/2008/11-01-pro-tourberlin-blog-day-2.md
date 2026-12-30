@@ -45,7 +45,7 @@ render_recovery: []
 ---
 Welcome to [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion)! The crack reporting squad of Bill Stark, Rich Hagon, Tim Willoughby, Dave Guskin, Monty Ashley, and Craig Gibson are combing the halls of The Station for all the inside information.
 
-*   [Friday](/swe/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)
+*   [Friday](/en/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)
 
  
 

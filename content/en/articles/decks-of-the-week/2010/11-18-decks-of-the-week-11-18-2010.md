@@ -75,8 +75,8 @@ We're heading down the home stretch of the 2010 season, with just two Grand Prix
     *   [Costa Mesa, California](/en/articles/event-coverage/2010/11-17-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
     *   [Sacramento, California](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
     *   [Denver, Colorado](/en/articles/event-coverage/2010/11-17-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
-    *   [Roswell, Georgia](/nob/articles/event-coverage/2010/11-17-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Rochester, New York](/dan/articles/event-coverage/2010/11-17-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Roswell, Georgia](/en/articles/event-coverage/2010/11-17-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-5)
+    *   [Rochester, New York](/en/articles/event-coverage/2010/11-17-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-4)
 
 *   **Standard on Magic Online**
     *   [11/10/2010 (Event #1733795)](https://web.archive.org/web/20101118000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1733795)

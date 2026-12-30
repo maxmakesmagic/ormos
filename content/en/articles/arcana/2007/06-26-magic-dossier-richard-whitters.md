@@ -102,7 +102,7 @@ render_recovery: []
 
 **Thing you've worked on that you're most proud of:** To date I have helped create one style guide and I thoroughly enjoyed the experience, even though I came in after the project was underway. I am looking forward to watching the next project develop from the ground up.
 
-**Other games you currently enjoy playing:** I play **[D&D](/nob/articles/event-coverage/2006/06-27-2006-champs-limited)** periodically as well as Starfarers of Catan, Balderdash, and on some occasions I've even played **Magic**. I also enjoy creating my own board and card games. 
+**Other games you currently enjoy playing:** I play **[D&D](/en/articles/event-coverage/2006/06-27-2006-champs-limited-28)** periodically as well as Starfarers of Catan, Balderdash, and on some occasions I've even played **Magic**. I also enjoy creating my own board and card games. 
 
 **Favorite Magic card(s):** The [Chub Toad](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chub+Toad). Out of all **Magic** cards this guy is the coolest, he's just sitting there with his enemy in his mouth. He's like a cross between a Jedi and a … a big toad.
 

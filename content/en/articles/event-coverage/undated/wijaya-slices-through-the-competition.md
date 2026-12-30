@@ -187,25 +187,25 @@ Patrick B Cox, 2-0
 
 ## pairings, results, standings
 
-[Final](/nob/events/2013/gpden13/grand-prix-denver-final-standings)
+[Final](/en/events/2013/gpden13/grand-prix-denver-final-standings)
 
 Pairings
 
-[14](/de/articles/event-coverage/2013/01-06-grand-prix-denver-round-14-pairings) [13](/de/events/2013/gpden13/grand-prix-denver-round-13-pairings) [12](/nob/articles/event-coverage/2013/01-06-grand-prix-denver-round-12-pairings) [11](/nob/articles/event-coverage/2013/01-06-grand-prix-denver-round-11-pairings) [10](https://web.archive.org/web/20171031193901/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06) [9](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-9-pairings)
+[14](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-14-pairings) [13](/en/events/2013/gpden13/grand-prix-denver-round-13-pairings) [12](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-12-pairings) [11](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-11-pairings) [10](https://web.archive.org/web/20171031193901/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06) [9](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-9-pairings)
 
-[8](/nob/events/2013/gpden13/grand-prix-denver-round-8-pairings) [7](/nob/events/2013/gpden13/grand-prix-denver-round-7-pairings) [6](/nob/events/2013/gpden13/grand-prix-denver-round-6-pairings) [5](/en/articles/event-coverage/2013/01-05-grand-prix-denver-round-5-pairings) [4](/nob/events/2013/gpden13/grand-prix-denver-round-4-pairings) [3](/nob/events/2013/gpden13/grand-prix-denver-round-3-pairings) [2](/nob/events/2013/gpden13/grand-prix-denver-round-2-pairings) [1](/de/events/2013/gpden13/grand-prix-denver-round-1-pairings)
+[8](/en/events/2013/gpden13/grand-prix-denver-round-8-pairings) [7](/en/events/2013/gpden13/grand-prix-denver-round-7-pairings) [6](/en/events/2013/gpden13/grand-prix-denver-round-6-pairings) [5](/en/articles/event-coverage/2013/01-05-grand-prix-denver-round-5-pairings) [4](/en/events/2013/gpden13/grand-prix-denver-round-4-pairings) [3](/en/events/2013/gpden13/grand-prix-denver-round-3-pairings) [2](/en/events/2013/gpden13/grand-prix-denver-round-2-pairings) [1](/en/events/2013/gpden13/grand-prix-denver-round-1-pairings)
 
 Results
 
-[14](https://web.archive.org/web/20171030231204/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-14-results-2013-01-06) [13](/de/events/2013/gpden13/grand-prix-denver-round-13-results) [12](https://web.archive.org/web/20171030203943/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-12-results-2013-01-06) [11](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-11-results) [10](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-10-results) [9](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-9-results)
+[14](https://web.archive.org/web/20171030231204/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-14-results-2013-01-06) [13](/en/events/2013/gpden13/grand-prix-denver-round-13-results) [12](https://web.archive.org/web/20171030203943/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-12-results-2013-01-06) [11](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-11-results) [10](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-10-results) [9](/en/articles/event-coverage/2013/01-06-grand-prix-denver-round-9-results)
 
 [8](/en/articles/event-coverage/2013/01-05-grand-prix-denver-round-8-results) [7](/en/articles/event-coverage/2013/01-05-grand-prix-denver-round-7-results) [6](/en/events/2013/gpden13/grand-prix-denver-round-6-results) [5](/en/events/2013/gpden13/grand-prix-denver-round-5-results) [4](/en/events/2013/gpden13/grand-prix-denver-round-4-results) [3](/en/articles/event-coverage/2013/01-05-grand-prix-denver-round-3-results) [2](/en/articles/event-coverage/2013/01-05-grand-prix-denver-round-2-results) [1](/en/events/2013/gpden13/grand-prix-denver-round-1-results)
 
 Standings
 
-[14](/nob/events/2013/gpden13/grand-prix-denver-round-14-standings) [13](/nob/events/2013/gpden13/grand-prix-denver-round-13-standings) [12](/nob/events/2013/gpden13/grand-prix-denver-round-12-standings) [11](/nob/events/2013/gpden13/grand-prix-denver-round-11-standings) [10](/nob/events/2013/gpden13/grand-prix-denver-round-10-standings) [9](/nob/events/2013/gpden13/grand-prix-denver-round-9-standings)
+[14](/en/events/2013/gpden13/grand-prix-denver-round-14-standings) [13](/en/events/2013/gpden13/grand-prix-denver-round-13-standings) [12](/en/events/2013/gpden13/grand-prix-denver-round-12-standings) [11](/en/events/2013/gpden13/grand-prix-denver-round-11-standings) [10](/en/events/2013/gpden13/grand-prix-denver-round-10-standings) [9](/en/events/2013/gpden13/grand-prix-denver-round-9-standings)
 
-[8](/nob/events/2013/gpden13/grand-prix-denver-round-8-standings) [7](/nob/events/2013/gpden13/grand-prix-denver-round-7-standings) [6](/nob/events/2013/gpden13/grand-prix-denver-round-6-standings) [5](/nob/events/2013/gpden13/grand-prix-denver-round-5-standings) [4](/nob/events/2013/gpden13/grand-prix-denver-round-4-standings) [3](/nob/events/2013/gpden13/grand-prix-denver-round-3-standings) [2](/nob/events/2013/gpden13/grand-prix-denver-round-2-standings) [1](/nob/events/2013/gpden13/grand-prix-denver-round-1-standings)
+[8](/en/events/2013/gpden13/grand-prix-denver-round-8-standings) [7](/en/events/2013/gpden13/grand-prix-denver-round-7-standings) [6](/en/events/2013/gpden13/grand-prix-denver-round-6-standings) [5](/en/events/2013/gpden13/grand-prix-denver-round-5-standings) [4](/en/events/2013/gpden13/grand-prix-denver-round-4-standings) [3](/en/events/2013/gpden13/grand-prix-denver-round-3-standings) [2](/en/events/2013/gpden13/grand-prix-denver-round-2-standings) [1](/en/events/2013/gpden13/grand-prix-denver-round-1-standings)
 
 ## Deck Tech – Elves with Matt Nass
 

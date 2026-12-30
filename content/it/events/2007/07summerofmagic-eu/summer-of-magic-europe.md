@@ -51,7 +51,7 @@ render_recovery: []
 
 ### Locations
 
-[**Europa**](/es/events/2007/07summerofmagic-eulocations/summer-of-magic-europe) | [**Stati Uniti**](/en/events/2007/07summerofmagic-usa/summer-of-magic-locations) | [**Canada**](/en/events/2007/07summerofmagic-canada/summer-of-magic-locations)
+[**Europa**](/en/events/2007/07summerofmagic-eulocations/summer-of-magic-europe) | [**Stati Uniti**](/en/events/2007/07summerofmagic-usa/summer-of-magic-locations) | [**Canada**](/en/events/2007/07summerofmagic-canada/summer-of-magic-locations)
 
 Contatta la location Summer of **Magic** più vicina a te per conoscere il giorno esatto in cui verrà organizzato il prossimo torneo Summer of **Magic** e anche gli orari, il formato, le espansioni utilizzabili e il costo d’ingresso. 
 

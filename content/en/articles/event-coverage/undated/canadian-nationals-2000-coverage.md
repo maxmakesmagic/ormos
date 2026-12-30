@@ -101,7 +101,7 @@ Ryan Fuller is the 2000 Canadian National Champion after defeating Murray Evans,
 
 ## info
 
-*   [Player Roster](/it/articles/event-coverage/2015/09-02-canadian-nationals-2000-player-roster)
+*   [Player Roster](/en/articles/event-coverage/2015/09-02-canadian-nationals-2000-player-roster)
 *   [Invite List](/en/articles/event-coverage/2015/09-02-canadian-nationals-2000-invitations)
 *   [Fact Sheet](/en/articles/event-coverage/2015/09-02-canadian-nationals-2000-fact-sheet)
 
@@ -151,7 +151,7 @@ results
 *   [Round 10 (by table)](/en/articles/event-coverage/2015/09-02-round-10-results-by-table-2)
 *   [Round 9 (by player)](/en/articles/event-coverage/2015/09-02-round-9-results-by-player)
 *   [Round 9 (by table)](/en/articles/event-coverage/2015/09-02-round-9-results-by-table)
-*   [Round 8 (by player)](/de/articles/event-coverage/2015/09-02-round-8-results-by-player)
+*   [Round 8 (by player)](/en/articles/event-coverage/2015/09-02-round-8-results-by-player-4)
 *   [Round 8 (by table)](/en/articles/event-coverage/2015/09-02-round-8-results-by-table-2)
 *   [Round 7 (by player)](/en/articles/event-coverage/2015/09-02-round-7-results-by-player)
 *   [Round 7 (by table)](/en/articles/event-coverage/2015/09-02-round-7-results-by-table-3)

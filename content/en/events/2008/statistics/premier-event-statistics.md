@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *   [2008 Player of the Year](/en/articles/event-coverage/undated/2008-pro-tour-player-of-the-year)
 *   [2008 Rookie of the Year](/en/articles/event-coverage/undated/2008-rookie-of-the-year-race)
-*   [Pro Tour Top 8s: By Season](/es/articles/event-coverage/undated/pro-tour-top-8-lists-2)
+*   [Pro Tour Top 8s: By Season](/en/articles/event-coverage/undated/pro-tour-top-8-lists-2)
 *   [Pro Tour Top 8s: Lifetime](/en/articles/event-coverage/undated/lifetime-pro-tour-top-8s)
 *   [Grand Prix Top 8s: By Season](https://web.archive.org/web/20100113074836/http://wizards.com/Magic/Magazine/Article.aspx?x=grandprix/standings/top8byevent)
 *   [Grand Prix Top 8s: Lifetime](https://web.archive.org/web/20100113074444/http://wizards.com/Magic/Magazine/Article.aspx?x=grandprix/standings/top8byplayer)

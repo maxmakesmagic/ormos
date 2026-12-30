@@ -121,7 +121,7 @@ By the end of this season, there could easily be 10 players with Level 6 benefit
 
 The skins style payout for Pro Tour-Philadelphia was a big topic of conversation all week. It was interesting to talk to Chris Galvin, who is Vice President of Organized Play, about the new payout system. He was intrigued that players seemed to think that the payout was implemented to attract newer players to attend the Pro Tour. That was an attractive side effect, according to Galvin. But his real goal was simply to, “Shake things up. We have been using the same method for paying people out on the Pro Tour since 1999. Every now and then, you need to shake things up.”
 
-That said, it was clearly the best tournament for first-timers to be playing in since the start of the Pro Tour, as only 40 of the 311 participants failed to leave Philadelphia with some [prize money in their pocket](/nl/events/2005/ptphi05/final-standings). Two of those first-timers made it all the way through to Sunday, and there were 15 who finished in the top 64. The top first-timers were Cimera, Novekoff, Mario Girolami, Wilson Freeman, Harold Stein, and Daniel Neiman.
+That said, it was clearly the best tournament for first-timers to be playing in since the start of the Pro Tour, as only 40 of the 311 participants failed to leave Philadelphia with some [prize money in their pocket](/en/events/2005/ptphi05/final-standings). Two of those first-timers made it all the way through to Sunday, and there were 15 who finished in the top 64. The top first-timers were Cimera, Novekoff, Mario Girolami, Wilson Freeman, Harold Stein, and Daniel Neiman.
 
 Here are a few first-timer statistics, based on the new payout:
 

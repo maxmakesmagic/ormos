@@ -60,11 +60,11 @@ Do you have your deck list ready for *Scars of Mirrodin* Game Day this weekend? 
 *   **Pro Tour-Paris Qualifier Season (Scars of Mirrodin Booster Draft)**
     *   [All](https://web.archive.org/web/20101028000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
     *   [Honolulu, Hawaii](/en/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
-    *   [San Diego, California](/dan/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [San Diego, California](/en/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
     *   [Orlando, Florida](/en/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Lenexa, Kansas](/fr/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Lafayette, Louisiana](/it/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Greensboro, North Carolina](/nob/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Lenexa, Kansas](/en/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-6)
+    *   [Lafayette, Louisiana](/en/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-5)
+    *   [Greensboro, North Carolina](/en/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-4)
     *   [Magic Online Event #1690315](https://web.archive.org/web/20130521052830/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1690315)
 
 *   **Standard on Magic Online**

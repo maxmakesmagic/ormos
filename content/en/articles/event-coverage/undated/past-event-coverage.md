@@ -492,7 +492,7 @@ render_recovery: []
 
 [Canada National Championship](/en/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)
 
-[Japan National Championship](/tgl/articles/event-coverage/undated/2002-japan-nationals) (May 31-June 2, 2002)
+[Japan National Championship](/en/articles/event-coverage/undated/2002-japan-nationals-2) (May 31-June 2, 2002)
 
 [US National Championship](/en/articles/event-coverage/2002/05-31-2002-us-national-championship-coverage) (May 31-June 2, 2002)
 
@@ -544,7 +544,7 @@ render_recovery: []
 
 [Kuala Lumpur, Malaysia](/en/articles/event-coverage/2002/03-29-grand-prix-kuala-lumpur-coverage) (Mar. 30-31, 2002)
 
-[Barcelona, Spain](/nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)
+[Barcelona, Spain](/en/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)
 
 [Antwerp, Belgium](/en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)
 
@@ -938,17 +938,17 @@ Chicago (Sep. 25-27, 1998)
 
 **Championships**
 
-[World Championships](/de/events/2004/worlds96/final-standings) (Aug. 14-18, 1996)
+[World Championships](/en/events/2004/worlds96/final-standings) (Aug. 14-18, 1996)
 
  
 
 **Pro Tours**
 
-[New York](/nl/events/2007/ptny96/pro-tour-new-york-1996-results) (Feb. 17-18, 1996)
+[New York](/en/events/2007/ptny96/pro-tour-new-york-1996-results) (Feb. 17-18, 1996)
 
 [Los Angeles](/en/events/2005/ptla96/pro-tour-los-angeles-1996-results) (May 3-5, 1996)
 
-[Columbus](/nl/events/2007/ptcol96/pro-tour-columbus-1996-results) (Jul. 6-7, 1996)
+[Columbus](/en/events/2007/ptcol96/pro-tour-columbus-1996-results) (Jul. 6-7, 1996)
 
 ### 1994 Worlds
 

@@ -178,7 +178,7 @@ render_recovery:
 
 そして、名高い強豪たちが上手い具合に別々にポッドに散らばって言った中で、我々取材陣が満場一致で「もっとも華やかなポッド」と判断したのがこの1番ポッドだった。アメリカのDave WilliamsとMatt Linde、ご当地オランダで国内最強との評価をあたえられているJelger Wiegersma、フランスの古豪Raphael Levyの姿もある。日本勢からはファイナルズを制したばかりの浅原とGP静岡ベスト8の佐々木がこのポッドに招待されているわけだが、浅原の名前は今や国際舞台でもちょっとしたものだったりするのだ。
 
-[Draft 1 Picks](/nob/events/2004/ptams04/day-one-draft-picks-table-one) 
+[Draft 1 Picks](/en/events/2004/ptams04/day-one-draft-picks-table-one) 
 
 展開されたドラフトに関して大雑把に言及しておくと、最後の最後まで卓内は平和そのもので、それこそアーティファクト・ランドやらも含めてカッティングはいっさい行われていなかった。たとえば、ドラフト最終局面である3順目の佐々木のパック（通算で17パック目）から卓内で2枚目となる《グリッサ・サンシーカー/Glissa Sunseeker》が出現したのだが、これがすんなりとStefano Gattolinまで（4手目）流されたのだ。ちなみに、このGattolinのデッキには宅内唯一の《ロクソドンの戦槌/Loxodon Warhammer》も含まれている。
 

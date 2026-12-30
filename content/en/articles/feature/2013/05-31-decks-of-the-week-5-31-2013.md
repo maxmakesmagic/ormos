@@ -71,7 +71,7 @@ Last weekend, Andres Martinez won [Grand Prix Guadalajara](https://web.archive.o
 
 *   [Albuquerque, New Mexico](/en/articles/event-coverage/2013/05-30-pro-tour-theros-qualifier-season-top-8-standard-decklists)
 *   [Lincoln, Nebraska](/en/articles/event-coverage/2013/05-30-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
-*   [Mount Holly, New Jersey](/dan/articles/event-coverage/2013/05-30-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Mount Holly, New Jersey](/en/articles/event-coverage/2013/05-30-pro-tour-theros-qualifier-season-top-8-standard-decklists-5)
 *   [Roanoke, Virginia](/en/articles/event-coverage/2013/05-30-pro-tour-theros-qualifier-season-top-8-standard-decklists-4)
 *   [Tallahassee, Florida](/en/articles/event-coverage/2013/05-30-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 

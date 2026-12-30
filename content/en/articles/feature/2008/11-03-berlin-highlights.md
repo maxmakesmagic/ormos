@@ -212,5 +212,5 @@ And here's a quick selection of articles from the weekend. You can, of course, r
 
 *   [Cards of Alara – A New Block in Extended](/en/articles/event-coverage/2008/11-01-pro-tourberlin-feature-cards-of-alara-a-new-block-in-extended) by Tim Willoughby
 *   [Comparative Elves!](/en/articles/event-coverage/2008/11-02-pro-tourberlin-feature-comparative-elves) by Monty Ashley
-*   [Friday Blog](/swe/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)
+*   [Friday Blog](/en/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)
 *   [Saturday Blog](/en/articles/event-coverage/2008/11-01-pro-tourberlin-blog-day-2)

@@ -102,7 +102,7 @@ Next Wednesday, LoadingReadyRun will stream their "Standard Scuffle" on [twitch.
 
 # Deck of the Day
 
-1.  [\_Phoenix\_'s Abzan Tokens](/dan/events/2022/competitive-standard-constructed-league-2017-10-04/competitive-standard-constructed-league)
+1.  [\_Phoenix\_'s Abzan Tokens](/en/events/2022/competitive-standard-constructed-league-2017-10-04/competitive-standard-constructed-league)
 
 *Magic Online* user \_Phoenix\_ recently took this list 5-0 in a Competitive Standard Constructed League. The deck looks to go as wide as possible, then eat the board with [Fumigate](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) to gain life off all the tokens, *then* go wide again before the opponent can rebuild. This strategy wouldn't likely be possible without [Anointed Procession](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) doubling the efficiency of all your token makers, [Legion's Landing](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion%27s+Landing) transforming into almost [Kjeldoran Outpost](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outpost), and [Hidden Stockpile](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile) filtering your draws while helping build out the board.
 

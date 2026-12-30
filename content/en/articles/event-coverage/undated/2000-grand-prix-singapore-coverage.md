@@ -45,7 +45,7 @@ Sam Lau, from Singapore, won GP Singapore, defeating Jonathan Chan in the finals
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td> 1.  <b>Sam Lau</b> (Singapore)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td> 2.  <b>Jonathan Chan</b> (Singapore)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td> 3.  <b>Tzu-Ching Kuo</b> (Taiwan)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td> 4.  <b>Masayuki Higashino</b> (Japan)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td> 5.  <b>Yi Jie Vice Lin</b> (Taiwan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 6.  <b>Tishen Tham</b> (Malaysia)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 7.  <b>Boon Tat Elvin Eng</b> (Singapore)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 8.  <b>Nicholas Wong</b> (Singapore)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/ind/articles/event-coverage/2015/12-16-final-standings-by-score) for complete final standings)
+(Click [here](/en/articles/event-coverage/2015/12-16-final-standings-by-score-4) for complete final standings)
 
 ## top 8 bracket
 

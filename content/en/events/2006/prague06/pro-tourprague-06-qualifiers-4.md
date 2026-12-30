@@ -56,13 +56,13 @@ render_recovery: []
 
 [**North America Qualifiers**](/en/events/2006/prague06/pro-tourprague-06-qualifiers)  
  [**UK & Ireland**](/en/events/2006/prague06/pro-tour-tm-prague-06-qualifiers)  
- [**Europe (excluding IT, FR, UK)**](/es/events/2006/prague06/pro-tour-tm-prague-06-qualifiers)  
+ [**Europe (excluding IT, FR, UK)**](/en/events/2006/prague06/pro-tour-tm-prague-06-qualifiers-2)  
  [**France Qualifiers**](/fr/events/2006/prague06/pro-tourprague-06-qualifiers)  
- [**Italy Qualifiers**](/it/events/2006/prague06/pro-tourprague-06-qualifiers)  
- [**Australia/New Zealand Qualifiers**](/fr/events/2006/prague06/pro-tourprague-06-qualifiers-2)  
- [**Asia Qualifiers**](/tgl/events/2006/prague06/pro-tourprague-06-qualifiers)  
+ [**Italy Qualifiers**](/en/events/2006/prague06/pro-tourprague-06-qualifiers-7)  
+ [**Australia/New Zealand Qualifiers**](/en/events/2006/prague06/pro-tourprague-06-qualifiers-2-2)  
+ [**Asia Qualifiers**](/en/events/2006/prague06/pro-tourprague-06-qualifiers-6)  
  [**Japan Qualifiers**](/en/events/2006/prague06/pro-tourprague-06-qualifiers-3)  
- [**Latin America Qualifiers**](/es/events/2006/prague06/pro-tourprague-06-qualifiers) 
+ [**Latin America Qualifiers**](/en/events/2006/prague06/pro-tourprague-06-qualifiers-5) 
 
 ### Entry Fee
 

@@ -126,19 +126,19 @@ Pairings
 
 [13](/en/articles/event-coverage/2007/04-01-round-13-pairings) [12](/en/articles/event-coverage/2007/04-01-round-12-pairings) [11](/en/articles/event-coverage/2007/04-01-round-11-pairings) [10](/en/articles/event-coverage/2007/04-01-round-10-pairings) [9](/en/articles/event-coverage/2007/04-01-round-9-pairings) [8](/en/articles/event-coverage/2007/04-01-round-8-pairings)
 
-[7](/nob/articles/event-coverage/2007/03-31-round-7-pairings) [6](/nob/articles/event-coverage/2007/03-31-round-6-pairings) [5](/en/articles/event-coverage/2007/03-31-round-5-pairings) [4](/en/articles/event-coverage/2007/03-31-round-4-pairings) [3](/en/articles/event-coverage/2007/03-31-round-3-pairings) [2](/en/articles/event-coverage/2007/03-31-round-2-pairings) [1](/en/articles/event-coverage/2007/03-31-round-1-pairings)
+[7](/en/articles/event-coverage/2007/03-31-round-7-pairings) [6](/en/articles/event-coverage/2007/03-31-round-6-pairings) [5](/en/articles/event-coverage/2007/03-31-round-5-pairings) [4](/en/articles/event-coverage/2007/03-31-round-4-pairings) [3](/en/articles/event-coverage/2007/03-31-round-3-pairings) [2](/en/articles/event-coverage/2007/03-31-round-2-pairings) [1](/en/articles/event-coverage/2007/03-31-round-1-pairings)
 
 Results
 
 [13](/en/articles/event-coverage/2007/04-01-round-13-results) [12](/en/articles/event-coverage/2007/04-01-round-12-results) [11](/en/articles/event-coverage/2007/04-01-round-11-results) [10](/en/articles/event-coverage/2007/04-01-round-10-results) [9](/en/articles/event-coverage/2007/04-01-round-9-results) [8](/en/articles/event-coverage/2007/04-01-round-8-results)
 
-[7](/nob/articles/event-coverage/2007/03-31-round-7-results) [6](/nob/articles/event-coverage/2007/03-31-round-6-results) [5](/en/articles/event-coverage/2007/03-31-round-5-results) [4](/en/articles/event-coverage/2007/03-31-round-4-results) [3](/en/articles/event-coverage/2007/03-31-round-3-results) [2](/en/articles/event-coverage/2007/03-31-round-2-results) [1](/en/articles/event-coverage/2007/03-31-round-1-results)
+[7](/en/articles/event-coverage/2007/03-31-round-7-results) [6](/en/articles/event-coverage/2007/03-31-round-6-results) [5](/en/articles/event-coverage/2007/03-31-round-5-results) [4](/en/articles/event-coverage/2007/03-31-round-4-results) [3](/en/articles/event-coverage/2007/03-31-round-3-results) [2](/en/articles/event-coverage/2007/03-31-round-2-results) [1](/en/articles/event-coverage/2007/03-31-round-1-results)
 
 Standings
 
-[13](/nob/articles/event-coverage/2007/04-01-round-13-standings) [12](/nob/articles/event-coverage/2007/04-01-round-12-standings) [11](/nob/articles/event-coverage/2007/04-01-round-11-standings) [10](/nob/articles/event-coverage/2007/04-01-round-10-standings) [9](/nob/articles/event-coverage/2007/04-01-round-9-standings) [8](/nob/articles/event-coverage/2007/04-01-round-8-standings)
+[13](/en/articles/event-coverage/2007/04-01-round-13-standings) [12](/en/articles/event-coverage/2007/04-01-round-12-standings) [11](/en/articles/event-coverage/2007/04-01-round-11-standings) [10](/en/articles/event-coverage/2007/04-01-round-10-standings) [9](/en/articles/event-coverage/2007/04-01-round-9-standings) [8](/en/articles/event-coverage/2007/04-01-round-8-standings)
 
-[7](/nob/articles/event-coverage/2007/03-31-round-7-standings) [6](/nob/articles/event-coverage/2007/03-31-round-6-standings) [5](/nob/articles/event-coverage/2007/03-31-round-5-standings) [4](/nob/articles/event-coverage/2007/03-31-round-4-standings) [3](/nob/articles/event-coverage/2007/03-31-round-3-standings) [2](/nob/articles/event-coverage/2007/03-31-round-2-standings) [1](/nob/articles/event-coverage/2007/03-31-round-1-standings)
+[7](/en/articles/event-coverage/2007/03-31-round-7-standings) [6](/en/articles/event-coverage/2007/03-31-round-6-standings) [5](/en/articles/event-coverage/2007/03-31-round-5-standings) [4](/en/articles/event-coverage/2007/03-31-round-4-standings) [3](/en/articles/event-coverage/2007/03-31-round-3-standings) [2](/en/articles/event-coverage/2007/03-31-round-2-standings) [1](/en/articles/event-coverage/2007/03-31-round-1-standings)
 
 ## BLOG
 

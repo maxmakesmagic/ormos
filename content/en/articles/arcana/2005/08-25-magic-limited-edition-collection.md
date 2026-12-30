@@ -98,7 +98,7 @@ These pieces are guaranteed *not* to be produced again in this manner. They will
 
 ### Will There Be D&D Art Too?
 
-Watch the [**D&D** site](/nob/articles/event-coverage/2006/06-27-2006-champs-limited) for details on what **Dungeons & Dragons** art will be available.
+Watch the [**D&D** site](/en/articles/event-coverage/2006/06-27-2006-champs-limited-28) for details on what **Dungeons & Dragons** art will be available.
 
 ### More Information?
 

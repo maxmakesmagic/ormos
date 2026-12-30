@@ -950,11 +950,11 @@ Andrew Jacobs
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/nl/events/2017/ausnat11/final-standings)
+[FINAL STANDINGS](/en/events/2017/ausnat11/final-standings)
 
 PAIRINGS
 
-DAY ONE:   [1](/nl/events/2017/ausnat11/round-1-pairings)   [2](/en/events/2017/ausnat11/round-2-pairings)   [3](/en/events/2017/ausnat11/round-3-pairings)   [4](/en/events/2017/ausnat11/round-4-pairings)   [5](/en/events/2017/ausnat11/round-5-pairings)   [6](/en/events/2017/ausnat11/round-6-pairings)   
+DAY ONE:   [1](/en/events/2017/ausnat11/round-1-pairings)   [2](/en/events/2017/ausnat11/round-2-pairings)   [3](/en/events/2017/ausnat11/round-3-pairings)   [4](/en/events/2017/ausnat11/round-4-pairings)   [5](/en/events/2017/ausnat11/round-5-pairings)   [6](/en/events/2017/ausnat11/round-6-pairings)   
 
 DAY TWO:   [7](/en/events/2017/ausnat11/round-7-pairings)   [8](/en/events/2017/ausnat11/round-8-pairings)   [9](/en/events/2017/ausnat11/round-9-pairings)   [10](/en/events/2017/ausnat11/round-10-pairings)   [11](/en/events/2017/ausnat11/round-11-pairings)   [12](/en/events/2017/ausnat11/round-12-pairings) 
 

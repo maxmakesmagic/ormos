@@ -167,47 +167,47 @@ Simon Diaz
 
 ## pairings, results, standings
 
-[Final](/de/events/2012/gplil12/grand-prix-lille-round-final-standings)
+[Final](/en/events/2012/gplil12/grand-prix-lille-round-final-standings)
 
 Pairings
 
-[15](/de/events/2012/gplil12/grand-prix-lille-round-15-standings) [14](/de/events/2012/gplil12/grand-prix-lille-round-14-standings) [13](/de/events/2012/gplil12/grand-prix-lille-round-13-standings) [12](/de/events/2012/gplil12/grand-prix-lille-round-12-standings) [11](/de/events/2012/gplil12/grand-prix-lille-round-11-standings) [10](/de/events/2012/gplil12/grand-prix-lille-round-10-standings)
+[15](/en/events/2012/gplil12/grand-prix-lille-round-15-standings) [14](/en/events/2012/gplil12/grand-prix-lille-round-14-standings) [13](/en/events/2012/gplil12/grand-prix-lille-round-13-standings) [12](/en/events/2012/gplil12/grand-prix-lille-round-12-standings) [11](/en/events/2012/gplil12/grand-prix-lille-round-11-standings) [10](/en/events/2012/gplil12/grand-prix-lille-round-10-standings)
 
 Results
 
-[15](/nl/events/2012/gplil12/grand-prix-lille-round-15-results) [14](/nl/events/2012/gplil12/grand-prix-lille-round-14-results) [13](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-13-results) [12](/it/events/2012/gplil12/grand-prix-lille-round-12-results) [11](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-11-results) [10](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-10-results)
+[15](/en/events/2012/gplil12/grand-prix-lille-round-15-results) [14](/en/events/2012/gplil12/grand-prix-lille-round-14-results) [13](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-13-results) [12](/en/events/2012/gplil12/grand-prix-lille-round-12-results) [11](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-11-results) [10](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-10-results)
 
 Standings
 
-[15](/nl/events/2012/gplil12/grand-prix-lille-round-15-pairings) [14](/nl/events/2012/gplil12/grand-prix-lille-round-14-pairings) [13](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-13-pairings) [12](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-12-pairings) [11](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-11-pairings) [10](/it/articles/event-coverage/2012/03-04-grand-prix-lille-round-10-pairings)
+[15](/en/events/2012/gplil12/grand-prix-lille-round-15-pairings) [14](/en/events/2012/gplil12/grand-prix-lille-round-14-pairings) [13](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-13-pairings) [12](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-12-pairings) [11](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-11-pairings) [10](/en/articles/event-coverage/2012/03-04-grand-prix-lille-round-10-pairings)
 
 Blue Bracket
 
 Pairings
 
-[9](/nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-9-pairings-blue-bracket) [8](/it/events/2012/gplil12/grand-prix-lille-round-8-pairings-blue-bracket) [7](/it/events/2012/gplil12/grand-prix-lille-round-7-pairings-blue-bracket) [6](/it/events/2012/gplil12/grand-prix-lille-round-6-pairings-blue-bracket) [5](/it/events/2012/gplil12/grand-prix-lille-round-5-pairings-blue-bracket) [4](/it/events/2012/gplil12/grand-prix-lille-round-4-pairings-blue-bracket) [3](/it/events/2012/gplil12/grand-prix-lille-round-3-pairings-blue-bracket) [2](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-2-pairings-blue-bracket) [1](/it/events/2012/gplil12/grand-prix-lille-round-1-pairings-blue-bracket)
+[9](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-9-pairings-blue-bracket) [8](/en/events/2012/gplil12/grand-prix-lille-round-8-pairings-blue-bracket) [7](/en/events/2012/gplil12/grand-prix-lille-round-7-pairings-blue-bracket) [6](/en/events/2012/gplil12/grand-prix-lille-round-6-pairings-blue-bracket) [5](/en/events/2012/gplil12/grand-prix-lille-round-5-pairings-blue-bracket) [4](/en/events/2012/gplil12/grand-prix-lille-round-4-pairings-blue-bracket) [3](/en/events/2012/gplil12/grand-prix-lille-round-3-pairings-blue-bracket) [2](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-2-pairings-blue-bracket) [1](/en/events/2012/gplil12/grand-prix-lille-round-1-pairings-blue-bracket)
 
 Results
 
-[9](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-9-resultsblue-bracket) [8](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-8-resultsblue-bracket) [7](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-7-resultsblue-bracket) [6](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-6-resultsblue-bracket) [5](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-5-resultsblue-bracket) [4](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-4-resultsblue-bracket) [3](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-3-resultsblue-bracket) [2](/nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-2-resultsblue-bracket) [1](/it/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-resultsblue-bracket)
+[9](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-9-resultsblue-bracket) [8](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-8-resultsblue-bracket) [7](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-7-resultsblue-bracket) [6](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-6-resultsblue-bracket) [5](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-5-resultsblue-bracket) [4](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-4-resultsblue-bracket) [3](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-3-resultsblue-bracket) [2](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-2-resultsblue-bracket) [1](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-resultsblue-bracket)
 
 Standings
 
-[9](/it/events/2012/gplil12/grand-prix-lille-round-9-standings-blue-bracket) [8](/it/events/2012/gplil12/grand-prix-lille-round-8-standings-blue-bracket) [7](/it/events/2012/gplil12/grand-prix-lille-round-7-standings-blue-bracket) [6](/it/events/2012/gplil12/grand-prix-lille-round-6-standings-blue-bracket) [5](/it/events/2012/gplil12/grand-prix-lille-round-5-standings-blue-bracket) [4](/it/events/2012/gplil12/grand-prix-lille-round-4-standings-blue-bracket) [3](/it/events/2012/gplil12/grand-prix-lille-round-3-standings-blue-bracket) [2](/it/events/2012/gplil12/grand-prix-lille-round-2-standings-blue-bracket) [1](/it/events/2012/gplil12/grand-prix-lille-round-1-standings-blue-bracket)
+[9](/en/events/2012/gplil12/grand-prix-lille-round-9-standings-blue-bracket) [8](/en/events/2012/gplil12/grand-prix-lille-round-8-standings-blue-bracket) [7](/en/events/2012/gplil12/grand-prix-lille-round-7-standings-blue-bracket) [6](/en/events/2012/gplil12/grand-prix-lille-round-6-standings-blue-bracket) [5](/en/events/2012/gplil12/grand-prix-lille-round-5-standings-blue-bracket) [4](/en/events/2012/gplil12/grand-prix-lille-round-4-standings-blue-bracket) [3](/en/events/2012/gplil12/grand-prix-lille-round-3-standings-blue-bracket) [2](/en/events/2012/gplil12/grand-prix-lille-round-2-standings-blue-bracket) [1](/en/events/2012/gplil12/grand-prix-lille-round-1-standings-blue-bracket)
 
 Green Bracket
 
 Pairings
 
-[9](/de/events/2012/gplil12/grand-prix-lille-round-9-pairings-green-bracket) [8](/nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-8-pairings-green-bracket) [7](/de/events/2012/gplil12/grand-prix-lille-round-7-pairings-green-bracket) [6](/de/events/2012/gplil12/grand-prix-lille-round-6-pairings-green-bracket) [5](/de/events/2012/gplil12/grand-prix-lille-round-5-pairings-green-bracket) [4](/de/events/2012/gplil12/grand-prix-lille-round-4-pairings-green-bracket) [3](/de/events/2012/gplil12/grand-prix-lille-round-3-pairings-green-bracket) [2](/de/events/2012/gplil12/grand-prix-lille-round-2-pairings-green-bracket) [1](/de/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-pairings-green-bracket)
+[9](/en/events/2012/gplil12/grand-prix-lille-round-9-pairings-green-bracket) [8](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-8-pairings-green-bracket) [7](/en/events/2012/gplil12/grand-prix-lille-round-7-pairings-green-bracket) [6](/en/events/2012/gplil12/grand-prix-lille-round-6-pairings-green-bracket) [5](/en/events/2012/gplil12/grand-prix-lille-round-5-pairings-green-bracket) [4](/en/events/2012/gplil12/grand-prix-lille-round-4-pairings-green-bracket) [3](/en/events/2012/gplil12/grand-prix-lille-round-3-pairings-green-bracket) [2](/en/events/2012/gplil12/grand-prix-lille-round-2-pairings-green-bracket) [1](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-pairings-green-bracket)
 
 Results
 
-[8](/de/events/2012/gplil12/grand-prix-lille-round-8-results-green-bracket) [7](/de/events/2012/gplil12/grand-prix-lille-round-7-results-green-bracket) [6](/nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-6-results-green-bracket) [5](/nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-5-results-green-bracket) [4](/nl/events/2012/gplil12/grand-prix-lille-round-4-results-green-bracket) [3](/de/articles/event-coverage/2012/03-03-grand-prix-lille-round-3-results-green-bracket) [2](/nl/events/2012/gplil12/grand-prix-lille-round-2-results-green-bracket) [1](/de/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-results-green-bracket)
+[8](/en/events/2012/gplil12/grand-prix-lille-round-8-results-green-bracket) [7](/en/events/2012/gplil12/grand-prix-lille-round-7-results-green-bracket) [6](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-6-results-green-bracket) [5](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-5-results-green-bracket) [4](/en/events/2012/gplil12/grand-prix-lille-round-4-results-green-bracket) [3](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-3-results-green-bracket) [2](/en/events/2012/gplil12/grand-prix-lille-round-2-results-green-bracket) [1](/en/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-results-green-bracket)
 
 Standings
 
-[8](/de/events/2012/gplil12/grand-prix-lille-round-8-standings-green-bracket) [7](/de/events/2012/gplil12/grand-prix-lille-round-7-standings-green-bracket) [6](/de/events/2012/gplil12/grand-prix-lille-round-6-standings-green-bracket) [5](/de/events/2012/gplil12/grand-prix-lille-round-5-standings-green-bracket) [4](/de/events/2012/gplil12/grand-prix-lille-round-4-standings-green-bracket) [3](/de/events/2012/gplil12/grand-prix-lille-round-3-standings-green-bracket) [2](/de/events/2012/gplil12/grand-prix-lille-round-2-standings-green-bracket) [1](/de/events/2012/gplil12/grand-prix-lille-round-1-standings-green-bracket)
+[8](/en/events/2012/gplil12/grand-prix-lille-round-8-standings-green-bracket) [7](/en/events/2012/gplil12/grand-prix-lille-round-7-standings-green-bracket) [6](/en/events/2012/gplil12/grand-prix-lille-round-6-standings-green-bracket) [5](/en/events/2012/gplil12/grand-prix-lille-round-5-standings-green-bracket) [4](/en/events/2012/gplil12/grand-prix-lille-round-4-standings-green-bracket) [3](/en/events/2012/gplil12/grand-prix-lille-round-3-standings-green-bracket) [2](/en/events/2012/gplil12/grand-prix-lille-round-2-standings-green-bracket) [1](/en/events/2012/gplil12/grand-prix-lille-round-1-standings-green-bracket)
 
 ## Top 8 - Decklists
 

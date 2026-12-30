@@ -65,7 +65,7 @@ Once we return to PTQs on a regular basis, the format players will be delving in
 *   [9/18/2014 (Event #7466732)](/en/events/2014/standard-daily-2014-09-19/standard-daily)
 *   [9/18/2014 (Event #7484063)](/en/events/2014/standard-daily-2014-09-19/standard-daily)
 *   [9/19/2014 (Event #7484079)](/en/events/2022/standard-daily-2014-09-20/standard-daily)
-*   [9/20/2014 (Event #7484147)](/nl/events/2021/standard-daily-2014-09-21/standard-daily)
+*   [9/20/2014 (Event #7484147)](/en/events/2021/standard-daily-2014-09-21/standard-daily)
 *   [9/21/2014 (Event #7484190)](/en/events/2022/standard-daily-2014-09-22/standard-daily)
 *   [9/22/2014 (Event #7484227)](/en/events/2022/standard-daily-2014-09-23/standard-daily)
 *   [9/23/2014 (Event #7484236)](/en/events/2022/standard-daily-2014-09-24/standard-daily)

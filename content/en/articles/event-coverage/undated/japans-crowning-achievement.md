@@ -215,7 +215,7 @@ Team USA
 
     *by Eli Kaplan*
 
-*   [Feature](/it/articles/event-coverage/2005/12-03-feature-national-teams-photo-gallery-rosters): National Teams Photo Gallery / Rosters
+*   [Feature](/en/articles/event-coverage/2005/12-03-feature-national-teams-photo-gallery-rosters): National Teams Photo Gallery / Rosters
 
     *by Craig Gibson*
 
@@ -375,7 +375,7 @@ Team USA
 
     *by Brian David-Marshall*
 
-*   [Round 10](/it/articles/event-coverage/2005/11-30-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2005/11-30-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -507,23 +507,23 @@ Team USA
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2005/12-05-final-standings)
+[Final](/en/articles/event-coverage/2005/12-05-final-standings)
 
 Pairings
 
 [18](/en/articles/event-coverage/2005/12-02-round-18-pairings) [17](/en/articles/event-coverage/2005/12-01-round-17-pairings) [16](/en/articles/event-coverage/2005/12-01-round-16-pairings) [15](/en/articles/event-coverage/2005/12-01-round-15-pairings) [14](/en/articles/event-coverage/2005/12-01-round-14-pairings) [13](/en/articles/event-coverage/2005/12-01-round-13-pairings)
 
-[12](/en/articles/event-coverage/2005/12-01-round-12-pairings) [11](/en/articles/event-coverage/2005/12-01-round-11-pairings) [10](https://web.archive.org/web/20211208002800/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30) [9](/en/articles/event-coverage/2005/11-30-round-9-pairings) [8](/en/articles/event-coverage/2005/11-30-round-8-pairings) [7](/es/articles/event-coverage/2005/11-30-round-7-pairings)
+[12](/en/articles/event-coverage/2005/12-01-round-12-pairings) [11](/en/articles/event-coverage/2005/12-01-round-11-pairings) [10](https://web.archive.org/web/20211208002800/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30) [9](/en/articles/event-coverage/2005/11-30-round-9-pairings) [8](/en/articles/event-coverage/2005/11-30-round-8-pairings) [7](/en/articles/event-coverage/2005/11-30-round-7-pairings)
 
 [6](/en/articles/event-coverage/2005/11-30-round-6-pairings) [5](/en/articles/event-coverage/2005/11-30-round-5-pairings) [4](/en/articles/event-coverage/2005/11-29-round-4-pairings) [3](/en/articles/event-coverage/2005/11-29-round-3-pairings) [2](/en/articles/event-coverage/2005/11-29-round-2-pairings) [1](/en/articles/event-coverage/2005/11-29-round-1-pairings)
 
 Results
 
-[18](/en/articles/event-coverage/2005/12-02-round-18-results) [17](/en/articles/event-coverage/2005/12-02-round-17-results) [16](/en/articles/event-coverage/2005/12-01-round-16-results) [15](/en/articles/event-coverage/2005/12-01-round-15-results) [14](/en/articles/event-coverage/2005/12-01-round-14-results) [13](/es/articles/event-coverage/2005/12-01-round-13-results)
+[18](/en/articles/event-coverage/2005/12-02-round-18-results) [17](/en/articles/event-coverage/2005/12-02-round-17-results) [16](/en/articles/event-coverage/2005/12-01-round-16-results) [15](/en/articles/event-coverage/2005/12-01-round-15-results) [14](/en/articles/event-coverage/2005/12-01-round-14-results) [13](/en/articles/event-coverage/2005/12-01-round-13-results)
 
-[12](/es/articles/event-coverage/2005/12-01-round-12-results) [11](/es/articles/event-coverage/2005/12-01-round-11-results) [10](/es/articles/event-coverage/2005/12-01-round-10-results) [9](/es/articles/event-coverage/2005/11-30-round-9-results) [8](/es/articles/event-coverage/2005/11-30-round-8-results) [7](/es/articles/event-coverage/2005/11-30-round-7-results)
+[12](/en/articles/event-coverage/2005/12-01-round-12-results) [11](/en/articles/event-coverage/2005/12-01-round-11-results) [10](/en/articles/event-coverage/2005/12-01-round-10-results) [9](/en/articles/event-coverage/2005/11-30-round-9-results) [8](/en/articles/event-coverage/2005/11-30-round-8-results) [7](/en/articles/event-coverage/2005/11-30-round-7-results)
 
-[6](/es/articles/event-coverage/2005/11-30-round-6-results) [5](/es/articles/event-coverage/2005/11-30-round-5-results) [4](/es/articles/event-coverage/2005/11-30-round-4-results) [3](/es/articles/event-coverage/2005/11-29-round-3-results) [2](/es/articles/event-coverage/2005/11-29-round-2-results) [1](/es/articles/event-coverage/2005/11-29-round-1-results)
+[6](/en/articles/event-coverage/2005/11-30-round-6-results) [5](/en/articles/event-coverage/2005/11-30-round-5-results) [4](/en/articles/event-coverage/2005/11-30-round-4-results) [3](/en/articles/event-coverage/2005/11-29-round-3-results) [2](/en/articles/event-coverage/2005/11-29-round-2-results) [1](/en/articles/event-coverage/2005/11-29-round-1-results)
 
 Standings
 

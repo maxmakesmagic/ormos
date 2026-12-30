@@ -151,7 +151,7 @@ Pairings
 
 [14](/en/articles/event-coverage/2005/07-17-round-14-pairings) [13](/en/articles/event-coverage/2005/07-17-round-13-pairings) [12](/en/articles/event-coverage/2005/07-17-round-12-pairings) [11](/en/articles/event-coverage/2005/07-17-round-11-pairings) [10](/en/articles/event-coverage/2005/07-17-round-10-pairings) [9](/en/articles/event-coverage/2005/07-17-round-9-pairings)
 
-[8](/en/articles/event-coverage/2005/07-16-round-8-pairings) [7](/en/articles/event-coverage/2005/07-16-round-7-pairings) [6](/en/articles/event-coverage/2005/07-16-round-6-pairings) [5](/en/articles/event-coverage/2005/07-16-round-5-pairings) [4](/en/articles/event-coverage/2005/07-16-round-4-pairings) [3](/nl/articles/event-coverage/2005/07-16-round-3-pairings) [2](/en/articles/event-coverage/2005/07-16-round-2-pairings) [1](/en/articles/event-coverage/2005/07-16-round-1-pairings)
+[8](/en/articles/event-coverage/2005/07-16-round-8-pairings) [7](/en/articles/event-coverage/2005/07-16-round-7-pairings) [6](/en/articles/event-coverage/2005/07-16-round-6-pairings) [5](/en/articles/event-coverage/2005/07-16-round-5-pairings) [4](/en/articles/event-coverage/2005/07-16-round-4-pairings) [3](/en/articles/event-coverage/2005/07-16-round-3-pairings) [2](/en/articles/event-coverage/2005/07-16-round-2-pairings) [1](/en/articles/event-coverage/2005/07-16-round-1-pairings)
 
 Results
 

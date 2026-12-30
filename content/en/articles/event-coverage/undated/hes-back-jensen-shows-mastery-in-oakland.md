@@ -102,7 +102,7 @@ Neal Oliver, 2-1
 
 **William Jensen, 2-1**
 
-[Day 2 Coverage](/en/articles/event-coverage/2013/08-25-day-2-coverage-of-grand-prix-oakland) [Day 1 Coverage](/nl/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland) 
+[Day 2 Coverage](/en/articles/event-coverage/2013/08-25-day-2-coverage-of-grand-prix-oakland) [Day 1 Coverage](/en/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland) 
 
 *   **[Follow the #gpoak conversation on Twitter.](https://twitter.com/search?q=%23gpoak&src=hash)**
 
@@ -167,7 +167,7 @@ Neal Oliver, 2-1
     [Day 2 Blog](/en/articles/event-coverage/2013/08-25-day-2-coverage-of-grand-prix-oakland)
 *   *by Event Coverage Staff*
 
-    [Day 1 Blog](/nl/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland)
+    [Day 1 Blog](/en/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland)
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/feature/2013/06-07-grand-prix-oakland-event-information): Fact Sheet
@@ -178,25 +178,25 @@ Neal Oliver, 2-1
 
 ## pairings, results, standings
 
-[Final](/nl/events/2013/gpoak13/grand-prix-oakland-final-standings)
+[Final](/en/events/2013/gpoak13/grand-prix-oakland-final-standings)
 
 Pairings
 
 [15](/en/events/2013/gpoak13/grand-prix-oakland-round-15-pairings) [14](/en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-14-pairings) [13](/en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-13-pairings) [12](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-12-pairings) [11](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-11-pairings) [10](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-10-pairings)
 
-[9](/nl/events/2013/gpoak13/grand-prix-oakland-round-9-pairings) [8](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-8-pairings) [7](/en/events/2013/gpoak13/grand-prix-oakland-round-7-pairings) [6](/en/events/2013/gpoak13/grand-prix-oakland-round-6-pairings) [5](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-5-pairings) [4](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-4-pairings) [3](/en/events/2013/gpoak13/grand-prix-oakland-round-3-pairings) [2](/nl/articles/event-coverage/2013/08-24-grand-prix-oakland-round-2-pairings) [1](/nl/events/2013/gpoak13/grand-prix-oakland-round-1-pairings)
+[9](/en/events/2013/gpoak13/grand-prix-oakland-round-9-pairings) [8](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-8-pairings) [7](/en/events/2013/gpoak13/grand-prix-oakland-round-7-pairings) [6](/en/events/2013/gpoak13/grand-prix-oakland-round-6-pairings) [5](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-5-pairings) [4](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-4-pairings) [3](/en/events/2013/gpoak13/grand-prix-oakland-round-3-pairings) [2](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-2-pairings) [1](/en/events/2013/gpoak13/grand-prix-oakland-round-1-pairings)
 
 Results
 
 [15](/en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-15-results) [14](/en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-14-results) [13](/en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-13-results) [12](https://web.archive.org/web/20220624214918/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-12-results-2013-08-25) [11](/en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-11-results) [10](https://web.archive.org/web/20220624223738/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-10-results-2013-08-25)
 
-[9](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-9-results) [8](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-8-results) [7](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-7-results) [6](/en/events/2013/gpoak13/grand-prix-oakland-round-6-results) [5](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-5-results) [4](/de/articles/event-coverage/2013/08-24-grand-prix-oakland-round-4-results) [3](https://web.archive.org/web/20220624224351/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-3-results-2013-08-24) [2](/nl/events/2013/gpoak13/grand-prix-oakland-round-2-results) [1](/nl/events/2013/gpoak13/grand-prix-oakland-round-1-results)
+[9](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-9-results) [8](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-8-results) [7](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-7-results) [6](/en/events/2013/gpoak13/grand-prix-oakland-round-6-results) [5](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-5-results) [4](/en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-4-results) [3](https://web.archive.org/web/20220624224351/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-3-results-2013-08-24) [2](/en/events/2013/gpoak13/grand-prix-oakland-round-2-results) [1](/en/events/2013/gpoak13/grand-prix-oakland-round-1-results)
 
 Standings
 
-[15](/nl/events/2013/gpoak13/grand-prix-oakland-round-15-standings) [14](/nl/events/2013/gpoak13/grand-prix-oakland-round-14-standings) [13](/nl/events/2013/gpoak13/grand-prix-oakland-round-13-standings) [12](/nl/events/2013/gpoak13/grand-prix-oakland-round-12-standings) [11](/nl/events/2013/gpoak13/grand-prix-oakland-round-11-standings) [10](/nl/events/2013/gpoak13/grand-prix-oakland-round-10-standings)
+[15](/en/events/2013/gpoak13/grand-prix-oakland-round-15-standings) [14](/en/events/2013/gpoak13/grand-prix-oakland-round-14-standings) [13](/en/events/2013/gpoak13/grand-prix-oakland-round-13-standings) [12](/en/events/2013/gpoak13/grand-prix-oakland-round-12-standings) [11](/en/events/2013/gpoak13/grand-prix-oakland-round-11-standings) [10](/en/events/2013/gpoak13/grand-prix-oakland-round-10-standings)
 
-[9](/nl/events/2013/gpoak13/grand-prix-oakland-round-9-standings) [8](/nl/events/2013/gpoak13/grand-prix-oakland-round-8-standings) [7](/nl/events/2013/gpoak13/grand-prix-oakland-round-7-standings) [6](/nl/events/2013/gpoak13/grand-prix-oakland-round-6-standings) [5](/nl/events/2013/gpoak13/grand-prix-oakland-round-5-standings) [4](/nl/events/2013/gpoak13/grand-prix-oakland-round-4-standings) [3](/nl/events/2013/gpoak13/grand-prix-oakland-round-3-standings) [2](/nl/events/2013/gpoak13/grand-prix-oakland-round-2-standings) [1](/nl/events/2013/gpoak13/grand-prix-oakland-round-1-standings)
+[9](/en/events/2013/gpoak13/grand-prix-oakland-round-9-standings) [8](/en/events/2013/gpoak13/grand-prix-oakland-round-8-standings) [7](/en/events/2013/gpoak13/grand-prix-oakland-round-7-standings) [6](/en/events/2013/gpoak13/grand-prix-oakland-round-6-standings) [5](/en/events/2013/gpoak13/grand-prix-oakland-round-5-standings) [4](/en/events/2013/gpoak13/grand-prix-oakland-round-4-standings) [3](/en/events/2013/gpoak13/grand-prix-oakland-round-3-standings) [2](/en/events/2013/gpoak13/grand-prix-oakland-round-2-standings) [1](/en/events/2013/gpoak13/grand-prix-oakland-round-1-standings)
 
 ## Top 8 Player profiles
 

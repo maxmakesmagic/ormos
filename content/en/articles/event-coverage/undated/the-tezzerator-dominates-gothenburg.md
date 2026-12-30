@@ -176,7 +176,7 @@ Anton Jonsson (2-1)
       
 *   *by Event Coverage Staff*
 
-    [Day 1](/nob/events/2010/gpgot10/day-1-playerlist-green): Green Playerlist
+    [Day 1](/en/events/2010/gpgot10/day-1-playerlist-green): Green Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -184,7 +184,7 @@ Anton Jonsson (2-1)
       
 *   *by Event Coverage Staff*
 
-    [Day 1](/de/events/2010/gpgot10/day-1-playerlist-blue): Blue Playerlist
+    [Day 1](/en/events/2010/gpgot10/day-1-playerlist-blue): Blue Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -200,7 +200,7 @@ Anton Jonsson (2-1)
 
 ## pairings, results, standings
 
-[Final](/de/events/2010/gpgot10/final-standings)
+[Final](/en/events/2010/gpgot10/final-standings)
 
 Pairings
 
@@ -212,35 +212,35 @@ Results
 
 Standings
 
-[15](/de/events/2010/gpgot10/round-15-standings) [14](/de/events/2010/gpgot10/round-14-standings) [13](/de/events/2010/gpgot10/round-13-standings) [12](/de/events/2010/gpgot10/round-12-standings) [11](/de/events/2010/gpgot10/round-11-standings) [10](/de/events/2010/gpgot10/round-10-standings)
+[15](/en/events/2010/gpgot10/round-15-standings) [14](/en/events/2010/gpgot10/round-14-standings) [13](/en/events/2010/gpgot10/round-13-standings) [12](/en/events/2010/gpgot10/round-12-standings) [11](/en/events/2010/gpgot10/round-11-standings) [10](/en/events/2010/gpgot10/round-10-standings)
 
 Green Bracket
 
 Pairings
 
-[9](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-green-pairings-2010-08-28) [8](/nob/articles/event-coverage/2010/08-28-round-8-green-pairings) [7](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-green-pairings-2010-08-28) [6](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-green-pairings-2010-08-28) [5](/nob/articles/event-coverage/2010/08-28-round-5-green-pairings) [4](/swe/events/2010/gpgot10/round-4-green-pairings) [3](/de/events/2010/gpgot10/round-3-green-pairings) [2](/de/events/2010/gpgot10/round-2-green-pairings) [1](/de/articles/event-coverage/2010/08-28-round-1-green-pairings)
+[9](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-green-pairings-2010-08-28) [8](/en/articles/event-coverage/2010/08-28-round-8-green-pairings) [7](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-green-pairings-2010-08-28) [6](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-green-pairings-2010-08-28) [5](/en/articles/event-coverage/2010/08-28-round-5-green-pairings) [4](/en/events/2010/gpgot10/round-4-green-pairings) [3](/en/events/2010/gpgot10/round-3-green-pairings) [2](/en/events/2010/gpgot10/round-2-green-pairings) [1](/en/articles/event-coverage/2010/08-28-round-1-green-pairings)
 
 Results
 
-[9](/nob/events/2010/gpgot10/round-9-green-results) [8](/nob/events/2010/gpgot10/round-8-green-results) [7](/nob/articles/event-coverage/2010/08-28-round-7-green-results) [6](/de/events/2010/gpgot10/round-6-green-results) [5](/nob/articles/event-coverage/2010/08-28-round-5-green-results) [4](/swe/events/2010/gpgot10/round-4-green-results) [3](/de/events/2010/gpgot10/round-3-green-results) [2](/de/events/2010/gpgot10/round-2-green-results) [1](/de/events/2010/gpgot10/round-1-green-results)
+[9](/en/events/2010/gpgot10/round-9-green-results) [8](/en/events/2010/gpgot10/round-8-green-results) [7](/en/articles/event-coverage/2010/08-28-round-7-green-results) [6](/en/events/2010/gpgot10/round-6-green-results) [5](/en/articles/event-coverage/2010/08-28-round-5-green-results) [4](/en/events/2010/gpgot10/round-4-green-results) [3](/en/events/2010/gpgot10/round-3-green-results) [2](/en/events/2010/gpgot10/round-2-green-results) [1](/en/events/2010/gpgot10/round-1-green-results)
 
 Standings
 
-[9](/de/events/2010/gpgot10/round-9-green-standings) [8](/de/events/2010/gpgot10/round-8-green-standings) [7](/de/events/2010/gpgot10/round-7-green-standings) [6](/de/events/2010/gpgot10/round-6-green-standings) [5](/de/events/2010/gpgot10/round-5-green-standings) [4](/de/events/2010/gpgot10/round-4-green-standings) [3](/de/events/2010/gpgot10/round-3-green-standings) [2](/de/events/2010/gpgot10/round-2-green-standings) [1](/de/events/2010/gpgot10/round-1-green-standings)
+[9](/en/events/2010/gpgot10/round-9-green-standings) [8](/en/events/2010/gpgot10/round-8-green-standings) [7](/en/events/2010/gpgot10/round-7-green-standings) [6](/en/events/2010/gpgot10/round-6-green-standings) [5](/en/events/2010/gpgot10/round-5-green-standings) [4](/en/events/2010/gpgot10/round-4-green-standings) [3](/en/events/2010/gpgot10/round-3-green-standings) [2](/en/events/2010/gpgot10/round-2-green-standings) [1](/en/events/2010/gpgot10/round-1-green-standings)
 
 Blue Bracket
 
 Pairings
 
-[9](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-blue-pairings-2010-08-28) [8](/nob/events/2010/gpgot10/round-8-blue-pairings) [7](/nob/articles/event-coverage/2010/08-28-round-7-blue-pairings) [6](/nob/articles/event-coverage/2010/08-28-round-6-blue-pairings) [5](/de/events/2010/gpgot10/round-5-blue-pairings) [4](/de/events/2010/gpgot10/round-4-blue-pairings) [3](/de/events/2010/gpgot10/round-3-blue-pairings) [2](/de/events/2010/gpgot10/round-2-blue-pairings) [1](/de/events/2010/gpgot10/round-1-blue-pairings)
+[9](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-blue-pairings-2010-08-28) [8](/en/events/2010/gpgot10/round-8-blue-pairings) [7](/en/articles/event-coverage/2010/08-28-round-7-blue-pairings) [6](/en/articles/event-coverage/2010/08-28-round-6-blue-pairings) [5](/en/events/2010/gpgot10/round-5-blue-pairings) [4](/en/events/2010/gpgot10/round-4-blue-pairings) [3](/en/events/2010/gpgot10/round-3-blue-pairings) [2](/en/events/2010/gpgot10/round-2-blue-pairings) [1](/en/events/2010/gpgot10/round-1-blue-pairings)
 
 Results
 
-[9](/nob/articles/event-coverage/2010/08-28-round-9-blue-results) [8](/nob/events/2010/gpgot10/round-8-blue-results) [7](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-blue-results-2010-08-28) [6](/nl/events/2010/gpgot10/round-6-blue-results) [5](/de/events/2010/gpgot10/round-5-blue-results) [4](/de/events/2010/gpgot10/round-4-blue-results) [3](/de/events/2010/gpgot10/round-3-blue-results) [2](/de/events/2010/gpgot10/round-2-blue-results) [1](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-blue-results-2010-08-28)
+[9](/en/articles/event-coverage/2010/08-28-round-9-blue-results) [8](/en/events/2010/gpgot10/round-8-blue-results) [7](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-blue-results-2010-08-28) [6](/en/events/2010/gpgot10/round-6-blue-results) [5](/en/events/2010/gpgot10/round-5-blue-results) [4](/en/events/2010/gpgot10/round-4-blue-results) [3](/en/events/2010/gpgot10/round-3-blue-results) [2](/en/events/2010/gpgot10/round-2-blue-results) [1](https://web.archive.org/web/20211206182757/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-blue-results-2010-08-28)
 
 Standings
 
-[9](/de/events/2010/gpgot10/round-9-blue-standings) [8](/de/events/2010/gpgot10/round-8-blue-standings) [7](/de/events/2010/gpgot10/round-7-blue-standings) [6](/de/events/2010/gpgot10/round-6-blue-standings) [5](/de/events/2010/gpgot10/round-5-blue-standings) [4](/de/events/2010/gpgot10/round-4-blue-standings) [3](/de/events/2010/gpgot10/round-3-blue-standings) [2](/de/events/2010/gpgot10/round-2-blue-standings) [1](/de/events/2010/gpgot10/round-1-blue-standings)
+[9](/en/events/2010/gpgot10/round-9-blue-standings) [8](/en/events/2010/gpgot10/round-8-blue-standings) [7](/en/events/2010/gpgot10/round-7-blue-standings) [6](/en/events/2010/gpgot10/round-6-blue-standings) [5](/en/events/2010/gpgot10/round-5-blue-standings) [4](/en/events/2010/gpgot10/round-4-blue-standings) [3](/en/events/2010/gpgot10/round-3-blue-standings) [2](/en/events/2010/gpgot10/round-2-blue-standings) [1](/en/events/2010/gpgot10/round-1-blue-standings)
 
 ## Top 8 Player profiles
 

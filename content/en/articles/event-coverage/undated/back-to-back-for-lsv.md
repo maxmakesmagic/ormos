@@ -133,25 +133,25 @@ Gerry Thompson, 2-1
 
 ## pairings, results, standings
 
-[Final](/nob/events/2008/gpatl08/final-standings)
+[Final](/en/events/2008/gpatl08/final-standings)
 
 Pairings
 
 [15](/en/events/2008/gpatl08/pairings-round-15) [14](/en/events/2008/gpatl08/pairings-round-14) [13](/en/articles/event-coverage/2008/10-18-pairings-round-13) [12](/en/events/2008/gpatl08/pairings-round-12) [11](/en/events/2008/gpatl08/pairings-round-11) [10](/en/events/2008/gpatl08/pairings-round-10)
 
-[9](/nob/events/2008/gpatl08/pairings-round-9) [8](/en/events/2008/gpatl08/pairings-round-8) [7](/en/events/2008/gpatl08/pairings-round-7) [6](/en/events/2008/gpatl08/pairings-round-6) [5](/en/articles/event-coverage/2008/10-18-pairings-round-5) [4](/nob/events/2008/gpatl08/pairings-round-4) [3](/nob/events/2008/gpatl08/pairings-round-3)
+[9](/en/events/2008/gpatl08/pairings-round-9) [8](/en/events/2008/gpatl08/pairings-round-8) [7](/en/events/2008/gpatl08/pairings-round-7) [6](/en/events/2008/gpatl08/pairings-round-6) [5](/en/articles/event-coverage/2008/10-18-pairings-round-5) [4](/en/events/2008/gpatl08/pairings-round-4) [3](/en/events/2008/gpatl08/pairings-round-3)
 
 Results
 
 [15](/en/events/2008/gpatl08/results-round-15) [14](/en/articles/event-coverage/2008/10-18-results-round-14-2) [13](/en/articles/event-coverage/2008/10-18-results-round-13-2) [12](/en/articles/event-coverage/2008/10-18-results-round-12) [11](/en/events/2008/gpatl08/results-round-11) [10](/en/articles/event-coverage/2008/10-18-results-round-10)
 
-[9](/en/articles/event-coverage/2008/10-18-results-round-9) [8](/en/events/2008/gpatl08/results-round-8) [7](/en/events/2008/gpatl08/results-round-7) [6](/en/events/2008/gpatl08/results-round-6) [5](/en/events/2008/gpatl08/results-round-5) [4](/nl/events/2008/gpatl08/results-round-4) [3](/en/articles/event-coverage/2008/10-18-results-round-3) [2](/nob/events/2008/gpatl08/results-round-2) [1](/en/articles/event-coverage/2008/10-18-results-round-1)
+[9](/en/articles/event-coverage/2008/10-18-results-round-9) [8](/en/events/2008/gpatl08/results-round-8) [7](/en/events/2008/gpatl08/results-round-7) [6](/en/events/2008/gpatl08/results-round-6) [5](/en/events/2008/gpatl08/results-round-5) [4](/en/events/2008/gpatl08/results-round-4) [3](/en/articles/event-coverage/2008/10-18-results-round-3) [2](/en/events/2008/gpatl08/results-round-2) [1](/en/articles/event-coverage/2008/10-18-results-round-1)
 
 Standings
 
-[15](/nob/events/2008/gpatl08/standings-round-15) [14](/nob/events/2008/gpatl08/standings-round-14) [13](/nob/events/2008/gpatl08/standings-round-13) [12](/nob/events/2008/gpatl08/standings-round-12) [11](/nob/events/2008/gpatl08/standings-round-11) [10](/nob/events/2008/gpatl08/standings-round-10)
+[15](/en/events/2008/gpatl08/standings-round-15) [14](/en/events/2008/gpatl08/standings-round-14) [13](/en/events/2008/gpatl08/standings-round-13) [12](/en/events/2008/gpatl08/standings-round-12) [11](/en/events/2008/gpatl08/standings-round-11) [10](/en/events/2008/gpatl08/standings-round-10)
 
-[9](/nob/events/2008/gpatl08/standings-round-9) [8](/nob/events/2008/gpatl08/standings-round-8) [7](/nob/events/2008/gpatl08/standings-round-7) [6](/nob/events/2008/gpatl08/standings-round-6) [5](/nob/events/2008/gpatl08/standings-round-5) [4](/nob/events/2008/gpatl08/standings-round-4) [3](/nob/events/2008/gpatl08/standings-round-3) [2](/nob/events/2008/gpatl08/standings-round-2) [1](/nob/events/2008/gpatl08/standings-round-1)
+[9](/en/events/2008/gpatl08/standings-round-9) [8](/en/events/2008/gpatl08/standings-round-8) [7](/en/events/2008/gpatl08/standings-round-7) [6](/en/events/2008/gpatl08/standings-round-6) [5](/en/events/2008/gpatl08/standings-round-5) [4](/en/events/2008/gpatl08/standings-round-4) [3](/en/events/2008/gpatl08/standings-round-3) [2](/en/events/2008/gpatl08/standings-round-2) [1](/en/events/2008/gpatl08/standings-round-1)
 
   
 

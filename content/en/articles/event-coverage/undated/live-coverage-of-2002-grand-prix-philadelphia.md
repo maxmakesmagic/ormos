@@ -291,7 +291,7 @@ Shaun Doran, 2-0
 
     *by Jon Becker*
 
-*   [Info](/it/articles/event-coverage/2002/10-26-2002-grand-prix-philadelphia-player-list): Player List
+*   [Info](/en/articles/event-coverage/2002/10-26-2002-grand-prix-philadelphia-player-list): Player List
 
     *by Sideboard Staff*
 

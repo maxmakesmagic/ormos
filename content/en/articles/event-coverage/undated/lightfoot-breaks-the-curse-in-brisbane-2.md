@@ -144,15 +144,15 @@ Rayson, Shawn, 2-0
 
 Pairings
 
-[13](/en/articles/event-coverage/2007/10-21-round-13-pairings) [12](/en/articles/event-coverage/2007/10-20-round-12-pairings) [11](/fr/articles/event-coverage/2007/10-20-round-11-pairings) [10](/en/articles/event-coverage/2007/10-20-round-10-pairings) [8](/en/articles/event-coverage/2007/10-20-round-8-pairings)
+[13](/en/articles/event-coverage/2007/10-21-round-13-pairings) [12](/en/articles/event-coverage/2007/10-20-round-12-pairings) [11](/en/articles/event-coverage/2007/10-20-round-11-pairings-2) [10](/en/articles/event-coverage/2007/10-20-round-10-pairings) [8](/en/articles/event-coverage/2007/10-20-round-8-pairings)
 
-[7](/nob/articles/event-coverage/2007/10-20-round-7-pairings) [6](/nob/articles/event-coverage/2007/10-20-round-6-pairings) [5](/nob/articles/event-coverage/2007/10-19-round-5-pairings) [4](/en/articles/event-coverage/2007/10-19-round-4-pairings) [3](/en/articles/event-coverage/2007/10-19-round-3-pairings) [1](/en/articles/event-coverage/2007/10-19-round-1-pairings)
+[7](/en/articles/event-coverage/2007/10-20-round-7-pairings) [6](/en/articles/event-coverage/2007/10-20-round-6-pairings) [5](/en/articles/event-coverage/2007/10-19-round-5-pairings) [4](/en/articles/event-coverage/2007/10-19-round-4-pairings) [3](/en/articles/event-coverage/2007/10-19-round-3-pairings) [1](/en/articles/event-coverage/2007/10-19-round-1-pairings)
 
 Results
 
 [12](/en/articles/event-coverage/2007/10-21-round-12-results) [10](/en/articles/event-coverage/2007/10-20-round-10-results) [9](/en/articles/event-coverage/2007/10-20-round-9-results)
 
-[7](/nob/articles/event-coverage/2007/10-20-round-7-results) [6](/nob/articles/event-coverage/2007/10-20-round-6-results) [5](/nob/articles/event-coverage/2007/10-20-round-5-results) [4](/en/articles/event-coverage/2007/10-19-round-4-results) [3](/en/articles/event-coverage/2007/10-19-round-3-results) [2](/en/articles/event-coverage/2007/10-19-round-2-results) [1](/en/articles/event-coverage/2007/10-19-round-1-results)
+[7](/en/articles/event-coverage/2007/10-20-round-7-results) [6](/en/articles/event-coverage/2007/10-20-round-6-results) [5](/en/articles/event-coverage/2007/10-20-round-5-results) [4](/en/articles/event-coverage/2007/10-19-round-4-results) [3](/en/articles/event-coverage/2007/10-19-round-3-results) [2](/en/articles/event-coverage/2007/10-19-round-2-results) [1](/en/articles/event-coverage/2007/10-19-round-1-results)
 
 Standings
 

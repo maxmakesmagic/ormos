@@ -523,11 +523,11 @@ Which Dragons of Tarkir card has surprised you most with its performance in Limi
 
 [![](https://i.ormos.uk/fd/27/fd27aeb44aeb2c8b6d2a598bad7281ae4c956fff3801ce4758e485f983c6427f.jpg)](#) 
 
-[Article](/it/events/2015/ptdtk/pods-draft-1) April 10, 2015 
+[Article](/en/events/2015/ptdtk/pods-draft-1) April 10, 2015 
 
-[Pods: Draft 1](/it/events/2015/ptdtk/pods-draft-1)
+[Pods: Draft 1](/en/events/2015/ptdtk/pods-draft-1)
 
-[by Wizards of the Coast](/it/events/2015/ptdtk/pods-draft-1)
+[by Wizards of the Coast](/en/events/2015/ptdtk/pods-draft-1)
 
 Here are the draft pods for Day One at Pro Tour Dragons of Tarkir.PodSeatNamePoints#12Wiitanen, Josh0 
 
@@ -1991,13 +1991,13 @@ Which Dragons of Tarkir card do you think will have the biggest impact on Standa
 
 Which Dragons of Tarkir card has surprised you most with its performance in Limited? Ari Lax, No. 5 Ranked Player: Illusory Gains. I thought it wouldn't be good, but it is very powerful. If the dash mechanic didn't exist, it would be a Top 10 card in the set. As it ...
 
-[![](https://i.ormos.uk/fd/27/fd27aeb44aeb2c8b6d2a598bad7281ae4c956fff3801ce4758e485f983c6427f.jpg)](/it/events/2015/ptdtk/pods-draft-1) 
+[![](https://i.ormos.uk/fd/27/fd27aeb44aeb2c8b6d2a598bad7281ae4c956fff3801ce4758e485f983c6427f.jpg)](/en/events/2015/ptdtk/pods-draft-1) 
 
-[article Pro Tour Dragons of Tarkir](/it/events/2015/ptdtk/pods-draft-1) 
+[article Pro Tour Dragons of Tarkir](/en/events/2015/ptdtk/pods-draft-1) 
 
-[Pods: Draft 1](/it/events/2015/ptdtk/pods-draft-1) 
+[Pods: Draft 1](/en/events/2015/ptdtk/pods-draft-1) 
 
-[by Wizards of the Coast](/it/events/2015/ptdtk/pods-draft-1)
+[by Wizards of the Coast](/en/events/2015/ptdtk/pods-draft-1)
 
 Here are the draft pods for Day One at Pro Tour *Dragons of Tarkir*.
 

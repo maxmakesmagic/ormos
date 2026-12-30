@@ -173,11 +173,11 @@ Ryo Ogura, 3-2
 
     *by Laurent Cestaro & Staff*
 
-*   [Round 10](/es/articles/event-coverage/2006/11-30-round-10-pods): Pods  
+*   [Round 10](/en/articles/event-coverage/2006/11-30-round-10-pods): Pods  
   
   
   
-*   [Round 7](/es/articles/event-coverage/2006/11-30-round-7-pods): Pods
+*   [Round 7](/en/articles/event-coverage/2006/11-30-round-7-pods): Pods
 *   [Day 1 Blog Achive](https://web.archive.org/web/20061129000000/https://magic.wizards.com/en/node/590501) - All the stories from Day 1 here!
 
     *by Laurent Cestaro & Staff*
@@ -190,7 +190,7 @@ Ryo Ogura, 3-2
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2006/11-29-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/11-29-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -204,31 +204,31 @@ Ryo Ogura, 3-2
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2006/12-03-final-standings)
+[Final](/en/articles/event-coverage/2006/12-03-final-standings)
 
 Pairings
 
-[18](/es/articles/event-coverage/2006/12-01-round-18-pairings) [17](/es/articles/event-coverage/2006/12-01-round-17-pairings) [16](/es/articles/event-coverage/2006/12-01-round-16-pairings) [15](/es/articles/event-coverage/2006/12-01-round-15-pairings) [14](/es/articles/event-coverage/2006/12-01-round-14-pairings) [13](/es/articles/event-coverage/2006/12-01-round-13-pairings)
+[18](/en/articles/event-coverage/2006/12-01-round-18-pairings) [17](/en/articles/event-coverage/2006/12-01-round-17-pairings) [16](/en/articles/event-coverage/2006/12-01-round-16-pairings) [15](/en/articles/event-coverage/2006/12-01-round-15-pairings) [14](/en/articles/event-coverage/2006/12-01-round-14-pairings) [13](/en/articles/event-coverage/2006/12-01-round-13-pairings)
 
-[12](/es/articles/event-coverage/2006/11-30-round-12-pairings) [11](/it/articles/event-coverage/2006/11-30-round-11-pairings) [10](/it/articles/event-coverage/2006/11-30-round-10-pairings) [9](/it/articles/event-coverage/2006/11-30-round-9-pairings) [8](/it/articles/event-coverage/2006/11-30-round-8-pairings) [7](/it/articles/event-coverage/2006/11-30-round-7-pairings)
+[12](/en/articles/event-coverage/2006/11-30-round-12-pairings) [11](/en/articles/event-coverage/2006/11-30-round-11-pairings) [10](/en/articles/event-coverage/2006/11-30-round-10-pairings) [9](/en/articles/event-coverage/2006/11-30-round-9-pairings) [8](/en/articles/event-coverage/2006/11-30-round-8-pairings) [7](/en/articles/event-coverage/2006/11-30-round-7-pairings)
 
-[6](/it/articles/event-coverage/2006/11-29-round-6-pairings) [5](/it/articles/event-coverage/2006/11-29-round-5-pairings) [4](/it/articles/event-coverage/2006/11-29-round-4-pairings) [3](/it/articles/event-coverage/2006/11-29-round-3-pairings) [2](/it/articles/event-coverage/2006/11-29-round-2-pairings) [1](/it/articles/event-coverage/2006/11-29-round-1-pairings)
+[6](/en/articles/event-coverage/2006/11-29-round-6-pairings) [5](/en/articles/event-coverage/2006/11-29-round-5-pairings) [4](/en/articles/event-coverage/2006/11-29-round-4-pairings) [3](/en/articles/event-coverage/2006/11-29-round-3-pairings) [2](/en/articles/event-coverage/2006/11-29-round-2-pairings) [1](/en/articles/event-coverage/2006/11-29-round-1-pairings)
 
 Results
 
-[18](/es/articles/event-coverage/2006/12-01-round-18-results) [17](/es/articles/event-coverage/2006/12-01-round-17-results) [16](/es/articles/event-coverage/2006/12-01-round-16-results) [15](/es/articles/event-coverage/2006/12-01-round-15-results) [14](/es/articles/event-coverage/2006/12-01-round-14-results) [13](/es/articles/event-coverage/2006/12-01-round-13-results)
+[18](/en/articles/event-coverage/2006/12-01-round-18-results) [17](/en/articles/event-coverage/2006/12-01-round-17-results) [16](/en/articles/event-coverage/2006/12-01-round-16-results) [15](/en/articles/event-coverage/2006/12-01-round-15-results) [14](/en/articles/event-coverage/2006/12-01-round-14-results) [13](/en/articles/event-coverage/2006/12-01-round-13-results)
 
-[12](/es/articles/event-coverage/2006/11-30-round-12-results) [11](/es/articles/event-coverage/2006/11-30-round-11-results) [10](/es/articles/event-coverage/2006/11-30-round-10-results) [9](/es/articles/event-coverage/2006/11-30-round-9-results) [8](/es/articles/event-coverage/2006/11-30-round-8-results) [7](/es/articles/event-coverage/2006/11-30-round-7-results)
+[12](/en/articles/event-coverage/2006/11-30-round-12-results) [11](/en/articles/event-coverage/2006/11-30-round-11-results) [10](/en/articles/event-coverage/2006/11-30-round-10-results) [9](/en/articles/event-coverage/2006/11-30-round-9-results) [8](/en/articles/event-coverage/2006/11-30-round-8-results) [7](/en/articles/event-coverage/2006/11-30-round-7-results)
 
-[6](/it/articles/event-coverage/2006/11-29-round-6-results) [5](/it/articles/event-coverage/2006/11-29-round-5-results) [4](/it/articles/event-coverage/2006/11-29-round-4-results) [3](/it/articles/event-coverage/2006/11-29-round-3-results) [2](/it/articles/event-coverage/2006/11-29-round-2-results) [1](/it/articles/event-coverage/2006/11-29-round-1-results)
+[6](/en/articles/event-coverage/2006/11-29-round-6-results) [5](/en/articles/event-coverage/2006/11-29-round-5-results) [4](/en/articles/event-coverage/2006/11-29-round-4-results) [3](/en/articles/event-coverage/2006/11-29-round-3-results) [2](/en/articles/event-coverage/2006/11-29-round-2-results) [1](/en/articles/event-coverage/2006/11-29-round-1-results)
 
 Standings
 
-[18](/it/articles/event-coverage/2006/12-01-round-18-standings) [17](/it/articles/event-coverage/2006/12-01-round-17-standings) [16](/it/articles/event-coverage/2006/12-01-round-16-standings) [15](/it/articles/event-coverage/2006/12-01-round-15-standings) [14](/it/articles/event-coverage/2006/12-01-round-14-standings) [13](/it/articles/event-coverage/2006/12-01-round-13-standings)
+[18](/en/articles/event-coverage/2006/12-01-round-18-standings) [17](/en/articles/event-coverage/2006/12-01-round-17-standings) [16](/en/articles/event-coverage/2006/12-01-round-16-standings) [15](/en/articles/event-coverage/2006/12-01-round-15-standings) [14](/en/articles/event-coverage/2006/12-01-round-14-standings) [13](/en/articles/event-coverage/2006/12-01-round-13-standings)
 
-[12](/it/articles/event-coverage/2006/11-30-round-12-standings) [11](/it/articles/event-coverage/2006/11-30-round-11-standings) [10](/it/articles/event-coverage/2006/11-30-round-10-standings) [9](/it/articles/event-coverage/2006/11-30-round-9-standings) [8](/it/articles/event-coverage/2006/11-30-round-8-standings) [7](/it/articles/event-coverage/2006/11-30-round-7-standings)
+[12](/en/articles/event-coverage/2006/11-30-round-12-standings) [11](/en/articles/event-coverage/2006/11-30-round-11-standings) [10](/en/articles/event-coverage/2006/11-30-round-10-standings) [9](/en/articles/event-coverage/2006/11-30-round-9-standings) [8](/en/articles/event-coverage/2006/11-30-round-8-standings) [7](/en/articles/event-coverage/2006/11-30-round-7-standings)
 
-[6](/it/articles/event-coverage/2006/11-29-round-6-standings) [5](/it/articles/event-coverage/2006/11-29-round-5-standings) [4](/it/articles/event-coverage/2006/11-29-round-4-standings) [3](/it/articles/event-coverage/2006/11-29-round-3-standings) [2](/it/articles/event-coverage/2006/11-29-round-2-standings) [1](/it/articles/event-coverage/2006/11-29-round-1-standings)
+[6](/en/articles/event-coverage/2006/11-29-round-6-standings) [5](/en/articles/event-coverage/2006/11-29-round-5-standings) [4](/en/articles/event-coverage/2006/11-29-round-4-standings) [3](/en/articles/event-coverage/2006/11-29-round-3-standings) [2](/en/articles/event-coverage/2006/11-29-round-2-standings) [1](/en/articles/event-coverage/2006/11-29-round-1-standings)
 
 ## BLOG
 

@@ -306,7 +306,7 @@ Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Ixalan* take place August 12-
 
 **As a reminder, players are only allowed to compete in *one* Regional Pro Tour Qualifier if they are qualified to play in one.**
 
-[INVITED PLAYERS](/it/articles/event-coverage/undated/regional-ptqs-for-pro-tour-ixalan-rptq-player-invitation-list)
+[INVITED PLAYERS](/en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-ixalan-rptq-player-invitation-list)
 
 ## Qualification
 

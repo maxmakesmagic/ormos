@@ -83,11 +83,11 @@ The 2010 [World Championships](https://web.archive.org/web/20101202000000/http:/
     *   [Edmonton, Alberta](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-4)
     *   [Rockville, Maryland](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-5)
     *   [Henderson, Nevada](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
-    *   [Edison, New Jersey](/dan/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Edison, New Jersey](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-7)
     *   [Concord, New Hampshire](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
     *   [Montreal, Quebec](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
     *   [Salt Lake City, Utah](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-6)
-    *   [Madison, Wisconsin](/nob/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Madison, Wisconsin](/en/articles/event-coverage/2010/12-01-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-8)
 
 *   **Standard on Magic Online**
     *   [11/23/2010 (Event #1783967)](https://web.archive.org/web/20101202000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1783967)

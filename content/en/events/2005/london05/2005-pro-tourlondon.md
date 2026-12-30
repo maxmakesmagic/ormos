@@ -90,7 +90,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in London, England. Th
 *   [Artist Appearances](#artists)
 *   [Side Event Schedule](#sides)
 *   [Player Contact](#contact)
-*   [Invitation List](/it/events/2005/london05/2005-pro-tourlondon)
+*   [Invitation List](/en/events/2005/london05/2005-pro-tourlondon-2)
 
 ###  Tournament Location
 

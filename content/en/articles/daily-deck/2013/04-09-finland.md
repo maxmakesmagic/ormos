@@ -118,7 +118,7 @@ With this deck and [Brad Nelson's Act Two](http://www.starcitygames.com/events/c
 
 I look forward to seeing how Sami Häggkvist performs at both the World **Magic** Cup in Amsterdam and Pro Tour *Theros* in Dublin after his impressive weekend in Finland. 
 
-You can join him in Amsterdam, if you've earned enough Planeswalker Points, by winning a World **Magic** Cup Qualifier in your country on [April 20–21](/es/articles/event-coverage/2013/02-26-world-magic-cup-qualifier-list). 
+You can join him in Amsterdam, if you've earned enough Planeswalker Points, by winning a World **Magic** Cup Qualifier in your country on [April 20–21](/en/articles/event-coverage/2013/02-26-world-magic-cup-qualifier-list). 
 
 <section class="archive-deck" data-deck>
 <a id="sami_hggkvists_wrb_midrange"></a><h2>Sami Häggkvist's WRB Midrange</h2>

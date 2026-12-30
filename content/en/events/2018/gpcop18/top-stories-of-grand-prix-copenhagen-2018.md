@@ -464,7 +464,7 @@ His deck choice worked out well for him with a 19th place finish. And apart from
 
 ![](https://i.ormos.uk/d1/b8/d1b8941839f1514edf4a1ae6a669984e4820b0816f044fceb47980332cef7c00.jpg)
 
-As the [2017-2018 premier play season](https://web.archive.org/web/20201025164218/https://magic.wizards.com/en/events/coverage/top-players/statistics/2017-18-leaderboard) was nearing its end, several pros travelled to Copenhagen in an attempt to earn extra Pro Points. All players with [30 or more match points](/nob/events/2018/gpcop18/round-15-standings) received at least one Pro Point, and among them was Grand Prix Birmingham 2018 champion Simon Nielsen.
+As the [2017-2018 premier play season](https://web.archive.org/web/20201025164218/https://magic.wizards.com/en/events/coverage/top-players/statistics/2017-18-leaderboard) was nearing its end, several pros travelled to Copenhagen in an attempt to earn extra Pro Points. All players with [30 or more match points](/en/events/2018/gpcop18/round-15-standings) received at least one Pro Point, and among them was Grand Prix Birmingham 2018 champion Simon Nielsen.
 
 The extra Pro Points he picked up would secure Gold level in the [Pro Players Club](https://web.archive.org/web/20180610000000/https://magic.wizards.com/en/content/pro-players-club) for him, and they also gave him a huge boost in the race for the Danish Captaincy at the [World Magic Cup](https://web.archive.org/web/20180610000000/https://magic.wizards.com/en/content/world-magic-cup-event-types-events). Given that he was locked in an extremely close race with Christoffer Larsen and Michael Bonde—now just one point apart—every point mattered, and Nielsen was happy with his 17th place finish this weekend.
 

@@ -136,15 +136,15 @@ Julien Goron, 2-1
 
     *by Hanno Terbuyken & Jörn Martin Hajek*
 
-*   [Round 13](/de/articles/event-coverage/2006/02-19-round-13-pods): Pods
+*   [Round 13](/en/articles/event-coverage/2006/02-19-round-13-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 10](/de/articles/event-coverage/2006/02-19-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2006/02-19-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2006/02-19-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2006/02-19-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -156,11 +156,11 @@ Julien Goron, 2-1
 
     *by Hanno Terbuyken & Jörn Martin Hajek*
 
-*   [Info](/de/articles/event-coverage/2006/02-18-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
+*   [Info](/en/articles/event-coverage/2006/02-18-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2006/02-18-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
+*   [Info](/en/articles/event-coverage/2006/02-18-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
 
     *by Event Coverage Staff*
 
@@ -182,7 +182,7 @@ Julien Goron, 2-1
 
 ## pairings, results, standings
 
-[Final](/de/articles/event-coverage/2006/02-19-final-standings)
+[Final](/en/articles/event-coverage/2006/02-19-final-standings)
 
 Pairings
 

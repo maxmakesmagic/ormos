@@ -97,7 +97,7 @@ render_recovery:
 
     *by Event Coverage Staff*
 
-*   [Info](/jav/events/2008/gptai08/playerlist-round-2): Day 1 Playerlist
+*   [Info](/en/events/2008/gptai08/playerlist-round-2): Day 1 Playerlist
 
     *by Event Coverage Staff*
 

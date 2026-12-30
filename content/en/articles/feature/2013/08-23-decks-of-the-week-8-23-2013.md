@@ -72,11 +72,11 @@ Qualifiers for Pro Tour *Born of the Gods* begin this weekend! The format for th
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
-*   [Columbus, Ohio](/dan/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Columbus, Ohio](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-6)
 *   [Duluth, Georgia](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-5)
 *   [Green Bay, Wisconsin](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
 *   [Hopewell, Virginia](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists)
-*   [Houston, Texas](/dan/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
+*   [Houston, Texas](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-2-2)
 *   [Livonia, Michigan](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 *   [S. Burlington, Vermont](/en/articles/event-coverage/2013/08-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-4)
 

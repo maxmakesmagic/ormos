@@ -55,7 +55,7 @@ It's been Domingo Ottati's tournament all the way. The Italian player was top of
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Domingo Ottati</b></td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Florian Pils</b></td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Giovanni Gesiot</b></td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Luka Gasparac</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Davide Ghini</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Jan Brodzak</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Andrea Paselli</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Luca Cialini</b></td>&#10;			<td>$800</td>&#10;		</tr><tr></tr></tbody></table>
 
-(Click [here](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-3) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-3) for complete final standings)
 
 It was a fantastic tournament for the host nation as no fewer than five Italians made it to the quarters. Despite Affinity being the dominant deck, the final was once again fought between a blue-green control and a [Tooth and Nail](https://web.archive.org/web/20211208013956/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck. Unlike GP Zurich, this time blue-green came out on top as Domingo Ottati smashed in Florian Pils with a massive entwined [Rude Awakening](https://web.archive.org/web/20211208013956/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) in both games. The crowd were chanting his name at the end as Domingo Ottati gave the host nation a well deserved victory.
 
@@ -255,25 +255,25 @@ Florian Pils, 2-0
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-3)
+[Final](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-3)
 
 Pairings
 
-[15](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-13) [14](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-10) [13](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-5) [12](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-7) [11](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-9) [10](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-11)
+[15](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-13) [14](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-10) [13](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-5) [12](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-7) [11](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-9) [10](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-11)
 
-[9](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-16) [8](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-4) [7](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-17) [6](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-26) [5](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-6) [4](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-9) [3](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-10) [2](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-25) [1](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-24)
+[9](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-16) [8](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-4) [7](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-17) [6](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-26) [5](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-6) [4](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-9) [3](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-10) [2](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-25) [1](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-24)
 
 Results
 
-[15](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-16) [14](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-4) [13](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-17) [12](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-19) [11](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-2) [10](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-18)
+[15](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-16) [14](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-4) [13](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-17) [12](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-19) [11](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-2) [10](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-18)
 
-[9](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-13) [8](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-7) [7](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-11) [6](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-18) [5](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-2) [4](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-22) [3](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-14) [2](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-15) [1](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-12)
+[9](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-13) [8](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-7) [7](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-11) [6](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-18) [5](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-2) [4](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-22) [3](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-14) [2](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-15) [1](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-12)
 
 Standings
 
-[15](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-12) [14](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-6) [13](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-14) [12](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-8) [11](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini) [10](/it/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-15)
+[15](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-12) [14](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-6) [13](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-14) [12](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-8) [11](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-20) [10](/en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-15)
 
-[9](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-27) [8](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-8) [7](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-3) [6](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-23) [5](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-21) [4](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini) [3](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-5) [2](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-19) [1](/it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-20)
+[9](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-27) [8](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-8) [7](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-3) [6](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-23) [5](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-21) [4](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-28) [3](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-5) [2](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-19) [1](/en/articles/event-coverage/2004/09-11-2004-grand-prix-rimini-20)
 
 ## BLOG
 

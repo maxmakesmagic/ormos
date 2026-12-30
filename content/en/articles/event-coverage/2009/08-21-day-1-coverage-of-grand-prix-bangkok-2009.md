@@ -132,15 +132,15 @@ Day one has drawn to a close here at Grand Prix Bangkok, with 413 players narrow
 
 Pairings
 
-[8](/jav/events/2009/gpban09/round-8-pairings-grand-prix-bangkok-2009) [7](/jav/events/2009/gpban09/round-7-pairings-grand-prix-bangkok-2009) [6](/jav/events/2009/gpban09/round-6-pairings-grand-prix-bangkok-2009) [5](/jav/events/2009/gpban09/round-5-pairings-grand-prix-bangkok-2009) [4](/jav/events/2009/gpban09/round-4-pairings-grand-prix-bangkok-2009) [3](/jav/events/2009/gpban09/round-3-pairings-grand-prix-bangkok-2009) [2](/jav/events/2009/gpban09/round-2-pairings-grand-prix-bangkok-2009) [1](/jav/events/2009/gpban09/round-1-pairings-grand-prix-bangkok-2009)
+[8](/en/events/2009/gpban09/round-8-pairings-grand-prix-bangkok-2009) [7](/en/events/2009/gpban09/round-7-pairings-grand-prix-bangkok-2009) [6](/en/events/2009/gpban09/round-6-pairings-grand-prix-bangkok-2009) [5](/en/events/2009/gpban09/round-5-pairings-grand-prix-bangkok-2009) [4](/en/events/2009/gpban09/round-4-pairings-grand-prix-bangkok-2009) [3](/en/events/2009/gpban09/round-3-pairings-grand-prix-bangkok-2009) [2](/en/events/2009/gpban09/round-2-pairings-grand-prix-bangkok-2009) [1](/en/events/2009/gpban09/round-1-pairings-grand-prix-bangkok-2009)
 
 Results
 
-[8](/jav/events/2009/gpban09/round-8-results-grand-prix-bangkok-2009) [7](/jav/events/2009/gpban09/round-7-results-grand-prix-bangkok-2009) [6](/jav/events/2009/gpban09/round-6-results-grand-prix-bangkok-2009) [5](/jav/events/2009/gpban09/round-5-results-grand-prix-bangkok-2009) [4](/jav/events/2009/gpban09/round-4-results-grand-prix-bangkok-2009) [3](/jav/events/2009/gpban09/round-3-results-grand-prix-bangkok-2009) [2](/jav/events/2009/gpban09/round-2-results-grand-prix-bangkok-2009) [1](/jav/events/2009/gpban09/round-1-results-grand-prix-bangkok-2009)
+[8](/en/events/2009/gpban09/round-8-results-grand-prix-bangkok-2009) [7](/en/events/2009/gpban09/round-7-results-grand-prix-bangkok-2009) [6](/en/events/2009/gpban09/round-6-results-grand-prix-bangkok-2009) [5](/en/events/2009/gpban09/round-5-results-grand-prix-bangkok-2009) [4](/en/events/2009/gpban09/round-4-results-grand-prix-bangkok-2009) [3](/en/events/2009/gpban09/round-3-results-grand-prix-bangkok-2009) [2](/en/events/2009/gpban09/round-2-results-grand-prix-bangkok-2009) [1](/en/events/2009/gpban09/round-1-results-grand-prix-bangkok-2009)
 
 Standings
 
-[8](/jav/events/2009/gpban09/round-8-standings-grand-prix-bangkok-2009) [7](/jav/events/2009/gpban09/round-7-standings-grand-prix-bangkok-2009) [6](/jav/events/2009/gpban09/round-6-standings-grand-prix-bangkok-2009) [5](/jav/events/2009/gpban09/round-5-standings-grand-prix-bangkok-2009) [4](/jav/events/2009/gpban09/round-4-standings-grand-prix-bangkok-2009) [3](/jav/events/2009/gpban09/round-3-standings-grand-prix-bangkok-2009) [2](/jav/events/2009/gpban09/round-2-standings-grand-prix-bangkok-2009) [1](/jav/events/2009/gpban09/round-1-standings-grand-prix-bangkok-2009)
+[8](/en/events/2009/gpban09/round-8-standings-grand-prix-bangkok-2009) [7](/en/events/2009/gpban09/round-7-standings-grand-prix-bangkok-2009) [6](/en/events/2009/gpban09/round-6-standings-grand-prix-bangkok-2009) [5](/en/events/2009/gpban09/round-5-standings-grand-prix-bangkok-2009) [4](/en/events/2009/gpban09/round-4-standings-grand-prix-bangkok-2009) [3](/en/events/2009/gpban09/round-3-standings-grand-prix-bangkok-2009) [2](/en/events/2009/gpban09/round-2-standings-grand-prix-bangkok-2009) [1](/en/events/2009/gpban09/round-1-standings-grand-prix-bangkok-2009)
 
 ## Saturday, August 22: 9:02a.m. – Last Chance Qualifier Decklists
 

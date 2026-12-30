@@ -129,7 +129,7 @@ Shingou Kurihara, 2-1
 
     *by Ted Knutson*
 
-*   [Info](/ind/articles/event-coverage/2007/03-02-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2007/03-02-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -147,7 +147,7 @@ Shingou Kurihara, 2-1
 
 ## pairings, results, standings
 
-[Final](/jav/articles/event-coverage/2007/03-04-final-standings)
+[Final](/en/articles/event-coverage/2007/03-04-final-standings)
 
 Pairings
 
@@ -159,21 +159,21 @@ Results
 
 Standings
 
-[14](/jav/articles/event-coverage/2007/03-03-round-14-standings) [13](/jav/articles/event-coverage/2007/03-04-round-13-standings) [12](/jav/articles/event-coverage/2007/03-03-round-12-standings) [11](/jav/articles/event-coverage/2007/03-04-round-11-standings) [10](/jav/articles/event-coverage/2007/03-03-round-10-standings) [9](/jav/articles/event-coverage/2007/03-03-round-9-standings)
+[14](/en/articles/event-coverage/2007/03-03-round-14-standings) [13](/en/articles/event-coverage/2007/03-04-round-13-standings) [12](/en/articles/event-coverage/2007/03-03-round-12-standings) [11](/en/articles/event-coverage/2007/03-04-round-11-standings) [10](/en/articles/event-coverage/2007/03-03-round-10-standings) [9](/en/articles/event-coverage/2007/03-03-round-9-standings)
 
 1
 
 Pairings
 
-[8](/en/articles/event-coverage/2007/03-03-round-8-pairings) [7](/jav/articles/event-coverage/2007/03-03-round-7-pairings) [6](/jav/articles/event-coverage/2007/03-03-round-6-pairings) [5](/jav/articles/event-coverage/2007/03-03-round-5-pairings) [4](/jav/articles/event-coverage/2007/03-02-round-4-pairings) [3](/jav/articles/event-coverage/2007/03-02-round-3-pairings) [2](/jav/articles/event-coverage/2007/03-02-round-2-pairings)
+[8](/en/articles/event-coverage/2007/03-03-round-8-pairings) [7](/en/articles/event-coverage/2007/03-03-round-7-pairings) [6](/en/articles/event-coverage/2007/03-03-round-6-pairings) [5](/en/articles/event-coverage/2007/03-03-round-5-pairings) [4](/en/articles/event-coverage/2007/03-02-round-4-pairings) [3](/en/articles/event-coverage/2007/03-02-round-3-pairings) [2](/en/articles/event-coverage/2007/03-02-round-2-pairings)
 
 Results
 
-[8](/en/articles/event-coverage/2007/03-03-round-8-results) [7](/jav/articles/event-coverage/2007/03-03-round-7-results) [6](/jav/articles/event-coverage/2007/03-03-round-6-results) [5](/jav/articles/event-coverage/2007/03-03-round-5-results) [4](/jav/articles/event-coverage/2007/03-03-round-4-results) [3](/jav/articles/event-coverage/2007/03-02-round-3-results) [2](/jav/articles/event-coverage/2007/03-02-round-2-results)
+[8](/en/articles/event-coverage/2007/03-03-round-8-results) [7](/en/articles/event-coverage/2007/03-03-round-7-results) [6](/en/articles/event-coverage/2007/03-03-round-6-results) [5](/en/articles/event-coverage/2007/03-03-round-5-results) [4](/en/articles/event-coverage/2007/03-03-round-4-results) [3](/en/articles/event-coverage/2007/03-02-round-3-results) [2](/en/articles/event-coverage/2007/03-02-round-2-results)
 
 Standings
 
-[8](/jav/articles/event-coverage/2007/03-03-round-8-standings) [7](/jav/articles/event-coverage/2007/03-03-round-7-standings) [6](/jav/articles/event-coverage/2007/03-03-round-6-standings) [5](/jav/articles/event-coverage/2007/03-03-round-5-standings) [4](/jav/articles/event-coverage/2007/03-03-round-4-standings) [3](/jav/articles/event-coverage/2007/03-02-round-3-standings) [2](/jav/articles/event-coverage/2007/03-02-round-2-standings)
+[8](/en/articles/event-coverage/2007/03-03-round-8-standings) [7](/en/articles/event-coverage/2007/03-03-round-7-standings) [6](/en/articles/event-coverage/2007/03-03-round-6-standings) [5](/en/articles/event-coverage/2007/03-03-round-5-standings) [4](/en/articles/event-coverage/2007/03-03-round-4-standings) [3](/en/articles/event-coverage/2007/03-02-round-3-standings) [2](/en/articles/event-coverage/2007/03-02-round-2-standings)
 
 ## BLOG
 

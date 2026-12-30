@@ -70,7 +70,7 @@ render_recovery:
 *   [Europe](/en/events/2009/honolulu09-europe/pro-tour-honolulu-2009-qualifiers)
 *   [Asia](/en/events/2009/honolulu09-asia/pro-tour-honolulu-2009-qualifiers)
 *   [Japan](https://web.archive.org/web/20130412001409/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-japan)
-*   [Latin America](/es/events/2009/honolulu09-latinamerica/pro-tour-honolulu-2009-qualifiers)
+*   [Latin America](/en/events/2009/honolulu09-latinamerica/pro-tour-honolulu-2009-qualifiers)
 *   [Australia and New Zealand](/en/events/2009/honolulu09-aunz/pro-tour-honolulu-2009-qualifiers)
 
 ### Entry Fee

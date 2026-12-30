@@ -57,9 +57,9 @@ render_recovery: []
 *   [**Invitation Policy FAQ**](/en/events/2006/charleston06/2006-pro-tourcharleston)
 *   [**North America Qualifiers**](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-2)  
 
-*   [**Latin America Qualifiers**](/es/events/2006/charleston06/pro-tourcharleston-06-qualifiers)
-*   [**European Qualifiers (excluding France, Italy and UK)**](/de/events/2006/charleston06/pro-tourcharleston-06-qualifiers)
-*   [**Asia Qualifiers**](/jav/events/2006/charleston06/pro-tourcharleston-06-qualifiers)
+*   [**Latin America Qualifiers**](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-5)
+*   [**European Qualifiers (excluding France, Italy and UK)**](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-4)
+*   [**Asia Qualifiers**](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-6)
 *   [**Australia/New Zealand Qualifiers**](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers)
 
 ### Entry Fee

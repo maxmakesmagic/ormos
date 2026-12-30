@@ -168,7 +168,7 @@ Thomas Kiene, 2-0
       
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/gppor10/day-1-playerlist): Day 1 Playerlist
+    [Info](/en/events/2010/gppor10/day-1-playerlist): Day 1 Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -180,25 +180,25 @@ Thomas Kiene, 2-0
 
 ## pairings, results, standings
 
-[Final](/de/events/2010/gppor10/final-standings)
+[Final](/en/events/2010/gppor10/final-standings)
 
 Pairings
 
 [16](/en/events/2010/gppor10/round-16-pairings) [15](/en/events/2010/gppor10/round-15-pairings) [14](/en/events/2010/gppor10/round-14-pairings) [13](/en/events/2010/gppor10/round-13-pairings) [12](/en/events/2010/gppor10/round-12-pairings) [11](/en/events/2010/gppor10/round-11-pairings) [10](/en/events/2010/gppor10/round-10-pairings)
 
-[9](/en/articles/event-coverage/2010/09-11-round-9-pairings) [8](/en/articles/event-coverage/2010/09-11-round-8-pairings) [7](/de/events/2010/gppor10/round-7-pairings) [6](/de/events/2010/gppor10/round-6-pairings) [5](/de/events/2010/gppor10/round-5-pairings) [4](/de/events/2010/gppor10/round-4-pairings) [3](/nl/articles/event-coverage/2010/09-11-round-3-pairings) [2](/de/events/2010/gppor10/round-2-pairings) [1](/nl/articles/event-coverage/2010/09-11-round-1-pairings)
+[9](/en/articles/event-coverage/2010/09-11-round-9-pairings) [8](/en/articles/event-coverage/2010/09-11-round-8-pairings) [7](/en/events/2010/gppor10/round-7-pairings) [6](/en/events/2010/gppor10/round-6-pairings) [5](/en/events/2010/gppor10/round-5-pairings) [4](/en/events/2010/gppor10/round-4-pairings) [3](/en/articles/event-coverage/2010/09-11-round-3-pairings) [2](/en/events/2010/gppor10/round-2-pairings) [1](/en/articles/event-coverage/2010/09-11-round-1-pairings)
 
 Results
 
 [16](/en/events/2010/gppor10/round-16-results) [15](/en/events/2010/gppor10/round-15-results) [14](/en/events/2010/gppor10/round-14-results) [13](/en/events/2010/gppor10/round-13-results) [12](/en/events/2010/gppor10/round-12-results) [11](/en/events/2010/gppor10/round-11-results) [10](/en/events/2010/gppor10/round-10-results)
 
-[9](/en/articles/event-coverage/2010/09-11-round-9-results) [8](/en/articles/event-coverage/2010/09-11-round-8-results) [7](/de/events/2010/gppor10/round-7-results) [6](/de/events/2010/gppor10/round-6-results) [5](/de/events/2010/gppor10/round-5-results) [4](/de/events/2010/gppor10/round-4-results) [3](/de/events/2010/gppor10/round-3-results) [2](/de/events/2010/gppor10/round-2-results) [1](/nl/articles/event-coverage/2010/09-11-round-1-results)
+[9](/en/articles/event-coverage/2010/09-11-round-9-results) [8](/en/articles/event-coverage/2010/09-11-round-8-results) [7](/en/events/2010/gppor10/round-7-results) [6](/en/events/2010/gppor10/round-6-results) [5](/en/events/2010/gppor10/round-5-results) [4](/en/events/2010/gppor10/round-4-results) [3](/en/events/2010/gppor10/round-3-results) [2](/en/events/2010/gppor10/round-2-results) [1](/en/articles/event-coverage/2010/09-11-round-1-results)
 
 Standings
 
-[16](/de/events/2010/gppor10/round-16-standings) [15](/de/events/2010/gppor10/round-15-standings) [14](/de/events/2010/gppor10/round-14-standings) [13](/de/events/2010/gppor10/round-13-standings) [12](/de/events/2010/gppor10/round-12-standings) [11](/de/events/2010/gppor10/round-11-standings) [10](/de/events/2010/gppor10/round-10-standings)
+[16](/en/events/2010/gppor10/round-16-standings) [15](/en/events/2010/gppor10/round-15-standings) [14](/en/events/2010/gppor10/round-14-standings) [13](/en/events/2010/gppor10/round-13-standings) [12](/en/events/2010/gppor10/round-12-standings) [11](/en/events/2010/gppor10/round-11-standings) [10](/en/events/2010/gppor10/round-10-standings)
 
-[9](/de/events/2010/gppor10/round-9-standings) [8](/de/events/2010/gppor10/round-8-standings) [7](/de/events/2010/gppor10/round-7-standings) [6](/de/events/2010/gppor10/round-6-standings) [5](/de/events/2010/gppor10/round-5-standings) [4](/de/events/2010/gppor10/round-4-standings) [3](/de/events/2010/gppor10/round-3-standings) [2](/de/events/2010/gppor10/round-2-standings) [1](/de/events/2010/gppor10/round-1-standings)
+[9](/en/events/2010/gppor10/round-9-standings) [8](/en/events/2010/gppor10/round-8-standings) [7](/en/events/2010/gppor10/round-7-standings) [6](/en/events/2010/gppor10/round-6-standings) [5](/en/events/2010/gppor10/round-5-standings) [4](/en/events/2010/gppor10/round-4-standings) [3](/en/events/2010/gppor10/round-3-standings) [2](/en/events/2010/gppor10/round-2-standings) [1](/en/events/2010/gppor10/round-1-standings)
 
   
 

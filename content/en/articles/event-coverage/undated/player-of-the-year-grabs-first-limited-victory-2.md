@@ -140,7 +140,7 @@ Osamu Fujita, 2-1
 
     *by Ray "blisterguy" Walkinshaw*
 
-*   [Info](/ind/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur): Day One Player List
+*   [Info](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-21): Day One Player List
 
     *by Event Coverage Staff*
 
@@ -158,25 +158,25 @@ Osamu Fujita, 2-1
 
 ## pairings, results, standings
 
-[Final](/jav/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-3)
+[Final](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-3-2)
 
 Pairings
 
 [14](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-5) [13](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-6) [12](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-8) [11](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-6) [10](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-2) [9](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-7)
 
-[8](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-4) [7](https://web.archive.org/web/20220628191754/https://magic.wizards.com/en/articles/archive/event-coverage/coverage-2006-grand-prix-kuala-lumpur-2006-06-03-9) [6](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-5) [5](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-8) [4](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur) [3](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-13) [2](/jav/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-3) [1](/jav/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-2)
+[8](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-4-2) [7](https://web.archive.org/web/20220628191754/https://magic.wizards.com/en/articles/archive/event-coverage/coverage-2006-grand-prix-kuala-lumpur-2006-06-03-9) [6](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-5-2) [5](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-8-2) [4](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-22) [3](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-13) [2](/en/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-3) [1](/en/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-2)
 
 Results
 
 [14](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-4) [13](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-7) [12](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-3) [11](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-2) [10](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur) [9](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-5)
 
-[8](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-16) [7](/lat/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur) [6](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-20) [5](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-15) [4](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-3) [3](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-19) [2](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-10) [1](/jav/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-4)
+[8](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-16) [7](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-24) [6](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-20) [5](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-15) [4](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-3-2) [3](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-19) [2](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-10) [1](/en/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-4)
 
 Standings
 
-[14](/jav/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur) [13](/jav/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-4) [12](/jav/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-2) [11](/jav/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-5) [10](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-2) [9](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-7)
+[14](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-9) [13](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-4-2) [12](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-2-2) [11](/en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-5-2) [10](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-2-3) [9](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-7-2)
 
-[8](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-14) [7](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-9) [6](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-18) [5](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-17) [4](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-6) [3](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-12) [2](/jav/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-11) [1](/jav/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur)
+[8](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-14) [7](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-9) [6](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-18) [5](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-17) [4](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-6-2) [3](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-12) [2](/en/articles/event-coverage/2006/06-03-coverage-of-2006-grand-prix-kuala-lumpur-11) [1](/en/articles/event-coverage/2006/06-02-coverage-of-2006-grand-prix-kuala-lumpur-5)
 
 ## BLOG
 

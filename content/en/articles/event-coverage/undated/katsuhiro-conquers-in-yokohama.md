@@ -137,25 +137,25 @@ Masashiro Kuroda, 2-0
 
 ## pairings, results, standings
 
-[Final](/tgl/events/2010/gpyok10/grand-prixyokohama-final-standings)
+[Final](/en/events/2010/gpyok10/grand-prixyokohama-final-standings)
 
 Pairings
 
-[15](/tgl/events/2010/gpyok10/grand-prixyokohama-round-15-pairings) [14](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-14-pairings) [13](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-13-pairings) [12](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-12-pairings) [11](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-11-pairings) [10](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-10-pairings)
+[15](/en/events/2010/gpyok10/grand-prixyokohama-round-15-pairings) [14](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-14-pairings) [13](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-13-pairings) [12](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-12-pairings) [11](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-11-pairings) [10](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-10-pairings)
 
-[9](/tgl/events/2010/gpyok10/grand-prixyokohama-round-9-pairings) [8](/tgl/events/2010/gpyok10/grand-prixyokohama-round-8-pairings) [7](/tgl/events/2010/gpyok10/grand-prixyokohama-round-7-pairings) [6](/tgl/events/2010/gpyok10/grand-prixyokohama-round-6-pairings) [5](/tgl/events/2010/gpyok10/grand-prixyokohama-round-5-pairings) [4](/tgl/events/2010/gpyok10/grand-prixyokohama-round-4-pairings) [3](/tgl/events/2010/gpyok10/grand-prixyokohama-round-3-pairings) [2](/tgl/events/2010/gpyok10/grand-prixyokohama-round-2-pairings) [1](/tgl/events/2010/gpyok10/grand-prixyokohama-round-1-pairings)
+[9](/en/events/2010/gpyok10/grand-prixyokohama-round-9-pairings) [8](/en/events/2010/gpyok10/grand-prixyokohama-round-8-pairings) [7](/en/events/2010/gpyok10/grand-prixyokohama-round-7-pairings) [6](/en/events/2010/gpyok10/grand-prixyokohama-round-6-pairings) [5](/en/events/2010/gpyok10/grand-prixyokohama-round-5-pairings) [4](/en/events/2010/gpyok10/grand-prixyokohama-round-4-pairings) [3](/en/events/2010/gpyok10/grand-prixyokohama-round-3-pairings) [2](/en/events/2010/gpyok10/grand-prixyokohama-round-2-pairings) [1](/en/events/2010/gpyok10/grand-prixyokohama-round-1-pairings)
 
 Results
 
-[15](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-15-results) [14](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-14-results) [13](/sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-13-results) [12](/tgl/events/2010/gpyok10/grand-prixyokohama-round-12-results) [11](/tgl/events/2010/gpyok10/grand-prixyokohama-round-11-results) [10](/tgl/events/2010/gpyok10/grand-prixyokohama-round-10-results)
+[15](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-15-results) [14](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-14-results) [13](/en/articles/event-coverage/2010/03-21-grand-prixyokohama-round-13-results) [12](/en/events/2010/gpyok10/grand-prixyokohama-round-12-results) [11](/en/events/2010/gpyok10/grand-prixyokohama-round-11-results) [10](/en/events/2010/gpyok10/grand-prixyokohama-round-10-results)
 
-[9](/tgl/events/2010/gpyok10/grand-prixyokohama-round-9-results) [8](/tgl/events/2010/gpyok10/grand-prixyokohama-round-8-results) [7](/tgl/events/2010/gpyok10/grand-prixyokohama-round-7-results) [6](/tgl/events/2010/gpyok10/grand-prixyokohama-round-6-results) [5](/tgl/events/2010/gpyok10/grand-prixyokohama-round-5-results) [4](/tgl/events/2010/gpyok10/grand-prixyokohama-round-4-results) [3](/tgl/events/2010/gpyok10/grand-prixyokohama-round-3-results) [2](/tgl/events/2010/gpyok10/grand-prixyokohama-round-2-results) [1](/tgl/events/2010/gpyok10/grand-prixyokohama-round-1-results)
+[9](/en/events/2010/gpyok10/grand-prixyokohama-round-9-results) [8](/en/events/2010/gpyok10/grand-prixyokohama-round-8-results) [7](/en/events/2010/gpyok10/grand-prixyokohama-round-7-results) [6](/en/events/2010/gpyok10/grand-prixyokohama-round-6-results) [5](/en/events/2010/gpyok10/grand-prixyokohama-round-5-results) [4](/en/events/2010/gpyok10/grand-prixyokohama-round-4-results) [3](/en/events/2010/gpyok10/grand-prixyokohama-round-3-results) [2](/en/events/2010/gpyok10/grand-prixyokohama-round-2-results) [1](/en/events/2010/gpyok10/grand-prixyokohama-round-1-results)
 
 Standings
 
-[15](/tgl/events/2010/gpyok10/grand-prixyokohama-round-15-standings) [14](/tgl/events/2010/gpyok10/grand-prixyokohama-round-14-standings) [13](/tgl/events/2010/gpyok10/grand-prixyokohama-round-13-standings) [12](/tgl/events/2010/gpyok10/grand-prixyokohama-round-12-standings) [11](/tgl/events/2010/gpyok10/grand-prixyokohama-round-11-standings) [10](/tgl/events/2010/gpyok10/grand-prixyokohama-round-10-standings)
+[15](/en/events/2010/gpyok10/grand-prixyokohama-round-15-standings) [14](/en/events/2010/gpyok10/grand-prixyokohama-round-14-standings) [13](/en/events/2010/gpyok10/grand-prixyokohama-round-13-standings) [12](/en/events/2010/gpyok10/grand-prixyokohama-round-12-standings) [11](/en/events/2010/gpyok10/grand-prixyokohama-round-11-standings) [10](/en/events/2010/gpyok10/grand-prixyokohama-round-10-standings)
 
-[9](/tgl/events/2010/gpyok10/grand-prixyokohama-round-9-standings) [8](/tgl/events/2010/gpyok10/grand-prixyokohama-round-8-standings) [7](/tgl/events/2010/gpyok10/grand-prixyokohama-round-7-standings) [6](/tgl/events/2010/gpyok10/grand-prixyokohama-round-6-standings) [5](/tgl/events/2010/gpyok10/grand-prixyokohama-round-5-standings) [4](/tgl/events/2010/gpyok10/grand-prixyokohama-round-4-standings) [3](/tgl/events/2010/gpyok10/grand-prixyokohama-round-3-standings) [2](/tgl/events/2010/gpyok10/grand-prixyokohama-round-2-standings) [1](/tgl/events/2010/gpyok10/grand-prixyokohama-round-1-standings)
+[9](/en/events/2010/gpyok10/grand-prixyokohama-round-9-standings) [8](/en/events/2010/gpyok10/grand-prixyokohama-round-8-standings) [7](/en/events/2010/gpyok10/grand-prixyokohama-round-7-standings) [6](/en/events/2010/gpyok10/grand-prixyokohama-round-6-standings) [5](/en/events/2010/gpyok10/grand-prixyokohama-round-5-standings) [4](/en/events/2010/gpyok10/grand-prixyokohama-round-4-standings) [3](/en/events/2010/gpyok10/grand-prixyokohama-round-3-standings) [2](/en/events/2010/gpyok10/grand-prixyokohama-round-2-standings) [1](/en/events/2010/gpyok10/grand-prixyokohama-round-1-standings)
 
 ## Quarterfinal Report: Tomoyuki Honnami vs Masashiro Kuroda
 

@@ -86,7 +86,7 @@ Atlanta played host to pro-level **Magic** for the second weekend in a row, and 
     *   [Grand Prix Trial Winning Deck Lists](/en/articles/event-coverage/2014/05-24-day-1-coverage-of-grand-prix-atlanta)
 
 *   **Pro Tour ***Magic** 2015* Qualifier Season (Sealed)**
-    *   [Bellevue, Washington](/nob/articles/event-coverage/2014/05-29-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists)
+    *   [Bellevue, Washington](/en/articles/event-coverage/2014/05-29-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists-5)
     *   [Boise, Idaho](/en/articles/event-coverage/2014/05-29-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists-3)
     *   [Houston, Texas](/en/articles/event-coverage/2014/05-29-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists-2)
     *   [Monroeville, Pennsylvania](/en/articles/event-coverage/2014/05-29-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists)

@@ -142,7 +142,7 @@ André Coimbra, 2-1
 
     *by Jörn Martin Hajek*
 
-*   [Info](/it/articles/event-coverage/2007/09-09-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2007/09-09-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -150,11 +150,11 @@ André Coimbra, 2-1
 
     *by Jörn Martin Hajek and Rich Hagon*
 
-*   [Info](/it/articles/event-coverage/2007/09-08-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
+*   [Info](/en/articles/event-coverage/2007/09-08-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
 
     *by Event Coverage Staff*
 
-*   [Info](/it/articles/event-coverage/2007/09-08-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
+*   [Info](/en/articles/event-coverage/2007/09-08-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
 
     *by Event Coverage Staff*
 

@@ -180,13 +180,13 @@ Sammy Tukeman, 2-0
 
 ## pairings, results, standings
 
-[Final](/nob/events/2013/gpsd13/grand-prix-san-diego-final-standings)
+[Final](/en/events/2013/gpsd13/grand-prix-san-diego-final-standings)
 
 Pairings
 
 [15](/en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-15-pairings) [14](/en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-14-pairings) [13](/en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-13-pairings) [12](/en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-12-pairings) [11](/en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-11-pairings) [10](/en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-10-pairings)
 
-[9](/en/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-9-pairings) [8](/en/events/2013/gpsd13/grand-prix-san-diego-round-8-pairings) [7](/en/events/2013/gpsd13/grand-prix-san-diego-round-7-pairings) [6](/en/events/2013/gpsd13/grand-prix-san-diego-round-6-pairings) [5](/nob/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-5-pairings) [4](/nob/events/2013/gpsd13/grand-prix-san-diego-round-4-pairings) [3](/it/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-3-pairings) [2](https://web.archive.org/web/20220702215928/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-2-pairings-2013-03-16) [1](https://web.archive.org/web/20211023164830/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-1-pairings-2013-03-16)
+[9](/en/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-9-pairings) [8](/en/events/2013/gpsd13/grand-prix-san-diego-round-8-pairings) [7](/en/events/2013/gpsd13/grand-prix-san-diego-round-7-pairings) [6](/en/events/2013/gpsd13/grand-prix-san-diego-round-6-pairings) [5](/en/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-5-pairings) [4](/en/events/2013/gpsd13/grand-prix-san-diego-round-4-pairings) [3](/en/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-3-pairings) [2](https://web.archive.org/web/20220702215928/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-2-pairings-2013-03-16) [1](https://web.archive.org/web/20211023164830/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-1-pairings-2013-03-16)
 
 Results
 
@@ -196,9 +196,9 @@ Results
 
 Standings
 
-[15](/nob/events/2013/gpsd13/grand-prix-san-diego-round-15-standings) [14](/nob/events/2013/gpsd13/grand-prix-san-diego-round-14-standings) [13](/nob/events/2013/gpsd13/grand-prix-san-diego-round-13-standings) [12](/nob/events/2013/gpsd13/grand-prix-san-diego-round-12-standings) [11](/nob/events/2013/gpsd13/grand-prix-san-diego-round-11-standings) [10](https://web.archive.org/web/20211025072904/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-10-standings-2013-03-17)
+[15](/en/events/2013/gpsd13/grand-prix-san-diego-round-15-standings) [14](/en/events/2013/gpsd13/grand-prix-san-diego-round-14-standings) [13](/en/events/2013/gpsd13/grand-prix-san-diego-round-13-standings) [12](/en/events/2013/gpsd13/grand-prix-san-diego-round-12-standings) [11](/en/events/2013/gpsd13/grand-prix-san-diego-round-11-standings) [10](https://web.archive.org/web/20211025072904/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-10-standings-2013-03-17)
 
-[9](/nob/events/2013/gpsd13/grand-prix-san-diego-round-9-standings) [8](/nob/events/2013/gpsd13/grand-prix-san-diego-round-8-standings) [7](https://web.archive.org/web/20210502211502/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-7-standings-2013-03-16) [6](/nob/events/2013/gpsd13/grand-prix-san-diego-round-6-standings) [5](/nob/events/2013/gpsd13/grand-prix-san-diego-round-5-standings) [4](/nob/events/2013/gpsd13/grand-prix-san-diego-round-4-standings) [3](/nob/events/2013/gpsd13/grand-prix-san-diego-round-3-standings) [2](/nob/events/2013/gpsd13/grand-prix-san-diego-round-2-standings) [1](/nob/events/2013/gpsd13/grand-prix-san-diego-round-1-standings)
+[9](/en/events/2013/gpsd13/grand-prix-san-diego-round-9-standings) [8](/en/events/2013/gpsd13/grand-prix-san-diego-round-8-standings) [7](https://web.archive.org/web/20210502211502/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-7-standings-2013-03-16) [6](/en/events/2013/gpsd13/grand-prix-san-diego-round-6-standings) [5](/en/events/2013/gpsd13/grand-prix-san-diego-round-5-standings) [4](/en/events/2013/gpsd13/grand-prix-san-diego-round-4-standings) [3](/en/events/2013/gpsd13/grand-prix-san-diego-round-3-standings) [2](/en/events/2013/gpsd13/grand-prix-san-diego-round-2-standings) [1](/en/events/2013/gpsd13/grand-prix-san-diego-round-1-standings)
 
 ## Top 8 Player profiles & Decklists
 

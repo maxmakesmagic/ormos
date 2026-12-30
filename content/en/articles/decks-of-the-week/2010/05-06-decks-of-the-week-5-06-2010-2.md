@@ -93,7 +93,7 @@ Welcome to the new Standard metagame! *Rise of the Eldrazi* saw wide use through
 *   **National Qualifiers (Standard)**
 
 *   [All](/en/events/2010/natqual10/2010-national-qualifiers-top-8-standard-deck-lists)
-*   [Osaka](/nob/events/2010/natqual10/2010-national-qualifiers-standard)
+*   [Osaka](/en/events/2010/natqual10/2010-national-qualifiers-standard-19)
 
 *   **Standard on Magic Online**
 

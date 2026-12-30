@@ -122,7 +122,7 @@ Chris Pikula, 2-1
 
     *by Brian David-Marshall*
 
-*   [Info](/de/articles/event-coverage/2005/11-12-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/11-12-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -136,25 +136,25 @@ Chris Pikula, 2-1
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2005/11-13-final-standings)
+[Final](/en/articles/event-coverage/2005/11-13-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2005/11-13-round-14-pairings) [13](/en/articles/event-coverage/2005/11-13-round-13-pairings) [12](/en/articles/event-coverage/2005/11-13-round-12-pairings) [11](/en/articles/event-coverage/2005/11-13-round-11-pairings) [10](/en/articles/event-coverage/2005/11-13-round-10-pairings) [9](/en/articles/event-coverage/2005/11-13-round-9-pairings)
 
-[8](/nl/articles/event-coverage/2005/11-13-round-8-pairings) [7](https://web.archive.org/web/20220517180916/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12) [6](/nob/articles/event-coverage/2005/11-12-round-6-pairings) [5](https://web.archive.org/web/20220522204541/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12) [4](/de/articles/event-coverage/2005/11-12-round-4-pairings) [2](/en/articles/event-coverage/2005/11-12-round-2-pairings) [1](/nl/articles/event-coverage/2005/11-12-round-1-pairings)
+[8](/en/articles/event-coverage/2005/11-13-round-8-pairings) [7](https://web.archive.org/web/20220517180916/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12) [6](/en/articles/event-coverage/2005/11-12-round-6-pairings) [5](https://web.archive.org/web/20220522204541/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12) [4](/en/articles/event-coverage/2005/11-12-round-4-pairings) [2](/en/articles/event-coverage/2005/11-12-round-2-pairings) [1](/en/articles/event-coverage/2005/11-12-round-1-pairings)
 
 Results
 
 [14](/en/articles/event-coverage/2005/11-13-round-14-results) [13](/en/articles/event-coverage/2005/11-13-round-13-results) [12](/en/articles/event-coverage/2005/11-13-round-12-results) [11](/en/articles/event-coverage/2005/11-13-round-11-results) [10](/en/articles/event-coverage/2005/11-13-round-10-results) [9](/en/articles/event-coverage/2005/11-13-round-9-results)
 
-[8](/nl/articles/event-coverage/2005/11-13-round-8-results) [7](/nl/articles/event-coverage/2005/11-12-round-7-results) [6](/nl/articles/event-coverage/2005/11-12-round-6-results) [5](/nl/articles/event-coverage/2005/11-12-round-5-results) [4](/de/articles/event-coverage/2005/11-12-round-4-results) [3](/en/articles/event-coverage/2005/11-12-round-3-results) [2](/en/articles/event-coverage/2005/11-12-round-2-results) [1](/en/articles/event-coverage/2005/11-12-round-1-results)
+[8](/en/articles/event-coverage/2005/11-13-round-8-results) [7](/en/articles/event-coverage/2005/11-12-round-7-results) [6](/en/articles/event-coverage/2005/11-12-round-6-results) [5](/en/articles/event-coverage/2005/11-12-round-5-results) [4](/en/articles/event-coverage/2005/11-12-round-4-results) [3](/en/articles/event-coverage/2005/11-12-round-3-results) [2](/en/articles/event-coverage/2005/11-12-round-2-results) [1](/en/articles/event-coverage/2005/11-12-round-1-results)
 
 Standings
 
-[14](/de/articles/event-coverage/2005/11-13-round-14-standings) [13](/de/articles/event-coverage/2005/11-13-round-13-standings) [12](/de/articles/event-coverage/2005/11-13-round-12-standings) [11](/de/articles/event-coverage/2005/11-13-round-11-standings) [10](/de/articles/event-coverage/2005/11-13-round-10-standings) [9](/de/articles/event-coverage/2005/11-13-round-9-standings)
+[14](/en/articles/event-coverage/2005/11-13-round-14-standings) [13](/en/articles/event-coverage/2005/11-13-round-13-standings) [12](/en/articles/event-coverage/2005/11-13-round-12-standings) [11](/en/articles/event-coverage/2005/11-13-round-11-standings) [10](/en/articles/event-coverage/2005/11-13-round-10-standings) [9](/en/articles/event-coverage/2005/11-13-round-9-standings)
 
-[8](/de/articles/event-coverage/2005/11-13-round-8-standings) [7](/de/articles/event-coverage/2005/11-12-round-7-standings) [6](/de/articles/event-coverage/2005/11-12-round-6-standings) [5](/de/articles/event-coverage/2005/11-12-round-5-standings) [4](/de/articles/event-coverage/2005/11-12-round-4-standings) [3](/de/articles/event-coverage/2005/11-12-round-3-standings) [2](/de/articles/event-coverage/2005/11-12-round-2-standings) [1](/de/articles/event-coverage/2005/11-12-round-1-standings)
+[8](/en/articles/event-coverage/2005/11-13-round-8-standings) [7](/en/articles/event-coverage/2005/11-12-round-7-standings) [6](/en/articles/event-coverage/2005/11-12-round-6-standings) [5](/en/articles/event-coverage/2005/11-12-round-5-standings) [4](/en/articles/event-coverage/2005/11-12-round-4-standings) [3](/en/articles/event-coverage/2005/11-12-round-3-standings) [2](/en/articles/event-coverage/2005/11-12-round-2-standings) [1](/en/articles/event-coverage/2005/11-12-round-1-standings)
 
 ## BLOG
 

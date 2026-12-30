@@ -99,7 +99,7 @@ render_recovery:
     [Day 1](/zh/articles/event-coverage/2011/07-02-china-national-championship-day-1-coverage): Complete Coverage
 *   *by Event Coverage Staff*
 
-    [Info](/jav/events/2011/chnat11/china-national-championship-player-list): Player List
+    [Info](/en/events/2011/chnat11/china-national-championship-player-list): Player List
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20110703000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/nationals/china): Fact Sheet

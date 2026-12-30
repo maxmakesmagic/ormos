@@ -44,7 +44,7 @@ archive_source:
   sha256: 27a110e1e79266ba03b53d363cfdb6c62ef589c81fd81630577a8c3aa7b6d162
 render_recovery: []
 ---
-*   [**Lifetime Masters Top 8s by event**](/de/articles/event-coverage/undated/masters-top-8-lists)
+*   [**Lifetime Masters Top 8s by event**](/en/articles/event-coverage/undated/masters-top-8-lists)
 
 Note: For team events, a top-four place is considered making a Top 8 for the individual team members
 

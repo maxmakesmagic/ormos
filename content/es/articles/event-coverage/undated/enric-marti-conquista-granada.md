@@ -230,25 +230,25 @@ Saúl Aguado
 
 ## pairings, results, standings
 
-[Final](/es/events/2009/spnat09/final-standings-2009-spain-nationals)
+[Final](/en/events/2009/spnat09/final-standings-2009-spain-nationals)
 
 Pairings
 
-[12](/en/articles/event-coverage/2009/07-18-round-12-pairings-2) [11](/en/articles/event-coverage/2009/07-18-round-11-pairings-2) [10](/es/articles/event-coverage/2009/07-18-round-10-pairings)
+[12](/en/articles/event-coverage/2009/07-18-round-12-pairings-2) [11](/en/articles/event-coverage/2009/07-18-round-11-pairings-2) [10](/en/articles/event-coverage/2009/07-18-round-10-pairings-3)
 
-[9](/es/events/2009/spnat09/round-9-pairings) [8](/es/events/2009/spnat09/round-8-pairings) [7](/es/events/2009/spnat09/round-7-pairings)6 5 4 3 2 1
+[9](/en/events/2009/spnat09/round-9-pairings) [8](/en/events/2009/spnat09/round-8-pairings) [7](/en/events/2009/spnat09/round-7-pairings)6 5 4 3 2 1
 
 Results
 
-[12](/en/articles/event-coverage/2009/07-18-round-12-results) [11](/en/articles/event-coverage/2009/07-18-round-11-results-2) [10](/es/articles/event-coverage/2009/07-18-round-10-results)
+[12](/en/articles/event-coverage/2009/07-18-round-12-results) [11](/en/articles/event-coverage/2009/07-18-round-11-results-2) [10](/en/articles/event-coverage/2009/07-18-round-10-results-2)
 
-[9](/es/events/2009/spnat09/round-9-results) [8](/es/events/2009/spnat09/round-8-results) [7](/es/events/2009/spnat09/round-7-results) [6](/es/events/2009/spnat09/round-6-results) [5](/es/events/2009/spnat09/round-5-results) [4](/es/events/2009/spnat09/round-4-results) [3](/es/events/2009/spnat09/round-3-results) [2](/es/events/2009/spnat09/round-2-results) [1](/es/events/2009/spnat09/round-1-results)
+[9](/en/events/2009/spnat09/round-9-results) [8](/en/events/2009/spnat09/round-8-results) [7](/en/events/2009/spnat09/round-7-results) [6](/en/events/2009/spnat09/round-6-results) [5](/en/events/2009/spnat09/round-5-results) [4](/en/events/2009/spnat09/round-4-results) [3](/en/events/2009/spnat09/round-3-results) [2](/en/events/2009/spnat09/round-2-results) [1](/en/events/2009/spnat09/round-1-results)
 
 Standings
 
-[12](/es/events/2009/spnat09/round-12-standings) [11](/es/events/2009/spnat09/round-11-standings) [10](/es/events/2009/spnat09/round-10-standings)
+[12](/en/events/2009/spnat09/round-12-standings) [11](/en/events/2009/spnat09/round-11-standings) [10](/en/events/2009/spnat09/round-10-standings)
 
-[9](/es/events/2009/spnat09/round-9-standings) [8](/es/events/2009/spnat09/round-8-standings) [7](/es/events/2009/spnat09/round-7-standings) [6](/es/events/2009/spnat09/round-6-standings) [5](/es/events/2009/spnat09/round-5-standings) [4](/es/events/2009/spnat09/round-4-standings) [3](/es/events/2009/spnat09/round-3-standings) [2](/es/events/2009/spnat09/round-2-standings) [1](/es/events/2009/spnat09/round-1-standings)
+[9](/en/events/2009/spnat09/round-9-standings) [8](/en/events/2009/spnat09/round-8-standings) [7](/en/events/2009/spnat09/round-7-standings) [6](/en/events/2009/spnat09/round-6-standings) [5](/en/events/2009/spnat09/round-5-standings) [4](/en/events/2009/spnat09/round-4-standings) [3](/en/events/2009/spnat09/round-3-standings) [2](/en/events/2009/spnat09/round-2-standings) [1](/en/events/2009/spnat09/round-1-standings)
 
 ## Ronda 10 Feature Match - Saúl Aguado vs. Enric Martí
 

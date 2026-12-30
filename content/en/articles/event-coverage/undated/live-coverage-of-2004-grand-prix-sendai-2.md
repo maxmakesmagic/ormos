@@ -53,7 +53,7 @@ render_recovery:
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Ichiro Shimura</b> (Japan)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Masashiko Morita</b> (Japan)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Yusuke Sasaki</b> (Japan)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Antoine Ruel</b> (France)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Jin Okamoto</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Toshihisa Yamanaka</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Hiroto Yasutomi</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Ippei Sogabe</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr></tr></tbody></table>
 
-(Click [here](/sna/articles/event-coverage/2004/03-21-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/03-21-final-standings) for complete final standings)
 
 At the final table, Shimura had to get through veteran player Masahiko Morita. As a part of the highly successful PS2 team with Katsuhiro Mori and Masashiro Kuroda, Morita has been an accomplished player in team formats. As far as individual achievements go, he had been to the finals of an individual Grand Prix three times prior to today without taking home the championship trophy, and this time he'll have to settle for second place once more. If the past is any indication though, it's only a matter of time until Morita clears the hurdle.
 
@@ -155,11 +155,11 @@ Masashiko Morita, 2-1
 
     *by Toby Wachter*
 
-*   [Round 9](/sna/articles/event-coverage/2004/03-20-round-9-pods): Pods
+*   [Round 9](/en/articles/event-coverage/2004/03-20-round-9-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Info](/sna/articles/event-coverage/2004/03-20-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2004/03-20-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -175,7 +175,7 @@ Masashiko Morita, 2-1
 
     *by Event Coverage Staff*
 
-*   [Decks](/dan/articles/event-coverage/2004/03-20-decks): Day 1 Undefeated Decks
+*   [Decks](/en/articles/event-coverage/2004/03-20-decks): Day 1 Undefeated Decks
 
     *by Event Coverage Staff*
 
@@ -219,7 +219,7 @@ Masashiko Morita, 2-1
 
     *by Keita Mori*
 
-*   [Info](/sna/articles/event-coverage/2004/03-19-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/03-19-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -231,22 +231,22 @@ Masashiko Morita, 2-1
 
     *by Event Coverage Staff*
 
-[Final](/sna/articles/event-coverage/2004/03-21-final-standings)
+[Final](/en/articles/event-coverage/2004/03-21-final-standings)
 
 Pairings
 
-[14](/sna/articles/event-coverage/2004/03-21-round-14-pairings) [13](/sna/articles/event-coverage/2004/03-21-round-13-pairings) [12](/sna/articles/event-coverage/2004/03-20-round-12-pairings) [11](/sna/articles/event-coverage/2004/03-20-round-11-pairings) [10](/sna/articles/event-coverage/2004/03-20-round-10-pairings) [9](/sna/articles/event-coverage/2004/03-20-round-9-pairings)
+[14](/en/articles/event-coverage/2004/03-21-round-14-pairings) [13](/en/articles/event-coverage/2004/03-21-round-13-pairings) [12](/en/articles/event-coverage/2004/03-20-round-12-pairings) [11](/en/articles/event-coverage/2004/03-20-round-11-pairings) [10](/en/articles/event-coverage/2004/03-20-round-10-pairings) [9](/en/articles/event-coverage/2004/03-20-round-9-pairings)
 
-[8](/sna/articles/event-coverage/2004/03-20-round-8-pairings) [7](/sna/articles/event-coverage/2004/03-20-round-7-pairings) [6](/sna/articles/event-coverage/2004/03-20-round-6-pairings) [5](/tgl/articles/event-coverage/2004/03-19-round-5-pairings) [4](https://web.archive.org/web/20220629191800/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2004-03-19) [3](/tgl/articles/event-coverage/2004/03-19-round-3-pairings) [2](/tgl/articles/event-coverage/2004/03-19-round-2-pairings) [1](/sna/articles/event-coverage/2004/03-19-round-1-pairings)
+[8](/en/articles/event-coverage/2004/03-20-round-8-pairings) [7](/en/articles/event-coverage/2004/03-20-round-7-pairings) [6](/en/articles/event-coverage/2004/03-20-round-6-pairings) [5](/en/articles/event-coverage/2004/03-19-round-5-pairings) [4](https://web.archive.org/web/20220629191800/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2004-03-19) [3](/en/articles/event-coverage/2004/03-19-round-3-pairings) [2](/en/articles/event-coverage/2004/03-19-round-2-pairings) [1](/en/articles/event-coverage/2004/03-19-round-1-pairings)
 
 Results
 
-[14](/sna/articles/event-coverage/2004/03-21-round-14-results) [13](/sna/articles/event-coverage/2004/03-21-round-13-results) [12](/sna/articles/event-coverage/2004/03-21-round-12-results) [11](/sna/articles/event-coverage/2004/03-20-round-11-results) [10](/sna/articles/event-coverage/2004/03-20-round-10-results) [9](/sna/articles/event-coverage/2004/03-20-round-9-results)
+[14](/en/articles/event-coverage/2004/03-21-round-14-results) [13](/en/articles/event-coverage/2004/03-21-round-13-results) [12](/en/articles/event-coverage/2004/03-21-round-12-results) [11](/en/articles/event-coverage/2004/03-20-round-11-results) [10](/en/articles/event-coverage/2004/03-20-round-10-results) [9](/en/articles/event-coverage/2004/03-20-round-9-results)
 
-[8](/sna/articles/event-coverage/2004/03-20-round-8-results) [7](/sna/articles/event-coverage/2004/03-20-round-7-results) [6](/sna/articles/event-coverage/2004/03-20-round-6-results) [5](/tgl/articles/event-coverage/2004/03-20-round-5-results) [4](/tgl/articles/event-coverage/2004/03-19-round-4-results) [3](/tgl/articles/event-coverage/2004/03-19-round-3-results) [2](/tgl/articles/event-coverage/2004/03-19-round-2-results) [1](/tgl/articles/event-coverage/2004/03-19-round-1-results)
+[8](/en/articles/event-coverage/2004/03-20-round-8-results) [7](/en/articles/event-coverage/2004/03-20-round-7-results) [6](/en/articles/event-coverage/2004/03-20-round-6-results) [5](/en/articles/event-coverage/2004/03-20-round-5-results) [4](/en/articles/event-coverage/2004/03-19-round-4-results) [3](/en/articles/event-coverage/2004/03-19-round-3-results) [2](/en/articles/event-coverage/2004/03-19-round-2-results) [1](/en/articles/event-coverage/2004/03-19-round-1-results)
 
 Standings
 
-[14](/sna/articles/event-coverage/2004/03-21-round-14-standings) [13](/sna/articles/event-coverage/2004/03-21-round-13-standings) [12](/sna/articles/event-coverage/2004/03-21-round-12-standings) [11](/sna/articles/event-coverage/2004/03-20-round-11-standings) [10](/sna/articles/event-coverage/2004/03-20-round-10-standings) [9](/sna/articles/event-coverage/2004/03-20-round-9-standings)
+[14](/en/articles/event-coverage/2004/03-21-round-14-standings) [13](/en/articles/event-coverage/2004/03-21-round-13-standings) [12](/en/articles/event-coverage/2004/03-21-round-12-standings) [11](/en/articles/event-coverage/2004/03-20-round-11-standings) [10](/en/articles/event-coverage/2004/03-20-round-10-standings) [9](/en/articles/event-coverage/2004/03-20-round-9-standings)
 
-[8](/sna/articles/event-coverage/2004/03-20-round-8-standings) [7](/sna/articles/event-coverage/2004/03-20-round-7-standings) [6](/sna/articles/event-coverage/2004/03-20-round-6-standings) [5](/sna/articles/event-coverage/2004/03-20-round-5-standings) [4](/sna/articles/event-coverage/2004/03-19-round-4-standings) [3](/sna/articles/event-coverage/2004/03-19-round-3-standings) [2](/sna/articles/event-coverage/2004/03-19-round-2-standings) [1](/sna/articles/event-coverage/2004/03-19-round-1-standings)
+[8](/en/articles/event-coverage/2004/03-20-round-8-standings) [7](/en/articles/event-coverage/2004/03-20-round-7-standings) [6](/en/articles/event-coverage/2004/03-20-round-6-standings) [5](/en/articles/event-coverage/2004/03-20-round-5-standings) [4](/en/articles/event-coverage/2004/03-19-round-4-standings) [3](/en/articles/event-coverage/2004/03-19-round-3-standings) [2](/en/articles/event-coverage/2004/03-19-round-2-standings) [1](/en/articles/event-coverage/2004/03-19-round-1-standings)

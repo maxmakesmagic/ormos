@@ -177,25 +177,25 @@ Shouta Yasooka, 2-0
 
 ## pairings, results, standings
 
-[Final](/es/articles/event-coverage/2008/08-29-grand-prix-manila-final-standings)
+[Final](/en/articles/event-coverage/2008/08-29-grand-prix-manila-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2008/08-29-pairings-round-14) [13](/en/articles/event-coverage/2008/08-29-pairings-round-13) [12](/en/articles/event-coverage/2008/08-29-pairings-round-12) [11](/en/articles/event-coverage/2008/08-29-pairings-round-11) [10](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-10-2008-08-29-0)
 
-[9](/en/articles/event-coverage/2008/08-29-pairings-round-9) [8](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-8-2008-08-29-0) [7](/es/events/2008/gpman08/pairings-round-7) [6](/it/articles/event-coverage/2008/08-29-pairings-round-6) [5](/es/events/2008/gpman08/pairings-round-5) [4](/es/events/2008/gpman08/pairings-round-4) [3](/es/events/2008/gpman08/pairings-round-3) [2](/it/articles/event-coverage/2008/08-29-round-2-pairings) [1](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2008-08-29)
+[9](/en/articles/event-coverage/2008/08-29-pairings-round-9) [8](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-8-2008-08-29-0) [7](/en/events/2008/gpman08/pairings-round-7) [6](/en/articles/event-coverage/2008/08-29-pairings-round-6) [5](/en/events/2008/gpman08/pairings-round-5) [4](/en/events/2008/gpman08/pairings-round-4) [3](/en/events/2008/gpman08/pairings-round-3) [2](/en/articles/event-coverage/2008/08-29-round-2-pairings) [1](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2008-08-29)
 
 Results
 
 [14](/en/articles/event-coverage/2008/08-29-results-round-14) [13](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-13-2008-08-29-0) [12](/en/articles/event-coverage/2008/08-29-results-round-12) [11](/en/articles/event-coverage/2008/08-29-results-round-11) [10](/en/articles/event-coverage/2008/08-29-results-round-10)
 
-[9](/en/articles/event-coverage/2008/08-29-results-round-9) [8](/es/events/2008/gpman08/results-round-8) [7](/es/events/2008/gpman08/results-round-7) [6](/it/articles/event-coverage/2008/08-29-results-round-6) [5](/es/events/2008/gpman08/results-round-5) [4](/es/events/2008/gpman08/results-round-4) [3](/it/articles/event-coverage/2008/08-29-results-round-3) [2](/it/articles/event-coverage/2008/08-29-results-round-2) [1](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-1-2008-08-29-0)
+[9](/en/articles/event-coverage/2008/08-29-results-round-9) [8](/en/events/2008/gpman08/results-round-8) [7](/en/events/2008/gpman08/results-round-7) [6](/en/articles/event-coverage/2008/08-29-results-round-6) [5](/en/events/2008/gpman08/results-round-5) [4](/en/events/2008/gpman08/results-round-4) [3](/en/articles/event-coverage/2008/08-29-results-round-3) [2](/en/articles/event-coverage/2008/08-29-results-round-2) [1](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-1-2008-08-29-0)
 
 Standings
 
-[14](/es/articles/event-coverage/2008/08-29-standings-round-14) [13](/es/events/2008/gpman08/standings-round-13) [12](/es/events/2008/gpman08/standings-round-12) [11](/es/events/2008/gpman08/standings-round-11) [10](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-10-2008-08-29-0)
+[14](/en/articles/event-coverage/2008/08-29-standings-round-14) [13](/en/events/2008/gpman08/standings-round-13) [12](/en/events/2008/gpman08/standings-round-12) [11](/en/events/2008/gpman08/standings-round-11) [10](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-10-2008-08-29-0)
 
-[9](/es/events/2008/gpman08/standings-round-9) [8](/es/events/2008/gpman08/standings-round-8) [7](/es/events/2008/gpman08/standings-round-7) [6](/es/events/2008/gpman08/standings-round-6) [5](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-5-2008-08-29-0) [4](/es/events/2008/gpman08/standings-round-4) [3](/es/events/2008/gpman08/standings-round-3) [2](/es/events/2008/gpman08/standings-round-2) [1](/es/events/2008/gpman08/standings-round-1)
+[9](/en/events/2008/gpman08/standings-round-9) [8](/en/events/2008/gpman08/standings-round-8) [7](/en/events/2008/gpman08/standings-round-7) [6](/en/events/2008/gpman08/standings-round-6) [5](https://web.archive.org/web/20200818202116/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-5-2008-08-29-0) [4](/en/events/2008/gpman08/standings-round-4) [3](/en/events/2008/gpman08/standings-round-3) [2](/en/events/2008/gpman08/standings-round-2) [1](/en/events/2008/gpman08/standings-round-1)
 
   
 

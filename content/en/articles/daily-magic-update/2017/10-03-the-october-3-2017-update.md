@@ -127,7 +127,7 @@ Further down the list, Brian Braun-Duin positively leapt up six places for the b
 
 # Deck of the Day
 
-1.  [SaffronOlive's Blue-Black Pirate God](/dan/events/2017/competitive-standard-constructed-league-2017-10-02/competitive-standard-constructed-league)
+1.  [SaffronOlive's Blue-Black Pirate God](/en/events/2017/competitive-standard-constructed-league-2017-10-02/competitive-standard-constructed-league)
 
 Seth (probably better known as SaffronOlive) took one of his brews—in this case a blue-black Pirates deck featuring [The Scarab God](https://web.archive.org/web/20171003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God)—to 5-0 in a Competitive Standard League. Naturally, the internet greatly enjoyed this, but is he on to something?
 

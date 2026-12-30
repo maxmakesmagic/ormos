@@ -88,15 +88,15 @@ How's this for a full menu of **Magic** decks? Let's start with *Scars of Mirrod
     *   [Santa Rosa, California](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-outer-planes-comics-and-games-santa-rosa-california): Outer Planes Comics & Games
     *   [Norwich, Connecticut](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-arkham-asylum-norwich-connecticut): Arkham Asylum
     *   [Lindenhurst, Illinois](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-xtreme-games-lindenhurst-illinois): Xtreme Games
-    *   [Hiawatha, Iowa](/dan/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-battlezone-games-hiawatha-iowa): Battlezone Games
-    *   [Louisville, Kentucky](/nob/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-something-to-do-louisville-kentucky): Something To Do
+    *   [Hiawatha, Iowa](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-battlezone-games-hiawatha-iowa): Battlezone Games
+    *   [Louisville, Kentucky](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-something-to-do-louisville-kentucky): Something To Do
     *   [Havre de Grace, Maryland](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-washington-street-books-havre-de-grace-maryland): Washington Street Books
     *   [Poplar Bluff, Missouri](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-zani-coins-and-collectibles-poplar-bluff-missouri): Zani Comics and Collectibles
     *   [Las Vegas, Nevada](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-little-shop-of-magic-las-vegas-nevada): Little Shop of Magic
     *   [Berea, Ohio](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-kidforce-collectibles-berea-ohio): Kidforce Collectibles
     *   [Canton, Ohio](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-universal-comics-canton-ohio): Universal Comics
     *   [Aliquippa, Pennsylvania](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-the-gamemasters-realm-aliquippa-pennsylvania): The Gamemasters Realm
-    *   [Austin, Texas](/dan/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-pats-games-austin-texas): Pat's Games
+    *   [Austin, Texas](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-pats-games-austin-texas): Pat's Games
     *   [Nepean, Ontario](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-wizards-tower-barrhaven-nepean-ontario): Wizard's Tower - Barrhaven
     *   [Zagreb, Croatia Hrvatska](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-land-of-magic-zagreb-croatia-hrvatska): Land of Magic - Zagreb
     *   [Castanet Tolosan, France](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-forges-de-lumiere-castanet-tolosan-france): Forges de Lumiere
@@ -105,7 +105,7 @@ How's this for a full menu of **Magic** decks? Let's start with *Scars of Mirrod
     *   [Liverpool, Great Britain](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-the-crown-liverpool-great-britain): The Crown
     *   [Kalamaria, Greece](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-kaissa-kalamarias-kalamaria-greece): Kaissa Kalamarias
     *   [Aulla, Italy](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-otaku-store-aulla-italy): Otaku Store
-    *   [Den Bosch, Netherlands](/dan/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-de-dobbelsteen-s-hertogenbosch-den-bosch-netherlands): De Dobbelsteen 's-Hertogenbosch
+    *   [Den Bosch, Netherlands](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-de-dobbelsteen-s-hertogenbosch-den-bosch-netherlands): De Dobbelsteen 's-Hertogenbosch
     *   [Oslo, Norway](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-outland-oslo-oslo-norway): Outland Oslo
     *   [Lodz, Poland](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-gamelord-lodz-poland): Gamelord
     *   [Évora, Portugal](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-soir-jaa-evora-portugal): Soir Jaa
@@ -114,7 +114,7 @@ How's this for a full menu of **Magic** decks? Let's start with *Scars of Mirrod
     *   [Shanghai, China](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-mozi-club-shanghai-china): Mozi Club
     *   [Chiba-shi, Japan](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-chiba-shi-min-kaikan-chiba-shi-japan): Chiba Shi-min Kaikan
     *   [Osaka-shi, Japan](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-tournament-center-maho-neko-osaka-shi-japan): Tournament Center Maho Neko
-    *   [Auckland, New Zealand](/dan/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-king-of-cards-auckland-new-zealand): King of Cards
+    *   [Auckland, New Zealand](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-king-of-cards-auckland-new-zealand): King of Cards
     *   [Quezon City, Philippines](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-alva-computer-quezon-city-philippines): Alva Computer
     *   [Quezon City, Philippines](/en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-eton-cyberpod-mall-quezon-city-philippines): Eton Cyberpod Mall
     *   [Guatemala, Guatemala](/en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-legends-and-dragons-guatemala-guatemala): Legends and Dragons

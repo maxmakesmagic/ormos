@@ -175,7 +175,7 @@ render_recovery: []
 
 [Canada National Championship](/en/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)
 
-[Japan National Championship](/tgl/articles/event-coverage/undated/2002-japan-nationals) (May 31-June 2, 2002)
+[Japan National Championship](/en/articles/event-coverage/undated/2002-japan-nationals-2) (May 31-June 2, 2002)
 
 [US National Championship](/en/articles/event-coverage/2002/05-31-2002-us-national-championship-coverage) (May 31-June 2, 2002)
 
@@ -227,7 +227,7 @@ render_recovery: []
 
 [Kuala Lumpur, Malaysia](/en/articles/event-coverage/2002/03-29-grand-prix-kuala-lumpur-coverage) (Mar. 30-31, 2002)
 
-[Barcelona, Spain](/nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)
+[Barcelona, Spain](/en/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)
 
 [Antwerp, Belgium](/en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)
 

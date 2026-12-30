@@ -48,7 +48,7 @@ render_recovery: []
 **マジック：ザ・ギャザリング プロツアー・横浜予選  
  2003 年 3 月 29-30 日**
 
-[グランプリ広島トライアル日程](/jav/events/2003/kyoto03/grand-prix-kyoto-trial-schedule)
+[グランプリ広島トライアル日程](/ja/events/2003/kyoto03/grand-prix-kyoto-trial-schedule)
 
 **マジック：ザ・ギャザリング** ® のグランプリ・トーナメント・シリーズは、プロツアー ™ への招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。
 

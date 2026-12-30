@@ -124,7 +124,7 @@ Quinton Hoover
 
 ### Side Events
 
-*   **Grand Prix–Manila Trials** ([Full List of Trials](/tgl/events/2006/manila06/grand-prix-manila))
+*   **Grand Prix–Manila Trials** ([Full List of Trials](/en/events/2006/manila06/grand-prix-manila-2))
     **Friday, March 17**: Trial starts as soon as 32 players is fill up. Maximum 32 players per Trial, single-elimination. Trial starts as soon as 32 players is fill up. The top finisher receives a third-round bye at Grand Prix–Manila and one display of *Guildpact*TM boosters. The format is *Ravnica* Block Sealed Deck. Cost: 900 peso, Registration Time: 12noon—6pm
 *   **Pro Tour– Prague Qualifier**
      **Sunday, March 19**: Registration closes at 9:45 A.M.; play begins at 10:00 A.M. The top finisher will received an invitation and a returned air ticket to Pro Tour - Prague. The format *Ravnica* Block Sealed Deck.. Cost: Peso 1000

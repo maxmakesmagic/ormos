@@ -86,18 +86,18 @@ render_recovery: []
 
 組合
 
-[1](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-pairings) [2](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-2-pairings) [3](#) [4](#) [5](#) [6](#) [7](#) 
+[1](/en/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-pairings) [2](/en/events/2009/ptkyo09/2009-pro-tourkyoto-round-2-pairings) [3](#) [4](#) [5](#) [6](#) [7](#) 
 
 [8](#) [9](#) [10](#) [11](#) [12](#) [13](#) [14](#) 
 
 結果
 
-[1](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-results) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
+[1](/en/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-results) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
 
 [8](#) [9](#) [10](#) [11](#) [12](#) [13](#) [14](#) 
 
 順位
 
-[1](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-standings) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
+[1](/en/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-standings) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
 
 [8](#) [9](#) [10](#) [11](#) [12](#) [13](#) [14](#)

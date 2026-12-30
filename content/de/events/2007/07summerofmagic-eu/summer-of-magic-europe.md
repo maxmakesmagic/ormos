@@ -51,7 +51,7 @@ render_recovery: []
 
 ### Veranstaltungsorte
 
-[**Europe**](/es/events/2007/07summerofmagic-eulocations/summer-of-magic-europe) | [**United States**](/en/events/2007/07summerofmagic-usa/summer-of-magic-locations) | [**Canada**](/en/events/2007/07summerofmagic-canada/summer-of-magic-locations)
+[**Europe**](/en/events/2007/07summerofmagic-eulocations/summer-of-magic-europe) | [**United States**](/en/events/2007/07summerofmagic-usa/summer-of-magic-locations) | [**Canada**](/en/events/2007/07summerofmagic-canada/summer-of-magic-locations)
 
 Frage einfach bei einem Veranstalter eines magischen Sommers in deiner Nähe nach, um herauszufinden, wann dort magische Sommerturniere stattfinden. 
 

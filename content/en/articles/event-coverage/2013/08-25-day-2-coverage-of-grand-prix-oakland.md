@@ -86,7 +86,7 @@ render_recovery:
 
   
 
-[Top 8 Coverage](/en/articles/event-coverage/undated/hes-back-jensen-shows-mastery-in-oakland) [Day 1 Coverage](/nl/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland) 
+[Top 8 Coverage](/en/articles/event-coverage/undated/hes-back-jensen-shows-mastery-in-oakland) [Day 1 Coverage](/en/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland) 
 
 *   **[Follow the #gpoak conversation on Twitter.](https://twitter.com/search?q=%23gpoak&src=hash)**
 
@@ -142,7 +142,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Day 1 Blog](/nl/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland)
+    [Day 1 Blog](/en/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland)
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20130825000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/Oakland13): Fact Sheet

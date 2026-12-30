@@ -174,7 +174,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/nl/events/2009/gprot09/grand-prix-rotterdam-day-one-player-list)
+    [Info](/en/events/2009/gprot09/grand-prix-rotterdam-day-one-player-list)
 
     Day 1 Player List (Blue Bracket)
 

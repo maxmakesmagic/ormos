@@ -152,11 +152,11 @@ Raphael Levy, 2-0
 
     *by Hanno Terbuyken*
 
-*   [Round 13](/it/articles/event-coverage/2006/04-09-round-13-pods): Pods
+*   [Round 13](/en/articles/event-coverage/2006/04-09-round-13-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 10](/es/articles/event-coverage/2006/04-09-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2006/04-09-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -164,7 +164,7 @@ Raphael Levy, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2006/04-09-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2006/04-09-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -180,11 +180,11 @@ Raphael Levy, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/it/articles/event-coverage/2006/04-08-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
+*   [Info](/en/articles/event-coverage/2006/04-08-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
 
     *by Event Coverage Staff*
 
-*   [Info](/pt/articles/event-coverage/2006/04-08-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
+*   [Info](/en/articles/event-coverage/2006/04-08-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
 
     *by Event Coverage Staff*
 
@@ -198,25 +198,25 @@ Raphael Levy, 2-0
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2006/04-09-final-standings)
+[Final](/en/articles/event-coverage/2006/04-09-final-standings-2)
 
 Pairings
 
-[15](/it/articles/event-coverage/2006/04-09-round-15-pairings) [14](/it/articles/event-coverage/2006/04-09-round-14-pairings) [13](/it/articles/event-coverage/2006/04-09-round-13-pairings) [12](/it/articles/event-coverage/2006/04-09-round-12-pairings) [11](/it/articles/event-coverage/2006/04-09-round-11-pairings) [10](/it/articles/event-coverage/2006/04-09-round-10-pairings)  
-[9b](/it/articles/event-coverage/2006/04-08-round-9-pairings-blue-bracket) [8b](https://web.archive.org/web/20170803164326/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-blue-bracket-2006-04-08) [7b](/it/articles/event-coverage/2006/04-08-round-7-pairings-blue-bracket) [6b](/it/articles/event-coverage/2006/04-08-round-6-pairings-blue-bracket) [5b](/it/articles/event-coverage/2006/04-08-round-5-pairings-blue-bracket) [4b](/it/articles/event-coverage/2006/04-08-round-4-pairings-blue-bracket) [3b](/it/articles/event-coverage/2006/04-08-round-3-pairings-blue-bracket) [2b](/it/articles/event-coverage/2006/04-08-round-2-pairings-blue-bracket) 1b  
-[9g](/it/articles/event-coverage/2006/04-08-round-9-pairings-green-bracket) [8g](/it/articles/event-coverage/2006/04-08-round-8-pairings-green-bracket) [7g](/it/articles/event-coverage/2006/04-08-round-7-pairings-green-bracket) [6g](/it/articles/event-coverage/2006/04-08-round-6-pairings-green-bracket) [5g](/it/articles/event-coverage/2006/04-08-round-5-pairings-green-bracket) [4g](/it/articles/event-coverage/2006/04-08-round-4-pairings-green-bracket) [3g](/it/articles/event-coverage/2006/04-08-round-3-pairings-green-bracket) [2g](/it/articles/event-coverage/2006/04-08-round-2-pairings-green-bracket) [1g](/it/articles/event-coverage/2006/04-08-round-1-pairings-green-bracket) 
+[15](/en/articles/event-coverage/2006/04-09-round-15-pairings) [14](/en/articles/event-coverage/2006/04-09-round-14-pairings) [13](/en/articles/event-coverage/2006/04-09-round-13-pairings) [12](/en/articles/event-coverage/2006/04-09-round-12-pairings) [11](/en/articles/event-coverage/2006/04-09-round-11-pairings) [10](/en/articles/event-coverage/2006/04-09-round-10-pairings)  
+[9b](/en/articles/event-coverage/2006/04-08-round-9-pairings-blue-bracket) [8b](https://web.archive.org/web/20170803164326/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-blue-bracket-2006-04-08) [7b](/en/articles/event-coverage/2006/04-08-round-7-pairings-blue-bracket) [6b](/en/articles/event-coverage/2006/04-08-round-6-pairings-blue-bracket) [5b](/en/articles/event-coverage/2006/04-08-round-5-pairings-blue-bracket) [4b](/en/articles/event-coverage/2006/04-08-round-4-pairings-blue-bracket) [3b](/en/articles/event-coverage/2006/04-08-round-3-pairings-blue-bracket) [2b](/en/articles/event-coverage/2006/04-08-round-2-pairings-blue-bracket) 1b  
+[9g](/en/articles/event-coverage/2006/04-08-round-9-pairings-green-bracket) [8g](/en/articles/event-coverage/2006/04-08-round-8-pairings-green-bracket) [7g](/en/articles/event-coverage/2006/04-08-round-7-pairings-green-bracket) [6g](/en/articles/event-coverage/2006/04-08-round-6-pairings-green-bracket) [5g](/en/articles/event-coverage/2006/04-08-round-5-pairings-green-bracket) [4g](/en/articles/event-coverage/2006/04-08-round-4-pairings-green-bracket) [3g](/en/articles/event-coverage/2006/04-08-round-3-pairings-green-bracket) [2g](/en/articles/event-coverage/2006/04-08-round-2-pairings-green-bracket) [1g](/en/articles/event-coverage/2006/04-08-round-1-pairings-green-bracket) 
 
 Results
 
-[15](/it/articles/event-coverage/2006/04-09-round-15-results) [14](/it/articles/event-coverage/2006/04-09-round-14-results) [13](/it/articles/event-coverage/2006/04-09-round-13-results) [12](/it/articles/event-coverage/2006/04-09-round-12-results) [11](/it/articles/event-coverage/2006/04-09-round-11-results) [10](/it/articles/event-coverage/2006/04-09-round-10-results)  
-[9b](/it/articles/event-coverage/2006/04-08-round-9-results-blue-bracket) [8b](/it/articles/event-coverage/2006/04-08-round-8-results-blue-bracket) [7b](/it/articles/event-coverage/2006/04-08-round-7-results-blue-bracket) [6b](/it/articles/event-coverage/2006/04-08-round-6-results-blue-bracket) [5b](/it/articles/event-coverage/2006/04-08-round-5-results-blue-bracket) [4b](/it/articles/event-coverage/2006/04-08-round-4-results-blue-bracket) [3b](/it/articles/event-coverage/2006/04-08-round-3-results-blue-bracket) [2b](/it/articles/event-coverage/2006/04-08-round-2-results-blue-bracket) [1b](/it/articles/event-coverage/2006/04-08-round-1-results-blue-bracket)  
-[9g](/it/articles/event-coverage/2006/04-08-round-9-results-green-bracket) [8g](/it/articles/event-coverage/2006/04-08-round-8-results-green-bracket) [7g](/it/articles/event-coverage/2006/04-08-round-7-results-green-bracket) [6g](/it/articles/event-coverage/2006/04-08-round-6-results-green-bracket) [5g](/it/articles/event-coverage/2006/04-08-round-5-results-green-bracket) [4g](/it/articles/event-coverage/2006/04-08-round-4-results-green-bracket) [3g](/es/articles/event-coverage/2006/04-08-round-3-results-green-bracket) [2g](/it/articles/event-coverage/2006/04-08-round-2-results-green-bracket) 1g 
+[15](/en/articles/event-coverage/2006/04-09-round-15-results) [14](/en/articles/event-coverage/2006/04-09-round-14-results) [13](/en/articles/event-coverage/2006/04-09-round-13-results) [12](/en/articles/event-coverage/2006/04-09-round-12-results) [11](/en/articles/event-coverage/2006/04-09-round-11-results) [10](/en/articles/event-coverage/2006/04-09-round-10-results)  
+[9b](/en/articles/event-coverage/2006/04-08-round-9-results-blue-bracket) [8b](/en/articles/event-coverage/2006/04-08-round-8-results-blue-bracket) [7b](/en/articles/event-coverage/2006/04-08-round-7-results-blue-bracket) [6b](/en/articles/event-coverage/2006/04-08-round-6-results-blue-bracket) [5b](/en/articles/event-coverage/2006/04-08-round-5-results-blue-bracket) [4b](/en/articles/event-coverage/2006/04-08-round-4-results-blue-bracket) [3b](/en/articles/event-coverage/2006/04-08-round-3-results-blue-bracket) [2b](/en/articles/event-coverage/2006/04-08-round-2-results-blue-bracket) [1b](/en/articles/event-coverage/2006/04-08-round-1-results-blue-bracket)  
+[9g](/en/articles/event-coverage/2006/04-08-round-9-results-green-bracket) [8g](/en/articles/event-coverage/2006/04-08-round-8-results-green-bracket) [7g](/en/articles/event-coverage/2006/04-08-round-7-results-green-bracket) [6g](/en/articles/event-coverage/2006/04-08-round-6-results-green-bracket) [5g](/en/articles/event-coverage/2006/04-08-round-5-results-green-bracket) [4g](/en/articles/event-coverage/2006/04-08-round-4-results-green-bracket) [3g](/en/articles/event-coverage/2006/04-08-round-3-results-green-bracket) [2g](/en/articles/event-coverage/2006/04-08-round-2-results-green-bracket) 1g 
 
 Standings
 
-[15](/it/articles/event-coverage/2006/04-09-round-15-standings) [14](/it/articles/event-coverage/2006/04-09-round-14-standings) [13](/it/articles/event-coverage/2006/04-09-round-13-standings) [12](/it/articles/event-coverage/2006/04-09-round-12-standings) [11](/it/articles/event-coverage/2006/04-09-round-11-standings) [10](/it/articles/event-coverage/2006/04-09-round-10-standings)  
-[9b](/it/articles/event-coverage/2006/04-08-round-9-standings-blue-bracket) [8b](/it/articles/event-coverage/2006/04-08-round-8-standings-blue-bracket) [7b](/it/articles/event-coverage/2006/04-08-round-7-standings-blue-bracket) [6b](/it/articles/event-coverage/2006/04-08-round-6-standings-blue-bracket) [5b](/it/articles/event-coverage/2006/04-08-round-5-standings-blue-bracket) [4b](/it/articles/event-coverage/2006/04-08-round-4-standings-blue-bracket) [3b](/it/articles/event-coverage/2006/04-08-round-3-standings-blue-bracket) [2b](/it/articles/event-coverage/2006/04-08-round-2-standings-blue-bracket) [1b](/it/articles/event-coverage/2006/04-08-round-1-standings-blue-bracket)  
-[9g](/it/articles/event-coverage/2006/04-08-round-9-standings-green-bracket) [8g](/it/articles/event-coverage/2006/04-08-round-8-standings-green-bracket) [7g](/it/articles/event-coverage/2006/04-08-round-7-standings-green-bracket) [6g](/it/articles/event-coverage/2006/04-08-round-6-standings-green-bracket) [5g](/it/articles/event-coverage/2006/04-08-round-5-standings-green-bracket) [4g](/it/articles/event-coverage/2006/04-08-round-4-standings-green-bracket) [3g](/it/articles/event-coverage/2006/04-08-round-3-standings-green-bracket) [2g](/it/articles/event-coverage/2006/04-08-round-2-standings-green-bracket) [1g](/it/articles/event-coverage/2006/04-08-round-1-standings-green-bracket) 
+[15](/en/articles/event-coverage/2006/04-09-round-15-standings) [14](/en/articles/event-coverage/2006/04-09-round-14-standings) [13](/en/articles/event-coverage/2006/04-09-round-13-standings) [12](/en/articles/event-coverage/2006/04-09-round-12-standings) [11](/en/articles/event-coverage/2006/04-09-round-11-standings) [10](/en/articles/event-coverage/2006/04-09-round-10-standings)  
+[9b](/en/articles/event-coverage/2006/04-08-round-9-standings-blue-bracket) [8b](/en/articles/event-coverage/2006/04-08-round-8-standings-blue-bracket) [7b](/en/articles/event-coverage/2006/04-08-round-7-standings-blue-bracket) [6b](/en/articles/event-coverage/2006/04-08-round-6-standings-blue-bracket) [5b](/en/articles/event-coverage/2006/04-08-round-5-standings-blue-bracket) [4b](/en/articles/event-coverage/2006/04-08-round-4-standings-blue-bracket) [3b](/en/articles/event-coverage/2006/04-08-round-3-standings-blue-bracket) [2b](/en/articles/event-coverage/2006/04-08-round-2-standings-blue-bracket) [1b](/en/articles/event-coverage/2006/04-08-round-1-standings-blue-bracket)  
+[9g](/en/articles/event-coverage/2006/04-08-round-9-standings-green-bracket) [8g](/en/articles/event-coverage/2006/04-08-round-8-standings-green-bracket) [7g](/en/articles/event-coverage/2006/04-08-round-7-standings-green-bracket) [6g](/en/articles/event-coverage/2006/04-08-round-6-standings-green-bracket) [5g](/en/articles/event-coverage/2006/04-08-round-5-standings-green-bracket) [4g](/en/articles/event-coverage/2006/04-08-round-4-standings-green-bracket) [3g](/en/articles/event-coverage/2006/04-08-round-3-standings-green-bracket) [2g](/en/articles/event-coverage/2006/04-08-round-2-standings-green-bracket) [1g](/en/articles/event-coverage/2006/04-08-round-1-standings-green-bracket) 
 
 ## BLOG
 

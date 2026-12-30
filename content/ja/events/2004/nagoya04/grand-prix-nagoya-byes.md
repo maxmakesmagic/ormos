@@ -53,6 +53,6 @@ render_recovery: []
 
 グランプリ名古屋のバイリストを参照するには、下記のリンクをクリックしてください。（リストは、アルファベットでの名字順でそートされています。）
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-G</a></td>&#10;<td><a href="/it/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
 バイについてのご質問は、[ロン・フォスター](https://web.archive.org/web/20050318040357/http://www.wizards.com/ron.foster@wizards.com)（日本組織化プレイマネージャー）までご連絡ください。

@@ -57,7 +57,7 @@ Eugene Harvey is American National Champion! Piloting Mike Turian's Top 8 Grand 
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1.<b>Eugene Harvey</b></td>&#10;			<td>$25,000</td>&#10;		</tr><tr><td>2.<b>Eric Franz</b></td>&#10;			<td>$12,500</td>&#10;		</tr><tr><td>3.<b>Andrew Ranks</b></td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>4.<b>Alex Borteh</b></td>&#10;			<td>$5,000</td>&#10;		</tr><tr><td>5.<b>Mike Long</b></td>&#10;			<td>$3,300</td>&#10;		</tr><tr><td>6.<b>Matthew Rubin</b></td>&#10;			<td>$3,000</td>&#10;		</tr><tr><td>7.<b>Peter Jesuale</b></td>&#10;			<td>$2,250</td>&#10;		</tr><tr><td>8.<b>Blake Quelle</b></td>&#10;			<td>$2,000</td>&#10;		</tr></tbody></table>
 
-(Click [here](/nob/articles/event-coverage/2002/06-02-2002-us-nationals-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2002/06-02-2002-us-nationals-final-standings) for complete final standings)
 
 ## top 8 bracket
 
@@ -345,7 +345,7 @@ PAIRINGS
 *   [Round 5](/en/articles/event-coverage/2002/05-31-round-5-pairings-2)
 *   [Round 4](/en/articles/event-coverage/2002/05-31-round-4-pairings-2)
 *   [Round 3](/en/articles/event-coverage/2002/05-31-round-3-pairings)
-*   [Round 2](/nob/articles/event-coverage/2002/05-31-round-2-pairings)
+*   [Round 2](/en/articles/event-coverage/2002/05-31-round-2-pairings-2)
 *   [Round 1](/en/articles/event-coverage/2002/05-31-round-1-pairings)
 
 RESULTS
@@ -365,7 +365,7 @@ RESULTS
 
 STANDINGS
 
-*   [Final Standings](/nob/articles/event-coverage/2002/06-02-2002-us-nationals-final-standings)
+*   [Final Standings](/en/articles/event-coverage/2002/06-02-2002-us-nationals-final-standings)
 *   [Round 12](/en/articles/event-coverage/2002/06-01-round-12-standings)
 *   [Round 11](/en/articles/event-coverage/2002/06-01-round-11-standings)
 *   [Round 10](/en/articles/event-coverage/2002/06-01-round-10-standings)

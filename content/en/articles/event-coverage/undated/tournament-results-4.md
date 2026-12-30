@@ -46,21 +46,21 @@ render_recovery:
 ---
 ## Pairings, Results, and Standings
 
-[FINAL STANDINGS](/nl/articles/event-coverage/2018/05-13-final-standings)
+[FINAL STANDINGS](/en/articles/event-coverage/2018/05-13-final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE: [1](/en/articles/event-coverage/2018/05-11-round-1-pairings)  [2](/nob/articles/event-coverage/2018/05-11-round-2-pairings)  [3](/nob/articles/event-coverage/2018/05-11-round-3-pairings)  [4](/en/articles/event-coverage/2018/05-11-round-4-pairings)  [5](/en/articles/event-coverage/2018/05-11-round-5-pairings)  [6](/en/articles/event-coverage/2018/05-11-round-6-pairings-2)  [7](/nob/articles/event-coverage/2018/05-11-round-7-pairings)  [8](/nob/articles/event-coverage/2018/05-11-round-8-pairings) 
+DAY ONE: [1](/en/articles/event-coverage/2018/05-11-round-1-pairings)  [2](/en/articles/event-coverage/2018/05-11-round-2-pairings-2)  [3](/en/articles/event-coverage/2018/05-11-round-3-pairings-2)  [4](/en/articles/event-coverage/2018/05-11-round-4-pairings)  [5](/en/articles/event-coverage/2018/05-11-round-5-pairings)  [6](/en/articles/event-coverage/2018/05-11-round-6-pairings-2)  [7](/en/articles/event-coverage/2018/05-11-round-7-pairings-2)  [8](/en/articles/event-coverage/2018/05-11-round-8-pairings) 
 
-DAY TWO:  [9](/en/articles/event-coverage/2018/05-11-round-9-pairings-2)  [10](/en/articles/event-coverage/2018/05-11-round-10-pairings)  [11](/nob/articles/event-coverage/2018/05-11-round-11-pairings)  [12](/it/articles/event-coverage/2018/05-11-round-12-pairings)  [13](/it/articles/event-coverage/2018/05-11-round-13-pairings)  [14](/it/articles/event-coverage/2018/05-11-round-14-pairings)  [15](/it/articles/event-coverage/2018/05-11-round-15-pairings) 
+DAY TWO:  [9](/en/articles/event-coverage/2018/05-11-round-9-pairings-2)  [10](/en/articles/event-coverage/2018/05-11-round-10-pairings)  [11](/en/articles/event-coverage/2018/05-11-round-11-pairings)  [12](/en/articles/event-coverage/2018/05-11-round-12-pairings)  [13](/en/articles/event-coverage/2018/05-11-round-13-pairings-2)  [14](/en/articles/event-coverage/2018/05-11-round-14-pairings-2)  [15](/en/articles/event-coverage/2018/05-11-round-15-pairings-2) 
 
 RESULTS
 
-DAY ONE: [1](/en/articles/event-coverage/2018/05-11-round-1-results)  [2](/en/articles/event-coverage/2018/05-11-round-2-results)  [3](/en/articles/event-coverage/2018/05-11-round-3-results)  [4](/en/articles/event-coverage/2018/05-11-round-4-results)  [5](/en/articles/event-coverage/2018/05-11-round-5-results-2)  [6](/en/articles/event-coverage/2018/05-11-round-6-results)  [7](/en/articles/event-coverage/2018/05-11-round-7-results)  [8](/it/articles/event-coverage/2018/05-11-round-8-results) 
+DAY ONE: [1](/en/articles/event-coverage/2018/05-11-round-1-results)  [2](/en/articles/event-coverage/2018/05-11-round-2-results)  [3](/en/articles/event-coverage/2018/05-11-round-3-results)  [4](/en/articles/event-coverage/2018/05-11-round-4-results)  [5](/en/articles/event-coverage/2018/05-11-round-5-results-2)  [6](/en/articles/event-coverage/2018/05-11-round-6-results)  [7](/en/articles/event-coverage/2018/05-11-round-7-results)  [8](/en/articles/event-coverage/2018/05-11-round-8-results-2) 
 
-DAY TWO:  [9](/en/articles/event-coverage/2018/05-11-round-9-results)  [10](/en/articles/event-coverage/2018/05-11-round-10-results-2)  [11](/en/articles/event-coverage/2018/05-11-round-11-results)  [12](/en/articles/event-coverage/2018/05-11-round-12-results)  [13](/en/articles/event-coverage/2018/05-11-round-13-results-2)  [14](/en/articles/event-coverage/2018/05-11-round-14-results-2)  [15](/fr/articles/event-coverage/2018/05-11-round-15-results) 
+DAY TWO:  [9](/en/articles/event-coverage/2018/05-11-round-9-results)  [10](/en/articles/event-coverage/2018/05-11-round-10-results-2)  [11](/en/articles/event-coverage/2018/05-11-round-11-results)  [12](/en/articles/event-coverage/2018/05-11-round-12-results)  [13](/en/articles/event-coverage/2018/05-11-round-13-results-2)  [14](/en/articles/event-coverage/2018/05-11-round-14-results-2)  [15](/en/articles/event-coverage/2018/05-11-round-15-results-2) 
 
 STANDINGS
 

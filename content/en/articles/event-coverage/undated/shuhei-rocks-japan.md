@@ -178,25 +178,25 @@ Kenji Tsumura
 
 ## pairings, results, standings
 
-[Final](/sna/articles/event-coverage/2009/07-18-final-standings-2009-japan-nationals)
+[Final](/en/articles/event-coverage/2009/07-18-final-standings-2009-japan-nationals)
 
 Pairings
 
-[14](/tgl/articles/event-coverage/2009/07-18-round-14-pairings) [13](https://web.archive.org/web/20211127022415/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18) [12](/tgl/events/2009/jpnat09/round-12-pairings) [11](https://web.archive.org/web/20211209002132/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2009-07-18-0) [10](/sna/articles/event-coverage/2009/07-18-round-10-pairings) [9](/tgl/events/2009/jpnat09/round-9-pairings) [8](/sna/articles/event-coverage/2009/07-18-round-8-pairings)
+[14](/en/articles/event-coverage/2009/07-18-round-14-pairings) [13](https://web.archive.org/web/20211127022415/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18) [12](/en/events/2009/jpnat09/round-12-pairings) [11](https://web.archive.org/web/20211209002132/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2009-07-18-0) [10](/en/articles/event-coverage/2009/07-18-round-10-pairings-2) [9](/en/events/2009/jpnat09/round-9-pairings) [8](/en/articles/event-coverage/2009/07-18-round-8-pairings)
 
-[7](/sna/articles/event-coverage/2009/07-18-round-7-pairings) [6](/sna/articles/event-coverage/2009/07-18-round-6-pairings) [5](/sna/articles/event-coverage/2009/07-17-round-5-pairings) [4](/sna/events/2009/jpnat09/round-4-pairings) [3](/sna/events/2009/jpnat09/round-3-pairings) [2](/sna/events/2009/jpnat09/round-2-pairings) [1](/sna/events/2009/jpnat09/round-1-pairings)
+[7](/en/articles/event-coverage/2009/07-18-round-7-pairings) [6](/en/articles/event-coverage/2009/07-18-round-6-pairings) [5](/en/articles/event-coverage/2009/07-17-round-5-pairings) [4](/en/events/2009/jpnat09/round-4-pairings) [3](/en/events/2009/jpnat09/round-3-pairings) [2](/en/events/2009/jpnat09/round-2-pairings) [1](/en/events/2009/jpnat09/round-1-pairings)
 
 Results
 
-[14](https://web.archive.org/web/20211209050554/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2009-07-17) [13](/sna/articles/event-coverage/2009/07-17-round-13-results) [12](https://web.archive.org/web/20211201163717/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2009-07-17) [11](https://web.archive.org/web/20211209113259/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2009-07-17) [10](https://web.archive.org/web/20211206210359/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2009-07-17) [9](/sna/articles/event-coverage/2009/07-17-round-9-results) [8](/sna/articles/event-coverage/2009/07-17-round-8-results)
+[14](https://web.archive.org/web/20211209050554/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2009-07-17) [13](/en/articles/event-coverage/2009/07-17-round-13-results) [12](https://web.archive.org/web/20211201163717/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2009-07-17) [11](https://web.archive.org/web/20211209113259/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2009-07-17) [10](https://web.archive.org/web/20211206210359/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2009-07-17) [9](/en/articles/event-coverage/2009/07-17-round-9-results) [8](/en/articles/event-coverage/2009/07-17-round-8-results)
 
-[7](/sna/articles/event-coverage/2009/07-17-round-7-results) [6](/sna/articles/event-coverage/2009/07-18-round-6-results) [5](/sna/articles/event-coverage/2009/07-17-round-5-results) [4](/sna/events/2009/jpnat09/round-4-results) [3](/sna/articles/event-coverage/2009/07-17-round-3-results) [2](/sna/articles/event-coverage/2009/07-17-round-2-results) [1](/sna/articles/event-coverage/2009/07-17-round-1-results)
+[7](/en/articles/event-coverage/2009/07-17-round-7-results-2) [6](/en/articles/event-coverage/2009/07-18-round-6-results) [5](/en/articles/event-coverage/2009/07-17-round-5-results-2) [4](/en/events/2009/jpnat09/round-4-results) [3](/en/articles/event-coverage/2009/07-17-round-3-results-2) [2](/en/articles/event-coverage/2009/07-17-round-2-results-2) [1](/en/articles/event-coverage/2009/07-17-round-1-results-2)
 
 Standings
 
-[14](/sna/articles/event-coverage/2009/07-18-round-14-standings) [13](/sna/articles/event-coverage/2009/07-18-round-13-standings) [12](/sna/articles/event-coverage/2009/07-18-round-12-standings) [11](/sna/articles/event-coverage/2009/07-18-round-11-standings) [10](/sna/articles/event-coverage/2009/07-18-round-10-standings) [9](/sna/articles/event-coverage/2009/07-18-round-9-standings) [8](/sna/articles/event-coverage/2009/07-18-round-8-standings)
+[14](/en/articles/event-coverage/2009/07-18-round-14-standings) [13](/en/articles/event-coverage/2009/07-18-round-13-standings) [12](/en/articles/event-coverage/2009/07-18-round-12-standings-2) [11](/en/articles/event-coverage/2009/07-18-round-11-standings-2) [10](/en/articles/event-coverage/2009/07-18-round-10-standings-2) [9](/en/articles/event-coverage/2009/07-18-round-9-standings-2) [8](/en/articles/event-coverage/2009/07-18-round-8-standings-2)
 
-[7](/sna/articles/event-coverage/2009/07-18-round-7-standings) [6](/sna/articles/event-coverage/2009/07-18-round-6-standings) [5](/sna/articles/event-coverage/2009/07-18-round-5-standings) [4](/sna/articles/event-coverage/2009/07-17-round-4-standings) [3](/sna/articles/event-coverage/2009/07-17-round-3-standings) [2](/sna/articles/event-coverage/2009/07-17-round-2-standings) [1](/sna/articles/event-coverage/2009/07-17-round-1-standings)
+[7](/en/articles/event-coverage/2009/07-18-round-7-standings) [6](/en/articles/event-coverage/2009/07-18-round-6-standings) [5](/en/articles/event-coverage/2009/07-18-round-5-standings) [4](/en/articles/event-coverage/2009/07-17-round-4-standings-2) [3](/en/articles/event-coverage/2009/07-17-round-3-standings-2) [2](/en/articles/event-coverage/2009/07-17-round-2-standings-3) [1](/en/articles/event-coverage/2009/07-17-round-1-standings-3)
 
 ## Top 8 Player profiles
 

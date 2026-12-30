@@ -1175,27 +1175,27 @@ Article Coverage [Video Coverage](https://www.twitch.tv/videos/133401220?collect
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/it/events/2017/gpsa17/final-standings)
+[FINAL STANDINGS](/en/events/2017/gpsa17/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/en/events/2017/gpsa17/round-1-pairings)  [2](https://web.archive.org/web/20171030224823/https://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01)  [3](/nob/events/2017/gpsa17/round-3-pairings)  [4](/en/events/2017/gpsa17/round-4-pairings)  [5](/en/events/2017/gpsa17/round-5-pairings)  [6](https://web.archive.org/web/20170726230800/http://edit.magic.wizards.com/en/events/coverage/gpsa17/round-6-pairings-2017-04-01)  [7](/en/events/2017/gpsa17/round-7-pairings)  [8](/en/events/2017/gpsa17/round-8-pairings)  [9](/en/events/2017/gpsa17/round-9-pairings) 
+DAY ONE:   [1](/en/events/2017/gpsa17/round-1-pairings)  [2](https://web.archive.org/web/20171030224823/https://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01)  [3](/en/events/2017/gpsa17/round-3-pairings)  [4](/en/events/2017/gpsa17/round-4-pairings)  [5](/en/events/2017/gpsa17/round-5-pairings)  [6](https://web.archive.org/web/20170726230800/http://edit.magic.wizards.com/en/events/coverage/gpsa17/round-6-pairings-2017-04-01)  [7](/en/events/2017/gpsa17/round-7-pairings)  [8](/en/events/2017/gpsa17/round-8-pairings)  [9](/en/events/2017/gpsa17/round-9-pairings) 
 
-DAY TWO:   [10](/de/events/2017/gpsa17/round-10-pairings) [11](/de/events/2017/gpsa17/round-11-pairings)  [12](/de/events/2017/gpsa17/round-12-pairings)  [13](/de/events/2017/gpsa17/round-13-pairings)  [14](https://web.archive.org/web/20171031000322/https://magic.wizards.com/en/events/coverage/gpsa17/round-14-pairings-2017-04-02) 
+DAY TWO:   [10](/en/events/2017/gpsa17/round-10-pairings) [11](/en/events/2017/gpsa17/round-11-pairings)  [12](/en/events/2017/gpsa17/round-12-pairings)  [13](/en/events/2017/gpsa17/round-13-pairings)  [14](https://web.archive.org/web/20171031000322/https://magic.wizards.com/en/events/coverage/gpsa17/round-14-pairings-2017-04-02) 
 
 RESULTS
 
-DAY ONE:   [1](/en/events/2017/gpsa17/round-1-results)  [2](https://web.archive.org/web/20170808034057/http://magic.wizards.com/en/events/coverage/gpsa17/round-2-results-2017-04-01)  [3](/en/events/2017/gpsa17/round-3-results)  [4](/en/events/2017/gpsa17/round-4-results)  [5](/en/events/2017/gpsa17/round-5-results)  [6](/nob/events/2017/gpsa17/round-6-results)  [7](/en/events/2017/gpsa17/round-7-results)  [8](/de/events/2017/gpsa17/round-8-results)  [9](/de/events/2017/gpsa17/round-9-results) 
+DAY ONE:   [1](/en/events/2017/gpsa17/round-1-results)  [2](https://web.archive.org/web/20170808034057/http://magic.wizards.com/en/events/coverage/gpsa17/round-2-results-2017-04-01)  [3](/en/events/2017/gpsa17/round-3-results)  [4](/en/events/2017/gpsa17/round-4-results)  [5](/en/events/2017/gpsa17/round-5-results)  [6](/en/events/2017/gpsa17/round-6-results)  [7](/en/events/2017/gpsa17/round-7-results)  [8](/en/events/2017/gpsa17/round-8-results)  [9](/en/events/2017/gpsa17/round-9-results) 
 
-DAY TWO: [10](/de/events/2017/gpsa17/round-10-results)  [11](/de/events/2017/gpsa17/round-11-results)  [12](/de/events/2017/gpsa17/round-12-results)  [13](https://web.archive.org/web/20171030150155/https://magic.wizards.com/en/events/coverage/gpsa17/round-13-results-2017-04-02)  [14](/de/events/2017/gpsa17/round-14-results) 
+DAY TWO: [10](/en/events/2017/gpsa17/round-10-results)  [11](/en/events/2017/gpsa17/round-11-results)  [12](/en/events/2017/gpsa17/round-12-results)  [13](https://web.archive.org/web/20171030150155/https://magic.wizards.com/en/events/coverage/gpsa17/round-13-results-2017-04-02)  [14](/en/events/2017/gpsa17/round-14-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/it/events/2017/gpsa17/round-1-standings)  [2](/it/events/2017/gpsa17/round-2-standings)  [3](/it/events/2017/gpsa17/round-3-standings)  [4](/it/events/2017/gpsa17/round-4-standings)  [5](/it/events/2017/gpsa17/round-5-standings)  [6](/it/events/2017/gpsa17/round-6-standings)  [7](/it/events/2017/gpsa17/round-7-standings)  [8](/it/events/2017/gpsa17/round-8-standings)  [9](/it/events/2017/gpsa17/round-9-standings) 
+DAY ONE:   [1](/en/events/2017/gpsa17/round-1-standings)  [2](/en/events/2017/gpsa17/round-2-standings)  [3](/en/events/2017/gpsa17/round-3-standings)  [4](/en/events/2017/gpsa17/round-4-standings)  [5](/en/events/2017/gpsa17/round-5-standings)  [6](/en/events/2017/gpsa17/round-6-standings)  [7](/en/events/2017/gpsa17/round-7-standings)  [8](/en/events/2017/gpsa17/round-8-standings)  [9](/en/events/2017/gpsa17/round-9-standings) 
 
-DAY TWO: [10](/it/events/2017/gpsa17/round-10-standings)  [11](/it/events/2017/gpsa17/round-11-standings)  [12](/de/events/2017/gpsa17/round-12-standings)  [13](/it/events/2017/gpsa17/round-13-standings)  [14](/it/events/2017/gpsa17/round-14-standings) 
+DAY TWO: [10](/en/events/2017/gpsa17/round-10-standings)  [11](/en/events/2017/gpsa17/round-11-standings)  [12](/en/events/2017/gpsa17/round-12-standings)  [13](/en/events/2017/gpsa17/round-13-standings)  [14](/en/events/2017/gpsa17/round-14-standings) 
 
 ## GRAND PRIX SAN ANTONIO DISCUSSION
 

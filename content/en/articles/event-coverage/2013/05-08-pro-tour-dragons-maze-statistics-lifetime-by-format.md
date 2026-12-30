@@ -43,7 +43,7 @@ archive_source:
   sha256: d9132736c744fe2f592a4389f39112612d2d120c453c3b5b49531e1afa975c93
 render_recovery: []
 ---
-### [By Event Type](/it/articles/event-coverage/2013/05-08-pro-tour-dragons-maze-statistics-lifetime-by-event-type) | By Format | [2012-13 Season](https://web.archive.org/web/20130508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/stats3) | [Vs. Pro Tour Field](https://web.archive.org/web/20130508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/stats4)
+### [By Event Type](/en/articles/event-coverage/2013/05-08-pro-tour-dragons-maze-statistics-lifetime-by-event-type) | By Format | [2012-13 Season](https://web.archive.org/web/20130508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/stats3) | [Vs. Pro Tour Field](https://web.archive.org/web/20130508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/stats4)
 
 These statistics show lifetime match winning percentages of players invited to Pro Tour *Dragon's Maze* by format in Pro Tour and Grand Prix events (through Grand Prix Strasbourg 2013).
 

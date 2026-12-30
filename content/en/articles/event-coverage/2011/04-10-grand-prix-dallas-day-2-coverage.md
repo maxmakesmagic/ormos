@@ -596,7 +596,7 @@ Turtenwald, who previously earned a finals appearance at Grand Prix Columbus in 
 
 [Grand Prix Minneapolis](/en/events/2009/gpmin09/dont-mess-with-the-zohar)
 
-[Grand Prix Atlanta](/nob/articles/event-coverage/2010/12-09-grand-prix-atlanta-2011-white-round-1-pairings)
+[Grand Prix Atlanta](/en/articles/event-coverage/2010/12-09-grand-prix-atlanta-2011-white-round-1-pairings)
 
 Grand Prix Dallas/Fort Worth (this weekend)
 

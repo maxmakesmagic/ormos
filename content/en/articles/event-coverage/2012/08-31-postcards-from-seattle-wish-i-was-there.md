@@ -121,7 +121,7 @@ Much like Finkel, [Brian Kibler](/en/events/2012/tpc12/player-profile-brian-kibl
 
 *Tzu Ching Kuo*
 
-[Tzu Ching Kuo](/en/events/2012/tpc12/player-profile-tzu-ching-kuo) is a name I have been aware of for the past few years, but it was not until his [last-round victory](/de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-16-results) at Pro Tour *Avacyn Restored* that he stood out from the pack. He followed that up with a commanding win at the inaugural [World *Magic* Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup). Expect to see more about this rising star in a near future column.
+[Tzu Ching Kuo](/en/events/2012/tpc12/player-profile-tzu-ching-kuo) is a name I have been aware of for the past few years, but it was not until his [last-round victory](/en/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-16-results) at Pro Tour *Avacyn Restored* that he stood out from the pack. He followed that up with a commanding win at the inaugural [World *Magic* Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup). Expect to see more about this rising star in a near future column.
 
  
 

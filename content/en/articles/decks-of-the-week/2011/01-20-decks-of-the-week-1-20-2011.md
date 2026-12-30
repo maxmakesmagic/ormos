@@ -74,7 +74,7 @@ The Extended PTQ season for Nagoya is in full swing. Ten PTQs reported Top 8 dec
     *   [Orlando, Florida](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-6)
     *   [Lenexa, Kansas](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-5)
     *   [Charlestown, Massachusetts](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-4)
-    *   [Albuquerque, New Mexico](/dan/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists)
+    *   [Albuquerque, New Mexico](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-9)
     *   [Burlington, North Carolina](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-7)
     *   [Toronto, Ontario](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-3)
     *   [Montreal, Quebec](/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-8)

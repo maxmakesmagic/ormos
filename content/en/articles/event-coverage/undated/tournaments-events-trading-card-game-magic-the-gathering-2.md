@@ -81,7 +81,7 @@ Take a trip into **Magic**'s history by reading the player profiles of each clas
 *   [Introducing the Class of 2012](/en/articles/theweekthatwas/2012/07-27-introducing-the-2012-pro-tour-hall-of-fame-class)
 *   [Feature: Hall of Fame By The Numbers](/en/articles/feature/2012/06-29-hall-of-fame-by-the-numbers)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/rules-magic-pro-tour-hall-of-fame">&#10;        <img src="https://i.ormos.uk/68/4c/684c1c709489f3539b74e89a6ac514f221dd6b5bca6c3398684913cbf8480d24.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20130709061058/http://www.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/profiles">&#10;        <img src="https://i.ormos.uk/61/c8/61c81ba11d303b0f7a1e54b79caad190d5bdc61ace0758306d6426df11dc8c18.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/features-magic-pro-tour-hall-of-fame">&#10;        <img src="https://i.ormos.uk/7f/48/7f482a0d9bf03d577d0baa668944384b19d97257a61fcb72117081453d4c104a.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/cat/articles/event-coverage/undated/multimedia-magic-pro-tour-hall-of-fame">&#10;        <img src="https://i.ormos.uk/dc/d5/dcd5a5e7a842ed354c903e2aadb3f2587622754b040736c28b0237f7ee0cd828.jpg">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/rules-magic-pro-tour-hall-of-fame">&#10;        <img src="https://i.ormos.uk/68/4c/684c1c709489f3539b74e89a6ac514f221dd6b5bca6c3398684913cbf8480d24.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20130709061058/http://www.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/profiles">&#10;        <img src="https://i.ormos.uk/61/c8/61c81ba11d303b0f7a1e54b79caad190d5bdc61ace0758306d6426df11dc8c18.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/features-magic-pro-tour-hall-of-fame">&#10;        <img src="https://i.ormos.uk/7f/48/7f482a0d9bf03d577d0baa668944384b19d97257a61fcb72117081453d4c104a.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/multimedia-magic-pro-tour-hall-of-fame">&#10;        <img src="https://i.ormos.uk/dc/d5/dcd5a5e7a842ed354c903e2aadb3f2587622754b040736c28b0237f7ee0cd828.jpg">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -102,7 +102,7 @@ Take a trip into **Magic**'s history by reading the player profiles of each clas
 *   [Event-by-Event Results of Class of 2012 Inductees](/en/articles/event-coverage/undated/12classstats-magic-pro-tour-hall-of-fame)
 *   [Selection Committee](/en/articles/event-coverage/undated/selcommittee-magic-pro-tour-hall-of-fame)
 *   [Players Committee](/en/articles/event-coverage/undated/playcommittee-magic-pro-tour-hall-of-fame)
-*   [Year-by-Year Eligibility](/de/articles/event-coverage/undated/classes-magic-pro-tour-hall-of-fame)
+*   [Year-by-Year Eligibility](/en/articles/event-coverage/undated/classes-magic-pro-tour-hall-of-fame)
 
 ### 2011 IN REVIEW
 
@@ -114,35 +114,35 @@ Take a trip into **Magic**'s history by reading the player profiles of each clas
 ### 2010 IN REVIEW
 
 *   [2010 Voting Results](/en/articles/event-coverage/undated/10results-magic-pro-tour-hall-of-fame)
-*   [Class of 2010 Ballot](/nob/articles/event-coverage/undated/2010ballot-magic-pro-tour-hall-of-fame)
+*   [Class of 2010 Ballot](/en/articles/event-coverage/undated/2010ballot-magic-pro-tour-hall-of-fame)
 *   [Statistical Breakdown of 2010 Candidates](/en/articles/event-coverage/undated/stats6-magic-pro-tour-hall-of-fame)
 *   [Event-by-Event Results of Class of 2010 Inductees](/en/articles/event-coverage/undated/10classstats-magic-pro-tour-hall-of-fame)
 
 ### 2009 IN REVIEW
 
 *   [2009 Voting Results](/en/articles/event-coverage/undated/09results-magic-pro-tour-hall-of-fame)
-*   [Class of 2009 Ballot](/nl/articles/event-coverage/undated/2009ballot-magic-pro-tour-hall-of-fame)
+*   [Class of 2009 Ballot](/en/articles/event-coverage/undated/2009ballot-magic-pro-tour-hall-of-fame)
 *   [Event-by-Event Results of Class of 2009 Inductees](/en/articles/event-coverage/undated/09classstats-magic-pro-tour-hall-of-fame)
 *   [Statistical Breakdown of 2009 Candidates](/en/articles/event-coverage/undated/stats5-magic-pro-tour-hall-of-fame)
 
 ### 2008 IN REVIEW
 
 *   [2008 Voting Results](/en/articles/event-coverage/2008/09-05-08results-magic-pro-tour-hall-of-fame)
-*   [Class of 2008 Ballot](/de/articles/event-coverage/undated/2008ballot-magic-pro-tour-hall-of-fame)
+*   [Class of 2008 Ballot](/en/articles/event-coverage/undated/2008ballot-magic-pro-tour-hall-of-fame)
 *   [Event-by-Event Results of Class of 2008 Inductees](/en/articles/event-coverage/undated/08classstats-magic-pro-tour-hall-of-fame)
 *   [Statistical Breakdown of 2008 Candidates](/en/articles/event-coverage/2008/08-06-stats4-magic-pro-tour-hall-of-fame)
 
 ### 2007 IN REVIEW
 
 *   [2007 Voting Results](/en/articles/event-coverage/2007/09-07-07results-magic-pro-tour-hall-of-fame)
-*   [Class of 2007 Ballot](/nl/articles/event-coverage/undated/2007ballot-magic-pro-tour-hall-of-fame)
+*   [Class of 2007 Ballot](/en/articles/event-coverage/undated/2007ballot-magic-pro-tour-hall-of-fame)
 *   [Event-by-Event Results of Class of 2007 Inductees](/en/articles/event-coverage/2005/09-09-07classstats-magic-pro-tour-hall-of-fame)
 *   [Statistical Breakdown of 2007 Candidates](/en/articles/event-coverage/2007/08-04-stats3-magic-pro-tour-hall-of-fame)
 
 ### 2006 IN REVIEW
 
 *   [2006 Voting Results](/en/articles/event-coverage/2005/08-01-06results-magic-pro-tour-hall-of-fame)
-*   [Class of 2006 Ballot](/nl/articles/event-coverage/undated/2006ballot-magic-pro-tour-hall-of-fame)
+*   [Class of 2006 Ballot](/en/articles/event-coverage/undated/2006ballot-magic-pro-tour-hall-of-fame)
 *   [Event-by-Event Results of Class of 2006 Inductees](/en/articles/event-coverage/2005/09-09-06classstats-magic-pro-tour-hall-of-fame)
 *   [Statistical Breakdown of 2006 Candidates](/en/articles/event-coverage/2005/06-17-stats2-magic-pro-tour-hall-of-fame)
 

@@ -1804,7 +1804,7 @@ render_recovery:
  *Gary Wise*  
  *Rob Dougherty* 
 
-そんな中、[2007年度マジック殿堂入り有資格者リスト](/nl/articles/event-coverage/undated/2007ballot-magic-pro-tour-hall-of-fame)には7名の日本人が掲載されている。そして、リストアップされた7名のうち5名がこの2007年度日本選手権へと出場している。
+そんな中、[2007年度マジック殿堂入り有資格者リスト](/en/articles/event-coverage/undated/2007ballot-magic-pro-tour-hall-of-fame)には7名の日本人が掲載されている。そして、リストアップされた7名のうち5名がこの2007年度日本選手権へと出場している。
 
 *2007年度殿堂入り候補者（日本人）*  
  *中村 聡*  

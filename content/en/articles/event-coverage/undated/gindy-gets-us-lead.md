@@ -206,13 +206,13 @@ Brad Nelson
 
 ## pairings, results, standings
 
-[Final](/nob/events/2009/usnat09/final-standings-2009-us-national-championship)
+[Final](/en/events/2009/usnat09/final-standings-2009-us-national-championship)
 
 Pairings
 
 [14](/en/articles/event-coverage/2009/07-17-round-14-pairings-2009-us-national-championship) [13](/en/articles/event-coverage/2009/07-17-round-13-pairings-2009-us-national-championship) [12](/en/events/2009/usnat09/round-12-pairings-2009-us-national-championship) [11](/en/events/2009/usnat09/round-11-pairings-2009-us-national-championship) [10](/en/events/2009/usnat09/round-10-pairings-2009-us-national-championship) [9](/en/events/2009/usnat09/round-9-pairings-2009-us-national-championship) [8](/en/events/2009/usnat09/round-8-pairings-2009-us-national-championship)
 
-[7](/nob/events/2009/usnat09/round-7-pairings-2009-us-national-championship) [6](/nob/events/2009/usnat09/round-6-pairings-2009-us-national-championship) [5](/nob/articles/event-coverage/2009/07-17-round-5-pairings-2009-us-national-championship) [4](/en/events/2009/usnat09/round-4-pairings) [3](/en/events/2009/usnat09/round-3-pairings) [2](/en/events/2009/usnat09/round-2-pairings) [1](/nob/articles/event-coverage/2009/07-17-round-1-pairings-2009-us-national-championship)
+[7](/en/events/2009/usnat09/round-7-pairings-2009-us-national-championship) [6](/en/events/2009/usnat09/round-6-pairings-2009-us-national-championship) [5](/en/articles/event-coverage/2009/07-17-round-5-pairings-2009-us-national-championship) [4](/en/events/2009/usnat09/round-4-pairings) [3](/en/events/2009/usnat09/round-3-pairings) [2](/en/events/2009/usnat09/round-2-pairings) [1](/en/articles/event-coverage/2009/07-17-round-1-pairings-2009-us-national-championship)
 
 Results
 
@@ -222,9 +222,9 @@ Results
 
 Standings
 
-[14](/nob/events/2009/usnat09/round-14-standings-2009-us-national-championship) [13](/nob/events/2009/usnat09/round-13-standings-2009-us-national-championship) [12](/nob/events/2009/usnat09/round-12-standings-2009-us-national-championship) [11](/nob/events/2009/usnat09/round-11-standings-2009-us-national-championship) [10](/nob/events/2009/usnat09/round-10-standings-2009-us-national-championship) [9](/nob/events/2009/usnat09/round-9-standings-2009-us-national-championship) [8](/nob/events/2009/usnat09/round-8-standings-2009-us-national-championship)
+[14](/en/events/2009/usnat09/round-14-standings-2009-us-national-championship) [13](/en/events/2009/usnat09/round-13-standings-2009-us-national-championship) [12](/en/events/2009/usnat09/round-12-standings-2009-us-national-championship) [11](/en/events/2009/usnat09/round-11-standings-2009-us-national-championship) [10](/en/events/2009/usnat09/round-10-standings-2009-us-national-championship) [9](/en/events/2009/usnat09/round-9-standings-2009-us-national-championship) [8](/en/events/2009/usnat09/round-8-standings-2009-us-national-championship)
 
-[7](/nob/events/2009/usnat09/round-7-standings-2009-us-national-championship) [6](/nob/events/2009/usnat09/round-6-standings-2009-us-national-championship) [5](/nob/events/2009/usnat09/round-5-standings-2009-us-national-championship) [4](/nob/events/2009/usnat09/round-4-standings-2009-us-national-championship) [3](/nob/events/2009/usnat09/round-3-standings-2009-us-national-championship) [2](/en/articles/event-coverage/2009/07-17-round-2-standings-2) [1](/en/articles/event-coverage/2009/07-17-round-1-standings-2)
+[7](/en/events/2009/usnat09/round-7-standings-2009-us-national-championship) [6](/en/events/2009/usnat09/round-6-standings-2009-us-national-championship) [5](/en/events/2009/usnat09/round-5-standings-2009-us-national-championship) [4](/en/events/2009/usnat09/round-4-standings-2009-us-national-championship) [3](/en/events/2009/usnat09/round-3-standings-2009-us-national-championship) [2](/en/articles/event-coverage/2009/07-17-round-2-standings-2) [1](/en/articles/event-coverage/2009/07-17-round-1-standings-2)
 
 ## Top 8 Player profiles
 

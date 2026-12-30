@@ -72,7 +72,7 @@ Prereleases for *Dragon's Maze* occur this weekend! If you didn't preregister fo
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
-*   [East Windsor, Connecticut](/dan/articles/event-coverage/2013/04-25-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [East Windsor, Connecticut](/en/articles/event-coverage/2013/04-25-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 *   [Toronto, Ontario](/en/articles/event-coverage/2013/04-25-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
 *   [Winnipeg, Manitoba](/en/articles/event-coverage/2013/04-25-pro-tour-theros-qualifier-season-top-8-standard-decklists)
 

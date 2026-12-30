@@ -59,7 +59,7 @@ Kai Budde wrecked Mitsios's dreams in the quarters and then went on to dispatch 
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Tobias Henke</b></td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Kai Budde</b></td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Julien Nuijten</b></td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Vasilis Fatouros</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Johannes Mitsios</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Xuan-Phi Nguyen</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Maxime Fays</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Stefano Fiore</b></td>&#10;			<td>$800</td>&#10;		</tr><tr></tr></tbody></table>
 
-(Click [here](/nl/articles/event-coverage/2004/05-30-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/05-30-final-standings) for complete final standings)
 
 Day one was unexpected but now reality had returned. For all the talk of other decks it was two Affinity decks beating two Goblin decks to set up a mirror-match final. One of them was in the hands of the best player in the world but GP Brussels wasn't about to end without a final twist in the tail.
 
@@ -247,22 +247,22 @@ Kai Budde, 2-1
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2004/05-30-final-standings)
+[Final](/en/articles/event-coverage/2004/05-30-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2004/05-30-round-14-pairings) [13](/en/articles/event-coverage/2004/05-30-round-13-pairings) [12](/en/articles/event-coverage/2004/05-30-round-12-pairings) [11](/en/articles/event-coverage/2004/05-30-round-11-pairings) [10](/en/articles/event-coverage/2004/05-30-round-10-pairings) [9](/en/articles/event-coverage/2004/05-30-round-9-pairings)
 
-[8](/de/articles/event-coverage/2004/05-29-round-8-pairings) [7](/de/articles/event-coverage/2004/05-29-round-7-pairings) [6](/de/articles/event-coverage/2004/05-29-round-6-pairings) [5](/nl/articles/event-coverage/2004/05-29-round-5-pairings) [4](/nl/articles/event-coverage/2004/05-29-round-4-pairings) [3](/nl/articles/event-coverage/2004/05-29-round-3-pairings) [2](/nl/articles/event-coverage/2004/05-29-round-2-pairings) [1](/nl/articles/event-coverage/2004/05-29-round-1-pairings)
+[8](/en/articles/event-coverage/2004/05-29-round-8-pairings) [7](/en/articles/event-coverage/2004/05-29-round-7-pairings) [6](/en/articles/event-coverage/2004/05-29-round-6-pairings) [5](/en/articles/event-coverage/2004/05-29-round-5-pairings) [4](/en/articles/event-coverage/2004/05-29-round-4-pairings) [3](/en/articles/event-coverage/2004/05-29-round-3-pairings) [2](/en/articles/event-coverage/2004/05-29-round-2-pairings) [1](/en/articles/event-coverage/2004/05-29-round-1-pairings)
 
 Results
 
 [14](/en/articles/event-coverage/2004/05-30-round-14-results) [13](/en/articles/event-coverage/2004/05-30-round-13-results) [12](/en/articles/event-coverage/2004/05-30-round-12-results) [11](/en/articles/event-coverage/2004/05-30-round-11-results) [10](/en/articles/event-coverage/2004/05-30-round-10-results) [9](/en/articles/event-coverage/2004/05-30-round-9-results)
 
-[8](/de/articles/event-coverage/2004/05-29-round-8-results) [7](/nl/articles/event-coverage/2004/05-29-round-7-results) [6](/de/articles/event-coverage/2004/05-29-round-6-results) [5](/nl/articles/event-coverage/2004/05-29-round-5-results) [4](/nl/articles/event-coverage/2004/05-29-round-4-results) [3](/nl/articles/event-coverage/2004/05-29-round-3-results) [2](/nl/articles/event-coverage/2004/05-29-round-2-results) [1](/nl/articles/event-coverage/2004/05-29-round-1-results)
+[8](/en/articles/event-coverage/2004/05-29-round-8-results) [7](/en/articles/event-coverage/2004/05-29-round-7-results) [6](/en/articles/event-coverage/2004/05-29-round-6-results) [5](/en/articles/event-coverage/2004/05-29-round-5-results) [4](/en/articles/event-coverage/2004/05-29-round-4-results) [3](/en/articles/event-coverage/2004/05-29-round-3-results) [2](/en/articles/event-coverage/2004/05-29-round-2-results) [1](/en/articles/event-coverage/2004/05-29-round-1-results)
 
 Standings
 
-[14](/nl/articles/event-coverage/2004/05-30-round-14-standings) [13](/nl/articles/event-coverage/2004/05-30-round-13-standings) [12](/nl/articles/event-coverage/2004/05-30-round-12-standings) [11](/en/articles/event-coverage/2004/05-30-round-11-standings) [10](/nl/articles/event-coverage/2004/05-30-round-10-standings) [9](/nl/articles/event-coverage/2004/05-30-round-9-standings)
+[14](/en/articles/event-coverage/2004/05-30-round-14-standings) [13](/en/articles/event-coverage/2004/05-30-round-13-standings) [12](/en/articles/event-coverage/2004/05-30-round-12-standings) [11](/en/articles/event-coverage/2004/05-30-round-11-standings) [10](/en/articles/event-coverage/2004/05-30-round-10-standings) [9](/en/articles/event-coverage/2004/05-30-round-9-standings)
 
-[8](/nl/articles/event-coverage/2004/05-29-round-8-standings) [7](/nl/articles/event-coverage/2004/05-29-round-7-standings) [6](/nl/articles/event-coverage/2004/05-29-round-6-standings) [5](/nl/articles/event-coverage/2004/05-29-round-5-standings) [4](/nl/articles/event-coverage/2004/05-29-round-4-standings) [3](/nl/articles/event-coverage/2004/05-29-round-3-standings) [2](/nl/articles/event-coverage/2004/05-29-round-2-standings) [1](/nl/articles/event-coverage/2004/05-29-round-1-standings)
+[8](/en/articles/event-coverage/2004/05-29-round-8-standings) [7](/en/articles/event-coverage/2004/05-29-round-7-standings) [6](/en/articles/event-coverage/2004/05-29-round-6-standings) [5](/en/articles/event-coverage/2004/05-29-round-5-standings) [4](/en/articles/event-coverage/2004/05-29-round-4-standings) [3](/en/articles/event-coverage/2004/05-29-round-3-standings) [2](/en/articles/event-coverage/2004/05-29-round-2-standings) [1](/en/articles/event-coverage/2004/05-29-round-1-standings)

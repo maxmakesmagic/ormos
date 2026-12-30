@@ -72,7 +72,7 @@ Welcome back to another edition of Sketches! Today we're looking at some explosi
 
 ### Artist Portfolio
 
-Artist [Wayne Reynolds](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Wayne+Reynolds%22%5D) has illustrated eighty-eight **Magic** cards along with an untold amount of [Dungeons & Dragons](/nob/articles/event-coverage/2006/06-27-2006-champs-limited) pieces. He's great!
+Artist [Wayne Reynolds](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Wayne+Reynolds%22%5D) has illustrated eighty-eight **Magic** cards along with an untold amount of [Dungeons & Dragons](/en/articles/event-coverage/2006/06-27-2006-champs-limited-28) pieces. He's great!
 
 ### Art Description
 

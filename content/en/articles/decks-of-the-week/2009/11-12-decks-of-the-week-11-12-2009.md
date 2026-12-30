@@ -81,7 +81,7 @@ Enjoy!
 
 *   [All](https://web.archive.org/web/20091112000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93san-diego-qualifying-season-top-8-decklists)
 *   [Calgary](/en/articles/event-coverage/2009/11-11-pro-toursan-diego-qualifying-season-top-8-decklists-3)
-*   [Costa Mesa](/dan/articles/event-coverage/2009/11-11-pro-toursan-diego-qualifying-season-top-8-decklists)
+*   [Costa Mesa](/en/articles/event-coverage/2009/11-11-pro-toursan-diego-qualifying-season-top-8-decklists-5)
 *   [Katy](/en/articles/event-coverage/2009/11-11-pro-toursan-diego-qualifying-season-top-8-decklists)
 *   [Lincoln](/en/articles/event-coverage/2009/11-11-pro-toursan-diego-qualifying-season-top-8-decklists-2)
 *   [Mobile](/en/articles/event-coverage/2009/11-11-pro-toursan-diego-qualifying-season-top-8-decklists-4)

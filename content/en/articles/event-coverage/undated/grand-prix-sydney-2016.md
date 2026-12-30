@@ -1048,25 +1048,25 @@ Ben Seck
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/swe/events/2016/gpsto16/final-standings)
+[FINAL STANDINGS](/en/events/2016/gpsto16/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/swe/events/2016/gpsyd16/round-1-pairings)  [2](/de/events/2016/gpsyd16/round-2-pairings)  [3](/swe/events/2016/gpsyd16/round-3-pairings)  [4](/swe/events/2016/gpsyd16/round-4-pairings)  [5](/swe/events/2016/gpsyd16/round-5-pairings)  [6](/swe/events/2016/gpsyd16/round-6-pairings)  [7](/swe/events/2016/gpsyd16/round-7-pairings)  [8](/en/events/2016/gpsyd16/round-8-pairings)  [9](/en/events/2016/gpsyd16/round-9-pairings) 
+DAY ONE:   [1](/en/events/2016/gpsyd16/round-1-pairings)  [2](/en/events/2016/gpsyd16/round-2-pairings)  [3](/en/events/2016/gpsyd16/round-3-pairings)  [4](/en/events/2016/gpsyd16/round-4-pairings)  [5](/en/events/2016/gpsyd16/round-5-pairings)  [6](/en/events/2016/gpsyd16/round-6-pairings)  [7](/en/events/2016/gpsyd16/round-7-pairings)  [8](/en/events/2016/gpsyd16/round-8-pairings)  [9](/en/events/2016/gpsyd16/round-9-pairings) 
 
 DAY TWO:   [10](/en/events/2016/gpsyd16/round-10-pairings)  [11](/en/events/2016/gpsyd16/round-11-pairings)  [12](/en/events/2016/gpsyd16/round-12-pairings)  [13](/en/events/2016/gpsyd16/round-13-pairings)  [14](/en/events/2016/gpsyd16/round-14-pairings)  [15](/en/events/2016/gpsyd16/round-15-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](/nob/events/2016/gpsyd16/round-1-results)  [2](https://web.archive.org/web/20210502230017/https://magic.wizards.com/en/events/coverage/gpsyd16/round-2-results-2016-07-30)  [3](/de/events/2016/gpsyd16/round-3-results)  [4](/swe/events/2016/gpsyd16/round-4-results)  [5](/swe/events/2016/gpsyd16/round-5-results)  [6](/swe/events/2016/gpsyd16/round-6-results)  [7](/swe/events/2016/gpsyd16/round-7-results)  [8](/en/events/2016/gpsyd16/round-8-results)  [9](/en/events/2016/gpsyd16/round-9-results) 
+DAY ONE:   [1](/en/events/2016/gpsyd16/round-1-results)  [2](https://web.archive.org/web/20210502230017/https://magic.wizards.com/en/events/coverage/gpsyd16/round-2-results-2016-07-30)  [3](/en/events/2016/gpsyd16/round-3-results)  [4](/en/events/2016/gpsyd16/round-4-results)  [5](/en/events/2016/gpsyd16/round-5-results)  [6](/en/events/2016/gpsyd16/round-6-results)  [7](/en/events/2016/gpsyd16/round-7-results)  [8](/en/events/2016/gpsyd16/round-8-results)  [9](/en/events/2016/gpsyd16/round-9-results) 
 
 DAY TWO:   [10](/en/events/2016/gpsyd16/round-10-results)  [11](/en/events/2016/gpsyd16/round-11-results)  [12](/en/events/2016/gpsyd16/round-12-results)  [13](/en/events/2016/gpsyd16/round-13-results)  [14](/en/events/2016/gpsyd16/round-14-results)  [15](/en/events/2016/gpsyd16/round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/swe/events/2016/gpsyd16/round-1-standings)  [2](/swe/events/2016/gpsyd16/round-2-standings)  [3](https://web.archive.org/web/20210502230117/https://magic.wizards.com/en/events/coverage/gpsyd16/round-3-standings-2016-07-30)  [4](https://web.archive.org/web/20210502225928/https://magic.wizards.com/en/events/coverage/gpsyd16/round-4-standings-2016-07-30)  [5](https://web.archive.org/web/20210502230015/https://magic.wizards.com/en/events/coverage/gpsyd16/round-5-standings-2016-07-30)  [6](https://web.archive.org/web/20210502225910/https://magic.wizards.com/en/events/coverage/gpsyd16/round-6-standings-2016-07-30)  [7](https://web.archive.org/web/20210502225844/https://magic.wizards.com/en/events/coverage/gpsyd16/round-7-standings-2016-07-30)  [8](https://web.archive.org/web/20210502225938/https://magic.wizards.com/en/events/coverage/gpsyd16/round-8-standings-2016-07-30)  [9](https://web.archive.org/web/20210502230120/https://magic.wizards.com/en/events/coverage/gpsyd16/round-9-standings-2016-07-30) 
+DAY ONE:   [1](/en/events/2016/gpsyd16/round-1-standings)  [2](/en/events/2016/gpsyd16/round-2-standings)  [3](https://web.archive.org/web/20210502230117/https://magic.wizards.com/en/events/coverage/gpsyd16/round-3-standings-2016-07-30)  [4](https://web.archive.org/web/20210502225928/https://magic.wizards.com/en/events/coverage/gpsyd16/round-4-standings-2016-07-30)  [5](https://web.archive.org/web/20210502230015/https://magic.wizards.com/en/events/coverage/gpsyd16/round-5-standings-2016-07-30)  [6](https://web.archive.org/web/20210502225910/https://magic.wizards.com/en/events/coverage/gpsyd16/round-6-standings-2016-07-30)  [7](https://web.archive.org/web/20210502225844/https://magic.wizards.com/en/events/coverage/gpsyd16/round-7-standings-2016-07-30)  [8](https://web.archive.org/web/20210502225938/https://magic.wizards.com/en/events/coverage/gpsyd16/round-8-standings-2016-07-30)  [9](https://web.archive.org/web/20210502230120/https://magic.wizards.com/en/events/coverage/gpsyd16/round-9-standings-2016-07-30) 
 
 DAY TWO:   [10](https://web.archive.org/web/20210502225849/https://magic.wizards.com/en/events/coverage/gpsyd16/round-10-standings-2016-07-31)  [11](https://web.archive.org/web/20210502230004/https://magic.wizards.com/en/events/coverage/gpsyd16/round-11-standings-2016-07-31)  [12](https://web.archive.org/web/20210502225949/https://magic.wizards.com/en/events/coverage/gpsyd16/round-12-standings-2016-07-31)  [13](https://web.archive.org/web/20210502230007/https://magic.wizards.com/en/events/coverage/gpsyd16/round-13-standings-2016-07-31)  [14](https://web.archive.org/web/20210502225833/https://magic.wizards.com/en/events/coverage/gpsyd16/round-14-standings-2016-07-31)  [15](https://web.archive.org/web/20210502230126/https://magic.wizards.com/en/events/coverage/gpsyd16/round-15-standings-2016-07-31) 
 

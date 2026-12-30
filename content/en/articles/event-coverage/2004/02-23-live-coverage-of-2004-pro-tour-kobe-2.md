@@ -126,7 +126,7 @@ Don't worry if you missed any of the action, all the videos are available here f
 
 <table><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td> 1.  <b>Nicolai Herzog</b> (Norway)</td><td>$30,000</td></tr><tr><td> 2.  <b>Osamu Fujita</b> (Japan)</td><td>$20,000</td></tr><tr><td> 3.  <b>Anton Jonsson</b> (Sweden)</td><td>$15,000</td></tr><tr><td> 4.  <b>Olivier Ruel</b> (France)</td><td>$13,000</td></tr><tr><td> 5.  <b>Kamiel Cornelissen</b> (Netherlands)</td><td>$9,500</td></tr><tr><td> 6.  <b>Aeo Paquette</b> (Canada)</td><td>$8,500</td></tr><tr><td> 7.  <b>Farid Meraghni</b> (France)</td><td>$7,500</td></tr><tr><td> 8.  <b>Michael Turian</b> (USA)</td><td>$6,500</td></tr></tbody></table>
 
-(Click [here](/de/events/2004/ptams04/final-standings) for complete final standings)
+(Click [here](/en/events/2004/ptams04/final-standings) for complete final standings)
 
 ## top 8 bracket
 
@@ -346,7 +346,7 @@ Osamu Fujita, 3-2
 
     *by Brian David-Marshall*
 
-*   [Info](/de/events/2004/ptams04/player-list-2): Player List
+*   [Info](/en/events/2004/ptams04/player-list-2): Player List
 
     *by Sideboard Staff*
 
@@ -474,7 +474,7 @@ Osamu Fujita, 3-2
 
     *by Josh Bennett*
 
-*   [Info](/de/events/2004/ptams04/player-list): Player List
+*   [Info](/en/events/2004/ptams04/player-list): Player List
 
     *by Sideboard Staff*
 
@@ -490,22 +490,22 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-[Final](/de/events/2004/ptams04/final-standings)
+[Final](/en/events/2004/ptams04/final-standings)
 
 Pairings
 
-[15](/de/events/2004/ptams04/round-15-pairings) [14](/nl/events/2004/ptams04/round-14-pairings) [13](/en/events/2004/ptams04/round-13-pairings) [12](/en/events/2004/ptams04/round-12-pairings) [11](/en/events/2004/ptams04/round-11-pairings) [10](/en/events/2004/ptams04/round-10-pairings) [9](/en/events/2004/ptams04/round-9-pairings) [8](/en/events/2004/ptams04/round-8-pairings) 
+[15](/en/events/2004/ptams04/round-15-pairings) [14](/en/events/2004/ptams04/round-14-pairings) [13](/en/events/2004/ptams04/round-13-pairings) [12](/en/events/2004/ptams04/round-12-pairings) [11](/en/events/2004/ptams04/round-11-pairings) [10](/en/events/2004/ptams04/round-10-pairings) [9](/en/events/2004/ptams04/round-9-pairings) [8](/en/events/2004/ptams04/round-8-pairings) 
 
-[7](/en/events/2004/ptams04/round-7-pairings) [6](/nl/events/2004/ptams04/round-6-pairings) [5](/de/events/2004/ptams04/round-5-pairings) [4](/de/events/2004/ptams04/round-4-pairings) [3](/de/events/2004/ptams04/round-3-pairings) [2](/de/events/2004/ptams04/round-2-pairings) [1](/de/events/2004/ptams04/round-1-pairings) 
+[7](/en/events/2004/ptams04/round-7-pairings) [6](/en/events/2004/ptams04/round-6-pairings) [5](/en/events/2004/ptams04/round-5-pairings) [4](/en/events/2004/ptams04/round-4-pairings) [3](/en/events/2004/ptams04/round-3-pairings) [2](/en/events/2004/ptams04/round-2-pairings) [1](/en/events/2004/ptams04/round-1-pairings) 
 
 Results
 
-[15](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res15) [14](/nl/events/2004/ptams04/round-14-results) [13](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res13) [12](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res12) [11](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res11) [10](/en/events/2004/ptams04/round-10-results) [9](/en/events/2004/ptams04/round-9-results) [8](/en/events/2004/ptams04/round-8-results) 
+[15](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res15) [14](/en/events/2004/ptams04/round-14-results) [13](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res13) [12](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res12) [11](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res11) [10](/en/events/2004/ptams04/round-10-results) [9](/en/events/2004/ptams04/round-9-results) [8](/en/events/2004/ptams04/round-8-results) 
 
-[7](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res7) [6](/nl/events/2004/ptams04/round-6-results) [5](/de/events/2004/ptams04/round-5-results) [4](/de/events/2004/ptams04/round-4-results) [3](/de/events/2004/ptams04/round-3-results) [2](/de/events/2004/ptams04/round-2-results) [1](/de/events/2004/ptams04/round-1-results) 
+[7](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res7) [6](/en/events/2004/ptams04/round-6-results) [5](/en/events/2004/ptams04/round-5-results) [4](/en/events/2004/ptams04/round-4-results) [3](/en/events/2004/ptams04/round-3-results) [2](/en/events/2004/ptams04/round-2-results) [1](/en/events/2004/ptams04/round-1-results) 
 
 Standings
 
-[15](/de/events/2004/ptams04/round-15-standings) [14](/de/events/2004/ptams04/round-14-standings) [13](/de/events/2004/ptams04/round-13-standings) [12](/de/events/2004/ptams04/round-12-standings) [11](/de/events/2004/ptams04/round-11-standings) [10](/de/events/2004/ptams04/round-10-standings) [9](/de/events/2004/ptams04/round-9-standings) [8](/de/events/2004/ptams04/round-8-standings) 
+[15](/en/events/2004/ptams04/round-15-standings) [14](/en/events/2004/ptams04/round-14-standings) [13](/en/events/2004/ptams04/round-13-standings) [12](/en/events/2004/ptams04/round-12-standings) [11](/en/events/2004/ptams04/round-11-standings) [10](/en/events/2004/ptams04/round-10-standings) [9](/en/events/2004/ptams04/round-9-standings) [8](/en/events/2004/ptams04/round-8-standings) 
 
-[7](/de/events/2004/ptams04/round-7-standings) [6](/de/events/2004/ptams04/round-6-standings) [5](/de/events/2004/ptams04/round-5-standings) [4](/de/events/2004/ptams04/round-4-standings) [3](/de/events/2004/ptams04/round-3-standings) [2](/de/events/2004/ptams04/round-2-standings) [1](/de/events/2004/ptams04/round-1-standings)
+[7](/en/events/2004/ptams04/round-7-standings) [6](/en/events/2004/ptams04/round-6-standings) [5](/en/events/2004/ptams04/round-5-standings) [4](/en/events/2004/ptams04/round-4-standings) [3](/en/events/2004/ptams04/round-3-standings) [2](/en/events/2004/ptams04/round-2-standings) [1](/en/events/2004/ptams04/round-1-standings)

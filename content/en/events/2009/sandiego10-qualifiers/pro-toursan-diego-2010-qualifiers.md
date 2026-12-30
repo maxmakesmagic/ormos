@@ -53,7 +53,7 @@ render_recovery:
 
 *   [**Magic Online** Qualifiers](/en/articles/event-coverage/undated/magic-online-pro-tour-qualifiers-san-diego-2010)
 *   [North America](/en/events/2009/sandiego10-northamerica/pro-tour-san-diego-2010-qualifiers)
-*   [Latin America](/es/events/2010/sandiego10-latinamerica/pro-tour-san-diego-2010-qualifiers)
+*   [Latin America](/en/events/2010/sandiego10-latinamerica/pro-tour-san-diego-2010-qualifiers)
 *   [Europe](https://web.archive.org/web/20130706073422/http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-europe)
 *   [Asia](/en/events/2010/sandiego10-asia/pro-tour-san-diego-2010-qualifiers)
 *   [Japan](/ja/events/2009/sandiego10-japan/pro-tour-san-diego-2010-qualifiers)

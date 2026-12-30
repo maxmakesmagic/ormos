@@ -84,7 +84,7 @@ Important Notice: Some changes have been made to the side event schedule. If you
 *   [Artist Appearances](#artists)
 *   [Side Event Schedule](#sides)
 *   [Player Contact](#contact)
-*   [Invitation List](/jav/events/2004/nagoya05/2005-pro-tournagoya)
+*   [Invitation List](/en/events/2004/nagoya05/2005-pro-tournagoya-3)
 
 ###  Tournament Location
 

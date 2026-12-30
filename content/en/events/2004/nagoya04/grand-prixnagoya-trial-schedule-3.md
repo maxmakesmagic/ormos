@@ -44,7 +44,7 @@ archive_source:
   sha256: ca07299129ec113472de48901757203648951a24bb6cbc5addc4deedbd383df3
 render_recovery: []
 ---
-[グランプリ名古屋トライアルの案内](/jav/events/2004/nagoya04/grand-prixnagoya-trial-schedule)  
+[グランプリ名古屋トライアルの案内](/en/events/2004/nagoya04/grand-prixnagoya-trial-schedule)  
 [グランプリ名古屋の案内](/en/events/2004/nagoya04/grand-prix-nagoya)
 
 *   All trials for Grand Prix—Nagoya are Standard Constructed format.

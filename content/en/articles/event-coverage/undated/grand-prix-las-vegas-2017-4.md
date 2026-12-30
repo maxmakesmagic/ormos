@@ -878,27 +878,27 @@ MIKE SIGRIST
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/dan/events/2017/gplv17/final-standings)
+[FINAL STANDINGS](/en/events/2017/gplv17/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/dan/articles/event-coverage/2017/06-16-round-1-pairings)  [2](/de/articles/event-coverage/2017/06-17-round-2-pairings)  [3](/nob/articles/event-coverage/2017/06-17-round-3-pairings)  [4](/nob/articles/event-coverage/2017/06-17-round-4-pairings)  [5](/dan/articles/event-coverage/2017/06-17-round-5-pairings)  [6](/en/articles/event-coverage/2017/06-17-round-6-pairings-2)  [7](/nob/articles/event-coverage/2017/06-17-round-7-pairings)  [8](/en/articles/event-coverage/2017/06-17-round-8-pairings)  [9](/en/articles/event-coverage/2017/06-17-round-9-pairings-2) 
+DAY ONE:   [1](/en/articles/event-coverage/2017/06-16-round-1-pairings)  [2](/en/articles/event-coverage/2017/06-17-round-2-pairings-3)  [3](/en/articles/event-coverage/2017/06-17-round-3-pairings-2)  [4](/en/articles/event-coverage/2017/06-17-round-4-pairings-2)  [5](/en/articles/event-coverage/2017/06-17-round-5-pairings-2)  [6](/en/articles/event-coverage/2017/06-17-round-6-pairings-2)  [7](/en/articles/event-coverage/2017/06-17-round-7-pairings-2)  [8](/en/articles/event-coverage/2017/06-17-round-8-pairings)  [9](/en/articles/event-coverage/2017/06-17-round-9-pairings-2) 
 
 DAY TWO:   [10](/en/articles/event-coverage/2017/06-17-round-10-pairings)  [11](/en/articles/event-coverage/2017/06-17-round-11-pairings)  [12](/en/articles/event-coverage/2017/06-17-round-12-pairings)  [13](/en/articles/event-coverage/2017/06-17-round-13-pairings)   [14](/en/articles/event-coverage/2017/06-17-round-14-pairings)   [15](/en/articles/event-coverage/2017/06-17-round-15-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](/en/articles/event-coverage/2017/06-16-round-1-results)  [2](https://web.archive.org/web/20220808190733/https://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16)  [3](https://web.archive.org/web/20220629135035/https://magic.wizards.com/en/events/coverage/gplv17-limited/round-3-results-2017-06-16)  [4](/dan/articles/event-coverage/2017/06-16-round-4-results)  [5](/en/articles/event-coverage/2017/06-16-round-5-results)  [6](/nob/articles/event-coverage/2017/06-16-round-6-results)  [7](/nob/articles/event-coverage/2017/06-16-round-7-results)  [8](/en/articles/event-coverage/2017/06-16-round-8-results)  [9](/en/articles/event-coverage/2017/06-16-round-9-results) 
+DAY ONE:   [1](/en/articles/event-coverage/2017/06-16-round-1-results)  [2](https://web.archive.org/web/20220808190733/https://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16)  [3](https://web.archive.org/web/20220629135035/https://magic.wizards.com/en/events/coverage/gplv17-limited/round-3-results-2017-06-16)  [4](/en/articles/event-coverage/2017/06-16-round-4-results)  [5](/en/articles/event-coverage/2017/06-16-round-5-results)  [6](/en/articles/event-coverage/2017/06-16-round-6-results)  [7](/en/articles/event-coverage/2017/06-16-round-7-results)  [8](/en/articles/event-coverage/2017/06-16-round-8-results)  [9](/en/articles/event-coverage/2017/06-16-round-9-results) 
 
 DAY TWO:   [10](/en/articles/event-coverage/2017/06-17-round-10-results)  [11](/en/articles/event-coverage/2017/06-17-round-11-results)  [12](/en/articles/event-coverage/2017/06-17-round-12-results)  [13](/en/articles/event-coverage/2017/06-17-round-13-results)   [14](/en/articles/event-coverage/2017/06-17-round-14-results)   [15](/en/articles/event-coverage/2017/06-17-round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/dan/articles/event-coverage/2017/06-16-round-1-standings)  [2](/dan/articles/event-coverage/2017/06-16-round-2-standings)  [3](/dan/articles/event-coverage/2017/06-16-round-3-standings)  [4](/dan/articles/event-coverage/2017/06-16-round-4-standings)  [5](/dan/articles/event-coverage/2017/06-16-round-5-standings)  [6](/dan/articles/event-coverage/2017/06-16-round-6-standings)  [7](/dan/articles/event-coverage/2017/06-16-round-7-standings)  [8](/dan/articles/event-coverage/2017/06-16-round-8-standings)  [9](/dan/articles/event-coverage/2017/06-16-round-9-standings) 
+DAY ONE:   [1](/en/articles/event-coverage/2017/06-16-round-1-standings)  [2](/en/articles/event-coverage/2017/06-16-round-2-standings)  [3](/en/articles/event-coverage/2017/06-16-round-3-standings)  [4](/en/articles/event-coverage/2017/06-16-round-4-standings)  [5](/en/articles/event-coverage/2017/06-16-round-5-standings)  [6](/en/articles/event-coverage/2017/06-16-round-6-standings)  [7](/en/articles/event-coverage/2017/06-16-round-7-standings)  [8](/en/articles/event-coverage/2017/06-16-round-8-standings)  [9](/en/articles/event-coverage/2017/06-16-round-9-standings) 
 
-DAY TWO:   [10](/dan/articles/event-coverage/2017/06-17-round-10-standings)  [11](/dan/articles/event-coverage/2017/06-17-round-11-standings)  [12](/dan/articles/event-coverage/2017/06-17-round-12-standings)  [13](/dan/articles/event-coverage/2017/06-17-round-13-standings)   [14](/dan/articles/event-coverage/2017/06-17-round-14-standings)   [15](/dan/articles/event-coverage/2017/06-17-round-15-standings) 
+DAY TWO:   [10](/en/articles/event-coverage/2017/06-17-round-10-standings-2)  [11](/en/articles/event-coverage/2017/06-17-round-11-standings-2)  [12](/en/articles/event-coverage/2017/06-17-round-12-standings)  [13](/en/articles/event-coverage/2017/06-17-round-13-standings-2)   [14](/en/articles/event-coverage/2017/06-17-round-14-standings-2)   [15](/en/articles/event-coverage/2017/06-17-round-15-standings-2) 
 
 ![Grand Prix Vegas 2017 Limited Finals](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

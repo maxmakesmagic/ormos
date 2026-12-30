@@ -51,7 +51,7 @@ Joining Fujita on the National team are Kenji Tsumura, and Shunsuke Kamei. Tsumu
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Tsuyoshi Fujita</b></td>&#10;			<td>$20,000</td>&#10;		</tr><tr><td>2. <b>Kenji Tsumura</b></td>&#10;			<td>$10,000</td>&#10;		</tr><tr><td>3. <b>Shunsuke Kamei</b></td>&#10;			<td>$5,000</td>&#10;		</tr><tr><td>4. <b>Shuhei Nakamura</b></td>&#10;			<td>$3,000</td>&#10;		</tr><tr><td>5. <b>Yoshitaka Nakano</b></td>&#10;			<td>$2,000</td>&#10;		</tr><tr><td>6. <b>Tomohiro Yokosuka</b></td>&#10;			<td>$2,000</td>&#10;		</tr><tr><td>7. <b>Makihito Mihara</b></td>&#10;			<td>$1,500</td>&#10;		</tr><tr><td>8. <b>Teruya Kakumae</b></td>&#10;			<td>$1,500</td>&#10;		</tr><tr></tr></tbody></table>
 
-(Click [here](/sna/articles/event-coverage/2004/06-13-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/06-13-final-standings-2) for complete final standings)
 
 Without a doubt, as the National Champion and the veteran on the squad, Tsuyoshi Fujita will be the leader of this year's Japanese team. He has the experience and the deckbuilding skills to be successful, and Tsumura and Kamei certainly have the talent to win on the largest stage for Magic competition. Will they be able to bring the team trophy back home to Japan? We will find out in September.
 
@@ -203,7 +203,7 @@ Kenji Tsumura, 3-1
 
     *by Toby Wachter*
 
-*   [Round 8](/sna/articles/event-coverage/2004/06-11-round-8-pods): Pods
+*   [Round 8](/en/articles/event-coverage/2004/06-11-round-8-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -235,7 +235,7 @@ Kenji Tsumura, 3-1
 
     *by Toby Wachter*
 
-*   [Round 4](/sna/articles/event-coverage/2004/06-10-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2004/06-10-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -251,7 +251,7 @@ Kenji Tsumura, 3-1
 
     *by Toby Wachter*
 
-*   [Info](/sna/articles/event-coverage/2004/06-10-day-1-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/06-10-day-1-player-list): Player List
 
     *by Event Coverage Staff*
 
@@ -265,22 +265,22 @@ Kenji Tsumura, 3-1
 
 ## pairings, results, standings
 
-[Final](/sna/articles/event-coverage/2004/06-13-final-standings)
+[Final](/en/articles/event-coverage/2004/06-13-final-standings-2)
 
 Pairings
 
-[14](/sna/articles/event-coverage/2004/06-12-round-14-pairings) [13](/sna/articles/event-coverage/2004/06-12-round-13-pairings) [12](/sna/articles/event-coverage/2004/06-12-round-12-pairings) [11](/sna/articles/event-coverage/2004/06-12-round-11-pairings) [10](/sna/articles/event-coverage/2004/06-11-round-10-pairings) [9](/sna/articles/event-coverage/2004/06-11-round-9-pairings) [8](/sna/articles/event-coverage/2004/06-11-round-8-pairings)
+[14](/en/articles/event-coverage/2004/06-12-round-14-pairings) [13](/en/articles/event-coverage/2004/06-12-round-13-pairings) [12](/en/articles/event-coverage/2004/06-12-round-12-pairings) [11](/en/articles/event-coverage/2004/06-12-round-11-pairings) [10](/en/articles/event-coverage/2004/06-11-round-10-pairings) [9](/en/articles/event-coverage/2004/06-11-round-9-pairings) [8](/en/articles/event-coverage/2004/06-11-round-8-pairings)
 
-[7](/sna/articles/event-coverage/2004/06-11-round-7-pairings) [6](/sna/articles/event-coverage/2004/06-11-round-6-pairings) [5](/sna/articles/event-coverage/2004/06-11-round-5-pairings) [4](/sna/articles/event-coverage/2004/06-10-round-4-pairings) [3](/sna/articles/event-coverage/2004/06-10-round-3-pairings) [2](/sna/articles/event-coverage/2004/06-10-round-2-pairings) [1](/sna/articles/event-coverage/2004/06-10-round-1-pairings)
+[7](/en/articles/event-coverage/2004/06-11-round-7-pairings) [6](/en/articles/event-coverage/2004/06-11-round-6-pairings) [5](/en/articles/event-coverage/2004/06-11-round-5-pairings) [4](/en/articles/event-coverage/2004/06-10-round-4-pairings) [3](/en/articles/event-coverage/2004/06-10-round-3-pairings) [2](/en/articles/event-coverage/2004/06-10-round-2-pairings) [1](/en/articles/event-coverage/2004/06-10-round-1-pairings)
 
 Results
 
-[14](/sna/articles/event-coverage/2004/06-12-round-14-results) [13](/sna/articles/event-coverage/2004/06-12-round-13-results) [12](/sna/articles/event-coverage/2004/06-12-round-12-results) [11](/sna/articles/event-coverage/2004/06-12-round-11-results) [10](/sna/articles/event-coverage/2004/06-12-round-10-results) [9](/sna/articles/event-coverage/2004/06-11-round-9-results) [8](/sna/articles/event-coverage/2004/06-11-round-8-results)
+[14](/en/articles/event-coverage/2004/06-12-round-14-results) [13](/en/articles/event-coverage/2004/06-12-round-13-results) [12](/en/articles/event-coverage/2004/06-12-round-12-results) [11](/en/articles/event-coverage/2004/06-12-round-11-results) [10](/en/articles/event-coverage/2004/06-12-round-10-results) [9](/en/articles/event-coverage/2004/06-11-round-9-results) [8](/en/articles/event-coverage/2004/06-11-round-8-results)
 
-[7](/sna/articles/event-coverage/2004/06-11-round-7-results) [6](/sna/articles/event-coverage/2004/06-11-round-6-results) [5](/sna/articles/event-coverage/2004/06-11-round-5-results) [4](/sna/articles/event-coverage/2004/06-11-round-4-results) [3](/sna/articles/event-coverage/2004/06-10-round-3-results) [2](/sna/articles/event-coverage/2004/06-10-round-2-results) [1](/sna/articles/event-coverage/2004/06-10-round-1-results)
+[7](/en/articles/event-coverage/2004/06-11-round-7-results) [6](/en/articles/event-coverage/2004/06-11-round-6-results) [5](/en/articles/event-coverage/2004/06-11-round-5-results) [4](/en/articles/event-coverage/2004/06-11-round-4-results) [3](/en/articles/event-coverage/2004/06-10-round-3-results) [2](/en/articles/event-coverage/2004/06-10-round-2-results) [1](/en/articles/event-coverage/2004/06-10-round-1-results)
 
 Standings
 
-[14](/sna/articles/event-coverage/2004/06-12-round-14-standings) [13](/sna/articles/event-coverage/2004/06-12-round-13-standings) [12](/sna/articles/event-coverage/2004/06-12-round-12-standings) [11](/sna/articles/event-coverage/2004/06-12-round-11-standings) [10](/sna/articles/event-coverage/2004/06-12-round-10-standings) [9](/sna/articles/event-coverage/2004/06-11-round-9-standings) [8](/sna/articles/event-coverage/2004/06-11-round-8-standings)
+[14](/en/articles/event-coverage/2004/06-12-round-14-standings) [13](/en/articles/event-coverage/2004/06-12-round-13-standings) [12](/en/articles/event-coverage/2004/06-12-round-12-standings) [11](/en/articles/event-coverage/2004/06-12-round-11-standings) [10](/en/articles/event-coverage/2004/06-12-round-10-standings) [9](/en/articles/event-coverage/2004/06-11-round-9-standings) [8](/en/articles/event-coverage/2004/06-11-round-8-standings)
 
-[7](/sna/articles/event-coverage/2004/06-11-round-7-standings) [6](/sna/articles/event-coverage/2004/06-11-round-6-standings) [5](/sna/articles/event-coverage/2004/06-11-round-5-standings) [4](/sna/articles/event-coverage/2004/06-11-round-4-standings) [3](/sna/articles/event-coverage/2004/06-11-round-3-standings) [2](/sna/articles/event-coverage/2004/06-10-round-2-standings) [1](/sna/articles/event-coverage/2004/06-10-round-1-standings)
+[7](/en/articles/event-coverage/2004/06-11-round-7-standings) [6](/en/articles/event-coverage/2004/06-11-round-6-standings) [5](/en/articles/event-coverage/2004/06-11-round-5-standings) [4](/en/articles/event-coverage/2004/06-11-round-4-standings) [3](/en/articles/event-coverage/2004/06-11-round-3-standings) [2](/en/articles/event-coverage/2004/06-10-round-2-standings) [1](/en/articles/event-coverage/2004/06-10-round-1-standings)

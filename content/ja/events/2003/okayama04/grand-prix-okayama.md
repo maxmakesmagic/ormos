@@ -49,7 +49,7 @@ render_recovery: []
  2004 年 1 月 24-25 日**
 
 [English Fact Sheet](/en/events/2003/okayama04/grand-prix-okayama-2)  
-[グランプリ岡山トライアル日程](/lat/events/2003/okayama04/grand-prix-okayama-trial-schedule)
+[グランプリ岡山トライアル日程](/ja/events/2003/okayama04/grand-prix-okayama-trial-schedule)
 
 **マジック：ザ・ギャザリング**のグランプリ・トーナメント・シリーズは、プロツアーへの招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。
 

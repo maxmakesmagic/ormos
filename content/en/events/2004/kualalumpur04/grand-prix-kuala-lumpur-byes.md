@@ -60,6 +60,6 @@ Rating used: Constructed, May 19, 2004
 
 To find the number of byes you have for Grand Prix-Kuala Lumpur, go to the appropriate list below (sorted by last name):
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-G</a></td>&#10;<td><a href="/it/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
 For questions about this page, please email John Grant at jgrant@wizards.com

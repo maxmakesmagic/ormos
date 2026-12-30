@@ -52,6 +52,6 @@ Here's an offer that is sure to appeal to every player: The first 20 (for Core l
 ![](http://media.wizards.com/images/magic/tcg/products/m14/EN_BuyABox_Promo_Card.jpg) 
 
 *   [List of participating stores (North America)](/en/articles/event-coverage/undated/magic-2014-booster-box-promotion-locations)
-*   [List of participating stores (Other)](/pt/articles/event-coverage/undated/magic-2014-booster-box-promotion-locations)
+*   [List of participating stores (Other)](/en/articles/event-coverage/undated/magic-2014-booster-box-promotion-locations-2)
 
 If you have questions or concerns, please contact Wizards at [Wizards.com/CustomerService](http://wizards.custhelp.com/), or (800) 324-6496. For all other countries, please find the global contact information at [Wizards.com/GlobalCS](https://web.archive.org/web/20130702000000/http://company.wizards.com/contactus)

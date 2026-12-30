@@ -184,47 +184,47 @@ Marco Ricci, 2-0
 
 ## pairings, results, standings
 
-[Final](/it/events/2011/gpmil11/grand-prix-milan-2011-final-standings)
+[Final](/en/events/2011/gpmil11/grand-prix-milan-2011-final-standings)
 
 Pairings
 
-[16](/it/events/2011/gpmil11/grand-prix-milan-2011-round-16-pairings) [15](/it/events/2011/gpmil11/grand-prix-milan-2011-round-15-pairings) [14](/it/events/2011/gpmil11/grand-prix-milan-2011-round-14-pairings) [13](/it/events/2011/gpmil11/grand-prix-milan-2011-round-13-pairings) [12](/it/events/2011/gpmil11/grand-prix-milan-2011-round-12-pairings) [11](/it/events/2011/gpmil11/grand-prix-milan-2011-round-11-pairings)
+[16](/en/events/2011/gpmil11/grand-prix-milan-2011-round-16-pairings) [15](/en/events/2011/gpmil11/grand-prix-milan-2011-round-15-pairings) [14](/en/events/2011/gpmil11/grand-prix-milan-2011-round-14-pairings) [13](/en/events/2011/gpmil11/grand-prix-milan-2011-round-13-pairings) [12](/en/events/2011/gpmil11/grand-prix-milan-2011-round-12-pairings) [11](/en/events/2011/gpmil11/grand-prix-milan-2011-round-11-pairings)
 
 Results
 
-[16](/it/events/2011/gpmil11/grand-prix-milan-2011-round-16-results) [15](/it/events/2011/gpmil11/grand-prix-milan-2011-round-15-results) [14](/it/events/2011/gpmil11/grand-prix-milan-2011-round-14-results) [13](/it/events/2011/gpmil11/grand-prix-milan-2011-round-13-results) [12](/it/events/2011/gpmil11/grand-prix-milan-2011-round-12-results)
+[16](/en/events/2011/gpmil11/grand-prix-milan-2011-round-16-results) [15](/en/events/2011/gpmil11/grand-prix-milan-2011-round-15-results) [14](/en/events/2011/gpmil11/grand-prix-milan-2011-round-14-results) [13](/en/events/2011/gpmil11/grand-prix-milan-2011-round-13-results) [12](/en/events/2011/gpmil11/grand-prix-milan-2011-round-12-results)
 
 Standings
 
-[16](/it/events/2011/gpmil11/grand-prix-milan-2011-round-16-standings) [15](/it/events/2011/gpmil11/grand-prix-milan-2011-round-15-standings) [14](/it/events/2011/gpmil11/grand-prix-milan-2011-round-14-standings) [13](/it/events/2011/gpmil11/grand-prix-milan-2011-round-13-standings) [12](/it/events/2011/gpmil11/grand-prix-milan-2011-round-12-standings)
+[16](/en/events/2011/gpmil11/grand-prix-milan-2011-round-16-standings) [15](/en/events/2011/gpmil11/grand-prix-milan-2011-round-15-standings) [14](/en/events/2011/gpmil11/grand-prix-milan-2011-round-14-standings) [13](/en/events/2011/gpmil11/grand-prix-milan-2011-round-13-standings) [12](/en/events/2011/gpmil11/grand-prix-milan-2011-round-12-standings)
 
 Green Bracket
 
 Pairings
 
-[10](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-10-pairings) [9](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-9-pairings) [8](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-8-pairings) [7](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-7-pairings) [6](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-6-pairings) [5](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-pairings) [4](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-4-pairings) [3](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-3-pairings) [2](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-2-pairings) [1](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-1-pairings)
+[10](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-10-pairings) [9](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-9-pairings) [8](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-8-pairings) [7](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-7-pairings) [6](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-6-pairings) [5](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-pairings) [4](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-4-pairings) [3](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-3-pairings) [2](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-2-pairings) [1](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-1-pairings)
 
 Results
 
-[10](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-10-results) [9](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-9-results) [8](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-8-results) [7](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-7-results) [6](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-6-results) [5](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-results) [4](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-4-results) [3](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-3-results) [2](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-2-results) [1](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-1-results)
+[10](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-10-results) [9](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-9-results) [8](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-8-results) [7](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-7-results) [6](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-6-results) [5](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-results) [4](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-4-results) [3](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-3-results) [2](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-2-results) [1](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-1-results)
 
 Standings
 
-[10](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-10-standings) [9](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-9-standings) [8](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-8-standings) [7](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-7-standings) [6](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-6-standings) [5](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-standings) [4](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-4-standings) [3](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-3-standings) [2](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-2-standings) [1](/it/events/2011/gpmil11/grand-prix-milan-2011-green-round-1-standings)
+[10](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-10-standings) [9](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-9-standings) [8](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-8-standings) [7](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-7-standings) [6](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-6-standings) [5](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-standings) [4](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-4-standings) [3](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-3-standings) [2](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-2-standings) [1](/en/events/2011/gpmil11/grand-prix-milan-2011-green-round-1-standings)
 
 Blue Bracket
 
 Pairings
 
-[10](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-10-pairings) [9](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-9-pairings) [8](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-pairings) [7](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-7-pairings) [6](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-pairings) [5](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-pairings) [4](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-4-pairings) [3](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-3-pairings) [2](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-pairings) [1](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-1-pairings)
+[10](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-10-pairings) [9](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-9-pairings) [8](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-pairings) [7](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-7-pairings) [6](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-pairings) [5](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-pairings) [4](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-4-pairings) [3](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-3-pairings) [2](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-pairings) [1](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-1-pairings)
 
 Results
 
-[10](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-10-results) [9](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-9-results) [8](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-results) [7](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-7-results) [6](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-results) [5](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-results) [4](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-4-results) [3](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-3-results) [2](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-results) [1](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-1-results)
+[10](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-10-results) [9](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-9-results) [8](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-results) [7](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-7-results) [6](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-results) [5](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-results) [4](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-4-results) [3](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-3-results) [2](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-results) [1](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-1-results)
 
 Standings
 
-[10](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-10-standings) [9](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-9-standings) [8](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-standings) [7](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-7-standings) [6](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-standings) [5](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-standings) [4](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-4-standings) [3](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-3-standings) [2](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-standings) [1](/it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-1-standings)
+[10](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-10-standings) [9](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-9-standings) [8](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-standings) [7](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-7-standings) [6](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-standings) [5](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-standings) [4](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-4-standings) [3](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-3-standings) [2](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-standings) [1](/en/events/2011/gpmil11/grand-prix-milan-2011-blue-round-1-standings)
 
 ## Top 8 - Draft Round-Up
 

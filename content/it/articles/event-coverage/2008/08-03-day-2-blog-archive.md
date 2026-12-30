@@ -109,7 +109,7 @@ render_recovery: []
 
     *by Event Coverage Staff*
 
-*   [Info](/it/events/2008/itnat08/day-1-playerlist): Day 1 Player List
+*   [Info](/en/events/2008/itnat08/day-1-playerlist): Day 1 Player List
 
     *by Event Coverage Staff*
 

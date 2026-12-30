@@ -84,7 +84,7 @@ You can test each decklist thanks to our [Sample Hand Generator](https://web.arc
 *   [Maryland (2 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-maryland-standard)
 *   [Massachusetts (4 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-massachusetts-standard)
 *   [Michigan (8 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-michigan-standard)
-*   [Minnesota (8 invitations)](/nob/events/2010/natqual10/2010-national-qualifiers-minnesota-standard)
+*   [Minnesota (8 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-minnesota-standard)
 *   [Mississippi (2 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-mississippi-standard)
 *   [Missouri (4 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-missouri-standard)
 *   [Montana (2 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-montana-standard)
@@ -132,7 +132,7 @@ You can test each decklist thanks to our [Sample Hand Generator](https://web.arc
 
 ### Japan: Variable invitations to Nationals
 
-*   [Osaka (5/2: 16 invitations)](/nob/events/2010/natqual10/2010-national-qualifiers-standard)
+*   [Osaka (5/2: 16 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-standard-19)
 *   [Kanto (5/8: 16 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-standard-11)
 *   [Tokai (5/9: 16 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-standard-8)
 *   [Chugoku (5/16: 8 invitations)](/en/events/2010/natqual10/2010-national-qualifiers-standard-5)

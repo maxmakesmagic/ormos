@@ -53,7 +53,7 @@ render_recovery:
 
 El Campeonato Nacional de México de **Magic: The Gathering** es un evento por invitación, abierto a todos los ciudadanos o residentes permanentes de México que reciban invitaciones al Nacional a través de los puntajes DCI o clasificando en eventos como los Clasificatorios al Nacional.
 
-*   [Invitation List](/pt/articles/event-coverage/undated/2010-national-championship-invitations)
+*   [Invitation List](/en/articles/event-coverage/undated/2010-national-championship-invitations)
 *   [Informacion de Clasificatorios al Nacional](http://www.necrotower.com/nats2011)
 
 ### Requisitos de inscripción

@@ -173,25 +173,25 @@ Stephane Gerard, 2-0
 
 ## pairings, results, standings
 
-[Final](/nob/events/2013/gpcal13/grand-prix-calgary-final-standings)
+[Final](/en/events/2013/gpcal13/grand-prix-calgary-final-standings)
 
 Pairings
 
 [14](/en/events/2013/gpcal13/grand-prix-calgary-round-14-pairings) [13](/en/events/2013/gpcal13/grand-prix-calgary-round-13-pairings) [12](/en/events/2013/gpcal13/grand-prix-calgary-round-12-pairings) [11](/en/events/2013/gpcal13/grand-prix-calgary-round-11-pairings) [10](/en/events/2013/gpcal13/grand-prix-calgary-round-10-pairings) [9](/en/events/2013/gpcal13/grand-prix-calgary-round-9-pairings)
 
-[8](/en/articles/event-coverage/2013/07-27-grand-prix-calgary-round-8-pairings) [7](/en/events/2013/gpcal13/grand-prix-calgary-round-7-pairings) [6](https://web.archive.org/web/20220809043125/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-pairings-2013-07-27) [5](/en/events/2013/gpcal13/grand-prix-calgary-round-5-pairings) [4](/nob/events/2013/gpcal13/grand-prix-calgary-round-4-pairings) [3](/nob/events/2013/gpcal13/grand-prix-calgary-round-3-pairings) [2](/nob/events/2013/gpcal13/grand-prix-calgary-round-2-pairings) [1](https://web.archive.org/web/20220811171245/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27)
+[8](/en/articles/event-coverage/2013/07-27-grand-prix-calgary-round-8-pairings) [7](/en/events/2013/gpcal13/grand-prix-calgary-round-7-pairings) [6](https://web.archive.org/web/20220809043125/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-pairings-2013-07-27) [5](/en/events/2013/gpcal13/grand-prix-calgary-round-5-pairings) [4](/en/events/2013/gpcal13/grand-prix-calgary-round-4-pairings) [3](/en/events/2013/gpcal13/grand-prix-calgary-round-3-pairings) [2](/en/events/2013/gpcal13/grand-prix-calgary-round-2-pairings) [1](https://web.archive.org/web/20220811171245/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27)
 
 Results
 
 [14](/en/articles/event-coverage/2013/07-28-grand-prix-calgary-round-14-results) [13](/en/events/2013/gpcal13/grand-prix-calgary-round-13-results) [12](/en/events/2013/gpcal13/grand-prix-calgary-round-12-results) [11](/en/events/2013/gpcal13/grand-prix-calgary-round-11-results) [10](/en/events/2013/gpcal13/grand-prix-calgary-round-10-results) [9](/en/events/2013/gpcal13/grand-prix-calgary-round-9-results)
 
-[8](/dan/articles/event-coverage/2013/07-27-grand-prix-calgary-round-8-results) [7](/en/events/2013/gpcal13/grand-prix-calgary-round-7-results) [6](https://web.archive.org/web/20220812233557/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27) [5](/en/articles/event-coverage/2013/07-27-grand-prix-calgary-round-5-results) [4](/nob/events/2013/gpcal13/grand-prix-calgary-round-4-results) [3](/nl/events/2013/gpcal13/grand-prix-calgary-round-3-results) [2](/nl/events/2013/gpcal13/grand-prix-calgary-round-2-results) [1](/nl/events/2013/gpcal13/grand-prix-calgary-round-1-results)
+[8](/en/articles/event-coverage/2013/07-27-grand-prix-calgary-round-8-results) [7](/en/events/2013/gpcal13/grand-prix-calgary-round-7-results) [6](https://web.archive.org/web/20220812233557/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27) [5](/en/articles/event-coverage/2013/07-27-grand-prix-calgary-round-5-results) [4](/en/events/2013/gpcal13/grand-prix-calgary-round-4-results) [3](/en/events/2013/gpcal13/grand-prix-calgary-round-3-results) [2](/en/events/2013/gpcal13/grand-prix-calgary-round-2-results) [1](/en/events/2013/gpcal13/grand-prix-calgary-round-1-results)
 
 Standings
 
-[14](/nob/events/2013/gpcal13/grand-prix-calgary-round-14-standings) [13](/nob/events/2013/gpcal13/grand-prix-calgary-round-13-standings) [12](/nob/events/2013/gpcal13/grand-prix-calgary-round-12-standings) [11](/nob/events/2013/gpcal13/grand-prix-calgary-round-11-standings) [10](/nob/events/2013/gpcal13/grand-prix-calgary-round-10-standings) [9](/nob/events/2013/gpcal13/grand-prix-calgary-round-9-standings)
+[14](/en/events/2013/gpcal13/grand-prix-calgary-round-14-standings) [13](/en/events/2013/gpcal13/grand-prix-calgary-round-13-standings) [12](/en/events/2013/gpcal13/grand-prix-calgary-round-12-standings) [11](/en/events/2013/gpcal13/grand-prix-calgary-round-11-standings) [10](/en/events/2013/gpcal13/grand-prix-calgary-round-10-standings) [9](/en/events/2013/gpcal13/grand-prix-calgary-round-9-standings)
 
-[8](/nob/events/2013/gpcal13/grand-prix-calgary-round-8-standings) [7](/nob/events/2013/gpcal13/grand-prix-calgary-round-7-standings) [6](/nob/events/2013/gpcal13/grand-prix-calgary-round-6-standings) [5](/nob/events/2013/gpcal13/grand-prix-calgary-round-5-standings) [4](/nob/events/2013/gpcal13/grand-prix-calgary-round-4-standings) [3](/nob/events/2013/gpcal13/grand-prix-calgary-round-3-standings) [2](/nob/events/2013/gpcal13/grand-prix-calgary-round-2-standings) [1](/nob/events/2013/gpcal13/grand-prix-calgary-round-1-standings)
+[8](/en/events/2013/gpcal13/grand-prix-calgary-round-8-standings) [7](/en/events/2013/gpcal13/grand-prix-calgary-round-7-standings) [6](/en/events/2013/gpcal13/grand-prix-calgary-round-6-standings) [5](/en/events/2013/gpcal13/grand-prix-calgary-round-5-standings) [4](/en/events/2013/gpcal13/grand-prix-calgary-round-4-standings) [3](/en/events/2013/gpcal13/grand-prix-calgary-round-3-standings) [2](/en/events/2013/gpcal13/grand-prix-calgary-round-2-standings) [1](/en/events/2013/gpcal13/grand-prix-calgary-round-1-standings)
 
 ## Top 8 Decklists
 

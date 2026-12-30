@@ -47,7 +47,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif)It was an epic finals. On one side, Masahiko Morita in his second Grand Prix finals appearance in three months. On the other, Grand Prix mainstay Alex Shvartsman in the fight for his third title. A drawn-out first game saw Morita take advantage of a mana-flood on Shvartsman's part. But then Shvartsman taught him respect in a second game that was little more than a bludgeoning. It all came down to the third game. Shvartsman was in control the whole way, but two big draws from Morita turned the tide. And just when it looked like Morita would walk away with it, Shvartsman pulled Balshan Collaborator to take the championship. Congratulations to Alex Shvartsman, Grand Prix - Fukuoka Champion!
 
-<table><tbody><tr><td><img alt="Alex Shvartsman" src="https://i.ormos.uk/1d/38/1d38e43476dcebad76377a2f0ac6ddec60e5ae81106bee50a74df63484ec9cb7.jpg"></td>&#10;			<td>&#10;			<h3>Top 8 Final Standing</h3>&#10;&#10;			<table><tbody><tr><td>1. <b>Alex Shvartsman</b></td>&#10;						<td>$2,400</td>&#10;					</tr><tr><td>2. <b>Masahiko Morita</b></td>&#10;						<td>$1,700</td>&#10;					</tr><tr><td>3. <b>Itaru Ishida</b></td>&#10;						<td>$1,200</td>&#10;					</tr><tr><td>4. <b>Jun Ishihara</b></td>&#10;						<td>$1,000</td>&#10;					</tr><tr><td>5. <b>Masashiro Kuroda</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>6. <b>Tsuyoshi Fujita</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>7. <b>Yusuke Sasaki</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>8. <b>Shuhei Nakamura</b></td>&#10;						<td>$800</td>&#10;					</tr></tbody></table><p>(Click <a href="/tgl/articles/event-coverage/2002/02-17-finals-standings">here</a> for complete final standings)</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="Alex Shvartsman" src="https://i.ormos.uk/1d/38/1d38e43476dcebad76377a2f0ac6ddec60e5ae81106bee50a74df63484ec9cb7.jpg"></td>&#10;			<td>&#10;			<h3>Top 8 Final Standing</h3>&#10;&#10;			<table><tbody><tr><td>1. <b>Alex Shvartsman</b></td>&#10;						<td>$2,400</td>&#10;					</tr><tr><td>2. <b>Masahiko Morita</b></td>&#10;						<td>$1,700</td>&#10;					</tr><tr><td>3. <b>Itaru Ishida</b></td>&#10;						<td>$1,200</td>&#10;					</tr><tr><td>4. <b>Jun Ishihara</b></td>&#10;						<td>$1,000</td>&#10;					</tr><tr><td>5. <b>Masashiro Kuroda</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>6. <b>Tsuyoshi Fujita</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>7. <b>Yusuke Sasaki</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>8. <b>Shuhei Nakamura</b></td>&#10;						<td>$800</td>&#10;					</tr></tbody></table><p>(Click <a href="/en/articles/event-coverage/2002/02-17-finals-standings">here</a> for complete final standings)</p>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -134,51 +134,51 @@ Masahiko Morita, 2-1
 
 PAIRINGS
 
-*   [Round 13](/sna/articles/event-coverage/2002/02-17-round-13-pairings)
+*   [Round 13](/en/articles/event-coverage/2002/02-17-round-13-pairings)
 *   Round 12
-*   [Round 11](/tgl/articles/event-coverage/2002/02-16-round-11-pairings)
-*   [Draft 2 Pods](/tgl/articles/event-coverage/2002/02-16-draft-1-pods)
-*   [Round 10](/tgl/articles/event-coverage/2002/02-16-round-10-pairings)
-*   [Round 9](/tgl/articles/event-coverage/2002/02-16-round-9-pairings)
-*   [Round 8](/tgl/articles/event-coverage/2002/02-16-round-8-pairings)
-*   [Draft 1 Pods](/tgl/articles/event-coverage/2002/02-16-draft-1-pods)
-*   [Round 7](/sna/articles/event-coverage/2002/02-16-round-7-pairings)
-*   [Round 6](/tgl/articles/event-coverage/2002/02-16-round-6-pairings)
-*   [Round 5](/tgl/articles/event-coverage/2002/02-16-round-5-pairings)
-*   [Round 4](/tgl/articles/event-coverage/2002/02-16-round-4-pairings)
-*   [Round 3](/tgl/articles/event-coverage/2002/02-16-round-3-pairings)
-*   [Round 2](/tgl/articles/event-coverage/2002/02-16-round-2-pairings)
+*   [Round 11](/en/articles/event-coverage/2002/02-16-round-11-pairings)
+*   [Draft 2 Pods](/en/articles/event-coverage/2002/02-16-draft-1-pods)
+*   [Round 10](/en/articles/event-coverage/2002/02-16-round-10-pairings)
+*   [Round 9](/en/articles/event-coverage/2002/02-16-round-9-pairings)
+*   [Round 8](/en/articles/event-coverage/2002/02-16-round-8-pairings)
+*   [Draft 1 Pods](/en/articles/event-coverage/2002/02-16-draft-1-pods)
+*   [Round 7](/en/articles/event-coverage/2002/02-16-round-7-pairings)
+*   [Round 6](/en/articles/event-coverage/2002/02-16-round-6-pairings)
+*   [Round 5](/en/articles/event-coverage/2002/02-16-round-5-pairings)
+*   [Round 4](/en/articles/event-coverage/2002/02-16-round-4-pairings)
+*   [Round 3](/en/articles/event-coverage/2002/02-16-round-3-pairings)
+*   [Round 2](/en/articles/event-coverage/2002/02-16-round-2-pairings)
 *   [Round 1](https://web.archive.org/web/20201025192526/https://magic.wizards.com/en/node/774516)
 
 RESULTS
 
-*   [Round 13](/sna/articles/event-coverage/2002/02-17-round-13-results)
-*   [Round 12](/sna/articles/event-coverage/2002/02-17-round-12-results)
-*   [Round 11](/sna/articles/event-coverage/2002/02-17-round-11-results)
-*   [Round 10](/sna/articles/event-coverage/2002/02-16-round-10-results)
-*   [Round 9](/sna/articles/event-coverage/2002/02-16-round-9-results)
-*   [Round 8](/sna/articles/event-coverage/2002/02-16-round-8-results)
-*   [Round 7](/sna/articles/event-coverage/2002/02-16-round-7-results)
-*   [Round 6](/tgl/articles/event-coverage/2002/02-16-round-6-results)
-*   [Round 5](/tgl/articles/event-coverage/2002/02-16-round-5-results)
-*   [Round 4](/tgl/articles/event-coverage/2002/02-16-round-4-results)
-*   [Round 3](/tgl/articles/event-coverage/2002/02-16-round-3-results)
-*   [Round 2](/tgl/articles/event-coverage/2002/02-16-round-2-results)
+*   [Round 13](/en/articles/event-coverage/2002/02-17-round-13-results)
+*   [Round 12](/en/articles/event-coverage/2002/02-17-round-12-results)
+*   [Round 11](/en/articles/event-coverage/2002/02-17-round-11-results)
+*   [Round 10](/en/articles/event-coverage/2002/02-16-round-10-results)
+*   [Round 9](/en/articles/event-coverage/2002/02-16-round-9-results)
+*   [Round 8](/en/articles/event-coverage/2002/02-16-round-8-results)
+*   [Round 7](/en/articles/event-coverage/2002/02-16-round-7-results)
+*   [Round 6](/en/articles/event-coverage/2002/02-16-round-6-results)
+*   [Round 5](/en/articles/event-coverage/2002/02-16-round-5-results)
+*   [Round 4](/en/articles/event-coverage/2002/02-16-round-4-results)
+*   [Round 3](/en/articles/event-coverage/2002/02-16-round-3-results)
+*   [Round 2](/en/articles/event-coverage/2002/02-16-round-2-results)
 *   [Round 1](https://web.archive.org/web/20201025192526/https://magic.wizards.com/en/node/774651)
 
 STANDINGS
 
-*   [Final Standings](/tgl/articles/event-coverage/2002/02-17-finals-standings)
-*   [Round 13](/tgl/articles/event-coverage/2002/02-17-round-13-standings)
-*   [Round 12](/tgl/articles/event-coverage/2002/02-17-round-12-standings)
-*   [Round 11](/tgl/articles/event-coverage/2002/02-17-round-11-standings)
-*   [Round 10](/tgl/articles/event-coverage/2002/02-16-round-10-standings)
-*   [Round 9](/tgl/articles/event-coverage/2002/02-16-round-9-standings)
-*   [Round 8](/tgl/articles/event-coverage/2002/02-16-round-8-standings)
-*   [Round 7](/tgl/articles/event-coverage/2002/02-16-round-7-standings)
-*   [Round 6](/tgl/articles/event-coverage/2002/02-16-round-6-standings)
-*   [Round 5](/tgl/articles/event-coverage/2002/02-16-round-5-standings)
-*   [Round 4](/tgl/articles/event-coverage/2002/02-16-round-4-standings)
-*   [Round 3](/tgl/articles/event-coverage/2002/02-16-round-3-standings)
-*   [Round 2](/tgl/articles/event-coverage/2002/02-16-round-2-standings)
-*   [Round 1](/tgl/articles/event-coverage/2002/02-16-round-1-standings)
+*   [Final Standings](/en/articles/event-coverage/2002/02-17-finals-standings)
+*   [Round 13](/en/articles/event-coverage/2002/02-17-round-13-standings)
+*   [Round 12](/en/articles/event-coverage/2002/02-17-round-12-standings)
+*   [Round 11](/en/articles/event-coverage/2002/02-17-round-11-standings)
+*   [Round 10](/en/articles/event-coverage/2002/02-16-round-10-standings)
+*   [Round 9](/en/articles/event-coverage/2002/02-16-round-9-standings)
+*   [Round 8](/en/articles/event-coverage/2002/02-16-round-8-standings)
+*   [Round 7](/en/articles/event-coverage/2002/02-16-round-7-standings)
+*   [Round 6](/en/articles/event-coverage/2002/02-16-round-6-standings)
+*   [Round 5](/en/articles/event-coverage/2002/02-16-round-5-standings)
+*   [Round 4](/en/articles/event-coverage/2002/02-16-round-4-standings)
+*   [Round 3](/en/articles/event-coverage/2002/02-16-round-3-standings)
+*   [Round 2](/en/articles/event-coverage/2002/02-16-round-2-standings)
+*   [Round 1](/en/articles/event-coverage/2002/02-16-round-1-standings)

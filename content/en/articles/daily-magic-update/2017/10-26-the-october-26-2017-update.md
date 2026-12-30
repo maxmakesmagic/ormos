@@ -115,7 +115,7 @@ As we [announced yesterday](/en/articles/mtg-arena/2017/10-25-mtg-arena-closed-b
 
 # Deck of the Day
 
-1.  [Stenberg1's Black-Red Aggro](/dan/events/2021/competitive-standard-constructed-league-2017-10-25/competitive-standard-constructed-league)
+1.  [Stenberg1's Black-Red Aggro](/en/events/2021/competitive-standard-constructed-league-2017-10-25/competitive-standard-constructed-league)
 
 This 5-0 list from *Magic Online* player Stenberg1 has some obvious similarities to the ubiquitous Ramunap Red, but there are also some distinct and intriguing differences (beyond, you know, the whole second color).
 

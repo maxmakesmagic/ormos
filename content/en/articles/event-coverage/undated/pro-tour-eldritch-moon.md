@@ -1631,7 +1631,7 @@ ANDREW BROWN
 
 PAIRINGS
 
-DAY ONE:   [1](/de/events/2016/ptemn/round-1-pairings)   [2](/en/events/2016/ptemn/round-2-pairings)   [3](/en/events/2016/ptemn/round-3-pairings)   [4](https://web.archive.org/web/20171029024355/https://magic.wizards.com/en/events/coverage/ptemn/round-4-pairings-2016-08-05)   [5](https://web.archive.org/web/20171029051922/https://magic.wizards.com/en/events/coverage/ptemn/round-5-pairings-2016-08-05)   [6](https://web.archive.org/web/20170415053156/http://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05)   [7](/en/events/2016/ptemn/round-7-pairings)   [8](/en/events/2016/ptemn/round-8-pairings) 
+DAY ONE:   [1](/en/events/2016/ptemn/round-1-pairings)   [2](/en/events/2016/ptemn/round-2-pairings)   [3](/en/events/2016/ptemn/round-3-pairings)   [4](https://web.archive.org/web/20171029024355/https://magic.wizards.com/en/events/coverage/ptemn/round-4-pairings-2016-08-05)   [5](https://web.archive.org/web/20171029051922/https://magic.wizards.com/en/events/coverage/ptemn/round-5-pairings-2016-08-05)   [6](https://web.archive.org/web/20170415053156/http://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05)   [7](/en/events/2016/ptemn/round-7-pairings)   [8](/en/events/2016/ptemn/round-8-pairings) 
 
 DAY TWO:   [9](/en/events/2016/ptemn/round-9-pairings)   [10](/en/events/2016/ptemn/round-10-pairings)   [11](/en/events/2016/ptemn/round-11-pairings)   [12](/en/events/2016/ptemn/round-12-pairings)   [13](/en/events/2016/ptemn/round-13-pairings)   [14](/en/events/2016/ptemn/round-14-pairings)   [15](/en/events/2016/ptemn/round-15-pairings)   [16](/en/events/2016/ptemn/round-16-pairings) 
 
@@ -1643,9 +1643,9 @@ DAY TWO:   [9](/en/events/2016/ptemn/round-9-results)   [10](/en/events/2016/
 
 STANDINGS
 
-DAY ONE:   [1](https://web.archive.org/web/20171029054844/https://magic.wizards.com/en/events/coverage/ptemn/round-1-standings-2016-08-05)   [2](/it/events/2016/ptemn/round-2-standings)   [3](/it/events/2016/ptemn/round-3-standings)   [4](/it/events/2016/ptemn/round-4-standings)   [5](/it/events/2016/ptemn/round-5-standings)   [6](/it/events/2016/ptemn/round-6-standings)   [7](/it/events/2016/ptemn/round-7-standings)   [8](/it/events/2016/ptemn/round-8-standings) 
+DAY ONE:   [1](https://web.archive.org/web/20171029054844/https://magic.wizards.com/en/events/coverage/ptemn/round-1-standings-2016-08-05)   [2](/en/events/2016/ptemn/round-2-standings)   [3](/en/events/2016/ptemn/round-3-standings)   [4](/en/events/2016/ptemn/round-4-standings)   [5](/en/events/2016/ptemn/round-5-standings)   [6](/en/events/2016/ptemn/round-6-standings)   [7](/en/events/2016/ptemn/round-7-standings)   [8](/en/events/2016/ptemn/round-8-standings) 
 
-DAY TWO:   [9](/it/events/2016/ptemn/round-9-standings)   [10](/it/events/2016/ptemn/round-10-standings)   [11](/it/events/2016/ptemn/round-11-standings)   [12](/it/events/2016/ptemn/round-12-standings)   [13](/it/events/2016/ptemn/round-13-standings)   [14](/it/events/2016/ptemn/round-14-standings)   [15](/it/events/2016/ptemn/round-15-standings)   [16](/it/events/2016/ptemn/round-16-standings) 
+DAY TWO:   [9](/en/events/2016/ptemn/round-9-standings)   [10](/en/events/2016/ptemn/round-10-standings)   [11](/en/events/2016/ptemn/round-11-standings)   [12](/en/events/2016/ptemn/round-12-standings)   [13](/en/events/2016/ptemn/round-13-standings)   [14](/en/events/2016/ptemn/round-14-standings)   [15](/en/events/2016/ptemn/round-15-standings)   [16](/en/events/2016/ptemn/round-16-standings) 
 
 ## Social Media
 

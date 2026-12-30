@@ -163,7 +163,7 @@ Cezar Choji
       
 *   *by Event Coverage Staff*
 
-    [Info](/es/events/2010/branat10/day-1-playerlist) : Day 1 Playerlist
+    [Info](/en/events/2010/branat10/day-1-playerlist) : Day 1 Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -175,25 +175,25 @@ Cezar Choji
 
 ## pairings, results, standings
 
-[Final](/es/events/2010/branat10/final-standings)
+[Final](/en/events/2010/branat10/final-standings)
 
 Pairings
 
-[12](/en/articles/event-coverage/2010/09-19-round-12-pairings) [11](/es/events/2010/branat10/round-11-pairings) [10](/es/events/2010/branat10/round-10-pairings) [9](/es/events/2010/branat10/round-9-pairings) [8](/es/events/2010/branat10/round-8-pairings)
+[12](/en/articles/event-coverage/2010/09-19-round-12-pairings) [11](/en/events/2010/branat10/round-11-pairings) [10](/en/events/2010/branat10/round-10-pairings) [9](/en/events/2010/branat10/round-9-pairings) [8](/en/events/2010/branat10/round-8-pairings)
 
-[7](/es/events/2010/branat10/round-7-pairings) [6](/es/events/2010/branat10/round-6-pairings) [5](/es/events/2010/branat10/round-5-pairings) [4](/es/events/2010/branat10/round-4-pairings) [3](https://web.archive.org/web/20170803195552/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2010-09-18) [2](/es/events/2010/branat10/round-2-pairings) [1](/es/events/2010/branat10/round-1-pairings)
+[7](/en/events/2010/branat10/round-7-pairings) [6](/en/events/2010/branat10/round-6-pairings) [5](/en/events/2010/branat10/round-5-pairings) [4](/en/events/2010/branat10/round-4-pairings) [3](https://web.archive.org/web/20170803195552/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2010-09-18) [2](/en/events/2010/branat10/round-2-pairings) [1](/en/events/2010/branat10/round-1-pairings)
 
 Results
 
-[12](/es/events/2010/branat10/round-12-results) [11](/es/events/2010/branat10/round-11-results) [10](/es/events/2010/branat10/round-10-results) [9](/es/events/2010/branat10/round-9-results) [8](/es/events/2010/branat10/round-8-results)
+[12](/en/events/2010/branat10/round-12-results) [11](/en/events/2010/branat10/round-11-results) [10](/en/events/2010/branat10/round-10-results) [9](/en/events/2010/branat10/round-9-results) [8](/en/events/2010/branat10/round-8-results)
 
-[7](/es/events/2010/branat10/round-7-results) [6](/es/events/2010/branat10/round-6-results) [5](/es/events/2010/branat10/round-5-results) [4](/es/events/2010/branat10/round-4-results) [3](/es/events/2010/branat10/round-3-results) [2](/es/events/2010/branat10/round-2-results) [1](/es/events/2010/branat10/round-1-results)
+[7](/en/events/2010/branat10/round-7-results) [6](/en/events/2010/branat10/round-6-results) [5](/en/events/2010/branat10/round-5-results) [4](/en/events/2010/branat10/round-4-results) [3](/en/events/2010/branat10/round-3-results) [2](/en/events/2010/branat10/round-2-results) [1](/en/events/2010/branat10/round-1-results)
 
 Standings
 
-[12](/es/events/2010/branat10/round-12-standings) [11](/es/events/2010/branat10/round-11-standings) [10](/es/events/2010/branat10/round-10-standings) [9](/es/events/2010/branat10/round-9-standings) [8](/es/events/2010/branat10/round-8-standings)
+[12](/en/events/2010/branat10/round-12-standings) [11](/en/events/2010/branat10/round-11-standings) [10](/en/events/2010/branat10/round-10-standings) [9](/en/events/2010/branat10/round-9-standings) [8](/en/events/2010/branat10/round-8-standings)
 
-[7](/es/events/2010/branat10/round-7-standings) [6](/es/events/2010/branat10/round-6-standings) [5](/es/events/2010/branat10/round-5-standings) [4](/es/events/2010/branat10/round-4-standings) [3](/es/events/2010/branat10/round-3-standings) [2](/es/events/2010/branat10/round-2-standings) [1](/es/events/2010/branat10/round-1-standings)
+[7](/en/events/2010/branat10/round-7-standings) [6](/en/events/2010/branat10/round-6-standings) [5](/en/events/2010/branat10/round-5-standings) [4](/en/events/2010/branat10/round-4-standings) [3](/en/events/2010/branat10/round-3-standings) [2](/en/events/2010/branat10/round-2-standings) [1](/en/events/2010/branat10/round-1-standings)
 
 ## Top 8 Player profiles
 

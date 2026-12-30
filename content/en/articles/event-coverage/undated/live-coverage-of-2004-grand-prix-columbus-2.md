@@ -131,7 +131,7 @@ Craig Krempels, 2-0
 
     *by Ted Knutson*
 
-*   [Decks](/dan/articles/event-coverage/2004/03-28-2004-grand-prix-columbus-top-8-decklists): The Top 8 Decklists
+*   [Decks](/en/articles/event-coverage/2004/03-28-2004-grand-prix-columbus-top-8-decklists): The Top 8 Decklists
 
     *by Event Coverage Staff*
 
@@ -199,7 +199,7 @@ Craig Krempels, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/nob/articles/event-coverage/2004/03-28-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/03-28-player-list-2): Player List
 
     *by Event Coverage Staff*
 
@@ -259,7 +259,7 @@ Craig Krempels, 2-0
 
     *by Brian David-Marshall*
 
-*   [Info](/de/articles/event-coverage/2004/03-27-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/03-27-player-list-2): Player List
 
     *by Event Coverage Staff*
 
@@ -279,13 +279,13 @@ Pairings
 
 [15](/en/articles/event-coverage/2004/03-28-round-15-pairings) [14](/en/articles/event-coverage/2004/03-28-round-14-pairings-2) [13](/en/articles/event-coverage/2004/03-28-round-13-pairings) [12](/en/articles/event-coverage/2004/03-28-round-12-pairings) [11](/en/articles/event-coverage/2004/03-28-round-11-pairings-2) [10](/en/articles/event-coverage/2004/03-28-round-10-pairings)
 
-[9](/en/articles/event-coverage/2004/03-27-round-9-pairings) [8](/en/articles/event-coverage/2004/03-27-round-8-pairings) [7](/nl/articles/event-coverage/2004/03-27-round-7-pairings) [6](/en/articles/event-coverage/2004/03-27-round-6-pairings-2) [5](/en/articles/event-coverage/2004/03-27-round-5-pairings) [4](/nob/articles/event-coverage/2004/03-27-round-4-pairings) [3](/en/articles/event-coverage/2004/03-27-round-3-pairings-2)
+[9](/en/articles/event-coverage/2004/03-27-round-9-pairings) [8](/en/articles/event-coverage/2004/03-27-round-8-pairings) [7](/en/articles/event-coverage/2004/03-27-round-7-pairings-2) [6](/en/articles/event-coverage/2004/03-27-round-6-pairings-2) [5](/en/articles/event-coverage/2004/03-27-round-5-pairings) [4](/en/articles/event-coverage/2004/03-27-round-4-pairings-2) [3](/en/articles/event-coverage/2004/03-27-round-3-pairings-2)
 
 Results
 
 [15](/en/articles/event-coverage/2004/03-28-round-15-results) [14](/en/articles/event-coverage/2004/03-28-round-14-results) [13](/en/articles/event-coverage/2004/03-28-round-13-results) [12](/en/articles/event-coverage/2004/03-28-round-12-results) [11](/en/articles/event-coverage/2004/03-28-round-11-results) [10](/en/articles/event-coverage/2004/03-28-round-10-results-2)
 
-[9](/en/articles/event-coverage/2004/03-27-round-9-results) [8](/en/articles/event-coverage/2004/03-27-round-8-results-2) [7](/nl/articles/event-coverage/2004/03-27-round-7-results) [6](/en/articles/event-coverage/2004/03-27-round-6-results-2) [5](/en/articles/event-coverage/2004/03-27-round-5-results-2) [4](/en/articles/event-coverage/2004/03-27-round-4-results) [3](/en/articles/event-coverage/2004/03-27-round-3-results-2) [2](/en/articles/event-coverage/2004/03-27-round-2-results-2) [1](/en/articles/event-coverage/2004/03-27-round-1-results)
+[9](/en/articles/event-coverage/2004/03-27-round-9-results) [8](/en/articles/event-coverage/2004/03-27-round-8-results-2) [7](/en/articles/event-coverage/2004/03-27-round-7-results-2) [6](/en/articles/event-coverage/2004/03-27-round-6-results-2) [5](/en/articles/event-coverage/2004/03-27-round-5-results-2) [4](/en/articles/event-coverage/2004/03-27-round-4-results) [3](/en/articles/event-coverage/2004/03-27-round-3-results-2) [2](/en/articles/event-coverage/2004/03-27-round-2-results-2) [1](/en/articles/event-coverage/2004/03-27-round-1-results)
 
 Standings
 

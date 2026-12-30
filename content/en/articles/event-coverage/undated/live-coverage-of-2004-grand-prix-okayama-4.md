@@ -47,7 +47,7 @@ Ishida's performance this weekend should not be overlooked, as he absolutely own
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Kazuya Shiki</b> (Japan)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Itaru Ishida</b> (Japan)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Akira Asahara</b> (Japan)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>SangRyeol Lee</b> (South Korea)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Shinsuke Hayashi</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Asuka Doi</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Chikara Nakajima</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Kazuya Hirabayashi</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/tgl/articles/event-coverage/2004/01-25-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/01-25-final-standings) for complete final standings)
 
 So how did the Extended format shape up after the new bannings? There were a generous amount of complaints that the format was still too fast, but it was the control oriented [Psychatog](https://web.archive.org/web/20200803144044/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) that placed more players into day two than any other deck. There was also plenty of room for the creativity we've come to expect from the Japanese in Constructed events. Satoshi Nakamura spent the weekend making tons of Wurm tokens off [Spellweaver Helix](https://web.archive.org/web/20200803144044/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Helix), and Kiyoshi Sasanuma defied convention by playing White-Green beatdown. Yet, when it comes to creative decks at this tournament, the most attention has to be paid to Masami Ibamoto's Loop Junktion infinite life deck. Ibamoto's polished design that had power, consistency, resiliency and the right mix of silver bullets to shoot down opposing strategies placed three of its four players into day two, and went to the Semifinals in the capable hands of Akira Asahara. It remains to be seen if the archetype will become a mainstay now that the cat is out of the bag, but we'll find out when the next group of Extended tournaments comes around.
 
@@ -191,7 +191,7 @@ Itaru Ishida, 2-0
 
     *by Toby Wachter*
 
-*   [Info](/sna/articles/event-coverage/2004/01-23-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/01-23-player-list): Player List
 
     *by Sideboard Staff*
 
@@ -213,18 +213,18 @@ Itaru Ishida, 2-0
 
 Pairings
 
-[14](/sna/articles/event-coverage/2004/01-24-round-14-pairings) [13](/sna/articles/event-coverage/2004/01-24-round-13-pairings) [12](/sna/articles/event-coverage/2004/01-24-round-12-pairings) [11](/sna/articles/event-coverage/2004/01-24-round-11-pairings) [10](/sna/articles/event-coverage/2004/01-24-round-10-pairings) [9](/sna/articles/event-coverage/2004/01-24-round-9-pairings)
+[14](/en/articles/event-coverage/2004/01-24-round-14-pairings) [13](/en/articles/event-coverage/2004/01-24-round-13-pairings) [12](/en/articles/event-coverage/2004/01-24-round-12-pairings) [11](/en/articles/event-coverage/2004/01-24-round-11-pairings) [10](/en/articles/event-coverage/2004/01-24-round-10-pairings) [9](/en/articles/event-coverage/2004/01-24-round-9-pairings)
 
-[8](/sna/articles/event-coverage/2004/01-24-round-8-pairings) [7](/sna/articles/event-coverage/2004/01-24-round-7-pairings) [6](/sna/articles/event-coverage/2004/01-24-round-6-pairings) [5](/tgl/articles/event-coverage/2004/01-23-round-5-pairings) [4](/tgl/articles/event-coverage/2004/01-23-round-4-pairings) [3](/tgl/articles/event-coverage/2004/01-23-round-3-pairings) [2](/tgl/articles/event-coverage/2004/01-23-round-2-pairings) [1](https://web.archive.org/web/20220705153454/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2004-01-23)
+[8](/en/articles/event-coverage/2004/01-24-round-8-pairings) [7](/en/articles/event-coverage/2004/01-24-round-7-pairings) [6](/en/articles/event-coverage/2004/01-24-round-6-pairings) [5](/en/articles/event-coverage/2004/01-23-round-5-pairings) [4](/en/articles/event-coverage/2004/01-23-round-4-pairings) [3](/en/articles/event-coverage/2004/01-23-round-3-pairings) [2](/en/articles/event-coverage/2004/01-23-round-2-pairings) [1](https://web.archive.org/web/20220705153454/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2004-01-23)
 
 Results
 
-[14](/sna/articles/event-coverage/2004/01-25-round-14-results) [13](/sna/articles/event-coverage/2004/01-24-round-13-results) [12](/sna/articles/event-coverage/2004/01-24-round-12-results) [11](/sna/articles/event-coverage/2004/01-24-round-11-results) [10](/sna/articles/event-coverage/2004/01-24-round-10-results) [9](/sna/articles/event-coverage/2004/01-24-round-9-results)
+[14](/en/articles/event-coverage/2004/01-25-round-14-results) [13](/en/articles/event-coverage/2004/01-24-round-13-results) [12](/en/articles/event-coverage/2004/01-24-round-12-results) [11](/en/articles/event-coverage/2004/01-24-round-11-results) [10](/en/articles/event-coverage/2004/01-24-round-10-results) [9](/en/articles/event-coverage/2004/01-24-round-9-results)
 
-[8](/sna/articles/event-coverage/2004/01-24-round-8-results) [7](/sna/articles/event-coverage/2004/01-24-round-7-results) [6](/tgl/articles/event-coverage/2004/01-24-round-6-results) [5](/tgl/articles/event-coverage/2004/01-24-round-5-results) [4](/tgl/articles/event-coverage/2004/01-23-round-4-results) [3](/tgl/articles/event-coverage/2004/01-23-round-3-results) [2](https://web.archive.org/web/20211026063248/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2004-01-23) [1](/tgl/articles/event-coverage/2004/01-23-round-1-results)
+[8](/en/articles/event-coverage/2004/01-24-round-8-results) [7](/en/articles/event-coverage/2004/01-24-round-7-results) [6](/en/articles/event-coverage/2004/01-24-round-6-results) [5](/en/articles/event-coverage/2004/01-24-round-5-results) [4](/en/articles/event-coverage/2004/01-23-round-4-results) [3](/en/articles/event-coverage/2004/01-23-round-3-results) [2](https://web.archive.org/web/20211026063248/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2004-01-23) [1](/en/articles/event-coverage/2004/01-23-round-1-results)
 
 Standings
 
-[14](/tgl/articles/event-coverage/2004/01-25-round-14-standings) [13](/tgl/articles/event-coverage/2004/01-24-round-13-standings) [12](/tgl/articles/event-coverage/2004/01-24-round-12-standings) [11](/tgl/articles/event-coverage/2004/01-24-round-11-standings) [10](/tgl/articles/event-coverage/2004/01-24-round-10-standings) [9](/tgl/articles/event-coverage/2004/01-24-round-9-standings)
+[14](/en/articles/event-coverage/2004/01-25-round-14-standings) [13](/en/articles/event-coverage/2004/01-24-round-13-standings) [12](/en/articles/event-coverage/2004/01-24-round-12-standings) [11](/en/articles/event-coverage/2004/01-24-round-11-standings) [10](/en/articles/event-coverage/2004/01-24-round-10-standings) [9](/en/articles/event-coverage/2004/01-24-round-9-standings)
 
-[8](/tgl/articles/event-coverage/2004/01-24-round-8-standings) [7](/tgl/articles/event-coverage/2004/01-24-round-7-standings) [6](/tgl/articles/event-coverage/2004/01-24-round-6-standings) [5](/tgl/articles/event-coverage/2004/01-24-round-5-standings) [4](/tgl/articles/event-coverage/2004/01-23-round-4-standings) [3](/tgl/articles/event-coverage/2004/01-23-round-3-standings) [2](https://web.archive.org/web/20220814190210/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2004-01-23) [1](/tgl/articles/event-coverage/2004/01-23-round-1-standings)
+[8](/en/articles/event-coverage/2004/01-24-round-8-standings) [7](/en/articles/event-coverage/2004/01-24-round-7-standings) [6](/en/articles/event-coverage/2004/01-24-round-6-standings) [5](/en/articles/event-coverage/2004/01-24-round-5-standings) [4](/en/articles/event-coverage/2004/01-23-round-4-standings) [3](/en/articles/event-coverage/2004/01-23-round-3-standings) [2](https://web.archive.org/web/20220814190210/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2004-01-23) [1](/en/articles/event-coverage/2004/01-23-round-1-standings)

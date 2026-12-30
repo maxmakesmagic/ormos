@@ -237,7 +237,7 @@ Team Burkas, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2004/04-17-2004-grand-prix-bochum-team-player-list): Team/Player List
+*   [Info](/en/articles/event-coverage/2004/04-17-2004-grand-prix-bochum-team-player-list): Team/Player List
 
     *by Event Coverage Staff*
 

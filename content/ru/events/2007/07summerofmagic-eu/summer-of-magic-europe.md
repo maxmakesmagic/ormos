@@ -51,7 +51,7 @@ render_recovery: []
 
 ### Где играть?
 
-[**Европа**](/es/events/2007/07summerofmagic-eulocations/summer-of-magic-europe) | [**Соединенные Штаты**](/en/events/2007/07summerofmagic-usa/summer-of-magic-locations) | [**Канада**](/en/events/2007/07summerofmagic-canada/summer-of-magic-locations)
+[**Европа**](/en/events/2007/07summerofmagic-eulocations/summer-of-magic-europe) | [**Соединенные Штаты**](/en/events/2007/07summerofmagic-usa/summer-of-magic-locations) | [**Канада**](/en/events/2007/07summerofmagic-canada/summer-of-magic-locations)
 
 Свяжитесь со своим местным клубом, где проходит **Магическое** Лето, чтобы узнать точное время проведения мероприятия – турнира **Магического** Лета. Кроме того – время начала турнира, формат, состав используемой продукции и стоимость участия. 
 

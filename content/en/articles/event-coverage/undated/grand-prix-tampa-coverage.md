@@ -45,7 +45,7 @@ Sol Malka wins Grand Prix Tampa! The People's Champion came out above 409 other 
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Sol Malka</b></td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Jeff Cunningham</b></td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Koby Kennison</b></td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Mike Emmert</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Antonino De Rosa</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Brian Kibler</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Adam Racht</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Adam Prokopin</b></td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/nl/articles/event-coverage/2002/02-24-grand-prix-tampa-2002-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2002/02-24-grand-prix-tampa-2002-final-standings) for complete final standings)
 
 ## top 8 bracket
 
@@ -280,9 +280,9 @@ PAIRINGS
 *   [Round 6](/en/articles/event-coverage/2002/02-23-round-6-pairings)
 *   [Round 5](/en/articles/event-coverage/2002/02-23-round-5-pairings)
 *   [Round 4](/en/articles/event-coverage/2002/02-23-round-4-pairings)
-*   [Round 3](/nl/articles/event-coverage/2002/02-23-round-3-pairings)
-*   [Round 2](/nl/articles/event-coverage/2002/02-23-round-2-pairings)
-*   [Round 1](/nl/articles/event-coverage/2002/02-23-round-1-pairings)
+*   [Round 3](/en/articles/event-coverage/2002/02-23-round-3-pairings)
+*   [Round 2](/en/articles/event-coverage/2002/02-23-round-2-pairings)
+*   [Round 1](/en/articles/event-coverage/2002/02-23-round-1-pairings)
 
 RESULTS
 
@@ -296,13 +296,13 @@ RESULTS
 *   [Round 6](/en/articles/event-coverage/2002/02-23-round-6-results)
 *   [Round 5](/en/articles/event-coverage/2002/02-23-round-5-results)
 *   [Round 4](https://web.archive.org/web/20171029021142/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23)
-*   [Round 3](/nl/articles/event-coverage/2002/02-23-round-3-results)
+*   [Round 3](/en/articles/event-coverage/2002/02-23-round-3-results)
 *   [Round 2](/en/articles/event-coverage/2002/02-23-round-2-results)
 *   [Round 1](/en/articles/event-coverage/2002/02-23-round-1-results)
 
 STANDINGS
 
-*   [Final Standings](/nl/articles/event-coverage/2002/02-24-grand-prix-tampa-2002-final-standings)
+*   [Final Standings](/en/articles/event-coverage/2002/02-24-grand-prix-tampa-2002-final-standings)
 *   [Round 13](/en/articles/event-coverage/2002/02-24-round-13-standings)
 *   [Round 12](/en/articles/event-coverage/2002/02-24-round-12-standings)
 *   [Round 11](/en/articles/event-coverage/2002/02-24-round-11-standings)
@@ -311,8 +311,8 @@ STANDINGS
 *   [Round 8](/en/articles/event-coverage/2002/02-24-round-8-standings)
 *   [Round 7](/en/articles/event-coverage/2002/02-23-round-7-standings)
 *   [Round 6](/en/articles/event-coverage/2002/02-23-round-6-standings)
-*   [Round 5](/nl/articles/event-coverage/2002/02-23-round-5-standings)
-*   [Round 4](/nl/articles/event-coverage/2002/02-23-round-4-standings)
-*   [Round 3](/nl/articles/event-coverage/2002/02-23-round-3-standings)
-*   [Round 2](/nl/articles/event-coverage/2002/02-23-round-2-standings)
-*   [Round 1](/nl/articles/event-coverage/2002/02-23-round-1-standings)
+*   [Round 5](/en/articles/event-coverage/2002/02-23-round-5-standings)
+*   [Round 4](/en/articles/event-coverage/2002/02-23-round-4-standings)
+*   [Round 3](/en/articles/event-coverage/2002/02-23-round-3-standings)
+*   [Round 2](/en/articles/event-coverage/2002/02-23-round-2-standings)
+*   [Round 1](/en/articles/event-coverage/2002/02-23-round-1-standings)

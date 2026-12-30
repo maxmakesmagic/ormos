@@ -44,7 +44,7 @@ archive_source:
   sha256: 8934e7a1c6aacba7e54b75e98cdd899109a6cb63c0bf0bcd525e2635f57e96f5
 render_recovery: []
 ---
-### [By Event Type](/en/events/2012/ptrtr12/pro-tour-return-to-ravnica-statistics) | Constructed | [Limited](/it/events/2012/ptrtr12/pro-tour-return-to-ravnica-statistics-limited)
+### [By Event Type](/en/events/2012/ptrtr12/pro-tour-return-to-ravnica-statistics) | Constructed | [Limited](/en/events/2012/ptrtr12/pro-tour-return-to-ravnica-statistics-limited)
 
 These statistics show match records and match win percentages of all players invited to Pro Tour *Return to Ravnica* in Pro Tour, Grand Prix, and **Magic** Players Championship competition in 2012 (through Grand Prix Moscow and Costa Rica).
 

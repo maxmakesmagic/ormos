@@ -110,7 +110,7 @@ This Twitter account (@RosewattaStone, heh) puts various *Magic* cards through s
 
 # Deck of the Day
 
-1.  [JoseCabezas's Esper Reanimator](/dan/events/2017/competitive-standard-constructed-league-2017-10-02/competitive-standard-constructed-league)
+1.  [JoseCabezas's Esper Reanimator](/en/events/2017/competitive-standard-constructed-league-2017-10-02/competitive-standard-constructed-league)
 
 JoseCabezas's 5-0 list is particularly remarkable for its lack of a single copy of [The Scarab God](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) in the main deck. Also interesting is the inclusion of [Vona, Butcher of Magan](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vona%2C+Butcher+of+Magan)—apparently Vona's lifelink plus [Angel of Invention](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) and [Gate to the Afterlife](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife) equates to enough life gain to make the cost payable. Plus, bringing back [Angel of Invention](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) as a 4/4 with [God-Pharaoh's Gift](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) feels like a pretty sweet deal.
 

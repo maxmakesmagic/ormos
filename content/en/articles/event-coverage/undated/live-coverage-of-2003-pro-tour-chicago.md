@@ -197,7 +197,7 @@ Nicolai Herzog, 3-1
 
     *by Randy Buehler*
 
-*   [Draft 4](/de/articles/event-coverage/2003/01-18-draft-4-pods): Pods
+*   [Draft 4](/en/articles/event-coverage/2003/01-18-draft-4-pods): Pods
 
     *by Sideboard Staff*
 
@@ -249,7 +249,7 @@ Nicolai Herzog, 3-1
 
     *by Victor van den Broek*
 
-*   [Draft 3](/de/articles/event-coverage/2003/01-18-draft-3-pods): Pods
+*   [Draft 3](/en/articles/event-coverage/2003/01-18-draft-3-pods): Pods
 
     *by Sideboard Staff*
 
@@ -361,7 +361,7 @@ Nicolai Herzog, 3-1
 
     *by Sideboard Staff*
 
-*   [Info](/it/articles/event-coverage/2003/01-17-player-list): Player List
+*   [Info](/en/articles/event-coverage/2003/01-17-player-list): Player List
 
     *by Sideboard Staff*
 

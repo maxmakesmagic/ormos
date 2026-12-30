@@ -286,7 +286,7 @@ We Add, 2-0
 
     *by Brian David-Marshall*
 
-*   [Info](/it/articles/event-coverage/2005/03-11-day-1-player-list-team-rosters): Day 1 Player List / Team Rosters
+*   [Info](/en/articles/event-coverage/2005/03-11-day-1-player-list-team-rosters): Day 1 Player List / Team Rosters
 
     *by Event Coverage Staff*
 

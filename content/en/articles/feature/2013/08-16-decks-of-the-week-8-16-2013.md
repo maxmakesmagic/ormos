@@ -71,8 +71,8 @@ Congratulations to Wenzel Krautmann, winner of [Grand Prix Warsaw](https://web.a
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
 *   [Burnsville, Minnesota](/en/articles/event-coverage/2013/08-15-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
-*   [Plano, Texas](/dan/articles/event-coverage/2013/08-15-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
-*   [Santa Clara, California](/dan/articles/event-coverage/2013/08-15-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Plano, Texas](/en/articles/event-coverage/2013/08-15-pro-tour-theros-qualifier-season-top-8-standard-decklists-2-2)
+*   [Santa Clara, California](/en/articles/event-coverage/2013/08-15-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 *   [Wilmington, Delaware](/en/articles/event-coverage/2013/08-15-pro-tour-theros-qualifier-season-top-8-standard-decklists)
 
 *   **Magic Online Pro Tour *Theros* Qualifier**

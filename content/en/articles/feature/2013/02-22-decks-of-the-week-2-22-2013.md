@@ -73,7 +73,7 @@ Congratulations to Tom Martell for leading Aristocrats to victory at [Pro Tour *
 *   **Pro Tour *Gatecrash* (Standard)**
 
 *   [Top 8 Decks](/en/articles/event-coverage/2013/02-16-top-8-decks-of-pro-tour-gatecrash)
-*   [Top Standard Decks, 18 Points or Better](/dan/articles/event-coverage/2013/02-17-top-standard-decks-18-points-or-better)
+*   [Top Standard Decks, 18 Points or Better](/en/articles/event-coverage/2013/02-17-top-standard-decks-18-points-or-better)
 *   ["Esper Control" with Ben Stark](/en/articles/event-coverage/2013/02-16-video-deck-tech-esper-control-deck-tech-with-ben-stark)
 *   ["Reckoner Control" Deck Tech with Gerry Thompson](/en/articles/event-coverage/2013/02-16-video-deck-tech-reckoner-control-deck-tech-with-gerry-thompson)
 *   ["I've Got a Feeling" Deck Tech with Denniz Rachid](/en/articles/event-coverage/2013/02-16-video-deck-tech-ive-got-a-feeling-deck-tech-with-denniz-rachid)

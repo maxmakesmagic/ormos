@@ -89,7 +89,7 @@ You can test each decklist thanks to our [Sample Hand Generator](https://web.arc
 
 *   [Wien, Austria](/en/events/2010/worldwakegameday/worldwake-game-day-spielraum-wien-austria): SpielRaum Wien
 *   [Lyon, France](/en/events/2010/worldwakegameday/worldwake-game-day-trollune-lyon-france): Trollune
-*   [Köln, Germany](/nob/events/2010/worldwakegameday/worldwake-game-day-hiveworld-koln-germany): Hiveworld
+*   [Köln, Germany](/en/events/2010/worldwakegameday/worldwake-game-day-hiveworld-koln-germany): Hiveworld
 *   [Athens, Greece](/en/events/2010/worldwakegameday/worldwake-game-day-kaissa-amarousiou-athens-greece): Kaissa Amarousiou
 *   [Utrecht, Netherlands](/en/events/2010/worldwakegameday/worldwake-game-day-the-joker-utrecht-netherlands): The Joker
 *   [Lodz, Poland](/en/events/2010/worldwakegameday/worldwake-game-day-gamelord-lodz-poland): GameLord

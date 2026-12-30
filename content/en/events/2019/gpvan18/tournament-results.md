@@ -62,21 +62,21 @@ Note: final standings reflect the number of players participating in the event, 
 
 PAIRINGS
 
-DAY ONE:  [1](/de/events/2019/gpvan18/round-1-pairings)   [2](/en/events/2019/gpvan18/round-2-pairings)   [3](/en/events/2019/gpvan18/round-3-pairings)   [4](/de/events/2019/gpvan18/round-4-pairings)   [5](/en/events/2019/gpvan18/round-5-pairings)   [6](/de/events/2019/gpvan18/round-6-pairings)   [7](/de/events/2019/gpvan18/round-7-pairings)   [8](/en/events/2019/gpvan18/round-8-pairings)   [9](/en/events/2019/gpvan18/round-9-pairings) 
+DAY ONE:  [1](/en/events/2019/gpvan18/round-1-pairings)   [2](/en/events/2019/gpvan18/round-2-pairings)   [3](/en/events/2019/gpvan18/round-3-pairings)   [4](/en/events/2019/gpvan18/round-4-pairings)   [5](/en/events/2019/gpvan18/round-5-pairings)   [6](/en/events/2019/gpvan18/round-6-pairings)   [7](/en/events/2019/gpvan18/round-7-pairings)   [8](/en/events/2019/gpvan18/round-8-pairings)   [9](/en/events/2019/gpvan18/round-9-pairings) 
 
 DAY TWO:  [10](/en/events/2019/gpvan18/round-10-pairings)   [11](/en/events/2019/gpvan18/round-11-pairings)   [12](/en/events/2019/gpvan18/round-12-pairings)   [13](/en/events/2019/gpvan18/round-13-pairings)   [14](/en/events/2019/gpvan18/round-14-pairings)   [15](/en/events/2019/gpvan18/round-15-pairings)  
 
 RESULTS
 
-DAY ONE:  [1](/de/events/2019/gpvan18/round-1-results)   [2](/en/events/2019/gpvan18/round-2-results)   [3](/en/events/2019/gpvan18/round-3-results)   [4](/de/events/2019/gpvan18/round-4-results)   [5](/en/events/2019/gpvan18/round-5-results)   [6](/de/events/2019/gpvan18/round-6-results)   [7](/de/events/2019/gpvan18/round-7-results)   [8](/en/events/2019/gpvan18/round-8-results)   [9](/en/events/2019/gpvan18/round-9-results) 
+DAY ONE:  [1](/en/events/2019/gpvan18/round-1-results)   [2](/en/events/2019/gpvan18/round-2-results)   [3](/en/events/2019/gpvan18/round-3-results)   [4](/en/events/2019/gpvan18/round-4-results)   [5](/en/events/2019/gpvan18/round-5-results)   [6](/en/events/2019/gpvan18/round-6-results)   [7](/en/events/2019/gpvan18/round-7-results)   [8](/en/events/2019/gpvan18/round-8-results)   [9](/en/events/2019/gpvan18/round-9-results) 
 
 DAY TWO:  [10](/en/events/2019/gpvan18/round-10-results)    [11](/en/events/2019/gpvan18/round-11-results)   [12](/en/events/2019/gpvan18/round-12-results)   [13](/en/events/2019/gpvan18/round-13-results)   [14](/en/events/2019/gpvan18/round-14-results)   [15](/en/events/2019/gpvan18/round-15-results) 
 
 STANDINGS
 
-DAY ONE:  [1](/de/events/2019/gpvan18/round-1-standings)   [2](/de/events/2019/gpvan18/round-2-standings)   [3](/de/events/2019/gpvan18/round-3-standings)   [4](/de/events/2019/gpvan18/round-4-standings)   [5](/de/events/2019/gpvan18/round-5-standings)   [6](/de/events/2019/gpvan18/round-6-standings)   [7](/de/events/2019/gpvan18/round-7-standings)   [8](/de/events/2019/gpvan18/round-8-standings)   [9](/de/events/2019/gpvan18/round-9-standings) 
+DAY ONE:  [1](/en/events/2019/gpvan18/round-1-standings)   [2](/en/events/2019/gpvan18/round-2-standings)   [3](/en/events/2019/gpvan18/round-3-standings)   [4](/en/events/2019/gpvan18/round-4-standings)   [5](/en/events/2019/gpvan18/round-5-standings)   [6](/en/events/2019/gpvan18/round-6-standings)   [7](/en/events/2019/gpvan18/round-7-standings)   [8](/en/events/2019/gpvan18/round-8-standings)   [9](/en/events/2019/gpvan18/round-9-standings) 
 
-DAY TWO:  [10](/de/events/2019/gpvan18/round-10-standings)   [11](/de/events/2019/gpvan18/round-11-standings)   [12](/de/events/2019/gpvan18/round-12-standings)   [13](/de/events/2019/gpvan18/round-13-standings)   [14](/de/events/2019/gpvan18/round-14-standings)   [15](/de/events/2019/gpvan18/round-15-standings) 
+DAY TWO:  [10](/en/events/2019/gpvan18/round-10-standings)   [11](/en/events/2019/gpvan18/round-11-standings)   [12](/en/events/2019/gpvan18/round-12-standings)   [13](/en/events/2019/gpvan18/round-13-standings)   [14](/en/events/2019/gpvan18/round-14-standings)   [15](/en/events/2019/gpvan18/round-15-standings) 
 
 ## Top 8 Bracket
 

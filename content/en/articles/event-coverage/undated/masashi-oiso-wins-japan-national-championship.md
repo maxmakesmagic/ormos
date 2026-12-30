@@ -220,25 +220,25 @@ Kurihara Shingou
 
 ## pairings, results, standings
 
-[Final](/sna/events/2008/jpnat08/japan-national-championship-final-standings)
+[Final](/en/events/2008/jpnat08/japan-national-championship-final-standings)
 
 Pairings
 
-[14](/sna/events/2008/jpnat08/pairings-round-14) [13](/sna/events/2008/jpnat08/pairings-round-13) [12](/sna/articles/event-coverage/2008/09-13-pairings-round-12) [11](/sna/events/2008/jpnat08/pairings-round-11) [10](/sna/events/2008/jpnat08/pairings-round-10) [9](/sna/articles/event-coverage/2008/09-13-pairings-round-9) [8](/sna/articles/event-coverage/2008/09-13-pairings-round-8)
+[14](/en/events/2008/jpnat08/pairings-round-14) [13](/en/events/2008/jpnat08/pairings-round-13) [12](/en/articles/event-coverage/2008/09-13-pairings-round-12) [11](/en/events/2008/jpnat08/pairings-round-11) [10](/en/events/2008/jpnat08/pairings-round-10) [9](/en/articles/event-coverage/2008/09-13-pairings-round-9) [8](/en/articles/event-coverage/2008/09-13-pairings-round-8)
 
-[7](/sna/events/2008/jpnat08/pairings-round-7) [6](/sna/events/2008/jpnat08/pairings-round-6) [5](/sna/events/2008/jpnat08/pairings-round-5) [4](/sna/events/2008/jpnat08/pairings-round-4) [3](/sna/events/2008/jpnat08/pairings-round-3) [2](/sna/events/2008/jpnat08/pairings-round-2) [1](/sna/events/2008/jpnat08/pairings-round-1)
+[7](/en/events/2008/jpnat08/pairings-round-7) [6](/en/events/2008/jpnat08/pairings-round-6) [5](/en/events/2008/jpnat08/pairings-round-5) [4](/en/events/2008/jpnat08/pairings-round-4) [3](/en/events/2008/jpnat08/pairings-round-3) [2](/en/events/2008/jpnat08/pairings-round-2) [1](/en/events/2008/jpnat08/pairings-round-1)
 
 Results
 
-[14](/sna/articles/event-coverage/2008/09-13-results-round-14) [13](/sna/articles/event-coverage/2008/09-13-results-round-13) [12](/sna/articles/event-coverage/2008/09-13-results-round-12) [11](/sna/events/2008/jpnat08/results-round-11) [10](/sna/events/2008/jpnat08/results-round-10) [9](/sna/articles/event-coverage/2008/09-13-results-round-9) [8](/sna/articles/event-coverage/2008/09-13-results-round-8)
+[14](/en/articles/event-coverage/2008/09-13-results-round-14-2) [13](/en/articles/event-coverage/2008/09-13-results-round-13) [12](/en/articles/event-coverage/2008/09-13-results-round-12) [11](/en/events/2008/jpnat08/results-round-11) [10](/en/events/2008/jpnat08/results-round-10) [9](/en/articles/event-coverage/2008/09-13-results-round-9) [8](/en/articles/event-coverage/2008/09-13-results-round-8)
 
-[7](/sna/events/2008/jpnat08/results-round-7) [6](/sna/events/2008/jpnat08/results-round-6) [5](/sna/articles/event-coverage/2008/09-13-results-round-5) [4](/sna/articles/event-coverage/2008/09-13-results-round-4) [3](/sna/events/2008/jpnat08/results-round-3) [2](/sna/events/2008/jpnat08/results-round-2) [1](/sna/events/2008/jpnat08/results-round-1)
+[7](/en/events/2008/jpnat08/results-round-7) [6](/en/events/2008/jpnat08/results-round-6) [5](/en/articles/event-coverage/2008/09-13-results-round-5) [4](/en/articles/event-coverage/2008/09-13-results-round-4) [3](/en/events/2008/jpnat08/results-round-3) [2](/en/events/2008/jpnat08/results-round-2) [1](/en/events/2008/jpnat08/results-round-1)
 
 Standings
 
-[14](/sna/events/2008/jpnat08/standings-round-14) [13](/sna/events/2008/jpnat08/standings-round-13) [12](/sna/events/2008/jpnat08/standings-round-12) [11](/sna/events/2008/jpnat08/standings-round-11) [10](/sna/events/2008/jpnat08/standings-round-10) [9](/sna/events/2008/jpnat08/standings-round-9) [8](/sna/events/2008/jpnat08/standings-round-8)
+[14](/en/events/2008/jpnat08/standings-round-14) [13](/en/events/2008/jpnat08/standings-round-13) [12](/en/events/2008/jpnat08/standings-round-12) [11](/en/events/2008/jpnat08/standings-round-11) [10](/en/events/2008/jpnat08/standings-round-10) [9](/en/events/2008/jpnat08/standings-round-9) [8](/en/events/2008/jpnat08/standings-round-8)
 
-[7](/sna/events/2008/jpnat08/standings-round-7) [6](/sna/events/2008/jpnat08/standings-round-6) [5](/sna/events/2008/jpnat08/standings-round-5) [4](/sna/events/2008/jpnat08/standings-round-4) [3](/sna/events/2008/jpnat08/standings-round-3) [2](/sna/events/2008/jpnat08/standings-round-2) [1](/sna/events/2008/jpnat08/standings-round-1)
+[7](/en/events/2008/jpnat08/standings-round-7) [6](/en/events/2008/jpnat08/standings-round-6) [5](/en/events/2008/jpnat08/standings-round-5) [4](/en/events/2008/jpnat08/standings-round-4) [3](/en/events/2008/jpnat08/standings-round-3) [2](/en/events/2008/jpnat08/standings-round-2) [1](/en/events/2008/jpnat08/standings-round-1)
 
  
 

@@ -110,7 +110,7 @@ Deck lists will be updated weekly during the PTQ season. The season runs from De
  March 11: [Roanoke, Virginia](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-5): Joshua Cho (Attendance: 47)  
  March 11: [**Magic Online** Event #3529430](https://web.archive.org/web/20130520102107/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/3529430): Good\_Game  
   
- March 17: [Cedar Rapids, Iowa](/fr/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists): Brandon Nelson (Attendance: 122)  
+ March 17: [Cedar Rapids, Iowa](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-68): Brandon Nelson (Attendance: 122)  
  March 17: [Phoenix, Arizona](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-9): Marc Lalague (Attendance: 103)  
  March 17: [Milford, Massachusetts](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-35): Ethan Eisdorfe (Attendance: 146)  
  March 17: [Allentown, Pennsylvania](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-16): Frank Skarren (Attendance: 108)  

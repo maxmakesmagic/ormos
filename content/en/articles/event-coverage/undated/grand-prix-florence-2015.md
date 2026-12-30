@@ -293,13 +293,13 @@ Even at an event like this, it would be hard to find a more accomplished team th
 
 After a long interview, I can now confirm that Zan Syed is one of the most competitive people I know. So much so that he challenged himself with a truly Herculean task earlier this year: Advance...
 
-[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
+[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
 
-[Article](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) May 16, 2015 
+[Article](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) May 16, 2015 
 
-[Grand Prix Florence 2015 Full Player List](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list)
+[Grand Prix Florence 2015 Full Player List](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list)
 
-[by Tobi Henke](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list)
+[by Tobi Henke](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list)
 
 If you check pairings, results, and standings this weekend, you will see entries like "Stark/Jensen/Duke." In this particular case, it's pretty easy to figure out that this means Ben Stark, (14)...
 
@@ -1115,13 +1115,13 @@ Even at an event like this, it would be hard to find a more accomplished team th
 
 After a long interview, I can now confirm that Zan Syed is one of the most competitive people I know. So much so that he challenged himself with a truly Herculean task earlier this year: Advance...
 
-[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
+[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
 
-[article GRAND PRIX FLORENCE 2015](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
+[article GRAND PRIX FLORENCE 2015](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
 
-[Grand Prix Florence 2015 Full Player List](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
+[Grand Prix Florence 2015 Full Player List](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list) 
 
-[by Tobi Henke](/it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list)
+[by Tobi Henke](/en/events/2015/gpflo15/grand-prix-florence-2015-full-player-list)
 
 If you check pairings, results, and standings this weekend, you will see entries like "Stark/Jensen/Duke." In this particular case, it's pretty easy to figure out that this means Ben Stark, (14)...
 

@@ -236,11 +236,11 @@ Julien Goron, 2-0
 
     *by Jörn Martin Hajek*
 
-*   [Info](/de/articles/event-coverage/2006/01-28-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
+*   [Info](/en/articles/event-coverage/2006/01-28-day-1-player-list-green-bracket): Day 1 Player List (Green Bracket)
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2006/01-28-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
+*   [Info](/en/articles/event-coverage/2006/01-28-day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
 
     *by Event Coverage Staff*
 
@@ -262,7 +262,7 @@ Julien Goron, 2-0
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2006/01-29-final-standings)
+[Final](/en/articles/event-coverage/2006/01-29-final-standings)
 
 Pairings
 

@@ -63,13 +63,13 @@ render_recovery:
 
  **[North America Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-3)**  
  **[Japan Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-2)**  
- **[Asia Qualifiers](/tgl/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)**  
- **[Latin America Qualifiers](/es/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-2)**  
- **[European Qualifiers](/es/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers) (excluding France, Italy and UK)**  
+ **[Asia Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-5)**  
+ **[Latin America Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-2-2)**  
+ **[European Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-4) (excluding France, Italy and UK)**  
  **[UK & Ireland Qualifiers](/en/events/2005/honolulu06/pro-tourhonolulu-06-qualifiers)**  
  **[France Qualifiers](/fr/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)**  
- **[Italy Qualifiers](/it/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)**  
- **[Australia/New Zealand Qualifiers](/de/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)**  
+ **[Italy Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-7)**  
+ **[Australia/New Zealand Qualifiers](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers-6)**  
  
 
 ### Entry Fee
