@@ -57,6 +57,10 @@ def test_story_pages(tmp_path: Path) -> None:
         return site_file(output, path).read_text(encoding="utf-8")
 
     assert page("/minisites").count(f'href="{DIRECTORY}"') == 1
+    random_pages = output / "assets/random-articles"
+    assert json.loads((random_pages / "i.json").read_text()) == ["index"]
+    assert json.loads((random_pages / "g.json").read_text()) == ["garruk"]
+    assert json.loads((random_pages / "sites.json").read_text()) == ["/example"]
     assert f'href="{PROFILE}">LEARN MORE</a>' in page(DIRECTORY)
     assert f'href="{REPLAY}-unknown"' in page(DIRECTORY)
     assert page("/example").count(f'href="{PROFILE}"') == 2

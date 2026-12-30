@@ -5,10 +5,10 @@
 {% endblock %}
 {% block content %}
 <h1>{{ title }}</h1>
-{% if prefixes %}
-<p id="random-article" role="status" data-prefixes="{{ prefixes }}">Choosing a random article requires JavaScript.</p>
+{% if groups %}
+<p id="random-article" role="status" data-groups='{{ groups | tojson }}'>Choosing a random page requires JavaScript.</p>
 {% else %}
-<p>There are no articles in the archive.</p>
+<p>There are no pages to choose from.</p>
 {% endif %}
 <p>{{ link("/articles/all", "Browse all articles") }}</p>
 {% endblock %}

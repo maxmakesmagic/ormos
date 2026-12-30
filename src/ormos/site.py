@@ -840,28 +840,44 @@ class Site:
         if minisites:
             choices.append((MINISITES_ROUTE, "Minisites", len(minisites)))
         self.groups_page("/", SITE_NAME, choices)
-        self.random_article_page(
-            [article.id for article in articles if article.path in listed_paths]
+        # Story directories already have permanent IDs. Set pages backed by
+        # articles are likewise represented by the original article.
+        sites = {path for path, _ in minisites} - listed_paths
+        sites.update(
+            page.path
+            for page in self.site_pages
+            if page.path.rpartition("/")[0] == SETS_ROUTE
+            or page.path.endswith("/minisite")
+        )
+        self.random_page(
+            [
+                article.id
+                for article in articles
+                if article.path in listed_paths and article.in_random
+            ],
+            sites,
         )
 
-    def random_article_page(self, article_ids: list[str]) -> None:
-        """Group permanent IDs by first character so a click needs only one file."""
-        groups = defaultdict(list)
+    def random_page(self, article_ids: list[str], sites: set[str]) -> None:
+        """Keep permanent IDs in small files and use direct links for minisites."""
+        groups: defaultdict[str, list[str]] = defaultdict(list)
         for article_id in article_ids:
             groups[article_id[0]].append(article_id)
-        for prefix, ids in groups.items():
+        if sites:
+            groups["sites"].extend(sites)
+        for prefix, items in groups.items():
             write_new(
                 self.output / "assets" / "random-articles" / f"{prefix}.json",
-                json.dumps(sorted(ids), separators=(",", ":")),
+                json.dumps(sorted(items), separators=(",", ":")),
             )
         self.page(
             "/random",
             render_page(
                 "random-article.html",
-                "Random article",
+                "Random page",
                 "/random",
-                script="/assets/random-article.js" if article_ids else "",
-                prefixes="".join(sorted(groups)),
+                script="/assets/random-article.js" if groups else "",
+                groups={prefix: len(items) for prefix, items in groups.items()},
             ),
         )
 

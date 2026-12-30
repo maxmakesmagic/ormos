@@ -136,6 +136,11 @@ layout:
         "/"
     )
     assert "Theros" not in page("/minisites")
+    assert json.loads((output / "assets/random-articles/sites.json").read_text()) == [
+        "/sets/theros",
+        "/sets/theros/minisite",
+        "/standalone",
+    ]
     index = page("/sets")
     assert index.index("Theros") < index.index("Earlier set")
     assert 'id="set-theros"' in index
