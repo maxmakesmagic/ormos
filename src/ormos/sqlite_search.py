@@ -22,6 +22,7 @@ import zstandard
 from lxml import html
 from msgspec import msgpack
 
+from .body_letters import build_letters
 from .content import Document
 from .media_search import MediaSearchRecord
 from .paths import site_file
@@ -185,6 +186,7 @@ class _LookupIndex(Enum):
     """Each lookup stores candidate row IDs from the main search database."""
 
     BODY_TRIGRAMS = "body-none"
+    BODY_LETTERS = "body-letters"
     TITLE_TRIGRAMS = "title-none"
     SHORT_WORDS = "body-short"
     TITLE_LENGTHS = "title-length"
@@ -198,7 +200,9 @@ class _LookupIndex(Enum):
         path = content.with_name(f"{self.value}.db")
         uri = content.resolve().as_uri() + "?mode=ro"
         with closing(sqlite3.connect(uri, uri=True)) as source, _database(path) as db:
-            if self is _LookupIndex.TITLE_LENGTHS:
+            if self is _LookupIndex.BODY_LETTERS:
+                build_letters(db, source, content.parent)
+            elif self is _LookupIndex.TITLE_LENGTHS:
                 db.execute(
                     "CREATE TABLE lengths(n INTEGER,id INTEGER,PRIMARY KEY(n,id)) WITHOUT ROWID"
                 )

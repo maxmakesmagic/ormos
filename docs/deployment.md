@@ -49,7 +49,9 @@ When a pull request changes the inventory code, CI compares the generated invent
 
 The search bar submits the query to the archive’s search page. That page sends the query, filters and sort order to `https://search.ormos.uk/v1/search`. The Azure Function reads the private SQLite index. As you type, the browser looks up authors and columns in `/assets/search-suggestions.json` on the archive.
 
-After a successful site deployment, the workflow builds five compressed SQLite files from the rendered pages and transcripts. The builder passes page metadata and transcripts to the indexer in `search.msgpack`. The indexer skips pages with a `search_exclusion` reason. The files stay outside the public site.
+After a successful site deployment, the workflow builds compressed SQLite files from the rendered pages and transcripts. The builder passes page metadata and transcripts to the indexer in `search.msgpack`. The indexer skips pages with a `search_exclusion` reason. The files stay outside the public site.
+
+The indexer uses a C++17 compiler (`c++`) to build `body-letters.pack`. This file maps sequences of four and five ASCII letters to document IDs. It preserves case so the search service can skip more documents before it reads the original text. The existing trigram index still handles short and complex patterns.
 
 The deploy job signs in to Azure with the GitHub `production` environment. Restrict that environment to `main`. Configure the app registration to trust `https://token.actions.githubusercontent.com` for the subject `repo:maxmakesmagic/ormos:environment:production` and the audience `api://AzureADTokenExchange`. Grant the app's service principal `Storage Blob Data Contributor` on the private search container. Set these environment variables in GitHub.
 
@@ -61,7 +63,7 @@ The deploy job signs in to Azure with the GitHub `production` environment. Restr
 | `ORMOS_SEARCH_STORAGE_ACCOUNT` | Storage account name |
 | `ORMOS_SEARCH_CONTAINER` | Private container name |
 
-The publisher reuses identical files by SHA-256. It updates `current.json` only after all five files are available. Readers use `current.files` to look up all five blob names from one copy of the manifest. The publisher keeps the previous distinct snapshot and removes older index files.
+The publisher reuses identical files by SHA-256. It updates `current.json` only after all files are available. Readers use `current.files` to look up the blob names from one copy of the manifest. The publisher keeps the previous distinct snapshot and removes older index files.
 
 If an upload fails, the previous index stays available. Rerun the deployment for the latest commit on `main`. A rerun can reuse files from the interrupted upload.
 
