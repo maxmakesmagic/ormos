@@ -2,7 +2,6 @@
 id: 839hqqxj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-06-candy-in-r-d
 title: Candy in R&D!
 published: '2009-04-06'
 column_slug: arcana

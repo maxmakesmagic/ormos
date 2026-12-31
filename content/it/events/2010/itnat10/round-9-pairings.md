@@ -2,7 +2,6 @@
 id: enn77yjp
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-08-01'
 column_slug: null

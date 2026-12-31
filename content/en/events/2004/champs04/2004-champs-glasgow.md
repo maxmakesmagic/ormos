@@ -2,7 +2,6 @@
 id: mfkdx7wg
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-glasgow
 title: '2004 Champs: Glasgow'
 published: null
 column_slug: null

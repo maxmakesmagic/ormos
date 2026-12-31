@@ -2,7 +2,6 @@
 id: gwrk53c0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-day-1-undefeated-decks
 title: 'Grand Prix–Brussels: Day 1 Undefeated Decks'
 published: '2010-03-28'
 column_slug: event-coverage

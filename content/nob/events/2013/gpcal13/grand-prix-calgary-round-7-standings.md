@@ -2,7 +2,6 @@
 id: bhnk9jkn
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-7-standings
 title: Grand Prix Calgary Round 7 Standings
 published: '2013-07-27'
 column_slug: null

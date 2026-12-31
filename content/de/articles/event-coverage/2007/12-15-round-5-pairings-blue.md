@@ -2,7 +2,6 @@
 id: 4ggbrqha
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-5-pairings-blue
 title: Round 5 Pairings (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

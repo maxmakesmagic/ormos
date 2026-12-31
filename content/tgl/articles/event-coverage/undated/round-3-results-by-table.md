@@ -2,7 +2,6 @@
 id: 10c0bdxn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-3-results-by-table
 title: Round 3 Results (by Table)
 published: null
 column_slug: event-coverage

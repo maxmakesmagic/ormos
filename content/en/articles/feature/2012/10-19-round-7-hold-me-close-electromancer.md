@@ -2,7 +2,6 @@
 id: 0s6jhwfv
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-7-hold-me-close-electromancer
 title: 'Round 7: Hold Me Close, Electromancer'
 published: '2012-10-19'
 column_slug: feature

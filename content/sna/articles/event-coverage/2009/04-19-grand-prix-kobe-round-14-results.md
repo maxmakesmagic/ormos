@@ -2,7 +2,6 @@
 id: b52q2zx2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/04-19-grand-prix-kobe-round-14-results
 title: 'Grand-Prix Kobe: Round 14 Results'
 published: '2009-04-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7qp7mee8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-quarterfinals-zvi-mowshowitz-vs-keith-mclaughlin
 title: 'Quarterfinals: Zvi Mowshowitz vs. Keith McLaughlin'
 published: '2003-08-31'
 column_slug: event-coverage

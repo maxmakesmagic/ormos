@@ -2,7 +2,6 @@
 id: jpc82esd
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-13-pairings
 title: Round 13 Pairings
 published: '2018-05-30'
 column_slug: null

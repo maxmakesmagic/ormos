@@ -2,7 +2,6 @@
 id: jr7amse7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hong-kong-regional-and-national-qualifier-championships-2009
 title: Hong Kong Regional and National Qualifier Championships 2009
 published: null
 column_slug: event-coverage

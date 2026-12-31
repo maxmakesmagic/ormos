@@ -2,7 +2,6 @@
 id: 1zvfj5wp
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/12-17-theros-beyond-death-theme-boosters
 title: Theros Beyond Death Theme Boosters
 published: '2019-12-17'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: b3y923ga
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-player-list
 title: Player List
 published: '2003-10-31'
 column_slug: event-coverage

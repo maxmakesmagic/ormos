@@ -2,7 +2,6 @@
 id: twmcs2h5
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/07-31-stealing-my-muse
 title: Stealing My Muse
 published: '2006-07-31'
 column_slug: buildingonabudget

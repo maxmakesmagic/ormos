@@ -2,7 +2,6 @@
 id: 8e9msz1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-finals-carlos-romao-vs-mark-ziegner
 title: 'Finals: Carlos Romao vs. Mark Ziegner'
 published: '2002-08-18'
 column_slug: event-coverage

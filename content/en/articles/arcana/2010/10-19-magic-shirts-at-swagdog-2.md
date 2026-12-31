@@ -2,7 +2,6 @@
 id: ej9jp8bd
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-19-magic-shirts-at-swagdog-2
 title: Magic Shirts at SwagDog
 published: '2010-10-19'
 column_slug: arcana

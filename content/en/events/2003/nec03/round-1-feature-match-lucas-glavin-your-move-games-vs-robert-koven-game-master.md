@@ -2,7 +2,6 @@
 id: djnajryn
 kind: event
 lang: en
-path: /en/events/2003/nec03/round-1-feature-match-lucas-glavin-your-move-games-vs-robert-koven-game-master
 title: 'Round 1 Feature Match: Lucas Glavin (Your Move Games) vs. Robert Koven (Game
   Master)'
 published: null

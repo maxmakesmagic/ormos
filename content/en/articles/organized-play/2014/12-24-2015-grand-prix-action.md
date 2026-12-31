@@ -2,7 +2,6 @@
 id: 8ef9azkf
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/12-24-2015-grand-prix-action
 title: 2015 Grand Prix Action
 published: '2014-12-24'
 column_slug: organized-play

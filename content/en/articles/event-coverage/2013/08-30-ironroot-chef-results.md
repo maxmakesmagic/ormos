@@ -2,7 +2,6 @@
 id: 28kdc6qc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-30-ironroot-chef-results
 title: '"Ironroot" Chef Results'
 published: '2013-08-30'
 column_slug: event-coverage

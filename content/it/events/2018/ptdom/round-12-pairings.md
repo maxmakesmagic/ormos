@@ -2,7 +2,6 @@
 id: mzq68h2q
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-12-pairings
 title: Round 12 Pairings
 published: '2018-05-30'
 column_slug: null

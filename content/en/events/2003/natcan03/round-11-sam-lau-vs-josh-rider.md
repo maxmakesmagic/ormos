@@ -2,7 +2,6 @@
 id: 96c894dc
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-11-sam-lau-vs-josh-rider
 title: 'Round 11: Sam Lau vs. Josh Rider'
 published: null
 column_slug: null

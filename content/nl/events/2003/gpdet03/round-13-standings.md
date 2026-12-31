@@ -2,7 +2,6 @@
 id: hmxsxr99
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

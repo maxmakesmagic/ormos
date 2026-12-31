@@ -2,7 +2,6 @@
 id: m2sc9n0v
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-06-knowing-where-to-look-a-pro-tour-dark-ascension-preview
 title: 'Knowing Where to Look: A Pro Tour Dark Ascension Preview'
 published: '2012-02-06'
 column_slug: feature

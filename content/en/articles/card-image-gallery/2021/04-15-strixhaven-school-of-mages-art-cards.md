@@ -2,7 +2,6 @@
 id: 1brx1x25
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/04-15-strixhaven-school-of-mages-art-cards
 title: 'Strixhaven: School of Mages Art Cards'
 published: '2021-04-15'
 column_slug: card-image-gallery

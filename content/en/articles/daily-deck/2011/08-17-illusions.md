@@ -2,7 +2,6 @@
 id: pjq2gjyd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/08-17-illusions
 title: Illusions
 published: '2011-08-17'
 column_slug: daily-deck

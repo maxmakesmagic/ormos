@@ -2,7 +2,6 @@
 id: zmmawtve
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-1-results
 title: Round 1 Results
 published: '2002-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: naywster
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-05-two-tag-blurb-test
 title: Two Tag Blurb Test
 published: '2008-09-05'
 column_slug: feature

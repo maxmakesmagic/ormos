@@ -2,7 +2,6 @@
 id: 724gw8mm
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-semifinals-valentin-mackl-vs-tamas-glied
 title: 'SEMIFINALS: VALENTIN MACKL VS. TAMAS GLIED'
 published: '2014-06-01'
 column_slug: feature

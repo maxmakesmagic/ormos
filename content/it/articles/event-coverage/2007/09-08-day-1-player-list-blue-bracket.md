@@ -2,7 +2,6 @@
 id: za3tqqwn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

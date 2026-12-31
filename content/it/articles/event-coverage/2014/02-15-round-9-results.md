@@ -2,7 +2,6 @@
 id: swf6p7p5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-9-results
 title: Round 9 Results
 published: '2014-02-15'
 column_slug: event-coverage

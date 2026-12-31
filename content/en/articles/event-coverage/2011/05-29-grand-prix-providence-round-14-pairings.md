@@ -2,7 +2,6 @@
 id: 2c39eg0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-29-grand-prix-providence-round-14-pairings
 title: Grand Prix Providence Round 14 Pairings
 published: '2011-05-29'
 column_slug: event-coverage

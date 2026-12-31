@@ -2,7 +2,6 @@
 id: 7gmx0gss
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/03-15-grading-gold
 title: Grading Gold
 published: '2013-03-15'
 column_slug: latestdevelopments

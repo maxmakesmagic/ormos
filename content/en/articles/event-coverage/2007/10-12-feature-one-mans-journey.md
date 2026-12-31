@@ -2,7 +2,6 @@
 id: gx6j1yra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-feature-one-mans-journey
 title: 'Feature: One Man''s Journey'
 published: '2007-10-12'
 column_slug: event-coverage

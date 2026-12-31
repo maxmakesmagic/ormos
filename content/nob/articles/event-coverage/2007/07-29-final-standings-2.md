@@ -2,7 +2,6 @@
 id: x746pmes
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-final-standings-2
 title: Final Standings
 published: '2007-07-29'
 column_slug: event-coverage

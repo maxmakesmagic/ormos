@@ -2,7 +2,6 @@
 id: qn8yme47
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-11-round-3-results
 title: Round 3 Results
 published: '2002-05-11'
 column_slug: event-coverage

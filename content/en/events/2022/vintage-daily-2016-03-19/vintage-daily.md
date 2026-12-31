@@ -2,7 +2,6 @@
 id: sm6h1230
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2016-03-19/vintage-daily
 title: Vintage Daily
 published: '2016-03-19'
 column_slug: null

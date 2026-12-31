@@ -2,7 +2,6 @@
 id: wymsqyyb
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/09-30-september-magic-tournament-rules-release-notes
 title: September Magic Tournament Rules Release Notes
 published: '2019-09-30'
 column_slug: competitive-gaming

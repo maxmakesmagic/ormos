@@ -2,7 +2,6 @@
 id: tpv6dnj1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-9-standings-blue-bracket
 title: 'Round 9: Standings (Blue Bracket)'
 published: '2006-02-19'
 column_slug: event-coverage

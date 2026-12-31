@@ -2,7 +2,6 @@
 id: 6pfjfra5
 kind: event
 lang: en
-path: /en/events/2009/gpla09/grand-prix-los-angeles-round-15-pairings
 title: 'Grand-Prix Los Angeles: Round 15 Pairings'
 published: '2008-10-18'
 column_slug: null

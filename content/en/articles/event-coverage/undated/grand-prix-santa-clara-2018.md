@@ -2,7 +2,6 @@
 id: k6k4npw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-santa-clara-2018
 title: Grand Prix Santa Clara 2018
 published: null
 column_slug: event-coverage

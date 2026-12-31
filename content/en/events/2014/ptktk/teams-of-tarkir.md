@@ -2,7 +2,6 @@
 id: 7hrnft5a
 kind: event
 lang: en
-path: /en/events/2014/ptktk/teams-of-tarkir
 title: TEAMS OF TARKIR
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: grt1mv57
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-09-09'
 column_slug: null

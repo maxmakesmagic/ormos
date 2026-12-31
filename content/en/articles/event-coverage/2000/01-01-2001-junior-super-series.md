@@ -2,7 +2,6 @@
 id: xa163zbt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-junior-super-series
 title: 2001 Junior Super Series
 published: '2000-01-01'
 column_slug: event-coverage

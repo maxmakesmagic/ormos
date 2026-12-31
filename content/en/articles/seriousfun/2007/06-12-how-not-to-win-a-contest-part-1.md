@@ -2,7 +2,6 @@
 id: 5qx85xth
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/06-12-how-not-to-win-a-contest-part-1
 title: How Not To Win A Contest, Part 1
 published: '2007-06-12'
 column_slug: seriousfun

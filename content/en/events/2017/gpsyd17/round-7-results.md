@@ -2,7 +2,6 @@
 id: zve03hyk
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-06-24'
 column_slug: null

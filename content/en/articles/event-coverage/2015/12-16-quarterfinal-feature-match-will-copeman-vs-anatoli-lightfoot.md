@@ -2,7 +2,6 @@
 id: jqf8aw5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-will-copeman-vs-anatoli-lightfoot
 title: 'Quarterfinal Feature Match: Will Copeman vs. Anatoli Lightfoot'
 published: '2015-12-16'
 column_slug: event-coverage

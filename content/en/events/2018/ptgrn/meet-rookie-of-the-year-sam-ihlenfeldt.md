@@ -2,7 +2,6 @@
 id: p8p3kss3
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/meet-rookie-of-the-year-sam-ihlenfeldt
 title: Meet Rookie of the Year Sam Ihlenfeldt
 published: '2018-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2zbvkva7
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-03-08'
 column_slug: null

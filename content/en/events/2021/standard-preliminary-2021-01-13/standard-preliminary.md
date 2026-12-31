@@ -2,7 +2,6 @@
 id: 7wgcxpmr
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-01-13/standard-preliminary
 title: Standard Preliminary
 published: '2021-01-13'
 column_slug: null

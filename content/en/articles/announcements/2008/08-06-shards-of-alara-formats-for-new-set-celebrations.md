@@ -2,7 +2,6 @@
 id: a8gkhy47
 kind: article
 lang: en
-path: /en/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Shards of Alara Formats for New Set Celebrations
 published: '2008-08-06'
 column_slug: announcements

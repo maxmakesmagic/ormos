@@ -2,7 +2,6 @@
 id: h9kp2w9w
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/final-standings
 title: Final Standings
 published: '2017-05-08'
 column_slug: null

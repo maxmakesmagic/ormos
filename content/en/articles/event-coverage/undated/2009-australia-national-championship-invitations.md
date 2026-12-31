@@ -2,7 +2,6 @@
 id: z49fpss1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-australia-national-championship-invitations
 title: 2009 Australia National Championship Invitations
 published: null
 column_slug: event-coverage

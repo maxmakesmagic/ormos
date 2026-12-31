@@ -2,7 +2,6 @@
 id: vjvp7rt7
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-day-1-wrap-up
 title: 'Video Feature: Day 1 Wrap-up'
 published: '2010-12-09'
 column_slug: null

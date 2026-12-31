@@ -2,7 +2,6 @@
 id: 14szxybg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/06-30-coldsnap-a-fine-recovery
 title: 'Coldsnap: A Fine Recovery'
 published: '2006-06-30'
 column_slug: latestdevelopments

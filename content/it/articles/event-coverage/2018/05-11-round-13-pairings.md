@@ -2,7 +2,6 @@
 id: f9t4d4q0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2018/05-11-round-13-pairings
 title: Round 13 Pairings
 published: '2018-05-11'
 column_slug: event-coverage

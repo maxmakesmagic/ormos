@@ -2,7 +2,6 @@
 id: qqsg1zs4
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-11-chih-hsiang-chang-vs-jie-li
 title: 'Round 11: Chih-Hsiang Chang vs. Jie Li'
 published: null
 column_slug: null

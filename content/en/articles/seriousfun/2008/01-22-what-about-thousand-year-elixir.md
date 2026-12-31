@@ -2,7 +2,6 @@
 id: akvymeqb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/01-22-what-about-thousand-year-elixir
 title: What about Thousand-Year Elixir?
 published: '2008-01-22'
 column_slug: seriousfun

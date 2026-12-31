@@ -2,7 +2,6 @@
 id: 2xjwqnp9
 kind: event
 lang: cat
-path: /cat/events/2005/ptatl05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7fsj970w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-finals-am-i-dead-now
 title: 'Pro Tour–Berlin Finals: "Am I Dead Now?"'
 published: '2008-11-02'
 column_slug: event-coverage

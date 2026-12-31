@@ -2,7 +2,6 @@
 id: 37pxs6aw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-3-standings-by-score
 title: Round 3 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

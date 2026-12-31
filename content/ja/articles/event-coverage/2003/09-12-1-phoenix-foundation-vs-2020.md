@@ -2,7 +2,6 @@
 id: a9cx6wb3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-12-1-phoenix-foundation-vs-2020
 title: 'ラウンド 1: Phoenix Foundation vs. 2020'
 published: '2003-09-12'
 column_slug: event-coverage

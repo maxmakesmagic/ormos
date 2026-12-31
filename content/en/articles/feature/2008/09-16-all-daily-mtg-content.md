@@ -2,7 +2,6 @@
 id: zcd2mrdc
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-16-all-daily-mtg-content
 title: All Daily MTG Content
 published: '2008-09-16'
 column_slug: feature

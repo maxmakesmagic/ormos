@@ -2,7 +2,6 @@
 id: k42p3fd8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/01-15-ambitions-5
 title: Ambitions
 published: '2008-01-15'
 column_slug: limitedinformation

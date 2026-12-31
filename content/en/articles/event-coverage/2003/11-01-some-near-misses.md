@@ -2,7 +2,6 @@
 id: swfp17yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-some-near-misses
 title: Some Near Misses
 published: '2003-11-01'
 column_slug: event-coverage

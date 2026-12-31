@@ -2,7 +2,6 @@
 id: bvh4j39a
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

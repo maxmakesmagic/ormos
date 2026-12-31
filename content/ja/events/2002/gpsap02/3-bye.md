@@ -2,7 +2,6 @@
 id: tgjyn13e
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/3-bye
 title: 3 Bye プレイヤーのデッキセレクト
 published: null
 column_slug: null

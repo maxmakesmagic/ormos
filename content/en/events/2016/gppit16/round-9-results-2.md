@@ -2,7 +2,6 @@
 id: t8kt48px
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-9-results-2
 title: ROUND 9 RESULTS
 published: '2016-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 37wrtsgd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-5-results
 title: Round 5 Results
 published: '2003-04-27'
 column_slug: event-coverage

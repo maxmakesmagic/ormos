@@ -2,7 +2,6 @@
 id: ecjcn3nm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kusemono-2017-18-team-series
 title: Kusemono | 2017-18 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kvwmc60t
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-9-standings
 title: Round 9 Standings
 published: '2018-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nxbemjbp
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2014/01-25-grand-prix-kuala-lumpur-2014-round-14-standings
 title: Grand Prix Kuala Lumpur 2014 Round 14 Standings
 published: '2014-01-25'
 column_slug: event-coverage

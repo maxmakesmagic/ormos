@@ -2,7 +2,6 @@
 id: ej2wg4bm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/08-24-developing-development
 title: Developing Development
 published: '2012-08-24'
 column_slug: latestdevelopments

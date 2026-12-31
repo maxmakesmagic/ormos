@@ -2,7 +2,6 @@
 id: 3qxx4axh
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-08-draft-strategies-3
 title: 'Draft Strategies #3'
 published: '2006-04-08'
 column_slug: olivierscorner

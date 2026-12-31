@@ -2,7 +2,6 @@
 id: c3r0mncg
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-oklahoma-standard
 title: '2010 National Qualifiers: Oklahoma, Standard'
 published: null
 column_slug: null

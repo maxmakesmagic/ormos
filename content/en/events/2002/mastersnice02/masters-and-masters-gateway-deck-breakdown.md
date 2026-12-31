@@ -2,7 +2,6 @@
 id: 7hk9km47
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/masters-and-masters-gateway-deck-breakdown
 title: Masters and Masters Gateway Deck Breakdown
 published: null
 column_slug: null

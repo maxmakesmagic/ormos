@@ -2,7 +2,6 @@
 id: jmn4cm0d
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-14-results
 title: Round 14 Results
 published: '2018-02-21'
 column_slug: null

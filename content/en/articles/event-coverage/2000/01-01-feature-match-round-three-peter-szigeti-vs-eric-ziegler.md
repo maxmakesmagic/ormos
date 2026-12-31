@@ -2,7 +2,6 @@
 id: yw8a1nbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-three-peter-szigeti-vs-eric-ziegler
 title: Feature Match Round Three - Peter Szigeti vs. Eric Ziegler
 published: '2000-01-01'
 column_slug: event-coverage

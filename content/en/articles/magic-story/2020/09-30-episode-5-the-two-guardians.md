@@ -2,7 +2,6 @@
 id: ccnsnmq8
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-30-episode-5-the-two-guardians
 title: 'Episode 5: The Two Guardians'
 published: '2020-09-30'
 column_slug: magic-story

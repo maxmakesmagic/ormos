@@ -2,7 +2,6 @@
 id: d35je7cv
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2015-07-05'
 column_slug: null

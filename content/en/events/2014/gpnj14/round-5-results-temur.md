@@ -2,7 +2,6 @@
 id: zsyg7tq7
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-results-temur
 title: ROUND 5 RESULTS - TEMUR
 published: '2014-11-16'
 column_slug: null

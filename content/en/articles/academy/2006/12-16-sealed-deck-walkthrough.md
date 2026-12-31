@@ -2,7 +2,6 @@
 id: 32pbfhvx
 kind: article
 lang: en
-path: /en/articles/academy/2006/12-16-sealed-deck-walkthrough
 title: Sealed Deck Walkthrough
 published: '2006-12-16'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: 235tc9wh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-26-a-mardu-pro-tour-champion
 title: A Mardu Pro Tour Champion
 published: '2014-09-26'
 column_slug: daily-deck

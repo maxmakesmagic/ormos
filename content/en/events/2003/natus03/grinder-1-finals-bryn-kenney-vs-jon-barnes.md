@@ -2,7 +2,6 @@
 id: m3mqwatt
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-1-finals-bryn-kenney-vs-jon-barnes
 title: 'Grinder 1 Finals: Bryn Kenney vs. Jon Barnes'
 published: null
 column_slug: null

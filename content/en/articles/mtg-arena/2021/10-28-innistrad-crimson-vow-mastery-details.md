@@ -2,7 +2,6 @@
 id: m8ja6nnt
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/10-28-innistrad-crimson-vow-mastery-details
 title: 'Innistrad: Crimson Vow Mastery Details'
 published: '2021-10-28'
 column_slug: mtg-arena

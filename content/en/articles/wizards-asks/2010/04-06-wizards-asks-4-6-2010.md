@@ -2,7 +2,6 @@
 id: ger9fkr0
 kind: article
 lang: en
-path: /en/articles/wizards-asks/2010/04-06-wizards-asks-4-6-2010
 title: 'Wizards Asks: 4/6/2010'
 published: '2010-04-06'
 column_slug: wizards-asks

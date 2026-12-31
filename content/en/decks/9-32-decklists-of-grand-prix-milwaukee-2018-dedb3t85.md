@@ -2,7 +2,6 @@
 id: dedb3t85
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-of-grand-prix-milwaukee-2018-dedb3t85
 title: 9-32 Decklists of Grand Prix Milwaukee 2018
 published: 2018-11-19
 event_code: null

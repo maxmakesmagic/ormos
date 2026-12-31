@@ -2,7 +2,6 @@
 id: 995h70p4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-results-round-10
 title: Results Round 10
 published: '2008-10-18'
 column_slug: event-coverage

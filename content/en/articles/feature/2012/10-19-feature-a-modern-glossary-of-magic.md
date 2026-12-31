@@ -2,7 +2,6 @@
 id: k4xy495j
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-feature-a-modern-glossary-of-magic
 title: 'Feature: A Modern Glossary of Magic'
 published: '2012-10-19'
 column_slug: feature

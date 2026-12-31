@@ -2,7 +2,6 @@
 id: e6rhwpv2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-27-lacunae-and-the-beacons
 title: Lacunae and the Beacons
 published: '2004-12-27'
 column_slug: arcana

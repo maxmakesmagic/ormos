@@ -2,7 +2,6 @@
 id: a53qt38y
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-11-markus-joebstl-vs-christian-luhrs
 title: 'Round 11: Markus Joebstl vs. Christian Luhrs'
 published: null
 column_slug: null

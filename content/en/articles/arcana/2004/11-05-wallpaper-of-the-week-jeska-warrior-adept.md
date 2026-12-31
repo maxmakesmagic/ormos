@@ -2,7 +2,6 @@
 id: 9jg0s967
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-05-wallpaper-of-the-week-jeska-warrior-adept
 title: 'Wallpaper of the Week: Jeska, Warrior Adept'
 published: '2004-11-05'
 column_slug: arcana

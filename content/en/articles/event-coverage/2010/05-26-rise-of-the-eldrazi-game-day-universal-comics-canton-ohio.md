@@ -2,7 +2,6 @@
 id: n23ssx1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-universal-comics-canton-ohio
 title: 'Rise of the Eldrazi Game Day: Universal Comics, Canton, Ohio'
 published: '2010-05-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yt0cwdj4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-3-results-by-table-4
 title: Round 3 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

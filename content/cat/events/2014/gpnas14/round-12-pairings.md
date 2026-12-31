@@ -2,7 +2,6 @@
 id: tv3w2922
 kind: event
 lang: cat
-path: /cat/events/2014/gpnas14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-11-02'
 column_slug: null

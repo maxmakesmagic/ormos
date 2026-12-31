@@ -2,7 +2,6 @@
 id: e2v48tnf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/second-draft-pods
 title: Second Draft Pods
 published: null
 column_slug: event-coverage

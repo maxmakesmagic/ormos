@@ -2,7 +2,6 @@
 id: vs5fpnz3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-17-phyrexia-all-will-be-one-mastery-details
 title: 'Phyrexia: All Will Be One Mastery Details'
 published: '2023-01-17'
 column_slug: mtg-arena

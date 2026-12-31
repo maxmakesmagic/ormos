@@ -2,7 +2,6 @@
 id: z27yqha1
 kind: event
 lang: en
-path: /en/events/2012/mexicocity12/grand-prix-mexico-city-2012-trials
 title: Grand Prix Mexico City 2012 Trials
 published: null
 column_slug: null

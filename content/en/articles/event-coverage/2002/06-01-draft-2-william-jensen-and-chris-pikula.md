@@ -2,7 +2,6 @@
 id: xaxdh763
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-draft-2-william-jensen-and-chris-pikula
 title: 'Draft 2: William Jensen and Chris Pikula'
 published: '2002-06-01'
 column_slug: event-coverage

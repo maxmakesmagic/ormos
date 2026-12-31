@@ -2,7 +2,6 @@
 id: rsmk20jd
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-10-2017-magic-world-championship-photo-essay
 title: 2017 Magic World Championship Photo Essay
 published: '2017-10-10'
 column_slug: organized-play

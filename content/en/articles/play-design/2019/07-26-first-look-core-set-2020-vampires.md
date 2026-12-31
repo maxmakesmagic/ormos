@@ -2,7 +2,6 @@
 id: xdgf2ttr
 kind: article
 lang: en
-path: /en/articles/play-design/2019/07-26-first-look-core-set-2020-vampires
 title: 'First Look: Core Set 2020 Vampires'
 published: '2019-07-26'
 column_slug: play-design

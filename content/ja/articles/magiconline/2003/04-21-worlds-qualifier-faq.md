@@ -2,7 +2,6 @@
 id: tehf8t17
 kind: article
 lang: ja
-path: /ja/articles/magiconline/2003/04-21-worlds-qualifier-faq
 title: 世界選手権予選 FAQ
 published: '2003-04-21'
 column_slug: magiconline

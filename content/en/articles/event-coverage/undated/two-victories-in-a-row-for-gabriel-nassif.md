@@ -2,7 +2,6 @@
 id: zxs29tn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/two-victories-in-a-row-for-gabriel-nassif
 title: Two Victories in a Row for Gabriel Nassif!
 published: null
 column_slug: event-coverage

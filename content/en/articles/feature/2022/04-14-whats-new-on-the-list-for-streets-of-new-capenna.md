@@ -2,7 +2,6 @@
 id: eqc0htjk
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-14-whats-new-on-the-list-for-streets-of-new-capenna
 title: What's New on The List for Streets of New Capenna
 published: '2022-04-14'
 column_slug: feature

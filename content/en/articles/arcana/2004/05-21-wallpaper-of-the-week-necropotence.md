@@ -2,7 +2,6 @@
 id: qtzg9z85
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-21-wallpaper-of-the-week-necropotence
 title: 'Wallpaper of the Week: Necropotence'
 published: '2004-05-21'
 column_slug: arcana

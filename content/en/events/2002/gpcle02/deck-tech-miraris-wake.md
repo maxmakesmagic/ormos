@@ -2,7 +2,6 @@
 id: mwkzysqf
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/deck-tech-miraris-wake
 title: 'Deck Tech: Mirari''s Wake'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 16gpmnyd
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-29-thopter-combo
 title: Thopter Combo
 published: '2009-10-29'
 column_slug: feature

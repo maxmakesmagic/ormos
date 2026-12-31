@@ -2,7 +2,6 @@
 id: fm3dkxbt
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-1-results
 title: Round 1 Results
 published: '2018-04-13'
 column_slug: null

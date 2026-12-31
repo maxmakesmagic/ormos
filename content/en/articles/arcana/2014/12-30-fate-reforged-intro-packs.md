@@ -2,7 +2,6 @@
 id: 1fd58a3k
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-30-fate-reforged-intro-packs
 title: Fate Reforged Intro Packs
 published: '2014-12-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qqct257m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-11-tobey-tamber-vs
 title: 'Round 11: Tobey Tamber vs. 小宮忠義'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 79kv8vmh
 kind: event
 lang: fr
-path: /fr/events/2010/chnat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cssbm2sx
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-5-standings
 title: Pro Tour Theros Round 5 Standings
 published: '2013-10-11'
 column_slug: null

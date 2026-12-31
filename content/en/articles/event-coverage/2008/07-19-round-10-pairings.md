@@ -2,7 +2,6 @@
 id: 3k2y93dd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-round-10-pairings
 title: Round 10 Pairings
 published: '2008-07-19'
 column_slug: event-coverage

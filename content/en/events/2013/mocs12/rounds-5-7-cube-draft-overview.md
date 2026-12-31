@@ -2,7 +2,6 @@
 id: f3kxv64q
 kind: event
 lang: en
-path: /en/events/2013/mocs12/rounds-5-7-cube-draft-overview
 title: Rounds 5-7 Cube Draft Overview
 published: '2013-03-22'
 column_slug: null

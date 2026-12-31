@@ -2,7 +2,6 @@
 id: dwzf6jbn
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/08-04-pro-tour-eldritch-moon-faq
 title: Pro Tour Eldritch Moon FAQ
 published: '2016-08-04'
 column_slug: organized-play

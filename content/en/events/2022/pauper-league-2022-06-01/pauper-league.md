@@ -2,7 +2,6 @@
 id: 7602pnhs
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-06-01/pauper-league
 title: Pauper League
 published: '2022-06-01'
 column_slug: null

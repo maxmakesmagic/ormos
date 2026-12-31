@@ -2,7 +2,6 @@
 id: 8nb1xssq
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-06-03/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-06-03'
 column_slug: null

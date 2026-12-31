@@ -2,7 +2,6 @@
 id: a9g9q2f8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-14-grixis
 title: Grixis
 published: '2013-06-14'
 column_slug: daily-deck

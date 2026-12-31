@@ -2,7 +2,6 @@
 id: 7veg30rc
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-3-down-the-drain
 title: 'Round 3: Down the Drain'
 published: null
 column_slug: null

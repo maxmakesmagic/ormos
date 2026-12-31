@@ -2,7 +2,6 @@
 id: b3zzxj1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-13-results
 title: Grand Prix-Nashville Round 13 Results
 published: '2010-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n7n55yvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-3-pairings
 title: Grand Prix Providence Blue Round 3 Pairings
 published: '2011-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rctj0hm7
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-05-magic-online-bug-blog-february-5-2015
 title: Magic Online Bug Blog February 5, 2015
 published: '2015-02-05'
 column_slug: magiconline

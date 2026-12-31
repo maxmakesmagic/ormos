@@ -2,7 +2,6 @@
 id: q4ten6dz
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-7-feature-match-shining-bright-on-the-nationals-stage
 title: 'Round 7 Feature Match: Shining Bright on the Nationals Stage'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qs0tqtv9
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-22-grand-prix-oakland-trials
 title: Grand Prix - Oakland Trials
 published: '2003-12-22'
 column_slug: feature

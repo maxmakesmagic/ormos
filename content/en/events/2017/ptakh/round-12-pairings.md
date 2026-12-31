@@ -2,7 +2,6 @@
 id: tgxm66vc
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-05-12'
 column_slug: null

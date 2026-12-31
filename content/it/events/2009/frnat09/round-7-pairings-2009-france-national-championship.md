@@ -2,7 +2,6 @@
 id: nhvb7nd2
 kind: event
 lang: it
-path: /it/events/2009/frnat09/round-7-pairings-2009-france-national-championship
 title: Round 7 Pairings 2009 France National Championship
 published: '2009-07-25'
 column_slug: null

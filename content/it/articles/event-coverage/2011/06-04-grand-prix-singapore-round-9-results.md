@@ -2,7 +2,6 @@
 id: ax196rfm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/06-04-grand-prix-singapore-round-9-results
 title: Grand Prix Singapore Round 9 Results
 published: '2011-06-04'
 column_slug: event-coverage

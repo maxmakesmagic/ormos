@@ -2,7 +2,6 @@
 id: g6whzsx2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal-vs
 title: 'Quarterfinal: 安藤玲二 vs. 塩津龍馬'
 published: null
 column_slug: event-coverage

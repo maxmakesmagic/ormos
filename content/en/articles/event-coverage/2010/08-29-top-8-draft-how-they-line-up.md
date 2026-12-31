@@ -2,7 +2,6 @@
 id: 2de0djfh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-top-8-draft-how-they-line-up
 title: Top 8 Draft - How They Line Up
 published: '2010-08-29'
 column_slug: event-coverage

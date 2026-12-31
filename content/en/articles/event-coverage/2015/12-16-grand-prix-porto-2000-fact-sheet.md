@@ -2,7 +2,6 @@
 id: 6dfy17ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-porto-2000-fact-sheet
 title: Grand Prix Porto 2000 Fact Sheet
 published: '2015-12-16'
 column_slug: event-coverage

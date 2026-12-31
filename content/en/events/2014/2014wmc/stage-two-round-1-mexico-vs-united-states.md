@@ -2,7 +2,6 @@
 id: 9b91fxyp
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-two-round-1-mexico-vs-united-states
 title: 'STAGE TWO ROUND 1: MEXICO VS. UNITED STATES'
 published: '2014-12-06'
 column_slug: null

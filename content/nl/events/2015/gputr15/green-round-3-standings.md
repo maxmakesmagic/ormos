@@ -2,7 +2,6 @@
 id: tdhn6ca7
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-3-standings
 title: GREEN ROUND 3 STANDINGS
 published: '2015-05-30'
 column_slug: null

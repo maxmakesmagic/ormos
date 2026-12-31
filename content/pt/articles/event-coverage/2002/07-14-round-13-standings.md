@@ -2,7 +2,6 @@
 id: aw6jtkhy
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-13-standings
 title: Round 13 Standings
 published: '2002-07-14'
 column_slug: event-coverage

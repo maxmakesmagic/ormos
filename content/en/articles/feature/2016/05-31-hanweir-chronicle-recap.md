@@ -2,7 +2,6 @@
 id: apvwc0am
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-31-hanweir-chronicle-recap
 title: Hanweir Chronicle Recap
 published: '2016-05-31'
 column_slug: feature

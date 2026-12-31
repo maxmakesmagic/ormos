@@ -2,7 +2,6 @@
 id: fmvtwjzw
 kind: event
 lang: it
-path: /it/events/2015/gpsao15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-03'
 column_slug: null

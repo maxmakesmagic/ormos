@@ -2,7 +2,6 @@
 id: 5dd2dr4j
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-8-results-green-bracket
 title: Grand Prix Malmo Round 8 Results Green Bracket
 published: '2012-05-19'
 column_slug: null

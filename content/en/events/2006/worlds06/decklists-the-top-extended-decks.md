@@ -2,7 +2,6 @@
 id: mh02cmwg
 kind: event
 lang: en
-path: /en/events/2006/worlds06/decklists-the-top-extended-decks
 title: 'Decklists: The Top Extended Decks'
 published: null
 column_slug: null

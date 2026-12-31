@@ -2,7 +2,6 @@
 id: dvcbscb6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-13-standard-premier-697529214
 title: 'Standard Premier #697529214'
 published: '2014-04-13'
 column_slug: magic-online-results

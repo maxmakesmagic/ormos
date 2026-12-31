@@ -2,7 +2,6 @@
 id: z1wrwszc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-22-round-4-cole-swannack-vs-andrew-gordon
 title: 'Round 4: Cole Swannack vs. Andrew Gordon'
 published: '2002-11-22'
 column_slug: event-coverage

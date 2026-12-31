@@ -2,7 +2,6 @@
 id: 0e027w13
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-08-round-6-pairings
 title: Round 6 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

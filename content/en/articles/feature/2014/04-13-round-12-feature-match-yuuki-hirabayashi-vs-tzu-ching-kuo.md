@@ -2,7 +2,6 @@
 id: z88bfrxn
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-round-12-feature-match-yuuki-hirabayashi-vs-tzu-ching-kuo
 title: ROUND 12 FEATURE MATCH - YUUKI HIRABAYASHI VS. TZU CHING KUO
 published: '2014-04-13'
 column_slug: feature

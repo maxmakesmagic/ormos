@@ -2,7 +2,6 @@
 id: 3w4jptxs
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-08-22/pauper-challenge
 title: Pauper Challenge
 published: '2022-08-22'
 column_slug: null

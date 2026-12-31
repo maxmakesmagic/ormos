@@ -2,7 +2,6 @@
 id: 27rhn3zr
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/finals-feature-match
 title: Finals Feature Match
 published: '2016-07-04'
 column_slug: null

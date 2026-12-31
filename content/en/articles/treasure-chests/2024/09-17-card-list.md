@@ -2,7 +2,6 @@
 id: hzgnjxe3
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2024/09-17-card-list
 title: 'Magic Online Treasure Chests: September 17, 2024'
 column_slug: treasure-chests
 column: Treasure Chests

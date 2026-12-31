@@ -2,7 +2,6 @@
 id: 895f0d4c
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

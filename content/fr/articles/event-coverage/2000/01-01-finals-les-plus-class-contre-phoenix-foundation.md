@@ -2,7 +2,6 @@
 id: gnwppkkd
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-finals-les-plus-class-contre-phoenix-foundation
 title: 'Finals: Les Plus Class Contre Phoenix Foundation'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h2m2g9ye
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-03-regionals-decklists-2004
 title: Regionals Decklists 2004
 published: '2004-05-03'
 column_slug: feature

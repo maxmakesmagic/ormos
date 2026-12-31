@@ -2,7 +2,6 @@
 id: wy857gr4
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs-6
 title: '準々決勝: 大礒 正嗣 vs. 三原 槙仁'
 published: '2005-09-02'
 column_slug: null

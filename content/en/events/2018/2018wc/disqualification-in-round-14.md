@@ -2,7 +2,6 @@
 id: b69z4h3p
 kind: event
 lang: en
-path: /en/events/2018/2018wc/disqualification-in-round-14
 title: Disqualification in Round 14
 published: '2018-09-23'
 column_slug: null

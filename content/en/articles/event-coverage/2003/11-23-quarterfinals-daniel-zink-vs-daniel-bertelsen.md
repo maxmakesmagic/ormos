@@ -2,7 +2,6 @@
 id: 32c9y8z6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-quarterfinals-daniel-zink-vs-daniel-bertelsen
 title: 'Quarterfinals: Daniel Zink vs Daniel Bertelsen'
 published: '2003-11-23'
 column_slug: event-coverage

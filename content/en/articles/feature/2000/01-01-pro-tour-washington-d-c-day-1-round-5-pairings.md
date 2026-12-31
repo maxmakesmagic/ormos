@@ -2,7 +2,6 @@
 id: 580jxmgj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-day-1-round-5-pairings
 title: Pro Tour - Washington D.C.Day 1 Round 5 Pairings
 published: '2000-01-01'
 column_slug: feature

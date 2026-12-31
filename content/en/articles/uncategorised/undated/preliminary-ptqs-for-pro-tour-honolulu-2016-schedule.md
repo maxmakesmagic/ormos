@@ -2,7 +2,6 @@
 id: ssptfd6a
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/preliminary-ptqs-for-pro-tour-honolulu-2016-schedule
 title: Preliminary PTQs for Pro Tour Honolulu 2016 Schedule
 published: null
 column_slug: uncategorised

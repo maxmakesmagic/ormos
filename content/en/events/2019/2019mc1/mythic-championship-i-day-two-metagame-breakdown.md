@@ -2,7 +2,6 @@
 id: qfhewwqp
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/mythic-championship-i-day-two-metagame-breakdown
 title: Mythic Championship I Day Two Metagame Breakdown
 published: '2019-02-23'
 column_slug: null

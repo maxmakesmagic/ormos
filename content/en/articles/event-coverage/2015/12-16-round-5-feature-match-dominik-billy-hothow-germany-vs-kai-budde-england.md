@@ -2,7 +2,6 @@
 id: p48n30ek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-dominik-billy-hothow-germany-vs-kai-budde-england
 title: 'Round 5 Feature Match: Dominik "Billy" Hothow (Germany) vs. Kai Budde (England)'
 published: '2015-12-16'
 column_slug: event-coverage

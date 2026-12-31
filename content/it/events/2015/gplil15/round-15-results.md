@@ -2,7 +2,6 @@
 id: mqmp08d1
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-07-05'
 column_slug: null

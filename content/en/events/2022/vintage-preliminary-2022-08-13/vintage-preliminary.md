@@ -2,7 +2,6 @@
 id: khbk3tz4
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-08-13/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-08-13'
 column_slug: null

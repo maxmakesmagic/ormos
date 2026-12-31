@@ -2,7 +2,6 @@
 id: fs8jp0ad
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-05-22'
 column_slug: null

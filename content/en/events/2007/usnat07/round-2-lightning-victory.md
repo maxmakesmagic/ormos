@@ -2,7 +2,6 @@
 id: rkh18w38
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-2-lightning-victory
 title: 'Round 2: Lightning Victory'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2pj5k5r8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/11-10-how-to-design-a-specter-and-more
 title: How to Design a Specter and More!
 published: '2010-11-10'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: pta2dt1d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-results-by-team-2
 title: Round 3 Results (by Team)
 published: null
 column_slug: event-coverage

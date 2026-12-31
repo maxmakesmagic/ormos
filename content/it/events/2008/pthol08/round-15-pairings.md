@@ -2,7 +2,6 @@
 id: ejz4w5qe
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

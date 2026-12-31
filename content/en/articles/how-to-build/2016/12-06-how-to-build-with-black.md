@@ -2,7 +2,6 @@
 id: xw76c201
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/12-06-how-to-build-with-black
 title: How to Build with Black
 published: '2016-12-06'
 column_slug: how-to-build

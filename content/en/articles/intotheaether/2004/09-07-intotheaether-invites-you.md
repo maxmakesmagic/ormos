@@ -2,7 +2,6 @@
 id: cyp707n4
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/09-07-intotheaether-invites-you
 title: IntoTheAether Invites You
 published: '2004-09-07'
 column_slug: intotheaether

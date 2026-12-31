@@ -2,7 +2,6 @@
 id: ahxvq2hw
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/semifinals-andy-stokinger-vs-ken-krouner
 title: 'Semifinals: Andy Stokinger vs Ken Krouner'
 published: null
 column_slug: null

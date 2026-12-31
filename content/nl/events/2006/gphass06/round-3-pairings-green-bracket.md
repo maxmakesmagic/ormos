@@ -2,7 +2,6 @@
 id: dbrb64m0
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-3-pairings-green-bracket
 title: 'Round 3: Pairings (Green Bracket)'
 published: null
 column_slug: null

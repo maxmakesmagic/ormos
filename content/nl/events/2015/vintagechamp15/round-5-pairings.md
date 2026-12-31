@@ -2,7 +2,6 @@
 id: p9n3d95g
 kind: event
 lang: nl
-path: /nl/events/2015/vintagechamp15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-08-23'
 column_slug: null

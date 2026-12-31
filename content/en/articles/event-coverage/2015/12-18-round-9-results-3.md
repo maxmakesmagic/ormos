@@ -2,7 +2,6 @@
 id: f3b0wh5y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-results-3
 title: Round 9 Results
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3rq7fjk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-results-by-team
 title: Round 12 Results (by Team)
 published: null
 column_slug: event-coverage

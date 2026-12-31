@@ -2,7 +2,6 @@
 id: s3wew4t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-team-draft-1-usa-vs-finland
 title: 'Team Draft 1: USA vs. Finland'
 published: '2003-08-09'
 column_slug: event-coverage

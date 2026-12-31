@@ -2,7 +2,6 @@
 id: rmg6gpsw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-26-magic-dossier-richard-whitters
 title: 'Magic Dossier: Richard Whitters'
 published: '2007-06-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sg28z90s
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-challenge-2022-09-26/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2022-09-26'
 column_slug: null

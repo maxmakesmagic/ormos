@@ -2,7 +2,6 @@
 id: e6exz8d7
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/05-17-judgment
 title: Judgment
 published: '2017-05-17'
 column_slug: magic-story

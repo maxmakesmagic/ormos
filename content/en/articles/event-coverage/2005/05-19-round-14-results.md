@@ -2,7 +2,6 @@
 id: bwdpejbk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-14-results
 title: Round 14 Results
 published: '2005-05-19'
 column_slug: event-coverage

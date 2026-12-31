@@ -2,7 +2,6 @@
 id: wr47x16s
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-10-results
 title: 'Grand Prix–Madrid: Round 10 Results'
 published: '2010-02-28'
 column_slug: null

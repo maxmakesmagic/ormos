@@ -2,7 +2,6 @@
 id: zd89ge4q
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-one-dave-williams-vs-carl-lobato
 title: 'Round one: Dave Williams vs. Carl Lobato'
 published: null
 column_slug: null

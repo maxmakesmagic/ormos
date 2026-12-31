@@ -2,7 +2,6 @@
 id: dqc7m5sx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-semifinal-william-jensen-vs-ari-lax
 title: Semifinal - William Jensen vs. Ari Lax
 published: '2013-12-01'
 column_slug: event-coverage

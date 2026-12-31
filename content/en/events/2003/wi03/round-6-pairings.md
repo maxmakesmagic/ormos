@@ -2,7 +2,6 @@
 id: cbpf4zbe
 kind: event
 lang: en
-path: /en/events/2003/wi03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

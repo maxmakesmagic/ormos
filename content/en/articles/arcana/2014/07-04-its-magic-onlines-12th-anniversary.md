@@ -2,7 +2,6 @@
 id: vthp4ax8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-04-its-magic-onlines-12th-anniversary
 title: It's Magic Online's 12th Anniversary!
 published: '2014-07-04'
 column_slug: arcana

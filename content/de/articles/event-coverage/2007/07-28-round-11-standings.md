@@ -2,7 +2,6 @@
 id: tw9e7wpj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-28-round-11-standings
 title: Round 11 Standings
 published: '2007-07-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 48emn9fp
 kind: event
 lang: en
-path: /en/events/2015/gputr15/modern-masters-weekend-drawn-to-scale
 title: Modern Masters Weekend Drawn to Scale
 published: '2015-05-30'
 column_slug: null

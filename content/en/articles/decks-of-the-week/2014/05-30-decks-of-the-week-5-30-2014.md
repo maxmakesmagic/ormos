@@ -2,7 +2,6 @@
 id: 4etxkt83
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/05-30-decks-of-the-week-5-30-2014
 title: 'Decks of the Week: 5/30/2014'
 published: '2014-05-30'
 column_slug: decks-of-the-week

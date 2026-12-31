@@ -2,7 +2,6 @@
 id: c4v1env9
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-04-16'
 column_slug: null

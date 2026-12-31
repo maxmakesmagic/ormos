@@ -2,7 +2,6 @@
 id: dqb0kaer
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10ptq/pro-touramsterdam-standard-qualifier-season-top-8-decklists-25
 title: 'Pro Tour–Amsterdam Standard Qualifier Season: Top 8 Decklists'
 published: null
 column_slug: null

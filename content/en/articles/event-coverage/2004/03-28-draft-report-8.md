@@ -2,7 +2,6 @@
 id: rsr69ejd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-draft-report-8
 title: 'Draft Report:'
 published: '2004-03-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tjqhq1yh
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-texas-standard
 title: '2010 National Qualifiers: Texas, Standard'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gga8trv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-26-the-magic-invitational-2002
 title: The Magic Invitational 2002
 published: '2002-05-26'
 column_slug: event-coverage

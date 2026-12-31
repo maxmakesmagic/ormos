@@ -2,7 +2,6 @@
 id: ez96ytg2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-22-sketches-bringer-of-the-red-dawn-2
 title: 'Sketches: Bringer of the Red Dawn'
 published: '2004-07-22'
 column_slug: arcana

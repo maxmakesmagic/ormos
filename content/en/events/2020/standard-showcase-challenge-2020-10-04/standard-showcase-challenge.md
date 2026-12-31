@@ -2,7 +2,6 @@
 id: 9vsg9mms
 kind: event
 lang: en
-path: /en/events/2020/standard-showcase-challenge-2020-10-04/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: em1wtzwq
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/06-27-chronicle-of-bolas-things-unseen
 title: 'Chronicle of Bolas: Things Unseen'
 published: '2018-06-27'
 column_slug: magic-story

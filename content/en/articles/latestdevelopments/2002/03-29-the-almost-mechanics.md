@@ -2,7 +2,6 @@
 id: davqt546
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/03-29-the-almost-mechanics
 title: The "Almost" Mechanics
 published: '2002-03-29'
 column_slug: latestdevelopments

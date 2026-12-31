@@ -2,7 +2,6 @@
 id: 6f03nvfk
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-07-commander-returns-to-secret-lair-with-from-cute-to-brute
 title: Commander Returns to Secret Lair with From Cute to Brute
 published: '2023-05-07'
 column_slug: announcements

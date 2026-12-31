@@ -2,7 +2,6 @@
 id: abcqwwzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-03-day-1-undefeated-decklist
 title: Day 1 Undefeated Decklist
 published: '2008-05-03'
 column_slug: event-coverage

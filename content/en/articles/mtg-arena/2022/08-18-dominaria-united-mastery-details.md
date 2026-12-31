@@ -2,7 +2,6 @@
 id: 1vc6tq83
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-18-dominaria-united-mastery-details
 title: Dominaria United Mastery Details
 published: '2022-08-18'
 column_slug: mtg-arena

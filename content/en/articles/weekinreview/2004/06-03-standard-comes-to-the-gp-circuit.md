@@ -2,7 +2,6 @@
 id: nkrpwxr2
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/06-03-standard-comes-to-the-gp-circuit
 title: Standard Comes to the GP Circuit
 published: '2004-06-03'
 column_slug: weekinreview

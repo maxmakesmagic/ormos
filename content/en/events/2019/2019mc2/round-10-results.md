@@ -2,7 +2,6 @@
 id: 018q5bm7
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-10-results
 title: Round 10 Results
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j74wk79f
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-10-pods
 title: Round 10 Pods
 published: null
 column_slug: null

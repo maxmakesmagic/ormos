@@ -2,7 +2,6 @@
 id: bq32pc7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-drafting-seventh-green
 title: 'Drafting Seventh: Green'
 published: '2002-08-23'
 column_slug: event-coverage

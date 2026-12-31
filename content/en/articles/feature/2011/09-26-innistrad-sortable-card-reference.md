@@ -2,7 +2,6 @@
 id: d9hfdjnm
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-26-innistrad-sortable-card-reference
 title: Innistrad Sortable Card Reference
 published: '2011-09-26'
 column_slug: feature

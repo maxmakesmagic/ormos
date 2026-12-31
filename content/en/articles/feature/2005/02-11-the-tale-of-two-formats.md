@@ -2,7 +2,6 @@
 id: 114p1ctr
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-11-the-tale-of-two-formats
 title: The Tale of Two Formats
 published: '2005-02-11'
 column_slug: feature

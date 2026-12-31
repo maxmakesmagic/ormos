@@ -2,7 +2,6 @@
 id: 220cdy5j
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-28-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-06-28'
 column_slug: event-coverage

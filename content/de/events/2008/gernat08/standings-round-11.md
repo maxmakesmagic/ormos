@@ -2,7 +2,6 @@
 id: p4kr9tsy
 kind: event
 lang: de
-path: /de/events/2008/gernat08/standings-round-11
 title: Standings Round 11
 published: '2008-08-29'
 column_slug: null

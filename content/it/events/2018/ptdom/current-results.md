@@ -2,7 +2,6 @@
 id: qb4xc2nb
 kind: event
 lang: it
-path: /it/events/2018/ptdom/current-results
 title: Current Results
 published: '2018-06-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s5wm7wq9
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/oh-le-negresco
 title: Oh, le Negresco !
 published: null
 column_slug: null

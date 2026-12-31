@@ -2,7 +2,6 @@
 id: grf170dw
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-01-card-of-the-day-april-2013
 title: Card of the Day - April, 2013
 published: '2013-04-01'
 column_slug: feature

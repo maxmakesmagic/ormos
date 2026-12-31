@@ -2,7 +2,6 @@
 id: tf6yb9nn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-10-feature-match-joe-jackson-vs-aaron-copping
 title: 'Round 10: Feature Match - Joe Jackson vs. Aaron Copping'
 published: '2011-08-20'
 column_slug: event-coverage

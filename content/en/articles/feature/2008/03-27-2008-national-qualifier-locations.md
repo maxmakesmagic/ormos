@@ -2,7 +2,6 @@
 id: 0n40ga7z
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-27-2008-national-qualifier-locations
 title: 2008 National Qualifier Locations
 published: '2008-03-27'
 column_slug: feature

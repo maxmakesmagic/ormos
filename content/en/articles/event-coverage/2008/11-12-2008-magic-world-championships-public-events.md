@@ -2,7 +2,6 @@
 id: ty977qas
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-2008-magic-world-championships-public-events
 title: 2008 Magic World Championships Public Events
 published: '2008-11-12'
 column_slug: event-coverage

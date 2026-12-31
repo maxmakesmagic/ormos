@@ -2,7 +2,6 @@
 id: dhhqw5xz
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-09-02'
 column_slug: null

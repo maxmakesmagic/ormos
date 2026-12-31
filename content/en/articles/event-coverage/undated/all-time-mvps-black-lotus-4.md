@@ -2,7 +2,6 @@
 id: q24qse42
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/all-time-mvps-black-lotus-4
 title: 'All-Time MVPs: Black Lotus'
 published: null
 column_slug: event-coverage

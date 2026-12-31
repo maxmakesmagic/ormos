@@ -2,7 +2,6 @@
 id: pecvc8qs
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-5-blue-results
 title: Grand Prix Lyon Round 5 Blue Results
 published: '2012-11-03'
 column_slug: null

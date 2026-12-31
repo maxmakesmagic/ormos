@@ -2,7 +2,6 @@
 id: 5nkb4j2n
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/05-10-free-association
 title: Free Association
 published: '2006-05-10'
 column_slug: houseofcards

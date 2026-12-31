@@ -2,7 +2,6 @@
 id: ez7h0hfg
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-19-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-04-19'
 column_slug: event-coverage

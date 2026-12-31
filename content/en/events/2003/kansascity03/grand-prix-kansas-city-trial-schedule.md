@@ -2,7 +2,6 @@
 id: vtkxpy5b
 kind: event
 lang: en
-path: /en/events/2003/kansascity03/grand-prix-kansas-city-trial-schedule
 title: Grand Prix - Kansas City Trial Schedule
 published: null
 column_slug: null

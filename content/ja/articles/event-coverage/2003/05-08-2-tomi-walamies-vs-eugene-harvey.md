@@ -2,7 +2,6 @@
 id: 72e4bmaf
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2003/05-08-2-tomi-walamies-vs-eugene-harvey
 title: 'ラウンド 2: Tomi Walamies vs. Eugene Harvey'
 published: '2003-05-08'
 column_slug: event-coverage

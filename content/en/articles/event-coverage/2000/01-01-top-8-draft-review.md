@@ -2,7 +2,6 @@
 id: n4xe1bmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-review
 title: Top 8 Draft Review
 published: '2000-01-01'
 column_slug: event-coverage

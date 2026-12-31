@@ -2,7 +2,6 @@
 id: g4mysabx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-pairings-by-player
 title: Round 2 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

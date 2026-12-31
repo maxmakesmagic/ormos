@@ -2,7 +2,6 @@
 id: wkq0qen1
 kind: article
 lang: en
-path: /en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-36
 title: Choose Your Own Shadowmoor Adventure
 published: '2008-06-18'
 column_slug: tastethemagic

@@ -2,7 +2,6 @@
 id: 3yvkhs6s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/08-19-why-diversity-matters-in-game-design
 title: Why Diversity Matters in Game Design
 published: '2019-08-19'
 column_slug: makingmagic

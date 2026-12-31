@@ -2,7 +2,6 @@
 id: 7dtf66d8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-08-oros-control
 title: Oros Control
 published: '2013-10-08'
 column_slug: daily-deck

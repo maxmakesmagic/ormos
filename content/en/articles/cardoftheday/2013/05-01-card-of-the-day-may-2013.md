@@ -2,7 +2,6 @@
 id: 8gbw3cbm
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2013/05-01-card-of-the-day-may-2013
 title: Card of the Day - May, 2013
 published: '2013-05-01'
 column_slug: cardoftheday

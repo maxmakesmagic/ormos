@@ -2,7 +2,6 @@
 id: jmvj4dyw
 kind: event
 lang: en
-path: /en/events/2007/brussels08/tournament-information-side-events-entertainment-travel-information-contact
 title: Tournament Information Side Events Entertainment Travel Information Contact
   information Local Last Chance GPT All European Grand Prix
 published: null

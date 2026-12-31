@@ -2,7 +2,6 @@
 id: 1xwzpabg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-12-carlos-romao-vs-mike-turian
 title: 'Round 12: Carlos Romao vs. Mike Turian'
 published: '2002-11-09'
 column_slug: event-coverage

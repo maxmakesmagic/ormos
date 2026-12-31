@@ -2,7 +2,6 @@
 id: 2sm0hyrj
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/05-26-wide-beta-update-lights-camera-action
 title: 'Wide Beta Update: Lights, Camera, Action'
 published: '2014-05-26'
 column_slug: magiconline

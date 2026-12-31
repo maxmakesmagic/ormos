@@ -2,7 +2,6 @@
 id: ry5fteb1
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t8wj08wq
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-05-13'
 column_slug: null

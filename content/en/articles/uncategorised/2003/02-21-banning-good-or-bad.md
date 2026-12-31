@@ -2,7 +2,6 @@
 id: eey70e2e
 kind: article
 lang: en
-path: /en/articles/uncategorised/2003/02-21-banning-good-or-bad
 title: 'Banning: Good or Bad?'
 published: '2003-02-21'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: cx4dc6gf
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-16-jace-vs-chandra
 title: Jace vs. Chandra!
 published: '2008-10-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g9eqtgtd
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-01-04'
 column_slug: null

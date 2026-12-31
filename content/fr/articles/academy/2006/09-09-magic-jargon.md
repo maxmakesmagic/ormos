@@ -2,7 +2,6 @@
 id: hdrvm837
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/09-09-magic-jargon
 title: Moi je parle Magic
 published: '2006-09-09'
 column_slug: academy

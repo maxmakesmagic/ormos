@@ -2,7 +2,6 @@
 id: f2p4aegg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-info-fact-sheet
 title: 'Info: Fact Sheet'
 published: '2014-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8jgb9wj2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/11-16-legends-whos-got-the-sauce
 title: Legends – Who’s Got The Sauce?
 published: '2006-11-16'
 column_slug: savortheflavor

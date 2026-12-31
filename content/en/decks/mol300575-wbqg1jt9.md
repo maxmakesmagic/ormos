@@ -2,7 +2,6 @@
 id: wbqg1jt9
 kind: deck
 lang: en
-path: /en/decks/mol300575-wbqg1jt9
 title: Magic Online Premier Event Top 8 Decklists (mol300575)
 published: null
 event_code: null

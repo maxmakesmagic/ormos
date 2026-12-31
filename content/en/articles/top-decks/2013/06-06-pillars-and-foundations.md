@@ -2,7 +2,6 @@
 id: ws60mw7d
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-06-pillars-and-foundations
 title: Pillars and Foundations
 published: '2013-06-06'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: a4mpxef0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/07-02-shades-of-torments-past
 title: Shades of Torments Past
 published: '2010-07-02'
 column_slug: theweekthatwas

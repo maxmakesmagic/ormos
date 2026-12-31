@@ -2,7 +2,6 @@
 id: yz8tvq42
 kind: event
 lang: en
-path: /en/events/2009/jpnat09/coverage-of-japan-national-championship-2
 title: Coverage of Japan National Championship
 published: '2009-07-17'
 column_slug: null

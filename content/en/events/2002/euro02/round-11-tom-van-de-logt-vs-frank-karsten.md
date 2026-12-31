@@ -2,7 +2,6 @@
 id: 3ha3brfc
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-11-tom-van-de-logt-vs-frank-karsten
 title: 'Round 11: Tom van de Logt vs. Frank Karsten'
 published: null
 column_slug: null

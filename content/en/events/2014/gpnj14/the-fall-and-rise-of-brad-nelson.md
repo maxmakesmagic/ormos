@@ -2,7 +2,6 @@
 id: rbw8qcam
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/the-fall-and-rise-of-brad-nelson
 title: THE FALL AND RISE OF BRAD NELSON
 published: '2014-11-15'
 column_slug: null

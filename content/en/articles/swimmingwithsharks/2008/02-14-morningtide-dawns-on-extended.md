@@ -2,7 +2,6 @@
 id: b6ya0mqx
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/02-14-morningtide-dawns-on-extended
 title: Morningtide Dawns on Extended
 published: '2008-02-14'
 column_slug: swimmingwithsharks

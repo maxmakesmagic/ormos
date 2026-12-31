@@ -2,7 +2,6 @@
 id: v6qsz01g
 kind: event
 lang: en
-path: /en/events/2005/london05/pro-tour-london-artist-puddnhead
 title: Pro Tour London Artist - Puddnhead
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5kf9gef2
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-checking-in-on-the-player-of-the-year-race
 title: 'Feature: Checking in on the Player of the Year Race'
 published: '2011-09-03'
 column_slug: feature

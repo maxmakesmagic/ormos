@@ -2,7 +2,6 @@
 id: 7j4bj0ms
 kind: article
 lang: fr
-path: /fr/articles/feature/2005/10-26-coldsnap-q-a
 title: Coldsnap Q&R
 published: '2005-10-27'
 column_slug: feature

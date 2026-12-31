@@ -2,7 +2,6 @@
 id: y3zvt2tn
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

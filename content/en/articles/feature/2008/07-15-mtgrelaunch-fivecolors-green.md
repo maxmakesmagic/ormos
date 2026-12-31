@@ -2,7 +2,6 @@
 id: ngzdan4v
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-fivecolors-green
 title: mtgrelaunch_fivecolors_green
 published: '2008-07-15'
 column_slug: feature

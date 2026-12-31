@@ -2,7 +2,6 @@
 id: 280a9p79
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/12-20-the-twelve-decks-before-christmas
 title: The Twelve Decks before Christmas
 published: '2007-12-20'
 column_slug: swimmingwithsharks

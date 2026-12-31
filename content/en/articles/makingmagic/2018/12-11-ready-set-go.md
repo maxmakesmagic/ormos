@@ -2,7 +2,6 @@
 id: wx07fch7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/12-11-ready-set-go
 title: Ready, Set, Go
 published: '2018-12-11'
 column_slug: makingmagic

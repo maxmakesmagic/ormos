@@ -2,7 +2,6 @@
 id: pes9vdte
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2000/01-01-2001-grand-prix-hiroshima-player-list
 title: 2001 Grand Prix Hiroshima Player List
 published: '2000-01-01'
 column_slug: event-coverage

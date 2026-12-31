@@ -2,7 +2,6 @@
 id: cwgwf4pn
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2000/01-01-2001-grand-prix-valencia-player-list
 title: 2001 Grand Prix Valencia Player List
 published: '2000-01-01'
 column_slug: event-coverage

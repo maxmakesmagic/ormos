@@ -2,7 +2,6 @@
 id: hfehqvz6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-24-new-cat-old-school
 title: New Cat, Old School
 published: '2012-07-24'
 column_slug: daily-deck

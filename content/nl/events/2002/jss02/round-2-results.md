@@ -2,7 +2,6 @@
 id: j8dng93f
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2t3vr7st
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/clans-of-tarkir-represent
 title: CLANS OF TARKIR, REPRESENT!
 published: '2014-11-15'
 column_slug: null

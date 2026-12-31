@@ -2,7 +2,6 @@
 id: ssawsfjp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/04-30-mtg-arena-war-of-the-spark-season-1
 title: 'MTG Arena: War of the Spark Season 1'
 published: '2019-04-30'
 column_slug: mtg-arena

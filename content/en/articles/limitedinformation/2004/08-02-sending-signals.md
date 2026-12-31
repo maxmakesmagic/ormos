@@ -2,7 +2,6 @@
 id: 1280rsbv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/08-02-sending-signals
 title: Sending Signals
 published: '2004-08-02'
 column_slug: limitedinformation

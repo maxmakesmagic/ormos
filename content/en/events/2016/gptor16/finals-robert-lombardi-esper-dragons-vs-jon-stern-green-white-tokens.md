@@ -2,7 +2,6 @@
 id: d89vv5k8
 kind: event
 lang: en
-path: /en/events/2016/gptor16/finals-robert-lombardi-esper-dragons-vs-jon-stern-green-white-tokens
 title: 'Finals: Robert Lombardi (Esper Dragons) vs Jon Stern (Green-White Tokens)'
 published: '2016-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4k86y4n8
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-2-standings
 title: Round 2 Standings
 published: '2018-08-17'
 column_slug: null

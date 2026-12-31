@@ -2,7 +2,6 @@
 id: 6kgz7qfc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/10-26-invaders-to-arms
 title: Invaders! To Arms!
 published: '2010-10-26'
 column_slug: seriousfun

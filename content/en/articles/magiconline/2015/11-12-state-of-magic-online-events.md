@@ -2,7 +2,6 @@
 id: g7yhxbbm
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-12-state-of-magic-online-events
 title: State of Magic Online Events
 published: '2015-11-12'
 column_slug: magiconline

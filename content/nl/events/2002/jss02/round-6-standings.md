@@ -2,7 +2,6 @@
 id: z8qt1q7b
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

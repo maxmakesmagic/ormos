@@ -2,7 +2,6 @@
 id: fg39vvbg
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-6-feature-match
 title: ROUND 6 FEATURE MATCH
 published: '2014-10-25'
 column_slug: null

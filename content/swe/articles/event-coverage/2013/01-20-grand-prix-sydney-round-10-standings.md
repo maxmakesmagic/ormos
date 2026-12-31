@@ -2,7 +2,6 @@
 id: tgknzhwt
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-20-grand-prix-sydney-round-10-standings
 title: Grand Prix Sydney Round 10 Standings
 published: '2013-01-20'
 column_slug: event-coverage

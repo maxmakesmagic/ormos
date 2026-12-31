@@ -2,7 +2,6 @@
 id: 44xx9vpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-feature-hallowed-halls-with-brian-david-marshall
 title: 'Video Feature: Hallowed Halls with Brian David-Marshall'
 published: '2013-05-18'
 column_slug: event-coverage

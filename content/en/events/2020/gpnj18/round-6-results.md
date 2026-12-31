@@ -2,7 +2,6 @@
 id: cx919t6d
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-6-results
 title: Round 6 Results
 published: '2018-10-25'
 column_slug: null

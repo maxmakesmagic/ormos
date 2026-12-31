@@ -2,7 +2,6 @@
 id: wqk274jr
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-wpnqualifiers/wpn-championshipamsterdam-qualifier-tournaments
 title: WPN Championship–Amsterdam Qualifier Tournaments
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ewd9jmzs
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-5-standings
 title: Grand Prix San Antonio Round 5 Standings
 published: '2012-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ftchpe3s
 kind: event
 lang: dan
-path: /dan/events/2020/pauper-challenge-2018-06-18/pauper-challenge
 title: Pauper Challenge
 published: '2018-06-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 105cr52v
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-05-18-5/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-18'
 column_slug: null

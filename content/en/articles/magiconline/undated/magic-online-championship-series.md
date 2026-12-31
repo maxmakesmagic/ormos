@@ -2,7 +2,6 @@
 id: zhf21hf1
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-championship-series
 title: Magic Online Championship Series
 published: null
 column_slug: magiconline

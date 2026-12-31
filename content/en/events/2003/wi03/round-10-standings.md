@@ -2,7 +2,6 @@
 id: 8k2x6tnd
 kind: event
 lang: en
-path: /en/events/2003/wi03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

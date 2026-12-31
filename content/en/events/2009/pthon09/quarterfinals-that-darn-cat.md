@@ -2,7 +2,6 @@
 id: 8cdacgae
 kind: event
 lang: en
-path: /en/events/2009/pthon09/quarterfinals-that-darn-cat
 title: 'Quarterfinals: That Darn Cat'
 published: '2009-06-07'
 column_slug: null

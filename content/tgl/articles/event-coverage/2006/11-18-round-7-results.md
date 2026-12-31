@@ -2,7 +2,6 @@
 id: x5kpjq5n
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/11-18-round-7-results
 title: Round 7 Results
 published: '2006-11-18'
 column_slug: event-coverage

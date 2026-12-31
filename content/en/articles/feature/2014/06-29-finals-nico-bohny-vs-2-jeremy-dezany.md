@@ -2,7 +2,6 @@
 id: 60qz8tre
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-finals-nico-bohny-vs-2-jeremy-dezany
 title: 'Finals: Nico Bohny vs. (2) Jérémy Dezany'
 published: '2014-06-29'
 column_slug: feature

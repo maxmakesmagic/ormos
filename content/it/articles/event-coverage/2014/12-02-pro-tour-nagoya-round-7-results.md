@@ -2,7 +2,6 @@
 id: e00wpxf6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/12-02-pro-tour-nagoya-round-7-results
 title: Pro Tour Nagoya Round 7 Results
 published: '2014-12-02'
 column_slug: event-coverage

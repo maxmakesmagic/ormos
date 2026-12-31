@@ -2,7 +2,6 @@
 id: 2qwyk6mx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2013/05-20-modern-masters-card-image-gallery
 title: Modern Masters Card Image Gallery
 published: '2013-05-20'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: kxtw3mn1
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-10-11/standard-challenge
 title: Standard Challenge
 published: '2020-10-11'
 column_slug: null

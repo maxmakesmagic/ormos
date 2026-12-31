@@ -2,7 +2,6 @@
 id: cpz2mwzx
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-10-pairings
 title: Grand Prix Barcelona Coverage Round 10 Pairings
 published: '2014-03-02'
 column_slug: null

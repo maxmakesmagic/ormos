@@ -2,7 +2,6 @@
 id: qbb1d3qg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-15-nostalgia-vs-innovation
 title: Nostalgia vs. Innovation
 published: '2012-10-15'
 column_slug: makingmagic

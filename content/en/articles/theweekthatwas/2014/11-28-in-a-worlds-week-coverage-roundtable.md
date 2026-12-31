@@ -2,7 +2,6 @@
 id: d45dpen2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/11-28-in-a-worlds-week-coverage-roundtable
 title: In a Worlds…Week Coverage Roundtable
 published: '2014-11-28'
 column_slug: theweekthatwas

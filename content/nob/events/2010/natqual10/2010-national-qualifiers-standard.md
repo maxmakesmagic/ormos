@@ -2,7 +2,6 @@
 id: hyhbzzjd
 kind: event
 lang: nob
-path: /nob/events/2010/natqual10/2010-national-qualifiers-standard
 title: '2010 National Qualifiers: Standard'
 published: null
 column_slug: null

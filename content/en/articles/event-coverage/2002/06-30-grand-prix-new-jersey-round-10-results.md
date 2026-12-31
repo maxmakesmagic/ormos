@@ -2,7 +2,6 @@
 id: 85p9pt21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grand-prix-new-jersey-round-10-results
 title: Grand Prix New Jersey Round 10 Results
 published: '2002-06-30'
 column_slug: event-coverage

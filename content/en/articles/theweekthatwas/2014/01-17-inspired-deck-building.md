@@ -2,7 +2,6 @@
 id: b1ybnd16
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/01-17-inspired-deck-building
 title: Inspired Deck Building
 published: '2014-01-17'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: wnsserpf
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-04-07-0/legacy-daily
 title: Legacy Daily
 published: '2015-04-07'
 column_slug: null

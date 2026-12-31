@@ -2,7 +2,6 @@
 id: 7934vwxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/stats5-magic-pro-tour-hall-of-fame
 title: 'Stats5 : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

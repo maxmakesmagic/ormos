@@ -2,7 +2,6 @@
 id: c6nnhsjb
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/final-standings
 title: Final Standings
 published: null
 column_slug: null

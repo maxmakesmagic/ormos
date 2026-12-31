@@ -2,7 +2,6 @@
 id: 2czfyw6c
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-9-feature-match-vs-bryan-hubble
 title: 'Round 9 Feature Match: 齋藤友晴 VS Bryan Hubble'
 published: null
 column_slug: event-coverage

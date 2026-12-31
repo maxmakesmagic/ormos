@@ -2,7 +2,6 @@
 id: agqvqaxv
 kind: event
 lang: en
-path: /en/events/2017/ptxln/quarterfinals-mike-sigrist-vs-samuel-ihlenfeldt
 title: 'Quarterfinals: Mike Sigrist vs. Samuel Ihlenfeldt'
 published: '2017-11-05'
 column_slug: null

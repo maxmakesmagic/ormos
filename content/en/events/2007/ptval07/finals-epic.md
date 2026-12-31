@@ -2,7 +2,6 @@
 id: 5gxt24hq
 kind: event
 lang: en
-path: /en/events/2007/ptval07/finals-epic
 title: 'Finals: Epic'
 published: null
 column_slug: null

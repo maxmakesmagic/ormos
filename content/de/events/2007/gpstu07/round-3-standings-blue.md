@@ -2,7 +2,6 @@
 id: x5db2d61
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: null
 column_slug: null

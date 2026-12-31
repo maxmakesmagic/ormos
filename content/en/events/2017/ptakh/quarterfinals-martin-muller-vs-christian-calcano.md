@@ -2,7 +2,6 @@
 id: t6q41asm
 kind: event
 lang: en
-path: /en/events/2017/ptakh/quarterfinals-martin-muller-vs-christian-calcano
 title: 'Quarterfinals: Martin Müller vs. Christian Calcano'
 published: '2017-05-14'
 column_slug: null

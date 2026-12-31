@@ -2,7 +2,6 @@
 id: v0dgbnra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-masaya-mori-vs-chi-fai-ng
 title: 'Round 6: Masaya Mori vs. Chi Fai Ng'
 published: '2000-01-01'
 column_slug: event-coverage

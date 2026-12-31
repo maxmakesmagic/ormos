@@ -2,7 +2,6 @@
 id: 9yesyb5h
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

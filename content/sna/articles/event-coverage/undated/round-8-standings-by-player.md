@@ -2,7 +2,6 @@
 id: 8rgaxt2f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-8-standings-by-player
 title: Round 8 Standings (by Player)
 published: null
 column_slug: event-coverage

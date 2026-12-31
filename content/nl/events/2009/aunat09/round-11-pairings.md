@@ -2,7 +2,6 @@
 id: 5ff7s40g
 kind: event
 lang: nl
-path: /nl/events/2009/aunat09/round-11-pairings
 title: Round 11 Pairings
 published: '2009-07-18'
 column_slug: null

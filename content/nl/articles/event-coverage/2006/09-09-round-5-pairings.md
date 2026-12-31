@@ -2,7 +2,6 @@
 id: 2wyfcb38
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-5-pairings
 title: Round 5 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hm1rdp4w
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-06-29/vintage-daily
 title: Vintage Daily
 published: '2017-06-29'
 column_slug: null

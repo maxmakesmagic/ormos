@@ -2,7 +2,6 @@
 id: 78j83tga
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-07-29/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-07-29'
 column_slug: null

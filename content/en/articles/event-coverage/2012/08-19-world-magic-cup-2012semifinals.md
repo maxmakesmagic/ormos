@@ -2,7 +2,6 @@
 id: jksy2vsr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-world-magic-cup-2012semifinals
 title: World Magic Cup 2012Semifinals
 published: '2012-08-19'
 column_slug: event-coverage

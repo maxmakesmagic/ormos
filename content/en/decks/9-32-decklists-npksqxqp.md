@@ -2,7 +2,6 @@
 id: npksqxqp
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-npksqxqp
 title: 9-32 Decklists
 published: 2017-02-26
 event_code: null

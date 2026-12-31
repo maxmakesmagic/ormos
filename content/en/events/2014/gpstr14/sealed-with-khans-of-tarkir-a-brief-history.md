@@ -2,7 +2,6 @@
 id: mhsy7yeg
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/sealed-with-khans-of-tarkir-a-brief-history
 title: SEALED WITH KHANS OF TARKIR A BRIEF HISTORY
 published: '2014-11-29'
 column_slug: null

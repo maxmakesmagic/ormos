@@ -2,7 +2,6 @@
 id: q1x4kjdz
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

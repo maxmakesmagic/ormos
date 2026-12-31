@@ -2,7 +2,6 @@
 id: wdabq1y1
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-8-standings
 title: Round 8 Standings
 published: '2018-07-05'
 column_slug: null

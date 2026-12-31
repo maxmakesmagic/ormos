@@ -2,7 +2,6 @@
 id: mjv34rp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-12-mike-long-vs-bill-stead
 title: 'Round 12: Mike Long vs. Bill Stead'
 published: '2002-06-01'
 column_slug: event-coverage

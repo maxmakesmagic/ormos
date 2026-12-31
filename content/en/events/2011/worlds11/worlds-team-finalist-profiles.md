@@ -2,7 +2,6 @@
 id: ryas0ssy
 kind: event
 lang: en
-path: /en/events/2011/worlds11/worlds-team-finalist-profiles
 title: Worlds Team Finalist Profiles
 published: '2011-11-19'
 column_slug: null

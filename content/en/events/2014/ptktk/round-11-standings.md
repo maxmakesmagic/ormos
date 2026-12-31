@@ -2,7 +2,6 @@
 id: 22v0832s
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-10-11'
 column_slug: null

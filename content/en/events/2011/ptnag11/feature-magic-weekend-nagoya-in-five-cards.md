@@ -2,7 +2,6 @@
 id: ykcya63x
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-magic-weekend-nagoya-in-five-cards
 title: 'Feature: Magic Weekend Nagoya in Five Cards'
 published: '2011-06-11'
 column_slug: null

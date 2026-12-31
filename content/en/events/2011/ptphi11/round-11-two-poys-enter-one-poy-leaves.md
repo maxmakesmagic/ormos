@@ -2,7 +2,6 @@
 id: vyx0hf38
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-11-two-poys-enter-one-poy-leaves
 title: 'Round 11: Two POYs Enter, One POY Leaves'
 published: '2011-09-03'
 column_slug: null

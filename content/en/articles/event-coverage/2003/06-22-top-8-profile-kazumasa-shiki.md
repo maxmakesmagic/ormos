@@ -2,7 +2,6 @@
 id: 4cnxdr82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-top-8-profile-kazumasa-shiki
 title: 'Top 8 Profile: Kazumasa Shiki'
 published: '2003-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jedzr9tg
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2013/01-19-grand-prix-bilbao-round-7-results
 title: Grand Prix Bilbao Round 7 Results
 published: '2013-01-19'
 column_slug: event-coverage

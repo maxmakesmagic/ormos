@@ -2,7 +2,6 @@
 id: 2md1psf3
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-11-28/saturday-3-24-p-m-welcome-back-to-standard
 title: Saturday, 3:24 p.m. - Welcome back to Standard
 published: '2011-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yxwgqc01
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-9-results
 title: Round 9 Results
 published: '2002-04-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zrewt1q0
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-events-formats
 title: MTGO Events & Formats
 published: null
 column_slug: magiconline

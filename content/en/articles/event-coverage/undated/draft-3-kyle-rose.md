@@ -2,7 +2,6 @@
 id: 6d680aea
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-3-kyle-rose
 title: 'Draft 3: Kyle Rose'
 published: null
 column_slug: event-coverage

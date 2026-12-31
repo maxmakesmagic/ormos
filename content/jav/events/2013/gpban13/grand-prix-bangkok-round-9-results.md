@@ -2,7 +2,6 @@
 id: 1mbfnr3k
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-9-results
 title: Grand Prix Bangkok Round 9 Results
 published: '2013-06-22'
 column_slug: null

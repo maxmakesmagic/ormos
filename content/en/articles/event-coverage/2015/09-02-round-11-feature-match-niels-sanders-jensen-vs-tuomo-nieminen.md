@@ -2,7 +2,6 @@
 id: bp5j04jp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-feature-match-niels-sanders-jensen-vs-tuomo-nieminen
 title: 'Round 11 Feature Match: Niels Sanders Jensen vs. Tuomo Nieminen'
 published: '2015-09-02'
 column_slug: event-coverage

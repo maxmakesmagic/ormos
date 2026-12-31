@@ -2,7 +2,6 @@
 id: bk21sjhk
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e35cy3h7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-ben-rubin-vs-yoshikazu-ishii
 title: 'Round 11 Feature Match: Ben Rubin vs. Yoshikazu Ishii'
 published: '2000-01-01'
 column_slug: event-coverage

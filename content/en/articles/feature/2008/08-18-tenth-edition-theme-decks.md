@@ -2,7 +2,6 @@
 id: qwkthk6q
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-tenth-edition-theme-decks
 title: Tenth Edition Theme Decks
 published: '2008-08-18'
 column_slug: feature

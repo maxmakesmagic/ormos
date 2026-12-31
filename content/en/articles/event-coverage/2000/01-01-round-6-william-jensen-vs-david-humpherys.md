@@ -2,7 +2,6 @@
 id: eb5qv5xh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-william-jensen-vs-david-humpherys
 title: 'Round 6: William Jensen vs. David Humpherys'
 published: '2000-01-01'
 column_slug: event-coverage

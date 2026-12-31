@@ -2,7 +2,6 @@
 id: v7g9dzfb
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

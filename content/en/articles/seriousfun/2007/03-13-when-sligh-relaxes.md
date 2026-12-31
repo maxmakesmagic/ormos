@@ -2,7 +2,6 @@
 id: 6grv5mc1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/03-13-when-sligh-relaxes
 title: When Sligh Relaxes
 published: '2007-03-13'
 column_slug: seriousfun

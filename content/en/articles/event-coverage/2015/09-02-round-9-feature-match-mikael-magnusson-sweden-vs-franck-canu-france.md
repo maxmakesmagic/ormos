@@ -2,7 +2,6 @@
 id: nstps4z4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-feature-match-mikael-magnusson-sweden-vs-franck-canu-france
 title: 'Round 9 Feature Match: Mikael Magnusson (Sweden) vs. Franck Canu (France)'
 published: '2015-09-02'
 column_slug: event-coverage

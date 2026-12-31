@@ -2,7 +2,6 @@
 id: b147sxeq
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-8-josh-tabak-vs-jeff-garza
 title: 'Round 8: Josh Tabak vs. Jeff Garza'
 published: null
 column_slug: null

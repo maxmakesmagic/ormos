@@ -2,7 +2,6 @@
 id: vzqvneaa
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/quarterfinals-a-lucky-charm
 title: 'Quarterfinals: A Lucky Charm'
 published: '2013-05-19'
 column_slug: null

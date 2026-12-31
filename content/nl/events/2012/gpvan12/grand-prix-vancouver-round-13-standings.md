@@ -2,7 +2,6 @@
 id: wd9g387r
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-13-standings
 title: Grand Prix Vancouver Round 13 Standings
 published: '2012-06-24'
 column_slug: null

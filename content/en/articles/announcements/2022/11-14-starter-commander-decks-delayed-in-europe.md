@@ -2,7 +2,6 @@
 id: 8hkjave3
 kind: article
 lang: en
-path: /en/articles/announcements/2022/11-14-starter-commander-decks-delayed-in-europe
 title: Starter Commander Decks Delayed in Europe
 published: '2022-11-14'
 column_slug: announcements

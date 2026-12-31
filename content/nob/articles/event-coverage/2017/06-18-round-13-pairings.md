@@ -2,7 +2,6 @@
 id: dg4yp9at
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-06-18'
 column_slug: event-coverage

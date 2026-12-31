@@ -2,7 +2,6 @@
 id: ckddkpzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-european-championship-coverage
 title: 2000 European Championship Coverage
 published: null
 column_slug: event-coverage

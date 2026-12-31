@@ -2,7 +2,6 @@
 id: rv79jyzb
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-02-11'
 column_slug: null

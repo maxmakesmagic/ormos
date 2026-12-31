@@ -2,7 +2,6 @@
 id: 26en46cp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-decklists-u-s-nationals-grinders-decklists
 title: 'Decklists: U.S. Nationals Grinders Decklists'
 published: '2005-08-12'
 column_slug: event-coverage

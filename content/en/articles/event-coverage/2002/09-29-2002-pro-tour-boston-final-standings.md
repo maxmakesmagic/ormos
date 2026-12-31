@@ -2,7 +2,6 @@
 id: 0s435gzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-2002-pro-tour-boston-final-standings
 title: 2002 Pro Tour Boston Final Standings
 published: '2002-09-29'
 column_slug: event-coverage

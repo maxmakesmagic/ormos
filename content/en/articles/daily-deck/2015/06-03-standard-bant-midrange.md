@@ -2,7 +2,6 @@
 id: 3tf71ncr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-03-standard-bant-midrange
 title: Standard Bant Midrange
 published: '2015-06-03'
 column_slug: daily-deck

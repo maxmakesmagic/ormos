@@ -2,7 +2,6 @@
 id: e53dd2hh
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-07-the-oral-history-of-the-magic-dojo
 title: The Oral History of the Magic Dojo
 published: '2016-06-07'
 column_slug: feature

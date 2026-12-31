@@ -2,7 +2,6 @@
 id: cjhwwg2k
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-23-puzzles
 title: Puzzles
 published: '2009-06-23'
 column_slug: feature

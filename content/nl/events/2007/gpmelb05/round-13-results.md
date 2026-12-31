@@ -2,7 +2,6 @@
 id: 1v5y2ace
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

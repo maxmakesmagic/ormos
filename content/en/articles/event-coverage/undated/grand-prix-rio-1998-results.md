@@ -2,7 +2,6 @@
 id: smz4ve4q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-rio-1998-results
 title: Grand Prix Rio 1998 Results
 published: null
 column_slug: event-coverage

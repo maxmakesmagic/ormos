@@ -2,7 +2,6 @@
 id: 4k62c2cq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/11-09-poisonous
 title: Poisonous
 published: '2011-11-09'
 column_slug: buildingonabudget

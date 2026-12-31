@@ -2,7 +2,6 @@
 id: xn479n7v
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-31-the-january-31-2017-update
 title: The January 31, 2017 Update
 published: '2017-01-31'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: je04xy7p
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-16-vintage-format-deck-construction
 title: Vintage Format Deck Construction
 published: '2004-09-16'
 column_slug: feature

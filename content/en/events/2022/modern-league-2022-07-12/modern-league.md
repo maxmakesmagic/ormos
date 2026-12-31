@@ -2,7 +2,6 @@
 id: 20mgmmxf
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-07-12/modern-league
 title: Modern League
 published: '2022-07-12'
 column_slug: null

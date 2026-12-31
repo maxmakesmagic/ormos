@@ -2,7 +2,6 @@
 id: hc48cf8h
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-09-11'
 column_slug: null

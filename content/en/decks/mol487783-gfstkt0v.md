@@ -2,7 +2,6 @@
 id: gfstkt0v
 kind: deck
 lang: en
-path: /en/decks/mol487783-gfstkt0v
 title: Magic Online Premier Event Top 8 Decklists (mol487783)
 published: null
 event_code: null

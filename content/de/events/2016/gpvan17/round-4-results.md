@@ -2,7 +2,6 @@
 id: ewy0e5yy
 kind: event
 lang: de
-path: /de/events/2016/gpvan17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gnppzmma
 kind: event
 lang: nob
-path: /nob/events/2022/vintage-preliminary-2022-06-16/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-06-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tk1j6kfn
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-19-the-devouring-house
 title: The Devouring House
 published: '2021-11-19'
 column_slug: magic-story

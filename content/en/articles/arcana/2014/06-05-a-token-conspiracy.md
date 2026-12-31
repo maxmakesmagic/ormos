@@ -2,7 +2,6 @@
 id: 9bfer3yf
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-05-a-token-conspiracy
 title: A Token Conspiracy
 published: '2014-06-05'
 column_slug: arcana

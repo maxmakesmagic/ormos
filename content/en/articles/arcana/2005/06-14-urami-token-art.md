@@ -2,7 +2,6 @@
 id: a6zz6jnr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-14-urami-token-art
 title: Urami token art
 published: '2005-06-14'
 column_slug: arcana

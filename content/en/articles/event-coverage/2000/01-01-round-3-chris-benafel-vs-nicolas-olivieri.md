@@ -2,7 +2,6 @@
 id: 9y59q0h3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-chris-benafel-vs-nicolas-olivieri
 title: 'Round 3: Chris Benafel vs. Nicolas Olivieri'
 published: '2000-01-01'
 column_slug: event-coverage

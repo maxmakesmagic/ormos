@@ -2,7 +2,6 @@
 id: 6hpvcqf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-15-round-5-standings
 title: Round 5 Standings
 published: '2005-10-15'
 column_slug: event-coverage

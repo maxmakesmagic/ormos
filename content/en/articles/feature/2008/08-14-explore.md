@@ -2,7 +2,6 @@
 id: y9wa5ttr
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-explore
 title: Explore
 published: '2008-08-14'
 column_slug: feature

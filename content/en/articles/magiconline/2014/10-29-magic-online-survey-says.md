@@ -2,7 +2,6 @@
 id: mrctznnw
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-29-magic-online-survey-says
 title: 'Magic Online: Survey Says!'
 published: '2014-10-29'
 column_slug: magiconline

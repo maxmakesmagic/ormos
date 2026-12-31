@@ -2,7 +2,6 @@
 id: 0zszbmqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-photo-essay-scenes-from-day-two
 title: 'Photo Essay: Scenes from Day Two'
 published: '2005-07-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xvb7gyja
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-kenji-tsumura-player-of-the-year
 title: 'Feature: Kenji Tsumura, Player of the Year'
 published: null
 column_slug: null

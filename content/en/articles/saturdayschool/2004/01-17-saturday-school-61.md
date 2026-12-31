@@ -2,7 +2,6 @@
 id: jd1pvj69
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/01-17-saturday-school-61
 title: 'Saturday School #61'
 published: '2004-01-17'
 column_slug: saturdayschool

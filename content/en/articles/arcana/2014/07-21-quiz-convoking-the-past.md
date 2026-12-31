@@ -2,7 +2,6 @@
 id: bkrj1xca
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-21-quiz-convoking-the-past
 title: 'Quiz: Convoking the Past'
 published: '2014-07-21'
 column_slug: arcana

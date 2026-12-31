@@ -2,7 +2,6 @@
 id: p4j4bfwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-2-when-hall-of-famers-collide
 title: 'Round 2: When Hall of Famers Collide'
 published: '2005-11-30'
 column_slug: event-coverage

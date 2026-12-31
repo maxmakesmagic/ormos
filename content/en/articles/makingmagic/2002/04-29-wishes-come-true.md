@@ -2,7 +2,6 @@
 id: zz52xte1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/04-29-wishes-come-true
 title: Wishes Come True
 published: '2002-04-29'
 column_slug: makingmagic

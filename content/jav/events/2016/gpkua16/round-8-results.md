@@ -2,7 +2,6 @@
 id: 8wd4mmff
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-10-22'
 column_slug: null

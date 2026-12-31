@@ -2,7 +2,6 @@
 id: 0pws524x
 kind: event
 lang: en
-path: /en/events/2003/yokohama03/grand-prix-yokohama-artist-matthew-wilson-and-ron-spencer
 title: 'Grand Prix Yokohama Artist: Matthew Wilson and Ron Spencer'
 published: null
 column_slug: null

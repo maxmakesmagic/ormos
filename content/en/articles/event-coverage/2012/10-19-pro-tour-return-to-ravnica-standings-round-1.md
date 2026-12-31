@@ -2,7 +2,6 @@
 id: ycszzcrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-pro-tour-return-to-ravnica-standings-round-1
 title: Pro Tour Return to Ravnica - Standings Round 1
 published: '2012-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dxr4r43x
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quick-questions-3-what-kind-of-metagame-were-you-expecting-this-weekend
 title: 'Quick Questions #3: What kind of metagame were you expecting this weekend?'
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h22c79p1
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/finals-andrew-gordon-vs-andrew-grain
 title: 'Finals: Andrew Gordon vs. Andrew Grain'
 published: null
 column_slug: null

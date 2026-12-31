@@ -2,7 +2,6 @@
 id: 12df338a
 kind: article
 lang: en
-path: /en/articles/duelist-magic-rulings-and-errata/1997/15-magic-rulings-errata
 title: 'Magic Rulings & Errata: A Summary of Recent, Significant Rulings'
 published: '1997'
 column_slug: duelist-magic-rulings-and-errata

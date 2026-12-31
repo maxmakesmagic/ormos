@@ -2,7 +2,6 @@
 id: swk2ww6c
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-01-25/standard-ptq
 title: Standard PTQ
 published: '2015-01-25'
 column_slug: null

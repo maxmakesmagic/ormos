@@ -2,7 +2,6 @@
 id: t4tpsnx5
 kind: event
 lang: en
-path: /en/events/2008/gpbru08/round-9-results-blue
 title: Round 9 Results (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jap2x7nn
 kind: event
 lang: en
-path: /en/events/2018/competitive-standard-constructed-league-2018-10-04/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-10-04'
 column_slug: null

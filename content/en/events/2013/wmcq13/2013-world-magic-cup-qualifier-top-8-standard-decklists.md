@@ -2,7 +2,6 @@
 id: 1zwdts1p
 kind: event
 lang: en
-path: /en/events/2013/wmcq13/2013-world-magic-cup-qualifier-top-8-standard-decklists
 title: 2013 World Magic Cup Qualifier Top 8 Standard Decklists
 published: null
 column_slug: null

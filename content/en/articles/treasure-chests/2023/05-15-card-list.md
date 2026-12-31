@@ -2,7 +2,6 @@
 id: 5axvvhvb
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2023/05-15-card-list
 title: 'Magic Online Treasure Chests: May 15, 2023'
 column_slug: treasure-chests
 column: Treasure Chests

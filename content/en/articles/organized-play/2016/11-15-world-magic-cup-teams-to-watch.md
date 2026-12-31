@@ -2,7 +2,6 @@
 id: 7dkb30jq
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-15-world-magic-cup-teams-to-watch
 title: World Magic Cup Teams to Watch
 published: '2016-11-15'
 column_slug: organized-play

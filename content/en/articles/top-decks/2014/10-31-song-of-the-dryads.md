@@ -2,7 +2,6 @@
 id: h6d2qtyw
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/10-31-song-of-the-dryads
 title: Song of the Dryads
 published: '2014-10-31'
 column_slug: top-decks

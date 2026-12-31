@@ -2,7 +2,6 @@
 id: aj9bq6pm
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/06-15-onslaught-block-ols-sealed-deck-tournament-iii
 title: Onslaught Block (OLS) Sealed Deck Tournament III
 published: '2009-06-15'
 column_slug: magiconline

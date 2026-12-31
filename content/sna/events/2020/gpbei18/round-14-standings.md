@@ -2,7 +2,6 @@
 id: w7hb0va9
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-14-standings
 title: Round 14 Standings
 published: '2018-05-04'
 column_slug: null

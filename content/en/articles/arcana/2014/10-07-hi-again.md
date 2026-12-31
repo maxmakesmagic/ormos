@@ -2,7 +2,6 @@
 id: v5ed8rtt
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-07-hi-again
 title: HI, Again
 published: '2014-10-07'
 column_slug: arcana

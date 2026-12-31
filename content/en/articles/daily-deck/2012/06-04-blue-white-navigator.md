@@ -2,7 +2,6 @@
 id: x9j2b38m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-04-blue-white-navigator
 title: Blue-White Navigator
 published: '2012-06-04'
 column_slug: daily-deck

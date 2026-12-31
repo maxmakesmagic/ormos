@@ -2,7 +2,6 @@
 id: gp50cxqc
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-09-leading-march-of-the-machine-the-aftermath-set-design
 title: 'Leading March of the Machine: The Aftermath Set Design'
 published: '2023-05-09'
 column_slug: feature

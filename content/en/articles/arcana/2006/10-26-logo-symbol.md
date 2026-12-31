@@ -2,7 +2,6 @@
 id: 58d1yd3r
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-26-logo-symbol
 title: Logo & Symbol
 published: '2006-10-26'
 column_slug: arcana

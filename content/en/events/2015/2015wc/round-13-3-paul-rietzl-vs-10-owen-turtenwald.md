@@ -2,7 +2,6 @@
 id: bg8mrczy
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-13-3-paul-rietzl-vs-10-owen-turtenwald
 title: 'Round 13: (3) Paul Rietzl vs. (10) Owen Turtenwald'
 published: '2015-08-29'
 column_slug: null

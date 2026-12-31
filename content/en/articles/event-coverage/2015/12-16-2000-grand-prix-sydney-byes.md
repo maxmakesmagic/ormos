@@ -2,7 +2,6 @@
 id: g9v78zhj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-2000-grand-prix-sydney-byes
 title: 2000 Grand Prix Sydney Byes
 published: '2015-12-16'
 column_slug: event-coverage

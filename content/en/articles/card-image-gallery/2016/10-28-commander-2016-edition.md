@@ -2,7 +2,6 @@
 id: ted4s384
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/10-28-commander-2016-edition
 title: Commander (2016 Edition)
 published: '2016-10-28'
 column_slug: card-image-gallery

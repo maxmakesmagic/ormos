@@ -2,7 +2,6 @@
 id: 28ytmkgc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/09-28-mixed-doubles-two-types-and-two-keywords
 title: 'Mixed Doubles: Two Types and Two Keywords'
 published: '2007-09-28'
 column_slug: latestdevelopments

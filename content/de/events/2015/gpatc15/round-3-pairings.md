@@ -2,7 +2,6 @@
 id: xdseb7h1
 kind: event
 lang: de
-path: /de/events/2015/gpatc15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-05-09'
 column_slug: null

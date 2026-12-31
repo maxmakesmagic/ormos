@@ -2,7 +2,6 @@
 id: 1ehxm55a
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/duels-of-the-planeswalkers-ps3-home-space
 title: Duels of the Planeswalkers PS3 Home Space
 published: null
 column_slug: uncategorised

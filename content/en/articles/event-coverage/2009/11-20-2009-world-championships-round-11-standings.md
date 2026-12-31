@@ -2,7 +2,6 @@
 id: zzzkasfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-2009-world-championships-round-11-standings
 title: '2009 World Championships: Round 11 Standings'
 published: '2009-11-20'
 column_slug: event-coverage

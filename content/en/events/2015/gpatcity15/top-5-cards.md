@@ -2,7 +2,6 @@
 id: qavktws0
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-05-11'
 column_slug: null

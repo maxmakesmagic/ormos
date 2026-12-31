@@ -2,7 +2,6 @@
 id: 3c40ngrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-brian-kibler-vs-trevor-blackwell
 title: 'Round 2 Feature Match: Brian Kibler vs. Trevor Blackwell'
 published: '2000-01-01'
 column_slug: event-coverage

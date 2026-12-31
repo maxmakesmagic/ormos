@@ -2,7 +2,6 @@
 id: 275n5rgh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-04-grand-prix-lille-round-16-results
 title: Grand Prix Lille Round 16 Results
 published: '2012-03-04'
 column_slug: event-coverage

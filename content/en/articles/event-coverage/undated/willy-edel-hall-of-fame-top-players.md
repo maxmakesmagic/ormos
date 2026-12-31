@@ -2,7 +2,6 @@
 id: bgcn1wsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/willy-edel-hall-of-fame-top-players
 title: WILLY EDEL - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

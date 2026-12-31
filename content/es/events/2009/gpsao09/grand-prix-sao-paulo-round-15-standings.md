@@ -2,7 +2,6 @@
 id: 2e3p8nn3
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-15-standings
 title: 'Grand-Prix Sao Paulo: Round 15 Standings'
 published: '2009-06-13'
 column_slug: null

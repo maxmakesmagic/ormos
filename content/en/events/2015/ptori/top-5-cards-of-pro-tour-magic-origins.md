@@ -2,7 +2,6 @@
 id: sj0yzc96
 kind: event
 lang: en
-path: /en/events/2015/ptori/top-5-cards-of-pro-tour-magic-origins
 title: Top 5 Cards of Pro Tour Magic Origins
 published: '2015-08-02'
 column_slug: null

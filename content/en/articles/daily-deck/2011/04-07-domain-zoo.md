@@ -2,7 +2,6 @@
 id: 0vyvfg08
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-07-domain-zoo
 title: Domain Zoo
 published: '2011-04-07'
 column_slug: daily-deck

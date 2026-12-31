@@ -2,7 +2,6 @@
 id: epgknx28
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/07-15-standard-decks-that-are-so-there-now
 title: Standard Decks That Are So! There! Now!
 published: '2016-07-15'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 00f82th8
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-standings-sultai
 title: ROUND 7 STANDINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

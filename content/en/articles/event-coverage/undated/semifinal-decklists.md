@@ -2,7 +2,6 @@
 id: n7scteds
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-decklists
 title: Semifinal Decklists
 published: null
 column_slug: event-coverage

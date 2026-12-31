@@ -2,7 +2,6 @@
 id: njgz4mqt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-20-conspiring-a-conspiracy
 title: Conspiring a Conspiracy
 published: '2014-05-20'
 column_slug: makingmagic

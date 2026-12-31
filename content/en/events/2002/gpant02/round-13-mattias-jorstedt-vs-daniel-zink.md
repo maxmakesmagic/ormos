@@ -2,7 +2,6 @@
 id: g55sn2kt
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-13-mattias-jorstedt-vs-daniel-zink
 title: 'Round 13: Mattias Jorstedt vs. Daniel Zink'
 published: null
 column_slug: null

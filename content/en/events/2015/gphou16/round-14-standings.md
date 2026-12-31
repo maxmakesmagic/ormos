@@ -2,7 +2,6 @@
 id: sefmsfx3
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-02-29'
 column_slug: null

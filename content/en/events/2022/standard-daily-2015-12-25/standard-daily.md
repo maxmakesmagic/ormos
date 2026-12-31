@@ -2,7 +2,6 @@
 id: db0qgyew
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-12-25/standard-daily
 title: Standard Daily
 published: '2015-12-25'
 column_slug: null

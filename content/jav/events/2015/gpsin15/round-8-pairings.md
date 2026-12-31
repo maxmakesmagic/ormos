@@ -2,7 +2,6 @@
 id: peeccv9f
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-06-27'
 column_slug: null

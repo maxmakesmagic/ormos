@@ -2,7 +2,6 @@
 id: yyc6yc31
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-16-split-card-art-quiz
 title: Split Card Art Quiz
 published: '2006-05-16'
 column_slug: arcana

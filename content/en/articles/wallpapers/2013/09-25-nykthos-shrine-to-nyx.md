@@ -2,7 +2,6 @@
 id: 53kxr9gn
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/09-25-nykthos-shrine-to-nyx
 title: Nykthos, Shrine to Nyx
 published: '2013-09-25'
 column_slug: wallpapers

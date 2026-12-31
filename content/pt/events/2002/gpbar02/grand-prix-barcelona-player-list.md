@@ -2,7 +2,6 @@
 id: 7nkdthxr
 kind: event
 lang: pt
-path: /pt/events/2002/gpbar02/grand-prix-barcelona-player-list
 title: Grand Prix Barcelona Player List
 published: null
 column_slug: null

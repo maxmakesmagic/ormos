@@ -2,7 +2,6 @@
 id: 1xv8ybn3
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/player-of-the-year-josh-utter-leyton
 title: 'Player of the Year: Josh Utter-Leyton'
 published: '2013-05-19'
 column_slug: null

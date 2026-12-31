@@ -2,7 +2,6 @@
 id: dym3yj5h
 kind: event
 lang: en
-path: /en/events/2017/vintage-challenge-2017-05-28/vintage-challenge
 title: Vintage Challenge
 published: '2017-05-28'
 column_slug: null

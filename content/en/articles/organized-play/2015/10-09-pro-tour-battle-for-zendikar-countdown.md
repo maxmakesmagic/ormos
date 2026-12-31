@@ -2,7 +2,6 @@
 id: nwfqpxg0
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/10-09-pro-tour-battle-for-zendikar-countdown
 title: Pro Tour Battle for Zendikar Countdown
 published: '2015-10-09'
 column_slug: organized-play

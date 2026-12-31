@@ -2,7 +2,6 @@
 id: kvwrm8dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-grand-prix-barcelona-judges
 title: Grand Prix Barcelona Judges
 published: '2002-03-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: twszc0jy
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-28-world-enchantments
 title: World Enchantments
 published: '2007-06-28'
 column_slug: arcana

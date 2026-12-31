@@ -2,7 +2,6 @@
 id: cwpn978b
 kind: event
 lang: en
-path: /en/events/2018/gpden18/final-standings
 title: Final Standings
 published: '2018-10-15'
 column_slug: null

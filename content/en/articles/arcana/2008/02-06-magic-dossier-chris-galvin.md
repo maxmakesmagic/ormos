@@ -2,7 +2,6 @@
 id: f5jkv2zh
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-06-magic-dossier-chris-galvin
 title: 'Magic Dossier: Chris Galvin'
 published: '2008-02-06'
 column_slug: arcana

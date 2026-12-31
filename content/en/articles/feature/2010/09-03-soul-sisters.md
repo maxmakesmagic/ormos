@@ -2,7 +2,6 @@
 id: tbsxchfh
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-03-soul-sisters
 title: Soul Sisters
 published: '2010-09-03'
 column_slug: feature

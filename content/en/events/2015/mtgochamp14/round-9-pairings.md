@@ -2,7 +2,6 @@
 id: 2d3hd32c
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-05-16'
 column_slug: null

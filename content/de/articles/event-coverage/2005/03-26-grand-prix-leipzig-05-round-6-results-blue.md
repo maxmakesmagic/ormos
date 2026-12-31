@@ -2,7 +2,6 @@
 id: 5asmgxk8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-6-results-blue
 title: Grand Prix Leipzig 05 - Round 6 Results (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y6rvj2b0
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

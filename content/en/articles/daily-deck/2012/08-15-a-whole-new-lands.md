@@ -2,7 +2,6 @@
 id: ze509gpz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-15-a-whole-new-lands
 title: A Whole New Lands
 published: '2012-08-15'
 column_slug: daily-deck

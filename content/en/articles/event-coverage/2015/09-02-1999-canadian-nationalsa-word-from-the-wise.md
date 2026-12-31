@@ -2,7 +2,6 @@
 id: chpds5bt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsa-word-from-the-wise
 title: 1999 Canadian NationalsA Word From The Wise
 published: '2015-09-02'
 column_slug: event-coverage

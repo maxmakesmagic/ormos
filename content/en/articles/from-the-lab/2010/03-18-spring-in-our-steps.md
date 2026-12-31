@@ -2,7 +2,6 @@
 id: 5drh8w21
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/03-18-spring-in-our-steps
 title: Spring In Our Steps
 published: '2010-03-18'
 column_slug: from-the-lab

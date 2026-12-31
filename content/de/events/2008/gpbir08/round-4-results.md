@@ -2,7 +2,6 @@
 id: qf0t6p2s
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

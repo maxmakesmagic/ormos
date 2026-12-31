@@ -2,7 +2,6 @@
 id: bws1tpaa
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-29-turbo-fog
 title: Turbo Fog
 published: '2009-05-29'
 column_slug: feature

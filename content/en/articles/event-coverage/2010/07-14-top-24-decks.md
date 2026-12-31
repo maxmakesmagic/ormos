@@ -2,7 +2,6 @@
 id: eh82kbb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-top-24-decks
 title: Top 24 Decks
 published: '2010-07-14'
 column_slug: event-coverage

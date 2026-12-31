@@ -2,7 +2,6 @@
 id: hcf21paw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-day-1-team-roster-player-list
 title: Day 1 Team Roster / Player List
 published: '2006-03-25'
 column_slug: event-coverage

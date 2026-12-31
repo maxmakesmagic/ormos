@@ -2,7 +2,6 @@
 id: wf0gyzgh
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-25-born-of-the-gods-game-day-and-challenge-deck
 title: Born of the Gods Game Day and Challenge Deck
 published: '2014-02-25'
 column_slug: arcana

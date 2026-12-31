@@ -2,7 +2,6 @@
 id: 1z8tbvr8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-10-daily-mtg-magic-the-gathering-7
 title: 'Daily MTG : Magic: The Gathering'
 published: '2003-02-10'
 column_slug: makingmagic

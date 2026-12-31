@@ -2,7 +2,6 @@
 id: 99aemetd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-columbus-2018
 title: Grand Prix Columbus 2018
 published: null
 column_slug: event-coverage

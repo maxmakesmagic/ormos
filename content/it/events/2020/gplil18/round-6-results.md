@@ -2,7 +2,6 @@
 id: 3a83pvps
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-6-results
 title: Round 6 Results
 published: '2018-10-25'
 column_slug: null

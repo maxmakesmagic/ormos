@@ -2,7 +2,6 @@
 id: 4xdvkm2a
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

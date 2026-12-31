@@ -2,7 +2,6 @@
 id: 5aeb9w5z
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-13-magic-online-announcements-february-13-2018
 title: Magic Online Announcements, February 13, 2018
 published: '2018-02-13'
 column_slug: magiconline

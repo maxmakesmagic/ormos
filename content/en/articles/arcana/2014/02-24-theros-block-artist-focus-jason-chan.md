@@ -2,7 +2,6 @@
 id: a2wmb6p7
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-24-theros-block-artist-focus-jason-chan
 title: 'Theros Block Artist Focus: Jason Chan'
 published: '2014-02-24'
 column_slug: arcana

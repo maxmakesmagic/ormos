@@ -2,7 +2,6 @@
 id: 49jp9ydc
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-28-announcing-modern-horizons
 title: Announcing Modern Horizons
 published: '2019-02-28'
 column_slug: feature

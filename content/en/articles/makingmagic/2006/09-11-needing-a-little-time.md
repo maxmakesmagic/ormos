@@ -2,7 +2,6 @@
 id: b673779f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/09-11-needing-a-little-time
 title: Needing a Little Time
 published: '2006-09-11'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: gz3z68ec
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/03-31-the-battle-of-fort-keff
 title: The Battle of Fort Keff
 published: '2010-03-31'
 column_slug: savortheflavor

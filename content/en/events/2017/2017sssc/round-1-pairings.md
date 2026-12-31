@@ -2,7 +2,6 @@
 id: 5m5zdy5b
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-01-07'
 column_slug: null

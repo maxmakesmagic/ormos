@@ -2,7 +2,6 @@
 id: 1h0x5y4f
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

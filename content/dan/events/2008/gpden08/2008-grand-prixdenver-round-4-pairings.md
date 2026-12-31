@@ -2,7 +2,6 @@
 id: 83n1c40c
 kind: event
 lang: dan
-path: /dan/events/2008/gpden08/2008-grand-prixdenver-round-4-pairings
 title: 2008 Grand Prix–Denver Round 4 Pairings
 published: null
 column_slug: null

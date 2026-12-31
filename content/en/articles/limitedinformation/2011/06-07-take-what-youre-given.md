@@ -2,7 +2,6 @@
 id: ce8cp0yg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/06-07-take-what-youre-given
 title: Take What You're Given
 published: '2011-06-07'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 7mx06vn7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/02-23-focus-on-faiths-fetters
 title: Focus on Faith’s Fetters
 published: '2006-02-23'
 column_slug: swimmingwithsharks

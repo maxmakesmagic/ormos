@@ -2,7 +2,6 @@
 id: x8azx360
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-splinter-twin-with-josh-hakakian
 title: 'Video Deck Tech: Splinter Twin with Josh Hakakian'
 published: '2011-09-03'
 column_slug: null

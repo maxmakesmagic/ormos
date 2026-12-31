@@ -2,7 +2,6 @@
 id: e70f4e6g
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/02-28-the-cost-of-greed
 title: The Cost of Greed
 published: '2017-02-28'
 column_slug: card-preview

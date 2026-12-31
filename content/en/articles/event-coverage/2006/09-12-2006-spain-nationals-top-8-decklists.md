@@ -2,7 +2,6 @@
 id: ewcnxja3
 kind: article
 lang: en
-path: /en/articles/event-coverage/2006/09-12-2006-spain-nationals-top-8-decklists
 title: '2006 Spain Nationals: Top 8 Decklists'
 published: '2006-09-12'
 column_slug: event-coverage

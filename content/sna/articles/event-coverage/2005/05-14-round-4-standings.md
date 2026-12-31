@@ -2,7 +2,6 @@
 id: fb5p19m0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-14-round-4-standings
 title: Round 4 Standings
 published: '2005-05-14'
 column_slug: event-coverage

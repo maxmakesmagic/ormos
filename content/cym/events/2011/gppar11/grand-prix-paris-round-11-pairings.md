@@ -2,7 +2,6 @@
 id: b6pt6g84
 kind: event
 lang: cym
-path: /cym/events/2011/gppar11/grand-prix-paris-round-11-pairings
 title: Grand Prix Paris Round 11 Pairings
 published: '2011-02-13'
 column_slug: null

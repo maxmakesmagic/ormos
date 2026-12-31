@@ -2,7 +2,6 @@
 id: jxan9256
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/grand-prix-sydney-2018-day-1-highlights
 title: Grand Prix Sydney 2018 Day 1 Highlights
 published: '2018-04-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bry93mxr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-12-magic-online-vintage-championship-winning-decklist
 title: Magic Online Vintage Championship Winning Decklist
 published: '2014-09-12'
 column_slug: daily-deck

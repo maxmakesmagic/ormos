@@ -2,7 +2,6 @@
 id: n4yf8bed
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-13-adventuring-in-standard-and-limited
 title: Adventuring in Standard and Limited
 published: '2019-09-13'
 column_slug: card-preview

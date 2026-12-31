@@ -2,7 +2,6 @@
 id: f3qar045
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-04-15/modern-league
 title: Modern League
 published: '2022-04-15'
 column_slug: null

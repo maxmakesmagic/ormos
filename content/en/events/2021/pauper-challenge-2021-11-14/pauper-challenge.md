@@ -2,7 +2,6 @@
 id: 8mcvfdy8
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-11-14/pauper-challenge
 title: Pauper Challenge
 published: '2021-11-14'
 column_slug: null

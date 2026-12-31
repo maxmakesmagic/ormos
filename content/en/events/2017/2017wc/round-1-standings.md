@@ -2,7 +2,6 @@
 id: w9ap2qhy
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-10-06'
 column_slug: null

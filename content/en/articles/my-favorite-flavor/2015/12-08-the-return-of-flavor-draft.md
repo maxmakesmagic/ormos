@@ -2,7 +2,6 @@
 id: vtnv86ga
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/12-08-the-return-of-flavor-draft
 title: The Return of Flavor Draft
 published: '2015-12-08'
 column_slug: my-favorite-flavor

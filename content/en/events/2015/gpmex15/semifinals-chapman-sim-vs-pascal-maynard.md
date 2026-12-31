@@ -2,7 +2,6 @@
 id: jvgecpnh
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/semifinals-chapman-sim-vs-pascal-maynard
 title: 'Semifinals: Chapman Sim vs. Pascal Maynard'
 published: '2015-02-01'
 column_slug: null

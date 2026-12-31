@@ -2,7 +2,6 @@
 id: vd86wg58
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-deck-tech-green-white-hexproof-with-michael-derczo
 title: 'Video Deck Tech: Green White Hexproof with Michael Derczo'
 published: '2013-10-12'
 column_slug: null

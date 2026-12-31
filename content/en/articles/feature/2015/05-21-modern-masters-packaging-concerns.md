@@ -2,7 +2,6 @@
 id: 9fve9erg
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-21-modern-masters-packaging-concerns
 title: Modern Masters Packaging Concerns
 published: '2015-05-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0g0mg13y
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-6-results-by-player
 title: Round 6 Results (by Player)
 published: null
 column_slug: event-coverage

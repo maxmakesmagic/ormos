@@ -2,7 +2,6 @@
 id: f9r19yzb
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/deck-tech-upheaval-infestation
 title: 'Deck Tech: Upheaval-Infestation'
 published: null
 column_slug: null

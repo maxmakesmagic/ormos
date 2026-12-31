@@ -2,7 +2,6 @@
 id: 0mzrhvv9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-29-all-about-aerophins
 title: All about aerophins
 published: '2004-06-29'
 column_slug: arcana

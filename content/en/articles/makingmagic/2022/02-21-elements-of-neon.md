@@ -2,7 +2,6 @@
 id: kawrbj7d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/02-21-elements-of-neon
 title: Elements of Neon
 published: '2022-02-21'
 column_slug: makingmagic

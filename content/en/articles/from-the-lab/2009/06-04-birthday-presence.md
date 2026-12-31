@@ -2,7 +2,6 @@
 id: 2p0x6svh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/06-04-birthday-presence
 title: Birthday Presence
 published: '2009-06-04'
 column_slug: from-the-lab

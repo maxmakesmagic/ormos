@@ -2,7 +2,6 @@
 id: dkc9zxpn
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-3-pairings
 title: Grand Prix Calgary Round 3 Pairings
 published: '2013-07-27'
 column_slug: null

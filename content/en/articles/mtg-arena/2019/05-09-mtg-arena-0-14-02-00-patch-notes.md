@@ -2,7 +2,6 @@
 id: 682ccjhf
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/05-09-mtg-arena-0-14-02-00-patch-notes
 title: 'MTG Arena: 0.14.02.00 Patch Notes'
 published: '2019-05-09'
 column_slug: mtg-arena

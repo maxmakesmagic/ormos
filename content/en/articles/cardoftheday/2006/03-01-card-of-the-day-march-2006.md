@@ -2,7 +2,6 @@
 id: gz1251jq
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/03-01-card-of-the-day-march-2006
 title: Card of the Day - March, 2006
 published: '2006-03-01'
 column_slug: cardoftheday

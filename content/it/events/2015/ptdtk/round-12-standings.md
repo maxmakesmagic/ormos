@@ -2,7 +2,6 @@
 id: 17n7ythn
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-04-11'
 column_slug: null

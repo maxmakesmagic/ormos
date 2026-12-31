@@ -2,7 +2,6 @@
 id: ggky6wbp
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-17-on-the-mirrodin-site-december-11-17
 title: 'On the Mirrodin Site: December 11-17'
 published: '2010-12-17'
 column_slug: feature

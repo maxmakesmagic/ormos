@@ -2,7 +2,6 @@
 id: 05av9pq8
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-19-all-banned-cardsever
 title: All Banned Cards—Ever!
 published: '2009-03-19'
 column_slug: feature

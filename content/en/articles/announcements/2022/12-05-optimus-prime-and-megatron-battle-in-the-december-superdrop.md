@@ -2,7 +2,6 @@
 id: pqd4ayfx
 kind: article
 lang: en
-path: /en/articles/announcements/2022/12-05-optimus-prime-and-megatron-battle-in-the-december-superdrop
 title: Optimus Prime and Megatron Battle in the December Superdrop
 published: '2022-12-05'
 column_slug: announcements

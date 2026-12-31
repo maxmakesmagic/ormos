@@ -2,7 +2,6 @@
 id: a9rg7vr4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-25-mtg-tcg-conspiracy-productinfo
 title: mtg_tcg_conspiracy_productinfo
 published: '2014-03-25'
 column_slug: feature

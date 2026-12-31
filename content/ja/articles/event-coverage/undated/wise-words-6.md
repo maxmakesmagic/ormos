@@ -2,7 +2,6 @@
 id: d7y2sw4x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-6
 title: Wise Words ～ 緑
 published: null
 column_slug: event-coverage

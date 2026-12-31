@@ -2,7 +2,6 @@
 id: 83h1t709
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-16-angels
 title: Angels
 published: '2010-04-16'
 column_slug: daily-deck

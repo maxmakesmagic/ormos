@@ -2,7 +2,6 @@
 id: bfn8hfv5
 kind: event
 lang: de
-path: /de/events/2002/gpcle02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

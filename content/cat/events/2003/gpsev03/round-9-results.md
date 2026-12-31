@@ -2,7 +2,6 @@
 id: km1m140v
 kind: event
 lang: cat
-path: /cat/events/2003/gpsev03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

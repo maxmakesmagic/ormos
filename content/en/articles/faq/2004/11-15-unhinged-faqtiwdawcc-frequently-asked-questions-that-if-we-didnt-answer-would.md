@@ -2,7 +2,6 @@
 id: 9qhg124d
 kind: article
 lang: en
-path: /en/articles/faq/2004/11-15-unhinged-faqtiwdawcc-frequently-asked-questions-that-if-we-didnt-answer-would
 title: Unhinged FAQTIWDAWCC (Frequently Asked Questions That If We Didn't Answer Would
   Cause Chaos)
 published: '2004-11-15'

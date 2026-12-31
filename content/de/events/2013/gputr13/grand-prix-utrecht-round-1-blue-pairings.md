@@ -2,7 +2,6 @@
 id: fg42se36
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-1-blue-pairings
 title: Grand Prix Utrecht Round 1 Blue Pairings
 published: '2013-03-16'
 column_slug: null

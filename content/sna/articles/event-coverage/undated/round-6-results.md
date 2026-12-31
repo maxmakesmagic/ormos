@@ -2,7 +2,6 @@
 id: 672dp510
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-6-results
 title: Round 6 Results
 published: null
 column_slug: event-coverage

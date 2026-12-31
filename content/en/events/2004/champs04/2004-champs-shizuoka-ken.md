@@ -2,7 +2,6 @@
 id: 8tbbygff
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-shizuoka-ken
 title: '2004 Champs: Shizuoka-ken'
 published: null
 column_slug: null

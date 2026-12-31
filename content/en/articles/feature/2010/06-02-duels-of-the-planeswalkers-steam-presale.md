@@ -2,7 +2,6 @@
 id: jf4gm14b
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-02-duels-of-the-planeswalkers-steam-presale
 title: Duels of the Planeswalkers Steam Presale
 published: '2010-06-02'
 column_slug: feature

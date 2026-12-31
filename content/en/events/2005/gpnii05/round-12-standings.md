@@ -2,7 +2,6 @@
 id: g3b7zs04
 kind: event
 lang: en
-path: /en/events/2005/gpnii05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

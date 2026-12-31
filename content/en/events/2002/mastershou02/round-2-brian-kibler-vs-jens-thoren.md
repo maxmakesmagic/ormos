@@ -2,7 +2,6 @@
 id: wcdajw7s
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/round-2-brian-kibler-vs-jens-thoren
 title: 'Round 2: Brian Kibler vs. Jens Thoren'
 published: null
 column_slug: null

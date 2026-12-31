@@ -2,7 +2,6 @@
 id: vk38s8hv
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-02-26'
 column_slug: null

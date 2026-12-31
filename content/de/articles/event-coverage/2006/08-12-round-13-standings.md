@@ -2,7 +2,6 @@
 id: rj2kgtha
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-13-standings
 title: Round 13 Standings
 published: '2006-08-12'
 column_slug: event-coverage

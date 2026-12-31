@@ -2,7 +2,6 @@
 id: 5q72wnfk
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-24-wallpaper-of-the-week-animar-soul-of-elements
 title: 'Wallpaper of the Week: Animar, Soul of Elements'
 published: '2011-06-24'
 column_slug: arcana

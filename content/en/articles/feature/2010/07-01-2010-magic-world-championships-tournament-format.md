@@ -2,7 +2,6 @@
 id: 974g5ezz
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-01-2010-magic-world-championships-tournament-format
 title: 2010 Magic World Championships Tournament Format
 published: '2010-07-01'
 column_slug: feature

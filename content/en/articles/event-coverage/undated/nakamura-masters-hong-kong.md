@@ -2,7 +2,6 @@
 id: f1df7nga
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nakamura-masters-hong-kong
 title: Nakamura Masters Hong Kong
 published: null
 column_slug: event-coverage

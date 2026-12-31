@@ -2,7 +2,6 @@
 id: 2kcckp9h
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/the-dungeon-master
 title: The Dungeon Master
 published: '2018-11-10'
 column_slug: null

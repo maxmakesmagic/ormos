@@ -2,7 +2,6 @@
 id: 4wm8bker
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-12-yue-wei-yang-vs-bruce-pai
 title: 'Round 12: Yue-Wei Yang vs. Bruce Pai'
 published: '2002-07-13'
 column_slug: event-coverage

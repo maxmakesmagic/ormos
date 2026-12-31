@@ -2,7 +2,6 @@
 id: e8z804zj
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

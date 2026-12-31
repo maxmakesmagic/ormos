@@ -2,7 +2,6 @@
 id: kc7sh7wg
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-kc7sh7wg
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-11-30
 event_code: null

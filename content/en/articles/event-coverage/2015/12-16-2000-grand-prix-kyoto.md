@@ -2,7 +2,6 @@
 id: ze8anmf7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-2000-grand-prix-kyoto
 title: 2000 Grand Prix Kyoto
 published: '2015-12-16'
 column_slug: event-coverage

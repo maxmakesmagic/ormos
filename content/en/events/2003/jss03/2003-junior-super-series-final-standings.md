@@ -2,7 +2,6 @@
 id: 26dmg748
 kind: event
 lang: en
-path: /en/events/2003/jss03/2003-junior-super-series-final-standings
 title: 2003 Junior Super Series Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a73e1eem
 kind: event
 lang: en
-path: /en/events/2021/vintage-showcase-challenge-2021-08-08/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2021-08-08'
 column_slug: null

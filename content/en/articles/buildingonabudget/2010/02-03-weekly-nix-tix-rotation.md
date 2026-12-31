@@ -2,7 +2,6 @@
 id: 9k77yj1f
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/02-03-weekly-nix-tix-rotation
 title: Weekly Nix Tix Rotation
 published: '2010-02-03'
 column_slug: buildingonabudget

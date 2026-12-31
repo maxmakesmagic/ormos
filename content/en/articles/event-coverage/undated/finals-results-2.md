@@ -2,7 +2,6 @@
 id: 9b1cwpem
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-results-2
 title: Finals Results
 published: null
 column_slug: event-coverage

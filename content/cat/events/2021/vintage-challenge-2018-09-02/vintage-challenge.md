@@ -2,7 +2,6 @@
 id: 1rknhhd2
 kind: event
 lang: cat
-path: /cat/events/2021/vintage-challenge-2018-09-02/vintage-challenge
 title: Vintage Challenge
 published: '2018-09-02'
 column_slug: null

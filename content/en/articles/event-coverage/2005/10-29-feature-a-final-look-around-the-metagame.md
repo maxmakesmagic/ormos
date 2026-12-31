@@ -2,7 +2,6 @@
 id: sjwhp76z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-a-final-look-around-the-metagame
 title: 'Feature: A Final Look Around the Metagame'
 published: '2005-10-29'
 column_slug: event-coverage

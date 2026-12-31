@@ -2,7 +2,6 @@
 id: n2rptpkc
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/02-10-announcing-the-february-2021-arena-open
 title: Announcing the February 2021 Arena Open
 published: '2021-02-10'
 column_slug: mtg-arena

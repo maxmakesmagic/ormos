@@ -2,7 +2,6 @@
 id: gesnqgn1
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-12-28/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-12-28'
 column_slug: null

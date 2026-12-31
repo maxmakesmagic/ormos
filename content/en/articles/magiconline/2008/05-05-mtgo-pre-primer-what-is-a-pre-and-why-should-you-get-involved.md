@@ -2,7 +2,6 @@
 id: 72zefqrn
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/05-05-mtgo-pre-primer-what-is-a-pre-and-why-should-you-get-involved
 title: 'MTGO PRE Primer: What is a PRE, and why should you get involved?'
 published: '2008-05-05'
 column_slug: magiconline

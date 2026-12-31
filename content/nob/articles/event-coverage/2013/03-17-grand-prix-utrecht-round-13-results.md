@@ -2,7 +2,6 @@
 id: efx595hc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-13-results
 title: Grand Prix Utrecht Round 13 Results
 published: '2013-03-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b71vjjjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-team-finals-token-trouble-times-two
 title: 'Team Finals: Token Trouble Times Two'
 published: '2005-12-04'
 column_slug: event-coverage

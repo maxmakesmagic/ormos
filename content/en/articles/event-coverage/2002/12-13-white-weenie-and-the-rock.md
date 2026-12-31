@@ -2,7 +2,6 @@
 id: 47nqes9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-13-white-weenie-and-the-rock
 title: White Weenie and The Rock
 published: '2002-12-13'
 column_slug: event-coverage

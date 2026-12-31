@@ -2,7 +2,6 @@
 id: nfqy2eav
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-06-pro-tour-dragons-of-tarkir-preview
 title: Pro Tour Dragons of Tarkir Preview
 published: '2015-04-06'
 column_slug: feature

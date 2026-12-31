@@ -2,7 +2,6 @@
 id: 34aw9943
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-08-27'
 column_slug: null

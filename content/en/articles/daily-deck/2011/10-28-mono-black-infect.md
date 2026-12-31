@@ -2,7 +2,6 @@
 id: 58xbqxdf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-28-mono-black-infect
 title: Mono-Black Infect
 published: '2011-10-28'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: chs37q80
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/top-4-profiles
 title: Top 4 Profiles
 published: '2017-06-26'
 column_slug: null

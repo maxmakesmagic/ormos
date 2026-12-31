@@ -2,7 +2,6 @@
 id: aa29q6jf
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-08-12'
 column_slug: null

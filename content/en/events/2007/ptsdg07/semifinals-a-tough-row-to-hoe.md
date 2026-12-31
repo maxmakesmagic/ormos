@@ -2,7 +2,6 @@
 id: hyggxj31
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/semifinals-a-tough-row-to-hoe
 title: 'Semifinals: A Tough Row to Hoe'
 published: null
 column_slug: null

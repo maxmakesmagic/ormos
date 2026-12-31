@@ -2,7 +2,6 @@
 id: k3j04qng
 kind: event
 lang: hun
-path: /hun/articles/event-coverage/undated/magyar-nemzeti-bajnoksag-2009
 title: Magyar Nemzeti Bajnokság 2009
 published: null
 column_slug: event-coverage

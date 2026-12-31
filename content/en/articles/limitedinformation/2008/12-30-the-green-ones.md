@@ -2,7 +2,6 @@
 id: 0cnbezn9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/12-30-the-green-ones
 title: The Green Ones
 published: '2008-12-30'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 8d0z4zdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-12-andrea-santin-vs-dirk-baberowski
 title: 'Round 12: Andrea Santin vs. Dirk Baberowski'
 published: '2002-06-29'
 column_slug: event-coverage

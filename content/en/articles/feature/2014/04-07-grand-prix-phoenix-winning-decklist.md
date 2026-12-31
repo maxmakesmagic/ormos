@@ -2,7 +2,6 @@
 id: e54dykyv
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-grand-prix-phoenix-winning-decklist
 title: Grand Prix Phoenix Winning Decklist
 published: '2014-04-07'
 column_slug: feature

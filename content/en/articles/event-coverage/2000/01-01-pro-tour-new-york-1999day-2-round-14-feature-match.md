@@ -2,7 +2,6 @@
 id: e4tgze3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999day-2-round-14-feature-match
 title: Pro Tour-New York 1999Day 2 Round 14 Feature Match
 published: '2000-01-01'
 column_slug: event-coverage

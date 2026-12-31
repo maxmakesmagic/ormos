@@ -2,7 +2,6 @@
 id: jq27gc3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-09-onslaught-preview-grinning-demon
 title: Onslaught Preview - Grinning Demon
 published: '2002-09-09'
 column_slug: event-coverage

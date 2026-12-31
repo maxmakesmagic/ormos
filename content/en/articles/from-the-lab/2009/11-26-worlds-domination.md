@@ -2,7 +2,6 @@
 id: 25emmda2
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/11-26-worlds-domination
 title: Worlds Domination
 published: '2009-11-26'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: mm2b58s5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-24-bant-aggro
 title: Bant Aggro
 published: '2009-02-24'
 column_slug: daily-deck

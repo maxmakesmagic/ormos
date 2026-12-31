@@ -2,7 +2,6 @@
 id: 6ybk263b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-decklists
 title: Semifinal Decklists
 published: '2000-01-01'
 column_slug: event-coverage

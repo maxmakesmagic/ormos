@@ -2,7 +2,6 @@
 id: t2vsfcbq
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

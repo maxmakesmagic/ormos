@@ -2,7 +2,6 @@
 id: qfp623bz
 kind: event
 lang: en
-path: /en/events/2017/modern-challenge-2017-08-13/modern-challenge
 title: Modern Challenge
 published: '2017-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3naaztr1
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-05-20'
 column_slug: null

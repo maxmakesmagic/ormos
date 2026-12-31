@@ -2,7 +2,6 @@
 id: p2nhn16a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-28-round-4-the-goyfs-clash
 title: 'Round 4: The Goyfs Clash'
 published: '2012-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1w3yntx0
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-02-28'
 column_slug: null

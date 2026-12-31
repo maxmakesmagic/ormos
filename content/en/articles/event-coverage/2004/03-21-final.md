@@ -2,7 +2,6 @@
 id: qa6v3z1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-21-final
 title: 'Final:'
 published: '2004-03-21'
 column_slug: event-coverage

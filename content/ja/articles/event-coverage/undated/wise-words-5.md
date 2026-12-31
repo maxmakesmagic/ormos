@@ -2,7 +2,6 @@
 id: c8ve1s13
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-5
 title: 'Wise Words: ゴーイング・オン'
 published: null
 column_slug: event-coverage

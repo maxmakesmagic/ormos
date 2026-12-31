@@ -2,7 +2,6 @@
 id: h6x8t2y3
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-04-magic-online-bug-blog-april-4-2019
 title: Magic Online Bug Blog April 4, 2019
 published: '2019-04-04'
 column_slug: magiconline

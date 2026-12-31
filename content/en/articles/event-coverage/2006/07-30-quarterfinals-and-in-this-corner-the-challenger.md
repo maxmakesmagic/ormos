@@ -2,7 +2,6 @@
 id: cg2y53j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-quarterfinals-and-in-this-corner-the-challenger
 title: 'Quarterfinals: And in this Corner, the Challenger…'
 published: '2006-07-30'
 column_slug: event-coverage

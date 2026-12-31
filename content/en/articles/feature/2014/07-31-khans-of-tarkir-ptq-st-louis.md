@@ -2,7 +2,6 @@
 id: bf780by5
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-31-khans-of-tarkir-ptq-st-louis
 title: Khans of Tarkir PTQ St. Louis
 published: '2014-07-31'
 column_slug: feature

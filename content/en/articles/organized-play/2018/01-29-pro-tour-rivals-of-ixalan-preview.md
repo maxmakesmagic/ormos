@@ -2,7 +2,6 @@
 id: qhgz7zqn
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/01-29-pro-tour-rivals-of-ixalan-preview
 title: Pro Tour Rivals of Ixalan Preview
 published: '2018-01-29'
 column_slug: organized-play

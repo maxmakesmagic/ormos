@@ -2,7 +2,6 @@
 id: 41edsvsg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-19-they-didnt-make-it
 title: They Didn't Make It
 published: '2010-05-19'
 column_slug: arcana

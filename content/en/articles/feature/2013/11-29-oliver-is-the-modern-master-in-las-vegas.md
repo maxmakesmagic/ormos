@@ -2,7 +2,6 @@
 id: j3j1gv9y
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-oliver-is-the-modern-master-in-las-vegas
 title: Oliver is the Modern Master in Las Vegas
 published: '2013-11-29'
 column_slug: feature

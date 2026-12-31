@@ -2,7 +2,6 @@
 id: wy1570dp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-kyle-rose-vs-adrian-sullivan
 title: 'Round 6 Feature Match: Kyle Rose vs. Adrian Sullivan'
 published: '2000-01-01'
 column_slug: event-coverage

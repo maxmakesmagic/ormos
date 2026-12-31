@@ -2,7 +2,6 @@
 id: nvj267hf
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/khans-of-tarkir-card-set-archive-products-game-info
 title: KHANS OF TARKIR - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

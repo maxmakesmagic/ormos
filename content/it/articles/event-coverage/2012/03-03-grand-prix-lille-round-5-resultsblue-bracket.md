@@ -2,7 +2,6 @@
 id: egpya3bs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-03-grand-prix-lille-round-5-resultsblue-bracket
 title: Grand Prix Lille Round 5 ResultsBlue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

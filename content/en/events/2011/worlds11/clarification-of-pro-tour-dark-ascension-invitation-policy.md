@@ -2,7 +2,6 @@
 id: a4rtw5kq
 kind: event
 lang: en
-path: /en/events/2011/worlds11/clarification-of-pro-tour-dark-ascension-invitation-policy
 title: Clarification of Pro Tour Dark Ascension Invitation Policy
 published: '2011-11-18'
 column_slug: null

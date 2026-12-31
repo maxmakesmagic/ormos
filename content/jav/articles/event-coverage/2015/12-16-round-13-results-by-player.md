@@ -2,7 +2,6 @@
 id: xg4n38s5
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-13-results-by-player
 title: Round 13 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

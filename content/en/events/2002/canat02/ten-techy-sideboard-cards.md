@@ -2,7 +2,6 @@
 id: ry9k9svk
 kind: event
 lang: en
-path: /en/events/2002/canat02/ten-techy-sideboard-cards
 title: Ten Techy Sideboard Cards
 published: null
 column_slug: null

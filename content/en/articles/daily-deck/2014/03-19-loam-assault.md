@@ -2,7 +2,6 @@
 id: 8sdn1wm5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-19-loam-assault
 title: Loam Assault
 published: '2014-03-19'
 column_slug: daily-deck

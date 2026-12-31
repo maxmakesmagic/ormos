@@ -2,7 +2,6 @@
 id: m6f4hdyx
 kind: event
 lang: ind
-path: /ind/events/2015/gpsha15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j2qb57jq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-17-pairings
 title: Round 17 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

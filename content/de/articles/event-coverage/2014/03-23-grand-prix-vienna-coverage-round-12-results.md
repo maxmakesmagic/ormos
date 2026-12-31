@@ -2,7 +2,6 @@
 id: yfps3mr6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-23-grand-prix-vienna-coverage-round-12-results
 title: Grand Prix Vienna Coverage Round 12 Results
 published: '2014-03-23'
 column_slug: event-coverage

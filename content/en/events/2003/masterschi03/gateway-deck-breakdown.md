@@ -2,7 +2,6 @@
 id: ba0214n6
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-deck-breakdown
 title: Gateway Deck Breakdown
 published: null
 column_slug: null

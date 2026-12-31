@@ -2,7 +2,6 @@
 id: nqt158cg
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-11-results
 title: Round 11 Results
 published: '2018-06-29'
 column_slug: null

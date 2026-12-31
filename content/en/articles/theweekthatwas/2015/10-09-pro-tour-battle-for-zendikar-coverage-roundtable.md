@@ -2,7 +2,6 @@
 id: vpqwme6q
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/10-09-pro-tour-battle-for-zendikar-coverage-roundtable
 title: Pro Tour Battle for Zendikar Coverage Roundtable
 published: '2015-10-09'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 3vjqbgmc
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-14-enjoy-magic
 title: Enjoy Magic
 published: '2011-09-14'
 column_slug: feature

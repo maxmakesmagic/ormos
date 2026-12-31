@@ -2,7 +2,6 @@
 id: 2j1xdwwd
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-28-sketches-daru-warchief
 title: 'Sketches: Daru Warchief'
 published: '2003-05-28'
 column_slug: arcana

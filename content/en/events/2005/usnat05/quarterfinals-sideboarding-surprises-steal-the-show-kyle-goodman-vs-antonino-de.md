@@ -2,7 +2,6 @@
 id: p1estgap
 kind: event
 lang: en
-path: /en/events/2005/usnat05/quarterfinals-sideboarding-surprises-steal-the-show-kyle-goodman-vs-antonino-de
 title: 'Quarterfinals: Sideboarding Surprises Steal the Show: Kyle Goodman vs. Antonino
   De Rosa'
 published: null

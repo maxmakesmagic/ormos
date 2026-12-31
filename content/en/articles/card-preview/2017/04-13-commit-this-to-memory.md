@@ -2,7 +2,6 @@
 id: xtsyg0b7
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-13-commit-this-to-memory
 title: Commit This to Memory
 published: '2017-04-13'
 column_slug: card-preview

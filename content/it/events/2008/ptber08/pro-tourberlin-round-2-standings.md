@@ -2,7 +2,6 @@
 id: cdw7zyyr
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-2-standings
 title: Pro Tour–Berlin Round 2 Standings
 published: null
 column_slug: null

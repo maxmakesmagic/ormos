@@ -2,7 +2,6 @@
 id: tpmxd9sz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-8-pods
 title: Round 8 Pods
 published: '2004-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gy6hjjcf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-02-modern-krark-clan-ironworks-combo
 title: Modern Krark-Clan Ironworks Combo
 published: '2015-12-02'
 column_slug: daily-deck

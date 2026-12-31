@@ -2,7 +2,6 @@
 id: 5dwpv28y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-matt-vienneau
 title: 'Draft 2: Matt Vienneau'
 published: '2015-09-02'
 column_slug: event-coverage

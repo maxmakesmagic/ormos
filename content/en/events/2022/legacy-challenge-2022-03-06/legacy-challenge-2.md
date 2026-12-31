@@ -2,7 +2,6 @@
 id: ddr1tyge
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-03-06/legacy-challenge-2
 title: Legacy Challenge
 published: '2022-03-06'
 column_slug: null

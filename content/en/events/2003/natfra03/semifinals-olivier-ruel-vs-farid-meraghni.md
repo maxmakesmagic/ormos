@@ -2,7 +2,6 @@
 id: nqz6h5g5
 kind: event
 lang: en
-path: /en/events/2003/natfra03/semifinals-olivier-ruel-vs-farid-meraghni
 title: 'Semifinals: Olivier Ruel vs. Farid Meraghni'
 published: null
 column_slug: null

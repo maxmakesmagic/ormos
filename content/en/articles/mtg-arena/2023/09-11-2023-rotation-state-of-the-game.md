@@ -2,7 +2,6 @@
 id: 5r4p1n4p
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/09-11-2023-rotation-state-of-the-game
 title: 2023 Rotation State of the Game
 published: '2023-09-11'
 column_slug: mtg-arena

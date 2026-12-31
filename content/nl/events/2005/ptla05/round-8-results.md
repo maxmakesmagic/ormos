@@ -2,7 +2,6 @@
 id: 851abmbx
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

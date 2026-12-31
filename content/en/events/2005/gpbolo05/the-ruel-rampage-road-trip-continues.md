@@ -2,7 +2,6 @@
 id: kbqhp6mf
 kind: event
 lang: en
-path: /en/events/2005/gpbolo05/the-ruel-rampage-road-trip-continues
 title: The Ruel Rampage Road Trip Continues!
 published: null
 column_slug: null

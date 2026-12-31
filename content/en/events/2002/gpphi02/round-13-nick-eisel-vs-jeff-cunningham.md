@@ -2,7 +2,6 @@
 id: t7byfaga
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-13-nick-eisel-vs-jeff-cunningham
 title: 'Round 13: Nick Eisel vs. Jeff Cunningham'
 published: null
 column_slug: null

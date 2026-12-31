@@ -2,7 +2,6 @@
 id: mm3q8zn4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/05-29-the-arena-open-primer
 title: The Arena Open Primer
 published: '2020-05-29'
 column_slug: mtg-arena

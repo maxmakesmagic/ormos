@@ -2,7 +2,6 @@
 id: b1fxyn3b
 kind: event
 lang: de
-path: /de/events/2015/gpsd15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-08-08'
 column_slug: null

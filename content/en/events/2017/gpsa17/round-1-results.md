@@ -2,7 +2,6 @@
 id: 4zm8550a
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: khdc80zg
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/final-standings
 title: Final Standings
 published: null
 column_slug: null

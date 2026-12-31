@@ -2,7 +2,6 @@
 id: 3k7kg7y7
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-7-tom-ross-vs-kevin-zhao
 title: 'ROUND 7: TOM ROSS VS. KEVIN ZHAO'
 published: '2014-10-04'
 column_slug: null

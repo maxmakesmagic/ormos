@@ -2,7 +2,6 @@
 id: 6rh1ytb6
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-09-02'
 column_slug: null

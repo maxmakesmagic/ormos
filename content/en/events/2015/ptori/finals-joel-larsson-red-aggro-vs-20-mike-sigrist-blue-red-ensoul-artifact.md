@@ -2,7 +2,6 @@
 id: zdxvnvx5
 kind: event
 lang: en
-path: /en/events/2015/ptori/finals-joel-larsson-red-aggro-vs-20-mike-sigrist-blue-red-ensoul-artifact
 title: 'Finals: Joel Larsson (Red Aggro) vs. (20) Mike Sigrist (Blue-Red Ensoul Artifact)'
 published: '2015-08-02'
 column_slug: null

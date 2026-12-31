@@ -2,7 +2,6 @@
 id: xtb1hr3w
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-02-01'
 column_slug: null

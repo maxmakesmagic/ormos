@@ -2,7 +2,6 @@
 id: skzqzkwr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/08-19-our-path-to-exile
 title: Our Path to Exile
 published: '2009-08-19'
 column_slug: savortheflavor

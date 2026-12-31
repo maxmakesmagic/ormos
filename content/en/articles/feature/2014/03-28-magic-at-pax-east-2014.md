@@ -2,7 +2,6 @@
 id: jff3mvv2
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-magic-at-pax-east-2014
 title: Magic at PAX East 2014
 published: '2014-03-28'
 column_slug: feature

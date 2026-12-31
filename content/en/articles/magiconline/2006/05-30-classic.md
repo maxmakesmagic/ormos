@@ -2,7 +2,6 @@
 id: t7q1znh9
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/05-30-classic
 title: Classic
 published: '2006-05-30'
 column_slug: magiconline

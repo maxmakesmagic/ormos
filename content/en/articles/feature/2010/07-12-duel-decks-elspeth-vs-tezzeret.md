@@ -2,7 +2,6 @@
 id: e9vjd8n9
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-12-duel-decks-elspeth-vs-tezzeret
 title: 'Duel Decks: Elspeth vs. Tezzeret'
 published: '2010-07-12'
 column_slug: feature

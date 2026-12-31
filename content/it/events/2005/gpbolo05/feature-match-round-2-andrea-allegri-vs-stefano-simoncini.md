@@ -2,7 +2,6 @@
 id: 3eq5njb1
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/feature-match-round-2-andrea-allegri-vs-stefano-simoncini
 title: 'Feature Match Round 2: Andrea Allegri vs. Stefano Simoncini'
 published: null
 column_slug: null

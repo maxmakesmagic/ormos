@@ -2,7 +2,6 @@
 id: 8ny8fwse
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/earning-qualifier-points
 title: Earning Qualifier Points
 published: null
 column_slug: magiconline

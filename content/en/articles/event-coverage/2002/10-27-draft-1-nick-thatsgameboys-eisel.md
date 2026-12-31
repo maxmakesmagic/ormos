@@ -2,7 +2,6 @@
 id: cdmm2qns
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-draft-1-nick-thatsgameboys-eisel
 title: 'Draft 1: Nick "ThatsGameBoys" Eisel'
 published: '2002-10-27'
 column_slug: event-coverage

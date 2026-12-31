@@ -2,7 +2,6 @@
 id: 44w5jadv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-01-tokens-of-origins
 title: Tokens of Origins
 published: '2015-07-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: x3wabxgp
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-25-onslaught-white-cards
 title: Onslaught white cards
 published: '2003-02-25'
 column_slug: arcana

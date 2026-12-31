@@ -2,7 +2,6 @@
 id: 9qjfjfva
 kind: article
 lang: es
-path: /es/articles/academy/2007/01-27-agresivo-combo-y-control
 title: Agresivo, Combo y Control
 published: '2007-01-27'
 column_slug: academy

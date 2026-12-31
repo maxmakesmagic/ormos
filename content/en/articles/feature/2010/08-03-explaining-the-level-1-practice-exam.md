@@ -2,7 +2,6 @@
 id: ekr78gqs
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-03-explaining-the-level-1-practice-exam
 title: Explaining the Level 1 Practice Exam
 published: '2010-08-03'
 column_slug: feature

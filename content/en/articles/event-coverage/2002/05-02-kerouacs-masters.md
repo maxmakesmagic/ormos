@@ -2,7 +2,6 @@
 id: 5b2w09sn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-kerouacs-masters
 title: Kerouac's Masters
 published: '2002-05-02'
 column_slug: event-coverage

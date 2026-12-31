@@ -2,7 +2,6 @@
 id: 4e88nef0
 kind: event
 lang: en
-path: /en/events/2015/sealed-ori-block-ptq-2015-08-17/sealed-ori-block-ptq
 title: Sealed ORI Block PTQ
 published: '2015-08-17'
 column_slug: null

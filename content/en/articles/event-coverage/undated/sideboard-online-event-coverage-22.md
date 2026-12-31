@@ -2,7 +2,6 @@
 id: 66xj9bfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sideboard-online-event-coverage-22
 title: Sideboard Online Event Coverage
 published: null
 column_slug: event-coverage

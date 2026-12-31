@@ -2,7 +2,6 @@
 id: 7tqrvrn9
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/quarterfinals-finland-vs-belarus
 title: 'Quarterfinals: Finland vs. Belarus'
 published: '2016-11-20'
 column_slug: null

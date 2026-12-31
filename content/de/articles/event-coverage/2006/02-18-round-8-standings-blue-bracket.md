@@ -2,7 +2,6 @@
 id: 2ak26613
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-8-standings-blue-bracket
 title: 'Round 8: Standings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

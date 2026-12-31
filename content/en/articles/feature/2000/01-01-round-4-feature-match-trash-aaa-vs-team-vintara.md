@@ -2,7 +2,6 @@
 id: 01s0q82n
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-feature-match-trash-aaa-vs-team-vintara
 title: 'Round 4 Feature Match: Trash AAA vs. Team Vintara'
 published: '2000-01-01'
 column_slug: feature

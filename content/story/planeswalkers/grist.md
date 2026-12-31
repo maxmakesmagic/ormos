@@ -2,7 +2,6 @@
 id: 5344fa3c
 kind: story
 lang: en
-path: /story/planeswalkers/grist
 title: Grist
 published: null
 authors: []

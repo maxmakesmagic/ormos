@@ -2,7 +2,6 @@
 id: vvpjewmp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/lore
 title: Lore
 published: null
 column_slug: uncategorised

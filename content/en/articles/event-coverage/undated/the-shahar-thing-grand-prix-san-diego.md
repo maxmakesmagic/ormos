@@ -2,7 +2,6 @@
 id: z9e7nffq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-shahar-thing-grand-prix-san-diego
 title: The Shahar Thing! Grand Prix San Diego
 published: null
 column_slug: event-coverage

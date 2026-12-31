@@ -2,7 +2,6 @@
 id: xsrx4npv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-feature-day-two-3-0-decks
 title: 'Feature: Day Two 3-0 Decks'
 published: '2004-05-16'
 column_slug: event-coverage

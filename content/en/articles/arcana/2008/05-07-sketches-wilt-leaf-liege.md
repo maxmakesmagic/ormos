@@ -2,7 +2,6 @@
 id: cxa8psvz
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-07-sketches-wilt-leaf-liege
 title: 'Sketches: Wilt-Leaf Liege'
 published: '2008-05-07'
 column_slug: arcana

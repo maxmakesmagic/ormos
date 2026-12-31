@@ -2,7 +2,6 @@
 id: srdbfjd3
 kind: event
 lang: en
-path: /en/events/2011/kobe11/grand-prixkobe-2011-trials
 title: Grand Prix–Kobe 2011 Trials
 published: null
 column_slug: null

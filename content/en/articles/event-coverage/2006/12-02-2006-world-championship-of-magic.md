@@ -2,7 +2,6 @@
 id: 4b1gnh30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-2006-world-championship-of-magic
 title: 2006 WORLD CHAMPIONSHIP OF MAGIC
 published: '2006-12-02'
 column_slug: event-coverage

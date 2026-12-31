@@ -2,7 +2,6 @@
 id: qz202y5v
 kind: event
 lang: en
-path: /en/events/2007/jpnat06ja/decklists-grinders-decklists
 title: 'Decklists: Grinders Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 31h44ndj
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-13-wallpaper-of-the-week-teysa-orzhov-scion
 title: 'Wallpaper of the Week: Teysa, Orzhov Scion'
 published: '2006-01-13'
 column_slug: arcana

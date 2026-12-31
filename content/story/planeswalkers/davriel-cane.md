@@ -2,7 +2,6 @@
 id: ece7ecf3
 kind: story
 lang: en
-path: /story/planeswalkers/davriel-cane
 title: Davriel Cane
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: 45kqp6fv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-07-gusthas-scepter-win-the-game
 title: Gustha's Scepter, win the game
 published: '2002-11-07'
 column_slug: arcana

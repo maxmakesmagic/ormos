@@ -2,7 +2,6 @@
 id: chb3aj31
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-11-pairings
 title: Round 11 Pairings
 published: '2002-10-27'
 column_slug: event-coverage

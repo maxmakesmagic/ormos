@@ -2,7 +2,6 @@
 id: xgm08z2p
 kind: event
 lang: en
-path: /en/events/2003/nec03/round-2-feature-match-felix-dykhne-kings-games-vs-alex-batista-tj-collectibles
 title: 'Round 2 Feature Match: Felix Dykhne (Kings Games) vs. Alex Batista (TJ Collectibles)'
 published: null
 column_slug: null

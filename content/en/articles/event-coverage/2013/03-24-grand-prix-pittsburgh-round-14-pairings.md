@@ -2,7 +2,6 @@
 id: bv1zc6yn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-14-pairings
 title: Grand Prix Pittsburgh Round 14 Pairings
 published: '2013-03-24'
 column_slug: event-coverage

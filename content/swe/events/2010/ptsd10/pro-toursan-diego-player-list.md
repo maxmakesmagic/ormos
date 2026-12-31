@@ -2,7 +2,6 @@
 id: 9r6gmrg6
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-player-list
 title: Pro Tour–San Diego Player List
 published: '2010-02-19'
 column_slug: null

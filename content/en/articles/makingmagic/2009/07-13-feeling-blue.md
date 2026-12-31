@@ -2,7 +2,6 @@
 id: 0k5tew30
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/07-13-feeling-blue
 title: Feeling Blue
 published: '2009-07-13'
 column_slug: makingmagic

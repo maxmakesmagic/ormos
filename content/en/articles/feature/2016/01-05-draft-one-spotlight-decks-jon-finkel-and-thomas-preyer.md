@@ -2,7 +2,6 @@
 id: dcp3ryzr
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-draft-one-spotlight-decks-jon-finkel-and-thomas-preyer
 title: Draft One Spotlight Decks Jon Finkel and Thomas Preyer
 published: '2016-01-05'
 column_slug: feature

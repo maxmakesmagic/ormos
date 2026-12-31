@@ -2,7 +2,6 @@
 id: 4j10am8n
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-12-announcing-archenemy
 title: Announcing Archenemy
 published: '2010-01-12'
 column_slug: arcana

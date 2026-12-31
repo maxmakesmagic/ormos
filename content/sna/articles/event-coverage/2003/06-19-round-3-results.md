@@ -2,7 +2,6 @@
 id: na3a9mvf
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-19-round-3-results
 title: Round 3 Results
 published: '2003-06-19'
 column_slug: event-coverage

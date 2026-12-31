@@ -2,7 +2,6 @@
 id: 5cytc31x
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-09-episode-2-race-to-the-murasa-skyclave
 title: 'Episode 2: Race to the Murasa Skyclave'
 published: '2020-09-09'
 column_slug: magic-story

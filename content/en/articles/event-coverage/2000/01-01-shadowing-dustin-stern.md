@@ -2,7 +2,6 @@
 id: wtv8f2j0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-shadowing-dustin-stern
 title: Shadowing Dustin Stern
 published: '2000-01-01'
 column_slug: event-coverage

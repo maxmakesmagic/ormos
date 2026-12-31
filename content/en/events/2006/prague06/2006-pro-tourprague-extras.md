@@ -2,7 +2,6 @@
 id: rc8wg7gg
 kind: event
 lang: en
-path: /en/events/2006/prague06/2006-pro-tourprague-extras
 title: 2006 Pro Tour–Prague Extras
 published: null
 column_slug: null

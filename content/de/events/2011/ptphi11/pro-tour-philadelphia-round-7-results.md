@@ -2,7 +2,6 @@
 id: 54s7gy5c
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-7-results
 title: Pro Tour Philadelphia Round 7 Results
 published: '2011-09-02'
 column_slug: null

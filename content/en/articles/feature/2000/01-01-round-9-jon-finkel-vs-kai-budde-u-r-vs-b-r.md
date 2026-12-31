@@ -2,7 +2,6 @@
 id: c99q39b4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-jon-finkel-vs-kai-budde-u-r-vs-b-r
 title: 'Round 9: Jon Finkel vs. Kai Budde U/R vs. B/R'
 published: '2000-01-01'
 column_slug: feature

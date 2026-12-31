@@ -2,7 +2,6 @@
 id: 7zaahvx5
 kind: event
 lang: nl
-path: /nl/events/2007/gpmon07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

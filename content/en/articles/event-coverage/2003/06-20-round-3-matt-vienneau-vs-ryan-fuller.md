@@ -2,7 +2,6 @@
 id: je1981zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-3-matt-vienneau-vs-ryan-fuller
 title: 'Round 3: Matt Vienneau vs. Ryan Fuller'
 published: '2003-06-20'
 column_slug: event-coverage

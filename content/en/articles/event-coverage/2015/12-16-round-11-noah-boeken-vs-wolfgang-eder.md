@@ -2,7 +2,6 @@
 id: ekzvp6wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-noah-boeken-vs-wolfgang-eder
 title: 'Round 11: Noah Boeken vs. Wolfgang Eder'
 published: '2015-12-16'
 column_slug: event-coverage

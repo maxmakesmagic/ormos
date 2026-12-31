@@ -2,7 +2,6 @@
 id: cxd3d9mk
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-20-new-mulligan-rule-starting-with-battle-for-zendikar-prereleases
 title: New Mulligan Rule Starting with Battle for Zendikar Prereleases
 published: '2015-08-20'
 column_slug: feature

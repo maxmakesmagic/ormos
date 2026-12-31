@@ -2,7 +2,6 @@
 id: 6yj49p3v
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-14-standings
 title: Round 14 Standings
 published: '2018-01-17'
 column_slug: null

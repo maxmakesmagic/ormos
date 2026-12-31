@@ -2,7 +2,6 @@
 id: 5r4j65pp
 kind: event
 lang: en
-path: /en/events/2020/modern-champ-qual-2020-11-16/modern-champ-qual
 title: Modern Champ Qual
 published: '2020-11-16'
 column_slug: null

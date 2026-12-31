@@ -2,7 +2,6 @@
 id: 9b1fecn6
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/vs
 title: '決勝戦: 浅原晃 vs. 田中久也'
 published: null
 column_slug: null

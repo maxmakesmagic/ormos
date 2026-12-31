@@ -2,7 +2,6 @@
 id: aj7wteen
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-07-announcing-duels-of-the-planeswalker-decks
 title: Announcing Duels of the Planeswalker Decks
 published: '2010-01-07'
 column_slug: arcana

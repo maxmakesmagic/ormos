@@ -2,7 +2,6 @@
 id: hjpnm00j
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-magic-2014-booster-draft-2-packs
 title: 'Magic 2014 Booster Draft 2: Packs'
 published: '2013-08-01'
 column_slug: feature

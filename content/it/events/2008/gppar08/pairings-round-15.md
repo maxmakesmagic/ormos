@@ -2,7 +2,6 @@
 id: t5q41t5s
 kind: event
 lang: it
-path: /it/events/2008/gppar08/pairings-round-15
 title: Pairings Round 15
 published: '2008-10-18'
 column_slug: null

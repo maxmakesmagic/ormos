@@ -2,7 +2,6 @@
 id: 5jp3jy0j
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/grand-prixwashington-dc-day-2-coverage
 title: Grand Prix–Washington DC Day 2 Coverage
 published: '2010-05-23'
 column_slug: null

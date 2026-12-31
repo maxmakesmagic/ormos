@@ -2,7 +2,6 @@
 id: vw4cxjca
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-17-the-original
 title: The Original
 published: '2010-11-17'
 column_slug: feature

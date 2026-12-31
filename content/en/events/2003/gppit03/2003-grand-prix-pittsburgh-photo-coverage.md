@@ -2,7 +2,6 @@
 id: wn7v6vha
 kind: event
 lang: en
-path: /en/events/2003/gppit03/2003-grand-prix-pittsburgh-photo-coverage
 title: 2003 Grand Prix Pittsburgh Photo Coverage
 published: null
 column_slug: null

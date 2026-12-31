@@ -2,7 +2,6 @@
 id: cx6cyb6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-2-results
 title: Gateway Round 2 Results
 published: '2003-03-21'
 column_slug: event-coverage

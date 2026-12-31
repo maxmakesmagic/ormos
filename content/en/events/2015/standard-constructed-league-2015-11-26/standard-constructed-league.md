@@ -2,7 +2,6 @@
 id: frt3hdga
 kind: event
 lang: en
-path: /en/events/2015/standard-constructed-league-2015-11-26/standard-constructed-league
 title: Standard Constructed League
 published: '2015-11-26'
 column_slug: null

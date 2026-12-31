@@ -2,7 +2,6 @@
 id: px6y950a
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-one-round-2-pairings
 title: Stage One Round 2 Pairings
 published: '2017-12-02'
 column_slug: null

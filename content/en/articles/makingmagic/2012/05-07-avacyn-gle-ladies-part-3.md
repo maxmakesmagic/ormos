@@ -2,7 +2,6 @@
 id: 9c60bkhq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/05-07-avacyn-gle-ladies-part-3
 title: Avacyn-gle Ladies, Part 3
 published: '2012-05-07'
 column_slug: makingmagic

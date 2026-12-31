@@ -2,7 +2,6 @@
 id: 7r1tnp2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-pro-tour-osaka-masters-gateway-player-list
 title: Pro Tour Osaka Masters Gateway Player List
 published: '2002-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 42qzygv3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-portal-portal-second-age
 title: Portal & Portal Second Age
 published: '2008-08-14'
 column_slug: feature

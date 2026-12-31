@@ -2,7 +2,6 @@
 id: 70be0tj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-nick-wong-singapore-vs-kuo-tzu-ching-taiwan
 title: 'Semifinals: Nick Wong (Singapore) vs. Kuo Tzu Ching (Taiwan)'
 published: '2000-01-01'
 column_slug: event-coverage

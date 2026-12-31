@@ -2,7 +2,6 @@
 id: 46k9dtrs
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/05-31-great-designer-search-3-challenge-5
 title: 'Great Designer Search 3 – Challenge #5'
 published: '2018-05-31'
 column_slug: greatdesignersearch3

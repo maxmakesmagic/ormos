@@ -2,7 +2,6 @@
 id: pjk7f905
 kind: event
 lang: jav
-path: /jav/events/2006/ptkob06/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

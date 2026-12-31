@@ -2,7 +2,6 @@
 id: ck16vx52
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-03-03'
 column_slug: null

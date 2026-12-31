@@ -2,7 +2,6 @@
 id: yxbwtcw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-1-results
 title: Round 1 Results
 published: '2006-07-28'
 column_slug: event-coverage

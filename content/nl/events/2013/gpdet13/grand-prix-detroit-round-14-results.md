@@ -2,7 +2,6 @@
 id: wrryf83k
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-14-results
 title: Grand Prix Detroit Round 14 Results
 published: '2013-09-15'
 column_slug: null

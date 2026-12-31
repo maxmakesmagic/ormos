@@ -2,7 +2,6 @@
 id: h3c3a2zt
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-blog-day-2
 title: 'Pro Tour–Honolulu Blog: Day 2'
 published: '2009-06-06'
 column_slug: null

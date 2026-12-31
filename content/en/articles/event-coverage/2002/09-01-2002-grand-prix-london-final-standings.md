@@ -2,7 +2,6 @@
 id: t8m4z7wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-2002-grand-prix-london-final-standings
 title: 2002 Grand Prix London Final Standings
 published: '2002-09-01'
 column_slug: event-coverage

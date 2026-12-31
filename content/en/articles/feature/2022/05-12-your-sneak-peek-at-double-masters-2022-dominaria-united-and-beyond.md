@@ -2,7 +2,6 @@
 id: c6d95qed
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-12-your-sneak-peek-at-double-masters-2022-dominaria-united-and-beyond
 title: Your Sneak Peek at Double Masters 2022, Dominaria United, and Beyond
 published: '2022-05-12'
 column_slug: feature

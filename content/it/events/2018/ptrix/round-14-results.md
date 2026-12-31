@@ -2,7 +2,6 @@
 id: 0mnzt49v
 kind: event
 lang: it
-path: /it/events/2018/ptrix/round-14-results
 title: Round 14 Results
 published: '2018-02-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 34rv65x8
 kind: event
 lang: en
-path: /en/events/2004/nagoya04/grand-prix-nagoya-byes
 title: Grand Prix Nagoya Byes
 published: null
 column_slug: null

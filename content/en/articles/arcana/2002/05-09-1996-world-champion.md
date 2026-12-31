@@ -2,7 +2,6 @@
 id: 6yxzqawh
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-09-1996-world-champion
 title: 1996 World Champion
 published: '2002-05-09'
 column_slug: arcana

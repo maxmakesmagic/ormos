@@ -2,7 +2,6 @@
 id: xmwvv0d6
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-07-setting-the-gold-standard-a-pro-tour-khans-of-tarkir-preview
 title: 'Setting the Gold Standard: A Pro Tour Khans of Tarkir Preview'
 published: '2014-10-07'
 column_slug: feature

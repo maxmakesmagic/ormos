@@ -2,7 +2,6 @@
 id: xmk90tg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-live-coverage-of-2003-grand-prix-genova
 title: Live Coverage of 2003 Grand Prix Genova
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 92j0m4pa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-day-3-player-list
 title: Day 3 Player List
 published: '2005-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q9adckfv
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

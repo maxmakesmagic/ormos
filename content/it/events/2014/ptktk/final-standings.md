@@ -2,7 +2,6 @@
 id: kk3s5g51
 kind: event
 lang: it
-path: /it/events/2014/ptktk/final-standings
 title: FINAL STANDINGS
 published: '2014-10-12'
 column_slug: null

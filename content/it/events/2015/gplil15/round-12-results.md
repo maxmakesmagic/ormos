@@ -2,7 +2,6 @@
 id: mbhyqpm4
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-07-05'
 column_slug: null

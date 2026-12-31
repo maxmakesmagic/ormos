@@ -2,7 +2,6 @@
 id: b88p2zxh
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-9
 title: Results Round 9
 published: '2008-11-27'
 column_slug: null

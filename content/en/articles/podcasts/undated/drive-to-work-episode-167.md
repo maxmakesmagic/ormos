@@ -2,7 +2,6 @@
 id: 7ceypg1p
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-167
 title: 'Drive to Work: Episode 167'
 published: null
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: t73aamh3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/11-23-modern-erayo
 title: Modern Erayo
 published: '2011-11-23'
 column_slug: buildingonabudget

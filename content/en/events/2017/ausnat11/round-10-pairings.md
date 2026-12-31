@@ -2,7 +2,6 @@
 id: g9zj28ay
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-10-pairings
 title: Round 10 Pairings
 published: '2011-07-23'
 column_slug: null

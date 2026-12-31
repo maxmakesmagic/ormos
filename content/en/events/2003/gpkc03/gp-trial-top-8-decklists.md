@@ -2,7 +2,6 @@
 id: nrwr5m6k
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/gp-trial-top-8-decklists
 title: GP Trial Top 8 decklists
 published: null
 column_slug: null

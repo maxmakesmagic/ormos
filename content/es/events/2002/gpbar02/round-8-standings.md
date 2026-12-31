@@ -2,7 +2,6 @@
 id: 68qfdg49
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

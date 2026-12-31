@@ -2,7 +2,6 @@
 id: gy958tfk
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-26-ps3-home-spaceios-patch-info
 title: PS3 Home SpaceiOS Patch Info
 published: '2009-06-26'
 column_slug: feature

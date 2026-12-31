@@ -2,7 +2,6 @@
 id: s2qa7p7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-quarterfinals-the-big-comeback
 title: 'Quarterfinals: The Big Comeback'
 published: '2007-07-29'
 column_slug: event-coverage

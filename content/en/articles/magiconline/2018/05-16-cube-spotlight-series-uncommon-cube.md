@@ -2,7 +2,6 @@
 id: xcd8cddt
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-16-cube-spotlight-series-uncommon-cube
 title: Cube Spotlight Series – Uncommon Cube
 published: '2018-05-16'
 column_slug: magiconline

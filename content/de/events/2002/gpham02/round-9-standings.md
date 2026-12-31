@@ -2,7 +2,6 @@
 id: zx305g9q
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

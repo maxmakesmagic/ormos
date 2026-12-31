@@ -2,7 +2,6 @@
 id: r2rx7nh6
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-17-a-three-year-mirage
 title: A Three-Year Mirage
 published: '2005-10-17'
 column_slug: feature

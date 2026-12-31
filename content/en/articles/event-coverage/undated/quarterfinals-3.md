@@ -2,7 +2,6 @@
 id: wx96kzef
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-3
 title: Quarterfinals
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zr771gfr
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-06-17/vintage-challenge
 title: Vintage Challenge
 published: '2018-06-17'
 column_slug: null

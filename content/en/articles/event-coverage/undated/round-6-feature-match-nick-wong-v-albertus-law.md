@@ -2,7 +2,6 @@
 id: t4w216nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-nick-wong-v-albertus-law
 title: 'Round 6 Feature Match: Nick Wong v. Albertus Law'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fwgjpwrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-10-results
 title: Grand Prix VancouverRound 10 Results
 published: '2012-06-24'
 column_slug: event-coverage

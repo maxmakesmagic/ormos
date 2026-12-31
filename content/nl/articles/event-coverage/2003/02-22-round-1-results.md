@@ -2,7 +2,6 @@
 id: nxbf23wd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/02-22-round-1-results
 title: Round 1 Results
 published: '2003-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 79hq7kn7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-7-goldmember-vs-phoenix-foundation
 title: 'Round 7: Goldmember vs. Phoenix Foundation'
 published: '2003-06-07'
 column_slug: event-coverage

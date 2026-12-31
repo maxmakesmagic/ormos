@@ -2,7 +2,6 @@
 id: 75a4zg85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-14-joao-coelho-vs-franck-canu
 title: 'Round 14: Joao Coelho vs. Franck Canu'
 published: '2002-03-24'
 column_slug: event-coverage

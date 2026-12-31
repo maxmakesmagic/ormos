@@ -2,7 +2,6 @@
 id: z55he61h
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-23-magic-dossier-jen-page
 title: 'Magic Dossier: Jen Page'
 published: '2005-06-23'
 column_slug: arcana

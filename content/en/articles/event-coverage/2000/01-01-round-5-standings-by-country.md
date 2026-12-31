@@ -2,7 +2,6 @@
 id: 6ktb4j0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-standings-by-country
 title: Round 5 Standings (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

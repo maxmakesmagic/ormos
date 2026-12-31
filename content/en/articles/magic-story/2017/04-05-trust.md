@@ -2,7 +2,6 @@
 id: 9bdky7n9
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/04-05-trust
 title: Trust
 published: '2017-04-05'
 column_slug: magic-story

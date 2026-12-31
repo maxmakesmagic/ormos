@@ -2,7 +2,6 @@
 id: bex7kzz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-bob-maher-jr-usa-vs-carlos-barrado-spain
 title: 'Round 8 Feature Match: Bob Maher, Jr. (USA) vs. Carlos Barrado (Spain)'
 published: '2015-12-16'
 column_slug: event-coverage

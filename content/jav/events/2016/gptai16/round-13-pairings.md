@@ -2,7 +2,6 @@
 id: 88zqvj5y
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-06-26'
 column_slug: null

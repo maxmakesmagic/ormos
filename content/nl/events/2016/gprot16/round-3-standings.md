@@ -2,7 +2,6 @@
 id: 17kszqqm
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-11-12'
 column_slug: null

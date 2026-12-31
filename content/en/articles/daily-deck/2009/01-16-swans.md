@@ -2,7 +2,6 @@
 id: kse6qx1h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-16-swans
 title: Swans
 published: '2009-01-16'
 column_slug: daily-deck

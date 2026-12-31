@@ -2,7 +2,6 @@
 id: mq1w0p22
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-10-pairings
 title: Grand Prix Atlantic City Round 10 Pairings
 published: '2013-01-12'
 column_slug: null

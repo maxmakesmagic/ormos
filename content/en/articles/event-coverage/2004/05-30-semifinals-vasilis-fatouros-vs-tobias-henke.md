@@ -2,7 +2,6 @@
 id: 6k1sz1y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-semifinals-vasilis-fatouros-vs-tobias-henke
 title: 'Semifinals: Vasilis Fatouros vs. Tobias Henke'
 published: '2004-05-30'
 column_slug: event-coverage

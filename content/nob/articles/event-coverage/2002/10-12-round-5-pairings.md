@@ -2,7 +2,6 @@
 id: 1ma4eay3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-5-pairings
 title: Round 5 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

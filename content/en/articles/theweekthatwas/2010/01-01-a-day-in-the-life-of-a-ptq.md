@@ -2,7 +2,6 @@
 id: dmxjq4p3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/01-01-a-day-in-the-life-of-a-ptq
 title: A Day in the Life of a PTQ
 published: '2010-01-01'
 column_slug: theweekthatwas

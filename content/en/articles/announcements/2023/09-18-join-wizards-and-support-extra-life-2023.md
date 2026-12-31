@@ -2,7 +2,6 @@
 id: 0jy6y25d
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023
 title: Join Wizards and Support Extra Life 2023
 published: '2023-09-18'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: y15758md
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-layout-of-the-queen-mary
 title: Pro Tour-Los Angeles 1999 Layout of the Queen Mary
 published: '2000-01-01'
 column_slug: feature

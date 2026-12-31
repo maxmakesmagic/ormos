@@ -2,7 +2,6 @@
 id: 4d00j30q
 kind: event
 lang: nob
-path: /nob/events/2003/ptno03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h5bt3pb3
 kind: event
 lang: en
-path: /en/events/2017/gpcop/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-05-28'
 column_slug: null

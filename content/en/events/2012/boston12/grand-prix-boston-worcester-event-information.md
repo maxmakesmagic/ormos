@@ -2,7 +2,6 @@
 id: feq8jg4j
 kind: event
 lang: en
-path: /en/events/2012/boston12/grand-prix-boston-worcester-event-information
 title: Grand Prix Boston-Worcester Event Information
 published: '2012-08-11'
 column_slug: null

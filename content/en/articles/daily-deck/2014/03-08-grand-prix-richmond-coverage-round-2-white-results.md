@@ -2,7 +2,6 @@
 id: 3010aahz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-2-white-results
 title: Grand Prix Richmond Coverage Round 2 White Results
 published: '2014-03-08'
 column_slug: daily-deck

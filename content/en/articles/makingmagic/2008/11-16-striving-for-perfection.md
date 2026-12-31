@@ -2,7 +2,6 @@
 id: vm2dxmt9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/11-16-striving-for-perfection
 title: Striving For Perfection
 published: '2008-11-16'
 column_slug: makingmagic

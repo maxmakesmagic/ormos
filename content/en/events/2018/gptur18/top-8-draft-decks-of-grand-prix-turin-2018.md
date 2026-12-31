@@ -2,7 +2,6 @@
 id: 1s26p64d
 kind: event
 lang: en
-path: /en/events/2018/gptur18/top-8-draft-decks-of-grand-prix-turin-2018
 title: Top 8 Draft Decks of Grand Prix Turin 2018
 published: '2018-07-29'
 column_slug: null

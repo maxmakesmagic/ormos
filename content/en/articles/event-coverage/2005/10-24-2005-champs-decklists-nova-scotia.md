@@ -2,7 +2,6 @@
 id: m8bss47s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-nova-scotia
 title: '2005 Champs Decklists: Nova Scotia'
 published: '2005-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dprg19fe
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/08-23-ld-mailbag
 title: LD Mailbag
 published: '2013-08-23'
 column_slug: latestdevelopments

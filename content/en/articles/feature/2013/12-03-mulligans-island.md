@@ -2,7 +2,6 @@
 id: 202230qg
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-mulligans-island
 title: Mulligan’s Island
 published: '2013-12-03'
 column_slug: feature

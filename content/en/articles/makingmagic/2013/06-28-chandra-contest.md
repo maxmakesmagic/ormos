@@ -2,7 +2,6 @@
 id: 6b92t4wt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-28-chandra-contest
 title: Chandra Contest
 published: '2013-06-28'
 column_slug: makingmagic

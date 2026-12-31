@@ -2,7 +2,6 @@
 id: dyxn4f6b
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-19-grand-prix-sydney-round-6-standings
 title: Grand Prix Sydney Round 6 Standings
 published: '2013-01-19'
 column_slug: event-coverage

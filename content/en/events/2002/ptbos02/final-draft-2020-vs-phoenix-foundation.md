@@ -2,7 +2,6 @@
 id: acf0vq68
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/final-draft-2020-vs-phoenix-foundation
 title: 'Final Draft: 2020 vs. Phoenix Foundation'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n7r9ktr4
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6jb8t5zt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kyoto-winners-list
 title: Grand Prix-Kyoto Winners List
 published: null
 column_slug: event-coverage

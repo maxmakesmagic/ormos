@@ -2,7 +2,6 @@
 id: 32xet5jm
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-13-why-are-dual-lands-usually-allied-colored
 title: Why Are Dual Lands Usually Allied-Colored?
 published: '2008-06-13'
 column_slug: feature

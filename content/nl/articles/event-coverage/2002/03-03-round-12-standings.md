@@ -2,7 +2,6 @@
 id: eetd66b3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-03-round-12-standings
 title: Round 12 Standings
 published: '2002-03-03'
 column_slug: event-coverage

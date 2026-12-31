@@ -2,7 +2,6 @@
 id: d1m4szss
 kind: deck
 lang: en
-path: /en/decks/mol261283-d1m4szss
 title: Magic Online Premier Event Top 8 Decklists (mol261283)
 published: null
 event_code: null

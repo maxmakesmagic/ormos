@@ -2,7 +2,6 @@
 id: 7s7n1rzd
 kind: event
 lang: it
-path: /it/events/2016/gpla16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sk11qs3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-19-magic-2010-game-day-standard-20
 title: 'Magic 2010 Game Day: Standard'
 published: '2009-08-19'
 column_slug: event-coverage

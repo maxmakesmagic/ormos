@@ -2,7 +2,6 @@
 id: wrgjwap9
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/03-09-great-designer-search-3-finalist-ari-nieh
 title: Great Designer Search 3 Finalist – Ari Nieh
 published: '2018-03-09'
 column_slug: greatdesignersearch3

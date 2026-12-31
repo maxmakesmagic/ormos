@@ -2,7 +2,6 @@
 id: 8y2jbfmr
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/12-03-magic-online-announcements-december-3-2019
 title: Magic Online Announcements, December 3, 2019
 published: '2019-12-03'
 column_slug: magiconline

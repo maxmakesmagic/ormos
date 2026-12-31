@@ -2,7 +2,6 @@
 id: 6ajc96b5
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-finals-theres-no-jace-like
 title: '2010 Magic: The Gathering World Championships Finals: There''s No Jace Like
   Guillaume'
 published: '2010-12-12'

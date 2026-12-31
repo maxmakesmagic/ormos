@@ -2,7 +2,6 @@
 id: ez5yve7k
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/the-many-flavors-of-abzan
 title: The Many Flavors of Abzan
 published: '2015-02-07'
 column_slug: null

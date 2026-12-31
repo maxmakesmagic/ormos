@@ -2,7 +2,6 @@
 id: b7pbnsnb
 kind: event
 lang: es
-path: /es/events/2014/gppor14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zjdpc50z
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/semifinal-luis-scott-vargas-boros-aggro-vs-jeremy-dezani-boros-aggro
 title: 'Semifinal: Luis Scott-Vargas (Boros Aggro) vs. Jérémy Dezani (Boros Aggro)'
 published: '2018-11-11'
 column_slug: null

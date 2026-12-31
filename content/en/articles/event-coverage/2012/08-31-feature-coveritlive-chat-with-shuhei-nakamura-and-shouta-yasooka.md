@@ -2,7 +2,6 @@
 id: r034n0a9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-feature-coveritlive-chat-with-shuhei-nakamura-and-shouta-yasooka
 title: 'Feature: CoverItLive Chat with Shuhei Nakamura and Shouta Yasooka'
 published: '2012-08-31'
 column_slug: event-coverage

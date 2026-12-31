@@ -2,7 +2,6 @@
 id: 38cff7sn
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: null
 column_slug: null

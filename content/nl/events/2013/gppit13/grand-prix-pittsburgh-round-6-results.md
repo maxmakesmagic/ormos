@@ -2,7 +2,6 @@
 id: pjf1m0tz
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-6-results
 title: Grand Prix Pittsburgh Round 6 Results
 published: '2013-03-23'
 column_slug: null

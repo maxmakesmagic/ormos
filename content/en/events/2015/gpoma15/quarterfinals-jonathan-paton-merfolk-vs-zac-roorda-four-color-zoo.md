@@ -2,7 +2,6 @@
 id: 44rdz1dh
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/quarterfinals-jonathan-paton-merfolk-vs-zac-roorda-four-color-zoo
 title: 'Quarterfinals: Jonathan Paton (Merfolk) vs Zac Roorda (Four-Color Zoo)'
 published: '2015-01-12'
 column_slug: null

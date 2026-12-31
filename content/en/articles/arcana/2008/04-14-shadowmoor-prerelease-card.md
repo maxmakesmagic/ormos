@@ -2,7 +2,6 @@
 id: bazwfqgg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-14-shadowmoor-prerelease-card
 title: Shadowmoor Prerelease Card
 published: '2008-04-14'
 column_slug: arcana

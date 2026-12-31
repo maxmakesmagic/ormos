@@ -2,7 +2,6 @@
 id: d1zc5k71
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-07-known-unknowns-an-avacyn-restored-pro-tour-preview
 title: 'Known Unknowns: An Avacyn Restored Pro Tour Preview'
 published: '2012-05-07'
 column_slug: feature

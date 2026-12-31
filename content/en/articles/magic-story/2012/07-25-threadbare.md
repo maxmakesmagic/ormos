@@ -2,7 +2,6 @@
 id: 252nb7ps
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/07-25-threadbare
 title: Threadbare
 published: '2012-07-25'
 column_slug: magic-story

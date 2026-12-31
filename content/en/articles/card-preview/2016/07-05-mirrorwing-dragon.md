@@ -2,7 +2,6 @@
 id: 874k9a72
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/07-05-mirrorwing-dragon
 title: Mirrorwing Dragon
 published: '2016-07-05'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: gn3cghyr
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/szleifer-seizes-sunday
 title: Szleifer Seizes Sunday
 published: null
 column_slug: null

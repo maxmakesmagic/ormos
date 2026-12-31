@@ -2,7 +2,6 @@
 id: cfjdgjfy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-01-introducing-challenge-flags-a-new-approach-to-appeals
 title: Introducing Challenge Flags - A New Approach to Appeals
 published: '2013-04-01'
 column_slug: makingmagic

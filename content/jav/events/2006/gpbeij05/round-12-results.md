@@ -2,7 +2,6 @@
 id: 988wa7s0
 kind: event
 lang: jav
-path: /jav/events/2006/gpbeij05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

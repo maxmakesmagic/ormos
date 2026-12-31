@@ -2,7 +2,6 @@
 id: yc9n4n45
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-day-2-1st-draft-and-round-8
 title: Grand Prix Copenhagen 2000 - Day 2 1st draft and round 8
 published: '2000-01-01'
 column_slug: feature

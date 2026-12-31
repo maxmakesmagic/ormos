@@ -2,7 +2,6 @@
 id: c3ybt1v9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-day-1-coverage
 title: Day 1 Coverage
 published: '2010-10-30'
 column_slug: event-coverage

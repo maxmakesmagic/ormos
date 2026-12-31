@@ -2,7 +2,6 @@
 id: 9thqzyts
 kind: event
 lang: it
-path: /it/events/2014/gpnas14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-11-02'
 column_slug: null

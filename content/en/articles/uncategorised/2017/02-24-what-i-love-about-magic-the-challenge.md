@@ -2,7 +2,6 @@
 id: wss66a2h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-24-what-i-love-about-magic-the-challenge
 title: 'What I Love About Magic: The Challenge'
 published: '2017-02-24'
 column_slug: uncategorised

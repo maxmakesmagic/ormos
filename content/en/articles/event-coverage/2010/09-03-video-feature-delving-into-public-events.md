@@ -2,7 +2,6 @@
 id: kmm5vt4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-feature-delving-into-public-events
 title: 'Video Feature: Delving into Public Events'
 published: '2010-09-03'
 column_slug: event-coverage

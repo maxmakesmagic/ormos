@@ -2,7 +2,6 @@
 id: mty1szkj
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-5-blue-pairings
 title: Grand Prix Utrecht Round 5 Blue Pairings
 published: '2013-03-16'
 column_slug: null

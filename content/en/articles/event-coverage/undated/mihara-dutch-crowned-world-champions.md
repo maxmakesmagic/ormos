@@ -2,7 +2,6 @@
 id: e02np3ct
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mihara-dutch-crowned-world-champions
 title: Mihara, Dutch Crowned World Champions!
 published: null
 column_slug: event-coverage

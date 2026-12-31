@@ -2,7 +2,6 @@
 id: rs61az14
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/semifinals-a-german-showdown
 title: 'Semifinals: A German Showdown'
 published: null
 column_slug: null

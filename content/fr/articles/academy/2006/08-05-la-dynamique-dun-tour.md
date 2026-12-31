@@ -2,7 +2,6 @@
 id: 18ja7ah9
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/08-05-la-dynamique-dun-tour
 title: La dynamique d’un tour
 published: '2006-08-05'
 column_slug: academy

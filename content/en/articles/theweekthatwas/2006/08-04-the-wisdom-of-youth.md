@@ -2,7 +2,6 @@
 id: ndnmnykr
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/08-04-the-wisdom-of-youth
 title: The Wisdom of Youth
 published: '2006-08-04'
 column_slug: theweekthatwas

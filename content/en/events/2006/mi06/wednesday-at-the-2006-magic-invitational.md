@@ -2,7 +2,6 @@
 id: x9a67dwa
 kind: event
 lang: en
-path: /en/events/2006/mi06/wednesday-at-the-2006-magic-invitational
 title: Wednesday at the 2006 Magic Invitational
 published: null
 column_slug: null

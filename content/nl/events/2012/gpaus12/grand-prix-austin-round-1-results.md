@@ -2,7 +2,6 @@
 id: 72qb2zmw
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-1-results
 title: Grand Prix Austin Round 1 Results
 published: '2012-01-07'
 column_slug: null

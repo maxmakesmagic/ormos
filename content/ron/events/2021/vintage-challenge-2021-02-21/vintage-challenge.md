@@ -2,7 +2,6 @@
 id: jfpndv0q
 kind: event
 lang: ron
-path: /ron/events/2021/vintage-challenge-2021-02-21/vintage-challenge
 title: Vintage Challenge
 published: '2021-02-21'
 column_slug: null

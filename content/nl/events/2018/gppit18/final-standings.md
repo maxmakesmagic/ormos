@@ -2,7 +2,6 @@
 id: z4g2b1ex
 kind: event
 lang: nl
-path: /nl/events/2018/gppit18/final-standings
 title: Final Standings
 published: '2018-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: myhbwerg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/02-21-nuts-bolts-evaluation
 title: 'Nuts & Bolts: Evaluation'
 published: '2017-02-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: qncybx1g
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-16-grand-prix-san-diego-event-information
 title: Grand Prix San Diego Event Information
 published: '2011-09-16'
 column_slug: feature

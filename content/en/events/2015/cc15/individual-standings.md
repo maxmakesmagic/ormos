@@ -2,7 +2,6 @@
 id: e0snxz40
 kind: event
 lang: en
-path: /en/events/2015/cc15/individual-standings
 title: Individual Standings
 published: '2015-09-19'
 column_slug: null

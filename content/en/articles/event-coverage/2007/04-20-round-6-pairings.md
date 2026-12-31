@@ -2,7 +2,6 @@
 id: jjpesdtk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-6-pairings
 title: Round 6 Pairings
 published: '2007-04-20'
 column_slug: event-coverage

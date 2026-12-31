@@ -2,7 +2,6 @@
 id: gdm2mnhp
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-15-pairings
 title: 'Grand Prix–Houston: Round 15 Pairings'
 published: '2010-04-03'
 column_slug: null

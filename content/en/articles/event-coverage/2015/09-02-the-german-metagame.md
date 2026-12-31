@@ -2,7 +2,6 @@
 id: 916f0f7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-the-german-metagame
 title: The German Metagame
 published: '2015-09-02'
 column_slug: event-coverage

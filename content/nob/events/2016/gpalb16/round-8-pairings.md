@@ -2,7 +2,6 @@
 id: hvhd08qp
 kind: event
 lang: nob
-path: /nob/events/2016/gpalb16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-04-16'
 column_slug: null

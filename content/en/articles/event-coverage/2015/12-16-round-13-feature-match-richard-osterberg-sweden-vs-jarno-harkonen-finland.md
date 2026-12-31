@@ -2,7 +2,6 @@
 id: j3wh0z8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-richard-osterberg-sweden-vs-jarno-harkonen-finland
 title: 'Round 13 Feature Match: Richard Osterberg (Sweden) vs. Jarno Harkonen (Finland)'
 published: '2015-12-16'
 column_slug: event-coverage

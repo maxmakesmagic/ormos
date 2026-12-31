@@ -2,7 +2,6 @@
 id: sd7vav2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-01-deck-lists-complete-day-2-japanese-standard-decks
 title: 'Deck Lists: Complete Day 2 Japanese Standard Decks'
 published: '2009-03-01'
 column_slug: event-coverage

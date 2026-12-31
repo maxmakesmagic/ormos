@@ -2,7 +2,6 @@
 id: xk54gk2e
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/2-team-emon-revolution-vs-the-beautiful-world
 title: 'ラウンド 2: Team Emon Revolution vs. The Beautiful World'
 published: null
 column_slug: null

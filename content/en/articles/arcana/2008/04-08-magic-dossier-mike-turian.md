@@ -2,7 +2,6 @@
 id: mhzmbx7s
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-08-magic-dossier-mike-turian
 title: 'Magic Dossier: Mike Turian'
 published: '2008-04-08'
 column_slug: arcana

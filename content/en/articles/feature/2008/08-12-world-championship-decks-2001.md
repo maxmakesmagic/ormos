@@ -2,7 +2,6 @@
 id: xcfqsfap
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-world-championship-decks-2001
 title: World Championship Decks 2001
 published: '2008-08-12'
 column_slug: feature

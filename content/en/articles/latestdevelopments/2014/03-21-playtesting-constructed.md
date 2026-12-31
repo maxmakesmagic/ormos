@@ -2,7 +2,6 @@
 id: q806dkr7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/03-21-playtesting-constructed
 title: Playtesting Constructed
 published: '2014-03-21'
 column_slug: latestdevelopments

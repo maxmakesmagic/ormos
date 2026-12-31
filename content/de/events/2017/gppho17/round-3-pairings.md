@@ -2,7 +2,6 @@
 id: rw92g8hv
 kind: event
 lang: de
-path: /de/events/2017/gppho17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-10-28'
 column_slug: null

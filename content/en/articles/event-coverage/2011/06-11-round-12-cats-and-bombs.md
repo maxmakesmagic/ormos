@@ -2,7 +2,6 @@
 id: 6e06yps6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-round-12-cats-and-bombs
 title: 'Round 12: Cats and Bombs'
 published: '2011-06-11'
 column_slug: event-coverage

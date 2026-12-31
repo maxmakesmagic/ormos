@@ -2,7 +2,6 @@
 id: 1sjnzd41
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-7
 title: Pairings Round 7
 published: '2008-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yeckvdga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-semifinals-yann-hamon-vs-eivind-nitter
 title: 'Semifinals: Yann Hamon vs. Eivind Nitter'
 published: '2003-08-24'
 column_slug: event-coverage

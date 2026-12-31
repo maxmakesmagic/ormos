@@ -2,7 +2,6 @@
 id: 07g9p2yf
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-26-sketches-totem-speaker
 title: 'Sketches: Totem Speaker'
 published: '2003-08-26'
 column_slug: arcana

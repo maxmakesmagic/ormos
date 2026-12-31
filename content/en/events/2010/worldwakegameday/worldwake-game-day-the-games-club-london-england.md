@@ -2,7 +2,6 @@
 id: cwgyb760
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-the-games-club-london-england
 title: 'Worldwake Game Day: The Games Club, :London, England'
 published: null
 column_slug: null

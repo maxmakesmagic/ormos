@@ -2,7 +2,6 @@
 id: 5skp0b91
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/11-13-round-8-results
 title: Round 8 Results
 published: '2005-11-13'
 column_slug: event-coverage

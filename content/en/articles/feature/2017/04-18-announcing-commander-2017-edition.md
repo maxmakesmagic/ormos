@@ -2,7 +2,6 @@
 id: aw5em7de
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-18-announcing-commander-2017-edition
 title: Announcing Commander (2017 Edition)
 published: '2017-04-18'
 column_slug: feature

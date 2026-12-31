@@ -2,7 +2,6 @@
 id: 51s20c3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2012-world-magic-cup
 title: 2012 World Magic Cup
 published: null
 column_slug: event-coverage

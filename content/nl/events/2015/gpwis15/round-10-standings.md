@@ -2,7 +2,6 @@
 id: h8vfp1hf
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-10-12'
 column_slug: null

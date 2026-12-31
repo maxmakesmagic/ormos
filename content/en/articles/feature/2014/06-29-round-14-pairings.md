@@ -2,7 +2,6 @@
 id: q1t9hpq6
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-06-29'
 column_slug: feature

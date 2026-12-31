@@ -2,7 +2,6 @@
 id: pwy7bpdc
 kind: event
 lang: cat
-path: /cat/events/2003/gpban03/player-statistics
 title: Player Statistics
 published: null
 column_slug: null

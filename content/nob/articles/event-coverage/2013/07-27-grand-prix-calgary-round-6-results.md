@@ -2,7 +2,6 @@
 id: pga650rn
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/07-27-grand-prix-calgary-round-6-results
 title: Grand Prix Calgary Round 6 Results
 published: '2013-07-27'
 column_slug: event-coverage

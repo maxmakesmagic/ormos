@@ -2,7 +2,6 @@
 id: 1zhq6hks
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-hisaya-tanaka
 title: 'Top 8 Profile: Hisaya Tanaka'
 published: null
 column_slug: null

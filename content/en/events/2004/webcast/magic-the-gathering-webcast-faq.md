@@ -2,7 +2,6 @@
 id: qwr7t3r6
 kind: event
 lang: en
-path: /en/events/2004/webcast/magic-the-gathering-webcast-faq
 title: 'Magic: The Gathering Webcast FAQ'
 published: null
 column_slug: null

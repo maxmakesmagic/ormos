@@ -2,7 +2,6 @@
 id: 3m348k7w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/06-24-five-votes-four-were-easy
 title: Five Votes; Four Were Easy
 published: '2005-06-24'
 column_slug: latestdevelopments

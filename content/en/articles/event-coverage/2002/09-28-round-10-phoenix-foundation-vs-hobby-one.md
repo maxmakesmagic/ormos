@@ -2,7 +2,6 @@
 id: gxwat87d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-10-phoenix-foundation-vs-hobby-one
 title: 'Round 10: Phoenix Foundation vs. Hobby One'
 published: '2002-09-28'
 column_slug: event-coverage

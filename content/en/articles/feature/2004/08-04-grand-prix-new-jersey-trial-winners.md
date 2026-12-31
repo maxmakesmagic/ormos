@@ -2,7 +2,6 @@
 id: jwdzg7rd
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-04-grand-prix-new-jersey-trial-winners
 title: Grand Prix - New Jersey Trial Winners
 published: '2004-08-04'
 column_slug: feature

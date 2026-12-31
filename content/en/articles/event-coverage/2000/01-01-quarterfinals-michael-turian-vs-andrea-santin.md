@@ -2,7 +2,6 @@
 id: j3ejfwkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-michael-turian-vs-andrea-santin
 title: 'Quarterfinals: Michael Turian vs. Andrea Santin'
 published: '2000-01-01'
 column_slug: event-coverage

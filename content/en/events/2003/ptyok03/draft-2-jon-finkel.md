@@ -2,7 +2,6 @@
 id: 1g3xd5vv
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-2-jon-finkel
 title: 'Draft 2: Jon Finkel'
 published: null
 column_slug: null

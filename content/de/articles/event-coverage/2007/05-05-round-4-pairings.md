@@ -2,7 +2,6 @@
 id: g8eqqaxy
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-05-round-4-pairings
 title: Round 4 Pairings
 published: '2007-05-05'
 column_slug: event-coverage

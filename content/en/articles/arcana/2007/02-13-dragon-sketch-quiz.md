@@ -2,7 +2,6 @@
 id: cgthy44d
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-13-dragon-sketch-quiz
 title: Dragon Sketch Quiz
 published: '2007-02-13'
 column_slug: arcana

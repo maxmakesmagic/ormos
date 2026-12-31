@@ -2,7 +2,6 @@
 id: 0fcegbjb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-11-results
 title: 'Grand Prix–Oakland: Round 11 Results'
 published: '2010-02-14'
 column_slug: event-coverage

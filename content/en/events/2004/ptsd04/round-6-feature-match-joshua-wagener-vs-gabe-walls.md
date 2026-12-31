@@ -2,7 +2,6 @@
 id: 00jp5q66
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-6-feature-match-joshua-wagener-vs-gabe-walls
 title: 'Round 6 Feature Match: Joshua Wagener vs. Gabe Walls'
 published: null
 column_slug: null

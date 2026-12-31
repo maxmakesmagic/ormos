@@ -2,7 +2,6 @@
 id: wn42ndpk
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-23-a-first-look-at-magic-the-gathering-assassins-creed
 title: 'A First Look at Magic: The Gathering® – Assassin''s Creed®'
 published: '2024-02-23'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: xasec147
 kind: event
 lang: en
-path: /en/events/2021/legacy-super-qualifier-2021-04-09/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2021-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qw404dam
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-new-mtg-merch
 title: New MTG Merch!
 published: '2013-05-17'
 column_slug: feature

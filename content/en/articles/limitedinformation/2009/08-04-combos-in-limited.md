@@ -2,7 +2,6 @@
 id: 14e3ajaq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/08-04-combos-in-limited
 title: Combos in Limited
 published: '2009-08-04'
 column_slug: limitedinformation

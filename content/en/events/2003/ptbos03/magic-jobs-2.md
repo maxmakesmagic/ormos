@@ -2,7 +2,6 @@
 id: 8xs1w034
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/magic-jobs-2
 title: Magic Jobs!
 published: null
 column_slug: null

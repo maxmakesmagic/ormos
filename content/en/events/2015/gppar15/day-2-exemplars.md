@@ -2,7 +2,6 @@
 id: 974bj4n7
 kind: event
 lang: en
-path: /en/events/2015/gppar15/day-2-exemplars
 title: Day 2 Exemplars
 published: '2015-05-10'
 column_slug: null

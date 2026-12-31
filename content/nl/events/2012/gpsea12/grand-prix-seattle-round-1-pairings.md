@@ -2,7 +2,6 @@
 id: 02d23x0b
 kind: event
 lang: nl
-path: /nl/events/2012/gpsea12/grand-prix-seattle-round-1-pairings
 title: Grand Prix Seattle Round 1 Pairings
 published: '2012-03-03'
 column_slug: null

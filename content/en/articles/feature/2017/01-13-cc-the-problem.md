@@ -2,7 +2,6 @@
 id: tvjytfn2
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-13-cc-the-problem
 title: CC the Problem?
 published: '2017-01-13'
 column_slug: feature

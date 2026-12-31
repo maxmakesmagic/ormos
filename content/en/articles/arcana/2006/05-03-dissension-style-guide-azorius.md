@@ -2,7 +2,6 @@
 id: x9x5yxra
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-03-dissension-style-guide-azorius
 title: 'Dissension Style Guide: Azorius'
 published: '2006-05-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: krb7xn0b
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4k9eb2wp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-8-pairings
 title: Grand Prix St. Louis Round 8 Pairings
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qssgbz87
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-finals-2-evasion-for-the-title
 title: 'Team Finals 2: Evasion for the Title'
 published: null
 column_slug: event-coverage

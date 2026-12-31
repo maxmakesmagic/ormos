@@ -2,7 +2,6 @@
 id: x2z340xp
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-01-10'
 column_slug: null

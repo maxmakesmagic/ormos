@@ -2,7 +2,6 @@
 id: 7866qwmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-2
 title: Round 13 Results
 published: null
 column_slug: event-coverage

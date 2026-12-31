@@ -2,7 +2,6 @@
 id: p79jehnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-8-pairings
 title: Round 8 Pairings
 published: '2003-07-12'
 column_slug: event-coverage

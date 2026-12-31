@@ -2,7 +2,6 @@
 id: 1kb49xkt
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-13-play-friday-night-magic-get-a-promo-card
 title: Play Friday Night Magic... Get a Promo Card
 published: '2008-11-13'
 column_slug: feature

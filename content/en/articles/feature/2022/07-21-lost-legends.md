@@ -2,7 +2,6 @@
 id: 7qjtfbgh
 kind: article
 lang: en
-path: /en/articles/feature/2022/07-21-lost-legends
 title: Lost Legends
 published: '2022-07-21'
 column_slug: feature

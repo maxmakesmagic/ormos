@@ -2,7 +2,6 @@
 id: hgsd5dn0
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/09-19-maintenance
 title: Maintenance
 published: '2013-09-19'
 column_slug: magiconline

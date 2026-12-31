@@ -2,7 +2,6 @@
 id: ah96j8ng
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-08-14'
 column_slug: null

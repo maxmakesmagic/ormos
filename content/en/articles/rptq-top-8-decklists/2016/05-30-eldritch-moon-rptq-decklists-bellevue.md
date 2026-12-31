@@ -2,7 +2,6 @@
 id: s36xeh2g
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/05-30-eldritch-moon-rptq-decklists-bellevue
 title: Eldritch Moon RPTQ Decklists Bellevue
 published: '2016-05-30'
 column_slug: rptq-top-8-decklists

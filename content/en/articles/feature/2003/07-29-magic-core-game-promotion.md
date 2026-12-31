@@ -2,7 +2,6 @@
 id: xgnc9gm2
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-29-magic-core-game-promotion
 title: Magic Core Game Promotion
 published: '2003-07-29'
 column_slug: feature

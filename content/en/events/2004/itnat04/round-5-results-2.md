@@ -2,7 +2,6 @@
 id: aae5tbjh
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-5-results-2
 title: Round 5 Results
 published: null
 column_slug: null

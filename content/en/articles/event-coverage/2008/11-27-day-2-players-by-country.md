@@ -2,7 +2,6 @@
 id: j222zhpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-day-2-players-by-country
 title: Day 2 Players by Country
 published: '2008-11-27'
 column_slug: event-coverage

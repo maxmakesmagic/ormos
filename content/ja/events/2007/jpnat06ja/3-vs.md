@@ -2,7 +2,6 @@
 id: wdqwe1gd
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/3-vs
 title: '3位決定戦 : 片山 英典（大阪） vs. 石丸 健（熊本）'
 published: null
 column_slug: null

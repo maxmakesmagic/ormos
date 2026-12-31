@@ -2,7 +2,6 @@
 id: g3rsp5vy
 kind: article
 lang: en
-path: /en/articles/announcements/2020/09-28-the-walking-dead-shambles-into-secret-lair
 title: The Walking Dead Shambles into Secret Lair
 published: '2020-09-28'
 column_slug: announcements

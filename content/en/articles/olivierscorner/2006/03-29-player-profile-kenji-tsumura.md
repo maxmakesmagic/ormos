@@ -2,7 +2,6 @@
 id: 16yn13xp
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-29-player-profile-kenji-tsumura
 title: 'Player Profile: Kenji Tsumura'
 published: '2006-03-29'
 column_slug: olivierscorner

@@ -2,7 +2,6 @@
 id: bm3bgmy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-8-results
 title: Grand Prix Pittsburgh Round 8 Results
 published: '2013-03-23'
 column_slug: event-coverage

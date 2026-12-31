@@ -2,7 +2,6 @@
 id: 41eddsc4
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/quarterfinal-take-artifacts-apply-liberally-to-face
 title: 'Quarterfinal: Take Artifacts; Apply Liberally to Face'
 published: '2011-09-04'
 column_slug: null

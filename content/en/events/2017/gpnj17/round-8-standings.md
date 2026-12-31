@@ -2,7 +2,6 @@
 id: 9a1375vc
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-03-11'
 column_slug: null

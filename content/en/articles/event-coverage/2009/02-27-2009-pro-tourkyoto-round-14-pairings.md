@@ -2,7 +2,6 @@
 id: g94r86df
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-round-14-pairings
 title: '2009 Pro Tour–Kyoto: Round 14 Pairings'
 published: '2009-02-27'
 column_slug: event-coverage

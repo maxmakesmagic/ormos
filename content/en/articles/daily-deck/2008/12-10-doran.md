@@ -2,7 +2,6 @@
 id: sq0cgr12
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-10-doran
 title: Doran
 published: '2008-12-10'
 column_slug: daily-deck

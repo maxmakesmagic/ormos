@@ -2,7 +2,6 @@
 id: jzz4v4e9
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/11-04-bell-borca-spectral-sergeant
 title: Bell Borca, Spectral Sergeant
 published: '2020-11-04'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 5wz5252k
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-16-czechmate
 title: 'Round 16: Czechmate'
 published: null
 column_slug: null

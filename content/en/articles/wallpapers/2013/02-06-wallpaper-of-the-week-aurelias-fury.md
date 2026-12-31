@@ -2,7 +2,6 @@
 id: 7pdk8ka8
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/02-06-wallpaper-of-the-week-aurelias-fury
 title: 'Wallpaper of the Week: Aurelia''s Fury'
 published: '2013-02-06'
 column_slug: wallpapers

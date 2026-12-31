@@ -2,7 +2,6 @@
 id: 7arfhpyt
 kind: deck
 lang: en
-path: /en/decks/mol325330-7arfhpyt
 title: Magic Online Premier Event Top 8 Decklists (mol325330)
 published: null
 event_code: null

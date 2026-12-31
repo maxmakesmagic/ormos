@@ -2,7 +2,6 @@
 id: gbm9drsa
 kind: event
 lang: en
-path: /en/events/2022/sealed-snc-block-super-qualifier-2022-07-11/sealed-snc-block-super-qualifier
 title: Sealed SNC Block Super Qualifier
 published: '2022-07-11'
 column_slug: null

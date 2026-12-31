@@ -2,7 +2,6 @@
 id: 2x1cnhf8
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-chicago-1999round-12-feature-match
 title: Pro Tour-Chicago 1999Round 12 Feature Match
 published: null
 column_slug: feature

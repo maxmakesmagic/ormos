@@ -2,7 +2,6 @@
 id: r9857gk4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/09-19-too-good-make-it-better
 title: Too Good... Make It Better
 published: '2003-09-19'
 column_slug: latestdevelopments

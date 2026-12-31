@@ -2,7 +2,6 @@
 id: p663j45n
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-21-2005-south-african-nationals-invite-list
 title: 2005 South African Nationals Invite List
 published: '2004-04-21'
 column_slug: feature

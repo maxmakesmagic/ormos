@@ -2,7 +2,6 @@
 id: sx8yxkf8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/05-30-gindys-hollywood-ending
 title: Gindy's Hollywood Ending
 published: '2008-05-30'
 column_slug: theweekthatwas

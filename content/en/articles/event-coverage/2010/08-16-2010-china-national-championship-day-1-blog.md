@@ -2,7 +2,6 @@
 id: 95srecz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-2010-china-national-championship-day-1-blog
 title: 2010 China National Championship Day 1 Blog
 published: '2010-08-16'
 column_slug: event-coverage

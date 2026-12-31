@@ -2,7 +2,6 @@
 id: 6g0frnyh
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-1-decklists-i-m
 title: 'Pro Tour–Berlin Day 1 Decklists: I-M'
 published: null
 column_slug: null

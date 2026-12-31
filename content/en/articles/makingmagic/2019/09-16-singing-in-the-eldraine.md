@@ -2,7 +2,6 @@
 id: 2mx0tn9a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/09-16-singing-in-the-eldraine
 title: Singing in the Eldraine
 published: '2019-09-16'
 column_slug: makingmagic

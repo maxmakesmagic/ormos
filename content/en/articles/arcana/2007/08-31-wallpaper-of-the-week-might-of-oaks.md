@@ -2,7 +2,6 @@
 id: 67w1r0pg
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-31-wallpaper-of-the-week-might-of-oaks
 title: 'Wallpaper of the Week: Might of Oaks'
 published: '2007-08-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: mvrnxf76
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/11-05-a-fine-vintage
 title: A Fine Vintage
 published: '2004-11-05'
 column_slug: latestdevelopments

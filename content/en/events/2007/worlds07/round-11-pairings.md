@@ -2,7 +2,6 @@
 id: z4h2s72h
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cg6fsy0v
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/02-07-a-desired-walkthrough
 title: A Desired Walkthrough
 published: '2007-02-07'
 column_slug: onlinetech

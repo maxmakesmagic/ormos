@@ -2,7 +2,6 @@
 id: rfpkgs3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-coverage-of-2003-english-nationals
 title: Coverage of 2003 English Nationals
 published: '2003-05-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: px60pthh
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-14-the-secrets-of-magic
 title: The Secrets of Magic
 published: '2002-03-14'
 column_slug: arcana

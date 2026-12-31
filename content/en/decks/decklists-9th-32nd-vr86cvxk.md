@@ -2,7 +2,6 @@
 id: vr86cvxk
 kind: deck
 lang: en
-path: /en/decks/decklists-9th-32nd-vr86cvxk
 title: 'Decklists: 9th-32nd'
 published: 2017-03-12
 event_code: null

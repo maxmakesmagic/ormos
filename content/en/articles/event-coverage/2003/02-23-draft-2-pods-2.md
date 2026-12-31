@@ -2,7 +2,6 @@
 id: 68bn5kjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-draft-2-pods-2
 title: Draft 2 Pods
 published: '2003-02-23'
 column_slug: event-coverage

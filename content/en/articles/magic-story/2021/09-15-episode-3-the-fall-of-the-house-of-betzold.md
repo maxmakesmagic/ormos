@@ -2,7 +2,6 @@
 id: 5hprshj7
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-15-episode-3-the-fall-of-the-house-of-betzold
 title: 'Episode 3: The Fall of the House of Betzold'
 published: '2021-09-15'
 column_slug: magic-story

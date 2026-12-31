@@ -2,7 +2,6 @@
 id: fre9yhda
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-4-feature-match-11-reid-duke-vs-tim-goldy
 title: 'Round 4 Feature Match: (11) Reid Duke vs Tim Goldy'
 published: '2015-02-21'
 column_slug: null

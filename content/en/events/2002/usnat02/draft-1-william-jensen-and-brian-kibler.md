@@ -2,7 +2,6 @@
 id: yezz27g8
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-1-william-jensen-and-brian-kibler
 title: 'Draft 1: William Jensen and Brian Kibler'
 published: null
 column_slug: null

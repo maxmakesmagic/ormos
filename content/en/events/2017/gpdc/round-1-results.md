@@ -2,7 +2,6 @@
 id: xtmzanvj
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-09-02'
 column_slug: null

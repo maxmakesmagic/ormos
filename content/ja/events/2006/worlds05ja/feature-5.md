@@ -2,7 +2,6 @@
 id: ar72g256
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-5
 title: 'Feature: 日本勢、初日総括'
 published: null
 column_slug: null

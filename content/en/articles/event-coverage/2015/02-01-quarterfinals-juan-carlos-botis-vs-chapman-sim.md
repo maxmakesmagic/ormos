@@ -2,7 +2,6 @@
 id: yrn1n5sx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/02-01-quarterfinals-juan-carlos-botis-vs-chapman-sim
 title: 'Quarterfinals: Juan Carlos Botis vs. Chapman Sim'
 published: '2015-02-01'
 column_slug: event-coverage

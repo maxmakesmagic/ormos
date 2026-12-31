@@ -2,7 +2,6 @@
 id: t6vexahd
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/2007-world-championships-blog-2
 title: 2007 World Championships Blog
 published: null
 column_slug: null

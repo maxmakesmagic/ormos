@@ -2,7 +2,6 @@
 id: 71s49y2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-4-chris-benafel-vs-william-jensen
 title: 'Round 4: Chris Benafel vs. William Jensen'
 published: '2002-02-23'
 column_slug: event-coverage

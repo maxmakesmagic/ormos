@@ -2,7 +2,6 @@
 id: g0z68hkr
 kind: event
 lang: nob
-path: /nob/events/2007/canat07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

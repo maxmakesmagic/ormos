@@ -2,7 +2,6 @@
 id: hd8kqyht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-feature-all-roads-lead-to-nationals
 title: 'Feature: All Roads Lead to Nationals'
 published: '2007-07-28'
 column_slug: event-coverage

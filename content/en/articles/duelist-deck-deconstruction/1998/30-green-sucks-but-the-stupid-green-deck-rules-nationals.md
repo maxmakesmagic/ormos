@@ -2,7 +2,6 @@
 id: 79a5c214
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1998/30-green-sucks-but-the-stupid-green-deck-rules-nationals
 title: Green Sucks! But the "Stupid Green Deck" Rules Nationals
 published: '1998'
 column_slug: duelist-deck-deconstruction

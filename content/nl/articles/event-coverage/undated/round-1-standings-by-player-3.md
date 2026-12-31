@@ -2,7 +2,6 @@
 id: thr3gtsp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-standings-by-player-3
 title: Round 1 Standings (by Player)
 published: null
 column_slug: event-coverage

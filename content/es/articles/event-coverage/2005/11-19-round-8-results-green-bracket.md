@@ -2,7 +2,6 @@
 id: 2f1ef81s
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-8-results-green-bracket
 title: Round 8 Results (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

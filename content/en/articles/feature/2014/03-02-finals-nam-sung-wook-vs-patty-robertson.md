@@ -2,7 +2,6 @@
 id: vt45s15b
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-finals-nam-sung-wook-vs-patty-robertson
 title: FINALS - NAM SUNG-WOOK VS. PATTY ROBERTSON
 published: '2014-03-02'
 column_slug: feature

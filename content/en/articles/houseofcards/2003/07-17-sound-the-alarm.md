@@ -2,7 +2,6 @@
 id: 45rt99xv
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/07-17-sound-the-alarm
 title: Sound the Alarm
 published: '2003-07-17'
 column_slug: houseofcards

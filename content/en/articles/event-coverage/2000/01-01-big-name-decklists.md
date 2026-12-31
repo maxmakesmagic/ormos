@@ -2,7 +2,6 @@
 id: nft2744n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-big-name-decklists
 title: Big Name Decklists
 published: '2000-01-01'
 column_slug: event-coverage

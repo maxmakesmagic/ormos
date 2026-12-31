@@ -2,7 +2,6 @@
 id: sa8kwfwr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-05-one-two-three-times-the-murder-sideboarding-strategies-and-tactics-part-2
 title: 'One, Two, Three Times the Murder: Sideboarding Strategies and Tactics, Part
   2'
 published: '2013-09-05'

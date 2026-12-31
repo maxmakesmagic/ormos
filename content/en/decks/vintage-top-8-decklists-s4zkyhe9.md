@@ -2,7 +2,6 @@
 id: s4zkyhe9
 kind: deck
 lang: en
-path: /en/decks/vintage-top-8-decklists-s4zkyhe9
 title: VINTAGE TOP 8 DECKLISTS
 published: 2014-10-27
 event_code: null

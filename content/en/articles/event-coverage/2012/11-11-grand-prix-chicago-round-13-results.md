@@ -2,7 +2,6 @@
 id: vyf802vx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-11-grand-prix-chicago-round-13-results
 title: Grand Prix Chicago Round 13 Results
 published: '2012-11-11'
 column_slug: event-coverage

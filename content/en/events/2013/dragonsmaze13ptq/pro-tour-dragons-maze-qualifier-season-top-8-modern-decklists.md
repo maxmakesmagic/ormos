@@ -2,7 +2,6 @@
 id: 1d7frh2t
 kind: event
 lang: en
-path: /en/events/2013/dragonsmaze13ptq/pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists
 title: 'Pro Tour Dragon''s Maze Qualifier Season: Top 8 Modern Decklists'
 published: null
 column_slug: null

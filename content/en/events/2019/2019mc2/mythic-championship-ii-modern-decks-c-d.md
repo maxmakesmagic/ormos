@@ -2,7 +2,6 @@
 id: 9wgw6h9n
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-modern-decks-c-d
 title: 'Mythic Championship II Modern Decks: C-D'
 published: '2019-04-26'
 column_slug: null

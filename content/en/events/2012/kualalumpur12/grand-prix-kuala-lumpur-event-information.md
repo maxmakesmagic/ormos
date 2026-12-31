@@ -2,7 +2,6 @@
 id: wjwxqssy
 kind: event
 lang: en
-path: /en/events/2012/kualalumpur12/grand-prix-kuala-lumpur-event-information
 title: Grand Prix Kuala Lumpur Event Information
 published: null
 column_slug: null

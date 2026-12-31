@@ -2,7 +2,6 @@
 id: xr67cb0h
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-10-23'
 column_slug: null

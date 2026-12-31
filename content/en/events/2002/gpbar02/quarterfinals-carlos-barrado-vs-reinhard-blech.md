@@ -2,7 +2,6 @@
 id: 12sf4rjw
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/quarterfinals-carlos-barrado-vs-reinhard-blech
 title: 'Quarterfinals: Carlos Barrado vs. Reinhard Blech'
 published: null
 column_slug: null

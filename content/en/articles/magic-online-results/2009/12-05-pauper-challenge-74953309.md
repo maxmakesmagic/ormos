@@ -2,7 +2,6 @@
 id: mw685cya
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-05-pauper-challenge-74953309
 title: 'Pauper Challenge #74953309'
 published: '2009-12-05'
 column_slug: magic-online-results

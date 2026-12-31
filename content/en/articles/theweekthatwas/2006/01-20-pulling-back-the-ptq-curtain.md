@@ -2,7 +2,6 @@
 id: 1kcga4pt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/01-20-pulling-back-the-ptq-curtain
 title: Pulling Back the PTQ Curtain
 published: '2006-01-20'
 column_slug: theweekthatwas

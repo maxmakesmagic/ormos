@@ -2,7 +2,6 @@
 id: 9hc40g75
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-13-standings-by-score-2
 title: Round 13 Standings (by Score)
 published: null
 column_slug: event-coverage

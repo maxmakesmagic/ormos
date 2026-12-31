@@ -2,7 +2,6 @@
 id: 04x1x2z1
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-01-03'
 column_slug: null

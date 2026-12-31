@@ -2,7 +2,6 @@
 id: tw6qjmtr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/11-07-pretty-sneaky-sis
 title: Pretty Sneaky Sis
 published: '2005-11-07'
 column_slug: makingmagic

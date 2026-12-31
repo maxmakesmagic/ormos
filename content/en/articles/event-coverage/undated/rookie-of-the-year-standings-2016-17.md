@@ -2,7 +2,6 @@
 id: vdnzqc31
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rookie-of-the-year-standings-2016-17
 title: 'Rookie of the Year Standings: 2016-17'
 published: null
 column_slug: event-coverage

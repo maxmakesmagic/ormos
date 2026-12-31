@@ -2,7 +2,6 @@
 id: 8tm0kqe3
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-worldwake-mechanics
 title: Worldwake Mechanics
 published: '2009-12-21'
 column_slug: feature

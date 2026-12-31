@@ -2,7 +2,6 @@
 id: pbq76mvp
 kind: event
 lang: en
-path: /en/events/2015/gplon15/introducing-sergio-sacco
 title: Introducing Sergio Sacco
 published: '2015-08-16'
 column_slug: null

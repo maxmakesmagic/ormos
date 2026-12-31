@@ -2,7 +2,6 @@
 id: hc0d2sra
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-9-pairings
 title: Grand Prix Yokohama Round 9 Pairings
 published: '2012-06-23'
 column_slug: null

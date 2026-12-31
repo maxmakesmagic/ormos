@@ -2,7 +2,6 @@
 id: rhp9hs7v
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-07-2023-mtg-arena-premier-play
 title: 2023 MTG Arena Premier Play
 published: '2023-02-07'
 column_slug: mtg-arena

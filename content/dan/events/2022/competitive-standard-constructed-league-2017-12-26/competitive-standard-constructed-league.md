@@ -2,7 +2,6 @@
 id: 39kbm0bk
 kind: event
 lang: dan
-path: /dan/events/2022/competitive-standard-constructed-league-2017-12-26/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-12-26'
 column_slug: null

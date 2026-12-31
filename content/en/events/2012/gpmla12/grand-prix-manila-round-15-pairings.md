@@ -2,7 +2,6 @@
 id: x5af6k7t
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-15-pairings
 title: Grand Prix Manila Round 15 Pairings
 published: '2012-06-17'
 column_slug: null

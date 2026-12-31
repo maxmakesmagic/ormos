@@ -2,7 +2,6 @@
 id: 6qqxp91q
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-06-wallpaper-of-the-week-time-reversal
 title: 'Wallpaper of the Week: Time Reversal'
 published: '2010-08-06'
 column_slug: arcana

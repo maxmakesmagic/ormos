@@ -2,7 +2,6 @@
 id: m50c3wak
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/03-31-younger-dragons-dragons-of-tarkir-prerelease
 title: 'Younger Dragons: Dragons of Tarkir Prerelease'
 published: '2015-03-31'
 column_slug: seriousfun

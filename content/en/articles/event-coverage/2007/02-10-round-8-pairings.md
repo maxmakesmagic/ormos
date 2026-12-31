@@ -2,7 +2,6 @@
 id: 4qk7fjwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-8-pairings
 title: Round 8 Pairings
 published: '2007-02-10'
 column_slug: event-coverage

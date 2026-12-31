@@ -2,7 +2,6 @@
 id: aa3y5rbc
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-2-results-by-table
 title: Round 2 Results (by Table)
 published: null
 column_slug: event-coverage

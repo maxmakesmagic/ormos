@@ -2,7 +2,6 @@
 id: srw6whey
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/02-21-isd-block-constructed-daily-342835112
 title: 'ISD Block Constructed Daily #342835112'
 published: '2012-02-21'
 column_slug: magic-online-results

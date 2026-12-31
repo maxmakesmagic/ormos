@@ -2,7 +2,6 @@
 id: 0zxvpw8w
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-10-06/legacy-daily
 title: Legacy Daily
 published: '2014-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z859m1mm
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-10-standings
 title: Grand Prix-Manila Round 10 Standings
 published: '2010-06-12'
 column_slug: null

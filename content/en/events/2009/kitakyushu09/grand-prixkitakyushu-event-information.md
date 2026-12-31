@@ -2,7 +2,6 @@
 id: 7bvy8geg
 kind: event
 lang: en
-path: /en/events/2009/kitakyushu09/grand-prixkitakyushu-event-information
 title: Grand Prix–Kitakyushu Event Information
 published: '2009-09-14'
 column_slug: null

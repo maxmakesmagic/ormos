@@ -2,7 +2,6 @@
 id: p0d7v3x1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-raphael-levy-vs-jean-louis-dhondt
 title: 'Round 10: Raphael Levy vs. Jean-Louis D''Hondt'
 published: '2015-12-18'
 column_slug: event-coverage

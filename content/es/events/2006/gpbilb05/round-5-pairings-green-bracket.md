@@ -2,7 +2,6 @@
 id: jxt8j10x
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-5-pairings-green-bracket
 title: Round 5 Pairings (Green Bracket)
 published: null
 column_slug: null

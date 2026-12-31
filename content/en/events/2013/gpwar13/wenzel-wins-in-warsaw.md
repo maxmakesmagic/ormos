@@ -2,7 +2,6 @@
 id: 00jz6q10
 kind: event
 lang: en
-path: /en/events/2013/gpwar13/wenzel-wins-in-warsaw
 title: Wenzel Wins in Warsaw
 published: '2013-08-11'
 column_slug: null

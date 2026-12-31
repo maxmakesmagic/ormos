@@ -2,7 +2,6 @@
 id: pcm3kx8a
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-pcm3kx8a
 title: TRIAL WINNING DECKLISTS
 published: 2014-10-18
 event_code: null

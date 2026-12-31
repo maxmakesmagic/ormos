@@ -2,7 +2,6 @@
 id: we1w6eea
 kind: event
 lang: en
-path: /en/events/2009/prerelease-us-af/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

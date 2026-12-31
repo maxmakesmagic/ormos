@@ -2,7 +2,6 @@
 id: 33xxk3p4
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/01-19-wallpaper-of-the-week-damnation
 title: 'Wallpaper of the Week: Damnation'
 published: '2007-01-19'
 column_slug: wallpapers

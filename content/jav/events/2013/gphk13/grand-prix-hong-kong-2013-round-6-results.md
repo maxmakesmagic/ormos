@@ -2,7 +2,6 @@
 id: pwe1e0f5
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-round-6-results
 title: Grand Prix Hong Kong 2013 Round 6 Results
 published: '2013-10-19'
 column_slug: null

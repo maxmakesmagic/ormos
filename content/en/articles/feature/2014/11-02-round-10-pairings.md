@@ -2,7 +2,6 @@
 id: p81z9n00
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-02-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-11-02'
 column_slug: feature

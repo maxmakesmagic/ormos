@@ -2,7 +2,6 @@
 id: 192qj8ep
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2020-07-13/modern-challenge
 title: Modern Challenge
 published: '2020-07-13'
 column_slug: null

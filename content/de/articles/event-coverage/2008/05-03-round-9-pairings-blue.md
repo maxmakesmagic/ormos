@@ -2,7 +2,6 @@
 id: ntx3cak6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-03-round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

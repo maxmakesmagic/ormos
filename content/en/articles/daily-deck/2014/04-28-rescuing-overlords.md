@@ -2,7 +2,6 @@
 id: fh51m8c1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-28-rescuing-overlords
 title: Rescuing Overlords
 published: '2014-04-28'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 4sesrb4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-day-1-blog-archive
 title: Grand Prix Lisbon 05 - Day 1 Blog Archive
 published: '2005-04-24'
 column_slug: event-coverage

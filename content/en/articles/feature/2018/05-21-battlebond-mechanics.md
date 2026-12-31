@@ -2,7 +2,6 @@
 id: r9494kne
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-21-battlebond-mechanics
 title: Battlebond Mechanics
 published: '2018-05-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: km09bb7f
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

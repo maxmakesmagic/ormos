@@ -2,7 +2,6 @@
 id: egqnxbzd
 kind: event
 lang: nob
-path: /nob/events/2017/gpsa17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-04-01'
 column_slug: null

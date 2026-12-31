@@ -2,7 +2,6 @@
 id: qyf9f326
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-2-pairings-jeskai
 title: ROUND 2 PAIRINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

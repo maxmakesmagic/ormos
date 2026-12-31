@@ -2,7 +2,6 @@
 id: 3b3gm5bk
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-08-white-red-deck-wins
 title: White-Red Deck Wins
 published: '2008-12-08'
 column_slug: feature

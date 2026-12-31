@@ -2,7 +2,6 @@
 id: rtg91yn6
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-02-grand-prix-sapporo
 title: Grand Prix - Sapporo
 published: '2002-07-02'
 column_slug: feature

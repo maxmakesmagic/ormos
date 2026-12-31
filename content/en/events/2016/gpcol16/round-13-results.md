@@ -2,7 +2,6 @@
 id: 12mkpjsg
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-06-12'
 column_slug: null

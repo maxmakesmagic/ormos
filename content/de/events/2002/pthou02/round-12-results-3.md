@@ -2,7 +2,6 @@
 id: mdhp3ade
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-12-results-3
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g84andzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-gateway-finals-ben-rubin-vs-allan-shuldiner
 title: 'Gateway Finals: Ben Rubin vs. Allan Shuldiner'
 published: '2002-11-08'
 column_slug: event-coverage

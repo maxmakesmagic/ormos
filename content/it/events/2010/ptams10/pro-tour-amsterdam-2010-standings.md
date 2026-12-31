@@ -2,7 +2,6 @@
 id: dbc6d8jz
 kind: event
 lang: it
-path: /it/events/2010/ptams10/pro-tour-amsterdam-2010-standings
 title: PRO TOUR AMSTERDAM 2010 STANDINGS
 published: '2010-09-04'
 column_slug: null

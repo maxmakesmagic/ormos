@@ -2,7 +2,6 @@
 id: 7c9jafnm
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-04-18'
 column_slug: null

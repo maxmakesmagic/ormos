@@ -2,7 +2,6 @@
 id: 4e87ft6k
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

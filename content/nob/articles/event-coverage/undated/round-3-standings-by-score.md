@@ -2,7 +2,6 @@
 id: sdb137rv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-3-standings-by-score
 title: Round 3 Standings (by Score)
 published: null
 column_slug: event-coverage

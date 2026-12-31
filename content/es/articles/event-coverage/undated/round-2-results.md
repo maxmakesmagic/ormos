@@ -2,7 +2,6 @@
 id: fgpm2ybd
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-2-results
 title: Round 2 Results
 published: null
 column_slug: event-coverage

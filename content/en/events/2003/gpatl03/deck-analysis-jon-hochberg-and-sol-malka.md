@@ -2,7 +2,6 @@
 id: esjtw1wc
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/deck-analysis-jon-hochberg-and-sol-malka
 title: 'Deck Analysis: Jon Hochberg and Sol Malka'
 published: null
 column_slug: null

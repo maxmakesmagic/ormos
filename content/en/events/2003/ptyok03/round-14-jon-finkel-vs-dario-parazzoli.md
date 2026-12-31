@@ -2,7 +2,6 @@
 id: dz9bfmsr
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-14-jon-finkel-vs-dario-parazzoli
 title: 'Round 14: Jon Finkel vs. Dario Parazzoli'
 published: null
 column_slug: null

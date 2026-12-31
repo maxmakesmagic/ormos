@@ -2,7 +2,6 @@
 id: pwyc40np
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/09-22-standard-premier-599851213
 title: 'Standard Premier #599851213'
 published: '2013-09-22'
 column_slug: magic-online-results

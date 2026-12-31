@@ -2,7 +2,6 @@
 id: yeq9y0bq
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/04-23-wallpaper-of-the-week-athreos-god-of-passage-3
 title: 'Wallpaper of the Week: Athreos, God of Passage'
 published: '2014-04-23'
 column_slug: wallpapers

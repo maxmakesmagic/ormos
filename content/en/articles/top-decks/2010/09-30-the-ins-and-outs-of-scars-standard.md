@@ -2,7 +2,6 @@
 id: 5hkapx3z
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/09-30-the-ins-and-outs-of-scars-standard
 title: The Ins and Outs of Scars Standard
 published: '2010-09-30'
 column_slug: top-decks

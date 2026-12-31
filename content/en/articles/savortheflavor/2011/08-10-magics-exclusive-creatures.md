@@ -2,7 +2,6 @@
 id: f5g02y5s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/08-10-magics-exclusive-creatures
 title: Magic's Exclusive Creatures
 published: '2011-08-10'
 column_slug: savortheflavor

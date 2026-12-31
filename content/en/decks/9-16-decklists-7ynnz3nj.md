@@ -2,7 +2,6 @@
 id: 7ynnz3nj
 kind: deck
 lang: en
-path: /en/decks/9-16-decklists-7ynnz3nj
 title: 9-16 Decklists
 published: 2017-06-16
 event_code: null

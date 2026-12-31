@@ -2,7 +2,6 @@
 id: y1j5knyb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-31-jesse-parnells-belcher-at-starcitygames-com-legacy-worcester
 title: 'Jesse Parnell''s belcher at StarCityGames.com Legacy: Worcester'
 published: '2015-03-31'
 column_slug: daily-deck

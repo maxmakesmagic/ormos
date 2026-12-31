@@ -2,7 +2,6 @@
 id: f8kfadaq
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-6-vs
 title: 'Round 6: 清水 直樹（神奈川） vs. 久保田 健太（埼玉）'
 published: null
 column_slug: null

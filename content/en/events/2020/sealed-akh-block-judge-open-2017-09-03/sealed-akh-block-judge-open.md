@@ -2,7 +2,6 @@
 id: zepxy66n
 kind: event
 lang: en
-path: /en/events/2020/sealed-akh-block-judge-open-2017-09-03/sealed-akh-block-judge-open
 title: Sealed AKH Block Judge Open
 published: '2017-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z6dhxzb4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/11-06-how-dare-you
 title: How Dare You?
 published: '2003-11-06'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: y8wfyske
 kind: event
 lang: dan
-path: /dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-5-standings
 title: Grand Prix Charlotte Blue Round 5 Standings
 published: '2013-02-23'
 column_slug: null

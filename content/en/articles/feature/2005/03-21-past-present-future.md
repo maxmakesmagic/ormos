@@ -2,7 +2,6 @@
 id: 9vcz9nmm
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-21-past-present-future
 title: Past, Present, Future
 published: '2005-03-21'
 column_slug: feature

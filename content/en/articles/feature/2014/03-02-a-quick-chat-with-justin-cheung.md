@@ -2,7 +2,6 @@
 id: jmf71nws
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-a-quick-chat-with-justin-cheung
 title: A QUICK CHAT WITH JUSTIN CHEUNG
 published: '2014-03-02'
 column_slug: feature

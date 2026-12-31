@@ -2,7 +2,6 @@
 id: f5s06yen
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/07-09-jhoira-goes-up-part-2-of-2
 title: Jhoira Goes Up (Part 2 of 2)
 published: '2007-07-09'
 column_slug: buildingonabudget

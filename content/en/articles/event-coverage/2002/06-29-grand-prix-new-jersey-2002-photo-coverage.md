@@ -2,7 +2,6 @@
 id: 5k0t8pn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-2002-photo-coverage
 title: Grand Prix New Jersey 2002 Photo Coverage
 published: '2002-06-29'
 column_slug: event-coverage

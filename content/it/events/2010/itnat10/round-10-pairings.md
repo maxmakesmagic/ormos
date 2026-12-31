@@ -2,7 +2,6 @@
 id: cgkx0k6w
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-01'
 column_slug: null

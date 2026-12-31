@@ -2,7 +2,6 @@
 id: cw1wc3ej
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-11-results
 title: Round 11 Results
 published: '2010-08-01'
 column_slug: null

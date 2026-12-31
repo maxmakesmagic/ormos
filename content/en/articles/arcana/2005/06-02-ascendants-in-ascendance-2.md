@@ -2,7 +2,6 @@
 id: g7dh4cbh
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-02-ascendants-in-ascendance-2
 title: Ascendants in Ascendance
 published: '2005-06-02'
 column_slug: arcana

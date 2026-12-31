@@ -2,7 +2,6 @@
 id: pje0kj74
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/11-27-the-new-standard-metagame
 title: The New Standard Metagame
 published: '2014-11-27'
 column_slug: perilous-research

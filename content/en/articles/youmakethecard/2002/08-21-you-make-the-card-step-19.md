@@ -2,7 +2,6 @@
 id: y41tba0k
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/08-21-you-make-the-card-step-19
 title: You Make The Card - Step 19
 published: '2002-08-21'
 column_slug: youmakethecard

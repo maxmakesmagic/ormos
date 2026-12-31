@@ -2,7 +2,6 @@
 id: yvtg5nh1
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/salade-nicoise
 title: Salade niçoise
 published: null
 column_slug: null

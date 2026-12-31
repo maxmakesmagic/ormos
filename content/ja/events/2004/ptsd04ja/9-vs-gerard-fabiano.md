@@ -2,7 +2,6 @@
 id: byk7jga3
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/9-vs-gerard-fabiano
 title: ラウンド 9：大礒 正嗣 vs. Gerard Fabiano
 published: null
 column_slug: null

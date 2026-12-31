@@ -2,7 +2,6 @@
 id: fgprdy4p
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/semifinals-corey-baumeister-vs-chad-kastel
 title: 'Semifinals: Corey Baumeister vs. Chad Kastel'
 published: '2015-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c8pkywr9
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-15-mono-white-control
 title: Mono-White Control
 published: '2011-06-15'
 column_slug: feature

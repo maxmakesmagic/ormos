@@ -2,7 +2,6 @@
 id: yy3z69vx
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-5-results-2
 title: Round 5 Results
 published: '2013-08-02'
 column_slug: null

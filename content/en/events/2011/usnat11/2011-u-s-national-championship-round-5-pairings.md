@@ -2,7 +2,6 @@
 id: 8qv4pm51
 kind: event
 lang: en
-path: /en/events/2011/usnat11/2011-u-s-national-championship-round-5-pairings
 title: 2011 U.S. National Championship - Round 5 Pairings
 published: '2011-08-05'
 column_slug: null

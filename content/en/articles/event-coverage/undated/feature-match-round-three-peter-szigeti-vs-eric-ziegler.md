@@ -2,7 +2,6 @@
 id: b92v40d3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-three-peter-szigeti-vs-eric-ziegler
 title: Feature Match Round Three - Peter Szigeti vs. Eric Ziegler
 published: null
 column_slug: event-coverage

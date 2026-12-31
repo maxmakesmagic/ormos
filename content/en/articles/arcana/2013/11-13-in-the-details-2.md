@@ -2,7 +2,6 @@
 id: enye0dx8
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-13-in-the-details-2
 title: In the Details!
 published: '2013-11-13'
 column_slug: arcana

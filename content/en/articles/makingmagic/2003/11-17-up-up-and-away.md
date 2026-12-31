@@ -2,7 +2,6 @@
 id: m28gz6qc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/11-17-up-up-and-away
 title: Up, Up and Away
 published: '2003-11-17'
 column_slug: makingmagic

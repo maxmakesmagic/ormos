@@ -2,7 +2,6 @@
 id: nzmk4h6e
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-card-image-gallery
 title: Time Spiral Remastered Card Image Gallery
 published: '2021-03-05'
 column_slug: card-image-gallery

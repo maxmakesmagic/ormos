@@ -2,7 +2,6 @@
 id: 96b30g1t
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/quart-de-finale-guillaume-daoust-contre-vincent-boulanger
 title: 'Quart de Finale : Guillaume Daoust contre Vincent Boulanger'
 published: null
 column_slug: null

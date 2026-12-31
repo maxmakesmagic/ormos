@@ -2,7 +2,6 @@
 id: w35mz1r1
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-07-04'
 column_slug: null

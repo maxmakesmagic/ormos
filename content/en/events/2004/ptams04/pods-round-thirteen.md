@@ -2,7 +2,6 @@
 id: tnhevaah
 kind: event
 lang: en
-path: /en/events/2004/ptams04/pods-round-thirteen
 title: 'Pods: Round Thirteen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n4mey12a
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/05-21-the-deck-the-anti-deck
 title: The Deck. The Anti-Deck.
 published: '2009-05-21'
 column_slug: top-decks

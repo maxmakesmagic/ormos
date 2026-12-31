@@ -2,7 +2,6 @@
 id: j9e37f8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-2-pairings
 title: Round 2 Pairings
 published: '2003-01-17'
 column_slug: event-coverage

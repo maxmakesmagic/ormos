@@ -2,7 +2,6 @@
 id: pxan1m19
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-13-draft-simulator-12-06-2010
 title: 'Draft Simulator: 12/06/2010'
 published: '2010-12-13'
 column_slug: feature

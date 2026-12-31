@@ -2,7 +2,6 @@
 id: s8pr8rsr
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-12-pierre-malherbaud-vs-olivier-ruel
 title: 'Round 12: Pierre Malherbaud vs. Olivier Ruel'
 published: null
 column_slug: null

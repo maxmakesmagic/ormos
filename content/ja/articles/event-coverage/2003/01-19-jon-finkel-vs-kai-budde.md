@@ -2,7 +2,6 @@
 id: ernmwfz1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-19-jon-finkel-vs-kai-budde
 title: '準決勝: Jon Finkel vs. Kai Budde'
 published: '2003-01-19'
 column_slug: event-coverage

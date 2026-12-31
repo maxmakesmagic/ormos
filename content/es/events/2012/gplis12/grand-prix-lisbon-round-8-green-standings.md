@@ -2,7 +2,6 @@
 id: xwk204r3
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-8-green-standings
 title: Grand Prix Lisbon Round 8 Green Standings
 published: '2012-12-01'
 column_slug: null

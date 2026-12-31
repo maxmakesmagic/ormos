@@ -2,7 +2,6 @@
 id: 68hsfgjr
 kind: event
 lang: en
-path: /en/events/2021/legacy-constructed-league-2016-05-02/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-05-02'
 column_slug: null

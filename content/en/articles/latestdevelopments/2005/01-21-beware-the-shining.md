@@ -2,7 +2,6 @@
 id: nv3j30ca
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/01-21-beware-the-shining
 title: Beware the Shining
 published: '2005-01-21'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 7qbv6jdt
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-10-04'
 column_slug: null

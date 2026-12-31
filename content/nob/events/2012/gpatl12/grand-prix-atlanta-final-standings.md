@@ -2,7 +2,6 @@
 id: zq6mdzv3
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-final-standings
 title: Grand Prix Atlanta Final Standings
 published: '2012-07-01'
 column_slug: null

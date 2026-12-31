@@ -2,7 +2,6 @@
 id: 7nehrdjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-7-feature-match-mario-pascoli-vs-bas-postema
 title: 'Round 7 Feature Match: Mario Pascoli vs. Bas Postema'
 published: '2004-05-29'
 column_slug: event-coverage

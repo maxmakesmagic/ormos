@@ -2,7 +2,6 @@
 id: 5r6bt52k
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/03-14-the-zoo-keepers
 title: The Zoo Keepers
 published: '2013-03-14'
 column_slug: perilous-research

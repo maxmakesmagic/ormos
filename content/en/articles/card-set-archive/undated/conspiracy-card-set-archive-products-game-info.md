@@ -2,7 +2,6 @@
 id: vqz6jz50
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/conspiracy-card-set-archive-products-game-info
 title: CONSPIRACY - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

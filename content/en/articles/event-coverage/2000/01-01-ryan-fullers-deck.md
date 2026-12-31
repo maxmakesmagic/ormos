@@ -2,7 +2,6 @@
 id: zff36ava
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-ryan-fullers-deck
 title: Ryan Fuller's Deck
 published: '2000-01-01'
 column_slug: event-coverage

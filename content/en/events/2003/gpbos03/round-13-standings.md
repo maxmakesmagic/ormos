@@ -2,7 +2,6 @@
 id: 693xf30y
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

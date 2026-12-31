@@ -2,7 +2,6 @@
 id: dfa2fg0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-round-12-on-reflection
 title: '2008 Worlds Round 12: On Reflection'
 published: '2008-12-12'
 column_slug: event-coverage

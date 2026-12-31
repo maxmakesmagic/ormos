@@ -2,7 +2,6 @@
 id: dmcjb3f9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-event-recap-2003-kentucky-open
 title: 'Event Recap: 2003 Kentucky Open'
 published: '2003-08-17'
 column_slug: event-coverage

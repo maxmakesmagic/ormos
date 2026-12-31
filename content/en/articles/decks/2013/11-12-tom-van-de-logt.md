@@ -2,7 +2,6 @@
 id: sczxk6bq
 kind: article
 lang: en
-path: /en/articles/decks/2013/11-12-tom-van-de-logt
 title: Tom van de Logt
 published: '2013-11-12'
 column_slug: decks

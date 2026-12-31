@@ -2,7 +2,6 @@
 id: 201n68ks
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-12-standings
 title: Round 12 Standings
 published: '2018-06-07'
 column_slug: null

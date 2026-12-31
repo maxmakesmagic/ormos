@@ -2,7 +2,6 @@
 id: 51rg3x6q
 kind: event
 lang: tgl
-path: /tgl/events/2011/gphir11/grand-prix-hiroshima-2011-round-3-standings
 title: Grand Prix Hiroshima 2011 Round 3 Standings
 published: '2011-10-29'
 column_slug: null

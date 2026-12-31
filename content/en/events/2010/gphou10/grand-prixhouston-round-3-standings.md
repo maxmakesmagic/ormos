@@ -2,7 +2,6 @@
 id: j28w144n
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-3-standings
 title: 'Grand Prix–Houston: Round 3 Standings'
 published: '2010-04-03'
 column_slug: null

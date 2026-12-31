@@ -2,7 +2,6 @@
 id: b4atj54x
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-10-even-odder
 title: Even Odder
 published: '2015-09-10'
 column_slug: arcana

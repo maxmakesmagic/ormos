@@ -2,7 +2,6 @@
 id: mtcasgxj
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

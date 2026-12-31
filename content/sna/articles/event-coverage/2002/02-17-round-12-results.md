@@ -2,7 +2,6 @@
 id: tdjk2jhh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-17-round-12-results
 title: Round 12 Results
 published: '2002-02-17'
 column_slug: event-coverage

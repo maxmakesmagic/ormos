@@ -2,7 +2,6 @@
 id: 4my6r5bt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-round-1-results
 title: Grand Prix Shizuoka 2013 Round 1 Results
 published: '2013-12-21'
 column_slug: event-coverage

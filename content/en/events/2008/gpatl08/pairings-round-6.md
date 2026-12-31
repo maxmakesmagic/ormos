@@ -2,7 +2,6 @@
 id: n89jcd4g
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/pairings-round-6
 title: Pairings Round 6
 published: '2008-10-18'
 column_slug: null

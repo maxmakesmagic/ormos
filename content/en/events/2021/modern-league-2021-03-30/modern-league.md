@@ -2,7 +2,6 @@
 id: qaxx2pt4
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-03-30/modern-league
 title: Modern League
 published: '2021-03-30'
 column_slug: null

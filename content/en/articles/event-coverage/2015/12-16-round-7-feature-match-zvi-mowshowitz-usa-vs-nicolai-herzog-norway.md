@@ -2,7 +2,6 @@
 id: v1xaya6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-zvi-mowshowitz-usa-vs-nicolai-herzog-norway
 title: 'Round 7 Feature Match: Zvi Mowshowitz (USA) vs. Nicolai Herzog (Norway)'
 published: '2015-12-16'
 column_slug: event-coverage

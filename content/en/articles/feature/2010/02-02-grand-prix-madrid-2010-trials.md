@@ -2,7 +2,6 @@
 id: 3c393ntv
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-02-grand-prix-madrid-2010-trials
 title: Grand Prix-Madrid 2010 Trials
 published: '2010-02-02'
 column_slug: feature

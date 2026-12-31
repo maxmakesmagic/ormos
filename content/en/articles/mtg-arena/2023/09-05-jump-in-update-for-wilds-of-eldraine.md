@@ -2,7 +2,6 @@
 id: 0vff986j
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/09-05-jump-in-update-for-wilds-of-eldraine
 title: Jump In! Update for Wilds of Eldraine
 published: '2023-09-05'
 column_slug: mtg-arena

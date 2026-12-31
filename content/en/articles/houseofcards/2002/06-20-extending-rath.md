@@ -2,7 +2,6 @@
 id: 3k1cna79
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/06-20-extending-rath
 title: Extending Rath
 published: '2002-06-20'
 column_slug: houseofcards

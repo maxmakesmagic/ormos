@@ -2,7 +2,6 @@
 id: 28jy4fxa
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-london
 title: Magic Origins RTPQ London
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

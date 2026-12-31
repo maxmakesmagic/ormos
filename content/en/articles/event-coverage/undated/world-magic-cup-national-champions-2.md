@@ -2,7 +2,6 @@
 id: evp7fxde
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/world-magic-cup-national-champions-2
 title: WORLD MAGIC CUP - NATIONAL CHAMPIONS
 published: null
 column_slug: event-coverage

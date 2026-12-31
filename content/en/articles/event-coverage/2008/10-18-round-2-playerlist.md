@@ -2,7 +2,6 @@
 id: rme594hg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-round-2-playerlist
 title: Round 2 Playerlist
 published: '2008-10-18'
 column_slug: event-coverage

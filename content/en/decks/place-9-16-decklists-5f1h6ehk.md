@@ -2,7 +2,6 @@
 id: 5f1h6ehk
 kind: deck
 lang: en
-path: /en/decks/place-9-16-decklists-5f1h6ehk
 title: Place 9-16 decklists
 published: 2015-05-04
 event_code: null

@@ -2,7 +2,6 @@
 id: gm3eedw3
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/03-01-ask-wizards-march-2006
 title: Ask Wizards - March, 2006
 published: '2006-03-01'
 column_slug: askwizards

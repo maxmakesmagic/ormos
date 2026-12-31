@@ -2,7 +2,6 @@
 id: 0be4hd02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-round-12-results
 title: Round 12 Results
 published: '2005-08-27'
 column_slug: event-coverage

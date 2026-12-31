@@ -2,7 +2,6 @@
 id: z05db742
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-top-8-draft-kai-budde
 title: 'Top 8 Draft: Kai Budde'
 published: '2002-05-05'
 column_slug: event-coverage

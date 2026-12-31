@@ -2,7 +2,6 @@
 id: 2hnwkt5x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-round-14-results
 title: Grand Prix Leipzig 05 - Round 14 Results
 published: '2005-03-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vvcb2sq2
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-22-april-2009-update-bulletin-6
 title: April 2009 Update Bulletin
 published: '2009-04-22'
 column_slug: feature

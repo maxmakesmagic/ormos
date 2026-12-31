@@ -2,7 +2,6 @@
 id: 15t75218
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-26-round-11-results
 title: Round 11 Results
 published: '2006-08-26'
 column_slug: event-coverage

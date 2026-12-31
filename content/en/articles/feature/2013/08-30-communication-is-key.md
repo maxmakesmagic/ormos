@@ -2,7 +2,6 @@
 id: mcpthqk4
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-communication-is-key
 title: Communication is Key
 published: '2013-08-30'
 column_slug: feature

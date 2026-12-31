@@ -2,7 +2,6 @@
 id: 6ecfpxpm
 kind: event
 lang: it
-path: /it/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-14-standings
 title: Pro Tour Return to Ravnica Round 14 Standings
 published: '2012-10-20'
 column_slug: null

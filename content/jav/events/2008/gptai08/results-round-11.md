@@ -2,7 +2,6 @@
 id: bfg5xw1e
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-11
 title: Results Round 11
 published: '2008-11-27'
 column_slug: null

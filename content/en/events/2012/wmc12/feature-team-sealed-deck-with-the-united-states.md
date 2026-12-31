@@ -2,7 +2,6 @@
 id: p0704h4f
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-team-sealed-deck-with-the-united-states
 title: 'Feature: Team Sealed Deck with the United States'
 published: '2012-08-18'
 column_slug: null

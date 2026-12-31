@@ -2,7 +2,6 @@
 id: m4q0ceh2
 kind: event
 lang: fr
-path: /fr/events/2009/frnat09/day-2-2009-france-national-championship
 title: 'Day 2: 2009 France National Championship'
 published: '2009-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mx379q0y
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-13-results
 title: Round 13 Results
 published: '2007-03-18'
 column_slug: event-coverage

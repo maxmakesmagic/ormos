@@ -2,7 +2,6 @@
 id: 8asb7s7j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-04-round-2-pairings
 title: Round 2 Pairings
 published: '2003-07-04'
 column_slug: event-coverage

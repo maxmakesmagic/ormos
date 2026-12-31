@@ -2,7 +2,6 @@
 id: f39rz9aq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/09-15-shifting-shapes
 title: Shifting Shapes
 published: '2006-09-15'
 column_slug: latestdevelopments

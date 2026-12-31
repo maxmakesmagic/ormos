@@ -2,7 +2,6 @@
 id: r7m50bd3
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/blue-round-2-standings
 title: Blue Round 2 Standings
 published: '2010-05-22'
 column_slug: null

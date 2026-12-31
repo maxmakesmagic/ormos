@@ -2,7 +2,6 @@
 id: d9kykxjb
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/07-28-focus-on-white-blue-beats
 title: Focus on White-Blue Beats
 published: '2011-07-28'
 column_slug: top-decks

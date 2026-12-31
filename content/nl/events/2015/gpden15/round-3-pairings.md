@@ -2,7 +2,6 @@
 id: k448xgez
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-01-03'
 column_slug: null

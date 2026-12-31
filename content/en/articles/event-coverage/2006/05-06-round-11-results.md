@@ -2,7 +2,6 @@
 id: mdjh1cfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-11-results
 title: Round 11 Results
 published: '2006-05-06'
 column_slug: event-coverage

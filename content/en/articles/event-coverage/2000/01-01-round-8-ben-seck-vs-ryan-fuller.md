@@ -2,7 +2,6 @@
 id: j75nj4t5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-ben-seck-vs-ryan-fuller
 title: 'Round 8: Ben Seck vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

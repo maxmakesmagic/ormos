@@ -2,7 +2,6 @@
 id: ab37cz2f
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-05-16'
 column_slug: null

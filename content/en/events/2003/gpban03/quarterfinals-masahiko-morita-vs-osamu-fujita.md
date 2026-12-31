@@ -2,7 +2,6 @@
 id: p5fqrw05
 kind: event
 lang: en
-path: /en/events/2003/gpban03/quarterfinals-masahiko-morita-vs-osamu-fujita
 title: 'Quarterfinals: Masahiko Morita vs. Osamu Fujita'
 published: null
 column_slug: null

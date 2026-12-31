@@ -2,7 +2,6 @@
 id: 4s22rrbx
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-96
 title: 'Drive to Work: Episode 96'
 published: null
 column_slug: podcasts

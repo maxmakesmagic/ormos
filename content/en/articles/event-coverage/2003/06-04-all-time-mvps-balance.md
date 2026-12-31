@@ -2,7 +2,6 @@
 id: fvm1e3rw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-04-all-time-mvps-balance
 title: 'All-Time MVPs: Balance'
 published: '2003-06-04'
 column_slug: event-coverage

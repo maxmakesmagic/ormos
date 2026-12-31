@@ -2,7 +2,6 @@
 id: 25h595cy
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-14-round-7-results
 title: Round 7 Results
 published: '2005-05-14'
 column_slug: event-coverage

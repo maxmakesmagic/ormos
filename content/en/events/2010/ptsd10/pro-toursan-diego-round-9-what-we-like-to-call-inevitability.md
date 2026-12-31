@@ -2,7 +2,6 @@
 id: 8ac08jyj
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-9-what-we-like-to-call-inevitability
 title: 'Pro Tour–San Diego Round 9: "What We Like to Call Inevitability"'
 published: '2010-02-20'
 column_slug: null

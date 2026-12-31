@@ -2,7 +2,6 @@
 id: fymhbvmk
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-23-round-3-results
 title: Round 3 Results
 published: '2004-01-23'
 column_slug: event-coverage

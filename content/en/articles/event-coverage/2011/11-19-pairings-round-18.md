@@ -2,7 +2,6 @@
 id: 0ak2bnwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-pairings-round-18
 title: Pairings Round 18
 published: '2011-11-19'
 column_slug: event-coverage

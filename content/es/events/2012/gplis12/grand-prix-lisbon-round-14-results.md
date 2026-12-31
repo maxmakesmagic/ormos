@@ -2,7 +2,6 @@
 id: e16w7e91
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-14-results
 title: Grand Prix Lisbon Round 14 Results
 published: '2012-12-02'
 column_slug: null

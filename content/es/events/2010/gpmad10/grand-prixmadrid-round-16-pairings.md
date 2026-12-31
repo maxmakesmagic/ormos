@@ -2,7 +2,6 @@
 id: 1s5x6v0g
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-16-pairings
 title: 'Grand Prix–Madrid: Round 16 Pairings'
 published: '2010-02-28'
 column_slug: null

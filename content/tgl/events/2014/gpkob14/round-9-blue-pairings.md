@@ -2,7 +2,6 @@
 id: dbj8h4fp
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-9-blue-pairings
 title: ROUND 9 BLUE PAIRINGS
 published: '2014-08-23'
 column_slug: null

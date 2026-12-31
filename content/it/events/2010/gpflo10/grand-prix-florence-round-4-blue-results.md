@@ -2,7 +2,6 @@
 id: 5a2982q6
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-4-blue-results
 title: Grand Prix-Florence Round 4 Blue Results
 published: '2010-11-27'
 column_slug: null

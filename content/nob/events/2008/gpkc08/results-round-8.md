@@ -2,7 +2,6 @@
 id: 5k25bj91
 kind: event
 lang: nob
-path: /nob/events/2008/gpkc08/results-round-8
 title: Results Round 8
 published: '2008-10-18'
 column_slug: null

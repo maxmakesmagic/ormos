@@ -2,7 +2,6 @@
 id: 6tmpwp0y
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/feature-quick-hits-draft-table-one
 title: 'Feature: Quick Hits, Draft Table One'
 published: null
 column_slug: null

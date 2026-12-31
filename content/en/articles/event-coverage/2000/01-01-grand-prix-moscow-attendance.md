@@ -2,7 +2,6 @@
 id: a1yjjfet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-moscow-attendance
 title: Grand Prix Moscow Attendance
 published: '2000-01-01'
 column_slug: event-coverage

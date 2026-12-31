@@ -2,7 +2,6 @@
 id: rg0tz7ny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-10-pairings
 title: China National Championship Round 10 Pairings
 published: '2011-07-01'
 column_slug: event-coverage

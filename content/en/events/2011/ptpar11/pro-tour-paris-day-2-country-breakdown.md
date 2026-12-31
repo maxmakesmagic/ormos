@@ -2,7 +2,6 @@
 id: 8aapa3jk
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-day-2-country-breakdown
 title: Pro Tour Paris Day 2 Country Breakdown
 published: '2011-02-11'
 column_slug: null

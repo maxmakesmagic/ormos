@@ -2,7 +2,6 @@
 id: 3kb8c949
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-24-national-qualifiers-expanded-in-north-america
 title: National Qualifiers Expanded in North America
 published: '2011-02-24'
 column_slug: feature

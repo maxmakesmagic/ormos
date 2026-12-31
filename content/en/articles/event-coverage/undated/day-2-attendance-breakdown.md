@@ -2,7 +2,6 @@
 id: pbe5vtyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-2-attendance-breakdown
 title: Day 2 Attendance Breakdown
 published: null
 column_slug: event-coverage

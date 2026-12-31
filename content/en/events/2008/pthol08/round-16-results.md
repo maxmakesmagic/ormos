@@ -2,7 +2,6 @@
 id: qpj48n0w
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

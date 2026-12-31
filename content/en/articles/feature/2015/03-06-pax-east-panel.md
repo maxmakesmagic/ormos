@@ -2,7 +2,6 @@
 id: kzcftm2w
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-06-pax-east-panel
 title: PAX East Panel
 published: '2015-03-06'
 column_slug: feature

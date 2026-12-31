@@ -2,7 +2,6 @@
 id: qdn7h6pf
 kind: event
 lang: it
-path: /it/events/2018/gpmex18/round-8-results
 title: Round 8 Results
 published: '2018-10-04'
 column_slug: null

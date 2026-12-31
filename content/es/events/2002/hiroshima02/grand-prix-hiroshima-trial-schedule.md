@@ -2,7 +2,6 @@
 id: xx8ctk1n
 kind: event
 lang: es
-path: /es/events/2002/hiroshima02/grand-prix-hiroshima-trial-schedule
 title: Grand Prix - Hiroshima Trial Schedule
 published: null
 column_slug: null

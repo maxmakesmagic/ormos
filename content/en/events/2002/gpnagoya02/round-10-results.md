@@ -2,7 +2,6 @@
 id: fw1q66j7
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

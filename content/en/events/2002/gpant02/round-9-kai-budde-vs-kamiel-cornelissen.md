@@ -2,7 +2,6 @@
 id: jwbz71gx
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-9-kai-budde-vs-kamiel-cornelissen
 title: 'Round 9: Kai Budde vs. Kamiel Cornelissen'
 published: null
 column_slug: null

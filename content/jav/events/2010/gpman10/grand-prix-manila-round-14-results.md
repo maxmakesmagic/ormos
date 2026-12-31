@@ -2,7 +2,6 @@
 id: fy88cnqd
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-14-results
 title: Grand Prix-Manila Round 14 Results
 published: '2010-06-12'
 column_slug: null

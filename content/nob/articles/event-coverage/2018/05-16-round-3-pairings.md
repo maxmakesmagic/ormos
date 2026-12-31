@@ -2,7 +2,6 @@
 id: rqxqjs3z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/05-16-round-3-pairings
 title: Round 3 Pairings
 published: '2018-05-16'
 column_slug: event-coverage

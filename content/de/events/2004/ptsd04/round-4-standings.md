@@ -2,7 +2,6 @@
 id: prb59b9g
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

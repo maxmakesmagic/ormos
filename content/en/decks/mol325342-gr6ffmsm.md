@@ -2,7 +2,6 @@
 id: gr6ffmsm
 kind: deck
 lang: en
-path: /en/decks/mol325342-gr6ffmsm
 title: Magic Online Premier Event Top 8 Decklists (mol325342)
 published: null
 event_code: null

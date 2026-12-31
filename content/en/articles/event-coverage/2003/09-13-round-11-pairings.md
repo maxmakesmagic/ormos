@@ -2,7 +2,6 @@
 id: q86hvmsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-11-pairings
 title: Round 11 Pairings
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pj4jfjs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-2003-player-of-the-year-race
 title: 2002-2003 Player of the Year Race
 published: null
 column_slug: event-coverage

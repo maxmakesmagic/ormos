@@ -2,7 +2,6 @@
 id: dyvefbgv
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-08-24'
 column_slug: null

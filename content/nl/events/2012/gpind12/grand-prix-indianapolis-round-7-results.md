@@ -2,7 +2,6 @@
 id: '21212415'
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-7-results
 title: Grand Prix Indianapolis Round 7 Results
 published: '2012-03-10'
 column_slug: null

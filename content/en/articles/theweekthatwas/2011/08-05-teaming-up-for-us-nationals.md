@@ -2,7 +2,6 @@
 id: 06x89eak
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/08-05-teaming-up-for-us-nationals
 title: Teaming Up for US Nationals
 published: '2011-08-05'
 column_slug: theweekthatwas

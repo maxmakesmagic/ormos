@@ -2,7 +2,6 @@
 id: 8bhhc46q
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-19-warhammer-40-000-commander-release-notes
 title: Warhammer 40,000 Commander Release Notes
 published: '2022-09-19'
 column_slug: feature

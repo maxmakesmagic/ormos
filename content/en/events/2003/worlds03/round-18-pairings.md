@@ -2,7 +2,6 @@
 id: 11kygzbv
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-18-pairings
 title: Round 18 Pairings
 published: null
 column_slug: null

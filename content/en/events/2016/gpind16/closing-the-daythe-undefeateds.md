@@ -2,7 +2,6 @@
 id: hk27m58t
 kind: event
 lang: en
-path: /en/events/2016/gpind16/closing-the-daythe-undefeateds
 title: Closing the Day—The Undefeateds
 published: '2016-08-28'
 column_slug: null

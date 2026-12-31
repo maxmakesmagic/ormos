@@ -2,7 +2,6 @@
 id: gf27ge8x
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/10-29-commander-quick-hits-and-cookies
 title: Commander Quick Hits (and Cookies)
 published: '2013-10-29'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: qfwefnjy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-15-edric-timewalker-of-trest
 title: Edric, Timewalker of Trest
 published: '2013-01-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: qm15hry4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-antwerp-coverage
 title: Grand Prix Antwerp Coverage
 published: null
 column_slug: event-coverage

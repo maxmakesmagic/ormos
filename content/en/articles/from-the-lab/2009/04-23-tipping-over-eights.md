@@ -2,7 +2,6 @@
 id: 9f3xawbv
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/04-23-tipping-over-eights
 title: Tipping Over Eights
 published: '2009-04-23'
 column_slug: from-the-lab

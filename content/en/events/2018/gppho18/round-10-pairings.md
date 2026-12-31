@@ -2,7 +2,6 @@
 id: xwdytdwk
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7vw0cckc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-day-1-statistics
 title: Grand Prix Copenhagen 2000 - Day 1 statistics
 published: '2000-01-01'
 column_slug: feature

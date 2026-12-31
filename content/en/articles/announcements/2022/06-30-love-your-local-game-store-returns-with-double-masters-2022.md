@@ -2,7 +2,6 @@
 id: hpzfr8g4
 kind: article
 lang: en
-path: /en/articles/announcements/2022/06-30-love-your-local-game-store-returns-with-double-masters-2022
 title: Love Your Local Game Store Returns with Double Masters 2022
 published: '2022-06-30'
 column_slug: announcements

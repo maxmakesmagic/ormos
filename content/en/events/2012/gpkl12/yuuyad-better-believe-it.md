@@ -2,7 +2,6 @@
 id: w35zhwsz
 kind: event
 lang: en
-path: /en/events/2012/gpkl12/yuuyad-better-believe-it
 title: Yuuya'd Better Believe It!
 published: '2012-03-25'
 column_slug: null

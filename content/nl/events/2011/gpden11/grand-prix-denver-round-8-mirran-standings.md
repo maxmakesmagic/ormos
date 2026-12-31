@@ -2,7 +2,6 @@
 id: jbyfqvng
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-8-mirran-standings
 title: Grand Prix Denver Round 8 Mirran Standings
 published: '2011-02-19'
 column_slug: null

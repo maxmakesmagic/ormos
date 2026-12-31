@@ -2,7 +2,6 @@
 id: nj2jk7av
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/the-brockafellers-vs-original-slackers
 title: '決勝 チームロチェスター: The Brockafellers vs. Original Slackers'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rq4vkbpa
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-25-dragons-maze-update-bulletin-3
 title: Dragon's Maze Update Bulletin
 published: '2013-04-25'
 column_slug: feature

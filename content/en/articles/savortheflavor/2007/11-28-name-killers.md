@@ -2,7 +2,6 @@
 id: 30thpgxf
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/11-28-name-killers
 title: Name Killers
 published: '2007-11-28'
 column_slug: savortheflavor

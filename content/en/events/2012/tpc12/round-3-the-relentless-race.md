@@ -2,7 +2,6 @@
 id: 1hw9y9nz
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-3-the-relentless-race
 title: 'Round 3: The Relentless Race'
 published: '2012-08-29'
 column_slug: null

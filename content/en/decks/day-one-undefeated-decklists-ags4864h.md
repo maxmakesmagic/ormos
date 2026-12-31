@@ -2,7 +2,6 @@
 id: ags4864h
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeated-decklists-ags4864h
 title: Day One Undefeated Decklists
 published: 2015-11-15
 event_code: null

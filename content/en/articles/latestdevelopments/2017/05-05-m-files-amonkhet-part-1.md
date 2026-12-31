@@ -2,7 +2,6 @@
 id: 1rqfnyqw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/05-05-m-files-amonkhet-part-1
 title: 'M-Files: Amonkhet, Part 1'
 published: '2017-05-05'
 column_slug: latestdevelopments

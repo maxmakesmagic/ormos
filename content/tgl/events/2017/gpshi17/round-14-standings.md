@@ -2,7 +2,6 @@
 id: srxetc29
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-03-19'
 column_slug: null

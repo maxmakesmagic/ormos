@@ -2,7 +2,6 @@
 id: js7yh8cs
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2023/06-12-card-list
 title: 'Magic Online Treasure Chests: June 12, 2023'
 column_slug: treasure-chests
 column: Treasure Chests

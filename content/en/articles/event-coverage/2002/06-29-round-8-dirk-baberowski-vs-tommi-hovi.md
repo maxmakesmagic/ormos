@@ -2,7 +2,6 @@
 id: zkm5xb6n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-8-dirk-baberowski-vs-tommi-hovi
 title: 'Round 8: Dirk Baberowski vs. Tommi Hovi'
 published: '2002-06-29'
 column_slug: event-coverage

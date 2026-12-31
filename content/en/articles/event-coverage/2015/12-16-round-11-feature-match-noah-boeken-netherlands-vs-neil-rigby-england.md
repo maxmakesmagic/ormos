@@ -2,7 +2,6 @@
 id: fa7m0pb8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-noah-boeken-netherlands-vs-neil-rigby-england
 title: 'Round 11 Feature Match: Noah Boeken (Netherlands) vs. Neil Rigby (England)'
 published: '2015-12-16'
 column_slug: event-coverage

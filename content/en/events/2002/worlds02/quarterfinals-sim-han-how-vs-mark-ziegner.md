@@ -2,7 +2,6 @@
 id: qb2dk85n
 kind: event
 lang: en
-path: /en/events/2002/worlds02/quarterfinals-sim-han-how-vs-mark-ziegner
 title: 'Quarterfinals: Sim Han How vs. Mark Ziegner'
 published: null
 column_slug: null

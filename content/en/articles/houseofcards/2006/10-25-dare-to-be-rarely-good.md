@@ -2,7 +2,6 @@
 id: ar8rspk9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/10-25-dare-to-be-rarely-good
 title: Dare to Be Rarely Good
 published: '2006-10-25'
 column_slug: houseofcards

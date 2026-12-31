@@ -2,7 +2,6 @@
 id: vzm6dhnb
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-03-15'
 column_slug: null

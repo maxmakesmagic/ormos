@@ -2,7 +2,6 @@
 id: y75grrzr
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-11-standings
 title: Round 11 Standings
 published: '2018-08-17'
 column_slug: null

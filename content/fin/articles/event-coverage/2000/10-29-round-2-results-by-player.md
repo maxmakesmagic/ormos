@@ -2,7 +2,6 @@
 id: 000yr3t8
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-2-results-by-player
 title: Round 2 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

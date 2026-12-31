@@ -2,7 +2,6 @@
 id: ps0akeqk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-draft-2-pods
 title: Draft 2 Pods
 published: '2002-06-28'
 column_slug: event-coverage

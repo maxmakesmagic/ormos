@@ -2,7 +2,6 @@
 id: jravk72a
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-13-grand-prix-denver-event-information
 title: Grand Prix Denver Event Information
 published: '2011-01-13'
 column_slug: feature

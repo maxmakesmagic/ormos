@@ -2,7 +2,6 @@
 id: 2z56vwkx
 kind: event
 lang: nl
-path: /nl/events/2004/ptams04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

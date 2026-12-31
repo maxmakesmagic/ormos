@@ -2,7 +2,6 @@
 id: 02xycyw1
 kind: event
 lang: nob
-path: /nob/events/2021/gpcleveland19/final-standings
 title: Final Standings
 published: '2019-02-26'
 column_slug: null

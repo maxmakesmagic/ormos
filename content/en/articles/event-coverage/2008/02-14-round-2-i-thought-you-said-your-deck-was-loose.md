@@ -2,7 +2,6 @@
 id: x115paf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-14-round-2-i-thought-you-said-your-deck-was-loose
 title: 'Round 2: "I Thought You Said Your Deck Was Loose!"'
 published: '2008-02-14'
 column_slug: event-coverage

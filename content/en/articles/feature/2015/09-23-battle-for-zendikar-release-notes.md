@@ -2,7 +2,6 @@
 id: zs619534
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-23-battle-for-zendikar-release-notes
 title: Battle for Zendikar Release Notes
 published: '2015-09-23'
 column_slug: feature

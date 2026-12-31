@@ -2,7 +2,6 @@
 id: je9s4qck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-mike-pustilnik-usa-vs-luis-sosa-portugal
 title: 'Round 7 Feature Match: Mike Pustilnik (USA)vs. Luis Sosa (Portugal)'
 published: '2015-12-16'
 column_slug: event-coverage

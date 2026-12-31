@@ -2,7 +2,6 @@
 id: 5j3sdmw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-13-the-clean-sweep
 title: 'Round 13: The Clean Sweep'
 published: '2006-06-17'
 column_slug: event-coverage

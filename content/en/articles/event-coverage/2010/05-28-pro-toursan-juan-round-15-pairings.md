@@ -2,7 +2,6 @@
 id: jjhpxk4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-pro-toursan-juan-round-15-pairings
 title: Pro Tour–San Juan Round 15 Pairings
 published: '2010-05-28'
 column_slug: event-coverage

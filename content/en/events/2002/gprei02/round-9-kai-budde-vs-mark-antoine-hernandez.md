@@ -2,7 +2,6 @@
 id: qqz2pggd
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-9-kai-budde-vs-mark-antoine-hernandez
 title: 'Round 9: Kai Budde vs. Mark Antoine Hernandez'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bgh5tbm5
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/finals-corey-burkhart-grixis-control-vs-kevin-mackie-skred-red
 title: 'Finals: Corey Burkhart (Grixis Control) vs. Kevin Mackie (Skred Red)'
 published: '2016-11-06'
 column_slug: null

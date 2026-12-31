@@ -2,7 +2,6 @@
 id: 5eh0qzgn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-car-acrobatic-team-vs-panzer-hunters-japan
 title: 'Round 2: Car Acrobatic Team vs. Panzer Hunters (Japan)'
 published: '2000-01-01'
 column_slug: event-coverage

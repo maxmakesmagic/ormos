@@ -2,7 +2,6 @@
 id: 6mjaxr0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-grand-prix-dallas-day-one-wrap-up
 title: Grand Prix Dallas Day One Wrap Up
 published: '2015-09-02'
 column_slug: event-coverage

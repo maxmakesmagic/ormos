@@ -2,7 +2,6 @@
 id: yv5450eb
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-23-magic-online-announcements-june-23-2015
 title: Magic Online Announcements June 23, 2015
 published: '2015-06-23'
 column_slug: magiconline

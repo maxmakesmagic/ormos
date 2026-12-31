@@ -2,7 +2,6 @@
 id: 87gdav5h
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/04-08-impudence
 title: IMPudence
 published: '2004-04-08'
 column_slug: houseofcards

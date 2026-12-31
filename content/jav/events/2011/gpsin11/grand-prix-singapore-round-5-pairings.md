@@ -2,7 +2,6 @@
 id: 5w5ay089
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-5-pairings
 title: Grand Prix Singapore Round 5 Pairings
 published: '2011-06-04'
 column_slug: null

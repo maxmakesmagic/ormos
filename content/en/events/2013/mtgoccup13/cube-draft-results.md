@@ -2,7 +2,6 @@
 id: m6thdtw7
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/cube-draft-results
 title: Cube Draft Results
 published: '2013-08-31'
 column_slug: null

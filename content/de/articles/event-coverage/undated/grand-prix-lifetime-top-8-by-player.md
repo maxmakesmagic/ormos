@@ -2,7 +2,6 @@
 id: 4dd6ztzw
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/grand-prix-lifetime-top-8-by-player
 title: GRAND PRIX LIFETIME TOP 8 BY PLAYER
 published: null
 column_slug: event-coverage

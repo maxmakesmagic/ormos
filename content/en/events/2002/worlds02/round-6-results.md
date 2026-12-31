@@ -2,7 +2,6 @@
 id: s6mc1j0g
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

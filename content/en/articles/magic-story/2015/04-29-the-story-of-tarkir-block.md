@@ -2,7 +2,6 @@
 id: 12n1ev1k
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/04-29-the-story-of-tarkir-block
 title: The Story of Tarkir Block
 published: '2015-04-29'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: jb3hthmz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-29-round-7-standings
 title: Round 7 Standings
 published: '2004-05-29'
 column_slug: event-coverage

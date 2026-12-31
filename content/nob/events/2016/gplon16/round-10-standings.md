@@ -2,7 +2,6 @@
 id: g087serc
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-10-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2agfjvsm
 kind: event
 lang: en
-path: /en/events/2014/pauper-event-2014-11-01/pauper-event
 title: Pauper Event
 published: '2014-11-01'
 column_slug: null

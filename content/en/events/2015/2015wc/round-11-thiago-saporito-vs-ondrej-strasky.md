@@ -2,7 +2,6 @@
 id: pqvsc24r
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-11-thiago-saporito-vs-ondrej-strasky
 title: 'Round 11: Thiago Saporito vs. Ondřej Stráský'
 published: '2015-08-28'
 column_slug: null

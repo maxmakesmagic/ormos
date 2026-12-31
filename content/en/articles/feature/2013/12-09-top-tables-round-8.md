@@ -2,7 +2,6 @@
 id: x12fg4v0
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-top-tables-round-8
 title: 'TOP TABLES: ROUND 8'
 published: '2013-12-09'
 column_slug: feature

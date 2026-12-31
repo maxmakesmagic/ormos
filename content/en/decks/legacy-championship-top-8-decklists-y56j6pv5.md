@@ -2,7 +2,6 @@
 id: y56j6pv5
 kind: deck
 lang: en
-path: /en/decks/legacy-championship-top-8-decklists-y56j6pv5
 title: LEGACY CHAMPIONSHIP TOP 8 DECKLISTS
 published: 2014-10-26
 event_code: null

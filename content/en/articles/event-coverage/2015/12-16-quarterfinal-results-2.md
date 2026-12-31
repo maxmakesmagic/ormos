@@ -2,7 +2,6 @@
 id: 5d7txzxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-results-2
 title: Quarterfinal Results
 published: '2015-12-16'
 column_slug: event-coverage

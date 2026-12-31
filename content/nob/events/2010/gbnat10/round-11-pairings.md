@@ -2,7 +2,6 @@
 id: rs61j3td
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-21'
 column_slug: null

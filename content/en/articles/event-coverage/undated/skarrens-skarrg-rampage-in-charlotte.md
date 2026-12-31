@@ -2,7 +2,6 @@
 id: yp6gnexr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/skarrens-skarrg-rampage-in-charlotte
 title: Skarren’s Skarrg Rampage in Charlotte
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 08v3ejrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-pro-tour-gatecrash-2013-final-standings
 title: 'Pro Tour Gatecrash 2013: Final Standings'
 published: '2013-02-17'
 column_slug: event-coverage

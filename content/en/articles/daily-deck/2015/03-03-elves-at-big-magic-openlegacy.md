@@ -2,7 +2,6 @@
 id: 0z3ygnn3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-03-elves-at-big-magic-openlegacy
 title: Elves at Big Magic Open—Legacy
 published: '2015-03-03'
 column_slug: daily-deck

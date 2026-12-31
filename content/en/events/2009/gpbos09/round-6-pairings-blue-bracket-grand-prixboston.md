@@ -2,7 +2,6 @@
 id: ykfknt42
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-6-pairings-blue-bracket-grand-prixboston
 title: Round 6 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

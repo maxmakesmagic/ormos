@@ -2,7 +2,6 @@
 id: fs3d7cmk
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-8-standings
 title: Grand Prix Singapore Round 8 Standings
 published: '2011-06-04'
 column_slug: null

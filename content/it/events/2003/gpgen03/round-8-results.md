@@ -2,7 +2,6 @@
 id: 9435rmev
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

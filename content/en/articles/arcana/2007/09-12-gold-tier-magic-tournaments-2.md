@@ -2,7 +2,6 @@
 id: v4pewcmn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-12-gold-tier-magic-tournaments-2
 title: Gold Tier Magic Tournaments
 published: '2007-09-12'
 column_slug: arcana

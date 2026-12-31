@@ -2,7 +2,6 @@
 id: d4h0s0wq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/11-23-track-the-turkey
 title: Track The Turkey
 published: '2004-11-23'
 column_slug: seriousfun

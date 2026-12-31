@@ -2,7 +2,6 @@
 id: zr9tzbcf
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-26-round-1-standings-blue
 title: ROUND 1 STANDINGS - BLUE
 published: '2014-07-26'
 column_slug: feature

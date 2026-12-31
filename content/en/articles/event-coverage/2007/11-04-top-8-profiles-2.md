@@ -2,7 +2,6 @@
 id: sedr943p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-top-8-profiles-2
 title: Top 8 Profiles
 published: '2007-11-04'
 column_slug: event-coverage

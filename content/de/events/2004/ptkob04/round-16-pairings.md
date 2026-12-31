@@ -2,7 +2,6 @@
 id: w2j0bn17
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

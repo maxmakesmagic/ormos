@@ -2,7 +2,6 @@
 id: 4z5cek2x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/09-16-perplexing-choices
 title: Perplexing Choices
 published: '2005-09-16'
 column_slug: latestdevelopments

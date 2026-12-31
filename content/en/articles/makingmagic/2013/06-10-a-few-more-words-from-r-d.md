@@ -2,7 +2,6 @@
 id: xpg0t7g2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-10-a-few-more-words-from-r-d
 title: "A Few More Words from R\x1AD"
 published: '2013-06-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: x2z3aen6
 kind: event
 lang: en
-path: /en/events/2017/gplv17/grand-prix-vegas-weekend-highlights
 title: Grand Prix Vegas Weekend Highlights
 published: '2017-06-19'
 column_slug: null

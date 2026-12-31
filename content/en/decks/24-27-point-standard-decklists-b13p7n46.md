@@ -2,7 +2,6 @@
 id: b13p7n46
 kind: deck
 lang: en
-path: /en/decks/24-27-point-standard-decklists-b13p7n46
 title: 24-27 Point Standard Decklists
 published: 2015-04-12
 event_code: null

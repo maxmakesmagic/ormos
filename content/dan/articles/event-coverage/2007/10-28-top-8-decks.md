@@ -2,7 +2,6 @@
 id: c0m4wnr6
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/10-28-top-8-decks
 title: Top 8 Decks
 published: '2007-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zxw71cp5
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/top-5-moments
 title: TOP 5 MOMENTS
 published: '2016-05-23'
 column_slug: null

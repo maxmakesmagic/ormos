@@ -2,7 +2,6 @@
 id: 3e2czh35
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

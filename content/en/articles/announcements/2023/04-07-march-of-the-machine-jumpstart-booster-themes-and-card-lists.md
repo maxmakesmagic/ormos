@@ -2,7 +2,6 @@
 id: 0457fzz6
 kind: article
 lang: en
-path: /en/articles/announcements/2023/04-07-march-of-the-machine-jumpstart-booster-themes-and-card-lists
 title: March of the Machine Jumpstart Booster Themes and Card Lists
 published: '2023-04-07'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 2cd3ndrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-september-28-october-4
 title: Week in Review September 28 - October 4
 published: null
 column_slug: event-coverage

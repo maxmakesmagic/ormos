@@ -2,7 +2,6 @@
 id: ytnbrpqa
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-10-11'
 column_slug: null

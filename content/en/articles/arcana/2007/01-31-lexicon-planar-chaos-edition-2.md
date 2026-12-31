@@ -2,7 +2,6 @@
 id: facbcfx6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-31-lexicon-planar-chaos-edition-2
 title: 'Lexicon: Planar Chaos Edition'
 published: '2007-01-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nmamatnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-12-tuomo-nieminen-vs-jens-thoren
 title: 'Feature Match Round 12: Tuomo Nieminen vs Jens Thorén'
 published: '2003-11-23'
 column_slug: event-coverage

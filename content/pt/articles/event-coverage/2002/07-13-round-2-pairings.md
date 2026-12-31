@@ -2,7 +2,6 @@
 id: 2w5ejcgh
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-13-round-2-pairings
 title: Round 2 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

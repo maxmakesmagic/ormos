@@ -2,7 +2,6 @@
 id: eya0yem2
 kind: event
 lang: dan
-path: /dan/events/2014/gpsto14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-10-25'
 column_slug: null

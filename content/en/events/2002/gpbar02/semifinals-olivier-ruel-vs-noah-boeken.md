@@ -2,7 +2,6 @@
 id: j7pk1d89
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/semifinals-olivier-ruel-vs-noah-boeken
 title: 'Semifinals: Olivier Ruel vs. Noah Boeken'
 published: null
 column_slug: null

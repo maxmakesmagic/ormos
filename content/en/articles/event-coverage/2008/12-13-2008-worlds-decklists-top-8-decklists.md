@@ -2,7 +2,6 @@
 id: b76kxnsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-decklists-top-8-decklists
 title: '2008 Worlds Decklists: Top 8 Decklists'
 published: '2008-12-13'
 column_slug: event-coverage

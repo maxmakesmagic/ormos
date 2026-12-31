@@ -2,7 +2,6 @@
 id: vyng2wc9
 kind: event
 lang: en
-path: /en/events/2007/gpnott05/decklists-day-1-undefeated-decks
 title: 'Decklists: Day 1 Undefeated Decks'
 published: null
 column_slug: null

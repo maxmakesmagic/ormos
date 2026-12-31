@@ -2,7 +2,6 @@
 id: ykmzj3c7
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/quarterfinals-alex-shvartsman-vs-jens-thoren
 title: 'Quarterfinals: Alex Shvartsman vs. Jens Thoren'
 published: null
 column_slug: null

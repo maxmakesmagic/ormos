@@ -2,7 +2,6 @@
 id: t9x8183s
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/02-24-taking-action-2
 title: Taking Action
 published: '2004-02-24'
 column_slug: inside-magic-online

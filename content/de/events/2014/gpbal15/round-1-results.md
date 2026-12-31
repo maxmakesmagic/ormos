@@ -2,7 +2,6 @@
 id: yhjgkbj4
 kind: event
 lang: de
-path: /de/events/2014/gpbal15/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-12-13'
 column_slug: null

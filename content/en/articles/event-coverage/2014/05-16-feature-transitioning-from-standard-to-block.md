@@ -2,7 +2,6 @@
 id: 0c1cxd3g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-transitioning-from-standard-to-block
 title: 'Feature: Transitioning from Standard to Block'
 published: '2014-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mx9v6e4v
 kind: event
 lang: jav
-path: /jav/events/2009/gpban09/round-5-standings-grand-prix-bangkok-2009
 title: 'Round 5 Standings: Grand Prix Bangkok 2009'
 published: '2009-07-17'
 column_slug: null

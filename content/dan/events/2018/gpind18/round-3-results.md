@@ -2,7 +2,6 @@
 id: xqpar96v
 kind: event
 lang: dan
-path: /dan/events/2018/gpind18/round-3-results
 title: Round 3 Results
 published: '2018-01-17'
 column_slug: null

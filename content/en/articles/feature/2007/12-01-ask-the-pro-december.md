@@ -2,7 +2,6 @@
 id: tbe9wy7f
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-01-ask-the-pro-december
 title: 'Ask the Pro: December'
 published: '2007-12-01'
 column_slug: feature

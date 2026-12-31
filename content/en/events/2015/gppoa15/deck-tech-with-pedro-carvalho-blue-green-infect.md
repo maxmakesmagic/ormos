@@ -2,7 +2,6 @@
 id: kjnsbqc6
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/deck-tech-with-pedro-carvalho-blue-green-infect
 title: 'Deck Tech with Pedro Carvalho: Blue-Green Infect'
 published: '2015-10-31'
 column_slug: null

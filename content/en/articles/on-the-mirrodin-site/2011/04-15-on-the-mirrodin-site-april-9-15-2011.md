@@ -2,7 +2,6 @@
 id: ahpbzazx
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/04-15-on-the-mirrodin-site-april-9-15-2011
 title: 'On the Mirrodin Site: April 9-15, 2011'
 published: '2011-04-15'
 column_slug: on-the-mirrodin-site

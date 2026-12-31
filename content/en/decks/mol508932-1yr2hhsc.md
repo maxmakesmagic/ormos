@@ -2,7 +2,6 @@
 id: 1yr2hhsc
 kind: deck
 lang: en
-path: /en/decks/mol508932-1yr2hhsc
 title: Magic Online Premier Event Top 8 Decklists (mol508932)
 published: null
 event_code: null

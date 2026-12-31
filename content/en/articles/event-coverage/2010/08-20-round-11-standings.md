@@ -2,7 +2,6 @@
 id: pkg6f5yw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-round-11-standings
 title: Round 11 Standings
 published: '2010-08-20'
 column_slug: event-coverage

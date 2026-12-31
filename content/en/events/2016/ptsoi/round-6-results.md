@@ -2,7 +2,6 @@
 id: bckatp8n
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-04-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7xsazhye
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/feature-the-top-4-teams-player-profiles
 title: 'Feature: The Top 4 Teams/Player Profiles'
 published: null
 column_slug: null

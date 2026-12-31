@@ -2,7 +2,6 @@
 id: 08k3tey2
 kind: event
 lang: nl
-path: /nl/events/2008/gpden08/2008-grand-prixdenver-round-8-results
 title: 2008 Grand Prix–Denver Round 8 Results
 published: null
 column_slug: null

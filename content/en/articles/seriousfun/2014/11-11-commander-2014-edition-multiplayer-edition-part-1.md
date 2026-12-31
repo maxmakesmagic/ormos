@@ -2,7 +2,6 @@
 id: s4mgazkd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/11-11-commander-2014-edition-multiplayer-edition-part-1
 title: 'Commander (2014 Edition): Multiplayer Edition, Part 1'
 published: '2014-11-11'
 column_slug: seriousfun

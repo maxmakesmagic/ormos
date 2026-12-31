@@ -2,7 +2,6 @@
 id: b82p655q
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-round-12-standings
 title: Round 12 Standings
 published: '2004-03-21'
 column_slug: event-coverage

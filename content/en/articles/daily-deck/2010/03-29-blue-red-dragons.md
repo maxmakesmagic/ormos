@@ -2,7 +2,6 @@
 id: rcp0p828
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-29-blue-red-dragons
 title: Blue-Red Dragons
 published: '2010-03-29'
 column_slug: daily-deck

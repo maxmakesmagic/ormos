@@ -2,7 +2,6 @@
 id: zh2gf8z1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/08-19-free-play
 title: Free Play
 published: '2002-08-19'
 column_slug: makingmagic

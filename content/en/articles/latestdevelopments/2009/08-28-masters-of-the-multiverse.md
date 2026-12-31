@@ -2,7 +2,6 @@
 id: 5a6wf2jf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/08-28-masters-of-the-multiverse
 title: Masters of the Multiverse
 published: '2009-08-28'
 column_slug: latestdevelopments

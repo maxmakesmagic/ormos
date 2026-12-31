@@ -2,7 +2,6 @@
 id: wgbnsjg5
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/kolaghans-command-spotlight-whats-the-play
 title: 'Kolaghan''s Command Spotlight: "What''s The Play?"'
 published: '2015-06-20'
 column_slug: null

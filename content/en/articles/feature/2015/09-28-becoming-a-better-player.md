@@ -2,7 +2,6 @@
 id: 79qrjwhm
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-28-becoming-a-better-player
 title: Becoming a Better Player
 published: '2015-09-28'
 column_slug: feature

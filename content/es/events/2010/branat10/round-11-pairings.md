@@ -2,7 +2,6 @@
 id: katy1rxy
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-09-19'
 column_slug: null

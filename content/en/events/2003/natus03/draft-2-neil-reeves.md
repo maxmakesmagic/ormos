@@ -2,7 +2,6 @@
 id: 8nabc4s3
 kind: event
 lang: en
-path: /en/events/2003/natus03/draft-2-neil-reeves
 title: 'Draft 2: Neil Reeves'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6eb8stks
 kind: article
 lang: en
-path: /en/articles/feature/2018/08-10-almost-there-green-white-cats
 title: 'Almost There: Green-White Cats'
 published: '2018-08-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: retg6gd7
 kind: deck
 lang: en
-path: /en/decks/mol336734-retg6gd7
 title: Magic Online Premier Event Top 8 Decklists (mol336734)
 published: null
 event_code: null

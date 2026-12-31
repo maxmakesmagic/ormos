@@ -2,7 +2,6 @@
 id: fxbjsy28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-28-day-2-coverage-of-grand-prix-niigata
 title: Day 2 Coverage of Grand Prix Niigata
 published: '2009-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6tw5jd1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-09-magic-online-community-cup-touring-seattle
 title: 'Magic Online Community Cup: Touring Seattle'
 published: '2010-06-09'
 column_slug: event-coverage

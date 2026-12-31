@@ -2,7 +2,6 @@
 id: cvz24rg0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-26-elves
 title: Elves!
 published: '2009-03-26'
 column_slug: daily-deck

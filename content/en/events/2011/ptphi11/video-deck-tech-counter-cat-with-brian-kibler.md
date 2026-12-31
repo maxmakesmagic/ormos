@@ -2,7 +2,6 @@
 id: 0feqwtka
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-counter-cat-with-brian-kibler
 title: 'Video Deck Tech: Counter-Cat with Brian Kibler'
 published: '2011-09-03'
 column_slug: null

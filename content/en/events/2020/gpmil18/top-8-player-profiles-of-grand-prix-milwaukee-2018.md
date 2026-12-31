@@ -2,7 +2,6 @@
 id: 1rhv1pwd
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/top-8-player-profiles-of-grand-prix-milwaukee-2018
 title: Top 8 Player Profiles of Grand Prix Milwaukee 2018
 published: '2018-11-18'
 column_slug: null

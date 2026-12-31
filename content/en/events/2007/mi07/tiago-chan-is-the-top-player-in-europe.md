@@ -2,7 +2,6 @@
 id: vq8070na
 kind: event
 lang: en
-path: /en/events/2007/mi07/tiago-chan-is-the-top-player-in-europe
 title: Tiago Chan is the Top Player in Europe!
 published: '2007-07-19'
 column_slug: null

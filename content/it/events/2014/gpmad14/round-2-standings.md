@@ -2,7 +2,6 @@
 id: cbdtwp73
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-11-15'
 column_slug: null

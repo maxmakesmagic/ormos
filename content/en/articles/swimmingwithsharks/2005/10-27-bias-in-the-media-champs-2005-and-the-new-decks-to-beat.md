@@ -2,7 +2,6 @@
 id: fvrw98zn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/10-27-bias-in-the-media-champs-2005-and-the-new-decks-to-beat
 title: 'Bias in the Media: Champs 2005 and the New Decks to Beat'
 published: '2005-10-27'
 column_slug: swimmingwithsharks

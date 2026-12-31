@@ -2,7 +2,6 @@
 id: e9xsqt0f
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-13-standings
 title: Round 13 Standings
 published: '2018-10-04'
 column_slug: null

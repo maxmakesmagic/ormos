@@ -2,7 +2,6 @@
 id: cxyajr9j
 kind: event
 lang: it
-path: /it/events/2015/ptori/current-standings
 title: CURRENT STANDINGS
 published: '2015-07-31'
 column_slug: null

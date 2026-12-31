@@ -2,7 +2,6 @@
 id: dpknzqz0
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-05-ranking-sand-box
 title: Ranking Sand box
 published: '2013-07-05'
 column_slug: arcana

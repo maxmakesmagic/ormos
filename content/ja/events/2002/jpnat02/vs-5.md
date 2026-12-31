@@ -2,7 +2,6 @@
 id: ey9asb88
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/vs-5
 title: 準々決勝 中野圭貴 vs. 佐々木佑介
 published: null
 column_slug: null

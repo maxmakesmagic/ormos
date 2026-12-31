@@ -2,7 +2,6 @@
 id: wp7vwmd8
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-18-tempting-fate
 title: '2008 Worlds Round 18: Tempting Fate'
 published: null
 column_slug: null

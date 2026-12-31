@@ -2,7 +2,6 @@
 id: ae1v24ct
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-19-new-phyrexia-event-decks-deck-lists
 title: 'New Phyrexia Event Decks: Deck Lists'
 published: '2011-05-19'
 column_slug: arcana

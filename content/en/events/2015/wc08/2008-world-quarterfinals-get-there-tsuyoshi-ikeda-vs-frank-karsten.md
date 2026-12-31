@@ -2,7 +2,6 @@
 id: t93nxt5q
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-quarterfinals-get-there-tsuyoshi-ikeda-vs-frank-karsten
 title: '2008 WORLD QUARTERFINALS: GET THERE - TSUYOSHI IKEDA VS FRANK KARSTEN'
 published: '2008-12-14'
 column_slug: null

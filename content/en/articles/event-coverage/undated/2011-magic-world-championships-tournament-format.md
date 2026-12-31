@@ -2,7 +2,6 @@
 id: 530x7saf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-magic-world-championships-tournament-format
 title: 2011 Magic World Championships Tournament Format
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 57zekbnp
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-01-07'
 column_slug: null

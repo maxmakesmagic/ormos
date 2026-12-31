@@ -2,7 +2,6 @@
 id: 8318jwrb
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-6-feature-match-ryan-luo-abzan-aggro-vs-li-bo-abzan-control
 title: 'Round 6 Feature Match: Ryan Luo (Abzan Aggro) vs. Li Bo (Abzan Control)'
 published: '2015-05-16'
 column_slug: null

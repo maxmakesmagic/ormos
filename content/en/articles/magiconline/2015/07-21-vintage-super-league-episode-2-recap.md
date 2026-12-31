@@ -2,7 +2,6 @@
 id: 5a2ffmn3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-21-vintage-super-league-episode-2-recap
 title: Vintage Super League Episode 2 Recap
 published: '2015-07-21'
 column_slug: magiconline

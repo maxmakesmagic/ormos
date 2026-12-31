@@ -2,7 +2,6 @@
 id: wsnb6atc
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-31-round-12-standings
 title: Round 12 Standings
 published: '2002-03-31'
 column_slug: event-coverage

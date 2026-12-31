@@ -2,7 +2,6 @@
 id: r5kxzjxe
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-02-welcome-to-vesuva-2
 title: Welcome to Vesuva
 published: '2009-09-02'
 column_slug: arcana

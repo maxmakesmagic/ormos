@@ -2,7 +2,6 @@
 id: 8gad2zfe
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-07-wizards-asks-6-7-2011
 title: 'Wizards Asks: 6/7/2011'
 published: '2011-06-07'
 column_slug: feature

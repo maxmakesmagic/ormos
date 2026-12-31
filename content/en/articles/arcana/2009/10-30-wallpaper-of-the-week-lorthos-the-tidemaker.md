@@ -2,7 +2,6 @@
 id: 6frffszx
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-30-wallpaper-of-the-week-lorthos-the-tidemaker
 title: 'Wallpaper of the Week: Lorthos, the Tidemaker'
 published: '2009-10-30'
 column_slug: arcana

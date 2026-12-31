@@ -2,7 +2,6 @@
 id: 4eksw5gt
 kind: event
 lang: en
-path: /en/events/2003/gpno03/semifinal-eugene-harvey-vs-mike-pustilnik
 title: 'Semifinal: Eugene Harvey vs. Mike Pustilnik'
 published: null
 column_slug: null

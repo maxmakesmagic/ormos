@@ -2,7 +2,6 @@
 id: hxvkhf0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-14-pairings-2
 title: Round 14 Pairings
 published: '2003-02-23'
 column_slug: event-coverage

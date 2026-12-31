@@ -2,7 +2,6 @@
 id: 2n05mssk
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2014-11-14/pauper-daily
 title: Pauper Daily
 published: '2014-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 87m3349c
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-12-standings
 title: Round 12 Standings
 published: '2006-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zrhjy0x9
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/08-23-zombies-rising-to-tier-one
 title: Zombies Rising (to Tier One)
 published: '2012-08-23'
 column_slug: perilous-research

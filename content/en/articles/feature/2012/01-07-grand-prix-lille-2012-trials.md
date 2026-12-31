@@ -2,7 +2,6 @@
 id: 429y7sj1
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-07-grand-prix-lille-2012-trials
 title: Grand Prix Lille 2012 Trials
 published: '2012-01-07'
 column_slug: feature

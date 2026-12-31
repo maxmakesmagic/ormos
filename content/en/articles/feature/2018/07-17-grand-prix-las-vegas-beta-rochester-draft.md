@@ -2,7 +2,6 @@
 id: hgnr4pyq
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-17-grand-prix-las-vegas-beta-rochester-draft
 title: Grand Prix Las Vegas Beta Rochester Draft
 published: '2018-07-17'
 column_slug: feature

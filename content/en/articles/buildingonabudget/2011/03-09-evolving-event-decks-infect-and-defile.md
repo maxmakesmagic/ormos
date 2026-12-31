@@ -2,7 +2,6 @@
 id: 3hyzqvr2
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/03-09-evolving-event-decks-infect-and-defile
 title: 'Evolving Event Decks: Infect and Defile'
 published: '2011-03-09'
 column_slug: buildingonabudget

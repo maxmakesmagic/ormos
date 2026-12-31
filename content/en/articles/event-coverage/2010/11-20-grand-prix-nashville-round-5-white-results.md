@@ -2,7 +2,6 @@
 id: n5p2v7pw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-5-white-results
 title: Grand Prix-Nashville Round 5 White Results
 published: '2010-11-20'
 column_slug: event-coverage

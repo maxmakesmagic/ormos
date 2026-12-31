@@ -2,7 +2,6 @@
 id: hpfq6h0d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-27-monstrous-red-green
 title: Monstrous Red-Green
 published: '2013-12-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: qe29d41q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-1-standings
 title: Round 1 Standings
 published: '2006-11-11'
 column_slug: event-coverage

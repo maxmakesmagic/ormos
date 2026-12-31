@@ -2,7 +2,6 @@
 id: a5b6p3n0
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-23-sketches-silent-arbiter
 title: 'Sketches: Silent Arbiter'
 published: '2004-06-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: trx5vakr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-2-pairings
 title: Round 2 Pairings
 published: '2002-10-18'
 column_slug: event-coverage

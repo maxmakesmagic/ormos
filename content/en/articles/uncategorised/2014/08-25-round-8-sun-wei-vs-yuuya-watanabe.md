@@ -2,7 +2,6 @@
 id: p24we7p6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-25-round-8-sun-wei-vs-yuuya-watanabe
 title: 'ROUND 8: SUN WEI VS. YUUYA WATANABE'
 published: '2014-08-25'
 column_slug: uncategorised

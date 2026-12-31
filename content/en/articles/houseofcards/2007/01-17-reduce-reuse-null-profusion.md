@@ -2,7 +2,6 @@
 id: 0402e2bs
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/01-17-reduce-reuse-null-profusion
 title: Reduce, Reuse, Null Profusion
 published: '2007-01-17'
 column_slug: houseofcards

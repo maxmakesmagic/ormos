@@ -2,7 +2,6 @@
 id: vhkqqnhe
 kind: event
 lang: dan
-path: /dan/events/2015/gpmem15/grand-prix-trial-winners
 title: Grand Prix Trial Winners
 published: '2015-02-21'
 column_slug: null

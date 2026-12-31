@@ -2,7 +2,6 @@
 id: v8hd7ep4
 kind: event
 lang: en
-path: /en/events/2016/gplil16/quick-question-seen-anything-interesting
 title: 'Quick Question: Seen Anything Interesting?'
 published: '2016-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cgyh5kpz
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2003/02-27-standard-decklists
 title: Standard Decklists
 published: '2003-02-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0dn68hq9
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/7-ayumi-gundan-vs-i-blame-bung
 title: 'ラウンド 7: Ayumi Gundan vs. I Blame Bung'
 published: null
 column_slug: null

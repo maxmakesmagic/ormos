@@ -2,7 +2,6 @@
 id: r45x2f55
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/07-14-phylactery-lich
 title: Phylactery Lich
 published: '2010-07-14'
 column_slug: buildingonabudget

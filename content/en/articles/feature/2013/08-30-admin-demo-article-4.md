@@ -2,7 +2,6 @@
 id: 8wsm7s1t
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-admin-demo-article-4
 title: Admin Demo Article 4
 published: '2013-08-30'
 column_slug: feature

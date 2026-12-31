@@ -2,7 +2,6 @@
 id: ex9b2jn2
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-4-results
 title: Grand Prix Strasbourg Round 4 Results
 published: '2013-04-13'
 column_slug: null

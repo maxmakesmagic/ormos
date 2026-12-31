@@ -2,7 +2,6 @@
 id: br92bzjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-semifinals
 title: 'Semifinals:'
 published: '2004-02-28'
 column_slug: event-coverage

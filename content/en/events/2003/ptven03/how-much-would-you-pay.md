@@ -2,7 +2,6 @@
 id: f73gpfsb
 kind: event
 lang: en
-path: /en/events/2003/ptven03/how-much-would-you-pay
 title: How Much Would You Pay?
 published: null
 column_slug: null

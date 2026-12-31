@@ -2,7 +2,6 @@
 id: 6gjgxas2
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/12-01-le-deuxieme-jour-se-leve-sur-reims
 title: Le deuxième jour se lève sur Reims
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mzhr1fnm
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-08-magic-origins-release-notes
 title: Magic Origins Release Notes
 published: '2015-07-08'
 column_slug: feature

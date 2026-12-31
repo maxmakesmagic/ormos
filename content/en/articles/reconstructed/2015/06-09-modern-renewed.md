@@ -2,7 +2,6 @@
 id: q6pt6abe
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/06-09-modern-renewed
 title: Modern, Renewed
 published: '2015-06-09'
 column_slug: reconstructed

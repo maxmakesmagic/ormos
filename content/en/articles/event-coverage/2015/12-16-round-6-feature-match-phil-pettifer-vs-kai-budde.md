@@ -2,7 +2,6 @@
 id: cegpfw64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-phil-pettifer-vs-kai-budde
 title: 'Round 6 Feature Match: Phil Pettifer vs. Kai Budde'
 published: '2015-12-16'
 column_slug: event-coverage

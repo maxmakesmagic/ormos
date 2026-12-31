@@ -2,7 +2,6 @@
 id: 1x4rcqcz
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-04-18/modern-challenge
 title: Modern Challenge
 published: '2022-04-18'
 column_slug: null

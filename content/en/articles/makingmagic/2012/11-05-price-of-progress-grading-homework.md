@@ -2,7 +2,6 @@
 id: h4gj08kw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-05-price-of-progress-grading-homework
 title: 'Price of Progress: Grading Homework'
 published: '2012-11-05'
 column_slug: makingmagic

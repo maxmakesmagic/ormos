@@ -2,7 +2,6 @@
 id: vnzx8zzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-01-round-12-pairings
 title: Round 12 Pairings
 published: '2008-06-01'
 column_slug: event-coverage

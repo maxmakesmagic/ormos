@@ -2,7 +2,6 @@
 id: 1e2q25tk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-14-final-standings
 title: Final Standings
 published: '2003-09-14'
 column_slug: event-coverage

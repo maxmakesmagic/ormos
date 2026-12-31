@@ -2,7 +2,6 @@
 id: jvfvw909
 kind: event
 lang: sna
-path: /sna/events/2004/gpoka04/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

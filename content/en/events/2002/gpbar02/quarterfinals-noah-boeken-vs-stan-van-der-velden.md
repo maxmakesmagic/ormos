@@ -2,7 +2,6 @@
 id: wq297m23
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/quarterfinals-noah-boeken-vs-stan-van-der-velden
 title: 'Quarterfinals: Noah Boeken vs. Stan van der Velden'
 published: null
 column_slug: null

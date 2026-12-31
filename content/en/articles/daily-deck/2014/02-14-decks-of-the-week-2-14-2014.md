@@ -2,7 +2,6 @@
 id: 5em0h50j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-14-decks-of-the-week-2-14-2014
 title: 'Decks of the Week: 2/14/2014'
 published: '2014-02-14'
 column_slug: daily-deck

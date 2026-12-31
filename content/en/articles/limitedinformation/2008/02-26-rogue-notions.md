@@ -2,7 +2,6 @@
 id: 32y0sprv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/02-26-rogue-notions
 title: Rogue Notions
 published: '2008-02-26'
 column_slug: limitedinformation

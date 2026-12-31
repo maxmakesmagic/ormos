@@ -2,7 +2,6 @@
 id: rpdgr95p
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/09-02-cas-pratiques-de-distributions-de-claques
 title: Cas pratiques de distributions de claques
 published: '2006-09-02'
 column_slug: academy

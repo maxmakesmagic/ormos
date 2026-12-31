@@ -2,7 +2,6 @@
 id: tr9qg1fw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-deutsche-magic-meisterschaft-2001
 title: Deutsche Magic Meisterschaft 2001
 published: '2015-09-02'
 column_slug: event-coverage

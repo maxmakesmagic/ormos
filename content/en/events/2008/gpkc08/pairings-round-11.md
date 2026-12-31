@@ -2,7 +2,6 @@
 id: yayxwn4k
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/pairings-round-11
 title: Pairings Round 11
 published: '2008-10-18'
 column_slug: null

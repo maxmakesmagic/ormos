@@ -2,7 +2,6 @@
 id: fnyhpw9m
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/10-24-forest-for-the-trees
 title: Forest for the Trees
 published: '2002-10-24'
 column_slug: houseofcards

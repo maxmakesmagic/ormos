@@ -2,7 +2,6 @@
 id: ay2ff2az
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/09-20-aura-of-superiority
 title: Aura of Superiority
 published: '2005-09-20'
 column_slug: limitedinformation

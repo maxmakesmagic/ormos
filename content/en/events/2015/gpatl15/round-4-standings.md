@@ -2,7 +2,6 @@
 id: 7r4z87ff
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-11-15'
 column_slug: null

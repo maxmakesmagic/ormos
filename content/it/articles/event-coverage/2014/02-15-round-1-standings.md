@@ -2,7 +2,6 @@
 id: tfekq2cn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-1-standings
 title: Round 1 Standings
 published: '2014-02-15'
 column_slug: event-coverage

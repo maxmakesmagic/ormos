@@ -2,7 +2,6 @@
 id: aafr5aag
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/07-07-a-surprising-premiere
 title: A Surprising Premiere
 published: '2005-07-07'
 column_slug: swimmingwithsharks

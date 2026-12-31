@@ -2,7 +2,6 @@
 id: 1hjs3ggq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grudge-match-iv-results
 title: Grudge Match IV Results
 published: '2002-06-30'
 column_slug: event-coverage

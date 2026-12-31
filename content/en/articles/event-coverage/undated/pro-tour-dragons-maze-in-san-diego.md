@@ -2,7 +2,6 @@
 id: gpc51dbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dragons-maze-in-san-diego
 title: Pro Tour Dragon's Maze in San Diego
 published: null
 column_slug: event-coverage

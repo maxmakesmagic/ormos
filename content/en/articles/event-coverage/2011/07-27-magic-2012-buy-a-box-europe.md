@@ -2,7 +2,6 @@
 id: m8xf4xr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe
 title: Magic 2012 Buy-a-Box Europe
 published: '2011-07-27'
 column_slug: event-coverage

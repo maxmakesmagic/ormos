@@ -2,7 +2,6 @@
 id: kg1eh713
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2019-10-13/vintage-challenge
 title: Vintage Challenge
 published: '2019-10-13'
 column_slug: null

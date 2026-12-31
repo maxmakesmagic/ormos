@@ -2,7 +2,6 @@
 id: jk5vdgvg
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2014-07-07/modern-premier
 title: Modern Premier
 published: '2014-07-07'
 column_slug: null

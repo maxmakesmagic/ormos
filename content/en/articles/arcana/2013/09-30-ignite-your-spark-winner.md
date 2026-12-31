@@ -2,7 +2,6 @@
 id: kfrjan7e
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-30-ignite-your-spark-winner
 title: Ignite Your Spark Winner
 published: '2013-09-30'
 column_slug: arcana

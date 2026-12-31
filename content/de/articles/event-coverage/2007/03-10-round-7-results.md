@@ -2,7 +2,6 @@
 id: 2b9aer5d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-10-round-7-results
 title: Round 7 Results
 published: '2007-03-10'
 column_slug: event-coverage

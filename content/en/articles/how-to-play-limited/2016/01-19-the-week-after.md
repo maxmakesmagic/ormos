@@ -2,7 +2,6 @@
 id: t98ravjs
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/01-19-the-week-after
 title: The Week After
 published: '2016-01-19'
 column_slug: how-to-play-limited

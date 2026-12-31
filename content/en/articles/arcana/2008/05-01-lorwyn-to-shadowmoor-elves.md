@@ -2,7 +2,6 @@
 id: 1m7etf11
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-01-lorwyn-to-shadowmoor-elves
 title: 'Lorwyn to Shadowmoor: Elves'
 published: '2008-05-01'
 column_slug: arcana

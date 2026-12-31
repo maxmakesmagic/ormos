@@ -2,7 +2,6 @@
 id: vgjvafn5
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

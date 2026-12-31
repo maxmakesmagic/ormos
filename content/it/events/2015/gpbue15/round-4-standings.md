@@ -2,7 +2,6 @@
 id: 8na969j6
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-06-27'
 column_slug: null

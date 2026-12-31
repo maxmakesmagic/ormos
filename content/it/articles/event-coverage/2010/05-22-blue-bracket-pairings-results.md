@@ -2,7 +2,6 @@
 id: h3k7g5yb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-22-blue-bracket-pairings-results
 title: Blue Bracket - Pairings & Results
 published: '2010-05-22'
 column_slug: event-coverage

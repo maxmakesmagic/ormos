@@ -2,7 +2,6 @@
 id: 3hfg5ew4
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-08-sealed-pool-procedure-update-starting-with-gp-sydney-and-gp-madison
 title: Sealed Pool Procedure Update Starting with GP Sydney and GP Madison
 published: '2015-10-08'
 column_slug: feature

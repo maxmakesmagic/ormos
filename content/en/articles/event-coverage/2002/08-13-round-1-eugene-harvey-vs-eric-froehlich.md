@@ -2,7 +2,6 @@
 id: y8738q1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-1-eugene-harvey-vs-eric-froehlich
 title: 'Round 1: Eugene Harvey vs. Eric Froehlich'
 published: '2002-08-13'
 column_slug: event-coverage

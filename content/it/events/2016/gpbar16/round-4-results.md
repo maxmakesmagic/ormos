@@ -2,7 +2,6 @@
 id: rvvee6by
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-04-16'
 column_slug: null

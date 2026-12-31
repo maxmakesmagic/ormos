@@ -2,7 +2,6 @@
 id: t75hxwbg
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-16-izzet-time-yet
 title: Izzet Time Yet?
 published: '2006-01-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m0yfc0ga
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-26-divining-flavor
 title: Divining Flavor
 published: '2014-03-26'
 column_slug: feature

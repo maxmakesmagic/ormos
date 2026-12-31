@@ -2,7 +2,6 @@
 id: 1r9bbcgn
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-04-14/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-04-14'
 column_slug: null

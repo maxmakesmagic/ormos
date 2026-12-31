@@ -2,7 +2,6 @@
 id: eg59fgex
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-12-results-2
 title: Round 12 Results
 published: null
 column_slug: null

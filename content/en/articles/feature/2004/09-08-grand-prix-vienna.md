@@ -2,7 +2,6 @@
 id: 2sfw9efs
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-08-grand-prix-vienna
 title: Grand Prix - Vienna
 published: '2004-09-08'
 column_slug: feature

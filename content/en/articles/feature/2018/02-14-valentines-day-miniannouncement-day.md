@@ -2,7 +2,6 @@
 id: ssrk099x
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-14-valentines-day-miniannouncement-day
 title: Valentine's Day Mini–Announcement Day
 published: '2018-02-14'
 column_slug: feature

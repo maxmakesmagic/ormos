@@ -2,7 +2,6 @@
 id: hykcpwz2
 kind: event
 lang: nl
-path: /nl/events/2013/gppor13/grand-prix-portland-round-4-standings
 title: Grand Prix Portland Round 4 Standings
 published: '2013-05-11'
 column_slug: null

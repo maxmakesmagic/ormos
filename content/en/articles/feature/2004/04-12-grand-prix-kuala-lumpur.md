@@ -2,7 +2,6 @@
 id: 3s2qpmvt
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-12-grand-prix-kuala-lumpur
 title: Grand Prix - Kuala Lumpur
 published: '2004-04-12'
 column_slug: feature

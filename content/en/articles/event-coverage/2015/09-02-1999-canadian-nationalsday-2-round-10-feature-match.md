@@ -2,7 +2,6 @@
 id: zawrec8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsday-2-round-10-feature-match
 title: 1999 Canadian NationalsDay 2 Round 10 Feature Match
 published: '2015-09-02'
 column_slug: event-coverage

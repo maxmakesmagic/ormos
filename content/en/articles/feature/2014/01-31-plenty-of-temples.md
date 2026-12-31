@@ -2,7 +2,6 @@
 id: pwn5jp0x
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-31-plenty-of-temples
 title: Plenty of Temples
 published: '2014-01-31'
 column_slug: feature

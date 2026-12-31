@@ -2,7 +2,6 @@
 id: se42027v
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-1-player-list
 title: Round 1 Player List
 published: null
 column_slug: null

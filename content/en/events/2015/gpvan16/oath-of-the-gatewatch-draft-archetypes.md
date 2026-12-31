@@ -2,7 +2,6 @@
 id: 1p3erkf2
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/oath-of-the-gatewatch-draft-archetypes
 title: Oath of the Gatewatch Draft Archetypes
 published: '2016-01-31'
 column_slug: null

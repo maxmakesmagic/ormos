@@ -2,7 +2,6 @@
 id: s38em4ta
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/03-11-this-is-madness
 title: This Is Madness
 published: '2016-03-11'
 column_slug: top-decks

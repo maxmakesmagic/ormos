@@ -2,7 +2,6 @@
 id: qk2f8mmj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-27-extremely-lost
 title: Extremely Lost
 published: '2012-02-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2d7z1hp1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-ryan-fuller-vs-noah-boeken
 title: 'Round 7 Feature Match: Ryan Fuller vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

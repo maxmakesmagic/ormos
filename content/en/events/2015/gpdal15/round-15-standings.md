@@ -2,7 +2,6 @@
 id: 5eg9avyz
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-07-26'
 column_slug: null

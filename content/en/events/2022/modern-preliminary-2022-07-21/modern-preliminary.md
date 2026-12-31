@@ -2,7 +2,6 @@
 id: 51w9cmfx
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-07-21/modern-preliminary
 title: Modern Preliminary
 published: '2022-07-21'
 column_slug: null

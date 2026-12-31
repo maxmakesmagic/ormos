@@ -2,7 +2,6 @@
 id: 53v35pp6
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-16-graveyard-order
 title: Graveyard Order
 published: '2002-05-16'
 column_slug: arcana

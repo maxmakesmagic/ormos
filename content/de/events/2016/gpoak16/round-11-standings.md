@@ -2,7 +2,6 @@
 id: 65hxw851
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-01-10'
 column_slug: null

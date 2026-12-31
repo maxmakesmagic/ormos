@@ -2,7 +2,6 @@
 id: cw4qxx8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-16-saturday-5-30-p-m-drafting-with-jonathan-melamed
 title: Saturday, 5:30 p.m. - Drafting with Jonathan Melamed
 published: '2011-09-16'
 column_slug: event-coverage

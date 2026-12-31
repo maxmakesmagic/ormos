@@ -2,7 +2,6 @@
 id: 6bthkk6s
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-01-statement-on-march-of-the-machine-artwork-for-phyrexian-archivist
 title: Statement on March of the Machine Artwork for Phyrexian Archivist
 published: '2023-12-01'
 column_slug: announcements

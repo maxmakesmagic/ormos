@@ -2,7 +2,6 @@
 id: dqkxtmm9
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-15-carlos-eduardo-romao-vs-peter-myrvig
 title: 'Round 15: Carlos Eduardo Romao vs. Peter Myrvig'
 published: null
 column_slug: null

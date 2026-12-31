@@ -2,7 +2,6 @@
 id: ahfc3w42
 kind: event
 lang: en
-path: /en/events/2020/sealed-war-block-finals-2019-05-08/sealed-war-block-finals
 title: Sealed WAR Block Finals
 published: '2019-05-08'
 column_slug: null

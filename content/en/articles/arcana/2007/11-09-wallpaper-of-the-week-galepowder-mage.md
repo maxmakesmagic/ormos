@@ -2,7 +2,6 @@
 id: mrbvnxak
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-09-wallpaper-of-the-week-galepowder-mage
 title: 'Wallpaper of the Week: Galepowder Mage'
 published: '2007-11-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: rn50e3e6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-top-8-decks
 title: Top 8 Decks
 published: '2010-08-29'
 column_slug: event-coverage

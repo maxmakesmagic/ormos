@@ -2,7 +2,6 @@
 id: zk5z3pn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-draft-1-pods
 title: Draft 1 Pods
 published: '2003-04-13'
 column_slug: event-coverage

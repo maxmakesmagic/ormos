@@ -2,7 +2,6 @@
 id: ety3nkvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-2-raphael-levy-vs-jeff-cunningham
 title: 'Round 2: Raphael Levy vs Jeff Cunningham'
 published: '2002-05-03'
 column_slug: event-coverage

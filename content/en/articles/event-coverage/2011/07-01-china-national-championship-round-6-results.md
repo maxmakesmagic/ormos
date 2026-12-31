@@ -2,7 +2,6 @@
 id: 04v47ytn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-6-results
 title: China National Championship Round 6 Results
 published: '2011-07-01'
 column_slug: event-coverage

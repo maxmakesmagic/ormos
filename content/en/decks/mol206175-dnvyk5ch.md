@@ -2,7 +2,6 @@
 id: dnvyk5ch
 kind: deck
 lang: en
-path: /en/decks/mol206175-dnvyk5ch
 title: Magic Online Premier Event Top 8 Decklists (mol206175)
 published: null
 event_code: null

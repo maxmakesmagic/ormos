@@ -2,7 +2,6 @@
 id: mtha9w19
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-18-going-big
 title: Going Big
 published: '2014-04-18'
 column_slug: daily-deck

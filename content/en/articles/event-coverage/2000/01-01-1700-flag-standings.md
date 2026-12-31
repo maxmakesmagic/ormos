@@ -2,7 +2,6 @@
 id: z1cn76cx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1700-flag-standings
 title: 1700 Flag Standings
 published: '2000-01-01'
 column_slug: event-coverage

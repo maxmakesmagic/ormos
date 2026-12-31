@@ -2,7 +2,6 @@
 id: mxab3j3c
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-09-alara-a-world-broken
 title: Alara, a World Broken
 published: '2008-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zq7b0s8m
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

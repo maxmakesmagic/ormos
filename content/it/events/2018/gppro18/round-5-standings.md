@@ -2,7 +2,6 @@
 id: r1zbvsx2
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-5-standings
 title: Round 5 Standings
 published: '2018-08-17'
 column_slug: null

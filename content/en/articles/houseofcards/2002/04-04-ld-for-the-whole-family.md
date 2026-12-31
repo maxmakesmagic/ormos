@@ -2,7 +2,6 @@
 id: 6sfv7t41
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/04-04-ld-for-the-whole-family
 title: LD for the Whole Family
 published: '2002-04-04'
 column_slug: houseofcards

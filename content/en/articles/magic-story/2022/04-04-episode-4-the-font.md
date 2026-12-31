@@ -2,7 +2,6 @@
 id: 8knnfzej
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/04-04-episode-4-the-font
 title: 'Episode 4: The Font'
 published: '2022-04-04'
 column_slug: magic-story

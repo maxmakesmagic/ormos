@@ -2,7 +2,6 @@
 id: p5x1qsmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-draft-illuminati-vs-les-plus-class
 title: 'Semifinal Draft: Illuminati vs. Les Plus Class'
 published: '2000-01-01'
 column_slug: event-coverage

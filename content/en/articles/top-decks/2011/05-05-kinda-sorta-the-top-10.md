@@ -2,7 +2,6 @@
 id: 45zq3zg9
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/05-05-kinda-sorta-the-top-10
 title: Kinda Sorta the Top 10
 published: '2011-05-05'
 column_slug: top-decks

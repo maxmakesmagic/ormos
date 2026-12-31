@@ -2,7 +2,6 @@
 id: 7gzwx039
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/02-04-black-to-the-drawing-board
 title: Black to the Drawing Board
 published: '2004-02-04'
 column_slug: learningcurve

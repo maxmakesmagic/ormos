@@ -2,7 +2,6 @@
 id: 1bxryfhq
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-15-syndicate-trafficker
 title: Syndicate Trafficker
 published: '2016-09-15'
 column_slug: card-preview

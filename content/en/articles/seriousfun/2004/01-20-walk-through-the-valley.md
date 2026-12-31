@@ -2,7 +2,6 @@
 id: 6hwy4e4b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/01-20-walk-through-the-valley
 title: Walk Through The Valley
 published: '2004-01-20'
 column_slug: seriousfun

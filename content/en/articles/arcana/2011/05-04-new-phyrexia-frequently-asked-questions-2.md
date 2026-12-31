@@ -2,7 +2,6 @@
 id: 7k5g7q1q
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-04-new-phyrexia-frequently-asked-questions-2
 title: New Phyrexia Frequently Asked Questions
 published: '2011-05-04'
 column_slug: arcana

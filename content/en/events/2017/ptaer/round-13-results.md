@@ -2,7 +2,6 @@
 id: svw0e7mw
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-02-04'
 column_slug: null

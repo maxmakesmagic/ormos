@@ -2,7 +2,6 @@
 id: wd04mk2f
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

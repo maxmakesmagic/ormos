@@ -2,7 +2,6 @@
 id: 6vkzfkpm
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/06-05-wallpaper-of-the-week-dark-confidant
 title: 'Wallpaper of the Week: Dark Confidant'
 published: '2013-06-05'
 column_slug: wallpapers

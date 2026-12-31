@@ -2,7 +2,6 @@
 id: vdjvgm18
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

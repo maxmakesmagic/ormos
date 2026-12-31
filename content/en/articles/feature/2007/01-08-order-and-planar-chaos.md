@@ -2,7 +2,6 @@
 id: 9g3dtm92
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-08-order-and-planar-chaos
 title: Order and (Planar) Chaos
 published: '2007-01-08'
 column_slug: feature

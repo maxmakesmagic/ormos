@@ -2,7 +2,6 @@
 id: awa3y5gd
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/building-the-deck-carlos-romao
 title: 'Building the deck: Carlos Romão'
 published: null
 column_slug: null

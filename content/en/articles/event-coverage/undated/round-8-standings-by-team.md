@@ -2,7 +2,6 @@
 id: 2b8wcsxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-standings-by-team
 title: Round 8 Standings (by Team)
 published: null
 column_slug: event-coverage

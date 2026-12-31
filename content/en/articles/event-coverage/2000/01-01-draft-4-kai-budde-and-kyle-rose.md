@@ -2,7 +2,6 @@
 id: f9n0z2f1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-kai-budde-and-kyle-rose
 title: 'Draft 4: Kai Budde and Kyle Rose'
 published: '2000-01-01'
 column_slug: event-coverage

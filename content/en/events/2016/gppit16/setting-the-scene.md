@@ -2,7 +2,6 @@
 id: xw1amx0z
 kind: event
 lang: en
-path: /en/events/2016/gppit16/setting-the-scene
 title: Setting the Scene
 published: '2016-06-25'
 column_slug: null

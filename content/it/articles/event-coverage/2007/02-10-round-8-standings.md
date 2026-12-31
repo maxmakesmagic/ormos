@@ -2,7 +2,6 @@
 id: gjwrr2mt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-10-round-8-standings
 title: Round 8 Standings
 published: '2007-02-10'
 column_slug: event-coverage

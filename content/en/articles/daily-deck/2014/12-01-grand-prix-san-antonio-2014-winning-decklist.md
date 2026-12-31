@@ -2,7 +2,6 @@
 id: qfw36fk6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-01-grand-prix-san-antonio-2014-winning-decklist
 title: GRAND PRIX SAN ANTONIO 2014 WINNING DECKLIST
 published: '2014-12-01'
 column_slug: daily-deck

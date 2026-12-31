@@ -2,7 +2,6 @@
 id: d4sxtsww
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-8-oliver-oks-vs
 title: 'Round 8: Oliver Oks（東京） vs. 中村 修平（大阪）'
 published: null
 column_slug: null

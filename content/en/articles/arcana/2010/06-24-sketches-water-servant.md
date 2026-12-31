@@ -2,7 +2,6 @@
 id: 0f5xgpq3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-24-sketches-water-servant
 title: 'Sketches: Water Servant'
 published: '2010-06-24'
 column_slug: arcana

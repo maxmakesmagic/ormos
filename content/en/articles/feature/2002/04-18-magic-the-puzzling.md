@@ -2,7 +2,6 @@
 id: 0429abze
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-18-magic-the-puzzling
 title: 'Magic: The Puzzling'
 published: '2002-04-18'
 column_slug: feature

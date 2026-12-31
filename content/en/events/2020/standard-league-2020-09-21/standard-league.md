@@ -2,7 +2,6 @@
 id: 6pvsqc1s
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-09-21/standard-league
 title: Standard League
 published: '2020-09-21'
 column_slug: null

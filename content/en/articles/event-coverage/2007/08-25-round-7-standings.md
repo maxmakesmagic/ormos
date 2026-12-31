@@ -2,7 +2,6 @@
 id: 6vpnzqd6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-25-round-7-standings
 title: Round 7 Standings
 published: '2007-08-25'
 column_slug: event-coverage

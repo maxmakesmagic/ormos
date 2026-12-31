@@ -2,7 +2,6 @@
 id: nyxc58et
 kind: article
 lang: en
-path: /en/articles/decks/2013/12-12-darin-minards-mostly-red-boros-burn
 title: Darin Minard's Mostly Red Boros Burn
 published: '2013-12-12'
 column_slug: decks

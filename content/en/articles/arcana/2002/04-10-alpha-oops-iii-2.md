@@ -2,7 +2,6 @@
 id: qqknw6wf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-10-alpha-oops-iii-2
 title: Alpha "Oops..." III
 published: '2002-04-10'
 column_slug: arcana

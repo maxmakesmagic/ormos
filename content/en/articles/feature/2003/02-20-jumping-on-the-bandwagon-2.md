@@ -2,7 +2,6 @@
 id: x6bhwvch
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-20-jumping-on-the-bandwagon-2
 title: Jumping On The Bandwagon
 published: '2003-02-20'
 column_slug: feature

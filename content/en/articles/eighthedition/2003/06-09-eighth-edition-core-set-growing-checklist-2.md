@@ -2,7 +2,6 @@
 id: t20vn7ba
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-09-eighth-edition-core-set-growing-checklist-2
 title: Eighth Edition Core Set Growing Checklist
 published: '2003-06-09'
 column_slug: eighthedition

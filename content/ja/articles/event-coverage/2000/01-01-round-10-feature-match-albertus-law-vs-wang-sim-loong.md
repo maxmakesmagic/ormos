@@ -2,7 +2,6 @@
 id: jvc6mzxm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-feature-match-albertus-law-vs-wang-sim-loong
 title: 'Round 10 Feature Match: Albertus Law vs. Wang,Sim Loong'
 published: '2000-01-01'
 column_slug: event-coverage

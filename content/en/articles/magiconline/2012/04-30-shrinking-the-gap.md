@@ -2,7 +2,6 @@
 id: ag9gmpwp
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/04-30-shrinking-the-gap
 title: Shrinking the Gap
 published: '2012-04-30'
 column_slug: magiconline

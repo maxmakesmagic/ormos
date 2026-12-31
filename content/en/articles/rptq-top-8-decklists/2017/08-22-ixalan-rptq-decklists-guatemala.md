@@ -2,7 +2,6 @@
 id: mmsmdpbp
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-guatemala
 title: Ixalan RPTQ Decklists Guatemala
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

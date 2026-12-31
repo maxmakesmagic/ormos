@@ -2,7 +2,6 @@
 id: ndgs02vn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/02-04-manastrike-bringing-the-art-of-magic-to-life
 title: 'ManaStrike: Bringing the Art of Magic to Life'
 published: '2020-02-04'
 column_slug: uncategorised

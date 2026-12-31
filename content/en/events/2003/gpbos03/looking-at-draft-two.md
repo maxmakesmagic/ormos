@@ -2,7 +2,6 @@
 id: vr27wm26
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/looking-at-draft-two
 title: Looking at Draft Two
 published: null
 column_slug: null

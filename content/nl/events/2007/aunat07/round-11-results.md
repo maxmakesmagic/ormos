@@ -2,7 +2,6 @@
 id: cs7mcerw
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rb9rwh77
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2020-04-17/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-04-17'
 column_slug: null

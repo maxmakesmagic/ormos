@@ -2,7 +2,6 @@
 id: 680w036z
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/11-23-grand-prix-kyoto-2013-round-3-pairings
 title: Grand Prix Kyoto 2013 Round 3 Pairings
 published: '2013-11-23'
 column_slug: event-coverage

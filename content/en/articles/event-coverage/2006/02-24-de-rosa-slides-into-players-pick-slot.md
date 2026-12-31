@@ -2,7 +2,6 @@
 id: vwawm4yc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-24-de-rosa-slides-into-players-pick-slot
 title: De Rosa Slides into Players' Pick Slot
 published: '2006-02-24'
 column_slug: event-coverage

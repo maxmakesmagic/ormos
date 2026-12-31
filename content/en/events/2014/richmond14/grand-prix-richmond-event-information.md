@@ -2,7 +2,6 @@
 id: h4bp2n98
 kind: event
 lang: en
-path: /en/events/2014/richmond14/grand-prix-richmond-event-information
 title: Grand Prix Richmond Event Information
 published: null
 column_slug: null

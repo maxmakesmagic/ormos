@@ -2,7 +2,6 @@
 id: 4a1tdwfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-deck-tech-green-blue-black-infect
 title: 'Video Deck Tech: Green-blue-black Infect'
 published: '2012-10-20'
 column_slug: event-coverage

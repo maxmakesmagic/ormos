@@ -2,7 +2,6 @@
 id: x9wep9yb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-6-pairings
 title: Round 6 Pairings
 published: '2004-07-24'
 column_slug: event-coverage

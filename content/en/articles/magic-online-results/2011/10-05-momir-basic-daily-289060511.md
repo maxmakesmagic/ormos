@@ -2,7 +2,6 @@
 id: tmtg538j
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/10-05-momir-basic-daily-289060511
 title: 'Momir Basic Daily #289060511'
 published: '2011-10-05'
 column_slug: magic-online-results

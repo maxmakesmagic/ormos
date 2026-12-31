@@ -2,7 +2,6 @@
 id: yz5cmkjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-round-13-its-time-to-choose-sides
 title: 'Pro Tour–Honolulu Round 13: It’s Time to Choose Sides'
 published: '2009-06-06'
 column_slug: event-coverage

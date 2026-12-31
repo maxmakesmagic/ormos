@@ -2,7 +2,6 @@
 id: 8fcjhaze
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-06-20'
 column_slug: null

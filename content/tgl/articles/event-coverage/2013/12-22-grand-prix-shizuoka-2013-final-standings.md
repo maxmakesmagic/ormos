@@ -2,7 +2,6 @@
 id: x00ryrzs
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-22-grand-prix-shizuoka-2013-final-standings
 title: Grand Prix Shizuoka 2013 Final Standings
 published: '2013-12-22'
 column_slug: event-coverage

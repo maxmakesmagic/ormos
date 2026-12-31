@@ -2,7 +2,6 @@
 id: ja8sfb5b
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-06-friday-nights-politics
 title: 'Friday Nights: "Politics"'
 published: '2013-11-06'
 column_slug: feature

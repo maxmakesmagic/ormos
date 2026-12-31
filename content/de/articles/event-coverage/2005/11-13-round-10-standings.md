@@ -2,7 +2,6 @@
 id: m6ca7d33
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-13-round-10-standings
 title: Round 10 Standings
 published: '2005-11-13'
 column_slug: event-coverage

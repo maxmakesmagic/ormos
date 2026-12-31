@@ -2,7 +2,6 @@
 id: 6a86vq57
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/06-08-narrowing-the-focus
 title: Narrowing the Focus
 published: '2004-06-08'
 column_slug: onlineandenjoyingit

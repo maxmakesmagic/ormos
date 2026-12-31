@@ -2,7 +2,6 @@
 id: kahaadr9
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-10-core-vore
 title: Core 'Vore
 published: '2009-12-10'
 column_slug: feature

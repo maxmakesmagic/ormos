@@ -2,7 +2,6 @@
 id: 0f3y99vs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-12-makihito-mihara-hall-of-famer
 title: Makihito Mihara, Hall of Famer
 published: '2014-08-12'
 column_slug: daily-deck

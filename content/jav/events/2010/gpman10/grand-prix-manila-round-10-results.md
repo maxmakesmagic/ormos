@@ -2,7 +2,6 @@
 id: cmw36q6y
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-10-results
 title: Grand Prix-Manila Round 10 Results
 published: '2010-06-12'
 column_slug: null

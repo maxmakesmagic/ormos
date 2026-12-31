@@ -2,7 +2,6 @@
 id: 1jvca0d5
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-2014-round-10-results
 title: Grand Prix Sacramento 2014 Round 10 Results
 published: '2014-01-18'
 column_slug: null

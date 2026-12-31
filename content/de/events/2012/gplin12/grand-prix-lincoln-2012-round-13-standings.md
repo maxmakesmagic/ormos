@@ -2,7 +2,6 @@
 id: cw4tqp2c
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-13-standings
 title: Grand Prix Lincoln 2012 - Round 13 Standings
 published: '2012-02-19'
 column_slug: null

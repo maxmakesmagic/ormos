@@ -2,7 +2,6 @@
 id: hvv57vxd
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-01-31'
 column_slug: null

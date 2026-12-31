@@ -2,7 +2,6 @@
 id: 79h0347k
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/01-10-2014-magic-online-championship-series
 title: 2014 Magic Online Championship Series
 published: '2014-01-10'
 column_slug: magiconline

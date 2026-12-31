@@ -2,7 +2,6 @@
 id: t9kf8ty1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-news-players-q-a-with-wizards-policy-makers
 title: 'News: Players'' Q&A with Wizards Policy-Makers'
 published: '2008-02-16'
 column_slug: event-coverage

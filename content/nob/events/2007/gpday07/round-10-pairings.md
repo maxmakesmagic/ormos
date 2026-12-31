@@ -2,7 +2,6 @@
 id: h1fnehz7
 kind: event
 lang: nob
-path: /nob/events/2007/gpday07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

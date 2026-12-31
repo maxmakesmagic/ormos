@@ -2,7 +2,6 @@
 id: vg2tp915
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-18-round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-04-18'
 column_slug: event-coverage

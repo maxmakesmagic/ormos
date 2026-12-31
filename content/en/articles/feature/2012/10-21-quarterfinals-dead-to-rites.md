@@ -2,7 +2,6 @@
 id: vk93jpjt
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-quarterfinals-dead-to-rites
 title: 'Quarterfinals: Dead to Rites'
 published: '2012-10-21'
 column_slug: feature

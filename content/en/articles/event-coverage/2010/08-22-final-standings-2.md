@@ -2,7 +2,6 @@
 id: y30j4mxj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-22-final-standings-2
 title: Final Standings
 published: '2010-08-22'
 column_slug: event-coverage

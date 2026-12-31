@@ -2,7 +2,6 @@
 id: kn0hz4ff
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

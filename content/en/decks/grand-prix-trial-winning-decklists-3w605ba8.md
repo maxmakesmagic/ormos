@@ -2,7 +2,6 @@
 id: 3w605ba8
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-3w605ba8
 title: Grand Prix Trial Winning Decklists
 published: 2015-06-27
 event_code: null

@@ -2,7 +2,6 @@
 id: zjt9bt7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-6-is-there-an-echo-in-here
 title: 'Round 6: Is There an Echo in Here?'
 published: '2006-10-20'
 column_slug: event-coverage

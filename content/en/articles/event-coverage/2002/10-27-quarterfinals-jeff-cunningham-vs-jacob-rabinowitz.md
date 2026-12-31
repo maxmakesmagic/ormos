@@ -2,7 +2,6 @@
 id: 8wvay6gw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-quarterfinals-jeff-cunningham-vs-jacob-rabinowitz
 title: 'Quarterfinals: Jeff Cunningham vs. Jacob Rabinowitz'
 published: '2002-10-27'
 column_slug: event-coverage

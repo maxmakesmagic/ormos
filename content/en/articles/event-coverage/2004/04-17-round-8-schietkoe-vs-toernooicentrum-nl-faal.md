@@ -2,7 +2,6 @@
 id: jxw8yhet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-8-schietkoe-vs-toernooicentrum-nl-faal
 title: 'Round 8: Schietkoe vs. Toernooicentrum.nl/faal'
 published: '2004-04-17'
 column_slug: event-coverage

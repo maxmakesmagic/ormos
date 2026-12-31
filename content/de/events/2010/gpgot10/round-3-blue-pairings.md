@@ -2,7 +2,6 @@
 id: 7sc7c4vg
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-3-blue-pairings
 title: Round 3 Blue Pairings
 published: '2010-08-28'
 column_slug: null

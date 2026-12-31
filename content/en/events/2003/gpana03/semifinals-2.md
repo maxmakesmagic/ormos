@@ -2,7 +2,6 @@
 id: m80r0tyr
 kind: event
 lang: en
-path: /en/events/2003/gpana03/semifinals-2
 title: 'Semifinals:'
 published: null
 column_slug: null

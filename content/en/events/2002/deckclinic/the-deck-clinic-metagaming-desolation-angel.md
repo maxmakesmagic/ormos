@@ -2,7 +2,6 @@
 id: ebj7mqt7
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/the-deck-clinic-metagaming-desolation-angel
 title: 'The Deck Clinic: Metagaming Desolation Angel'
 published: '2002-06-19'
 column_slug: null

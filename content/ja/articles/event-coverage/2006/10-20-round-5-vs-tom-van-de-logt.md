@@ -2,7 +2,6 @@
 id: 5fkzn4mn
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/10-20-round-5-vs-tom-van-de-logt
 title: 'Round 5: 中村 修平(大阪) vs. Tom van de Logt(オランダ)'
 published: '2006-10-20'
 column_slug: event-coverage

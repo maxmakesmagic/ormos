@@ -2,7 +2,6 @@
 id: c363qxgm
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-20-wallpaper-of-the-week-copper-leaf-angel
 title: 'Wallpaper of the Week: Copper-Leaf Angel'
 published: '2004-02-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m45e7dep
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-22-alpha-playtest-cards
 title: Alpha playtest cards
 published: '2003-05-22'
 column_slug: arcana

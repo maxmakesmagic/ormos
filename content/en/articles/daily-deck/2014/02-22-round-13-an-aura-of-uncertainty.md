@@ -2,7 +2,6 @@
 id: atyqd32r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-round-13-an-aura-of-uncertainty
 title: 'Round 13: An Aura of Uncertainty'
 published: '2014-02-22'
 column_slug: daily-deck

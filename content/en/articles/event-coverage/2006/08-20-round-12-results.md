@@ -2,7 +2,6 @@
 id: 51bg4fjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-12-results
 title: Round 12 Results
 published: '2006-08-20'
 column_slug: event-coverage

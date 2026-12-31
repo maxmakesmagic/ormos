@@ -2,7 +2,6 @@
 id: 6y5zzd5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-04-round-4-pairings
 title: 'Round 4: Pairings'
 published: '2006-02-04'
 column_slug: event-coverage

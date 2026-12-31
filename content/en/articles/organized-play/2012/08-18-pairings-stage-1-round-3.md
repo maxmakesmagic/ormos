@@ -2,7 +2,6 @@
 id: 0tf3g768
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-pairings-stage-1-round-3
 title: Pairings Stage 1 Round 3
 published: '2012-08-18'
 column_slug: organized-play

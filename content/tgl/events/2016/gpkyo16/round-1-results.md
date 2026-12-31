@@ -2,7 +2,6 @@
 id: ac2jrkz5
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-09-10'
 column_slug: null

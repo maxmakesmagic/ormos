@@ -2,7 +2,6 @@
 id: mnb5tjtr
 kind: event
 lang: en
-path: /en/events/2007/gbnat07/day-3-blog-archive
 title: Day 3 Blog Archive
 published: null
 column_slug: null

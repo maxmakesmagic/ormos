@@ -2,7 +2,6 @@
 id: 3qkxnsxt
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-04-draft-viewer-2-4-2009
 title: 'Draft Viewer: 2/4/2009'
 published: '2009-02-04'
 column_slug: feature

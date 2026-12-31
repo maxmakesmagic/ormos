@@ -2,7 +2,6 @@
 id: vvkppyb9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-04-nuts-bolts-iteration
 title: 'Nuts & Bolts: Iteration'
 published: '2014-03-04'
 column_slug: makingmagic

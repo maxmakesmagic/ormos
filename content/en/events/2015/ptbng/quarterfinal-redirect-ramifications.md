@@ -2,7 +2,6 @@
 id: m28ryv85
 kind: event
 lang: en
-path: /en/events/2015/ptbng/quarterfinal-redirect-ramifications
 title: 'Quarterfinal: Redirect Ramifications'
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rkejwc9c
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-08-10'
 column_slug: null

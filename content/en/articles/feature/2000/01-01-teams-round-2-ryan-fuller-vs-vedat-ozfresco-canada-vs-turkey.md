@@ -2,7 +2,6 @@
 id: m9g7t3w9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-2-ryan-fuller-vs-vedat-ozfresco-canada-vs-turkey
 title: 'Teams Round 2: Ryan Fuller vs. Vedat Ozfresco Canada vs. Turkey'
 published: '2000-01-01'
 column_slug: feature

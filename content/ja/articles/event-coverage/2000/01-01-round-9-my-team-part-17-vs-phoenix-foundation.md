@@ -2,7 +2,6 @@
 id: n6hztjz5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-9-my-team-part-17-vs-phoenix-foundation
 title: 'Round 9: My Team Part 17 vs. Phoenix Foundation'
 published: '2000-01-01'
 column_slug: event-coverage

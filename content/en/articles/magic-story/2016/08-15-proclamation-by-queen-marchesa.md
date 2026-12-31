@@ -2,7 +2,6 @@
 id: dd9pgt38
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-15-proclamation-by-queen-marchesa
 title: Proclamation by Queen Marchesa
 published: '2016-08-15'
 column_slug: magic-story

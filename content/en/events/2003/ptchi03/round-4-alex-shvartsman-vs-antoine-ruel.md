@@ -2,7 +2,6 @@
 id: zhcx6g3e
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-4-alex-shvartsman-vs-antoine-ruel
 title: 'Round 4: Alex Shvartsman vs. Antoine Ruel'
 published: null
 column_slug: null

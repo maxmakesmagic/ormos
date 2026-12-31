@@ -2,7 +2,6 @@
 id: 3tbtvb56
 kind: event
 lang: en
-path: /en/events/2022/pauper-event-2014-07-01-0/pauper-event
 title: Pauper Event
 published: '2014-07-01'
 column_slug: null

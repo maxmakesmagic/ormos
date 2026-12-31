@@ -2,7 +2,6 @@
 id: y9yaaseb
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete
 title: 'Drafteando con: David García Copete'
 published: '2011-08-13'
 column_slug: event-coverage

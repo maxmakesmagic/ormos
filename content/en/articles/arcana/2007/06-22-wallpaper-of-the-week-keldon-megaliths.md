@@ -2,7 +2,6 @@
 id: jx2gtpvy
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-22-wallpaper-of-the-week-keldon-megaliths
 title: 'Wallpaper of the Week: Keldon Megaliths'
 published: '2007-06-22'
 column_slug: arcana

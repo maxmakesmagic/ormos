@@ -2,7 +2,6 @@
 id: r9x1x23q
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-finals-block-constructed-tung-yi-cheng-vs-cesar-soto
 title: 'Finals Block Constructed: Tung-Yi Cheng vs. Cesar Soto'
 published: '2012-08-19'
 column_slug: organized-play

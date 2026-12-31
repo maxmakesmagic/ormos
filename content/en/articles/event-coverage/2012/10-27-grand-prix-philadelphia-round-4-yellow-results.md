@@ -2,7 +2,6 @@
 id: 9r71x45y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-4-yellow-results
 title: Grand Prix Philadelphia Round 4 Yellow Results
 published: '2012-10-27'
 column_slug: event-coverage

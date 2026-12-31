@@ -2,7 +2,6 @@
 id: qa0qwz8q
 kind: event
 lang: en
-path: /en/events/2015/gppar15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-05-10'
 column_slug: null

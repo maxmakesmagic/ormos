@@ -2,7 +2,6 @@
 id: qgj4er4m
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/03-21-duels-of-the-planeswalkers-2014
 title: Duels of the Planeswalkers 2014
 published: '2013-03-21'
 column_slug: uncategorised

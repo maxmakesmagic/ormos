@@ -2,7 +2,6 @@
 id: b2fewa1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-new-orleans-player-list
 title: Grand Prix New Orleans Player List
 published: '2000-01-01'
 column_slug: event-coverage

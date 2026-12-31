@@ -2,7 +2,6 @@
 id: xhcd8htw
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-16-i-need-a-hero
 title: 'Round 16: I Need a Hero!'
 published: '2011-02-11'
 column_slug: null

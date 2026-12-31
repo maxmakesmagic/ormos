@@ -2,7 +2,6 @@
 id: b23wdnr8
 kind: event
 lang: en
-path: /en/events/2002/pthou02/2002-pro-tour-houston-decklists-n-z
 title: 2002 Pro Tour Houston Decklists N-Z
 published: null
 column_slug: null

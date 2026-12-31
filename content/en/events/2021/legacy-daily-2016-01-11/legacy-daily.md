@@ -2,7 +2,6 @@
 id: 7ng3avnn
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2016-01-11/legacy-daily
 title: Legacy Daily
 published: '2016-01-11'
 column_slug: null

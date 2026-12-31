@@ -2,7 +2,6 @@
 id: 1v37yx1g
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/01-18-three-quickies-three-cards-a-planar-chaos-preview
 title: 'Three Quickies, Three Cards: A Planar Chaos Preview'
 published: '2007-01-18'
 column_slug: swimmingwithsharks

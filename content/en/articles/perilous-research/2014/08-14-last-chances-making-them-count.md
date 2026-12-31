@@ -2,7 +2,6 @@
 id: eer1x08h
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/08-14-last-chances-making-them-count
 title: Last Chances (Making Them Count)
 published: '2014-08-14'
 column_slug: perilous-research

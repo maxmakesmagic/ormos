@@ -2,7 +2,6 @@
 id: bcxmdpfd
 kind: event
 lang: en
-path: /en/events/2020/legacy-showcase-challenge-2020-11-09/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2020-11-09'
 column_slug: null

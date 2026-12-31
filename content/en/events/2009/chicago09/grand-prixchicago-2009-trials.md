@@ -2,7 +2,6 @@
 id: ww4sf0dy
 kind: event
 lang: en
-path: /en/events/2009/chicago09/grand-prixchicago-2009-trials
 title: Grand Prix–Chicago 2009 Trials
 published: null
 column_slug: null

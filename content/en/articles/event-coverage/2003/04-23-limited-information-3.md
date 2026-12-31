@@ -2,7 +2,6 @@
 id: gcr4wrxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-23-limited-information-3
 title: Limited Information 3
 published: '2003-04-23'
 column_slug: event-coverage

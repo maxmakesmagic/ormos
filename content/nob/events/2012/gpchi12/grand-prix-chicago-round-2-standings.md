@@ -2,7 +2,6 @@
 id: c5rpaea4
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-round-2-standings
 title: Grand Prix Chicago Round 2 Standings
 published: '2012-11-10'
 column_slug: null

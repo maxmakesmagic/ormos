@@ -2,7 +2,6 @@
 id: m6tswyp5
 kind: event
 lang: en
-path: /en/events/2002/ac/magic-invitational-reports
 title: Magic Invitational Reports
 published: null
 column_slug: null

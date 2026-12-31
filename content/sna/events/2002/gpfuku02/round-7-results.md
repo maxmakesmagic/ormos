@@ -2,7 +2,6 @@
 id: ggam7tnz
 kind: event
 lang: sna
-path: /sna/events/2002/gpfuku02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

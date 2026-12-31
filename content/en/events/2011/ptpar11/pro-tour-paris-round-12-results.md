@@ -2,7 +2,6 @@
 id: mwen4tab
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-12-results
 title: Pro Tour Paris Round 12 Results
 published: '2011-02-11'
 column_slug: null

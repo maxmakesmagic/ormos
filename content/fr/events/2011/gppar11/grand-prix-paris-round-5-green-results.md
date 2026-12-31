@@ -2,7 +2,6 @@
 id: 3pp5gvx7
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-5-green-results
 title: Grand Prix Paris Round 5 Green Results
 published: '2011-02-12'
 column_slug: null

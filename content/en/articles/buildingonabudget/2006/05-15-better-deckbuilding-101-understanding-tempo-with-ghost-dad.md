@@ -2,7 +2,6 @@
 id: f2nem5sg
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/05-15-better-deckbuilding-101-understanding-tempo-with-ghost-dad
 title: Better Deckbuilding 101 – Understanding Tempo with Ghost Dad
 published: '2006-05-15'
 column_slug: buildingonabudget

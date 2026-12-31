@@ -2,7 +2,6 @@
 id: 9wjg2e34
 kind: event
 lang: en
-path: /en/events/2007/valencia07-format/pro-tourvalencia-2007-format-and-schedule
 title: Pro Tour–Valencia 2007 Format and Schedule
 published: null
 column_slug: null

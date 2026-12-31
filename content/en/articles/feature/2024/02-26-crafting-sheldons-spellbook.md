@@ -2,7 +2,6 @@
 id: k4rnvrrt
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-26-crafting-sheldons-spellbook
 title: Crafting Sheldon's Spellbook
 published: '2024-02-26'
 column_slug: feature

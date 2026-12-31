@@ -2,7 +2,6 @@
 id: 4r5dn8vr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/singapore-national-qualifiers-2010
 title: Singapore National Qualifiers 2010
 published: null
 column_slug: event-coverage

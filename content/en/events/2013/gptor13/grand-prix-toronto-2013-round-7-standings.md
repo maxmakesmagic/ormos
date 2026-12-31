@@ -2,7 +2,6 @@
 id: we6n5rst
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-7-standings
 title: Grand Prix Toronto 2013 Round 7 Standings
 published: '2013-11-30'
 column_slug: null

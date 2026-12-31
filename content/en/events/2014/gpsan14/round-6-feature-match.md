@@ -2,7 +2,6 @@
 id: 7zraghhn
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/round-6-feature-match
 title: ROUND 6 FEATURE MATCH
 published: '2014-11-01'
 column_slug: null

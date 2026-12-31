@@ -2,7 +2,6 @@
 id: pmz0w5f9
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-12-unpublish-test-v2
 title: unpublish test, v2
 published: '2015-08-12'
 column_slug: feature

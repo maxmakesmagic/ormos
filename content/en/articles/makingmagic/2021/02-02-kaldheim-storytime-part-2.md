@@ -2,7 +2,6 @@
 id: 7mj2d8yy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/02-02-kaldheim-storytime-part-2
 title: Kaldheim Storytime, Part 2
 published: '2021-02-02'
 column_slug: makingmagic

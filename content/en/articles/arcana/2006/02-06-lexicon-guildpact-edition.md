@@ -2,7 +2,6 @@
 id: b13jzgda
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-06-lexicon-guildpact-edition
 title: 'Lexicon: Guildpact Edition'
 published: '2006-02-06'
 column_slug: arcana

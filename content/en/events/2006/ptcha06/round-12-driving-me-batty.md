@@ -2,7 +2,6 @@
 id: c3j7nvys
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-12-driving-me-batty
 title: 'Round 12: Driving Me Batty'
 published: null
 column_slug: null

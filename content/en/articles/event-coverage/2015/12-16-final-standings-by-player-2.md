@@ -2,7 +2,6 @@
 id: q1079487
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-final-standings-by-player-2
 title: Final Standings By Player
 published: '2015-12-16'
 column_slug: event-coverage

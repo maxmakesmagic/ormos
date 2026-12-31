@@ -2,7 +2,6 @@
 id: wkhaadqz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/02-23-grand-prix-quebec-city-round-4-pairings
 title: Grand Prix Quebec City Round 4 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

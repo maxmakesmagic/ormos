@@ -2,7 +2,6 @@
 id: 6q9wwbkd
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-14-magic-weekend-fact-sheet
 title: Magic Weekend Fact Sheet
 published: '2007-06-14'
 column_slug: feature

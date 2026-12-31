@@ -2,7 +2,6 @@
 id: 2mmdhxc2
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2019-12-10/pioneer-league
 title: Pioneer League
 published: '2019-12-10'
 column_slug: null

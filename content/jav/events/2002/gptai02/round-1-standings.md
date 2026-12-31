@@ -2,7 +2,6 @@
 id: qzzj0ywe
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

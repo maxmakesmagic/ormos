@@ -2,7 +2,6 @@
 id: p6jrr076
 kind: event
 lang: nl
-path: /nl/events/2015/standard-daily-2015-03-06-2/standard-daily
 title: Standard Daily
 published: '2015-03-06'
 column_slug: null

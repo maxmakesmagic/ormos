@@ -2,7 +2,6 @@
 id: 7n2hk7px
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-08-16'
 column_slug: null

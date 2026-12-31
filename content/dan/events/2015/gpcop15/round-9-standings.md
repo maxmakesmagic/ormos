@@ -2,7 +2,6 @@
 id: m8vvx5ze
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-06-20'
 column_slug: null

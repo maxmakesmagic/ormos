@@ -2,7 +2,6 @@
 id: 48a119xz
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/the-local-talent
 title: The Local Talent
 published: null
 column_slug: null

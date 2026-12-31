@@ -2,7 +2,6 @@
 id: vgge8jys
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-ronda-1-feature-match-francisco-stempler-vs-julio-cesar-ayala
 title: 'Ronda 1 Feature Match: Francisco Stempler vs. Julio Cesar Ayala'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hz79wmbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-5-ben-rubin-vs-katsuhiro-mori
 title: 'Round 5: Ben Rubin vs. Katsuhiro Mori'
 published: '2002-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 37s81zav
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-feature-match-round-eight-antoine-ruel-fra-vs-steve-omahoney-schwartz-usa
 title: 'Feature Match Round Eight: Antoine Ruel (FRA) vs. Steve O''Mahoney-Schwartz
   (USA)'
 published: '2002-07-14'

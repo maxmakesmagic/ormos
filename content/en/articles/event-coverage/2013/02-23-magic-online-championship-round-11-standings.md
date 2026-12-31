@@ -2,7 +2,6 @@
 id: 4c48yv60
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-magic-online-championship-round-11-standings
 title: Magic Online Championship Round 11 Standings
 published: '2013-02-23'
 column_slug: event-coverage

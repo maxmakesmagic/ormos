@@ -2,7 +2,6 @@
 id: 4sk17s8a
 kind: event
 lang: en
-path: /en/events/2003/nec03/quarterfinals-joe-snyder-jdz-game-supplies-vs-brian-mckimble-hammers-comics
 title: 'Quarterfinals: Joe Snyder (JD’z Game Supplies) vs. Brian McKimble (Hammer’s
   Comics)'
 published: null

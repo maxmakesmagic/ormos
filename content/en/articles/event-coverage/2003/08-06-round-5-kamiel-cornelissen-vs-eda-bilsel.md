@@ -2,7 +2,6 @@
 id: tmhvagky
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-5-kamiel-cornelissen-vs-eda-bilsel
 title: 'Round 5: Kamiel Cornelissen vs. Eda Bilsel'
 published: '2003-08-06'
 column_slug: event-coverage

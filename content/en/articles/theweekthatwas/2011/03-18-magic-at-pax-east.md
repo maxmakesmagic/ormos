@@ -2,7 +2,6 @@
 id: a5askger
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/03-18-magic-at-pax-east
 title: Magic at PAX East
 published: '2011-03-18'
 column_slug: theweekthatwas

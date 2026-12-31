@@ -2,7 +2,6 @@
 id: caccm4kw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/11-30-grand-prix-san-antonio-2014-round-8-results
 title: Grand Prix San Antonio 2014 Round 8 Results
 published: '2014-11-30'
 column_slug: event-coverage

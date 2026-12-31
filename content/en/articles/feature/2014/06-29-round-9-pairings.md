@@ -2,7 +2,6 @@
 id: 3v3t1hse
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bvv4n6z4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/12-18-foundations-parts-1-and-2
 title: 'Foundations: Parts 1 and 2'
 published: '2012-12-18'
 column_slug: limitedinformation

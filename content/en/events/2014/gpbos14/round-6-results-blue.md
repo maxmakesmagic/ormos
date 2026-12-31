@@ -2,7 +2,6 @@
 id: zdztkk9b
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-6-results-blue
 title: ROUND 6 RESULTS - BLUE
 published: '2014-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0e98v70y
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-10-pairings-by-player
 title: Round 10 Pairings (by Player)
 published: null
 column_slug: event-coverage

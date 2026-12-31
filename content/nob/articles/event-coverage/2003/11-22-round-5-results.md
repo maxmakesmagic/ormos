@@ -2,7 +2,6 @@
 id: jgkpghp3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-22-round-5-results
 title: Round 5 Results
 published: '2003-11-22'
 column_slug: event-coverage

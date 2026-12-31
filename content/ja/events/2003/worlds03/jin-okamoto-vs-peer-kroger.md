@@ -2,7 +2,6 @@
 id: vj9s74nh
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/jin-okamoto-vs-peer-kroger
 title: '準々決勝: Jin Okamoto vs. Peer Kroger'
 published: null
 column_slug: null

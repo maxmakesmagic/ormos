@@ -2,7 +2,6 @@
 id: a406151x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-grand-prix-boston-round-11-results
 title: Grand Prix Boston Round 11 Results
 published: '2012-08-26'
 column_slug: event-coverage

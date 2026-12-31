@@ -2,7 +2,6 @@
 id: nssh5qzd
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/06-03-the-tokens-of-modern-horizons-2
 title: The Tokens of Modern Horizons 2
 published: '2021-06-03'
 column_slug: card-preview

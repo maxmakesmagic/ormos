@@ -2,7 +2,6 @@
 id: pf1mdnjz
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-twelve-aaron-rzepka-vs-adam-bernstein
 title: 'Round twelve: Aaron Rzepka vs. Adam Bernstein'
 published: null
 column_slug: null

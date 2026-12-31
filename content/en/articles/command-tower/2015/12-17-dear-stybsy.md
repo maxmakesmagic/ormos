@@ -2,7 +2,6 @@
 id: fdhwtpth
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/12-17-dear-stybsy
 title: Dear Stybsy
 published: '2015-12-17'
 column_slug: command-tower

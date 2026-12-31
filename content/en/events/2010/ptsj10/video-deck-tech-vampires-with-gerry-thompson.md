@@ -2,7 +2,6 @@
 id: mje7agvk
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-deck-tech-vampires-with-gerry-thompson
 title: 'Video Deck Tech: Vampires with Gerry Thompson'
 published: '2010-05-28'
 column_slug: null

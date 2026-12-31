@@ -2,7 +2,6 @@
 id: b8k9vjan
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-28-first-look-at-duskmourn-house-of-horror
 title: 'First Look at Duskmourn: House of Horror'
 published: '2024-06-28'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: bh82bra7
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-1-pairings
 title: Grand Prix Moscow Round 1 Pairings
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qp7heetb
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

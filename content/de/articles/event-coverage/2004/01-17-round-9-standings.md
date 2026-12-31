@@ -2,7 +2,6 @@
 id: 7t93s951
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-17-round-9-standings
 title: Round 9 Standings
 published: '2004-01-17'
 column_slug: event-coverage

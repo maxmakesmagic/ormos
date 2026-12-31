@@ -2,7 +2,6 @@
 id: pbg97mbd
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-decks-by-the-numbers
 title: 'Feature: Decks by the Numbers'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 48wpajhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-deck-tech-angry-hermit-part-two
 title: 'Deck Tech: Angry Hermit Part Two'
 published: '2002-11-09'
 column_slug: event-coverage

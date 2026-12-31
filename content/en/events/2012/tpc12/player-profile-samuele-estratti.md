@@ -2,7 +2,6 @@
 id: pns422eg
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-samuele-estratti
 title: 'Player Profile: Samuele Estratti'
 published: null
 column_slug: null

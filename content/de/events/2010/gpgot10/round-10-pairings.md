@@ -2,7 +2,6 @@
 id: 1bx3xt4a
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-29'
 column_slug: null

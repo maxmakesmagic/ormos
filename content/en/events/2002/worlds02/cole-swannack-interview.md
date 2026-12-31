@@ -2,7 +2,6 @@
 id: 48n8rpef
 kind: event
 lang: en
-path: /en/events/2002/worlds02/cole-swannack-interview
 title: Cole Swannack Interview
 published: null
 column_slug: null

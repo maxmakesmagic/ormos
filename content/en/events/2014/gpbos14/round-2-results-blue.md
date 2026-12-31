@@ -2,7 +2,6 @@
 id: q5a87hy4
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-2-results-blue
 title: ROUND 2 RESULTS - BLUE
 published: '2014-07-26'
 column_slug: null

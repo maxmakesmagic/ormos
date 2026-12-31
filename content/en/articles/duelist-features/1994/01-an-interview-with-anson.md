@@ -2,7 +2,6 @@
 id: f6d14abb
 kind: article
 lang: en
-path: /en/articles/duelist-features/1994/01-an-interview-with-anson
 title: An Interview with Anson
 published: '1994'
 column_slug: duelist-features

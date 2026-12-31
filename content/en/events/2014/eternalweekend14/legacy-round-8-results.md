@@ -2,7 +2,6 @@
 id: b3f53pqw
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/legacy-round-8-results
 title: LEGACY ROUND 8 RESULTS
 published: '2014-10-25'
 column_slug: null

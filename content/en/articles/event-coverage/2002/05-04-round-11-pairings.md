@@ -2,7 +2,6 @@
 id: nr6jg2tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-11-pairings
 title: Round 11 Pairings
 published: '2002-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jdyawy1a
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/02-16-the-february-16-2017-update
 title: The February 16, 2017 Update
 published: '2017-02-16'
 column_slug: daily-magic-update

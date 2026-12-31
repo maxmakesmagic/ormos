@@ -2,7 +2,6 @@
 id: tn68tjd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-2-pairings
 title: Gateway Round 2 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

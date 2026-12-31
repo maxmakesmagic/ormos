@@ -2,7 +2,6 @@
 id: rzvhdbzg
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5gaqkrg8
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-day-1-complete-coverage
 title: Grand Prix London Day 1 - Complete Coverage
 published: '2011-04-30'
 column_slug: null

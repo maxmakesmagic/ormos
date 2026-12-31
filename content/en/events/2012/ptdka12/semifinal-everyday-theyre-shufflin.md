@@ -2,7 +2,6 @@
 id: zzy8wrtf
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/semifinal-everyday-theyre-shufflin
 title: Semifinal Everyday They're Shufflin'
 published: '2012-02-12'
 column_slug: null

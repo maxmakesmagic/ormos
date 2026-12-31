@@ -2,7 +2,6 @@
 id: jwsx3wfa
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-8-results
 title: Round 8 Results
 published: '2018-04-13'
 column_slug: null

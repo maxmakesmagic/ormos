@@ -2,7 +2,6 @@
 id: 9hvr0jb8
 kind: event
 lang: en
-path: /en/events/2014/gputr14/dodging-mono-black-for-a-day
 title: DODGING MONO-BLACK FOR A DAY
 published: '2014-08-10'
 column_slug: null

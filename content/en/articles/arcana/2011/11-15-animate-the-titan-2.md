@@ -2,7 +2,6 @@
 id: a48s1snm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-15-animate-the-titan-2
 title: Animate the Titan!
 published: '2011-11-15'
 column_slug: arcana

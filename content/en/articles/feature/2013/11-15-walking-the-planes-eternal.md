@@ -2,7 +2,6 @@
 id: 4z0234d8
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-15-walking-the-planes-eternal
 title: 'Walking the Planes: Eternal'
 published: '2013-11-15'
 column_slug: feature

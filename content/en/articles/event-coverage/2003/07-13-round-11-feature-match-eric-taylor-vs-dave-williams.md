@@ -2,7 +2,6 @@
 id: wpas6c9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-11-feature-match-eric-taylor-vs-dave-williams
 title: 'Round 11 Feature Match: Eric Taylor vs. Dave Williams'
 published: '2003-07-13'
 column_slug: event-coverage

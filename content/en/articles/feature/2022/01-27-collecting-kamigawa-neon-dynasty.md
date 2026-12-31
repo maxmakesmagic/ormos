@@ -2,7 +2,6 @@
 id: 9ec2hmj6
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-27-collecting-kamigawa-neon-dynasty
 title: 'Collecting Kamigawa: Neon Dynasty'
 published: '2022-01-27'
 column_slug: feature

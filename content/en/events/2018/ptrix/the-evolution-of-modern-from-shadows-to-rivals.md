@@ -2,7 +2,6 @@
 id: m6qprng7
 kind: event
 lang: en
-path: /en/events/2018/ptrix/the-evolution-of-modern-from-shadows-to-rivals
 title: The Evolution of Modern from Shadows to Rivals
 published: '2018-02-02'
 column_slug: null

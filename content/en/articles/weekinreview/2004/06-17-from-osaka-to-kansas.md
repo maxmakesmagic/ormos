@@ -2,7 +2,6 @@
 id: ft13rtf4
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/06-17-from-osaka-to-kansas
 title: From Osaka to Kansas
 published: '2004-06-17'
 column_slug: weekinreview

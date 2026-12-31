@@ -2,7 +2,6 @@
 id: wfa6ec7c
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/01-14-guildpact-goodies
 title: Guildpact Goodies
 published: '2006-01-14'
 column_slug: saturdayschool

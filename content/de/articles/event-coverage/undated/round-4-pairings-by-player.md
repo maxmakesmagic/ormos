@@ -2,7 +2,6 @@
 id: x0mcp79v
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: null
 column_slug: event-coverage

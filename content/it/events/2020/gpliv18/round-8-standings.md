@@ -2,7 +2,6 @@
 id: 342wp2qb
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-8-standings
 title: Round 8 Standings
 published: '2018-12-06'
 column_slug: null

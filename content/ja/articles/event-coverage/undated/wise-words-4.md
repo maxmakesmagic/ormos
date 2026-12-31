@@ -2,7 +2,6 @@
 id: 4q54havw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-4
 title: 'Wise Words: 赤'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2ep0dt90
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/05-06-either-orrery
 title: Either/Orrery
 published: '2004-05-06'
 column_slug: houseofcards

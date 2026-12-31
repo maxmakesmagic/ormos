@@ -2,7 +2,6 @@
 id: 0k1tz71q
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-8-results-by-table
 title: Round 8 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jbcq4gnk
 kind: event
 lang: en
-path: /en/events/2003/neworleans03/2003-pro-tournew-orleans-qualifiers-2
 title: 2003 Pro Tour–New Orleans Qualifiers
 published: null
 column_slug: null

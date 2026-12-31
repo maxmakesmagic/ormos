@@ -2,7 +2,6 @@
 id: ycm1ejgf
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-01-04'
 column_slug: null

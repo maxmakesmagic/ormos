@@ -2,7 +2,6 @@
 id: 7afgqcnq
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5pe85rfk
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/08-03-interesting-decks-from-u-s-nationals
 title: Interesting Decks from U.S. Nationals
 published: '2006-08-03'
 column_slug: swimmingwithsharks

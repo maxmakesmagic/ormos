@@ -2,7 +2,6 @@
 id: pxxaa3xk
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e9kb3nn5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/05-06-future-present-past
 title: Future, Present, Past
 published: '2005-05-06'
 column_slug: latestdevelopments

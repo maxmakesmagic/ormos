@@ -2,7 +2,6 @@
 id: sn36b83y
 kind: event
 lang: en
-path: /en/events/2006/worlds06/quarterfinals-life-is-life
 title: 'Quarterfinals: Life Is Life'
 published: null
 column_slug: null

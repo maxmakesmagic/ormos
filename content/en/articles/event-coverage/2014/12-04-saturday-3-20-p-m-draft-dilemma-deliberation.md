@@ -2,7 +2,6 @@
 id: pkxcrkz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-saturday-3-20-p-m-draft-dilemma-deliberation
 title: Saturday, 3:20 p.m. - Draft Dilemma Deliberation
 published: '2014-12-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1c4hp8pk
 kind: event
 lang: en
-path: /en/events/2020/gptor18/final-standings
 title: Final Standings
 published: '2018-02-12'
 column_slug: null

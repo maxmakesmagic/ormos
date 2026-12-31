@@ -2,7 +2,6 @@
 id: 86hkgmfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-amsterdam-day-2-attendance-statistics
 title: Grand Prix Amsterdam Day 2 Attendance Statistics
 published: '2000-01-01'
 column_slug: event-coverage

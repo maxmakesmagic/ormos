@@ -2,7 +2,6 @@
 id: 9d9s79h3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/10-10-twenty-questions
 title: Twenty Questions
 published: '2005-10-10'
 column_slug: makingmagic

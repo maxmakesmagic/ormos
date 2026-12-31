@@ -2,7 +2,6 @@
 id: 4gwf28xc
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-10-results
 title: Grand Prix Melbourne Round 10 Results
 published: '2012-03-30'
 column_slug: null

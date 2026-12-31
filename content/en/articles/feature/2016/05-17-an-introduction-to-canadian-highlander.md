@@ -2,7 +2,6 @@
 id: 2gpz4pam
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-17-an-introduction-to-canadian-highlander
 title: An Introduction to Canadian Highlander
 published: '2016-05-17'
 column_slug: feature

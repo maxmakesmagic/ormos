@@ -2,7 +2,6 @@
 id: 8qc6nkcp
 kind: event
 lang: en
-path: /en/events/2013/wc13/video-deck-tech-selesnya-hexproof-with-reid-duke
 title: 'Video Deck Tech: Selesnya Hexproof with Reid Duke'
 published: '2013-07-31'
 column_slug: null

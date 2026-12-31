@@ -2,7 +2,6 @@
 id: jmry2fbn
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-1
 title: Results Round 1
 published: '2008-11-27'
 column_slug: null

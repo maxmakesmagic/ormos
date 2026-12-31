@@ -2,7 +2,6 @@
 id: xqdrgc2b
 kind: event
 lang: en
-path: /en/events/2003/ptno03/quarterfinals-3
 title: Quarterfinals
 published: null
 column_slug: null

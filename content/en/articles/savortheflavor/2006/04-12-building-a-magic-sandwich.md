@@ -2,7 +2,6 @@
 id: j82gnjfx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/04-12-building-a-magic-sandwich
 title: Building a Magic Sandwich
 published: '2006-04-12'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: pbf2f5eq
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-12-03'
 column_slug: null

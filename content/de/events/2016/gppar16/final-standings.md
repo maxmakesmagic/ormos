@@ -2,7 +2,6 @@
 id: 36ry1hs3
 kind: event
 lang: de
-path: /de/events/2016/gppar16/final-standings
 title: Final Standings
 published: '2016-03-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k9j4qdq6
 kind: article
 lang: en
-path: /en/articles/announcements/2021/07-09-adventures-in-the-forgotten-realms-commander-decklists
 title: Adventures in the Forgotten Realms Commander Decklists
 published: '2021-07-09'
 column_slug: announcements

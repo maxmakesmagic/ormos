@@ -2,7 +2,6 @@
 id: v9vfgkmw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/kai-budde-2
 title: Kai Buddeもドラコだと思ってた 前編
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zjd5yv0v
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-2-standings
 title: 'Grand Prix–Houston: Round 2 Standings'
 published: '2010-04-03'
 column_slug: null

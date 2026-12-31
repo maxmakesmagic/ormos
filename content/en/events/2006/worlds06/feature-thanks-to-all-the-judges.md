@@ -2,7 +2,6 @@
 id: baqczzhm
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-thanks-to-all-the-judges
 title: 'Feature: Thanks to all the Judges'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bkc2p3sm
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

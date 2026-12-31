@@ -2,7 +2,6 @@
 id: h549gg6f
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rt63wwpf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-dave-humpherys-vs-alex-shvartsman
 title: 'Round 5 Feature Match: Dave Humpherys vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

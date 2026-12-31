@@ -2,7 +2,6 @@
 id: nswvaxpj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-10-jelger-wiegersma-vs-raphael-levy
 title: 'Round 10: Jelger Wiegersma vs. Raphael Levy'
 published: '2003-04-13'
 column_slug: event-coverage

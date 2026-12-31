@@ -2,7 +2,6 @@
 id: j49sttxy
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-7-sigurd-eskeland-vs-zvi-mowshowitz-r-u-vs-u-w
 title: 'Round 7: Sigurd Eskeland vs. Zvi Mowshowitz R/U vs. U/W'
 published: null
 column_slug: feature

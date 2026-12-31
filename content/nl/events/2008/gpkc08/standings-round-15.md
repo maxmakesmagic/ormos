@@ -2,7 +2,6 @@
 id: fcg3da7x
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-15
 title: Standings Round 15
 published: '2008-10-18'
 column_slug: null

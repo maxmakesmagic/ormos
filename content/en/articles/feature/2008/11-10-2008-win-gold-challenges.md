@@ -2,7 +2,6 @@
 id: gjbkf23j
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-10-2008-win-gold-challenges
 title: 2008 WIN GOLD Challenges
 published: '2008-11-10'
 column_slug: feature

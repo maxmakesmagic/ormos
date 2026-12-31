@@ -2,7 +2,6 @@
 id: k72sqa7s
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-13-christophe-haim-vs-raphael-levy
 title: 'Round 13: Christophe Haim vs. Raphael Levy'
 published: null
 column_slug: null

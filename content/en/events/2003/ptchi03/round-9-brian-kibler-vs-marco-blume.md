@@ -2,7 +2,6 @@
 id: 5q0at1tk
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-9-brian-kibler-vs-marco-blume
 title: 'Round 9: Brian Kibler vs. Marco Blume'
 published: null
 column_slug: null

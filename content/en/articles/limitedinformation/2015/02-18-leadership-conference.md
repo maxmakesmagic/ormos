@@ -2,7 +2,6 @@
 id: tnmz8vve
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/02-18-leadership-conference
 title: Leadership Conference
 published: '2015-02-18'
 column_slug: limitedinformation

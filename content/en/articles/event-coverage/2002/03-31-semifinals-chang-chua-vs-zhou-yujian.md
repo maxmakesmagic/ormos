@@ -2,7 +2,6 @@
 id: 9qqh4ypc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-semifinals-chang-chua-vs-zhou-yujian
 title: 'Semifinals: Chang Chua vs. Zhou Yujian'
 published: '2002-03-31'
 column_slug: event-coverage

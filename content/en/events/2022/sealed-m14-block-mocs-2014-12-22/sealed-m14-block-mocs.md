@@ -2,7 +2,6 @@
 id: jsrvc8qp
 kind: event
 lang: en
-path: /en/events/2022/sealed-m14-block-mocs-2014-12-22/sealed-m14-block-mocs
 title: Sealed M14 Block MOCS
 published: '2014-12-22'
 column_slug: null

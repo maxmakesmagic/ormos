@@ -2,7 +2,6 @@
 id: yd7h3n6m
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/masters-1-vs-jelger-wiegersma
 title: 'Masters ラウンド 1: 岡本尋 vs. Jelger Wiegersma'
 published: null
 column_slug: null

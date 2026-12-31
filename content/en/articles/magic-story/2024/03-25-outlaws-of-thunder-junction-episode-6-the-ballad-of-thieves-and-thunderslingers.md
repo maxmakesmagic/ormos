@@ -2,7 +2,6 @@
 id: mjn57ndf
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-25-outlaws-of-thunder-junction-episode-6-the-ballad-of-thieves-and-thunderslingers
 title: 'Outlaws of Thunder Junction | Episode 6: The Ballad of Thieves and Thunderslingers'
 published: '2024-03-25'
 column_slug: magic-story

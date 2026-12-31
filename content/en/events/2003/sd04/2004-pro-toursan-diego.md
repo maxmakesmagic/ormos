@@ -2,7 +2,6 @@
 id: qrknwqqb
 kind: event
 lang: en
-path: /en/events/2003/sd04/2004-pro-toursan-diego
 title: 2004 Pro Tour–San Diego
 published: null
 column_slug: null

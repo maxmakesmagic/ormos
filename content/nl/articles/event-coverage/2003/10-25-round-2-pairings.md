@@ -2,7 +2,6 @@
 id: 4b83ewc1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/10-25-round-2-pairings
 title: Round 2 Pairings
 published: '2003-10-25'
 column_slug: event-coverage

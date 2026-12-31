@@ -2,7 +2,6 @@
 id: 7ha4n1pg
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/06-23-tainted-remedy
 title: Tainted Remedy
 published: '2015-06-23'
 column_slug: my-favorite-flavor

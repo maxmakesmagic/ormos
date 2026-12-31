@@ -2,7 +2,6 @@
 id: xzes1he1
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-seattle-2000photo-coverage-quarterfinals-2
 title: Grand Prix-Seattle 2000Photo Coverage - Quarterfinals
 published: null
 column_slug: feature

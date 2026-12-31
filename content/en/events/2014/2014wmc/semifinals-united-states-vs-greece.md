@@ -2,7 +2,6 @@
 id: mscrr32k
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/semifinals-united-states-vs-greece
 title: 'SEMIFINALS: UNITED STATES VS. GREECE'
 published: '2014-12-07'
 column_slug: null

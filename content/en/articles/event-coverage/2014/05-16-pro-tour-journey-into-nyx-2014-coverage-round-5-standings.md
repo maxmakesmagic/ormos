@@ -2,7 +2,6 @@
 id: 2cptmh1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-pro-tour-journey-into-nyx-2014-coverage-round-5-standings
 title: Pro Tour Journey into Nyx 2014 Coverage Round 5 Standings
 published: '2014-05-16'
 column_slug: event-coverage

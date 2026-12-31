@@ -2,7 +2,6 @@
 id: aqcvsqs8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-11-soltari-shift
 title: Soltari Shift
 published: '2006-10-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4fmgya5n
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-15-dirk-baberowski-vs-amiel-tenenbaum
 title: 'Round 15: Dirk Baberowski vs. Amiel Tenenbaum'
 published: null
 column_slug: null

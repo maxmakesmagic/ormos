@@ -2,7 +2,6 @@
 id: c7326j5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kyoto-2015
 title: GRAND PRIX KYŌTO 2015
 published: null
 column_slug: event-coverage

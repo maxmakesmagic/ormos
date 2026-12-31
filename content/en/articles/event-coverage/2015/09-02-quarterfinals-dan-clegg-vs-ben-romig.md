@@ -2,7 +2,6 @@
 id: b8ckhsyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-dan-clegg-vs-ben-romig
 title: 'Quarterfinals: Dan Clegg vs. Ben Romig'
 published: '2015-09-02'
 column_slug: event-coverage

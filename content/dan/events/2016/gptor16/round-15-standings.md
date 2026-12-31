@@ -2,7 +2,6 @@
 id: bzzk9w55
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-05-01'
 column_slug: null

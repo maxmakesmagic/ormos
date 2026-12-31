@@ -2,7 +2,6 @@
 id: mxh6b64z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-12-jordan-berkowitz-vs-josh-wagener
 title: 'Round 12: Jordan Berkowitz vs. Josh Wagener'
 published: '2003-08-31'
 column_slug: event-coverage

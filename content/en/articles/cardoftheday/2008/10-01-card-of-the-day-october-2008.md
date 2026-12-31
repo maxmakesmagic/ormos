@@ -2,7 +2,6 @@
 id: p2s1qaat
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/10-01-card-of-the-day-october-2008
 title: Card of the Day - October, 2008
 published: '2008-10-01'
 column_slug: cardoftheday

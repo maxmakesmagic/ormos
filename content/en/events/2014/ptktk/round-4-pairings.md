@@ -2,7 +2,6 @@
 id: 1xq271na
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-10-11'
 column_slug: null

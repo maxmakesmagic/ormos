@@ -2,7 +2,6 @@
 id: k636c4aj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-12-final-standings
 title: Final Standings
 published: '2002-05-12'
 column_slug: event-coverage

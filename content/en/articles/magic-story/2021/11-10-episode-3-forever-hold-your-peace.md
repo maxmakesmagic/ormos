@@ -2,7 +2,6 @@
 id: 0htssy2t
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-10-episode-3-forever-hold-your-peace
 title: 'Episode 3: Forever Hold Your Peace'
 published: '2021-11-10'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 6wfjkgs4
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-final-standings
 title: Championship Final Standings
 published: '2014-02-09'
 column_slug: feature

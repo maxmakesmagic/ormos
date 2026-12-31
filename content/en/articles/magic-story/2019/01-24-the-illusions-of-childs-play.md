@@ -2,7 +2,6 @@
 id: 45h595be
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/01-24-the-illusions-of-childs-play
 title: The Illusions of Child's Play
 published: '2019-01-24'
 column_slug: magic-story

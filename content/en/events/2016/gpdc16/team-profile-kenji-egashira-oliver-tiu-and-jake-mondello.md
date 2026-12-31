@@ -2,7 +2,6 @@
 id: vq36dc81
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/team-profile-kenji-egashira-oliver-tiu-and-jake-mondello
 title: Team Profile – Kenji Egashira, Oliver Tiu, and Jake Mondello
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pr8xsjsc
 kind: event
 lang: en
-path: /en/events/2017/gphk17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-10-29'
 column_slug: null

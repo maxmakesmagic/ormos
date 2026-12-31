@@ -2,7 +2,6 @@
 id: 8qjhpyb6
 kind: event
 lang: en
-path: /en/events/2002/jpinfo/torment-faq
 title: Torment FAQ（質問集）
 published: '2002-01-25'
 column_slug: null

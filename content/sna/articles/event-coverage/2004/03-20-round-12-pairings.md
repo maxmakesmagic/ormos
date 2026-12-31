@@ -2,7 +2,6 @@
 id: 37y6r0ea
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-12-pairings
 title: Round 12 Pairings
 published: '2004-03-20'
 column_slug: event-coverage

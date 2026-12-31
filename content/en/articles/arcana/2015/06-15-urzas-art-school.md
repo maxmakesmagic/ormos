@@ -2,7 +2,6 @@
 id: 05d411y2
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-15-urzas-art-school
 title: Urza's Art School
 published: '2015-06-15'
 column_slug: arcana

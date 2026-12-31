@@ -2,7 +2,6 @@
 id: 334jedqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-pro-toursan-juan-round-12-results
 title: Pro Tour–San Juan Round 12 Results
 published: '2010-05-28'
 column_slug: event-coverage

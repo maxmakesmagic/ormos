@@ -2,7 +2,6 @@
 id: ymv3mag9
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/when-a-draft-goes-wrong
 title: When a draft goes wrong
 published: null
 column_slug: null

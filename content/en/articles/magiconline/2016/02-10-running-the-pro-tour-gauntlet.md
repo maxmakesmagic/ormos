@@ -2,7 +2,6 @@
 id: qk8fnw2x
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-10-running-the-pro-tour-gauntlet
 title: Running the Pro Tour Gauntlet
 published: '2016-02-10'
 column_slug: magiconline

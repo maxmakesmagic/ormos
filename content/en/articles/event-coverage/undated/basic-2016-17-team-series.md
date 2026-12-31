@@ -2,7 +2,6 @@
 id: vgaz1s1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/basic-2016-17-team-series
 title: Basic | 2016-17 Team Series
 published: null
 column_slug: event-coverage

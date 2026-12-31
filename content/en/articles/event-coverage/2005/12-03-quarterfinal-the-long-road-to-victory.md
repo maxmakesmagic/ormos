@@ -2,7 +2,6 @@
 id: gb074498
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-quarterfinal-the-long-road-to-victory
 title: 'Quarterfinal: The Long Road to Victory'
 published: '2005-12-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n4yc6w5r
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-23-magic-online-customer-appreciation-week
 title: Magic Online Customer Appreciation Week!
 published: '2009-03-23'
 column_slug: magiconline

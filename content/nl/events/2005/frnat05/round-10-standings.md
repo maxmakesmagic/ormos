@@ -2,7 +2,6 @@
 id: 48y97qs6
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

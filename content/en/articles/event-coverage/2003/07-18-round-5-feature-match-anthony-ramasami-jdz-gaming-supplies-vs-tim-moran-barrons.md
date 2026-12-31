@@ -2,7 +2,6 @@
 id: aq8f5sev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-5-feature-match-anthony-ramasami-jdz-gaming-supplies-vs-tim-moran-barrons
 title: 'Round 5 Feature Match: Anthony Ramasami (JD’z Gaming Supplies) vs. Tim Moran
   (Barron’s Games and Cards)'
 published: '2003-07-18'

@@ -2,7 +2,6 @@
 id: 1ghac7r3
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

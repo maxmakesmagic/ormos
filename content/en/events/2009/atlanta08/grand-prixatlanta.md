@@ -2,7 +2,6 @@
 id: mfzawv2z
 kind: event
 lang: en
-path: /en/events/2009/atlanta08/grand-prixatlanta
 title: Grand Prix–Atlanta
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eq7p91nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-14-results
 title: Round 14 Results
 published: '2003-01-18'
 column_slug: event-coverage

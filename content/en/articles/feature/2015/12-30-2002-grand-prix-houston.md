@@ -2,7 +2,6 @@
 id: 2cfcn4e4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-2002-grand-prix-houston
 title: 2002 Grand Prix Houston
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s5d0696d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/past-event-coverage-2
 title: Past Event Coverage
 published: null
 column_slug: event-coverage

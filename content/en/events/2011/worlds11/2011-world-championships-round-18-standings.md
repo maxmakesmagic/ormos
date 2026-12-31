@@ -2,7 +2,6 @@
 id: 923tx5v1
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-18-standings
 title: 2011 World Championships Round 18 Standings
 published: '2011-11-19'
 column_slug: null

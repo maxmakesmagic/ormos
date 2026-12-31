@@ -2,7 +2,6 @@
 id: zxn446a6
 kind: event
 lang: en
-path: /en/events/2022/sealed-neo-block-super-qualifier-2022-02-20/sealed-neo-block-super-qualifier
 title: Sealed NEO Block Super Qualifier
 published: '2022-02-20'
 column_slug: null

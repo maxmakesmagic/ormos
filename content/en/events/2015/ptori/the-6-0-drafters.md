@@ -2,7 +2,6 @@
 id: paev0f7v
 kind: event
 lang: en
-path: /en/events/2015/ptori/the-6-0-drafters
 title: The 6-0 Drafters
 published: '2015-08-01'
 column_slug: null

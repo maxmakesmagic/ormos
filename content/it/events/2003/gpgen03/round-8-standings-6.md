@@ -2,7 +2,6 @@
 id: t0jcqr0q
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-8-standings-6
 title: Round 8 Standings
 published: null
 column_slug: null

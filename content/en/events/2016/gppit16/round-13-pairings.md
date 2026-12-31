@@ -2,7 +2,6 @@
 id: 5503cjm0
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-06-26'
 column_slug: null

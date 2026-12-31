@@ -2,7 +2,6 @@
 id: ghaf48vt
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-10-gabriel-nassif-faeries
 title: Gabriel Nassif - Faeries
 published: '2014-06-10'
 column_slug: decks

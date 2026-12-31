@@ -2,7 +2,6 @@
 id: rytt0nf8
 kind: event
 lang: en
-path: /en/events/2016/gpman16/fact-sheet-grand-prix-manchester-2016
 title: FACT SHEET GRAND PRIX MANCHESTER 2016
 published: null
 column_slug: null

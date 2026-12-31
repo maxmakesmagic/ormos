@@ -2,7 +2,6 @@
 id: vfsw0c1h
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/commanders-arsenal-card-set-archive-products-game-info
 title: COMMANDER'S ARSENAL - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

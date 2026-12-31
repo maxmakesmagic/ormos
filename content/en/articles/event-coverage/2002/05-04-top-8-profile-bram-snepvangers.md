@@ -2,7 +2,6 @@
 id: 9ah4t3a9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-bram-snepvangers
 title: 'Top 8 Profile: Bram Snepvangers'
 published: '2002-05-04'
 column_slug: event-coverage

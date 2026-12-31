@@ -2,7 +2,6 @@
 id: dn4g4nwk
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-12-grand-prix-charlotte-byes
 title: Grand Prix Charlotte Byes
 published: '2005-09-12'
 column_slug: feature

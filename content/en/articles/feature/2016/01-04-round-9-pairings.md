@@ -2,7 +2,6 @@
 id: yrdbb5p2
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-9-pairings
 title: Round 9 Pairings
 published: '2016-01-04'
 column_slug: feature

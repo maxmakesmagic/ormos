@@ -2,7 +2,6 @@
 id: m4gxpn1y
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/07-03-join-the-dark-side
 title: Join the Dark Side
 published: '2012-07-03'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: bj5fqkt4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-01-grand-prix-vienna-2013-round-10-results
 title: Grand Prix Vienna 2013 Round 10 Results
 published: '2013-12-01'
 column_slug: daily-deck

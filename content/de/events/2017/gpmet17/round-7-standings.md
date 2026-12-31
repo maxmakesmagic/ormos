@@ -2,7 +2,6 @@
 id: qs5p0g15
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-08-26'
 column_slug: null

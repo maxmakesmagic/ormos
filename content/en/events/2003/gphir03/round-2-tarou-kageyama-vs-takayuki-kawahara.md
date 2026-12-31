@@ -2,7 +2,6 @@
 id: 2a9c46v3
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-2-tarou-kageyama-vs-takayuki-kawahara
 title: 'Round 2: Tarou Kageyama vs. Takayuki Kawahara'
 published: null
 column_slug: null

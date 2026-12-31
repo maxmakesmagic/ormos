@@ -2,7 +2,6 @@
 id: tz79w6tw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-feature-match-round-3-merlyn-evans-vs-dylan-brown
 title: 'Feature Match Round 3: Merlyn Evans vs Dylan Brown'
 published: '2011-07-22'
 column_slug: event-coverage

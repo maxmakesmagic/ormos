@@ -2,7 +2,6 @@
 id: ms22ct23
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/08-17-power-trip
 title: Power Trip
 published: '2010-08-17'
 column_slug: seriousfun

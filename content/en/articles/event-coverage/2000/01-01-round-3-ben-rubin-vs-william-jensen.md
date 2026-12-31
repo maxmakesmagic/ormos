@@ -2,7 +2,6 @@
 id: j9xnt0ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-ben-rubin-vs-william-jensen
 title: 'Round 3: Ben Rubin vs. William Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

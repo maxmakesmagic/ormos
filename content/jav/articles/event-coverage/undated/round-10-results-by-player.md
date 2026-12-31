@@ -2,7 +2,6 @@
 id: 6swxbgr9
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-10-results-by-player
 title: Round 10 Results (by Player)
 published: null
 column_slug: event-coverage

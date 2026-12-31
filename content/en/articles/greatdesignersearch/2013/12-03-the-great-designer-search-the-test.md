@@ -2,7 +2,6 @@
 id: 7xtsw0q8
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-the-test
 title: 'The Great Designer Search: The Test'
 published: '2013-12-03'
 column_slug: greatdesignersearch

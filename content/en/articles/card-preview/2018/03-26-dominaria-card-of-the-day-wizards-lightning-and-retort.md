@@ -2,7 +2,6 @@
 id: q8wz1s52
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-26-dominaria-card-of-the-day-wizards-lightning-and-retort
 title: 'Dominaria Card of the Day: Wizard''s Lightning and Retort'
 published: '2018-03-26'
 column_slug: card-preview

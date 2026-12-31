@@ -2,7 +2,6 @@
 id: argrwab4
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-12-raphael-levy-vs-william-jensen
 title: 'Round 12: Raphael Levy vs. William Jensen'
 published: null
 column_slug: null

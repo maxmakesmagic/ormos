@@ -2,7 +2,6 @@
 id: a45qk0p1
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-4-pairings
 title: Magic Online Championship Round 4 Pairings
 published: '2013-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xf8hczcp
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-12-results
 title: 'Grand Prix–Kuala Lumpur: Round 12 Results'
 published: '2010-03-13'
 column_slug: null

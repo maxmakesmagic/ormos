@@ -2,7 +2,6 @@
 id: j7pgf2rn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/canali-crushes-columbus
 title: Canali Crushes Columbus
 published: null
 column_slug: event-coverage

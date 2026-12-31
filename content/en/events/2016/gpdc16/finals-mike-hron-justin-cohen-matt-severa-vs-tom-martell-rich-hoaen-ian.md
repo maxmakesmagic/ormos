@@ -2,7 +2,6 @@
 id: gw08zne5
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/finals-mike-hron-justin-cohen-matt-severa-vs-tom-martell-rich-hoaen-ian
 title: 'Finals: Mike Hron/Justin Cohen/Matt Severa vs. Tom Martell/Rich Hoaen/Ian
   Spaulding'
 published: '2016-03-14'

@@ -2,7 +2,6 @@
 id: 9ekpb47e
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-round-13-results
 title: ROUND 13 RESULTS
 published: '2014-06-01'
 column_slug: feature

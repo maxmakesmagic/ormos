@@ -2,7 +2,6 @@
 id: 50cw3sa1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-whats-up-with-w-u-heroic
 title: 'Feature: What''s Up with W/U Heroic?'
 published: '2014-05-17'
 column_slug: event-coverage

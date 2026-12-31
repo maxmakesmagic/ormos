@@ -2,7 +2,6 @@
 id: x7czn8hm
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-14-planechase-2012-edition
 title: Planechase 2012 Edition
 published: '2012-05-14'
 column_slug: feature

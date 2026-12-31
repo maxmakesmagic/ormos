@@ -2,7 +2,6 @@
 id: qeb6jh30
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-19-round-2-pairings
 title: Round 2 Pairings
 published: '2007-04-19'
 column_slug: event-coverage

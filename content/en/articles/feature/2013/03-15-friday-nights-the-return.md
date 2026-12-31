@@ -2,7 +2,6 @@
 id: qcr682wf
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-15-friday-nights-the-return
 title: Friday Nights—"The Return"
 published: '2013-03-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 72kgrpwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-round-16-i-need-a-hero
 title: 'Round 16: I Need a Hero!'
 published: '2011-02-11'
 column_slug: event-coverage

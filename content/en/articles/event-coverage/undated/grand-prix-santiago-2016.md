@@ -2,7 +2,6 @@
 id: mapv6q17
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-santiago-2016
 title: GRAND PRIX SANTIAGO 2016
 published: null
 column_slug: event-coverage

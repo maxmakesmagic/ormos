@@ -2,7 +2,6 @@
 id: q44dhqys
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-venice
 title: Fantasy Pro Tour for Venice
 published: '2003-03-18'
 column_slug: null

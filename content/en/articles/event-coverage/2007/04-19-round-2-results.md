@@ -2,7 +2,6 @@
 id: gqccy3km
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-2-results
 title: Round 2 Results
 published: '2007-04-19'
 column_slug: event-coverage

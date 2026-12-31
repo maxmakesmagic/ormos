@@ -2,7 +2,6 @@
 id: dzspgb1y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-5-by-player
 title: Gateway Round 5 (By Player)
 published: null
 column_slug: event-coverage

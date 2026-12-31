@@ -2,7 +2,6 @@
 id: sgrz4cq9
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-6-daniel-bryan-vs-mitch-towner
 title: 'Round 6: Daniel Bryan vs. Mitch Towner'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v1n43chz
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list-2
 title: Fire, Lightning, and a Deck List
 published: '2010-11-08'
 column_slug: arcana

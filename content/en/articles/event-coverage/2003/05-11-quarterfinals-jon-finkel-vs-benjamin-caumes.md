@@ -2,7 +2,6 @@
 id: tzgh6rpe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-11-quarterfinals-jon-finkel-vs-benjamin-caumes
 title: 'Quarterfinals: Jon Finkel vs. Benjamin Caumes'
 published: '2003-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e0qqp7nh
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/07-04-cowardice
 title: Cowardice
 published: '2013-07-04'
 column_slug: command-tower

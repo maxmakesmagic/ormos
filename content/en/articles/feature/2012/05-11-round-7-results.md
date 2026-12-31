@@ -2,7 +2,6 @@
 id: hc1qq2qc
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-round-7-results
 title: Round 7 Results
 published: '2012-05-11'
 column_slug: feature

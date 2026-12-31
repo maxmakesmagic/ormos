@@ -2,7 +2,6 @@
 id: 51s8vwdf
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/11-08-saturday-school-51
 title: 'Saturday School #51'
 published: '2003-11-08'
 column_slug: saturdayschool

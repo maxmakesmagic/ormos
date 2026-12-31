@@ -2,7 +2,6 @@
 id: rj7t29r2
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-10-teysa-karlov
 title: Teysa Karlov
 published: '2013-04-10'
 column_slug: feature

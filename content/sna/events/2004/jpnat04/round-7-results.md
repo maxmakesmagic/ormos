@@ -2,7 +2,6 @@
 id: 1q6qt9yc
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 08vy4z37
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-3-standings
 title: Grand Prix Toronto 2013 Round 3 Standings
 published: '2013-11-30'
 column_slug: null

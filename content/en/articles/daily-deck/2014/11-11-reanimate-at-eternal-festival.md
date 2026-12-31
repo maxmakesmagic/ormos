@@ -2,7 +2,6 @@
 id: q0ehdcvg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-11-reanimate-at-eternal-festival
 title: Reanimate at Eternal Festival
 published: '2014-11-11'
 column_slug: daily-deck

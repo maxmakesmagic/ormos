@@ -2,7 +2,6 @@
 id: 14xj3hkh
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

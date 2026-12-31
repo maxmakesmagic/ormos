@@ -2,7 +2,6 @@
 id: 61g462yz
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/december-16-20-2002-tempest-week
 title: 'December 16-20, 2002: Tempest Week'
 published: null
 column_slug: uncategorised

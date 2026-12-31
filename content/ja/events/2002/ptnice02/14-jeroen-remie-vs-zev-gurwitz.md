@@ -2,7 +2,6 @@
 id: pqbk06e9
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/14-jeroen-remie-vs-zev-gurwitz
 title: 'ラウンド 14: Jeroen Remie vs. Zev Gurwitz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3j1zzj06
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-05-04'
 column_slug: null

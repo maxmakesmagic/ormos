@@ -2,7 +2,6 @@
 id: gv7f6tnz
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-17-mtgrelaunch-planes-home
 title: mtgrelaunch_planes_home
 published: '2008-07-17'
 column_slug: feature

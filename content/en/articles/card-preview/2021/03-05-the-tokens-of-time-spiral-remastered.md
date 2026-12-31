@@ -2,7 +2,6 @@
 id: 7kwfn3w0
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/03-05-the-tokens-of-time-spiral-remastered
 title: The Tokens of Time Spiral Remastered
 published: '2021-03-05'
 column_slug: card-preview

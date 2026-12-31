@@ -2,7 +2,6 @@
 id: erx6qk8w
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-11-standings
 title: Pro Tour–San Juan Round 11 Standings
 published: '2010-05-28'
 column_slug: null

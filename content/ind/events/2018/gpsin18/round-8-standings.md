@@ -2,7 +2,6 @@
 id: eg2c1tf3
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-8-standings
 title: Round 8 Standings
 published: '2018-06-21'
 column_slug: null

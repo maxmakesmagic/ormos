@@ -2,7 +2,6 @@
 id: 6x6j0xpf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-6-christian-luhrs-vs-luca-chiera
 title: 'Round 6: Christian Lührs vs. Luca Chiera'
 published: '2002-06-29'
 column_slug: event-coverage

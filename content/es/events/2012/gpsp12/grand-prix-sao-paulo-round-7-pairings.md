@@ -2,7 +2,6 @@
 id: fgt4qhzq
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-7-pairings
 title: Grand Prix São Paulo Round 7 Pairings
 published: '2012-07-21'
 column_slug: null

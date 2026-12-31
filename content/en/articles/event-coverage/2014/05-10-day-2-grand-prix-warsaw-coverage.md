@@ -2,7 +2,6 @@
 id: hhd8hhzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-day-2-grand-prix-warsaw-coverage
 title: Day 2 Grand Prix Warsaw Coverage
 published: '2014-05-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1173mctb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-11-high-tide
 title: High Tide
 published: '2011-03-11'
 column_slug: daily-deck

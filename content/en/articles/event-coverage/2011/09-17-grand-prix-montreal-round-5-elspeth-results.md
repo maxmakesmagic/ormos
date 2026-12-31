@@ -2,7 +2,6 @@
 id: g0nmq7sf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-5-elspeth-results
 title: Grand Prix Montreal Round 5 "Elspeth" Results
 published: '2011-09-17'
 column_slug: event-coverage

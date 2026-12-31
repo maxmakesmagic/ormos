@@ -2,7 +2,6 @@
 id: 1e7ty8r6
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-24-morningtide-tokens
 title: Morningtide Tokens
 published: '2008-01-24'
 column_slug: arcana

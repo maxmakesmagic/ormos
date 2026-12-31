@@ -2,7 +2,6 @@
 id: 4f6vdpm1
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinals-rickard-osterberg-versus-mattias-kettil
 title: Semifinals - Rickard Österberg versus Mattias Kettil
 published: null
 column_slug: feature

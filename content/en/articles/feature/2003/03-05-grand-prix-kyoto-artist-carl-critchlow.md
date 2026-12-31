@@ -2,7 +2,6 @@
 id: qmbfsy62
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-05-grand-prix-kyoto-artist-carl-critchlow
 title: 'Grand Prix Kyoto Artist: Carl Critchlow'
 published: '2003-03-05'
 column_slug: feature

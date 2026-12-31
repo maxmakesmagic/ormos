@@ -2,7 +2,6 @@
 id: d6rx7yx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-from-computer-to-cards
 title: From Computer to Cards
 published: '2015-12-18'
 column_slug: event-coverage

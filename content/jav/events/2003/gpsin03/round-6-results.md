@@ -2,7 +2,6 @@
 id: x807rbcv
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

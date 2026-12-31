@@ -2,7 +2,6 @@
 id: msmfk8sj
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-12-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3dwzdfr
 kind: event
 lang: en
-path: /en/events/2012/bochum12/grand-prix-bochum-event-information
 title: Grand Prix Bochum Event Information
 published: null
 column_slug: null

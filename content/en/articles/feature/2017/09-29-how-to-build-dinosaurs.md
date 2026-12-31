@@ -2,7 +2,6 @@
 id: dd029w6m
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-29-how-to-build-dinosaurs
 title: How to Build Dinosaurs
 published: '2017-09-29'
 column_slug: feature

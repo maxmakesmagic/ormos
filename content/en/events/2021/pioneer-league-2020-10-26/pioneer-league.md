@@ -2,7 +2,6 @@
 id: baqvknq2
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-10-26/pioneer-league
 title: Pioneer League
 published: '2020-10-26'
 column_slug: null

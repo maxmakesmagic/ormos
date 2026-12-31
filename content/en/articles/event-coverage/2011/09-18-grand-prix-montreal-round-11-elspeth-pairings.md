@@ -2,7 +2,6 @@
 id: 8k8nt2pc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-11-elspeth-pairings
 title: Grand Prix Montreal Round 11 "Elspeth" Pairings
 published: '2011-09-18'
 column_slug: event-coverage

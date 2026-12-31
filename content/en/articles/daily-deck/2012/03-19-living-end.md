@@ -2,7 +2,6 @@
 id: 7rgh6j9f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-19-living-end
 title: Living End
 published: '2012-03-19'
 column_slug: daily-deck

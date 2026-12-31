@@ -2,7 +2,6 @@
 id: ywaz47tp
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

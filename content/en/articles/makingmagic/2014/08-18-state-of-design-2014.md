@@ -2,7 +2,6 @@
 id: 8mk385rc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/08-18-state-of-design-2014
 title: State of Design 2014
 published: '2014-08-18'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: fs6m50kh
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-11-14'
 column_slug: null

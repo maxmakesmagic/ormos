@@ -2,7 +2,6 @@
 id: 1wvjypez
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/01-02-gateway-shade
 title: Gateway Shade
 published: '2013-01-02'
 column_slug: wallpapers

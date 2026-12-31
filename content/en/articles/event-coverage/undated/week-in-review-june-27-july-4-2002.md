@@ -2,7 +2,6 @@
 id: xpcktnx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-june-27-july-4-2002
 title: 'Week in Review: June 27– July 4, 2002'
 published: null
 column_slug: event-coverage

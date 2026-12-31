@@ -2,7 +2,6 @@
 id: 10asa3n4
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2020-03-30/legacy-challenge
 title: Legacy Challenge
 published: '2020-03-30'
 column_slug: null

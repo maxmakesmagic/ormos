@@ -2,7 +2,6 @@
 id: y56hw219
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-y56hw219
 title: Top 16 Decklists
 published: 2015-07-05
 event_code: null

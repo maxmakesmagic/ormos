@@ -2,7 +2,6 @@
 id: zhkj778y
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/07-17-magic-online-legacy-cube-returns-in-time-for-gen-con
 title: Magic Online Legacy Cube Returns in Time for Gen Con
 published: '2019-07-17'
 column_slug: magiconline

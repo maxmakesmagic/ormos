@@ -2,7 +2,6 @@
 id: ggdj8d89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-8-feature-match-julien-nuijten-vs-olivier-ruel
 title: 'Round 8 Feature Match: Julien Nuijten vs Olivier Ruel'
 published: '2004-05-29'
 column_slug: event-coverage

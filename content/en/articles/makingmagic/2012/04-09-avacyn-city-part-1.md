@@ -2,7 +2,6 @@
 id: n89xb1zr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/04-09-avacyn-city-part-1
 title: Avacyn City, Part 1
 published: '2012-04-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: a9fzefjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-sunday-11-06-a-m-drafting-with-kazuya-mitamura
 title: Sunday, 11:06 a.m. – Drafting with Kazuya Mitamura
 published: '2011-07-17'
 column_slug: event-coverage

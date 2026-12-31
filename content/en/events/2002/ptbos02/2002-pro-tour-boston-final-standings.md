@@ -2,7 +2,6 @@
 id: kzngvmrb
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/2002-pro-tour-boston-final-standings
 title: 2002 Pro Tour Boston Final Standings
 published: null
 column_slug: null

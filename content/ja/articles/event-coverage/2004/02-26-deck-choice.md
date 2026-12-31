@@ -2,7 +2,6 @@
 id: f739mtjj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-26-deck-choice
 title: Deck Choice
 published: '2004-02-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c9kp2kem
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-11-pairings
 title: Grand Prix Chicago Round 11 Pairings
 published: '2012-11-11'
 column_slug: null

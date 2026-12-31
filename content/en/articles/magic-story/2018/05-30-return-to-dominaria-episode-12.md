@@ -2,7 +2,6 @@
 id: nrtxvzm0
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/05-30-return-to-dominaria-episode-12
 title: 'Return to Dominaria: Episode 12'
 published: '2018-05-30'
 column_slug: magic-story

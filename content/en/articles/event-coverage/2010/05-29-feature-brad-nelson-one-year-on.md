@@ -2,7 +2,6 @@
 id: q14cac1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-feature-brad-nelson-one-year-on
 title: 'Feature: Brad Nelson, One Year On'
 published: '2010-05-29'
 column_slug: event-coverage

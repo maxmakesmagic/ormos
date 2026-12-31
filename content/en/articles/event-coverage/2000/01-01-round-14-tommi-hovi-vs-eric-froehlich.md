@@ -2,7 +2,6 @@
 id: 86kmnpe1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-tommi-hovi-vs-eric-froehlich
 title: 'Round 14: Tommi Hovi vs. Eric Froehlich'
 published: '2000-01-01'
 column_slug: event-coverage

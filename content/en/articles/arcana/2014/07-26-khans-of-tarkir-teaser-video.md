@@ -2,7 +2,6 @@
 id: 848hm2rx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-26-khans-of-tarkir-teaser-video
 title: Khans of Tarkir Teaser video
 published: '2014-07-26'
 column_slug: arcana

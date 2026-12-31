@@ -2,7 +2,6 @@
 id: 9hwgs8te
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/the-top-8-player-profiles
 title: The Top 8 Player Profiles
 published: null
 column_slug: null

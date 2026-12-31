@@ -2,7 +2,6 @@
 id: sepr5mk1
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/08-26-the-tokens-of-dominaria-united-2
 title: The Tokens of Dominaria United
 published: '2022-08-26'
 column_slug: card-preview

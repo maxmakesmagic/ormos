@@ -2,7 +2,6 @@
 id: 3smea76h
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-final-standings
 title: Grand Prix Manila Final Standings
 published: '2012-06-17'
 column_slug: null

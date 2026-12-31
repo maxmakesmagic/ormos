@@ -2,7 +2,6 @@
 id: ckv9cf6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-2002-pro-tour-houston-photo-coverage
 title: 2002 Pro Tour Houston Photo Coverage
 published: '2002-11-09'
 column_slug: event-coverage

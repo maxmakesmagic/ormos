@@ -2,7 +2,6 @@
 id: 28fj9ae8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/10-06-let-the-lands-fall-where-they-will
 title: Let the Lands Fall Where They Will
 published: '2009-10-06'
 column_slug: limitedinformation

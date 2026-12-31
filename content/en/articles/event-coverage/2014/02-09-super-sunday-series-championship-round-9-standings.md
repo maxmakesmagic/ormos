@@ -2,7 +2,6 @@
 id: g4s0xkx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-09-super-sunday-series-championship-round-9-standings
 title: Super Sunday Series Championship Round 9 Standings
 published: '2014-02-09'
 column_slug: event-coverage

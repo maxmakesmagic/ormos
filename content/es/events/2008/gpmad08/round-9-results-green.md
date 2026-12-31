@@ -2,7 +2,6 @@
 id: s1fg1m4e
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-9-results-green
 title: Round 9 Results (Green)
 published: null
 column_slug: null

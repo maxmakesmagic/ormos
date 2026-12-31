@@ -2,7 +2,6 @@
 id: 49z893yh
 kind: event
 lang: nob
-path: /nob/events/2014/gpnas14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-11-02'
 column_slug: null

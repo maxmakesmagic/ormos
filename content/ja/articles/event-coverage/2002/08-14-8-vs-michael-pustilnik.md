@@ -2,7 +2,6 @@
 id: 3bjga851
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-14-8-vs-michael-pustilnik
 title: 'ラウンド 8: 石田格 vs. Michael Pustilnik'
 published: '2002-08-14'
 column_slug: event-coverage

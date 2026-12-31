@@ -2,7 +2,6 @@
 id: 367eb78e
 kind: story
 lang: en
-path: /story/planeswalkers/wrenn
 title: Wrenn
 published: null
 authors: []

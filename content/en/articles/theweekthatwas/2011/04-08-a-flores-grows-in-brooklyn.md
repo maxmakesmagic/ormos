@@ -2,7 +2,6 @@
 id: 1mxhb84z
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/04-08-a-flores-grows-in-brooklyn
 title: A Flores Grows in Brooklyn
 published: '2011-04-08'
 column_slug: theweekthatwas

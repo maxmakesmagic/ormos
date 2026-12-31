@@ -2,7 +2,6 @@
 id: p89a6w4t
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-05-the-children-are-our-future
 title: The Children Are Our Future
 published: '2008-06-05'
 column_slug: arcana

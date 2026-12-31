@@ -2,7 +2,6 @@
 id: c1k9wap9
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/drafting-with-xu-su
 title: DRAFTING WITH XU SU
 published: '2014-10-05'
 column_slug: null

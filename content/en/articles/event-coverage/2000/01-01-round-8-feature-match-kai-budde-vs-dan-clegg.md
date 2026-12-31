@@ -2,7 +2,6 @@
 id: kr3g9g46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-kai-budde-vs-dan-clegg
 title: 'Round 8 Feature Match: Kai Budde vs. Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

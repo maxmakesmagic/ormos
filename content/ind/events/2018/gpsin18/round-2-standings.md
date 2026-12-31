@@ -2,7 +2,6 @@
 id: s3188wtp
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-2-standings
 title: Round 2 Standings
 published: '2018-06-21'
 column_slug: null

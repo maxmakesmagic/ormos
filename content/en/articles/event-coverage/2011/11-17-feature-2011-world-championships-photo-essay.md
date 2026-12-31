@@ -2,7 +2,6 @@
 id: jrqs1krn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-feature-2011-world-championships-photo-essay
 title: 'Feature: 2011 World Championships Photo Essay'
 published: '2011-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2hrvtmvm
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-the-game-in-the-gulf
 title: The Game in the Gulf
 published: '2009-12-21'
 column_slug: feature

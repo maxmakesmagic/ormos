@@ -2,7 +2,6 @@
 id: cvat0z9j
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-3-black-results
 title: ROUND 3 BLACK RESULTS
 published: '2015-04-17'
 column_slug: null

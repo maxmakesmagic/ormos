@@ -2,7 +2,6 @@
 id: 0wfmzx8n
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

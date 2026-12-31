@@ -2,7 +2,6 @@
 id: 8b23z07t
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-deck-tech-elemental-combo-with-gerry-thompson
 title: 'Video Deck Tech: Elemental Combo with Gerry Thompson'
 published: '2012-10-20'
 column_slug: null

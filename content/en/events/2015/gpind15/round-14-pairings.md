@@ -2,7 +2,6 @@
 id: amskg03h
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-14-pairings
 title: Round 14 Pairings
 published: '2015-11-01'
 column_slug: null

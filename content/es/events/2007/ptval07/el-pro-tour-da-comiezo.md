@@ -2,7 +2,6 @@
 id: 7182epbj
 kind: event
 lang: es
-path: /es/events/2007/ptval07/el-pro-tour-da-comiezo
 title: El Pro Tour Da Comiezo
 published: null
 column_slug: null

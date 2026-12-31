@@ -2,7 +2,6 @@
 id: 21vx0k4f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-deck-tech-rob-dougherty
 title: 'Deck Tech: Rob Dougherty'
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 65qykymw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-28-round-1-standings
 title: Round 1 Standings
 published: '2005-10-28'
 column_slug: event-coverage

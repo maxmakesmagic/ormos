@@ -2,7 +2,6 @@
 id: ad922vr4
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-11-results
 title: Round 11 Results
 published: '2018-07-26'
 column_slug: null

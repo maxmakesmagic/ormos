@@ -2,7 +2,6 @@
 id: dnj55esk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-28-wallpaper-of-the-week-simic-sky-swallower
 title: 'Wallpaper of the Week: Simic Sky Swallower'
 published: '2006-04-28'
 column_slug: arcana

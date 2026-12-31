@@ -2,7 +2,6 @@
 id: 64jkfa0m
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-4-michael-franklin-vs-bryan-marella
 title: 'Round 4: Michael Franklin vs. Bryan Marella'
 published: null
 column_slug: null

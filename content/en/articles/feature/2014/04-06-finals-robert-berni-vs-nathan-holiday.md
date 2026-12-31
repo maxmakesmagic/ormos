@@ -2,7 +2,6 @@
 id: 5be6m4xy
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-finals-robert-berni-vs-nathan-holiday
 title: 'FINALS: ROBERT BERNI VS. NATHAN HOLIDAY'
 published: '2014-04-06'
 column_slug: feature

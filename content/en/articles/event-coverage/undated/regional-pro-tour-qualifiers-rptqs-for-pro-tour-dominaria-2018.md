@@ -2,7 +2,6 @@
 id: jykam287
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-dominaria-2018
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Dominaria 2018
 published: null
 column_slug: event-coverage

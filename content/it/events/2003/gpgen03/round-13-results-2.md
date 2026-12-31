@@ -2,7 +2,6 @@
 id: b27fza3r
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-13-results-2
 title: Round 13 Results
 published: null
 column_slug: null

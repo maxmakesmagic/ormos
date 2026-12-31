@@ -2,7 +2,6 @@
 id: xrpn298f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-yokohama-coverage
 title: Grand Prix Yokohama Coverage
 published: null
 column_slug: event-coverage

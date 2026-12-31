@@ -2,7 +2,6 @@
 id: 1t0b7pd8
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-15-magic-player-rewards-program-discontinued
 title: Magic Player Rewards Program Discontinued
 published: '2010-11-15'
 column_slug: feature

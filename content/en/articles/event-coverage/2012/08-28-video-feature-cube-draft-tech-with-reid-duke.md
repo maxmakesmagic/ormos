@@ -2,7 +2,6 @@
 id: 762d118g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-28-video-feature-cube-draft-tech-with-reid-duke
 title: 'Video Feature: Cube Draft Tech with Reid Duke'
 published: '2012-08-28'
 column_slug: event-coverage

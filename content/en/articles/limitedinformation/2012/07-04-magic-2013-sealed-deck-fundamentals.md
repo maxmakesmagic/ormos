@@ -2,7 +2,6 @@
 id: x73jwd8b
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/07-04-magic-2013-sealed-deck-fundamentals
 title: Magic 2013 Sealed Deck Fundamentals
 published: '2012-07-04'
 column_slug: limitedinformation

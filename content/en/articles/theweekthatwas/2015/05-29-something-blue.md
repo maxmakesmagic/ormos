@@ -2,7 +2,6 @@
 id: myznajd9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/05-29-something-blue
 title: Something Blue
 published: '2015-05-29'
 column_slug: theweekthatwas

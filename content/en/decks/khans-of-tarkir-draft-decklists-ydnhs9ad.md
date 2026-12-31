@@ -2,7 +2,6 @@
 id: ydnhs9ad
 kind: deck
 lang: en
-path: /en/decks/khans-of-tarkir-draft-decklists-ydnhs9ad
 title: KHANS OF TARKIR DRAFT DECKLISTS
 published: 2014-12-03
 event_code: null

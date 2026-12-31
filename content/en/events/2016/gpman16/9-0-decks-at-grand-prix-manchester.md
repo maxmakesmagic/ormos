@@ -2,7 +2,6 @@
 id: 0vfr2md8
 kind: event
 lang: en
-path: /en/events/2016/gpman16/9-0-decks-at-grand-prix-manchester
 title: 9-0 Decks at Grand Prix Manchester
 published: '2016-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xwps822c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-17-genesis-wave
 title: Genesis Wave
 published: '2010-12-17'
 column_slug: daily-deck

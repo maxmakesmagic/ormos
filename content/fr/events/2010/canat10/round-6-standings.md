@@ -2,7 +2,6 @@
 id: 4hqdha1m
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-6-standings
 title: Round 6 Standings
 published: '2010-07-24'
 column_slug: null

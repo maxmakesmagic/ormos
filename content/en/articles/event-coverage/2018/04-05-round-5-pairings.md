@@ -2,7 +2,6 @@
 id: gznjj1fb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-5-pairings
 title: Round 5 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

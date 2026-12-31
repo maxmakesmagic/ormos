@@ -2,7 +2,6 @@
 id: 7f8mv864
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

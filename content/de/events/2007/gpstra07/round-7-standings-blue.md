@@ -2,7 +2,6 @@
 id: dh50tnaa
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-7-standings-blue
 title: Round 7 Standings (Blue)
 published: null
 column_slug: null

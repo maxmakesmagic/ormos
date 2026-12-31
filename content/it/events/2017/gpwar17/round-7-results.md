@@ -2,7 +2,6 @@
 id: 5re9ppsg
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-11-11'
 column_slug: null

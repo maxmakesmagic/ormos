@@ -2,7 +2,6 @@
 id: zrsw0bah
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-1-dromoka-pairings
 title: ROUND 1 DROMOKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

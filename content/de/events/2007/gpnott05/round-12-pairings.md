@@ -2,7 +2,6 @@
 id: xyfd4z4j
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

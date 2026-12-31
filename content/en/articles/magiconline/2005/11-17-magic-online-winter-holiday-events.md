@@ -2,7 +2,6 @@
 id: cscddnyv
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/11-17-magic-online-winter-holiday-events
 title: Magic Online Winter Holiday Events
 published: '2005-11-17'
 column_slug: magiconline

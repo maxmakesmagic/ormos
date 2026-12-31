@@ -2,7 +2,6 @@
 id: r50q9ymn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/03-16-taking-fun-seriously
 title: Taking Fun Seriously
 published: '2010-03-16'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: zk2qxqbr
 kind: event
 lang: de
-path: /de/events/2009/austin09-europe/pro-tour-austin-2009-qualifiers
 title: Pro Tour Austin 2009 - Qualifiers
 published: null
 column_slug: null

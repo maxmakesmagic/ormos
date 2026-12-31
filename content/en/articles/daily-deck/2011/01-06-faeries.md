@@ -2,7 +2,6 @@
 id: zq6f7swc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-06-faeries
 title: Faeries
 published: '2011-01-06'
 column_slug: daily-deck

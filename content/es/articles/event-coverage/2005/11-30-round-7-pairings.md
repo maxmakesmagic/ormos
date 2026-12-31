@@ -2,7 +2,6 @@
 id: 0x3jfxgp
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-30-round-7-pairings
 title: Round 7 Pairings
 published: '2005-11-30'
 column_slug: event-coverage

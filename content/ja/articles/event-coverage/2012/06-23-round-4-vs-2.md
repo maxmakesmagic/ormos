@@ -2,7 +2,6 @@
 id: x3k0arm3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-4-vs-2
 title: 'Round 4: 菅谷 裕信(千葉) vs. 平賀 優宏(神奈川)'
 published: '2012-06-23'
 column_slug: event-coverage

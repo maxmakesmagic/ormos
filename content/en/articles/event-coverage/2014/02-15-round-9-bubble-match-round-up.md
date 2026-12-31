@@ -2,7 +2,6 @@
 id: ead3j164
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-9-bubble-match-round-up
 title: Round 9 Bubble-Match Round-Up
 published: '2014-02-15'
 column_slug: event-coverage

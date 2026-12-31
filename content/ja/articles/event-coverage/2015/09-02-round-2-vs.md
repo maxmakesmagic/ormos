@@ -2,7 +2,6 @@
 id: x0srd0gj
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-2-vs
 title: 'Round 2: 藤田 修 vs. 河合 克哉'
 published: '2015-09-02'
 column_slug: event-coverage

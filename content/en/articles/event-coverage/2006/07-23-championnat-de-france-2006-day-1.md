@@ -2,7 +2,6 @@
 id: ca1tgvh0
 kind: article
 lang: en
-path: /en/articles/event-coverage/2006/07-23-championnat-de-france-2006-day-1
 title: 'Championnat de France 2006: Day 1'
 published: '2006-07-23'
 column_slug: event-coverage

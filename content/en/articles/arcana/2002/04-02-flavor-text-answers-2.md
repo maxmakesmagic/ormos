@@ -2,7 +2,6 @@
 id: zse4kt8r
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-02-flavor-text-answers-2
 title: Flavor Text Answers
 published: '2002-04-02'
 column_slug: arcana

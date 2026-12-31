@@ -2,7 +2,6 @@
 id: 4m8tbxnd
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-10-trevor-blackwell-versus-ken-krouner
 title: 'Round 10: Trevor Blackwell versus Ken Krouner'
 published: null
 column_slug: null

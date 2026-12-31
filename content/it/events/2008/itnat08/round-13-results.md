@@ -2,7 +2,6 @@
 id: bewzhkjq
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

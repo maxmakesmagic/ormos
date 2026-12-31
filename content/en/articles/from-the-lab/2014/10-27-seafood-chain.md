@@ -2,7 +2,6 @@
 id: zfyaw771
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/10-27-seafood-chain
 title: Seafood Chain
 published: '2014-10-27'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: mj00y5rc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/02-10-transmuting-post-besieged
 title: Transmuting Post-Besieged
 published: '2011-02-10'
 column_slug: buildingonabudget

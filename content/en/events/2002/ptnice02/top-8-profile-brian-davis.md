@@ -2,7 +2,6 @@
 id: s2717q4h
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-profile-brian-davis
 title: 'Top 8 Profile: Brian Davis'
 published: null
 column_slug: null

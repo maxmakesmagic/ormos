@@ -2,7 +2,6 @@
 id: 00c1qr7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-15-feature-match-brian-davis-vs-brian-kibler
 title: 'Round 15 Feature Match: Brian Davis vs. Brian Kibler'
 published: '2002-08-15'
 column_slug: event-coverage

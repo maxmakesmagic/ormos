@@ -2,7 +2,6 @@
 id: edc19zxg
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-05-03/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-05-03'
 column_slug: null

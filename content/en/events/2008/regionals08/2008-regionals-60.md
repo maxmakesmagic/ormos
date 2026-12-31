@@ -2,7 +2,6 @@
 id: znb261yp
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-60
 title: 2008 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qwd0pfw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-14-results
 title: Round 14 Results
 published: '2015-12-18'
 column_slug: event-coverage

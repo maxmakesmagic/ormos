@@ -2,7 +2,6 @@
 id: a4je784p
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-5-white-standings
 title: ROUND 5 WHITE STANDINGS
 published: '2014-11-29'
 column_slug: null

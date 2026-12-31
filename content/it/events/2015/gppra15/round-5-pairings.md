@@ -2,7 +2,6 @@
 id: 0pwze2db
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-08-30'
 column_slug: null

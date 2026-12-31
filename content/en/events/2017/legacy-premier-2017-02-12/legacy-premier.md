@@ -2,7 +2,6 @@
 id: jqesdp3e
 kind: event
 lang: en
-path: /en/events/2017/legacy-premier-2017-02-12/legacy-premier
 title: Legacy Premier
 published: '2017-02-12'
 column_slug: null

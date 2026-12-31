@@ -2,7 +2,6 @@
 id: 1nfhn96t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-04-round-4-feature-match-patrick-chapin-vs-dan-jordan
 title: 'Round 4: Feature Match – Patrick Chapin vs. Dan Jordan'
 published: '2011-08-04'
 column_slug: event-coverage

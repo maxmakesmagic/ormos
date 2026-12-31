@@ -2,7 +2,6 @@
 id: cx72dhac
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/06-29-grand-prix-miami-round-6-pairings
 title: Grand Prix Miami Round 6 Pairings
 published: '2013-06-29'
 column_slug: event-coverage

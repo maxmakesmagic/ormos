@@ -2,7 +2,6 @@
 id: ppmbpf3z
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-31-anticipating-varolz-in-modern
 title: Anticipating Varolz in Modern
 published: '2013-12-31'
 column_slug: feature

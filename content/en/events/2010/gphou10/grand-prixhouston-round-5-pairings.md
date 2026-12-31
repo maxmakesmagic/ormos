@@ -2,7 +2,6 @@
 id: b6cqpr1k
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-5-pairings
 title: 'Grand Prix–Houston: Round 5 Pairings'
 published: '2010-04-03'
 column_slug: null

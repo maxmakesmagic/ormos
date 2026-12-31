@@ -2,7 +2,6 @@
 id: ektc2qr6
 kind: deck
 lang: en
-path: /en/decks/the-9-0-decklists-of-grand-prix-ektc2qr6
 title: The 9-0 Decklists of Grand Prix
 published: 2015-06-21
 event_code: null

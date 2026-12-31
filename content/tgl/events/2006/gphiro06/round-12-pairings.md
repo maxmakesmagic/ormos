@@ -2,7 +2,6 @@
 id: ph02gvd8
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ej2z2dzg
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-12-05/vintage-challenge
 title: Vintage Challenge
 published: '2021-12-05'
 column_slug: null

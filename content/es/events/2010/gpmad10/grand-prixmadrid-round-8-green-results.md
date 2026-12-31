@@ -2,7 +2,6 @@
 id: 60sj0xkn
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-8-green-results
 title: 'Grand Prix–Madrid: Round 8 Green Results'
 published: '2010-02-27'
 column_slug: null

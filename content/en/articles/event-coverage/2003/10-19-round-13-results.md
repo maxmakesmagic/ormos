@@ -2,7 +2,6 @@
 id: vbetgchn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-13-results
 title: Round 13 Results
 published: '2003-10-19'
 column_slug: event-coverage

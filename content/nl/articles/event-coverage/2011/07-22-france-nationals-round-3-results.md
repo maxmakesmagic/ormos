@@ -2,7 +2,6 @@
 id: qe07e5dm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/07-22-france-nationals-round-3-results
 title: 'France Nationals: Round 3 Results'
 published: '2011-07-22'
 column_slug: event-coverage

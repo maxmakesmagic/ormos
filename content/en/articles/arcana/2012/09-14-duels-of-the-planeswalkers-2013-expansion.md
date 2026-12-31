@@ -2,7 +2,6 @@
 id: a219vbfs
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-14-duels-of-the-planeswalkers-2013-expansion
 title: Duels of the Planeswalkers 2013 Expansion
 published: '2012-09-14'
 column_slug: arcana

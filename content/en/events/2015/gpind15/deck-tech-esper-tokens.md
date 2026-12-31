@@ -2,7 +2,6 @@
 id: fakx671e
 kind: event
 lang: en
-path: /en/events/2015/gpind15/deck-tech-esper-tokens
 title: 'Deck Tech: Esper Tokens'
 published: '2015-11-01'
 column_slug: null

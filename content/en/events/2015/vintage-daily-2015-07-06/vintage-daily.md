@@ -2,7 +2,6 @@
 id: pstcjanm
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-07-06/vintage-daily
 title: Vintage Daily
 published: '2015-07-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0sryg8z9
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-10-announcing-mystery-booster
 title: Announcing Mystery Booster
 published: '2019-10-10'
 column_slug: feature

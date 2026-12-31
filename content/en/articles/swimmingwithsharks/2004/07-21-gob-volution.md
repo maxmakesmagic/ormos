@@ -2,7 +2,6 @@
 id: eqnmj7b1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/07-21-gob-volution
 title: Gob-volution
 published: '2004-07-21'
 column_slug: swimmingwithsharks

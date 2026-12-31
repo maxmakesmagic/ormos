@@ -2,7 +2,6 @@
 id: 9zcqvj4d
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-23-guild-symbols-are-everywhere
 title: Guild Symbols Are Everywhere
 published: '2012-10-23'
 column_slug: arcana

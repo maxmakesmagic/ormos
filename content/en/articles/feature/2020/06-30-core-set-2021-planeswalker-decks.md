@@ -2,7 +2,6 @@
 id: 4qkfwyg5
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-30-core-set-2021-planeswalker-decks
 title: Core Set 2021 Planeswalker Decks
 published: '2020-06-30'
 column_slug: feature

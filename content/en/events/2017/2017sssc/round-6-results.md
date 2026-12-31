@@ -2,7 +2,6 @@
 id: kxx62z4r
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-01-07'
 column_slug: null

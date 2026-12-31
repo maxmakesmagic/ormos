@@ -2,7 +2,6 @@
 id: wpd0d24g
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-3-results
 title: Round 3 Results
 published: '2002-02-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: axwa2g9f
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-touramsterdam-public-events-friday-limited-pro-tour-qualifier
 title: 'Pro Tour–Amsterdam Public Events: Friday Limited Pro Tour Qualifier'
 published: '2010-09-03'
 column_slug: null

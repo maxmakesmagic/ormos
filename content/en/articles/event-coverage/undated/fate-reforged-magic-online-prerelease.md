@@ -2,7 +2,6 @@
 id: yw467vsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fate-reforged-magic-online-prerelease
 title: Fate Reforged Magic Online Prerelease
 published: null
 column_slug: event-coverage

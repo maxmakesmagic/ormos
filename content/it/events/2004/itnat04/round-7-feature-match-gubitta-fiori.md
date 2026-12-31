@@ -2,7 +2,6 @@
 id: 1eckx2mw
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-feature-match-gubitta-fiori
 title: 'Round 7: Feature Match Gubitta - Fiori'
 published: null
 column_slug: null

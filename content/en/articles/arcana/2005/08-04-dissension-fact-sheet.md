@@ -2,7 +2,6 @@
 id: cwtbvycq
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-04-dissension-fact-sheet
 title: Dissension Fact Sheet
 published: '2005-08-04'
 column_slug: arcana

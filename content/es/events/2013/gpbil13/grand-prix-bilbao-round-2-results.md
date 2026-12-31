@@ -2,7 +2,6 @@
 id: cxq5gne6
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-2-results
 title: Grand Prix Bilbao Round 2 Results
 published: '2013-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5km2vg7b
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-2-results-green
 title: Round 2 Results (Green)
 published: null
 column_slug: null

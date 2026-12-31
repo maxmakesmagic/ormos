@@ -2,7 +2,6 @@
 id: zghr4yte
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/07-01-kytheon-hero-of-akros
 title: Kytheon, Hero of Akros
 published: '2015-07-01'
 column_slug: wallpapers

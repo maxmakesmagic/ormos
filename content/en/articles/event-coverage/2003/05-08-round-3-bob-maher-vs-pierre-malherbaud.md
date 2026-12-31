@@ -2,7 +2,6 @@
 id: 1n36y1db
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-3-bob-maher-vs-pierre-malherbaud
 title: 'Round 3: Bob Maher vs. Pierre Malherbaud'
 published: '2003-05-08'
 column_slug: event-coverage

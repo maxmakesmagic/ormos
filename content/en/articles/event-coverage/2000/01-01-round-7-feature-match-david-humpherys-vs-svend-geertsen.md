@@ -2,7 +2,6 @@
 id: vr613qk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-david-humpherys-vs-svend-geertsen
 title: 'Round 7 Feature Match: David Humpherys vs. Svend Geertsen'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cvgge5r9
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-4-results-blue
 title: Round 4 Results (Blue)
 published: null
 column_slug: null

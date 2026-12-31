@@ -2,7 +2,6 @@
 id: zavb0rac
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-magicthegathering-com-downloads
 title: Magicthegathering.com Downloads
 published: '2008-08-18'
 column_slug: feature

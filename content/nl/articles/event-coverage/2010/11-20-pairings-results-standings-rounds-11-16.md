@@ -2,7 +2,6 @@
 id: 8bcpm9f0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/11-20-pairings-results-standings-rounds-11-16
 title: Pairings, Results & Standings (Rounds 11-16)
 published: '2010-11-20'
 column_slug: event-coverage

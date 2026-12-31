@@ -2,7 +2,6 @@
 id: 8dshp8hp
 kind: event
 lang: en
-path: /en/events/2015/standard-mocs-2015-10-25/standard-mocs
 title: Standard MOCS
 published: '2015-10-25'
 column_slug: null

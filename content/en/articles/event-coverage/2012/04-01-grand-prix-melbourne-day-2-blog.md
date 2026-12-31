@@ -2,7 +2,6 @@
 id: ffczmy37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-01-grand-prix-melbourne-day-2-blog
 title: Grand Prix Melbourne Day 2 Blog
 published: '2012-04-01'
 column_slug: event-coverage

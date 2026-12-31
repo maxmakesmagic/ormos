@@ -2,7 +2,6 @@
 id: b1w5gx7g
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/gateway-round-3-results
 title: Gateway Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n95z8egm
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-22-martyr-clerics-from-korlis-2
 title: Martyr-Clerics from Korlis
 published: '2006-11-22'
 column_slug: arcana

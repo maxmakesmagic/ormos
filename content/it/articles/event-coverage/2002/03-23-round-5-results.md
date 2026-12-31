@@ -2,7 +2,6 @@
 id: ej8veqff
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-5-results
 title: Round 5 Results
 published: '2002-03-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fnk541rd
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-14-standings
 title: Round 14 Standings
 published: '2019-01-09'
 column_slug: null

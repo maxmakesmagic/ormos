@@ -2,7 +2,6 @@
 id: n517vgjz
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/what-is-op-events
 title: WHAT IS OP? - EVENTS
 published: null
 column_slug: uncategorised

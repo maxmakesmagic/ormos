@@ -2,7 +2,6 @@
 id: 9xr2fxbq
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/champions-reign-in-spain
 title: Champions Reign in Spain!
 published: null
 column_slug: event-coverage

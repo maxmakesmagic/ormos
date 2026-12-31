@@ -2,7 +2,6 @@
 id: 98z7wb1e
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-10-gp-richmond-2006-the-use-of-the-mid-round-deck-check
 title: GP Richmond 2006 – The use of the mid-round deck check
 published: '2006-04-10'
 column_slug: feature

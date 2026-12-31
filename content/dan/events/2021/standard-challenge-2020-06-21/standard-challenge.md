@@ -2,7 +2,6 @@
 id: 38e2b3y5
 kind: event
 lang: dan
-path: /dan/events/2021/standard-challenge-2020-06-21/standard-challenge
 title: Standard Challenge
 published: '2020-06-21'
 column_slug: null

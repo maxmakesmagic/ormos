@@ -2,7 +2,6 @@
 id: hy6weddk
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-1-standings-blue
 title: Round 1 Standings (Blue)
 published: null
 column_slug: null

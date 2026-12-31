@@ -2,7 +2,6 @@
 id: rcwvwpwf
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-13-pairings
 title: Grand Prix Providence Round 13 Pairings
 published: '2011-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t29vazm1
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-08-30'
 column_slug: null

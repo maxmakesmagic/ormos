@@ -2,7 +2,6 @@
 id: 1x166gt1
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

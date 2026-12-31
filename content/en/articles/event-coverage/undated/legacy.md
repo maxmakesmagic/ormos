@@ -2,7 +2,6 @@
 id: 97xeqpac
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/legacy
 title: Legacy
 published: null
 column_slug: event-coverage

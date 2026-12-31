@@ -2,7 +2,6 @@
 id: 3thtk4wg
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-4-standings
 title: Grand Prix Oklahoma City 2013 Round 4 Standings
 published: '2013-10-05'
 column_slug: null

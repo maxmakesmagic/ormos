@@ -2,7 +2,6 @@
 id: htrshdfw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/01-30-fighting-the-good-battle-of-wits
 title: Fighting the Good Battle (of Wits)
 published: '2008-01-30'
 column_slug: buildingonabudget

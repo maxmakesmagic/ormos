@@ -2,7 +2,6 @@
 id: rq8j1qyv
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-09-global-celebration-announcement
 title: Global Celebration Announcement
 published: '2003-04-09'
 column_slug: feature

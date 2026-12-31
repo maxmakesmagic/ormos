@@ -2,7 +2,6 @@
 id: h7t2jamh
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-4-nathan-holiday-vs-sam-pardee
 title: 'ROUND 4: NATHAN HOLIDAY VS. SAM PARDEE'
 published: '2014-10-19'
 column_slug: null

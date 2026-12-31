@@ -2,7 +2,6 @@
 id: 023c6xkx
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-16-grand-prix-dallas-fort-worth-event-information
 title: Grand Prix Dallas/Fort Worth Event Information
 published: '2013-10-16'
 column_slug: feature

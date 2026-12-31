@@ -2,7 +2,6 @@
 id: nbgjsje3
 kind: event
 lang: en
-path: /en/events/2016/gppor16/ive-got-a-crush-on-you
 title: I’ve Got a Crush on You
 published: '2016-08-14'
 column_slug: null

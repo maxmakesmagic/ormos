@@ -2,7 +2,6 @@
 id: 3bn29j73
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-07-30'
 column_slug: null

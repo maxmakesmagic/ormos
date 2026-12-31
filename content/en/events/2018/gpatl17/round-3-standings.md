@@ -2,7 +2,6 @@
 id: nc4pcwg0
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d6pymkd2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/04-18-blink-and-youll-mist-it
 title: Blink and You'll Mist It
 published: '2008-04-18'
 column_slug: latestdevelopments

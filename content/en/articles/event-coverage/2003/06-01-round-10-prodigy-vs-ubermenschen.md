@@ -2,7 +2,6 @@
 id: 1parj4pt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-round-10-prodigy-vs-ubermenschen
 title: 'Round 10: Prodigy vs. Ubermenschen'
 published: '2003-06-01'
 column_slug: event-coverage

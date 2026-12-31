@@ -2,7 +2,6 @@
 id: vkcjtn5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-16-top-8-profiles-of-grand-prix-stockholm-2018
 title: Top 8 Profiles of Grand Prix Stockholm 2018
 published: '2018-09-16'
 column_slug: event-coverage

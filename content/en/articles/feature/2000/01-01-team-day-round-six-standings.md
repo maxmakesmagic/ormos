@@ -2,7 +2,6 @@
 id: g7w1kj7d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-day-round-six-standings
 title: 'Team Day: Round Six Standings'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jchwbnk7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-01-sylvan-mug-shot
 title: Sylvan mug shot
 published: '2002-07-01'
 column_slug: arcana

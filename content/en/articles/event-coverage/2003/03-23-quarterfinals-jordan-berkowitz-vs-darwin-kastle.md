@@ -2,7 +2,6 @@
 id: 0h86h2jx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-quarterfinals-jordan-berkowitz-vs-darwin-kastle
 title: 'Quarterfinals: Jordan Berkowitz vs. Darwin Kastle'
 published: '2003-03-23'
 column_slug: event-coverage

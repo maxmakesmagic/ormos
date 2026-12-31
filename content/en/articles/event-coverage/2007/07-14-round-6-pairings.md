@@ -2,7 +2,6 @@
 id: 4cvb1q6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-14-round-6-pairings
 title: Round 6 Pairings
 published: '2007-07-14'
 column_slug: event-coverage

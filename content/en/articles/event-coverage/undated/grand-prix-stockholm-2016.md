@@ -2,7 +2,6 @@
 id: 215j18sb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-stockholm-2016
 title: GRAND PRIX STOCKHOLM 2016
 published: null
 column_slug: event-coverage

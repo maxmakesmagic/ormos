@@ -2,7 +2,6 @@
 id: wcs9wjwz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-10-tokens-of
 title: Tokens of
 published: '2013-09-10'
 column_slug: arcana

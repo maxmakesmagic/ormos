@@ -2,7 +2,6 @@
 id: fzgkckeg
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-8-results
 title: KIKI-JIKI ROUND 8 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9j1g35xj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-4-results
 title: Grand Prix Warsaw Round 4 Results
 published: '2013-08-10'
 column_slug: event-coverage

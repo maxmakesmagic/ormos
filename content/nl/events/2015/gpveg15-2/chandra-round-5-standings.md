@@ -2,7 +2,6 @@
 id: 2qxj09r4
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/chandra-round-5-standings
 title: CHANDRA ROUND 5 STANDINGS
 published: '2015-05-30'
 column_slug: null

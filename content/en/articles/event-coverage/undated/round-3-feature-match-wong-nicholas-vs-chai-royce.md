@@ -2,7 +2,6 @@
 id: rqdz892p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-wong-nicholas-vs-chai-royce
 title: 'Round 3 Feature Match: Wong, Nicholas vs. Chai, Royce'
 published: null
 column_slug: event-coverage

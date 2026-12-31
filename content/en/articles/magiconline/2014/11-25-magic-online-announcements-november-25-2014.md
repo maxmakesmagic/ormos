@@ -2,7 +2,6 @@
 id: y0qzend4
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-25-magic-online-announcements-november-25-2014
 title: Magic Online Announcements November 25, 2014
 published: '2014-11-25'
 column_slug: magiconline

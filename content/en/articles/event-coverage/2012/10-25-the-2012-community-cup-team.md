@@ -2,7 +2,6 @@
 id: adteqh4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-25-the-2012-community-cup-team
 title: The 2012 Community Cup Team
 published: '2012-10-25'
 column_slug: event-coverage

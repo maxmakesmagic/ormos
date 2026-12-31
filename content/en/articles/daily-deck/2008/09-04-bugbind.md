@@ -2,7 +2,6 @@
 id: s5a6zv60
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-04-bugbind
 title: Bugbind
 published: '2008-09-04'
 column_slug: daily-deck

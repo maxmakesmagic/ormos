@@ -2,7 +2,6 @@
 id: a3cqxsfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-round-6-rich-douglas-vs-seth-wilson
 title: 'Round 6: Rich Douglas vs. Seth Wilson'
 published: '2002-06-12'
 column_slug: event-coverage

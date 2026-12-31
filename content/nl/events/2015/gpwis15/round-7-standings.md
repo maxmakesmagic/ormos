@@ -2,7 +2,6 @@
 id: 34t37q6t
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-10-10'
 column_slug: null

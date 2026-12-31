@@ -2,7 +2,6 @@
 id: b71mpz82
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-01-planeswalkers-guide-to-ixalan-part-1
 title: Planeswalker's Guide to Ixalan, Part 1
 published: '2017-11-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 03kkxb4r
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-7-standings
 title: Round 7 Standings
 published: '2018-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xy3d7kxy
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-07-26'
 column_slug: null

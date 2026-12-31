@@ -2,7 +2,6 @@
 id: ax28z4sb
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-09-20/modern-daily
 title: Modern Daily
 published: '2014-09-20'
 column_slug: null

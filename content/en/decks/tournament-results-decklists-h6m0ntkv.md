@@ -2,7 +2,6 @@
 id: h6m0ntkv
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-h6m0ntkv
 title: Tournament Results & Decklists
 published: null
 event_code: null

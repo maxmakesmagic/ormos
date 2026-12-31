@@ -2,7 +2,6 @@
 id: dtnkawjg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-9-gerard-fabiano-vs-jon-sonne
 title: 'Round 9: Gerard Fabiano vs. Jon Sonne'
 published: '2002-10-27'
 column_slug: event-coverage

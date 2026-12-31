@@ -2,7 +2,6 @@
 id: bzr4qd8w
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

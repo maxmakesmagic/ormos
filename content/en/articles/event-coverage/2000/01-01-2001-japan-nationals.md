@@ -2,7 +2,6 @@
 id: 5drsbz8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-japan-nationals
 title: 2001 Japan Nationals
 published: '2000-01-01'
 column_slug: event-coverage

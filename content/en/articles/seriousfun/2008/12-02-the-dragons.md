@@ -2,7 +2,6 @@
 id: d7k8va52
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/12-02-the-dragons
 title: The Dragons
 published: '2008-12-02'
 column_slug: seriousfun

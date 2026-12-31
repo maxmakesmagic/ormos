@@ -2,7 +2,6 @@
 id: k9fv8g7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-10-yohei-yamamoto-vs-osamu-fujita
 title: 'Round 10: Yohei Yamamoto vs. Osamu Fujita'
 published: '2003-06-21'
 column_slug: event-coverage

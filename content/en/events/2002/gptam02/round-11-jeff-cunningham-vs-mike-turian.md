@@ -2,7 +2,6 @@
 id: s04r2nye
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-11-jeff-cunningham-vs-mike-turian
 title: 'Round 11: Jeff Cunningham vs. Mike Turian'
 published: null
 column_slug: null

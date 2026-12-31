@@ -2,7 +2,6 @@
 id: 69gb3edw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-13-round-10-results
 title: Round 10 Results
 published: '2005-11-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jppybng4
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-shuhei-nakamura
 title: 'Player Profile: Shuhei Nakamura'
 published: null
 column_slug: null

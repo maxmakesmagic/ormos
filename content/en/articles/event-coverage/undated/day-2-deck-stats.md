@@ -2,7 +2,6 @@
 id: 9s1b39r7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-2-deck-stats
 title: Day 2 Deck Stats
 published: null
 column_slug: event-coverage

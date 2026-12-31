@@ -2,7 +2,6 @@
 id: g471sqrb
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-10-22'
 column_slug: null

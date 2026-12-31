@@ -2,7 +2,6 @@
 id: 2wh1yvyw
 kind: event
 lang: en
-path: /en/events/2009/melbourne09/grand-prixmelbourne-event-information
 title: Grand Prix–Melbourne Event Information
 published: '2009-07-24'
 column_slug: null

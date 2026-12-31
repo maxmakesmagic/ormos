@@ -2,7 +2,6 @@
 id: z7tktr2p
 kind: event
 lang: en
-path: /en/events/2003/munich03/grand-prix-munich
 title: Grand Prix - Munich
 published: '2003-12-06'
 column_slug: null

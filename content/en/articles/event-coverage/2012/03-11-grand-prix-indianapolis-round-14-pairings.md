@@ -2,7 +2,6 @@
 id: nyntfar2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-11-grand-prix-indianapolis-round-14-pairings
 title: Grand Prix Indianapolis Round 14 Pairings
 published: '2012-03-11'
 column_slug: event-coverage

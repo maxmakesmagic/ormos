@@ -2,7 +2,6 @@
 id: xjbm32xw
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/07-04-pardon-the-imposition
 title: Pardon the Imposition…
 published: '2013-07-04'
 column_slug: top-decks

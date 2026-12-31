@@ -2,7 +2,6 @@
 id: s5dss0w7
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/8-vs
 title: 'ラウンド 8: 石田 格 vs. 小倉 陵'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6dpnp0bv
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-12-results
 title: Grand Prix Lyon Round 12 Results
 published: '2012-11-04'
 column_slug: null

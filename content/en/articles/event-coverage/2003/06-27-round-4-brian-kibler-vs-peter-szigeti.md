@@ -2,7 +2,6 @@
 id: t6jz2rsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-4-brian-kibler-vs-peter-szigeti
 title: 'Round 4: Brian Kibler vs. Peter Szigeti'
 published: '2003-06-27'
 column_slug: event-coverage

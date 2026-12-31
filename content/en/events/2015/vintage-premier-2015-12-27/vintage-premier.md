@@ -2,7 +2,6 @@
 id: hfk2a0cm
 kind: event
 lang: en
-path: /en/events/2015/vintage-premier-2015-12-27/vintage-premier
 title: Vintage Premier
 published: '2015-12-27'
 column_slug: null

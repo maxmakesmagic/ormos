@@ -2,7 +2,6 @@
 id: 6r1rp1rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-dirk-baberowski-vs-gabriel-nassif
 title: 'Finals: Dirk Baberowski vs. Gabriel Nassif'
 published: null
 column_slug: event-coverage

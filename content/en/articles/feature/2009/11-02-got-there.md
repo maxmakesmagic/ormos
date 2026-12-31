@@ -2,7 +2,6 @@
 id: 5eznqcpm
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-02-got-there
 title: Got There
 published: '2009-11-02'
 column_slug: feature

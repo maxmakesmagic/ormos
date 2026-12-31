@@ -2,7 +2,6 @@
 id: z1hfmh42
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-28-eldritch-moon-update-bulletin
 title: Eldritch Moon Update Bulletin
 published: '2016-07-28'
 column_slug: feature

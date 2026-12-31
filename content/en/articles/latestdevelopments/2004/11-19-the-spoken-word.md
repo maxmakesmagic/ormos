@@ -2,7 +2,6 @@
 id: j74tx5kw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/11-19-the-spoken-word
 title: The Spoken Word
 published: '2004-11-19'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: qpchkyvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-draft-1-gary-wise
 title: 'Draft 1: Gary Wise'
 published: '2002-06-28'
 column_slug: event-coverage

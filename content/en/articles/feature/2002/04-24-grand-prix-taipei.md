@@ -2,7 +2,6 @@
 id: 7jm50g16
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-24-grand-prix-taipei
 title: Grand Prix - Taipei
 published: '2002-04-24'
 column_slug: feature

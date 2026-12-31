@@ -2,7 +2,6 @@
 id: g8w0nvsb
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-09-update-planning-to-switch-to-live-server-today
 title: 'UPDATE: Planning To Switch To Live Server Today'
 published: '2004-03-09'
 column_slug: magiconline

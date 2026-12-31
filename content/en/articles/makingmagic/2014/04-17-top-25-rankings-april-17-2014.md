@@ -2,7 +2,6 @@
 id: 9p0jwmpc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-17-top-25-rankings-april-17-2014
 title: 'Top 25 Rankings: April 17, 2014'
 published: '2014-04-17'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: yymk5y09
 kind: article
 lang: en
-path: /en/articles/feature/1999/11-19-changes-to-the-comprehensive-rules-unofficial
 title: Changes to the Comprehensive Rules (Unofficial)
 published: '1999-11-19'
 column_slug: feature

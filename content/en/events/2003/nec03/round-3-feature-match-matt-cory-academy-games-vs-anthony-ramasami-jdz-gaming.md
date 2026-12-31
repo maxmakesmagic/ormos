@@ -2,7 +2,6 @@
 id: 759qgydg
 kind: event
 lang: en
-path: /en/events/2003/nec03/round-3-feature-match-matt-cory-academy-games-vs-anthony-ramasami-jdz-gaming
 title: 'Round 3 Feature Match: Matt Cory (Academy Games) vs. Anthony Ramasami (JD’Z
   Gaming Supply)'
 published: null

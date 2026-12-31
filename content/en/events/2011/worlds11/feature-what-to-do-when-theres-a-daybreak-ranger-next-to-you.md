@@ -2,7 +2,6 @@
 id: r81k77qt
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-what-to-do-when-theres-a-daybreak-ranger-next-to-you
 title: 'Feature: What to Do When There''s a Daybreak Ranger Next to You'
 published: '2011-11-18'
 column_slug: null

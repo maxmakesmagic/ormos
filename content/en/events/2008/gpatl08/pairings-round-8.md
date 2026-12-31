@@ -2,7 +2,6 @@
 id: 8n3c7tmf
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/pairings-round-8
 title: Pairings Round 8
 published: '2008-10-18'
 column_slug: null

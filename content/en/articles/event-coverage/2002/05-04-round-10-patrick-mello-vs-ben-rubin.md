@@ -2,7 +2,6 @@
 id: 6ww8a1nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-10-patrick-mello-vs-ben-rubin
 title: 'Round 10: Patrick Mello vs. Ben Rubin'
 published: '2002-05-04'
 column_slug: event-coverage

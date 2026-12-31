@@ -2,7 +2,6 @@
 id: mwkgzjcz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/07-02-dream-droplets
 title: Dream Droplets
 published: '2004-07-02'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: tzz1zvh1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/01-09-to-kill-a-planeswalker
 title: To Kill a Planeswalker
 published: '2009-01-09'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 5v7eq1t7
 kind: event
 lang: de
-path: /de/events/2002/canat02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

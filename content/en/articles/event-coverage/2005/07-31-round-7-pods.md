@@ -2,7 +2,6 @@
 id: ke308ypt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-31-round-7-pods
 title: Round 7 Pods
 published: '2005-07-31'
 column_slug: event-coverage

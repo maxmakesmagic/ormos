@@ -2,7 +2,6 @@
 id: 8357wzkq
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-01-31'
 column_slug: null

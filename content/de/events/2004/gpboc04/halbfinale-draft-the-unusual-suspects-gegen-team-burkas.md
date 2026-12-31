@@ -2,7 +2,6 @@
 id: wm550z9z
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/halbfinale-draft-the-unusual-suspects-gegen-team-burkas
 title: 'Halbfinale Draft: The Unusual Suspects gegen Team Burkas'
 published: null
 column_slug: null

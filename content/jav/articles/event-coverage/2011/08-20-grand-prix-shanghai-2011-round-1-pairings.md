@@ -2,7 +2,6 @@
 id: 4028tp1x
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-1-pairings
 title: Grand Prix Shanghai 2011 - Round 1 Pairings
 published: '2011-08-20'
 column_slug: event-coverage

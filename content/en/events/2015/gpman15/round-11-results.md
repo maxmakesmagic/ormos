@@ -2,7 +2,6 @@
 id: 7pemw0p7
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-01-03'
 column_slug: null

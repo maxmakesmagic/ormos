@@ -2,7 +2,6 @@
 id: mgrg8tgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-25-2010-national-qualifiers-nevada-standard
 title: '2010 National Qualifiers: Nevada, Standard'
 published: '2010-05-25'
 column_slug: event-coverage

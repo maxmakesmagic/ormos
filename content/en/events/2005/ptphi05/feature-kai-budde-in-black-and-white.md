@@ -2,7 +2,6 @@
 id: metzw0hf
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/feature-kai-budde-in-black-and-white
 title: 'Feature: Kai Budde in Black and White'
 published: null
 column_slug: null

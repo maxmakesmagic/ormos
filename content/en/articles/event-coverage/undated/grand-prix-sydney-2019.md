@@ -2,7 +2,6 @@
 id: r8bwhhp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sydney-2019
 title: Grand Prix Sydney 2019
 published: null
 column_slug: event-coverage

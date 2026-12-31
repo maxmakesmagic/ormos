@@ -2,7 +2,6 @@
 id: ya9732mx
 kind: article
 lang: en
-path: /en/articles/decks/2013/10-14-illegal-death-to-all-creatures
 title: Illegal Death to all Creatures
 published: '2013-10-14'
 column_slug: decks

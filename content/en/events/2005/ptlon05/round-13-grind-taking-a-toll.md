@@ -2,7 +2,6 @@
 id: szgc1gb3
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-13-grind-taking-a-toll
 title: 'Round 13: Grind Taking a Toll'
 published: null
 column_slug: null

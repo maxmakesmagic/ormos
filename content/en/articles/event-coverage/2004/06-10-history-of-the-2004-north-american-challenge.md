@@ -2,7 +2,6 @@
 id: bae8q6az
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-history-of-the-2004-north-american-challenge
 title: History of The 2004 North American Challenge
 published: '2004-06-10'
 column_slug: event-coverage

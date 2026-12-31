@@ -2,7 +2,6 @@
 id: v9wvth0d
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/12-03-card-of-the-day-december-2007
 title: Card of the Day - December, 2007
 published: '2007-12-03'
 column_slug: cardoftheday

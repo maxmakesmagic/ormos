@@ -2,7 +2,6 @@
 id: 14gnj01h
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-12-japanese-mps-lands
 title: Japanese MPS Lands
 published: '2009-01-12'
 column_slug: arcana

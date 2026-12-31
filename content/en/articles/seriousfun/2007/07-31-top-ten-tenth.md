@@ -2,7 +2,6 @@
 id: s54hevjw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/07-31-top-ten-tenth
 title: Top Ten Tenth
 published: '2007-07-31'
 column_slug: seriousfun

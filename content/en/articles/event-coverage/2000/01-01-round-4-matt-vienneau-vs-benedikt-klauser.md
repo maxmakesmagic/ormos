@@ -2,7 +2,6 @@
 id: 7wjvn0ve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-matt-vienneau-vs-benedikt-klauser
 title: 'Round 4: Matt Vienneau vs. Benedikt Klauser'
 published: '2000-01-01'
 column_slug: event-coverage

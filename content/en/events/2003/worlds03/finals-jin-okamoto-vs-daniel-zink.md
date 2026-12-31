@@ -2,7 +2,6 @@
 id: 1904ys0c
 kind: event
 lang: en
-path: /en/events/2003/worlds03/finals-jin-okamoto-vs-daniel-zink
 title: 'Finals: Jin Okamoto vs. Daniel Zink'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 574dthqk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-18-team-mtgmintcard-the-journey-of-a-lifetime
 title: TEAM MTGMINTCARD – THE JOURNEY OF A LIFETIME
 published: '2014-05-18'
 column_slug: uncategorised

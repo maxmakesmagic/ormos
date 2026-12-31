@@ -2,7 +2,6 @@
 id: f0e83x4b
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-koutarouo-oostuka
 title: Top 8 Profile：Koutarouo Oostuka
 published: null
 column_slug: null

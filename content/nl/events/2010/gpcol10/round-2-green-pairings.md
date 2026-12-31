@@ -2,7 +2,6 @@
 id: aex3pdc2
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-2-green-pairings
 title: Round 2 Green Pairings
 published: '2010-07-31'
 column_slug: null

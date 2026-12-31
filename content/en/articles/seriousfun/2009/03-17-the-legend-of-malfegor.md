@@ -2,7 +2,6 @@
 id: qy1bwcc3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/03-17-the-legend-of-malfegor
 title: The Legend of Malfegor
 published: '2009-03-17'
 column_slug: seriousfun

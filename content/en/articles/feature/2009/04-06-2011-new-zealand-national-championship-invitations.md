@@ -2,7 +2,6 @@
 id: y237e87p
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-06-2011-new-zealand-national-championship-invitations
 title: 2011 New Zealand National Championship Invitations
 published: '2009-04-06'
 column_slug: feature

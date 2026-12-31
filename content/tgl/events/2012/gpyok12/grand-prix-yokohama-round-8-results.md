@@ -2,7 +2,6 @@
 id: tspjtcvg
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-8-results
 title: Grand Prix Yokohama Round 8 Results
 published: '2012-06-23'
 column_slug: null

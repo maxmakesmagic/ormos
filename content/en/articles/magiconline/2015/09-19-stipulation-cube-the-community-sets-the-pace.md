@@ -2,7 +2,6 @@
 id: 5hqfgtft
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-19-stipulation-cube-the-community-sets-the-pace
 title: Stipulation Cube – The Community Sets the Pace
 published: '2015-09-19'
 column_slug: magiconline

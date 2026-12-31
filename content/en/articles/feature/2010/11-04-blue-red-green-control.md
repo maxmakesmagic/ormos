@@ -2,7 +2,6 @@
 id: rx26x98y
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-04-blue-red-green-control
 title: Blue-Red-Green Control
 published: '2010-11-04'
 column_slug: feature

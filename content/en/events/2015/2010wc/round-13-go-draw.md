@@ -2,7 +2,6 @@
 id: pq54v76q
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-13-go-draw
 title: 'Round 13: Go, Draw'
 published: '2010-12-11'
 column_slug: null

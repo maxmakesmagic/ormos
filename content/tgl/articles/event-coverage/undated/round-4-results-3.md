@@ -2,7 +2,6 @@
 id: dn10jye6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-4-results-3
 title: Round 4 Results
 published: null
 column_slug: event-coverage

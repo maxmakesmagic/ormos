@@ -2,7 +2,6 @@
 id: h7qj7y7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-9-eugene-harvey-vs-brian-hegstad
 title: 'Round 9: Eugene Harvey vs. Brian Hegstad'
 published: '2002-09-08'
 column_slug: event-coverage

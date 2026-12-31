@@ -2,7 +2,6 @@
 id: 0vr3gz1r
 kind: article
 lang: en
-path: /en/articles/feature/2020/08-31-where-to-find-zendikar-rising-previews
 title: Where to Find Zendikar Rising Previews
 published: '2020-08-31'
 column_slug: feature

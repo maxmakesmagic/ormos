@@ -2,7 +2,6 @@
 id: kx4x7060
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/final-standings-by-score-2
 title: Final Standings by Score
 published: null
 column_slug: event-coverage

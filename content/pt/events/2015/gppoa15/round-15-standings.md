@@ -2,7 +2,6 @@
 id: pbqqhcqf
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-15-standings
 title: Round 15 Standings
 published: '2015-11-01'
 column_slug: null

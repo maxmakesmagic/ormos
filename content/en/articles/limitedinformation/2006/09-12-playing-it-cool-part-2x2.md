@@ -2,7 +2,6 @@
 id: 2vje1s8x
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/09-12-playing-it-cool-part-2x2
 title: 'Playing It Cool: Part 2x2'
 published: '2006-09-12'
 column_slug: limitedinformation

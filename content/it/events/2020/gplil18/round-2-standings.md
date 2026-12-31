@@ -2,7 +2,6 @@
 id: bn6jvarr
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-2-standings
 title: Round 2 Standings
 published: '2018-10-25'
 column_slug: null

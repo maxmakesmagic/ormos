@@ -2,7 +2,6 @@
 id: samghfzc
 kind: event
 lang: en
-path: /en/events/2015/ptbng/know-their-roles
 title: Know Their Roles
 published: '2014-02-21'
 column_slug: null

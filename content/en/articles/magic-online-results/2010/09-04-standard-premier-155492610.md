@@ -2,7 +2,6 @@
 id: njjaatfc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-04-standard-premier-155492610
 title: 'Standard Premier #155492610'
 published: '2010-09-04'
 column_slug: magic-online-results

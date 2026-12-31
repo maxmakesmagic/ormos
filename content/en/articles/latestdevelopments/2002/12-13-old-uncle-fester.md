@@ -2,7 +2,6 @@
 id: 65w29995
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/12-13-old-uncle-fester
 title: Old Uncle Fester
 published: '2002-12-13'
 column_slug: latestdevelopments

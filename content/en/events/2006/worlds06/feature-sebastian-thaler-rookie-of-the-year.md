@@ -2,7 +2,6 @@
 id: p8hpkvg7
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-sebastian-thaler-rookie-of-the-year
 title: 'Feature: Sebastian Thaler, Rookie of the Year'
 published: null
 column_slug: null

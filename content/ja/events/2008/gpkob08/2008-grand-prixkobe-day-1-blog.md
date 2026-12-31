@@ -2,7 +2,6 @@
 id: e4rxvtkf
 kind: event
 lang: ja
-path: /ja/events/2008/gpkob08/2008-grand-prixkobe-day-1-blog
 title: 2008 Grand Prix–Kobe Day 1 Blog
 published: null
 column_slug: null

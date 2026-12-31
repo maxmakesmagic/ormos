@@ -2,7 +2,6 @@
 id: m9g7m3s2
 kind: event
 lang: it
-path: /it/events/2009/gpbri09/round-12-pairings-2009-grand-prixbrighton
 title: 'Round 12 Pairings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

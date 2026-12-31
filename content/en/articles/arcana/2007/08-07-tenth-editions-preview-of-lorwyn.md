@@ -2,7 +2,6 @@
 id: 86xg4cse
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-07-tenth-editions-preview-of-lorwyn
 title: Tenth Edition’s Preview of Lorwyn
 published: '2007-08-07'
 column_slug: arcana

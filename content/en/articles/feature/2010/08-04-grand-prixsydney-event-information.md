@@ -2,7 +2,6 @@
 id: 63jrvb3v
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-04-grand-prixsydney-event-information
 title: Grand Prix–Sydney Event Information
 published: '2010-08-04'
 column_slug: feature

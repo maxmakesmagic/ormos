@@ -2,7 +2,6 @@
 id: 4bg71y1j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/12-07-playing-with-blocks
 title: Playing With Blocks
 published: '2009-12-07'
 column_slug: makingmagic

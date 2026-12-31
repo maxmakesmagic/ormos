@@ -2,7 +2,6 @@
 id: gjkaa6mh
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/03-03-the-most-flavorful-cards-in-khans-block
 title: The Most Flavorful Cards in Khans Block
 published: '2016-03-03'
 column_slug: uncategorised

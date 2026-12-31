@@ -2,7 +2,6 @@
 id: ech8twkf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/09-19-scary-stories-part-1
 title: Scary Stories, Part 1
 published: '2011-09-19'
 column_slug: makingmagic

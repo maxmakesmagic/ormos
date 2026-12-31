@@ -2,7 +2,6 @@
 id: ytnfv2m4
 kind: event
 lang: nob
-path: /nob/events/2020/gplil18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-10-25'
 column_slug: null

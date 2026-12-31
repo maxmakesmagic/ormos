@@ -2,7 +2,6 @@
 id: szfdgw29
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/01-12-casualties-speaking-3
 title: Casualties Speaking
 published: '2010-01-12'
 column_slug: seriousfun

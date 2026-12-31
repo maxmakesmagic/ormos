@@ -2,7 +2,6 @@
 id: kh24w11f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-25-demon-fire-you
 title: Demon(fire) YOU!!!
 published: '2008-09-25'
 column_slug: daily-deck

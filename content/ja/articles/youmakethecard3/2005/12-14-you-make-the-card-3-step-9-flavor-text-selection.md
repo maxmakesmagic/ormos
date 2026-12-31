@@ -2,7 +2,6 @@
 id: pf81j3ze
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/12-14-you-make-the-card-3-step-9-flavor-text-selection
 title: 第３回「カードを作るのは君だ！」――フレイバー・テキスト投票
 published: '2005-12-14'
 column_slug: youmakethecard3

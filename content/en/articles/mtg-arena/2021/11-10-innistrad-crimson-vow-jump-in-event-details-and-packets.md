@@ -2,7 +2,6 @@
 id: 7he33vs3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/11-10-innistrad-crimson-vow-jump-in-event-details-and-packets
 title: 'Innistrad: Crimson Vow Jump In! Event Details and Packets'
 published: '2021-11-10'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: t6yq8bpt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/09-06-this-week-a-very-special-blossom
 title: 'This Week: A Very Special Blossom'
 published: '2005-09-06'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: era1csh1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/10-13-mtg-arena-announcements-october-13-2021
 title: MTG Arena Announcements, October 13, 2021
 published: '2021-10-13'
 column_slug: mtg-arena

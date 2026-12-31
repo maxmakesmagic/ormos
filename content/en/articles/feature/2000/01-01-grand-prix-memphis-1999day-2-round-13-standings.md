@@ -2,7 +2,6 @@
 id: 2r5d5r7p
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-memphis-1999day-2-round-13-standings
 title: Grand Prix-Memphis 1999Day 2 Round 13 Standings
 published: '2000-01-01'
 column_slug: feature

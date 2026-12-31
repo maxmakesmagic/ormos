@@ -2,7 +2,6 @@
 id: 8szbqnha
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/12-04-scavenging-for-more
 title: Scavenging for More
 published: '2012-12-04'
 column_slug: seriousfun

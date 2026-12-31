@@ -2,7 +2,6 @@
 id: pta6bahy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp-milwaukee-deck-analysis-other-decks-of-top-64
 title: GP Milwaukee Deck Analysis － Other Decks of Top 64
 published: null
 column_slug: event-coverage

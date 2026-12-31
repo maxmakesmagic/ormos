@@ -2,7 +2,6 @@
 id: a9ay0dcn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-02-wallpaper-of-the-week-stormfront-riders
 title: 'Wallpaper of the Week: Stormfront Riders'
 published: '2007-02-02'
 column_slug: arcana

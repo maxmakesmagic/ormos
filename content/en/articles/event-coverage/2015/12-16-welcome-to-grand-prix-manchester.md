@@ -2,7 +2,6 @@
 id: kjkmqcma
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-welcome-to-grand-prix-manchester
 title: Welcome to Grand Prix Manchester
 published: '2015-12-16'
 column_slug: event-coverage

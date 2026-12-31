@@ -2,7 +2,6 @@
 id: fyb2ht38
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-3-pairings
 title: Round 3 Pairings
 published: '2002-03-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6e7sfhtg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-sam-ward-australia-vs-david-humpherys-usa
 title: 'Round 9 Feature Match: Sam Ward (Australia) vs. David Humpherys (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

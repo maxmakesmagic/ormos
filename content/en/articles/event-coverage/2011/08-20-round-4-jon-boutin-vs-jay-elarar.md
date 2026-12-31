@@ -2,7 +2,6 @@
 id: ybeq0keh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-4-jon-boutin-vs-jay-elarar
 title: Round 4 - Jon Boutin vs Jay Elarar
 published: '2011-08-20'
 column_slug: event-coverage

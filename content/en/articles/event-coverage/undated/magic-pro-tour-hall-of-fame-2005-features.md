@@ -2,7 +2,6 @@
 id: 5c682x2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2005-features
 title: Magic Pro Tour Hall of Fame 2005 Features
 published: null
 column_slug: event-coverage

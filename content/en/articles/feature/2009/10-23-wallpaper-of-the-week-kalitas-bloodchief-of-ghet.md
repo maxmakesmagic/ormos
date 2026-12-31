@@ -2,7 +2,6 @@
 id: nvrrsk9g
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-23-wallpaper-of-the-week-kalitas-bloodchief-of-ghet
 title: 'Wallpaper of the Week: Kalitas, Bloodchief of Ghet'
 published: '2009-10-23'
 column_slug: feature

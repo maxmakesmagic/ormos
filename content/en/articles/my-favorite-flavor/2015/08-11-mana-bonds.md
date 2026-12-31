@@ -2,7 +2,6 @@
 id: ydx1zd1v
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/08-11-mana-bonds
 title: Mana Bonds
 published: '2015-08-11'
 column_slug: my-favorite-flavor

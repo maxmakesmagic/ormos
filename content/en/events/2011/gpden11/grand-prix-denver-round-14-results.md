@@ -2,7 +2,6 @@
 id: hstzc5hq
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-14-results
 title: Grand Prix Denver Round 14 Results
 published: '2011-02-20'
 column_slug: null

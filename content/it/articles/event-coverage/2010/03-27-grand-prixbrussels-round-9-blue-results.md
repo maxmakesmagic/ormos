@@ -2,7 +2,6 @@
 id: ztn6r14n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-blue-results
 title: 'Grand Prix–Brussels: Round 9 Blue Results'
 published: '2010-03-27'
 column_slug: event-coverage

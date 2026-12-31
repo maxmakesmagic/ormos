@@ -2,7 +2,6 @@
 id: h9v5g7p3
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/09-29-how-do-i-use-it-2
 title: How do I use it?
 published: '2009-09-29'
 column_slug: magiconline

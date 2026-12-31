@@ -2,7 +2,6 @@
 id: 87h310gf
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-12-standings
 title: Round 12 Standings
 published: '2010-12-10'
 column_slug: null

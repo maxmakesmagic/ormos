@@ -2,7 +2,6 @@
 id: asbqs0v5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/12-23-when-cards-go-bad
 title: When Cards Go Bad
 published: '2002-12-23'
 column_slug: makingmagic

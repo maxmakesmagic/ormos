@@ -2,7 +2,6 @@
 id: x2avvhdz
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-05-07'
 column_slug: null

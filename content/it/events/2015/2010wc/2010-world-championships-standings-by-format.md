@@ -2,7 +2,6 @@
 id: qqqm1mwg
 kind: event
 lang: it
-path: /it/events/2015/2010wc/2010-world-championships-standings-by-format
 title: '2010 World Championships: Standings by Format'
 published: '2010-12-11'
 column_slug: null

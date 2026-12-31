@@ -2,7 +2,6 @@
 id: v7yer0a0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-outside-the-box
 title: Outside the Box
 published: '2004-08-15'
 column_slug: event-coverage

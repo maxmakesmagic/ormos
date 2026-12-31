@@ -2,7 +2,6 @@
 id: h5js34px
 kind: event
 lang: it
-path: /it/events/2003/ptchi03/player-list
 title: Player List
 published: null
 column_slug: null

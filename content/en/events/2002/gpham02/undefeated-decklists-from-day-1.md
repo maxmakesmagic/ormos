@@ -2,7 +2,6 @@
 id: 0ad0abzg
 kind: event
 lang: en
-path: /en/events/2002/gpham02/undefeated-decklists-from-day-1
 title: Undefeated Decklists from Day 1
 published: null
 column_slug: null

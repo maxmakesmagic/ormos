@@ -2,7 +2,6 @@
 id: speq1862
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-22-decks-of-the-week-3-22-2013-2
 title: 'Decks of the Week: 3/22/2013'
 published: '2013-03-22'
 column_slug: feature

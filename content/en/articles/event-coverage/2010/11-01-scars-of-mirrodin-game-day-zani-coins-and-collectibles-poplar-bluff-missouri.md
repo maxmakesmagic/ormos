@@ -2,7 +2,6 @@
 id: 23zesys6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-zani-coins-and-collectibles-poplar-bluff-missouri
 title: 'Scars of Mirrodin Game Day: Zani Coins and Collectibles, Poplar Bluff, Missouri'
 published: '2010-11-01'
 column_slug: event-coverage

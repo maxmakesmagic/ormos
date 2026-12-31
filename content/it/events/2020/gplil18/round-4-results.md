@@ -2,7 +2,6 @@
 id: dbpmj9p8
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-4-results
 title: Round 4 Results
 published: '2018-10-25'
 column_slug: null

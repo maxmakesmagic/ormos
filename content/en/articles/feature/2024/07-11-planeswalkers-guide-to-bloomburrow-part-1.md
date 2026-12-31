@@ -2,7 +2,6 @@
 id: qjz88ngg
 kind: article
 lang: en
-path: /en/articles/feature/2024/07-11-planeswalkers-guide-to-bloomburrow-part-1
 title: Planeswalker's Guide to Bloomburrow, Part 1
 published: '2024-07-11'
 column_slug: feature

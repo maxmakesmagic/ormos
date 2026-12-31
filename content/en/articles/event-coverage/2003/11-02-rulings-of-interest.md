@@ -2,7 +2,6 @@
 id: 6cyj4pq3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-rulings-of-interest
 title: Rulings Of Interest
 published: '2003-11-02'
 column_slug: event-coverage

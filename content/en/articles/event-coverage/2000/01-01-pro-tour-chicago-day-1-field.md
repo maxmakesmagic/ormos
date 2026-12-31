@@ -2,7 +2,6 @@
 id: nh184b7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-day-1-field
 title: Pro Tour Chicago Day 1 Field
 published: '2000-01-01'
 column_slug: event-coverage

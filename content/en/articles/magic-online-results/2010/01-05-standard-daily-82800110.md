@@ -2,7 +2,6 @@
 id: ksb7fqpd
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-05-standard-daily-82800110
 title: 'Standard Daily #82800110'
 published: '2010-01-05'
 column_slug: magic-online-results

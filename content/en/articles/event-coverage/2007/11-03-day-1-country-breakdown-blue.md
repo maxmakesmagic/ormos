@@ -2,7 +2,6 @@
 id: xp6s3pe5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-day-1-country-breakdown-blue
 title: Day 1 Country Breakdown (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

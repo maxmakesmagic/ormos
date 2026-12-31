@@ -2,7 +2,6 @@
 id: hwnzf518
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-8-feature-match-jin-okamoto-v-yuji-otsubo
 title: 'Round 8 Feature Match: Jin Okamoto v. Yuji Otsubo'
 published: null
 column_slug: null

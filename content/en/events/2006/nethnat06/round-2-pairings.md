@@ -2,7 +2,6 @@
 id: nfk92wmp
 kind: event
 lang: en
-path: /en/events/2006/nethnat06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nkp0jgka
 kind: event
 lang: nob
-path: /nob/events/2022/competitive-standard-constructed-league-2018-01-16-0/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-01-16'
 column_slug: null

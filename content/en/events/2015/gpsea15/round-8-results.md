@@ -2,7 +2,6 @@
 id: tn0tx4rh
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-11-07'
 column_slug: null

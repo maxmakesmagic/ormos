@@ -2,7 +2,6 @@
 id: ey00k3k3
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-round-12-standings
 title: '2009 Pro Tour–Austin: Round 12 Standings'
 published: '2009-10-17'
 column_slug: null

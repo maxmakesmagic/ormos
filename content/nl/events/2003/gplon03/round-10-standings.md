@@ -2,7 +2,6 @@
 id: 5mtajdse
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

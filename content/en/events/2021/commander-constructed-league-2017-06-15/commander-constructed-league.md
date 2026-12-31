@@ -2,7 +2,6 @@
 id: 01fvsg4z
 kind: event
 lang: en
-path: /en/events/2021/commander-constructed-league-2017-06-15/commander-constructed-league
 title: Commander Constructed League
 published: '2017-06-15'
 column_slug: null

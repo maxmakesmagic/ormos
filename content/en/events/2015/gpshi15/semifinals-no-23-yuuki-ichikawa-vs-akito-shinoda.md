@@ -2,7 +2,6 @@
 id: qc216rqm
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/semifinals-no-23-yuuki-ichikawa-vs-akito-shinoda
 title: 'SEMIFINALS: NO. 23 YUUKI ICHIKAWA VS. AKITO SHINODA'
 published: '2015-01-11'
 column_slug: null

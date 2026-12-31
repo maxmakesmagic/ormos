@@ -2,7 +2,6 @@
 id: csxw58sh
 kind: event
 lang: ind
-path: /ind/events/2008/worlds08/2008-world-championships-round-18-pairings
 title: '2008 World Championships: Round 18 Pairings'
 published: null
 column_slug: null

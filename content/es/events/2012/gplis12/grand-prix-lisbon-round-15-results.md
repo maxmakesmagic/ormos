@@ -2,7 +2,6 @@
 id: m536acbp
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-15-results
 title: Grand Prix Lisbon Round 15 Results
 published: '2012-12-02'
 column_slug: null

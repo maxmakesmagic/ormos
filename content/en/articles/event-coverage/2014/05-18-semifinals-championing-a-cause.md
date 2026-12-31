@@ -2,7 +2,6 @@
 id: yxgjdwvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-semifinals-championing-a-cause
 title: 'Semifinals: Championing a Cause'
 published: '2014-05-18'
 column_slug: event-coverage

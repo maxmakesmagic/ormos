@@ -2,7 +2,6 @@
 id: mnwykhez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-28-interview-gary-wise-part-1
 title: 'Interview: Gary Wise Part 1'
 published: '2002-01-28'
 column_slug: event-coverage

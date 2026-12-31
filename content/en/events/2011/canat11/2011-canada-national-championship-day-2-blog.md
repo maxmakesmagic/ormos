@@ -2,7 +2,6 @@
 id: 410gjgjp
 kind: event
 lang: en
-path: /en/events/2011/canat11/2011-canada-national-championship-day-2-blog
 title: 2011 Canada National Championship - Day 2 Blog
 published: '2011-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ddjd6xbh
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-9
 title: Standings Round 9
 published: '2008-09-13'
 column_slug: null

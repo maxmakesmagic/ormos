@@ -2,7 +2,6 @@
 id: z13xtyy7
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-03-round-4-feature-match-hironobu-sugaya-vs-nam-sung-wook
 title: 'ROUND 4 FEATURE MATCH: HIRONOBU SUGAYA VS. NAM SUNG WOOK'
 published: '2015-01-03'
 column_slug: feature

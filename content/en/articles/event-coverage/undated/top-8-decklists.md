@@ -2,7 +2,6 @@
 id: 3nwy1a38
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-decklists
 title: Top 8 Decklists
 published: null
 column_slug: event-coverage

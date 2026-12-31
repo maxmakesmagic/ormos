@@ -2,7 +2,6 @@
 id: zmfsnadh
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-day-1-blog
 title: Grand Prix Baltimore Day 1 Blog
 published: '2012-02-25'
 column_slug: null

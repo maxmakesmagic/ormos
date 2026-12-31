@@ -2,7 +2,6 @@
 id: wp5chmgx
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-the-men-in-black-and-one-in-red
 title: THE MEN IN BLACK (AND ONE IN RED)
 published: '2014-03-01'
 column_slug: feature

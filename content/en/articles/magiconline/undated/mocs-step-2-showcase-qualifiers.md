@@ -2,7 +2,6 @@
 id: mh6pzthd
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mocs-step-2-showcase-qualifiers
 title: MOCS STEP 2 – Showcase Qualifiers
 published: null
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 1vzx0fbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-minneapolis
 title: 2001 Grand Prix Minneapolis
 published: '2000-01-01'
 column_slug: event-coverage

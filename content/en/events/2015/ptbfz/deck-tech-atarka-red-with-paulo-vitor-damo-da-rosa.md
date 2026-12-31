@@ -2,7 +2,6 @@
 id: 5gdwdyqg
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/deck-tech-atarka-red-with-paulo-vitor-damo-da-rosa
 title: 'Deck Tech: Atarka Red with Paulo Vitor Damo da Rosa'
 published: '2015-10-17'
 column_slug: null

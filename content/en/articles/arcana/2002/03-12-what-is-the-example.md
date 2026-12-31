@@ -2,7 +2,6 @@
 id: 7njeds9v
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-12-what-is-the-example
 title: What is the example?
 published: '2002-03-12'
 column_slug: arcana

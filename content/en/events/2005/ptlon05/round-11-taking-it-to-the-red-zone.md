@@ -2,7 +2,6 @@
 id: ngpkt78v
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-11-taking-it-to-the-red-zone
 title: 'Round 11: Taking it to the Red Zone'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m9kh4mm7
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-08-23'
 column_slug: null

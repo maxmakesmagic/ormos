@@ -2,7 +2,6 @@
 id: bqw95yen
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-07-sun-titan-control
 title: Sun Titan Control
 published: '2011-03-07'
 column_slug: daily-deck

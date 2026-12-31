@@ -2,7 +2,6 @@
 id: jac5b6n4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-25-unified-rgd-r-constructed-results
 title: Unified RGD-R Constructed Results
 published: '2012-10-25'
 column_slug: event-coverage

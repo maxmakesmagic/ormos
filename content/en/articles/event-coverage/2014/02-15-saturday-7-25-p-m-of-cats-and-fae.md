@@ -2,7 +2,6 @@
 id: qm471d6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-7-25-p-m-of-cats-and-fae
 title: Saturday, 7:25 p.m. – Of Cats and Fae
 published: '2014-02-15'
 column_slug: event-coverage

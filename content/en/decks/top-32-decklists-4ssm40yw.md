@@ -2,7 +2,6 @@
 id: 4ssm40yw
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-4ssm40yw
 title: Top 32 Decklists
 published: 2017-03-19
 event_code: null

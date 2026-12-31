@@ -2,7 +2,6 @@
 id: ftkj5fqm
 kind: event
 lang: en
-path: /en/events/2019/legacy-challenge-2019-08-12/legacy-challenge
 title: Legacy Challenge
 published: '2019-08-12'
 column_slug: null

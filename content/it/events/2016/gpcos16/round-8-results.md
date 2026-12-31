@@ -2,7 +2,6 @@
 id: k5v1rbgy
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-06-04'
 column_slug: null

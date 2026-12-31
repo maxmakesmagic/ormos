@@ -2,7 +2,6 @@
 id: 0qde411y
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

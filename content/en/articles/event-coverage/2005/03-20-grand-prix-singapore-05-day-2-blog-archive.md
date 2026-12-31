@@ -2,7 +2,6 @@
 id: eth2c2da
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-20-grand-prix-singapore-05-day-2-blog-archive
 title: Grand Prix Singapore 05 - Day 2 Blog Archive
 published: '2005-03-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3hqw9684
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-mattias-jorstedt-vs-ryan-fuller
 title: 'Round 9 Feature Match: Mattias Jorstedt vs. Ryan Fuller'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: et4r0eyg
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-7-results
 title: Round 7 Results
 published: '2018-11-21'
 column_slug: null

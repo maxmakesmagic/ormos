@@ -2,7 +2,6 @@
 id: p5jfy569
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/build-with-the-pros-sealed-pool
 title: Build with the Pros - Sealed Pool
 published: '2016-10-08'
 column_slug: null

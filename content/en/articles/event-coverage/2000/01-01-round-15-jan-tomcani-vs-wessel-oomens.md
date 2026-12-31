@@ -2,7 +2,6 @@
 id: 8c9n5pyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-15-jan-tomcani-vs-wessel-oomens
 title: 'Round 15: Jan Tomcani vs. Wessel Oomens'
 published: '2000-01-01'
 column_slug: event-coverage

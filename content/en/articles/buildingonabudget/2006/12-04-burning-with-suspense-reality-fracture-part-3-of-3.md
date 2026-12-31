@@ -2,7 +2,6 @@
 id: 57y56j8n
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/12-04-burning-with-suspense-reality-fracture-part-3-of-3
 title: Burning with Suspense (Reality Fracture, Part 3 of 3)
 published: '2006-12-04'
 column_slug: buildingonabudget

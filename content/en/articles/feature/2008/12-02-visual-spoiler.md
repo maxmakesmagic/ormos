@@ -2,7 +2,6 @@
 id: yhdjdbdq
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-02-visual-spoiler
 title: Visual Spoiler
 published: '2008-12-02'
 column_slug: feature

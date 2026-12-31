@@ -2,7 +2,6 @@
 id: d8te98zv
 kind: event
 lang: de
-path: /de/events/2016/gpcol16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-06-12'
 column_slug: null

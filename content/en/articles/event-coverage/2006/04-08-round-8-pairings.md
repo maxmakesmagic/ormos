@@ -2,7 +2,6 @@
 id: kz8j52xg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-8-pairings
 title: Round 8 Pairings
 published: '2006-04-08'
 column_slug: event-coverage

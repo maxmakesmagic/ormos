@@ -2,7 +2,6 @@
 id: 6s2cjscz
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-12-16'
 column_slug: null

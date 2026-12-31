@@ -2,7 +2,6 @@
 id: c28ydc9j
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/07-29-liliana-defiant-necromancer
 title: Liliana, Defiant Necromancer
 published: '2015-07-29'
 column_slug: wallpapers

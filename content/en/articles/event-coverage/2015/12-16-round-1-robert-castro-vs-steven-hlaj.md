@@ -2,7 +2,6 @@
 id: pfrt5mtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-1-robert-castro-vs-steven-hlaj
 title: 'Round 1: Robert Castro vs. Steven Hlaj'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0jefzxp6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-amsterdam-2017
 title: Grand Prix Amsterdam 2017
 published: null
 column_slug: event-coverage

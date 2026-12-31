@@ -2,7 +2,6 @@
 id: r8hz9t99
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-final-standings
 title: Japan National Championship Final Standings
 published: '2011-07-18'
 column_slug: null

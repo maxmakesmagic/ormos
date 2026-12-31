@@ -2,7 +2,6 @@
 id: nh2rfz9t
 kind: event
 lang: en
-path: /en/events/2014/phoenix14/grand-prix-phoenix-event-information
 title: Grand Prix Phoenix Event Information
 published: null
 column_slug: null

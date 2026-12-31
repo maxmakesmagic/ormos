@@ -2,7 +2,6 @@
 id: 2fjeh6k6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-top-8-profile-marco-lombardi
 title: 'Top 8 Profile: Marco Lombardi'
 published: '2002-06-29'
 column_slug: event-coverage

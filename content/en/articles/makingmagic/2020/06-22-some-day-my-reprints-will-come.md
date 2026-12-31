@@ -2,7 +2,6 @@
 id: fwc91zze
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/06-22-some-day-my-reprints-will-come
 title: Some Day, My Reprints Will Come
 published: '2020-06-22'
 column_slug: makingmagic

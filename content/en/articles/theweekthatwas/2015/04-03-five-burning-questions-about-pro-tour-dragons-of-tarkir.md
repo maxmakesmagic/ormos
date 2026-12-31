@@ -2,7 +2,6 @@
 id: d8fpey29
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/04-03-five-burning-questions-about-pro-tour-dragons-of-tarkir
 title: Five Burning Questions about Pro Tour Dragons of Tarkir
 published: '2015-04-03'
 column_slug: theweekthatwas

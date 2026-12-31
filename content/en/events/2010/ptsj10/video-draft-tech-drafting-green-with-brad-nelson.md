@@ -2,7 +2,6 @@
 id: qakk2z3c
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-draft-tech-drafting-green-with-brad-nelson
 title: 'Video Draft Tech: Drafting Green with Brad Nelson'
 published: '2010-05-29'
 column_slug: null

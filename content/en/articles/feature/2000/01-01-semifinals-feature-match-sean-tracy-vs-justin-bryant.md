@@ -2,7 +2,6 @@
 id: hczct81v
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-feature-match-sean-tracy-vs-justin-bryant
 title: Semifinals Feature Match - Sean Tracy vs. Justin Bryant
 published: '2000-01-01'
 column_slug: feature

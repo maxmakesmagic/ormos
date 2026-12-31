@@ -2,7 +2,6 @@
 id: 5rn4stys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-day-1-coverage
 title: Grand Prix Atlanta Day 1 Coverage
 published: '2012-06-30'
 column_slug: event-coverage

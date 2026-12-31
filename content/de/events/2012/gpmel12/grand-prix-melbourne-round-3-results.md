@@ -2,7 +2,6 @@
 id: v9188mcj
 kind: event
 lang: de
-path: /de/events/2012/gpmel12/grand-prix-melbourne-round-3-results
 title: Grand Prix Melbourne Round 3 Results
 published: '2012-03-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m5wt4x1r
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/09-25-bringing-modern-to-light
 title: Bringing Modern to Light
 published: '2015-09-25'
 column_slug: top-decks

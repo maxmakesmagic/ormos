@@ -2,7 +2,6 @@
 id: 4mss927z
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-2-standings
 title: Pro Tour Philadelphia Round 2 Standings
 published: '2011-09-02'
 column_slug: null

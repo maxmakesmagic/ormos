@@ -2,7 +2,6 @@
 id: 4g8bgand
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-13-feature-match-bob-maher-vs-wilfried-ranque
 title: 'Round 13 Feature Match: Bob Maher vs Wilfried Ranque'
 published: '2002-09-01'
 column_slug: event-coverage

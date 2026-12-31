@@ -2,7 +2,6 @@
 id: p97thntz
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/quarterfinals-all-out-war
 title: 'Quarterfinals: All-Out War'
 published: null
 column_slug: null

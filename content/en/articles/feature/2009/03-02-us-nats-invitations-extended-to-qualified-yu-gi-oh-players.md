@@ -2,7 +2,6 @@
 id: d0sfg3cf
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-02-us-nats-invitations-extended-to-qualified-yu-gi-oh-players
 title: US Nats Invitations Extended to Qualified Yu-Gi-Oh! Players
 published: '2009-03-02'
 column_slug: feature

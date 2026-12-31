@@ -2,7 +2,6 @@
 id: z1k0mthm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/10-26-bad-moon-rising
 title: Bad Moon Rising
 published: '2011-10-26'
 column_slug: buildingonabudget

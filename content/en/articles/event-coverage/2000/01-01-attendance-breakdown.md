@@ -2,7 +2,6 @@
 id: 5nhsv7jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-attendance-breakdown
 title: Attendance Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

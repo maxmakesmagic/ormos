@@ -2,7 +2,6 @@
 id: d1hn6xfm
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/setting-the-scene-standard-at-grand-prix-madrid
 title: Setting the Scene – Standard at Grand Prix Madrid
 published: '2016-12-03'
 column_slug: null

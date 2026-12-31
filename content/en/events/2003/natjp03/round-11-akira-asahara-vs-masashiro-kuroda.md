@@ -2,7 +2,6 @@
 id: ah8vecyy
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-11-akira-asahara-vs-masashiro-kuroda
 title: 'Round 11: Akira Asahara vs. Masashiro Kuroda'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1qcgm4jk
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/11-27-ultimate-masters-draft-primer
 title: Ultimate Masters Draft Primer
 published: '2018-11-27'
 column_slug: how-to-play-limited

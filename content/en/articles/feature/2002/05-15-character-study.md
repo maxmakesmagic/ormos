@@ -2,7 +2,6 @@
 id: dfy17s9q
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-15-character-study
 title: Character Study
 published: '2002-05-15'
 column_slug: feature

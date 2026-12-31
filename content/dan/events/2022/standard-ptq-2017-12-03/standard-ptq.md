@@ -2,7 +2,6 @@
 id: 6sp7vn92
 kind: event
 lang: dan
-path: /dan/events/2022/standard-ptq-2017-12-03/standard-ptq
 title: Standard PTQ
 published: '2017-12-03'
 column_slug: null

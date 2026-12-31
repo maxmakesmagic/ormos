@@ -2,7 +2,6 @@
 id: aft97ywk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/10-12-introduction
 title: Introduction
 published: '2002-10-12'
 column_slug: event-coverage

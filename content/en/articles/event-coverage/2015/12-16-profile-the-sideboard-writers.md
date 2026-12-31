@@ -2,7 +2,6 @@
 id: 56y6pkd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-profile-the-sideboard-writers
 title: 'Profile: The Sideboard Writers'
 published: '2015-12-16'
 column_slug: event-coverage

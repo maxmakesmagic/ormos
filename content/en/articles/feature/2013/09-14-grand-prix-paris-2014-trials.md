@@ -2,7 +2,6 @@
 id: hej85mtm
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-14-grand-prix-paris-2014-trials
 title: Grand Prix Paris 2014 Trials
 published: '2013-09-14'
 column_slug: feature

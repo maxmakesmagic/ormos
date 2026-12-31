@@ -2,7 +2,6 @@
 id: zjkcnp8q
 kind: article
 lang: en
-path: /en/articles/mirrodin/2003/11-06-rise-of-the-machines
 title: Rise Of The Machines
 published: '2003-11-06'
 column_slug: mirrodin

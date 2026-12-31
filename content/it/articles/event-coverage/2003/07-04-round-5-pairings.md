@@ -2,7 +2,6 @@
 id: 6eer3h70
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-04-round-5-pairings
 title: Round 5 Pairings
 published: '2003-07-04'
 column_slug: event-coverage

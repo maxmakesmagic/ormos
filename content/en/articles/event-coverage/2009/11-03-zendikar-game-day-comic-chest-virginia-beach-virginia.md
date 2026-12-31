@@ -2,7 +2,6 @@
 id: 1319pqxj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-comic-chest-virginia-beach-virginia
 title: 'Zendikar Game Day: Comic Chest, Virginia Beach, Virginia'
 published: '2009-11-03'
 column_slug: event-coverage

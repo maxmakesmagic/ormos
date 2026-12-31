@@ -2,7 +2,6 @@
 id: 3st18z7z
 kind: deck
 lang: en
-path: /en/decks/top-17-32-decklists-3st18z7z
 title: TOP 17-32 DECKLISTS
 published: 2014-08-24
 event_code: null

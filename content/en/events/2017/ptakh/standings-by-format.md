@@ -2,7 +2,6 @@
 id: w23j1zwe
 kind: event
 lang: en
-path: /en/events/2017/ptakh/standings-by-format
 title: Standings By Format
 published: '2017-05-13'
 column_slug: null

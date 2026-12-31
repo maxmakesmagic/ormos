@@ -2,7 +2,6 @@
 id: 3sg5yc8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/new-phyrexia-booster-box-promotion-locations
 title: New Phyrexia Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

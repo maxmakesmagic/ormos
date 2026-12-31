@@ -2,7 +2,6 @@
 id: wqbfchq2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-13-grand-prixoakland-round-5-pairings
 title: 'Grand Prix–Oakland: Round 5 Pairings'
 published: '2010-02-13'
 column_slug: event-coverage

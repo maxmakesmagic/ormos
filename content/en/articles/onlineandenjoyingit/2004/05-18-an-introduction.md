@@ -2,7 +2,6 @@
 id: y0807thq
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/05-18-an-introduction
 title: An Introduction
 published: '2004-05-18'
 column_slug: onlineandenjoyingit

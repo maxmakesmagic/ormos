@@ -2,7 +2,6 @@
 id: xvexhena
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-13-round-3-pairings
 title: Round 3 Pairings
 published: '2005-05-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x6a14vgt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/03-27-player-list
 title: Player List
 published: '2004-03-27'
 column_slug: event-coverage

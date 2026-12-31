@@ -2,7 +2,6 @@
 id: g9ps5wc3
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/05-10-measure-for-measure
 title: Measure for Measure
 published: '2005-05-10'
 column_slug: houseofcards

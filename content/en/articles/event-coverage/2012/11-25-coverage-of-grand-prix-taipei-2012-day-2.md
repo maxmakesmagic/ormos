@@ -2,7 +2,6 @@
 id: r99wfrs2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-coverage-of-grand-prix-taipei-2012-day-2
 title: Coverage of Grand Prix Taipei 2012 Day 2
 published: '2012-11-25'
 column_slug: event-coverage

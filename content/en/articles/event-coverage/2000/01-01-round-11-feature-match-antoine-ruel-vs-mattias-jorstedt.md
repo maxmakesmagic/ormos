@@ -2,7 +2,6 @@
 id: qptvn1gs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-antoine-ruel-vs-mattias-jorstedt
 title: 'Round 11 Feature Match: Antoine Ruel vs. Mattias Jorstedt'
 published: '2000-01-01'
 column_slug: event-coverage

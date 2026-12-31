@@ -2,7 +2,6 @@
 id: srkbspfk
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-18-new-phyrexia-basic-lands
 title: New Phyrexia Basic Lands
 published: '2011-04-18'
 column_slug: arcana

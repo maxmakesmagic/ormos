@@ -2,7 +2,6 @@
 id: zm7g2b23
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0gb4zns7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-10-2008-regionals
 title: 2008 Regionals
 published: '2008-06-10'
 column_slug: event-coverage

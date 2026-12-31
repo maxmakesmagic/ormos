@@ -2,7 +2,6 @@
 id: wavb652x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-gerardo-godinez-vs-gerardo-saiz
 title: 'Round 12: Gerardo Godinez vs. Gerardo Saiz'
 published: '2015-12-16'
 column_slug: event-coverage

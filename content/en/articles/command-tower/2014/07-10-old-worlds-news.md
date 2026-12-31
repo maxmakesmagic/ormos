@@ -2,7 +2,6 @@
 id: 8cg3kc44
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/07-10-old-worlds-news
 title: Old Worlds News
 published: '2014-07-10'
 column_slug: command-tower

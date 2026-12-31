@@ -2,7 +2,6 @@
 id: fwsvh33d
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-6-feature-match-miguel-angel-ferrero-ub-vs-david-garcia-copete-rg
 title: 'Round 6: Feature Match - Miguel Ángel Ferrero (UB) vs. David García Copete
   (RG)'
 published: '2011-08-13'

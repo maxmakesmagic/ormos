@@ -2,7 +2,6 @@
 id: jw75wssj
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-30-modern-masters-tokens
 title: Modern Masters Tokens
 published: '2013-05-30'
 column_slug: arcana

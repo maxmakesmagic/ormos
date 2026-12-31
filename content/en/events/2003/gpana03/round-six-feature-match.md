@@ -2,7 +2,6 @@
 id: 1zby2pdb
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-six-feature-match
 title: 'Round Six Feature Match:'
 published: null
 column_slug: null

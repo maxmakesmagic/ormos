@@ -2,7 +2,6 @@
 id: ay9st70f
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-learning-lessons
 title: 'Wise Words: Learning Lessons'
 published: '2003-02-27'
 column_slug: null

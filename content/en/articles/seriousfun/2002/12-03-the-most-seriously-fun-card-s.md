@@ -2,7 +2,6 @@
 id: edhjfdxf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/12-03-the-most-seriously-fun-card-s
 title: The Most Seriously Fun Card(s)
 published: '2002-12-03'
 column_slug: seriousfun

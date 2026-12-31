@@ -2,7 +2,6 @@
 id: dtevg381
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/2002-grand-prix-copenhagen-top-8-profiles
 title: 2002 Grand Prix Copenhagen Top 8 Profiles
 published: null
 column_slug: null

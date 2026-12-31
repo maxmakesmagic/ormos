@@ -2,7 +2,6 @@
 id: xvw7rwc8
 kind: event
 lang: de
-path: /de/events/2006/gpbarc06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

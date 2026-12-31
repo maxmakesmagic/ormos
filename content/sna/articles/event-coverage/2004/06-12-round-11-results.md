@@ -2,7 +2,6 @@
 id: nwt1e6mw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-11-results
 title: Round 11 Results
 published: '2004-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8833xnr7
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-03-06'
 column_slug: null

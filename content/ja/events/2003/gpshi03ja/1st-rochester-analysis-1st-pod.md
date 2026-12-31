@@ -2,7 +2,6 @@
 id: j0nqt1s2
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/1st-rochester-analysis-1st-pod
 title: 1st Rochester Analysis:真木 孝一郎(1st Pod)
 published: null
 column_slug: null

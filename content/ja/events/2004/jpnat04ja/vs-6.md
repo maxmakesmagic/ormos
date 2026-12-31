@@ -2,7 +2,6 @@
 id: ydn2qbst
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/vs-6
 title: '準決勝: 藤田 剛史 vs. 亀井 俊佑'
 published: null
 column_slug: null

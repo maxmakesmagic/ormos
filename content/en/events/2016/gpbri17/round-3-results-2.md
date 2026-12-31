@@ -2,7 +2,6 @@
 id: tggx3vv2
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-3-results-2
 title: ROUND 3 RESULTS
 published: '2017-02-18'
 column_slug: null

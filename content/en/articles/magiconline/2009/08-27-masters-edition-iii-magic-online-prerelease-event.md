@@ -2,7 +2,6 @@
 id: m3fanrkj
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/08-27-masters-edition-iii-magic-online-prerelease-event
 title: Masters Edition III Magic Online Prerelease Event
 published: '2009-08-27'
 column_slug: magiconline

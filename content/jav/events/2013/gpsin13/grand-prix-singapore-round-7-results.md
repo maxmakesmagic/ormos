@@ -2,7 +2,6 @@
 id: fcjvpfg7
 kind: event
 lang: jav
-path: /jav/events/2013/gpsin13/grand-prix-singapore-round-7-results
 title: Grand Prix Singapore Round 7 Results
 published: '2013-01-12'
 column_slug: null

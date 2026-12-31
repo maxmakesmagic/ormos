@@ -2,7 +2,6 @@
 id: nmszysed
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/11-24-who-in-the-worlds
 title: Who in the Worlds?
 published: '2006-11-24'
 column_slug: theweekthatwas

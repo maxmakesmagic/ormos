@@ -2,7 +2,6 @@
 id: zgm88kcp
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/08-26-ca-va-saigner
 title: Ça va saigner !
 published: '2006-08-26'
 column_slug: academy

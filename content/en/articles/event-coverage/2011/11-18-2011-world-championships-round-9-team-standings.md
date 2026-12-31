@@ -2,7 +2,6 @@
 id: k1a5sxr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-2011-world-championships-round-9-team-standings
 title: 2011 World Championships Round 9 Team Standings
 published: '2011-11-18'
 column_slug: event-coverage

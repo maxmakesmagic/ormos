@@ -2,7 +2,6 @@
 id: cvjw09af
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-quick-questions
 title: Quick Questions
 published: '2013-08-03'
 column_slug: feature

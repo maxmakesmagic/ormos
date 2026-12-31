@@ -2,7 +2,6 @@
 id: q4ab12kq
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-20-round-5-results
 title: ROUND 5 RESULTS
 published: '2015-06-20'
 column_slug: event-coverage

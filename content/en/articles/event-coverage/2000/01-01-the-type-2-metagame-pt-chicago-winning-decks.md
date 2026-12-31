@@ -2,7 +2,6 @@
 id: 7jk00hzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-type-2-metagame-pt-chicago-winning-decks
 title: 'The Type 2 Metagame: PT Chicago Winning Decks'
 published: '2000-01-01'
 column_slug: event-coverage

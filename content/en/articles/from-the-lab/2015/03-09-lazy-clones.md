@@ -2,7 +2,6 @@
 id: tdr1ntt5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/03-09-lazy-clones
 title: Lazy Clones
 published: '2015-03-09'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: mkazr8a2
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

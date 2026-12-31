@@ -2,7 +2,6 @@
 id: 3f7wnqap
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/larsson-chews-up-competition
 title: Larsson Chews Up Competition!
 published: null
 column_slug: event-coverage

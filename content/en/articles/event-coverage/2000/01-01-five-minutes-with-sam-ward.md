@@ -2,7 +2,6 @@
 id: 2tk9nt8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-five-minutes-with-sam-ward
 title: Five Minutes with Sam Ward
 published: '2000-01-01'
 column_slug: event-coverage

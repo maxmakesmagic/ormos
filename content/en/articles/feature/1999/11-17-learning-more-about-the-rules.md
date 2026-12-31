@@ -2,7 +2,6 @@
 id: c0ba7xga
 kind: article
 lang: en
-path: /en/articles/feature/1999/11-17-learning-more-about-the-rules
 title: Learning More About the Rules
 published: '1999-11-17'
 column_slug: feature

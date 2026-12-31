@@ -2,7 +2,6 @@
 id: 6h445bz9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-1-pairings
 title: Grand Prix Gothenburg Round 1 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

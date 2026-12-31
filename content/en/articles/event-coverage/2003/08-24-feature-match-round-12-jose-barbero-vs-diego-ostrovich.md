@@ -2,7 +2,6 @@
 id: rwh2ep0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-12-jose-barbero-vs-diego-ostrovich
 title: 'Feature Match Round 12: Jose Barbero vs. Diego Ostrovich'
 published: '2003-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d9z7ksyt
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-new-york-2000-quarterfinal-recap-2
 title: Pro Tour-New York 2000 Quarterfinal Recap
 published: null
 column_slug: feature

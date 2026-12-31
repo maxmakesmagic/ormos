@@ -2,7 +2,6 @@
 id: rf88tv5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-predecessors-power-ruel-to-victory
 title: Predecessors Power Ruel to Victory
 published: '2006-05-12'
 column_slug: event-coverage

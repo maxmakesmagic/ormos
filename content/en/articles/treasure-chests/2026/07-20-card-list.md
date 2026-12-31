@@ -2,7 +2,6 @@
 id: hb4ddfay
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2026/07-20-card-list
 title: 'Magic Online Treasure Chests: July 20, 2026'
 column_slug: treasure-chests
 column: Treasure Chests

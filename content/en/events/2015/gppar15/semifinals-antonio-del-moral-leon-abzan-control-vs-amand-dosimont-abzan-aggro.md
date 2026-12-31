@@ -2,7 +2,6 @@
 id: gh2djvn5
 kind: event
 lang: en
-path: /en/events/2015/gppar15/semifinals-antonio-del-moral-leon-abzan-control-vs-amand-dosimont-abzan-aggro
 title: Semifinals - Antonio Del Moral León (Abzan Control) vs. Amand Dosimont (Abzan
   Aggro)
 published: '2015-05-10'

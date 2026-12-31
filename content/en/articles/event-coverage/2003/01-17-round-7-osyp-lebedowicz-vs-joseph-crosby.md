@@ -2,7 +2,6 @@
 id: r25rhp12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-7-osyp-lebedowicz-vs-joseph-crosby
 title: 'Round 7: Osyp Lebedowicz vs. Joseph Crosby'
 published: '2003-01-17'
 column_slug: event-coverage

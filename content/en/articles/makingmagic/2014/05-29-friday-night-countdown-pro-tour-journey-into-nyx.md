@@ -2,7 +2,6 @@
 id: 9nq4z9je
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-29-friday-night-countdown-pro-tour-journey-into-nyx
 title: 'Friday Night Countdown: Pro Tour Journey into Nyx'
 published: '2014-05-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: x19vpecn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-quarterfinals-going-round-the-long-way
 title: 'Quarterfinals: Going ‘Round the Long Way'
 published: '2009-11-22'
 column_slug: event-coverage

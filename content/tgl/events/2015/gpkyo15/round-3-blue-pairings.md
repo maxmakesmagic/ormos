@@ -2,7 +2,6 @@
 id: scny7sp6
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-3-blue-pairings
 title: ROUND 3 BLUE PAIRINGS
 published: '2015-04-18'
 column_slug: null

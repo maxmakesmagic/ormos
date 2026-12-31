@@ -2,7 +2,6 @@
 id: mkwqc1xv
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-9-results
 title: Round 9 Results
 published: '2010-09-19'
 column_slug: null

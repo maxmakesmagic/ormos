@@ -2,7 +2,6 @@
 id: kgsv5jbr
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-challenge-2022-03-07/legacy-showcase-challenge-2
 title: Legacy Showcase Challenge
 published: '2022-03-07'
 column_slug: null

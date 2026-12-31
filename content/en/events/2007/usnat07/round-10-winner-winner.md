@@ -2,7 +2,6 @@
 id: k0e2xbab
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-10-winner-winner
 title: 'Round 10: Winner Winner'
 published: null
 column_slug: null

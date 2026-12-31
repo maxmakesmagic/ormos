@@ -2,7 +2,6 @@
 id: tjeb0jb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-friday-12-00-p-m-what-squadron-hawks-talk-about
 title: 'Friday, 12:00 p.m.: What Squadron Hawks Talk About'
 published: '2011-08-19'
 column_slug: event-coverage

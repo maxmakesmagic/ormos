@@ -2,7 +2,6 @@
 id: 6mfatvh5
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-16-vargas-value
 title: 'Round 16: Vargas Value'
 published: '2013-05-18'
 column_slug: feature

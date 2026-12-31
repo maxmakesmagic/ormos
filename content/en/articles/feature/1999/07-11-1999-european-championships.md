@@ -2,7 +2,6 @@
 id: dx188thm
 kind: article
 lang: en
-path: /en/articles/feature/1999/07-11-1999-european-championships
 title: 1999 European Championships
 published: '1999-07-11'
 column_slug: feature

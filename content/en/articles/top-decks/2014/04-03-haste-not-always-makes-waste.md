@@ -2,7 +2,6 @@
 id: 5e11kz0e
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-03-haste-not-always-makes-waste
 title: Haste Not Always Makes Waste
 published: '2014-04-03'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 34sj4k7e
 kind: event
 lang: en
-path: /en/events/2012/seattle12/grand-prix-seattle-tacoma-event-information
 title: Grand Prix Seattle-Tacoma Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vg8j7e9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-7-manuel-bevand-vs-gabriel-nassif
 title: 'Round 7: Manuel Bevand vs. Gabriel Nassif'
 published: '2003-07-04'
 column_slug: event-coverage

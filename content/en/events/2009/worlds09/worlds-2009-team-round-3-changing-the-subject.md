@@ -2,7 +2,6 @@
 id: xfr4xcy5
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-team-round-3-changing-the-subject
 title: 'Worlds 2009 Team Round 3: Changing the Subject'
 published: '2009-11-21'
 column_slug: null

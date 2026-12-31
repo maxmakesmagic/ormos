@@ -2,7 +2,6 @@
 id: v0e4c3k0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-23-getting-to-the-heart-of-things
 title: Getting to the Heart of Things
 published: '2013-09-23'
 column_slug: daily-deck

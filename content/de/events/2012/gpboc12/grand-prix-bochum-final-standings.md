@@ -2,7 +2,6 @@
 id: 1t2cx90j
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-final-standings
 title: Grand Prix Bochum Final Standings
 published: '2012-11-18'
 column_slug: null

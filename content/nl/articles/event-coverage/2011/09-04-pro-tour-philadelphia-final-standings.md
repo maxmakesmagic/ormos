@@ -2,7 +2,6 @@
 id: dbsd8rrh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-04-pro-tour-philadelphia-final-standings
 title: Pro Tour Philadelphia Final Standings
 published: '2011-09-04'
 column_slug: event-coverage

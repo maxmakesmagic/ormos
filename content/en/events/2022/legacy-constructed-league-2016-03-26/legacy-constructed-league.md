@@ -2,7 +2,6 @@
 id: nhefr4xw
 kind: event
 lang: en
-path: /en/events/2022/legacy-constructed-league-2016-03-26/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-26'
 column_slug: null

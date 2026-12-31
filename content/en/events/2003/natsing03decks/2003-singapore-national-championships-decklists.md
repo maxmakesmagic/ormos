@@ -2,7 +2,6 @@
 id: 10ssnfxr
 kind: event
 lang: en
-path: /en/events/2003/natsing03decks/2003-singapore-national-championships-decklists
 title: 2003 Singapore National Championships Decklists
 published: '2003-06-24'
 column_slug: null

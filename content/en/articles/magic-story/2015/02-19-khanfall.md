@@ -2,7 +2,6 @@
 id: xmb5s6jw
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/02-19-khanfall
 title: Khanfall
 published: '2015-02-19'
 column_slug: magic-story

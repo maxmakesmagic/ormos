@@ -2,7 +2,6 @@
 id: p4ne4azr
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-9-standings
 title: Round 9 Standings
 published: '2018-03-15'
 column_slug: null

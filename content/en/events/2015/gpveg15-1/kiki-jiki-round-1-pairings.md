@@ -2,7 +2,6 @@
 id: hxdppve5
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-1-pairings
 title: KIKI-JIKI ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xpd4nt0z
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-10-pairings
 title: Round 10 Pairings
 published: '2018-11-07'
 column_slug: null

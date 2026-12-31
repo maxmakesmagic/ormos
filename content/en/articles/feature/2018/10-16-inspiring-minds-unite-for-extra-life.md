@@ -2,7 +2,6 @@
 id: spes1hvt
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-16-inspiring-minds-unite-for-extra-life
 title: Inspiring Minds Unite for Extra Life!
 published: '2018-10-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2psk3zv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-1-country-breakdown-green-bracket
 title: Round 1 Country Breakdown (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

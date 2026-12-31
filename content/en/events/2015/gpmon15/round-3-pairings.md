@@ -2,7 +2,6 @@
 id: pprb4s6t
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-07-04'
 column_slug: null

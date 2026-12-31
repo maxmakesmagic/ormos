@@ -2,7 +2,6 @@
 id: ha1akmx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-alex-shvartsman-vs-andrew-gordon
 title: 'Round 12: Alex Shvartsman vs. Andrew Gordon'
 published: null
 column_slug: event-coverage

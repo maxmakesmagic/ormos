@@ -2,7 +2,6 @@
 id: 7699wyjw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-4-results
 title: Round 4 Results
 published: '2008-05-31'
 column_slug: event-coverage

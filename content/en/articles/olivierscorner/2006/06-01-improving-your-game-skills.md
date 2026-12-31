@@ -2,7 +2,6 @@
 id: 2xb4nw3w
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/06-01-improving-your-game-skills
 title: Improving your game-skills
 published: '2006-06-01'
 column_slug: olivierscorner

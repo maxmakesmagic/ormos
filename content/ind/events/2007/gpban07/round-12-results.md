@@ -2,7 +2,6 @@
 id: rfdawr0c
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

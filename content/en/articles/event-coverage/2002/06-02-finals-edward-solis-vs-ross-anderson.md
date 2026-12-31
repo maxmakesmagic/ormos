@@ -2,7 +2,6 @@
 id: mjfhmert
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-finals-edward-solis-vs-ross-anderson
 title: 'Finals: Edward Solis vs. Ross Anderson'
 published: '2002-06-02'
 column_slug: event-coverage

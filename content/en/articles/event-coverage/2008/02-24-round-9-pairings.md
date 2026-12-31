@@ -2,7 +2,6 @@
 id: r1vf3rb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-round-9-pairings
 title: Round 9 Pairings
 published: '2008-02-24'
 column_slug: event-coverage

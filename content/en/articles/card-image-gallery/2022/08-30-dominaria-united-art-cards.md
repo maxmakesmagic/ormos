@@ -2,7 +2,6 @@
 id: asjw24xm
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/08-30-dominaria-united-art-cards
 title: Dominaria United Art Cards
 published: '2022-08-30'
 column_slug: card-image-gallery

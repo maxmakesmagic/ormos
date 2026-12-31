@@ -2,7 +2,6 @@
 id: sermvpfp
 kind: event
 lang: en
-path: /en/events/2002/ac/odyssey-block-limited-review
 title: Odyssey Block Limited Review
 published: '2001-10-16'
 column_slug: null

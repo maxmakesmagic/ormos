@@ -2,7 +2,6 @@
 id: xbmps0hv
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-17-shards-of-alara-rotisserie
 title: Shards of Alara Rotisserie
 published: '2008-11-17'
 column_slug: feature

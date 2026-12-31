@@ -2,7 +2,6 @@
 id: tegg9a42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-1-richard-hoaen-vs-jeff-fung
 title: 'Round 1: Richard Hoaen vs. Jeff Fung'
 published: '2003-06-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a50sfzc0
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-26-round-2-pairings-blue
 title: ROUND 2 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: feature

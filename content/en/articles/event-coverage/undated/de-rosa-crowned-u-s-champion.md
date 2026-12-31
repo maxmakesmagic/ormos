@@ -2,7 +2,6 @@
 id: pz571r33
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/de-rosa-crowned-u-s-champion
 title: De Rosa Crowned U.S. Champion
 published: null
 column_slug: event-coverage

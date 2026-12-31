@@ -2,7 +2,6 @@
 id: xxz56vtw
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/gateway-round-6-nicolai-herzog-vs-jin-okamoto
 title: 'Gateway Round 6: Nicolai Herzog vs. Jin Okamoto'
 published: null
 column_slug: null

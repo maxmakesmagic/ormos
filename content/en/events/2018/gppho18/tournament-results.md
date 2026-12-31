@@ -2,7 +2,6 @@
 id: 8k1aktxf
 kind: event
 lang: en
-path: /en/events/2018/gppho18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 69s4v7b4
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/photo-essay-the-view-from-kyoto
 title: 'Photo Essay: The View from Kyoto'
 published: '2009-02-27'
 column_slug: null

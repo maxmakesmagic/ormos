@@ -2,7 +2,6 @@
 id: kt4yvwch
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-finals-this-is-it
 title: 'Pro Tour–San Diego Finals: This Is It'
 published: '2010-02-21'
 column_slug: null

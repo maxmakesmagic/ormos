@@ -2,7 +2,6 @@
 id: pm3rqvxq
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-14-eighth-edition-press-release
 title: Eighth Edition press release
 published: '2002-08-14'
 column_slug: arcana

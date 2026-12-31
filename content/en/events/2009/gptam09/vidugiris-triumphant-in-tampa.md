@@ -2,7 +2,6 @@
 id: a35se9gq
 kind: event
 lang: en
-path: /en/events/2009/gptam09/vidugiris-triumphant-in-tampa
 title: Vidugiris Triumphant in Tampa
 published: '2009-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kk7yc8a7
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-7-pairings
 title: Round 7 Pairings
 published: '2002-06-01'
 column_slug: null

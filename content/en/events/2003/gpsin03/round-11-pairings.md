@@ -2,7 +2,6 @@
 id: 1mq9kcek
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

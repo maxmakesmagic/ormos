@@ -2,7 +2,6 @@
 id: gv3qtz6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-8-frank-karsten-vs-ben-seck
 title: 'Round 8: Frank Karsten vs. Ben Seck'
 published: '2003-08-30'
 column_slug: event-coverage

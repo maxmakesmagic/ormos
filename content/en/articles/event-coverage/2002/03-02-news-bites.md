@@ -2,7 +2,6 @@
 id: 37qdd29a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-news-bites
 title: News Bites
 published: '2002-03-02'
 column_slug: event-coverage

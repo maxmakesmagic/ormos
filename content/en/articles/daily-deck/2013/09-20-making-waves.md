@@ -2,7 +2,6 @@
 id: 1st0wd98
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-20-making-waves
 title: Making Waves
 published: '2013-09-20'
 column_slug: daily-deck

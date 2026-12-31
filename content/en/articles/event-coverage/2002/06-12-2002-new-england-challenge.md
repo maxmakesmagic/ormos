@@ -2,7 +2,6 @@
 id: hr5k5150
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-2002-new-england-challenge
 title: 2002 New England Challenge
 published: '2002-06-12'
 column_slug: event-coverage

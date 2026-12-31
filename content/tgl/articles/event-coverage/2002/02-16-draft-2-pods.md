@@ -2,7 +2,6 @@
 id: rkx48btb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-draft-2-pods
 title: Draft 2 Pods
 published: '2002-02-16'
 column_slug: event-coverage

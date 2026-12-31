@@ -2,7 +2,6 @@
 id: 5q4ggfrm
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-02-welcome-to-the-pro-players-club
 title: Welcome to the Pro Players Club
 published: '2005-05-02'
 column_slug: feature

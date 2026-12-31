@@ -2,7 +2,6 @@
 id: 80n5ye39
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-80n5ye39
 title: TOP 8 DECKLISTS
 published: 2015-03-16
 event_code: null

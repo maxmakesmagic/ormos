@@ -2,7 +2,6 @@
 id: whk4kvb0
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-03-writing-the-eldrazi
 title: Writing the Eldrazi
 published: '2010-05-03'
 column_slug: feature

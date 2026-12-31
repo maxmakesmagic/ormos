@@ -2,7 +2,6 @@
 id: vyvdqwte
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-02-magic-the-puzzling-duels-style
 title: 'Magic: The Puzzling, Duels Style'
 published: '2009-07-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8nvwpwc2
 kind: event
 lang: en
-path: /en/events/2005/worlds05/quarterfinal-the-long-road-to-victory
 title: 'Quarterfinal: The Long Road to Victory'
 published: null
 column_slug: null

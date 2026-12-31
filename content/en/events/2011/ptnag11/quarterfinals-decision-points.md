@@ -2,7 +2,6 @@
 id: 040ntc0v
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/quarterfinals-decision-points
 title: 'Quarterfinals: Decision Points'
 published: '2011-06-11'
 column_slug: null

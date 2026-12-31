@@ -2,7 +2,6 @@
 id: sb9yzkqx
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-quarterfinal-2-ash-webster-vs-craig-chapman
 title: QUARTERFINAL 2 - ASH WEBSTER VS. CRAIG CHAPMAN
 published: '2014-03-02'
 column_slug: feature

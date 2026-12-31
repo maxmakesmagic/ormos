@@ -2,7 +2,6 @@
 id: dgftdsn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/01-29-top-8-draft-decks-of-grand-prix-prague-2017
 title: Top 8 Draft Decks of Grand Prix Prague 2017
 published: '2017-01-29'
 column_slug: event-coverage

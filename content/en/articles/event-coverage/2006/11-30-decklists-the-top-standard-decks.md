@@ -2,7 +2,6 @@
 id: 1mah67y3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-decklists-the-top-standard-decks
 title: 'Decklists: The Top Standard Decks'
 published: '2006-11-30'
 column_slug: event-coverage

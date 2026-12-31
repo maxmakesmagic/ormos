@@ -2,7 +2,6 @@
 id: 16en40zq
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-9-feature-match-chris-benafel-vs-adrian-sullivan
 title: 'Round 9 Feature Match: Chris Benafel vs. Adrian Sullivan'
 published: null
 column_slug: null

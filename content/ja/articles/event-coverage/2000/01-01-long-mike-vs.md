@@ -2,7 +2,6 @@
 id: 9xdk3cd8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-long-mike-vs
 title: '準々決勝: Long , Mike vs 岡本尋'
 published: '2000-01-01'
 column_slug: event-coverage

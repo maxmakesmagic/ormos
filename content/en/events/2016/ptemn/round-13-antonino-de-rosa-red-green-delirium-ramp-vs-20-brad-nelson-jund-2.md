@@ -2,7 +2,6 @@
 id: adm3nwhh
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-13-antonino-de-rosa-red-green-delirium-ramp-vs-20-brad-nelson-jund-2
 title: 'Round 13: Antonino De Rosa (Red-Green Delirium Ramp) vs. (20) Brad Nelson
   (Jund Delirium)'
 published: '2016-08-06'

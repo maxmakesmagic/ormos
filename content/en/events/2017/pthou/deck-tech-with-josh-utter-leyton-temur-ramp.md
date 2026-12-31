@@ -2,7 +2,6 @@
 id: 1q3mxbpf
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-josh-utter-leyton-temur-ramp
 title: 'Deck Tech with Josh Utter-Leyton: Temur Ramp'
 published: '2017-07-28'
 column_slug: null

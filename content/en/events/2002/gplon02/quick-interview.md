@@ -2,7 +2,6 @@
 id: pv04nv12
 kind: event
 lang: en
-path: /en/events/2002/gplon02/quick-interview
 title: Quick Interview
 published: null
 column_slug: null

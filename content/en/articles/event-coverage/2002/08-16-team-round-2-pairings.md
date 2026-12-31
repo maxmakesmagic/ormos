@@ -2,7 +2,6 @@
 id: czb74t92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-round-2-pairings
 title: Team Round 2 Pairings
 published: '2002-08-16'
 column_slug: event-coverage

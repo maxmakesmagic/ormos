@@ -2,7 +2,6 @@
 id: tdh3stg3
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-07-draft-simulator-10-7-2013
 title: 'Draft Simulator: 10/7/2013'
 published: '2013-10-07'
 column_slug: feature

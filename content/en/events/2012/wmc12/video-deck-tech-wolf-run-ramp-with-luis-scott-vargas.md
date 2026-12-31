@@ -2,7 +2,6 @@
 id: jdfjxyvr
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-deck-tech-wolf-run-ramp-with-luis-scott-vargas
 title: 'Video Deck Tech: Wolf Run Ramp with Luis Scott-Vargas'
 published: '2012-08-17'
 column_slug: null

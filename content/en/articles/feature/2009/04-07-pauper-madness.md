@@ -2,7 +2,6 @@
 id: b3rgmj32
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-07-pauper-madness
 title: Pauper Madness
 published: '2009-04-07'
 column_slug: feature

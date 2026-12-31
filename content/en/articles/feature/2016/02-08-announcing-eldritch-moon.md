@@ -2,7 +2,6 @@
 id: kgxk7yy6
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-08-announcing-eldritch-moon
 title: Announcing Eldritch Moon
 published: '2016-02-08'
 column_slug: feature

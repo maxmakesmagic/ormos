@@ -2,7 +2,6 @@
 id: 8sd2cky5
 kind: article
 lang: en
-path: /en/articles/level-one/2014/09-29-aggro-decks
 title: Aggro Decks
 published: '2014-09-29'
 column_slug: level-one

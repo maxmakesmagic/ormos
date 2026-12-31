@@ -2,7 +2,6 @@
 id: hr9g78hj
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-11-ravnica-allegiance-magic-online-edition
 title: 'Ravnica Allegiance: Magic Online Edition'
 published: '2019-01-11'
 column_slug: magiconline

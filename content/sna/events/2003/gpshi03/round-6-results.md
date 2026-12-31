@@ -2,7 +2,6 @@
 id: wc3f73mv
 kind: event
 lang: sna
-path: /sna/events/2003/gpshi03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

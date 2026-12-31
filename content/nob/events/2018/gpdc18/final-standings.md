@@ -2,7 +2,6 @@
 id: 4e0pvqtq
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/final-standings
 title: Final Standings
 published: '2018-05-28'
 column_slug: null

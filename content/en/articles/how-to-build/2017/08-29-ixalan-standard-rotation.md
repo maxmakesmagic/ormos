@@ -2,7 +2,6 @@
 id: 885vp3e7
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/08-29-ixalan-standard-rotation
 title: Ixalan Standard Rotation
 published: '2017-08-29'
 column_slug: how-to-build

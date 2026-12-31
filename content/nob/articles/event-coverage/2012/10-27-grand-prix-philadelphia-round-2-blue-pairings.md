@@ -2,7 +2,6 @@
 id: gdcx96zg
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-2-blue-pairings
 title: Grand Prix Philadelphia Round 2 Blue Pairings
 published: '2012-10-27'
 column_slug: event-coverage

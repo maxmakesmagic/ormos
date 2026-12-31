@@ -2,7 +2,6 @@
 id: vg78edc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-william-jensen-vs-olivier-ruel
 title: 'Round 5 Feature Match: William Jensen vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

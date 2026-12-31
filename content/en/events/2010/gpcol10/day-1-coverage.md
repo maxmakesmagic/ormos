@@ -2,7 +2,6 @@
 id: yysw971b
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-07-31'
 column_slug: null

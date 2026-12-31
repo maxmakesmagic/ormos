@@ -2,7 +2,6 @@
 id: rnd6m8t3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-2-second-draft-pods
 title: '1999 Magic: The Gathering World ChampionshipsDay 2 Second Draft Pods'
 published: null
 column_slug: event-coverage

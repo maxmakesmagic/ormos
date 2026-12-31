@@ -2,7 +2,6 @@
 id: pja125dn
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-05-31'
 column_slug: null

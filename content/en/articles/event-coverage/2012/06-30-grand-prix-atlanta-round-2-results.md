@@ -2,7 +2,6 @@
 id: rs21w6ds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-2-results
 title: Grand Prix Atlanta Round 2 Results
 published: '2012-06-30'
 column_slug: event-coverage

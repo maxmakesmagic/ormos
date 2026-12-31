@@ -2,7 +2,6 @@
 id: kt4swsxj
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/round-9-feature-match-teruya-kakumae-omnitell-vs-takafumi-nakamura-temur-delver
 title: 'Round 9 Feature Match: Teruya Kakumae (OmniTell) vs. Takafumi Nakamura (Temur
   Delver)'
 published: '2015-04-18'

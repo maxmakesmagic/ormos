@@ -2,7 +2,6 @@
 id: 9ng1hptb
 kind: event
 lang: en
-path: /en/events/2018/ptrix/one-plane-one-rival-of-ixalan
 title: One Plane, One Rival of Ixalan
 published: '2018-02-03'
 column_slug: null

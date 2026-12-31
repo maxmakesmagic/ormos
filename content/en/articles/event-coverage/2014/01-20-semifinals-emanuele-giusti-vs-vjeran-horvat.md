@@ -2,7 +2,6 @@
 id: gyyfq802
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-semifinals-emanuele-giusti-vs-vjeran-horvat
 title: Semifinals - Emanuele Giusti vs. Vjeran Horvat
 published: '2014-01-20'
 column_slug: event-coverage

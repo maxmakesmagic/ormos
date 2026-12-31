@@ -2,7 +2,6 @@
 id: 4gw4qf19
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/03-04-aloha-to-the-new-standard
 title: Aloha to the New Standard
 published: '2006-03-04'
 column_slug: saturdayschool

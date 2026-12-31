@@ -2,7 +2,6 @@
 id: 7qs8bz2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-auction-of-the-people-decklists
 title: Auction of the People Decklists
 published: '2007-10-18'
 column_slug: event-coverage

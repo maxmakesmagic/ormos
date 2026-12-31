@@ -2,7 +2,6 @@
 id: jsre2ys0
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-16-2006-standard-champs-promos
 title: 2006 Standard Champs Promos
 published: '2006-10-16'
 column_slug: arcana

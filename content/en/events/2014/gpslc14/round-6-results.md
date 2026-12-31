@@ -2,7 +2,6 @@
 id: mp2kpp2k
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-09-07'
 column_slug: null

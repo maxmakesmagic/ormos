@@ -2,7 +2,6 @@
 id: rtd9sxq7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-03-shadowmoor-tokens-part-1-2
 title: Shadowmoor Tokens, Part 1
 published: '2008-04-03'
 column_slug: arcana

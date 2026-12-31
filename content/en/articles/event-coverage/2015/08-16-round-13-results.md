@@ -2,7 +2,6 @@
 id: pek3rxkm
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-13-results
 title: ROUND 13 RESULTS
 published: '2015-08-16'
 column_slug: event-coverage

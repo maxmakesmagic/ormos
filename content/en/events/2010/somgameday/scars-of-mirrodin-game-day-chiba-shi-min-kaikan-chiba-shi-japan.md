@@ -2,7 +2,6 @@
 id: 4jedpjsz
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-chiba-shi-min-kaikan-chiba-shi-japan
 title: 'Scars of Mirrodin Game Day: Chiba Shi-min Kaikan, Chiba-shi, Japan'
 published: null
 column_slug: null

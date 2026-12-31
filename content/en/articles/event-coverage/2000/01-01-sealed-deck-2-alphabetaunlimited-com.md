@@ -2,7 +2,6 @@
 id: vk91prb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sealed-deck-2-alphabetaunlimited-com
 title: 'Sealed Deck #2: AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: event-coverage

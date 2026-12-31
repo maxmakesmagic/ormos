@@ -2,7 +2,6 @@
 id: 15wzf0ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-universal-comics-canton-ohio
 title: 'Scars of Mirrodin Game Day: Universal Comics, Canton, Ohio'
 published: '2010-11-01'
 column_slug: event-coverage

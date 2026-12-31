@@ -2,7 +2,6 @@
 id: x00yxj0m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-09-13-vs-mattias-jorstedt
 title: 'ラウンド 13: 浅原晃 vs. Mattias Jorstedt'
 published: '2002-11-09'
 column_slug: event-coverage

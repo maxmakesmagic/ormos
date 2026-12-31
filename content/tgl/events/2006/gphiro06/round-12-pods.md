@@ -2,7 +2,6 @@
 id: 85bhspm0
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

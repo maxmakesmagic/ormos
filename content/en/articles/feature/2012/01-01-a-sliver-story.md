@@ -2,7 +2,6 @@
 id: 2jzt2vw2
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-01-a-sliver-story
 title: A Sliver Story
 published: '2012-01-01'
 column_slug: feature

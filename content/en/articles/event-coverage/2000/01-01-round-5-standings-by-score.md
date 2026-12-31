@@ -2,7 +2,6 @@
 id: z35z5b17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-standings-by-score
 title: Round 5 Standings (by Score)
 published: '2000-01-01'
 column_slug: event-coverage

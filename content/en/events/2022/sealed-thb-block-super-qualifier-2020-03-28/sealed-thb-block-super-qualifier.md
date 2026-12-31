@@ -2,7 +2,6 @@
 id: z786qx9s
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-super-qualifier-2020-03-28/sealed-thb-block-super-qualifier
 title: Sealed THB Block Super Qualifier
 published: '2020-03-28'
 column_slug: null

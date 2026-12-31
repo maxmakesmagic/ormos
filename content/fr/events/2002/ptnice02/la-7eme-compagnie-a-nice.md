@@ -2,7 +2,6 @@
 id: erst6vkn
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/la-7eme-compagnie-a-nice
 title: La 7ème Compagnie à Nice
 published: null
 column_slug: null

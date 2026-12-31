@@ -2,7 +2,6 @@
 id: frbmc2ya
 kind: event
 lang: en
-path: /en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville
 title: Braun-Duin is Leader of the Pack in Louisville
 published: '2013-10-20'
 column_slug: null

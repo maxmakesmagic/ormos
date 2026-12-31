@@ -2,7 +2,6 @@
 id: 177ts5w5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-25-coverage-of-grand-prix-guadalajara-day-2
 title: Coverage of Grand Prix Guadalajara Day 2
 published: '2013-05-25'
 column_slug: event-coverage

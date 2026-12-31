@@ -2,7 +2,6 @@
 id: m09229cd
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2014-12-22/pauper-daily
 title: Pauper Daily
 published: '2014-12-22'
 column_slug: null

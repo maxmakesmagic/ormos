@@ -2,7 +2,6 @@
 id: ksw44x8s
 kind: event
 lang: en
-path: /en/events/2002/gplon02/semifinals-jakub-slemr-cze-versus-craig-stevenson-eng
 title: 'Semifinals: Jakub Slemr (CZE) versus Craig Stevenson (ENG)'
 published: null
 column_slug: null

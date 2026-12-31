@@ -2,7 +2,6 @@
 id: hvc9fjdf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/04-04-the-lands-that-almost-werent
 title: The Lands That Almost Weren't
 published: '2003-04-04'
 column_slug: latestdevelopments

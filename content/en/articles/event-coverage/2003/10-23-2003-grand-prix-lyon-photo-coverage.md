@@ -2,7 +2,6 @@
 id: ktxe1jn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-23-2003-grand-prix-lyon-photo-coverage
 title: 2003 Grand Prix Lyon Photo Coverage
 published: '2003-10-23'
 column_slug: event-coverage

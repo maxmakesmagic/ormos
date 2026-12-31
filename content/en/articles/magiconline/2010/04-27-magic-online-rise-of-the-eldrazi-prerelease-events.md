@@ -2,7 +2,6 @@
 id: 4a70my24
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/04-27-magic-online-rise-of-the-eldrazi-prerelease-events
 title: Magic Online Rise of the Eldrazi Prerelease Events
 published: '2010-04-27'
 column_slug: magiconline

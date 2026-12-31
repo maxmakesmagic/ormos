@@ -2,7 +2,6 @@
 id: kcragt92
 kind: event
 lang: de
-path: /de/events/2007/gpsto07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

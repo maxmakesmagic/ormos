@@ -2,7 +2,6 @@
 id: tcy2bebs
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-a/alaska-regionals
 title: Alaska Regionals
 published: null
 column_slug: null

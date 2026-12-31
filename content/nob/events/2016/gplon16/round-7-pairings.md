@@ -2,7 +2,6 @@
 id: rfxn0yg6
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-10-08'
 column_slug: null

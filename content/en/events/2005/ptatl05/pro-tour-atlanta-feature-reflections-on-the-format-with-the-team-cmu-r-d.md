@@ -2,7 +2,6 @@
 id: t4mba0x1
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-reflections-on-the-format-with-the-team-cmu-r-d
 title: 'Pro Tour Atlanta Feature: Reflections on the Format with the Team CMU/R&D'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vmad84t7
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-modern-decks-p-r
 title: 'Mythic Championship II Modern Decks: P-R'
 published: '2019-04-26'
 column_slug: null

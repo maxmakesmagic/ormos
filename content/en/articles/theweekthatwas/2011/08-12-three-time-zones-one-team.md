@@ -2,7 +2,6 @@
 id: dh1payn5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/08-12-three-time-zones-one-team
 title: Three Time Zones, One Team
 published: '2011-08-12'
 column_slug: theweekthatwas

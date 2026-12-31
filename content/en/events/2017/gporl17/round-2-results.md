@@ -2,7 +2,6 @@
 id: eye6rq95
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-03-25'
 column_slug: null

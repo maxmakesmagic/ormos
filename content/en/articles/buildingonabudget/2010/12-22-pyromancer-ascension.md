@@ -2,7 +2,6 @@
 id: 23mznwg8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/12-22-pyromancer-ascension
 title: Pyromancer Ascension
 published: '2010-12-22'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 3y07kwbh
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/04-07-tanii-monogatari-rule-hamamatsu
 title: Tanii Monogatari Rule Hamamatsu!
 published: '2006-04-07'
 column_slug: event-coverage

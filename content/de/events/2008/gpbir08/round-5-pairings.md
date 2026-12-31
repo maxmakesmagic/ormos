@@ -2,7 +2,6 @@
 id: d6ztecpg
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

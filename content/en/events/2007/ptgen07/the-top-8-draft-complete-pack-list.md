@@ -2,7 +2,6 @@
 id: 2ehv75q8
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/the-top-8-draft-complete-pack-list
 title: 'The Top 8 Draft: Complete Pack List'
 published: null
 column_slug: null

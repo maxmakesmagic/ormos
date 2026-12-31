@@ -2,7 +2,6 @@
 id: cgjc5y57
 kind: event
 lang: en
-path: /en/events/2015/gpden15/quarterfinals-sam-pardee-vs-paul-cheon
 title: 'QUARTERFINALS: SAM PARDEE VS. PAUL CHEON'
 published: '2015-01-04'
 column_slug: null

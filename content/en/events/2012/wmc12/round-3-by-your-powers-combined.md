@@ -2,7 +2,6 @@
 id: 1h11c9ym
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-3-by-your-powers-combined
 title: 'Round 3: By Your Powers Combined...'
 published: '2012-08-17'
 column_slug: null

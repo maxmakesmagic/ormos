@@ -2,7 +2,6 @@
 id: 3af34jxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-odyssey-block-team-rochester
 title: Odyssey Block Team Rochester
 published: '2002-09-28'
 column_slug: event-coverage

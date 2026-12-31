@@ -2,7 +2,6 @@
 id: vn9mmff1
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-11-magic-at-san-diego-comic-con-2019
 title: Magic at San Diego Comic-Con 2019!
 published: '2019-07-11'
 column_slug: feature

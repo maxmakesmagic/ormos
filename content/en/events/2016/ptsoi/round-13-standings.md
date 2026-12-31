@@ -2,7 +2,6 @@
 id: mc1g8gj1
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-04-23'
 column_slug: null

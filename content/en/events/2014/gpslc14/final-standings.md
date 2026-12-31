@@ -2,7 +2,6 @@
 id: dys1c7q9
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/final-standings
 title: FINAL STANDINGS
 published: '2014-09-08'
 column_slug: null

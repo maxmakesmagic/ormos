@@ -2,7 +2,6 @@
 id: 5tg2423p
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-exodus-theme-decks
 title: Exodus Theme Decks
 published: '2008-08-19'
 column_slug: feature

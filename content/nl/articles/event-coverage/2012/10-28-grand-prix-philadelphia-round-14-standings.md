@@ -2,7 +2,6 @@
 id: y324nnea
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-14-standings
 title: Grand Prix Philadelphia Round 14 Standings
 published: '2012-10-28'
 column_slug: event-coverage

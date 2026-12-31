@@ -2,7 +2,6 @@
 id: rnshpee4
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/gp-atlanta-top-8-profiles
 title: GP Atlanta Top 8 Profiles
 published: '2016-10-10'
 column_slug: null

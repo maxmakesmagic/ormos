@@ -2,7 +2,6 @@
 id: 6jcsyp91
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-three-neil-reeves-vs-michael-musser
 title: 'Round three: Neil Reeves vs. Michael Musser'
 published: '2003-06-07'
 column_slug: event-coverage

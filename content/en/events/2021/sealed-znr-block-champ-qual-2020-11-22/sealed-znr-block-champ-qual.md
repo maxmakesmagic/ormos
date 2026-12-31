@@ -2,7 +2,6 @@
 id: j2y87ymg
 kind: event
 lang: en
-path: /en/events/2021/sealed-znr-block-champ-qual-2020-11-22/sealed-znr-block-champ-qual
 title: Sealed ZNR Block Champ Qual
 published: '2020-11-22'
 column_slug: null

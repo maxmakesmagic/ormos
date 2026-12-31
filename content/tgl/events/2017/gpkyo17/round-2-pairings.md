@@ -2,7 +2,6 @@
 id: 0ma5758v
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-07-22'
 column_slug: null

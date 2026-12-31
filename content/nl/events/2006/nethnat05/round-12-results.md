@@ -2,7 +2,6 @@
 id: 9ma1x6w9
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

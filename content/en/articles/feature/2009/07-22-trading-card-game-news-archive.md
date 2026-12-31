@@ -2,7 +2,6 @@
 id: pkeejt73
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-22-trading-card-game-news-archive
 title: Trading Card Game News Archive
 published: '2009-07-22'
 column_slug: feature

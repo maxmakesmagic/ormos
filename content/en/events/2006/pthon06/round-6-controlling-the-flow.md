@@ -2,7 +2,6 @@
 id: 6kdfgt37
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-6-controlling-the-flow
 title: 'Round 6: Controlling the Flow'
 published: null
 column_slug: null

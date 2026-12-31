@@ -2,7 +2,6 @@
 id: qhczb6wr
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-18-scourge-playtest-cards
 title: Scourge playtest cards
 published: '2003-06-18'
 column_slug: arcana

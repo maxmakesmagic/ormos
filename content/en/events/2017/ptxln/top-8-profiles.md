@@ -2,7 +2,6 @@
 id: xfh5dtfr
 kind: event
 lang: en
-path: /en/events/2017/ptxln/top-8-profiles
 title: Top 8 Profiles
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9z2ct9wx
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 044qpbxw
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/09-05-magic-online-announcements-september-5-2017
 title: Magic Online Announcements September 5, 2017
 published: '2017-09-05'
 column_slug: magiconline

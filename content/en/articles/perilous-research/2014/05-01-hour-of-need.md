@@ -2,7 +2,6 @@
 id: qs4t7432
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/05-01-hour-of-need
 title: Hour of Need
 published: '2014-05-01'
 column_slug: perilous-research

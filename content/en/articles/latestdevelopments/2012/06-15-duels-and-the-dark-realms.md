@@ -2,7 +2,6 @@
 id: 68egd0eh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/06-15-duels-and-the-dark-realms
 title: Duels and the Dark Realms
 published: '2012-06-15'
 column_slug: latestdevelopments

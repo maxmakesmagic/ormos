@@ -2,7 +2,6 @@
 id: vhwvy3ps
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-08-10'
 column_slug: null

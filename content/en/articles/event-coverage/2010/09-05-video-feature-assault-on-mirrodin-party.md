@@ -2,7 +2,6 @@
 id: cn0m38vj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-video-feature-assault-on-mirrodin-party
 title: 'Video Feature: Assault on Mirrodin Party'
 published: '2010-09-05'
 column_slug: event-coverage

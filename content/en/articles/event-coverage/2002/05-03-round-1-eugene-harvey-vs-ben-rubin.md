@@ -2,7 +2,6 @@
 id: 6qkvkamt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-1-eugene-harvey-vs-ben-rubin
 title: 'Round 1: Eugene Harvey vs. Ben Rubin'
 published: '2002-05-03'
 column_slug: event-coverage

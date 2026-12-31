@@ -2,7 +2,6 @@
 id: 6z2qwrjn
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-08-24'
 column_slug: null

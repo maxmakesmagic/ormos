@@ -2,7 +2,6 @@
 id: 4dxns2er
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-guess-the-designer
 title: Guess the Designer
 published: '2000-01-01'
 column_slug: feature

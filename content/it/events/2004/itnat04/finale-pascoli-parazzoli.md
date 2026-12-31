@@ -2,7 +2,6 @@
 id: j0yf1avf
 kind: event
 lang: it
-path: /it/events/2004/itnat04/finale-pascoli-parazzoli
 title: 'Finale: Pascoli - Parazzoli'
 published: null
 column_slug: null

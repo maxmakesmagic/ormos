@@ -2,7 +2,6 @@
 id: qdzf7a93
 kind: event
 lang: en
-path: /en/events/2003/ptno03/2003-pro-tour-new-orleans-top-8-decks
 title: 2003 Pro Tour New Orleans Top 8 Decks
 published: null
 column_slug: null

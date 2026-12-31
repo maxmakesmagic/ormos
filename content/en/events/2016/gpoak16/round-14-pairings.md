@@ -2,7 +2,6 @@
 id: 32gtf4b1
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-01-10'
 column_slug: null

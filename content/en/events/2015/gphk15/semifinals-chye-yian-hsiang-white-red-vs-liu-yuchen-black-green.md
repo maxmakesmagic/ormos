@@ -2,7 +2,6 @@
 id: bhkxrmcr
 kind: event
 lang: en
-path: /en/events/2015/gphk15/semifinals-chye-yian-hsiang-white-red-vs-liu-yuchen-black-green
 title: 'Semifinals: Chye Yian Hsiang (White Red) vs. Liu Yuchen (Black Green)'
 published: '2015-08-09'
 column_slug: null

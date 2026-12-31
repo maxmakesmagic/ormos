@@ -2,7 +2,6 @@
 id: 9hykf9t0
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

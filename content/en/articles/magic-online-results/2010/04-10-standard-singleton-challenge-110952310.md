@@ -2,7 +2,6 @@
 id: 3kh2ajdt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-10-standard-singleton-challenge-110952310
 title: 'Standard Singleton Challenge #110952310'
 published: '2010-04-10'
 column_slug: magic-online-results

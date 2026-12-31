@@ -2,7 +2,6 @@
 id: cgk64cfh
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/06-04-five-faeries-doran-and-32-bloodbraid-elves-2
 title: Five Faeries, Doran, and 32 Bloodbraid Elves
 published: '2009-06-04'
 column_slug: top-decks

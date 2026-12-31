@@ -2,7 +2,6 @@
 id: x95g1fx7
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-20-magic-the-puzzling-unstable-edition
 title: 'Magic The Puzzling: Unstable Edition'
 published: '2017-11-20'
 column_slug: card-preview

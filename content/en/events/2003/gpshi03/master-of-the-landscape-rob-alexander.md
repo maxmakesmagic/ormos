@@ -2,7 +2,6 @@
 id: mw93vvtf
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/master-of-the-landscape-rob-alexander
 title: 'Master of the Landscape: Rob Alexander'
 published: null
 column_slug: null

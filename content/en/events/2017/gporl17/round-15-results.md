@@ -2,7 +2,6 @@
 id: nx5h6gwq
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-03-26'
 column_slug: null

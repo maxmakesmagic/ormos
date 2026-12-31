@@ -2,7 +2,6 @@
 id: vxqfpzvt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/07-11-eventidings
 title: EvenTidings
 published: '2008-07-11'
 column_slug: theweekthatwas

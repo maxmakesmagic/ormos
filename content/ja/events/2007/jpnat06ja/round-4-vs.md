@@ -2,7 +2,6 @@
 id: f6z19a50
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-4-vs
 title: 'Round 4: 小室 修（東京） vs. 志村 一郎（茨城）'
 published: null
 column_slug: null

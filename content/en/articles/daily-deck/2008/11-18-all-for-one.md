@@ -2,7 +2,6 @@
 id: 7r2axemz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-18-all-for-one
 title: All For One
 published: '2008-11-18'
 column_slug: daily-deck

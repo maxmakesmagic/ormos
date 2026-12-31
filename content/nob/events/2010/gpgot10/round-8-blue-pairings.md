@@ -2,7 +2,6 @@
 id: 9mnrcpm0
 kind: event
 lang: nob
-path: /nob/events/2010/gpgot10/round-8-blue-pairings
 title: Round 8 Blue Pairings
 published: '2010-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dv95p7dh
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-1-standings
 title: Round 1 Standings
 published: '2018-01-17'
 column_slug: null

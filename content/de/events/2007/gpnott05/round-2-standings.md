@@ -2,7 +2,6 @@
 id: gccs287k
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

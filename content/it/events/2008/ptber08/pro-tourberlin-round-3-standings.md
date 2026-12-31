@@ -2,7 +2,6 @@
 id: bkj1mssa
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-3-standings
 title: Pro Tour–Berlin Round 3 Standings
 published: null
 column_slug: null

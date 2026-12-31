@@ -2,7 +2,6 @@
 id: ypttnzd0
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-30-my-fires
 title: My Fires
 published: '2009-09-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8b64g4ts
 kind: event
 lang: en
-path: /en/events/2020/modern-champ-qual-2020-07-27/modern-champ-qual
 title: Modern Champ Qual
 published: '2020-07-27'
 column_slug: null

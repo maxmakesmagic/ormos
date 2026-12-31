@@ -2,7 +2,6 @@
 id: w64f5hrd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fnm-locations
 title: FNM Locations
 published: null
 column_slug: event-coverage

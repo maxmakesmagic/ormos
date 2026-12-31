@@ -2,7 +2,6 @@
 id: g9s64nva
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/semifinals-kai-budde-vs-alexander-witt
 title: 'Semifinals: Kai Budde vs. Alexander Witt'
 published: null
 column_slug: null

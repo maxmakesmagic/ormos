@@ -2,7 +2,6 @@
 id: 771ayhbm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-deck-tech
 title: 'Deck Tech:'
 published: '2004-03-27'
 column_slug: event-coverage

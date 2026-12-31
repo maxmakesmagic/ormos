@@ -2,7 +2,6 @@
 id: tep67a1f
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-08-15/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-08-15'
 column_slug: null

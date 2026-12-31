@@ -2,7 +2,6 @@
 id: 97h1rfjk
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-his-genius-knows-no-bounds
 title: 'Feature: His Genius Knows No Bounds'
 published: '2010-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hk5zx8wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-11-champions-of-evasion
 title: 'Round 11: Champions of Evasion'
 published: '2008-02-16'
 column_slug: event-coverage

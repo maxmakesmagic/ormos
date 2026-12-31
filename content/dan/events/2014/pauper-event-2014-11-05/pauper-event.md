@@ -2,7 +2,6 @@
 id: 2s63jybr
 kind: event
 lang: dan
-path: /dan/events/2014/pauper-event-2014-11-05/pauper-event
 title: Pauper Event
 published: '2014-11-05'
 column_slug: null

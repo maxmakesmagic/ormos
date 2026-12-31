@@ -2,7 +2,6 @@
 id: jyhjq5tk
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

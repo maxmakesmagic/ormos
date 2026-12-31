@@ -2,7 +2,6 @@
 id: 6gpkqaxm
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

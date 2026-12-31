@@ -2,7 +2,6 @@
 id: wjy91rqj
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-03-grand-prix-chicago
 title: Grand Prix - Chicago
 published: '2004-06-03'
 column_slug: feature

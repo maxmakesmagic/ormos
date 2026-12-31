@@ -2,7 +2,6 @@
 id: 951dpnec
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-08-the-stonekiller
 title: The Stonekiller
 published: '2012-08-08'
 column_slug: feature

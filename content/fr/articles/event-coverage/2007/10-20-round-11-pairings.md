@@ -2,7 +2,6 @@
 id: ajeedgj1
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/10-20-round-11-pairings
 title: Round 11 Pairings
 published: '2007-10-20'
 column_slug: event-coverage

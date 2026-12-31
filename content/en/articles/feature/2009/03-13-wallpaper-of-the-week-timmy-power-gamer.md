@@ -2,7 +2,6 @@
 id: seftqns1
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-13-wallpaper-of-the-week-timmy-power-gamer
 title: 'Wallpaper of the Week: Timmy, Power Gamer'
 published: '2009-03-13'
 column_slug: feature

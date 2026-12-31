@@ -2,7 +2,6 @@
 id: fzsd4mn3
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/6-eugene-harvey-vs-andrea-santin
 title: 'ラウンド６: Eugene Harvey vs Andrea Santin'
 published: null
 column_slug: null

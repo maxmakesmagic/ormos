@@ -2,7 +2,6 @@
 id: hxx6v8ba
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-28-goblin-forkomancer
 title: Goblin Forkomancer
 published: '2006-02-28'
 column_slug: arcana

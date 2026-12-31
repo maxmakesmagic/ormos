@@ -2,7 +2,6 @@
 id: pe7hrsw4
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/07-20-magic-online-community-appreciation-week
 title: Magic Online Community Appreciation Week
 published: '2010-07-20'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 6trj0wnv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-21-the-scattered-memories-of-jace
 title: The Scattered Memories of Jace
 published: '2015-07-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pczh7vbn
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-04-04/pioneer-league
 title: Pioneer League
 published: '2022-04-04'
 column_slug: null

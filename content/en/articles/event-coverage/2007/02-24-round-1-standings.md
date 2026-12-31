@@ -2,7 +2,6 @@
 id: y5e7vag0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-1-standings
 title: Round 1 Standings
 published: '2007-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fj1t63ke
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/meet-teruya-kakumae
 title: Meet Teruya Kakumae
 published: '2015-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: prss1nbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-duplicate-kai-budde-vs-dan-clegg
 title: 'Finals (Duplicate): Kai Budde vs. Dan Clegg'
 published: '2015-09-02'
 column_slug: event-coverage

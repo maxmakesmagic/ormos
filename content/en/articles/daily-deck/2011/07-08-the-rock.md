@@ -2,7 +2,6 @@
 id: 5z3mbeka
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-08-the-rock
 title: The Rock
 published: '2011-07-08'
 column_slug: daily-deck

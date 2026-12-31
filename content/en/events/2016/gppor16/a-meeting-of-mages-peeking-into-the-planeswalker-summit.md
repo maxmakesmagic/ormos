@@ -2,7 +2,6 @@
 id: y7fbqnqc
 kind: event
 lang: en
-path: /en/events/2016/gppor16/a-meeting-of-mages-peeking-into-the-planeswalker-summit
 title: 'A Meeting of Mages: Peeking into the Planeswalker Summit'
 published: '2016-08-14'
 column_slug: null

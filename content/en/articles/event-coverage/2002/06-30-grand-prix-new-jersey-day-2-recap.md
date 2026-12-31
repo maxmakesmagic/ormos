@@ -2,7 +2,6 @@
 id: rsqh8rs9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grand-prix-new-jersey-day-2-recap
 title: Grand Prix New Jersey Day 2 Recap
 published: '2002-06-30'
 column_slug: event-coverage

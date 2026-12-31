@@ -2,7 +2,6 @@
 id: e0v8m36y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-quarterfinals-dirk-baberowski-vs-fredrik-boberg
 title: 'Quarterfinals: Dirk Baberowski vs. Fredrik Boberg'
 published: '2002-10-13'
 column_slug: event-coverage

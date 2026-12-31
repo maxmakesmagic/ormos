@@ -2,7 +2,6 @@
 id: 0gnavam8
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-day-two-archetype-breakdown
 title: 'Feature: Day Two Archetype Breakdown'
 published: null
 column_slug: null

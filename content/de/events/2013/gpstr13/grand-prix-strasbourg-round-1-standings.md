@@ -2,7 +2,6 @@
 id: m0kv60v9
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-1-standings
 title: Grand Prix Strasbourg Round 1 Standings
 published: '2013-04-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qk083tpb
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-quarterfinal-roundup
 title: QUARTERFINAL ROUNDUP
 published: '2014-06-01'
 column_slug: feature

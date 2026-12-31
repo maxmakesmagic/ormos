@@ -2,7 +2,6 @@
 id: xrkk25n9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-deck-tech-merfolk-with-omar-rohner
 title: 'Deck Tech: Merfolk, with Omar Rohner'
 published: '2014-02-16'
 column_slug: event-coverage

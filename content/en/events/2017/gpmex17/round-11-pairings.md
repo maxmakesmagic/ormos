@@ -2,7 +2,6 @@
 id: da91m5kz
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-04-09'
 column_slug: null

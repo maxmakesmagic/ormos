@@ -2,7 +2,6 @@
 id: 2dc413kj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-top-8-decks
 title: Top 8 Decks
 published: '2002-10-27'
 column_slug: event-coverage

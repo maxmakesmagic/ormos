@@ -2,7 +2,6 @@
 id: e7xgnm7n
 kind: event
 lang: en
-path: /en/events/2016/gplil16/quick-question-whats-your-tech
 title: 'Quick Question: What''s Your Tech?'
 published: '2016-08-27'
 column_slug: null

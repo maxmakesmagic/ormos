@@ -2,7 +2,6 @@
 id: vchzhbn5
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-15-standings
 title: Grand Prix Singapore Round 15 Standings
 published: '2011-06-05'
 column_slug: null

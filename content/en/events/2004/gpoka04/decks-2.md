@@ -2,7 +2,6 @@
 id: h74zcwqm
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/decks-2
 title: 'Decks:'
 published: null
 column_slug: null

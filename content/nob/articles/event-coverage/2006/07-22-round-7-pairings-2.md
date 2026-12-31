@@ -2,7 +2,6 @@
 id: snmjr8qs
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/07-22-round-7-pairings-2
 title: Round 7 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

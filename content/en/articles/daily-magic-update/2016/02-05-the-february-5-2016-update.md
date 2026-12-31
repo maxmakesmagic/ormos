@@ -2,7 +2,6 @@
 id: dzszptbf
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-05-the-february-5-2016-update
 title: The February 5, 2016 Update
 published: '2016-02-05'
 column_slug: daily-magic-update

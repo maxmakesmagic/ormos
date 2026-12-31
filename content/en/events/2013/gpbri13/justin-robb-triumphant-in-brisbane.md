@@ -2,7 +2,6 @@
 id: 4d53ekah
 kind: event
 lang: en
-path: /en/events/2013/gpbri13/justin-robb-triumphant-in-brisbane
 title: Justin Robb Triumphant in Brisbane
 published: '2013-10-06'
 column_slug: null

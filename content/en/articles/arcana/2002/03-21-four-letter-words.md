@@ -2,7 +2,6 @@
 id: c9ec81bf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-21-four-letter-words
 title: Four-letter words
 published: '2002-03-21'
 column_slug: arcana

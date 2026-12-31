@@ -2,7 +2,6 @@
 id: p222ttd3
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-12-hisaya-tanaka-vs-osamu-fujita
 title: 'Round 12: Hisaya Tanaka vs. Osamu Fujita'
 published: null
 column_slug: null

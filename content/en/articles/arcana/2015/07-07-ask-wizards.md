@@ -2,7 +2,6 @@
 id: 1bp7rkp7
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-07-ask-wizards
 title: Ask Wizards
 published: '2015-07-07'
 column_slug: arcana

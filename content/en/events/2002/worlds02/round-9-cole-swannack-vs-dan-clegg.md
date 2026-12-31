@@ -2,7 +2,6 @@
 id: 9pjpahrj
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-9-cole-swannack-vs-dan-clegg
 title: 'Round 9: Cole Swannack vs. Dan Clegg'
 published: null
 column_slug: null

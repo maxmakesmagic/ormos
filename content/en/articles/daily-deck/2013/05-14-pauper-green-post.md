@@ -2,7 +2,6 @@
 id: nv88rz6a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-14-pauper-green-post
 title: Pauper Green Post
 published: '2013-05-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: mabyg353
 kind: event
 lang: nob
-path: /nob/events/2021/vintage-challenge-2021-05-03/vintage-challenge
 title: Vintage Challenge
 published: '2021-05-03'
 column_slug: null

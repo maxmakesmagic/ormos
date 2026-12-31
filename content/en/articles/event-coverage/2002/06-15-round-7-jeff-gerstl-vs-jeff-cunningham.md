@@ -2,7 +2,6 @@
 id: b0ddzn62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-7-jeff-gerstl-vs-jeff-cunningham
 title: 'Round 7: Jeff Gerstl vs. Jeff Cunningham'
 published: '2002-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4qv3zx26
 kind: event
 lang: en
-path: /en/events/2009/gphan09/grand-prix-hanover-day-1-blog
 title: 'Grand-Prix Hanover: Day 1 Blog'
 published: '2009-02-21'
 column_slug: null

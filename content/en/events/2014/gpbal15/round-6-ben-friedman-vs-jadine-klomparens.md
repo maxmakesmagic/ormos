@@ -2,7 +2,6 @@
 id: zy9etj2e
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-6-ben-friedman-vs-jadine-klomparens
 title: 'ROUND 6: BEN FRIEDMAN VS. JADINE KLOMPARENS'
 published: '2014-12-14'
 column_slug: null

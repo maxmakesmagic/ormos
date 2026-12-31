@@ -2,7 +2,6 @@
 id: 3awb8wd4
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-28-depicting-a-fairy-tale-plane-see-the-anime-borderless-cards-included-in-wilds-of
 title: Depicting a Fairy-Tale Plane – See the Anime Borderless Cards Included in Wilds
   of Eldraine
 published: '2023-07-28'

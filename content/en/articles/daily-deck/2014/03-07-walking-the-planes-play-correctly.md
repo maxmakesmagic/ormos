@@ -2,7 +2,6 @@
 id: f9w9692t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-07-walking-the-planes-play-correctly
 title: 'Walking the Planes: Play Correctly'
 published: '2014-03-07'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 0354qhra
 kind: event
 lang: en
-path: /en/events/2020/modern-super-qualifier-2020-05-03/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-05-03'
 column_slug: null

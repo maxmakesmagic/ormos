@@ -2,7 +2,6 @@
 id: kqrx5ckd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-27-magic-the-gathering-3
 title: '| MAGIC: THE GATHERING'
 published: '2007-11-27'
 column_slug: event-coverage

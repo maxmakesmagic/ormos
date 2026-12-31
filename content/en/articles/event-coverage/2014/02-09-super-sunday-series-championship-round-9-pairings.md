@@ -2,7 +2,6 @@
 id: jbcqewbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-09-super-sunday-series-championship-round-9-pairings
 title: Super Sunday Series Championship Round 9 Pairings
 published: '2014-02-09'
 column_slug: event-coverage

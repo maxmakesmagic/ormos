@@ -2,7 +2,6 @@
 id: c8sh3etj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-welcome-to-grand-prix-gothenburg
 title: Welcome to Grand Prix Gothenburg
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mawtjms6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-draft-1-the-top-table
 title: 'Draft 1: The Top Table'
 published: '2002-11-24'
 column_slug: event-coverage

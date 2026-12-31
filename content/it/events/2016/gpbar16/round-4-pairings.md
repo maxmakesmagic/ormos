@@ -2,7 +2,6 @@
 id: wsm4ktmf
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-04-16'
 column_slug: null

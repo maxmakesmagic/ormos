@@ -2,7 +2,6 @@
 id: vbfyv2s1
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-18-announcing-the-love-your-lgs-promotion
 title: Announcing the Love Your LGS Promotion
 published: '2020-05-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xqpc3hf8
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/magic-the-gathering-pro-tour-webcast
 title: 'Magic: The Gathering Pro Tour Webcast'
 published: null
 column_slug: null

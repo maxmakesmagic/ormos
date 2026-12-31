@@ -2,7 +2,6 @@
 id: r5vbqc8b
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

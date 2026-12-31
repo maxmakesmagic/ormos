@@ -2,7 +2,6 @@
 id: xbbhxb1f
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-08-19'
 column_slug: null

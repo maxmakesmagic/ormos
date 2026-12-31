@@ -2,7 +2,6 @@
 id: qg8chqck
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-08-27'
 column_slug: null

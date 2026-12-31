@@ -2,7 +2,6 @@
 id: emt615p0
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0v5199en
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/08-30-demonoid-phenomenon
 title: Demonoid Phenomenon
 published: '2011-08-30'
 column_slug: seriousfun

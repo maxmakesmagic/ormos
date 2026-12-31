@@ -2,7 +2,6 @@
 id: xbebtkwq
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/robert-dougherty-vs-darwin-kastle
 title: '準決勝: Robert Dougherty vs. Darwin Kastle'
 published: null
 column_slug: null

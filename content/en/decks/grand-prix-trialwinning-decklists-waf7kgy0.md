@@ -2,7 +2,6 @@
 id: waf7kgy0
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trialwinning-decklists-waf7kgy0
 title: Grand Prix Trial–Winning Decklists
 published: 2015-10-31
 event_code: null

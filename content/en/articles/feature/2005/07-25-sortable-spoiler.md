@@ -2,7 +2,6 @@
 id: kasmrsyp
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-25-sortable-spoiler
 title: Sortable Spoiler
 published: '2005-07-25'
 column_slug: feature

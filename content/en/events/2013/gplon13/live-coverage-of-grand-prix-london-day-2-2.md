@@ -2,7 +2,6 @@
 id: a867br1v
 kind: event
 lang: en
-path: /en/events/2013/gplon13/live-coverage-of-grand-prix-london-day-2-2
 title: Live Coverage of Grand Prix London Day 2
 published: '2013-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 21pdypns
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/10-31-pro-tourberlin-runde-5-frank-karsten-vs-sebastian-thaler
 title: Pro Tour–Berlin Runde 5 – Frank Karsten vs. Sebastian Thaler
 published: '2008-10-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mhq0vfz8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-13-finals-joe-lossett-miracles-vs-clay-spicklemire-infect
 title: 'Finals: Joe Lossett (Miracles) vs. Clay Spicklemire (Infect)'
 published: '2016-06-13'
 column_slug: event-coverage

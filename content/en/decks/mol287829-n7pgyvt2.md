@@ -2,7 +2,6 @@
 id: n7pgyvt2
 kind: deck
 lang: en
-path: /en/decks/mol287829-n7pgyvt2
 title: Magic Online Premier Event Top 8 Decklists (mol287829)
 published: null
 event_code: null

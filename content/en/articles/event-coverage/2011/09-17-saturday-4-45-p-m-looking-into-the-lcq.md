@@ -2,7 +2,6 @@
 id: dp3sdqsk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-saturday-4-45-p-m-looking-into-the-lcq
 title: Saturday, 4:45 p.m. - Looking into the LCQ
 published: '2011-09-17'
 column_slug: event-coverage

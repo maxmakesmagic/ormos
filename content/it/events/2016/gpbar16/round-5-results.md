@@ -2,7 +2,6 @@
 id: ahwmbba1
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-04-16'
 column_slug: null

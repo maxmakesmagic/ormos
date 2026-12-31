@@ -2,7 +2,6 @@
 id: bbzav5gq
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-arabian-nights
 title: Arabian Nights
 published: '2008-08-11'
 column_slug: feature

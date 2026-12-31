@@ -2,7 +2,6 @@
 id: mek33ejk
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-black-white-tokens-with-rob-dougherty
 title: 'Video Deck Tech: Black-White Tokens with Rob Dougherty'
 published: '2012-02-10'
 column_slug: null

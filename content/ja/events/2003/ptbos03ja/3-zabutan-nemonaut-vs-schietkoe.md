@@ -2,7 +2,6 @@
 id: zx24864v
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/3-zabutan-nemonaut-vs-schietkoe
 title: 'ラウンド 3: Zabutan Nemonaut vs. Schietkoe'
 published: null
 column_slug: null

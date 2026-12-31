@@ -2,7 +2,6 @@
 id: kmvr8azf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-23-vs-elijah-pollock
 title: '決勝: 森田雅彦 vs. Elijah Pollock'
 published: '2003-03-23'
 column_slug: event-coverage

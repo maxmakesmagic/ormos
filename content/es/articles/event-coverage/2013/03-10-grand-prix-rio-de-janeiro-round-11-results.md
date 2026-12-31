@@ -2,7 +2,6 @@
 id: 5m5st59g
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/03-10-grand-prix-rio-de-janeiro-round-11-results
 title: Grand Prix Rio De Janeiro Round 11 Results
 published: '2013-03-10'
 column_slug: event-coverage

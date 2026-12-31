@@ -2,7 +2,6 @@
 id: fp5c6y1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-results
 title: Quarterfinal Results
 published: '2000-01-01'
 column_slug: event-coverage

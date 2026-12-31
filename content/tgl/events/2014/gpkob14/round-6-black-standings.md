@@ -2,7 +2,6 @@
 id: 49c39ztq
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-6-black-standings
 title: ROUND 6 BLACK STANDINGS
 published: '2014-08-23'
 column_slug: null

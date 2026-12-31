@@ -2,7 +2,6 @@
 id: qnkjh8fn
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-final-standings
 title: Grand Prix Mexico City Final Standings
 published: '2012-03-25'
 column_slug: null

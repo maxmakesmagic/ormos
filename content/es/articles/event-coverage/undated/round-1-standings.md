@@ -2,7 +2,6 @@
 id: vgvxj3h9
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: event-coverage

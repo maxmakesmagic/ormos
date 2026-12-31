@@ -2,7 +2,6 @@
 id: qbxyakca
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-4-pairings-blue-bracket
 title: 'Round 4: Pairings (Blue Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n6cgc4r0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-vs-2
 title: 'Round 4: 長岡崇之 vs. 信下淳'
 published: '2000-01-01'
 column_slug: event-coverage

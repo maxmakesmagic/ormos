@@ -2,7 +2,6 @@
 id: h2chtg03
 kind: event
 lang: en
-path: /en/events/2017/gporl17/fact-sheet-grand-prix-orlando
 title: FACT SHEET GRAND PRIX ORLANDO
 published: null
 column_slug: null

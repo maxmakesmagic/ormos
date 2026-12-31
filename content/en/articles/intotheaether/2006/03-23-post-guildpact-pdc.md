@@ -2,7 +2,6 @@
 id: 24mddk33
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/03-23-post-guildpact-pdc
 title: Post-Guildpact PDC
 published: '2006-03-23'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: 3akwx97m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-randy-buehlers-fantasy-pro-tour-team
 title: Randy Buehler's Fantasy Pro Tour Team
 published: '2000-01-01'
 column_slug: event-coverage

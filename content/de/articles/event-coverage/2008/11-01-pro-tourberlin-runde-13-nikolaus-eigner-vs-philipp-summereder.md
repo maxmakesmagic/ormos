@@ -2,7 +2,6 @@
 id: 6f7amj29
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-runde-13-nikolaus-eigner-vs-philipp-summereder
 title: Pro Tour–Berlin Runde 13 – Nikolaus Eigner vs. Philipp Summereder
 published: '2008-11-01'
 column_slug: event-coverage

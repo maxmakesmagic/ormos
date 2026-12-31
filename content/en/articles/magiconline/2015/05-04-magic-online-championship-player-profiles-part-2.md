@@ -2,7 +2,6 @@
 id: pzyme3sc
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-04-magic-online-championship-player-profiles-part-2
 title: 'Magic Online Championship Player Profiles: Part 2'
 published: '2015-05-04'
 column_slug: magiconline

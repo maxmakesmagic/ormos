@@ -2,7 +2,6 @@
 id: c482d818
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/12-31-a-unique-prerelease
 title: A Unique Prerelease
 published: '2013-12-31'
 column_slug: seriousfun

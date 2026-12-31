@@ -2,7 +2,6 @@
 id: 327xk4fg
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/10-09-decks-of-the-week-10-09-2008
 title: 'Decks of the Week: 10/09/2008'
 published: '2008-10-09'
 column_slug: decks-of-the-week

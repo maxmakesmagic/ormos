@@ -2,7 +2,6 @@
 id: y921z83a
 kind: event
 lang: en
-path: /en/events/2005/gpbost05/japan-strikes-again
 title: Japan Strikes Again!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yzzzpg5b
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-3-team-standings
 title: 2011 World Championships Round 3 Team Standings
 published: '2011-11-17'
 column_slug: null

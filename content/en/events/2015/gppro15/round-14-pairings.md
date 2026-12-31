@@ -2,7 +2,6 @@
 id: r3gvbdjv
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-06-21'
 column_slug: null

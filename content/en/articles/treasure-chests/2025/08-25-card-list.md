@@ -2,7 +2,6 @@
 id: 8akfhhee
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/08-25-card-list
 title: 'Magic Online Treasure Chests: August 25, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

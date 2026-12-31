@@ -2,7 +2,6 @@
 id: v99zbvws
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-eton-cyberpod-mall-quezon-city-philippines
 title: 'Scars of Mirrodin Game Day: Eton Cyberpod Mall, Quezon City, Philippines'
 published: null
 column_slug: null

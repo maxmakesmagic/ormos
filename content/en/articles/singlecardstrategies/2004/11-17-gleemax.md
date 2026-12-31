@@ -2,7 +2,6 @@
 id: bpkrgg61
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/11-17-gleemax
 title: Gleemax
 published: '2004-11-17'
 column_slug: singlecardstrategies

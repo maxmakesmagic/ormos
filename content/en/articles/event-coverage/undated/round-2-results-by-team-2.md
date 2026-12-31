@@ -2,7 +2,6 @@
 id: x5s5ew28
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-results-by-team-2
 title: Round 2 Results (by Team)
 published: null
 column_slug: event-coverage

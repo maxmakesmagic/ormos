@@ -2,7 +2,6 @@
 id: wch6jxd1
 kind: event
 lang: en
-path: /en/events/2012/gpchi12/grand-prix-chicago-day-1-coverage
 title: Grand Prix Chicago Day 1 Coverage
 published: '2012-11-10'
 column_slug: null

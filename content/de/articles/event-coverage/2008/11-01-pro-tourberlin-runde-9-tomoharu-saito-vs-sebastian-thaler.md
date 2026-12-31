@@ -2,7 +2,6 @@
 id: zxjsvwd4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-runde-9-tomoharu-saito-vs-sebastian-thaler
 title: Pro Tour–Berlin Runde 9 – Tomoharu Saito vs. Sebastian Thaler
 published: '2008-11-01'
 column_slug: event-coverage

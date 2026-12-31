@@ -2,7 +2,6 @@
 id: gdvj4erq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/08-20-spikeshots-cap
 title: Spikeshot’s Cap
 published: '2004-08-20'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 1469eqqf
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/07-07-bag-o-goodies
 title: Bag o' Goodies
 published: '2011-07-07'
 column_slug: from-the-lab

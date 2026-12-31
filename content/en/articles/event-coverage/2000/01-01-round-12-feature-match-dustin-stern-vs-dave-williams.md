@@ -2,7 +2,6 @@
 id: xy9skczj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-dustin-stern-vs-dave-williams
 title: 'Round 12 Feature Match: Dustin Stern vs. Dave Williams'
 published: '2000-01-01'
 column_slug: event-coverage

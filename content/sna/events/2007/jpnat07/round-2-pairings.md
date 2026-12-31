@@ -2,7 +2,6 @@
 id: 17ch81hj
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

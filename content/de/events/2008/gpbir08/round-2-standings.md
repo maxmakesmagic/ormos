@@ -2,7 +2,6 @@
 id: yc0k80d0
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

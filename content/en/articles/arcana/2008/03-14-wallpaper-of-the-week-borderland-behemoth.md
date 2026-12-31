@@ -2,7 +2,6 @@
 id: 4vzby1br
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-14-wallpaper-of-the-week-borderland-behemoth
 title: 'Wallpaper of the Week: Borderland Behemoth'
 published: '2008-03-14'
 column_slug: arcana

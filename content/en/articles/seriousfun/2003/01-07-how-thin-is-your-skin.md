@@ -2,7 +2,6 @@
 id: te2zrwbm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/01-07-how-thin-is-your-skin
 title: How Thin Is Your Skin?
 published: '2003-01-07'
 column_slug: seriousfun

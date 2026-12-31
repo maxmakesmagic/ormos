@@ -2,7 +2,6 @@
 id: r9202nsn
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-11-diego-ostrovich-vs-phil-freneau
 title: 'Round 11: Diego Ostrovich vs. Phil Freneau'
 published: null
 column_slug: null

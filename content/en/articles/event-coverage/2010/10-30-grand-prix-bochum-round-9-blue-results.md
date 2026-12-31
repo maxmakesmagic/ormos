@@ -2,7 +2,6 @@
 id: 4vcc7gyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-grand-prix-bochum-round-9-blue-results
 title: 'Grand-Prix Bochum: Round 9 Blue Results'
 published: '2010-10-30'
 column_slug: event-coverage

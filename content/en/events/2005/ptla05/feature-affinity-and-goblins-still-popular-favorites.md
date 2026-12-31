@@ -2,7 +2,6 @@
 id: e14dq78d
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-affinity-and-goblins-still-popular-favorites
 title: 'Feature: Affinity and Goblins Still Popular Favorites'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1h6pfen4
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-14
 title: 'Round 14:'
 published: null
 column_slug: null

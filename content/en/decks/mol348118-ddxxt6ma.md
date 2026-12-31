@@ -2,7 +2,6 @@
 id: ddxxt6ma
 kind: deck
 lang: en
-path: /en/decks/mol348118-ddxxt6ma
 title: Magic Online Premier Event Top 8 Decklists (mol348118)
 published: null
 event_code: null

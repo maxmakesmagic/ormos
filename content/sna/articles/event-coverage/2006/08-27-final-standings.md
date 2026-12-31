@@ -2,7 +2,6 @@
 id: 8ecg08ry
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-27-final-standings
 title: Final Standings
 published: '2006-08-27'
 column_slug: event-coverage

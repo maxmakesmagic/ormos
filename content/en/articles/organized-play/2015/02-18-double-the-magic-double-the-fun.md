@@ -2,7 +2,6 @@
 id: byeknk69
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/02-18-double-the-magic-double-the-fun
 title: Double the Magic, Double the Fun
 published: '2015-02-18'
 column_slug: organized-play

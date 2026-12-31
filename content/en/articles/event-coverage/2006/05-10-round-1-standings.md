@@ -2,7 +2,6 @@
 id: v4qyffmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-round-1-standings
 title: Round 1 Standings
 published: '2006-05-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g049q126
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks
 title: World Champion Deck 2000 Theme Decks
 published: '2008-08-19'
 column_slug: feature

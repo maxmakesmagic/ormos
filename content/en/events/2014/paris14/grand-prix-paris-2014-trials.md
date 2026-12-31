@@ -2,7 +2,6 @@
 id: 0ddws397
 kind: event
 lang: en
-path: /en/events/2014/paris14/grand-prix-paris-2014-trials
 title: Grand Prix Paris 2014 Trials
 published: null
 column_slug: null

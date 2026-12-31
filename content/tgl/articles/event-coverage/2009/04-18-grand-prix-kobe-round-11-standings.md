@@ -2,7 +2,6 @@
 id: w7694exg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-18-grand-prix-kobe-round-11-standings
 title: 'Grand-Prix Kobe: Round 11 Standings'
 published: '2009-04-18'
 column_slug: event-coverage

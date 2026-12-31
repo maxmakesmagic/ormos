@@ -2,7 +2,6 @@
 id: 34qg515g
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-23-magic-online-bug-blog-march-23-2017
 title: Magic Online Bug Blog March 23, 2017
 published: '2017-03-23'
 column_slug: magiconline

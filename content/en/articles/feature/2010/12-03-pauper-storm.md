@@ -2,7 +2,6 @@
 id: s3r745q5
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-03-pauper-storm
 title: Pauper Storm
 published: '2010-12-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 278dvcmf
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/10-08-update-chucks-virtual-party
 title: 'Update: Chuck''s Virtual Party'
 published: '2003-10-08'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: m6183m12
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-4-pairings
 title: Grand Prix Verona Round 4 Pairings
 published: '2013-03-09'
 column_slug: null

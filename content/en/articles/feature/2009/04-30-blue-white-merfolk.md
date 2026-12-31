@@ -2,7 +2,6 @@
 id: kydqkp3p
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-30-blue-white-merfolk
 title: Blue-White Merfolk
 published: '2009-04-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qptc1djj
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/final-standings
 title: Final Standings
 published: '2015-08-24'
 column_slug: null

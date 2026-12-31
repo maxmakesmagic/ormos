@@ -2,7 +2,6 @@
 id: ktpgs3v1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-15-pairings
 title: 'Round 15: Pairings'
 published: '2006-01-29'
 column_slug: event-coverage

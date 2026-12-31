@@ -2,7 +2,6 @@
 id: vw6e0ykb
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/paulo-celebrates-six-on-the-beach-in-san-juan
 title: Paulo Celebrates Six on the Beach in San Juan
 published: '2010-05-30'
 column_slug: null

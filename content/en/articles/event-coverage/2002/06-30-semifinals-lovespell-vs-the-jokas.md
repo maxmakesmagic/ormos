@@ -2,7 +2,6 @@
 id: 1x0k05sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-semifinals-lovespell-vs-the-jokas
 title: 'Semifinals: Lovespell vs. The Jokas'
 published: '2002-06-30'
 column_slug: event-coverage

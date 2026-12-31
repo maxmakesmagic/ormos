@@ -2,7 +2,6 @@
 id: 7j9hn703
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-9-results
 title: Round 9 Results
 published: '2018-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: smv8bgp4
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-17-fifth-dawn-prerelease-primer
 title: Fifth Dawn Prerelease Primer
 published: '2004-05-17'
 column_slug: feature

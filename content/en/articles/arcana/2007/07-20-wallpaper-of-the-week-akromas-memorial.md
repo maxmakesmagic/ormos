@@ -2,7 +2,6 @@
 id: 3xwyakp2
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-20-wallpaper-of-the-week-akromas-memorial
 title: 'Wallpaper of the Week: Akroma''s Memorial'
 published: '2007-07-20'
 column_slug: arcana

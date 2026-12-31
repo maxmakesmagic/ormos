@@ -2,7 +2,6 @@
 id: pxsrxws8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-25-magic-pro-tour-hall-of-fame-2005-features
 title: Magic Pro Tour Hall of Fame 2005 Features
 published: '2006-07-25'
 column_slug: event-coverage

@@ -35,14 +35,14 @@ def test_story_pages(tmp_path: Path) -> None:
     )
     write_new(
         content / "story/planeswalkers.md",
-        f"---\nid: index\nkind: story\npath: {DIRECTORY}\ntitle: Planeswalkers\n---\n"
+        f"---\nid: index\nkind: story\ntitle: Planeswalkers\n---\n"
         f"[LEARN MORE]({REPLAY}) [Still missing]({REPLAY}-unknown)\n",
     )
     portrait = "https://i.ormos.uk/portrait.jpg"
     source = content / f"{PROFILE[1:]}.md"
     write_new(
         source,
-        f"---\nid: garruk\nkind: story\npath: {PROFILE}\ntitle: Garruk Wildspeaker\n"
+        f"---\nid: garruk\nkind: story\ntitle: Garruk Wildspeaker\n"
         f"image: {portrait}\narchive_source:\n  url: {NODE}\n"
         f"  wayback_url: {REPLAY}\nsource_aliases:\n- {ALIAS}\n---\n## Biography\n",
     )
@@ -81,7 +81,7 @@ def test_story_pages(tmp_path: Path) -> None:
         key = sha1(url.encode(), usedforsecurity=False).hexdigest()
         bucket = output / "assets/url-lookup" / f"{key[:2]}.json"
         assert json.loads(bucket.read_bytes())[key[2:]] == "/id/garruk"
-    document = ArticleSource.read(source).document
+    document = ArticleSource.read(source, content).document
     _, titles = next(SearchIndex._title_shards([document]))
     assert titles[0]["url"] == PROFILE
 
@@ -91,8 +91,7 @@ def test_story_alias_collision(tmp_path: Path) -> None:
     for slug in ("a", "b"):
         write_new(
             tmp_path / f"story/planeswalkers/{slug}.md",
-            f"---\nid: {slug}\nkind: story\npath: {DIRECTORY}/{slug}\n"
-            f"source_aliases:\n- {NODE}\n---\n",
+            f"---\nid: {slug}\nkind: story\nsource_aliases:\n- {NODE}\n---\n",
         )
     with pytest.raises(ValueError, match="Conflicting story URL"):
         story_urls(tmp_path)
@@ -130,7 +129,7 @@ def test_story_directories_and_captures(tmp_path: Path) -> None:
     for name, (title, body) in pages.items():
         write_new(
             content / f"story/{name}.md",
-            f"---\nid: {name.split('/')[-1]}\nkind: story\npath: /story/{name}\n"
+            f"---\nid: {name.split('/')[-1]}\nkind: story\n"
             f"title: {title}\n{headers.get(name, '')}---\n{body}\n",
         )
     assert check_paths(content) == 0

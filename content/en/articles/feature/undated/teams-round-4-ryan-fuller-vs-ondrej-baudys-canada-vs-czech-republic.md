@@ -2,7 +2,6 @@
 id: q55rjgag
 kind: article
 lang: en
-path: /en/articles/feature/undated/teams-round-4-ryan-fuller-vs-ondrej-baudys-canada-vs-czech-republic
 title: 'Teams Round 4: Ryan Fuller vs. Ondrej Baudys Canada vs. Czech Republic'
 published: null
 column_slug: feature

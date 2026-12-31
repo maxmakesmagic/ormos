@@ -2,7 +2,6 @@
 id: syrcdc4b
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-spread-em-with-gerry-thompson-standard-ptq
 title: 'Video Deck Tech: Spread ''Em with Gerry Thompson (Standard PTQ)'
 published: '2009-11-21'
 column_slug: null

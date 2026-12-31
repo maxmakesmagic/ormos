@@ -2,7 +2,6 @@
 id: rn7ft7nk
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/sealed-deck-building-with-patrick-dickmann
 title: Sealed Deck Building with Patrick Dickmann
 published: '2015-03-07'
 column_slug: null

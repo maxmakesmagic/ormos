@@ -2,7 +2,6 @@
 id: ah022agn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-06-back-in-mono-black
 title: Back in Mono-Black
 published: '2012-07-06'
 column_slug: daily-deck

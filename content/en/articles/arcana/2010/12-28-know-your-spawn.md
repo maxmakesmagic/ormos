@@ -2,7 +2,6 @@
 id: 3dpnzamq
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-28-know-your-spawn
 title: Know Your Spawn!
 published: '2010-12-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4319syw5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/09-06-superbeast
 title: Superbeast
 published: '2011-09-06'
 column_slug: seriousfun

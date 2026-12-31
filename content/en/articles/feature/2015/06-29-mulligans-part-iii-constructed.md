@@ -2,7 +2,6 @@
 id: 6e6pzr39
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-29-mulligans-part-iii-constructed
 title: 'Mulligans Part III: Constructed'
 published: '2015-06-29'
 column_slug: feature

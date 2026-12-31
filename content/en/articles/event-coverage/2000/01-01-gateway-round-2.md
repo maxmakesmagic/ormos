@@ -2,7 +2,6 @@
 id: j3wbyj90
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-2
 title: Gateway Round 2
 published: '2000-01-01'
 column_slug: event-coverage

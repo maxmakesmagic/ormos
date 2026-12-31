@@ -2,7 +2,6 @@
 id: 801s92xp
 kind: event
 lang: en
-path: /en/events/2004/ptams04/pods-round-seven
 title: 'Pods: Round Seven'
 published: null
 column_slug: null

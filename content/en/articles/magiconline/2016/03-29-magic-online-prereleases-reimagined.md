@@ -2,7 +2,6 @@
 id: frchbjc5
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-29-magic-online-prereleases-reimagined
 title: Magic Online Prereleases Reimagined
 published: '2016-03-29'
 column_slug: magiconline

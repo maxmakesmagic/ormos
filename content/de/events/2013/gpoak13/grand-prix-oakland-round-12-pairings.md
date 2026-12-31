@@ -2,7 +2,6 @@
 id: y5dvhrj8
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-12-pairings
 title: Grand Prix Oakland Round 12 Pairings
 published: '2013-08-24'
 column_slug: null

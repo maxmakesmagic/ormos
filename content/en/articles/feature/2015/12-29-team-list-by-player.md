@@ -2,7 +2,6 @@
 id: tvtsbg0j
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-team-list-by-player
 title: Team List by Player
 published: '2015-12-29'
 column_slug: feature

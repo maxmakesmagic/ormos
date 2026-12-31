@@ -2,7 +2,6 @@
 id: d8rfg15x
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/10-03-avatars-updates-accounts
 title: Avatars, Updates, Accounts...
 published: '2003-10-03'
 column_slug: magiconline

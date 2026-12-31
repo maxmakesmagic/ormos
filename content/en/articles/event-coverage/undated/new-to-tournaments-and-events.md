@@ -2,7 +2,6 @@
 id: 4eak27ag
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/new-to-tournaments-and-events
 title: New to Tournaments and Events?
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pw28fgkn
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-14-ad-nauseam
 title: 'Round 14: Ad Nauseam...'
 published: '2010-09-04'
 column_slug: null

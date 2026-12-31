@@ -2,7 +2,6 @@
 id: rxwpq02j
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2021-08-08/vintage-league
 title: Vintage League
 published: '2021-08-08'
 column_slug: null

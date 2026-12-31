@@ -2,7 +2,6 @@
 id: 9nhcdzp7
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-29-sketches-brave-the-elements
 title: 'Sketches: Brave the Elements'
 published: '2009-10-29'
 column_slug: arcana

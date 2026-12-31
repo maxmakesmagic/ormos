@@ -2,7 +2,6 @@
 id: qvgr42we
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-rafael-le-saux
 title: Rafael Le Saux
 published: '2000-01-01'
 column_slug: event-coverage

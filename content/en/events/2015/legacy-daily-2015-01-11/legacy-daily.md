@@ -2,7 +2,6 @@
 id: rsdfas3q
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-01-11/legacy-daily
 title: Legacy Daily
 published: '2015-01-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eemdbtz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-24-grand-prix-quebec-city-round-15-results
 title: Grand Prix Quebec City Round 15 Results
 published: '2013-02-24'
 column_slug: event-coverage

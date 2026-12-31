@@ -2,7 +2,6 @@
 id: 7xnfc6ds
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-day-2-player-list
 title: Pro Tour–Berlin Day 2 Player List
 published: null
 column_slug: null

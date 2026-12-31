@@ -2,7 +2,6 @@
 id: dqm1q6bg
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/03-29-march-of-the-machine-commander-card-image-gallery
 title: March of the Machine Commander Card Image Gallery
 published: '2023-03-29'
 column_slug: card-image-gallery

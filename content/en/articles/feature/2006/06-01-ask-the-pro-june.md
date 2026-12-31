@@ -2,7 +2,6 @@
 id: 5efmnd71
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-01-ask-the-pro-june
 title: 'Ask the Pro: June'
 published: '2006-06-01'
 column_slug: feature

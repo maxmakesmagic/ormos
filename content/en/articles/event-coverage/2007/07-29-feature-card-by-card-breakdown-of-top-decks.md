@@ -2,7 +2,6 @@
 id: bbmx2evp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-feature-card-by-card-breakdown-of-top-decks
 title: 'Feature: Card-by-Card Breakdown of Top Decks'
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ds3zdh21
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-grand-prixtaipei-2008-trials
 title: Grand Prix—Taipei 2008 Trials
 published: '2008-10-03'
 column_slug: feature

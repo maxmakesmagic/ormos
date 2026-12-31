@@ -2,7 +2,6 @@
 id: aww8v0tc
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-14-results
 title: Round 14 Results
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pg7chkgd
 kind: event
 lang: en
-path: /en/events/2016/2016wc/semifinals-brian-braun-duin-bant-humans-vs-8-shota-yasooka-bant-company
 title: 'Semifinals: Brian Braun-Duin (Bant Humans) vs. (8) Shota Yasooka (Bant Company)'
 published: '2016-09-04'
 column_slug: null

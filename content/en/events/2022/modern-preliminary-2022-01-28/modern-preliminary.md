@@ -2,7 +2,6 @@
 id: mq44z0ad
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-01-28/modern-preliminary
 title: Modern Preliminary
 published: '2022-01-28'
 column_slug: null

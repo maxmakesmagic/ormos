@@ -2,7 +2,6 @@
 id: gq5z04k9
 kind: event
 lang: en
-path: /en/events/2005/gpnii05/godos-gifts-keeps-on-giving
 title: Godo's Gifts Keeps on Giving!
 published: null
 column_slug: null

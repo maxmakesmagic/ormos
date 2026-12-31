@@ -2,7 +2,6 @@
 id: rfgebnc8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-07-magic-2014-deck-pack-3
 title: Magic 2014 Deck Pack 3
 published: '2014-01-07'
 column_slug: arcana

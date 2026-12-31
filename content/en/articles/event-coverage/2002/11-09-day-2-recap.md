@@ -2,7 +2,6 @@
 id: 2aedafcv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-day-2-recap
 title: Day 2 Recap
 published: '2002-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v5r2581r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-26-round-12-pairings
 title: Round 12 Pairings
 published: '2007-08-26'
 column_slug: event-coverage

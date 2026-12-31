@@ -2,7 +2,6 @@
 id: 16xepg78
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/02-05-betrayal-on-the-streets
 title: Betrayal on the Streets
 published: '2005-02-05'
 column_slug: saturdayschool

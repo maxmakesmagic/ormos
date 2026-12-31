@@ -2,7 +2,6 @@
 id: bca24hwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-11-bonus-priceless-treasure-with-full-box-of-deadly-perils
 title: Bonus Priceless Treasure with Full Box of Deadly Perils
 published: '2009-09-11'
 column_slug: event-coverage

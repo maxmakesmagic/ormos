@@ -2,7 +2,6 @@
 id: m8nwyh90
 kind: event
 lang: fr
-path: /fr/events/2008/gpman08/pairings-round-10
 title: Pairings Round 10
 published: '2008-08-29'
 column_slug: null

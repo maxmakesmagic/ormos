@@ -2,7 +2,6 @@
 id: wfpb1a7y
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-29-the-level-three-advancement-process
 title: The Level Three Advancement Process
 published: '2003-05-29'
 column_slug: feature

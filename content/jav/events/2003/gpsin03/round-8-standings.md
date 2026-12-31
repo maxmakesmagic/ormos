@@ -2,7 +2,6 @@
 id: g48ztzd1
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

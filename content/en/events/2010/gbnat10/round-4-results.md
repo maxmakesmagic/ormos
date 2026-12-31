@@ -2,7 +2,6 @@
 id: h9j8w5t2
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-4-results
 title: Round 4 Results
 published: '2010-08-20'
 column_slug: null

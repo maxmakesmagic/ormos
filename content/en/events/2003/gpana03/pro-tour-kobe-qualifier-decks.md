@@ -2,7 +2,6 @@
 id: 0hp56ep2
 kind: event
 lang: en
-path: /en/events/2003/gpana03/pro-tour-kobe-qualifier-decks
 title: Pro Tour-Kobe Qualifier Decks
 published: null
 column_slug: null

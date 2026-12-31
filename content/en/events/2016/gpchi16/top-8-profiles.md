@@ -2,7 +2,6 @@
 id: 8jntzwmb
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/top-8-profiles
 title: Top 8 Profiles
 published: '2016-11-27'
 column_slug: null

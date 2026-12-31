@@ -2,7 +2,6 @@
 id: w7tgtvkh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-9-black-pairings
 title: ROUND 9 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

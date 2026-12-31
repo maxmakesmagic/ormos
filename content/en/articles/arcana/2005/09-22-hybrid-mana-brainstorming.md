@@ -2,7 +2,6 @@
 id: dnyh3w9c
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-22-hybrid-mana-brainstorming
 title: Hybrid Mana Brainstorming
 published: '2005-09-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9dp2mhtr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-teams-toiling-and-troubling
 title: Teams Toiling and Troubling
 published: '2013-05-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2d4zhevy
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-09-magic-online-press-release
 title: Magic Online Press Release
 published: '2003-05-09'
 column_slug: arcana

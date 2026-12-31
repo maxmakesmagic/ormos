@@ -2,7 +2,6 @@
 id: 8hqx8586
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-attendance
 title: Day 2 Attendance
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x546z1fa
 kind: article
 lang: en
-path: /en/articles/banned-and-restricted-announcements/2017/08-28-august-28-2017-banned-and-restricted-announcement
 title: August 28, 2017 Banned and Restricted Announcement
 published: '2017-08-28'
 column_slug: banned-and-restricted-announcements

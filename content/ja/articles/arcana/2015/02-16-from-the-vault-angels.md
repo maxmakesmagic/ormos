@@ -2,7 +2,6 @@
 id: vfkpwac6
 kind: article
 lang: ja
-path: /ja/articles/arcana/2015/02-16-from-the-vault-angels
 title: '『From the Vault: Angels』発表'
 published: '2015-02-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gtd241wv
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/demifinale-mattias-jordstedt-contre-florent-jeudon
 title: 'Demifinale: Mattias Jordstedt contre Florent Jeudon'
 published: null
 column_slug: null

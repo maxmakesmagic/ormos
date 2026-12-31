@@ -2,7 +2,6 @@
 id: cekxbc3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-white-dragon-linda-a-velha-portugal
 title: 'Rise of the Eldrazi Game Day: White Dragon, Linda a Velha, Portugal'
 published: '2010-05-26'
 column_slug: event-coverage

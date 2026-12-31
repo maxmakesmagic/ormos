@@ -2,7 +2,6 @@
 id: 5fm0wrkt
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-10-11'
 column_slug: null

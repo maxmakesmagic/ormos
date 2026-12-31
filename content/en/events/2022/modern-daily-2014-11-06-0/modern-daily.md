@@ -2,7 +2,6 @@
 id: 5s3q3k7e
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-11-06-0/modern-daily
 title: Modern Daily
 published: '2014-11-06'
 column_slug: null

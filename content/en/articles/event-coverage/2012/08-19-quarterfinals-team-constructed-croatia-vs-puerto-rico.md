@@ -2,7 +2,6 @@
 id: 854a3pvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-quarterfinals-team-constructed-croatia-vs-puerto-rico
 title: 'Quarterfinals Team Constructed: Croatia vs Puerto Rico'
 published: '2012-08-19'
 column_slug: event-coverage

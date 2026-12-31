@@ -2,7 +2,6 @@
 id: 0gv7h0b2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/02-15-the-royal-bloodline-emphasis-on-the-blood
 title: The Royal Bloodline (Emphasis on the blood)
 published: '2006-02-15'
 column_slug: savortheflavor

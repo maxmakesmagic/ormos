@@ -2,7 +2,6 @@
 id: 1z5zgvfd
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-05-states-and-champs-return-november-8
 title: States and Champs Return November 8
 published: '2008-09-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f7b70dp1
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-five-haibing-hu-vs-sterling-savage
 title: 'Round five: Haibing Hu vs. Sterling Savage'
 published: null
 column_slug: null

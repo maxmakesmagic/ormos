@@ -2,7 +2,6 @@
 id: xsqq3k54
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-8-results
 title: Grand Prix Gothenburg Round 8 Results
 published: '2013-06-08'
 column_slug: event-coverage

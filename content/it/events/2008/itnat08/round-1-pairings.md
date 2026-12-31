@@ -2,7 +2,6 @@
 id: d8sbvnyt
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

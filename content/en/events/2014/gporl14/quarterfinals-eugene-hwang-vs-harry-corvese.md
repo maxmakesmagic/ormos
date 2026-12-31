@@ -2,7 +2,6 @@
 id: fkzmvc4g
 kind: event
 lang: en
-path: /en/events/2014/gporl14/quarterfinals-eugene-hwang-vs-harry-corvese
 title: 'QUARTERFINALS: EUGENE HWANG VS. HARRY CORVESE'
 published: '2014-10-05'
 column_slug: null

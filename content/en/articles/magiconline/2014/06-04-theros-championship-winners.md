@@ -2,7 +2,6 @@
 id: 18b6n7rm
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-04-theros-championship-winners
 title: Theros Championship Winners
 published: '2014-06-04'
 column_slug: magiconline

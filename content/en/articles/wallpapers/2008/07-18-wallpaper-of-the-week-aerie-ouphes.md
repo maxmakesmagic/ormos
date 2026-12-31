@@ -2,7 +2,6 @@
 id: gjp5nj4c
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/07-18-wallpaper-of-the-week-aerie-ouphes
 title: 'Wallpaper of the Week: Aerie Ouphes'
 published: '2008-07-18'
 column_slug: wallpapers

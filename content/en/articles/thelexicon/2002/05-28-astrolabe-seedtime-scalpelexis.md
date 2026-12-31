@@ -2,7 +2,6 @@
 id: n4danf4n
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/05-28-astrolabe-seedtime-scalpelexis
 title: as·tro·labe, seed·time, scal·pe·lex·is
 published: '2002-05-28'
 column_slug: thelexicon

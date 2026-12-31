@@ -2,7 +2,6 @@
 id: an4pnmjv
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-8-standings
 title: Round 8 Standings
 published: '2010-07-03'
 column_slug: null

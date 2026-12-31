@@ -2,7 +2,6 @@
 id: pav81g47
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-13-exarch-white
 title: Exarch White
 published: '2012-01-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: escnsys1
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-10-05/standard-league
 title: Standard League
 published: '2020-10-05'
 column_slug: null

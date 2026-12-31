@@ -2,7 +2,6 @@
 id: t5cyf11j
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-final-standings
 title: Grand Prix Pittsburgh 2011 - Final Standings
 published: '2011-08-28'
 column_slug: null

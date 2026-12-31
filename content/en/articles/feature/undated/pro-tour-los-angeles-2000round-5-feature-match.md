@@ -2,7 +2,6 @@
 id: wa553kw4
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-2000round-5-feature-match
 title: Pro Tour-Los Angeles 2000Round 5 Feature Match
 published: null
 column_slug: feature

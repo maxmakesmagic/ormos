@@ -2,7 +2,6 @@
 id: ez67jhgd
 kind: deck
 lang: en
-path: /en/decks/day-1-9-0-decklists-ez67jhgd
 title: Day 1 9-0 Decklists
 published: 2017-05-28
 event_code: null

@@ -2,7 +2,6 @@
 id: 91m8tdn0
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-1-team-standings
 title: Round 1 Team Standings
 published: null
 column_slug: null

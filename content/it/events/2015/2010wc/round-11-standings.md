@@ -2,7 +2,6 @@
 id: bep8t4dh
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-11-standings
 title: Round 11 Standings
 published: '2010-12-10'
 column_slug: null

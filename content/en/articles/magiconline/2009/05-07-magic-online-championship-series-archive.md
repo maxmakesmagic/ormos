@@ -2,7 +2,6 @@
 id: 0nktws4s
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/05-07-magic-online-championship-series-archive
 title: Magic Online Championship Series Archive
 published: '2009-05-07'
 column_slug: magiconline

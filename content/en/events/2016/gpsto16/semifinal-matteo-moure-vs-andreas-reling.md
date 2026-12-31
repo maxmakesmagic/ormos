@@ -2,7 +2,6 @@
 id: f4qac999
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/semifinal-matteo-moure-vs-andreas-reling
 title: 'Semifinal: Matteo Moure vs. Andreas Reling'
 published: '2016-07-31'
 column_slug: null

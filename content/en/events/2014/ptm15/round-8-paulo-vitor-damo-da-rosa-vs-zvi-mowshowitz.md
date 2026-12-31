@@ -2,7 +2,6 @@
 id: cs6kch44
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-8-paulo-vitor-damo-da-rosa-vs-zvi-mowshowitz
 title: 'ROUND 8: PAULO VITOR DAMO DA ROSA VS. ZVI MOWSHOWITZ'
 published: '2014-08-02'
 column_slug: null

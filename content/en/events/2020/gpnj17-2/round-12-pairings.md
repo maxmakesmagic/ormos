@@ -2,7 +2,6 @@
 id: 02yg2c06
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-12-17'
 column_slug: null

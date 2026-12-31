@@ -2,7 +2,6 @@
 id: 4vp3y83s
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-26-magic-in-motion
 title: Magic in Motion
 published: '2010-07-26'
 column_slug: feature

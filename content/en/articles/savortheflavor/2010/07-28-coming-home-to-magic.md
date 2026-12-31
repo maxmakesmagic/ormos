@@ -2,7 +2,6 @@
 id: aerxz9k3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/07-28-coming-home-to-magic
 title: Coming Home to Magic
 published: '2010-07-28'
 column_slug: savortheflavor

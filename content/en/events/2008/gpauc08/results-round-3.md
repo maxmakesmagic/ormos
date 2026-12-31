@@ -2,7 +2,6 @@
 id: 4p2ez51n
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-3
 title: Results Round 3
 published: '2008-11-21'
 column_slug: null

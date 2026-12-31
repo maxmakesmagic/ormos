@@ -2,7 +2,6 @@
 id: 1q9ts5rf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/05-01-i-need-a-mint
 title: I Need a Mint
 published: '2003-05-01'
 column_slug: houseofcards

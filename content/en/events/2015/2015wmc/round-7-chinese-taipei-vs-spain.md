@@ -2,7 +2,6 @@
 id: 4g0d0g8g
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-7-chinese-taipei-vs-spain
 title: 'Round 7: Chinese Taipei vs. Spain'
 published: '2015-12-11'
 column_slug: null

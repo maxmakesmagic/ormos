@@ -2,7 +2,6 @@
 id: vq1vzqjt
 kind: article
 lang: en
-path: /en/articles/feature/2000/06-02-most-common-procedural-errors
 title: Most Common Procedural Errors
 published: '2000-06-02'
 column_slug: feature

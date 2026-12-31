@@ -2,7 +2,6 @@
 id: yd6v54sz
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-5-results
 title: ROUND 5 RESULTS
 published: '2014-06-28'
 column_slug: feature

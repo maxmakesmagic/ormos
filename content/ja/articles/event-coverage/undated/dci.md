@@ -2,7 +2,6 @@
 id: 2fznrdrr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/dci
 title: DCI 認定トーナメントに出よう：第三回
 published: null
 column_slug: event-coverage

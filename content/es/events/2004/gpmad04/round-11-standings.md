@@ -2,7 +2,6 @@
 id: ggs1830z
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

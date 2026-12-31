@@ -2,7 +2,6 @@
 id: g5axcdb7
 kind: deck
 lang: en
-path: /en/decks/mol325329-g5axcdb7
 title: Magic Online Premier Event Top 8 Decklists (mol325329)
 published: null
 event_code: null

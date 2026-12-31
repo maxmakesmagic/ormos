@@ -2,7 +2,6 @@
 id: 8qhfdp43
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-player-list
 title: China National Championship Player List
 published: '2011-07-01'
 column_slug: event-coverage

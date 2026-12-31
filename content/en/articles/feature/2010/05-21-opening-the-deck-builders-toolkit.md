@@ -2,7 +2,6 @@
 id: k6bz0vc6
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-21-opening-the-deck-builders-toolkit
 title: Opening the Deck Builder's Toolkit
 published: '2010-05-21'
 column_slug: feature

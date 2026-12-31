@@ -2,7 +2,6 @@
 id: bjjy712b
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-27-finals-pascal-maynard-bant-humans-vs-evan-petre-green-white-tokens
 title: 'Finals: Pascal Maynard (Bant Humans) vs. Evan Petre (Green-White Tokens)'
 published: '2016-06-27'
 column_slug: event-coverage

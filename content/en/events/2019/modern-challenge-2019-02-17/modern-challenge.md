@@ -2,7 +2,6 @@
 id: amx5bmba
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-02-17/modern-challenge
 title: Modern Challenge
 published: '2019-02-17'
 column_slug: null

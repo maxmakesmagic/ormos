@@ -2,7 +2,6 @@
 id: jydngy8k
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/04-28-the-final-vanguard-preview
 title: The Final Vanguard Preview
 published: '2005-04-28'
 column_slug: intotheaether

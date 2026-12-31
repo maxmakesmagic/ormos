@@ -2,7 +2,6 @@
 id: g08en9ry
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-17-wallpaper-of-the-week-sharuum-the-hegemon
 title: 'Wallpaper of the Week: Sharuum the Hegemon'
 published: '2008-10-17'
 column_slug: arcana

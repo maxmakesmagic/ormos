@@ -2,7 +2,6 @@
 id: 0mgchqax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-22-pairings-by-table
 title: Round 22 Pairings (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

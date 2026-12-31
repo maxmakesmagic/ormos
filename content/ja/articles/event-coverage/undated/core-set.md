@@ -2,7 +2,6 @@
 id: geggg6sz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/core-set
 title: Core Set－帰ってきたカード達－ 第三回
 published: null
 column_slug: event-coverage

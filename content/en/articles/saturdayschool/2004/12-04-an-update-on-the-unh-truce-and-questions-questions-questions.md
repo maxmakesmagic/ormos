@@ -2,7 +2,6 @@
 id: fjjgtdc1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/12-04-an-update-on-the-unh-truce-and-questions-questions-questions
 title: An Update on the UNH Truce, and Questions Questions Questions
 published: '2004-12-04'
 column_slug: saturdayschool

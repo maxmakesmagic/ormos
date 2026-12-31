@@ -2,7 +2,6 @@
 id: xx714jn4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/06-28-odds-ends-modern-horizons-2-part-2
 title: 'Odds & Ends: Modern Horizons 2, Part 2'
 published: '2021-06-28'
 column_slug: makingmagic

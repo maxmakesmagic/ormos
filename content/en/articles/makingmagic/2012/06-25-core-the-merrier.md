@@ -2,7 +2,6 @@
 id: bbse5pt4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/06-25-core-the-merrier
 title: Core, the Merrier
 published: '2012-06-25'
 column_slug: makingmagic

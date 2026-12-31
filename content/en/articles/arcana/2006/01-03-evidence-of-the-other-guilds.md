@@ -2,7 +2,6 @@
 id: 8x1g3r7z
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-03-evidence-of-the-other-guilds
 title: Evidence of the Other Guilds
 published: '2006-01-03'
 column_slug: arcana

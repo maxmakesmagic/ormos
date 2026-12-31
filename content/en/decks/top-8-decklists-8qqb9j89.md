@@ -2,7 +2,6 @@
 id: 8qqb9j89
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-8qqb9j89
 title: TOP 8 DECKLISTS
 published: 2016-08-28
 event_code: null

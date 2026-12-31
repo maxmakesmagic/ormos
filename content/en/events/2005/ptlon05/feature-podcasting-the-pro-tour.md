@@ -2,7 +2,6 @@
 id: r28sc4ww
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-podcasting-the-pro-tour
 title: 'Feature: Podcasting the Pro Tour'
 published: null
 column_slug: null

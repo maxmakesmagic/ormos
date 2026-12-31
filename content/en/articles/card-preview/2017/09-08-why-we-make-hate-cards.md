@@ -2,7 +2,6 @@
 id: y338jgd5
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/09-08-why-we-make-hate-cards
 title: Why We Make Hate Cards
 published: '2017-09-08'
 column_slug: card-preview

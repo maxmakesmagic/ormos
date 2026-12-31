@@ -2,7 +2,6 @@
 id: ekatqmyj
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-26-restricted-legends
 title: Restricted Legends
 published: '2002-07-26'
 column_slug: arcana

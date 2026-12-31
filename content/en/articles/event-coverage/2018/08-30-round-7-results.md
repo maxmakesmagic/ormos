@@ -2,7 +2,6 @@
 id: 7126sy7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-7-results
 title: Round 7 Results
 published: '2018-08-30'
 column_slug: event-coverage

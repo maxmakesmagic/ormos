@@ -2,7 +2,6 @@
 id: ev6ztd3b
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 16vvkjj9
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/11-17-thanksgiving-holiday-weekend-events
 title: Thanksgiving Holiday Weekend Events
 published: '2004-11-17'
 column_slug: magiconline

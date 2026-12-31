@@ -2,7 +2,6 @@
 id: 9y86aj30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-day-1-overview
 title: Day 1 Overview
 published: '2002-06-01'
 column_slug: event-coverage

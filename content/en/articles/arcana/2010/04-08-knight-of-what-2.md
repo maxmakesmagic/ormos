@@ -2,7 +2,6 @@
 id: 86y762xb
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-08-knight-of-what-2
 title: Knight of What?
 published: '2010-04-08'
 column_slug: arcana

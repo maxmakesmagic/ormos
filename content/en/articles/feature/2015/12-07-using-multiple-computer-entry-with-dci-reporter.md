@@ -2,7 +2,6 @@
 id: b9tesaav
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-using-multiple-computer-entry-with-dci-reporter
 title: Using multiple computer entry with DCI Reporter
 published: '2015-12-07'
 column_slug: feature

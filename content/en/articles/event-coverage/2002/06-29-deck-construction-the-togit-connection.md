@@ -2,7 +2,6 @@
 id: vtrfnq3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-deck-construction-the-togit-connection
 title: 'Deck Construction: The TOGIT Connection'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x3mzvyg3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/02-13-digging-deeper-at-pt-fate-reforged
 title: Digging Deeper at PT Fate Reforged
 published: '2015-02-13'
 column_slug: theweekthatwas

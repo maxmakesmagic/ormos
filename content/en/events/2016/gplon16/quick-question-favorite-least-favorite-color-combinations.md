@@ -2,7 +2,6 @@
 id: vbfd2qtt
 kind: event
 lang: en
-path: /en/events/2016/gplon16/quick-question-favorite-least-favorite-color-combinations
 title: 'Quick Question: Favorite/Least Favorite Color Combinations?'
 published: '2016-10-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7xa8dazq
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-17'
 column_slug: null

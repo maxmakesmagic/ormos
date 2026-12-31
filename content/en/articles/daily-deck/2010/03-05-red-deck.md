@@ -2,7 +2,6 @@
 id: 8xx1pgeh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-05-red-deck
 title: Red Deck
 published: '2010-03-05'
 column_slug: daily-deck

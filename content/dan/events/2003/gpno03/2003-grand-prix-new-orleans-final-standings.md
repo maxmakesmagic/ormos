@@ -2,7 +2,6 @@
 id: 4cprn5mv
 kind: event
 lang: dan
-path: /dan/events/2003/gpno03/2003-grand-prix-new-orleans-final-standings
 title: 2003 Grand Prix New Orleans Final Standings
 published: null
 column_slug: null

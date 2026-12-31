@@ -2,7 +2,6 @@
 id: vw25t5dv
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/day-two-stage-1-pools
 title: DAY TWO STAGE 1 POOLS
 published: '2015-12-11'
 column_slug: null

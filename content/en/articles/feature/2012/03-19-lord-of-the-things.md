@@ -2,7 +2,6 @@
 id: qcvev42y
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-19-lord-of-the-things
 title: Lord of the Things
 published: '2012-03-19'
 column_slug: feature

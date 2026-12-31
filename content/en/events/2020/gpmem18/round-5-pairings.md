@@ -2,7 +2,6 @@
 id: yf4thxx7
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-02-21'
 column_slug: null

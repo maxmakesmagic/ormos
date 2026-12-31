@@ -2,7 +2,6 @@
 id: q50k3efj
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/06-15-playing-with-the-pro-tour
 title: Playing with the Pro Tour
 published: '2017-06-15'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 549vg25z
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-11-12'
 column_slug: null

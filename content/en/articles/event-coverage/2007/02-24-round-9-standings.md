@@ -2,7 +2,6 @@
 id: kg8hhxb9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-9-standings
 title: Round 9 Standings
 published: '2007-02-24'
 column_slug: event-coverage

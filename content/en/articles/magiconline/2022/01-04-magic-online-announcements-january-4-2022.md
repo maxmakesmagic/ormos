@@ -2,7 +2,6 @@
 id: 1yk2fxkp
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/01-04-magic-online-announcements-january-4-2022
 title: Magic Online Announcements, January 4, 2022
 published: '2022-01-04'
 column_slug: magiconline

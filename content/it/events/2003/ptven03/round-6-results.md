@@ -2,7 +2,6 @@
 id: e72bgf2m
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

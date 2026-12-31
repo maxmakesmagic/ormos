@@ -2,7 +2,6 @@
 id: 20a041a1
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-07-2010-community-cup-updates
 title: 2010 Community Cup Updates!
 published: '2010-06-07'
 column_slug: magiconline

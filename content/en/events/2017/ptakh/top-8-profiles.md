@@ -2,7 +2,6 @@
 id: 5hz76k3r
 kind: event
 lang: en
-path: /en/events/2017/ptakh/top-8-profiles
 title: Top 8 Profiles
 published: '2017-05-13'
 column_slug: null

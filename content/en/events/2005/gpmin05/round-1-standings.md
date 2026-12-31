@@ -2,7 +2,6 @@
 id: 3vtwfk6m
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

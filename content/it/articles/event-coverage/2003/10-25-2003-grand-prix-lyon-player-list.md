@@ -2,7 +2,6 @@
 id: 8bn49063
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-2003-grand-prix-lyon-player-list
 title: 2003 Grand Prix Lyon Player List
 published: '2003-10-25'
 column_slug: event-coverage

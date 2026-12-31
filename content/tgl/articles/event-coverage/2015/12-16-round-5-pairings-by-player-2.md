@@ -2,7 +2,6 @@
 id: waw32asa
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-5-pairings-by-player-2
 title: Round 5 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

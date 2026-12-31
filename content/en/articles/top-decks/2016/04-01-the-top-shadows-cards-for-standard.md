@@ -2,7 +2,6 @@
 id: 9neyasj3
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/04-01-the-top-shadows-cards-for-standard
 title: The Top Shadows Cards for Standard
 published: '2016-04-01'
 column_slug: top-decks

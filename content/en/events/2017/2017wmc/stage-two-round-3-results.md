@@ -2,7 +2,6 @@
 id: jkdg5dez
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-3-results
 title: STAGE TWO ROUND 3 RESULTS
 published: '2017-12-02'
 column_slug: null

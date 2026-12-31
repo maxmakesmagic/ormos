@@ -2,7 +2,6 @@
 id: mq244t48
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-5-vs-2
 title: 'Feature Match Round 5: 長岡崇之 vs. 石田格'
 published: null
 column_slug: null

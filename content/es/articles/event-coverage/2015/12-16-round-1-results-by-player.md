@@ -2,7 +2,6 @@
 id: etc9183b
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-1-results-by-player
 title: Round 1 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cd7rnk9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-haiku-kyle-rose-vs-kamiel-cornelissen
 title: 'Quarterfinal Feature Haiku: Kyle Rose vs. Kamiel Cornelissen'
 published: null
 column_slug: event-coverage

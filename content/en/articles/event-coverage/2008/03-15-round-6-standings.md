@@ -2,7 +2,6 @@
 id: 1h7b1c94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-6-standings
 title: Round 6 Standings
 published: '2008-03-15'
 column_slug: event-coverage

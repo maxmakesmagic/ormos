@@ -2,7 +2,6 @@
 id: m73wszmq
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-10-magic-on-strip-search
 title: Magic on Strip Search
 published: '2013-04-10'
 column_slug: arcana

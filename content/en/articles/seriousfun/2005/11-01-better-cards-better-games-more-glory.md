@@ -2,7 +2,6 @@
 id: kpvjp1dz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/11-01-better-cards-better-games-more-glory
 title: Better Cards! Better Games! More Glory!
 published: '2005-11-01'
 column_slug: seriousfun

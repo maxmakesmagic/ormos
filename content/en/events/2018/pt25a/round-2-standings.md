@@ -2,7 +2,6 @@
 id: 03sv7kxh
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-2-standings
 title: Round 2 Standings
 published: '2018-08-02'
 column_slug: null

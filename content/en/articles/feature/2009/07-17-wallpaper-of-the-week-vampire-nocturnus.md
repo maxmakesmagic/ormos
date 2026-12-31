@@ -2,7 +2,6 @@
 id: pq57z629
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-17-wallpaper-of-the-week-vampire-nocturnus
 title: 'Wallpaper of the Week: Vampire Nocturnus'
 published: '2009-07-17'
 column_slug: feature

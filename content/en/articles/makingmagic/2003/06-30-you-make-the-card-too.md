@@ -2,7 +2,6 @@
 id: mfqg77nq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/06-30-you-make-the-card-too
 title: You Make The Card, Too
 published: '2003-06-30'
 column_slug: makingmagic

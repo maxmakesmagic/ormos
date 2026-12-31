@@ -2,7 +2,6 @@
 id: rcnnn6k4
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-14-standings
 title: Round 14 Standings
 published: '2010-08-21'
 column_slug: null

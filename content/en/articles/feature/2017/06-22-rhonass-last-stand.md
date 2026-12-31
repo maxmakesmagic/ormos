@@ -2,7 +2,6 @@
 id: qgcedara
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-22-rhonass-last-stand
 title: Rhonas's Last Stand
 published: '2017-06-22'
 column_slug: feature

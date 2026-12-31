@@ -2,7 +2,6 @@
 id: 6ve799sd
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-10-16'
 column_slug: null

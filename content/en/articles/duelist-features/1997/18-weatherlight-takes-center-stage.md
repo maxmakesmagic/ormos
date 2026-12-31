@@ -2,7 +2,6 @@
 id: '55040324'
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/18-weatherlight-takes-center-stage
 title: Weatherlight Takes Center Stage
 published: '1997'
 column_slug: duelist-features

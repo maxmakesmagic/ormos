@@ -2,7 +2,6 @@
 id: 2pbh0bkh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-video-deck-tech-spirits-with-sam-black
 title: 'Video Deck Tech: Spirits with Sam Black'
 published: '2012-05-12'
 column_slug: event-coverage

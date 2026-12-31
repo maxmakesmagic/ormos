@@ -2,7 +2,6 @@
 id: 6knpwaz7
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2014-06-23/modern-daily
 title: Modern Daily
 published: '2014-06-23'
 column_slug: null

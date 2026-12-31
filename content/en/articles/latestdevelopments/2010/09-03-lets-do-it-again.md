@@ -2,7 +2,6 @@
 id: vstts8jr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/09-03-lets-do-it-again
 title: Let's Do It Again
 published: '2010-09-03'
 column_slug: latestdevelopments

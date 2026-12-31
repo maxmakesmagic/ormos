@@ -2,7 +2,6 @@
 id: 9q1hxe86
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-9q1hxe86
 title: Trial-Winning Decklists
 published: 2016-11-05
 event_code: null

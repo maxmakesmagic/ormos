@@ -2,7 +2,6 @@
 id: s0461a8m
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-13-pairings
 title: Grand Prix Yokohama Round 13 Pairings
 published: '2012-06-24'
 column_slug: null

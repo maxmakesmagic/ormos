@@ -2,7 +2,6 @@
 id: 42yfs32q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-26-grand-prix-anaheim-round-5-results
 title: Grand Prix Anaheim Round 5 Results
 published: '2012-05-26'
 column_slug: event-coverage

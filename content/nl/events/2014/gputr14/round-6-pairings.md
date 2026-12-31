@@ -2,7 +2,6 @@
 id: te3142zy
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-08-09'
 column_slug: null

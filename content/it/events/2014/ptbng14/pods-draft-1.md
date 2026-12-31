@@ -2,7 +2,6 @@
 id: bt9x1pjh
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2014-02-21'
 column_slug: null

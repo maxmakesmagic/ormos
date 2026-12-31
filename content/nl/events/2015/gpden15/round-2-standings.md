@@ -2,7 +2,6 @@
 id: mhhqehwa
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-01-03'
 column_slug: null

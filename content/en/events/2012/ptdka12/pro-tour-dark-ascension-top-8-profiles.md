@@ -2,7 +2,6 @@
 id: 40scjk7e
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/pro-tour-dark-ascension-top-8-profiles
 title: Pro Tour Dark Ascension Top 8 Profiles
 published: '2012-02-10'
 column_slug: null

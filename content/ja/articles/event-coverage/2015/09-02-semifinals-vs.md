@@ -2,7 +2,6 @@
 id: vdw9n7xw
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-semifinals-vs
 title: 'Semifinals: 中村修平 vs. 池田啓'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gb3dqbzb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/10-08-proliferate-expectations
 title: Proliferate Expectations
 published: '2010-10-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 4w46pm39
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/11-29-return-of-the-bird-soldier-horror
 title: Return of the Bird Soldier Horror
 published: '2006-11-29'
 column_slug: houseofcards

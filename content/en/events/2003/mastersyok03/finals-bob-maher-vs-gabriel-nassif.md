@@ -2,7 +2,6 @@
 id: b0k0y344
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/finals-bob-maher-vs-gabriel-nassif
 title: 'Finals: Bob Maher vs. Gabriel Nassif'
 published: null
 column_slug: null

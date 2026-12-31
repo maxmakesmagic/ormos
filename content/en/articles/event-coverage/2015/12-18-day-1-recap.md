@@ -2,7 +2,6 @@
 id: xaqq94yd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-day-1-recap
 title: Day 1 Recap
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bpwfre0g
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/05-03-decks-of-the-week-5-3-2013
 title: 'Decks of the Week: 5/3/2013'
 published: '2013-05-03'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: g418p769
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-22-round-9-standings
 title: Round 9 Standings
 published: '2003-08-22'
 column_slug: event-coverage

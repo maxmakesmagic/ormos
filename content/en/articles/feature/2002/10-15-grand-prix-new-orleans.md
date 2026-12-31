@@ -2,7 +2,6 @@
 id: ttqxvnm2
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-15-grand-prix-new-orleans
 title: Grand Prix - New Orleans
 published: '2002-10-15'
 column_slug: feature

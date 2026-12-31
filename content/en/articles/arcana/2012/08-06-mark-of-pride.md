@@ -2,7 +2,6 @@
 id: c2vsq5j5
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-06-mark-of-pride
 title: Mark of Pride
 published: '2012-08-06'
 column_slug: arcana

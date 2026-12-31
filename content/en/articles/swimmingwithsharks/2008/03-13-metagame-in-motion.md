@@ -2,7 +2,6 @@
 id: 4p4knbq7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/03-13-metagame-in-motion
 title: Metagame in Motion
 published: '2008-03-13'
 column_slug: swimmingwithsharks

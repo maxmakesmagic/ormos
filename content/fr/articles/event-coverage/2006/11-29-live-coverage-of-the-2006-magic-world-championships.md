@@ -2,7 +2,6 @@
 id: gt616aht
 kind: article
 lang: fr
-path: /fr/articles/event-coverage/2006/11-29-live-coverage-of-the-2006-magic-world-championships
 title: Live Coverage of the 2006 Magic World Championships
 published: '2006-11-29'
 column_slug: event-coverage

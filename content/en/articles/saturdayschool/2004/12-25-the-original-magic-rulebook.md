@@ -2,7 +2,6 @@
 id: p3mb5a8x
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/12-25-the-original-magic-rulebook
 title: The Original Magic Rulebook
 published: '2004-12-25'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: gmfd0x8m
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

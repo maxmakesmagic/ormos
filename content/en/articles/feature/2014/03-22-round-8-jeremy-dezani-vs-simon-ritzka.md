@@ -2,7 +2,6 @@
 id: tf4t722r
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-8-jeremy-dezani-vs-simon-ritzka
 title: 'ROUND 8: JEREMY DEZANI VS. SIMON RITZKA'
 published: '2014-03-22'
 column_slug: feature

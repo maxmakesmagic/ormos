@@ -2,7 +2,6 @@
 id: mrx0j0y2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mrx0j0y2
 title: 'オンスロート・リミテッドレビュー: ゴブリン'
 published: null
 column_slug: event-coverage

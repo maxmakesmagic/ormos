@@ -2,7 +2,6 @@
 id: r2q8pkxk
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-08-22'
 column_slug: null

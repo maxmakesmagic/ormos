@@ -2,7 +2,6 @@
 id: dsz29k50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quick-interviews-archive
 title: Quick Interviews Archive
 published: '2000-01-01'
 column_slug: event-coverage

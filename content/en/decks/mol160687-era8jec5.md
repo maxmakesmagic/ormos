@@ -2,7 +2,6 @@
 id: era8jec5
 kind: deck
 lang: en
-path: /en/decks/mol160687-era8jec5
 title: Magic Online Premier Event Top 8 Decklists (mol160687)
 published: null
 event_code: null

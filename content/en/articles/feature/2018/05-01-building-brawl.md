@@ -2,7 +2,6 @@
 id: 5ras05kw
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-01-building-brawl
 title: Building Brawl
 published: '2018-05-01'
 column_slug: feature

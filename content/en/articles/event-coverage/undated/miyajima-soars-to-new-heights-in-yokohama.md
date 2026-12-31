@@ -2,7 +2,6 @@
 id: d1wm11nn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/miyajima-soars-to-new-heights-in-yokohama
 title: Miyajima Soars to New Heights in Yokohama
 published: null
 column_slug: event-coverage

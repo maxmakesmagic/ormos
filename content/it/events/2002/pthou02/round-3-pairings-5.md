@@ -2,7 +2,6 @@
 id: c9z5tgsx
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-3-pairings-5
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3yb5nxk8
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-25-why-do-we-judge
 title: Why do we judge?
 published: '2015-11-25'
 column_slug: feature

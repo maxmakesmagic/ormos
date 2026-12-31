@@ -2,7 +2,6 @@
 id: 2gx7hxqq
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-06-scars-of-mirrodin-mechanics
 title: Scars of Mirrodin Mechanics
 published: '2010-09-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3febwq67
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-01-25'
 column_slug: null

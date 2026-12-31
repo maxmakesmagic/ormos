@@ -2,7 +2,6 @@
 id: mtj1h7vv
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-11-16'
 column_slug: null

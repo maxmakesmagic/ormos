@@ -2,7 +2,6 @@
 id: 7zzqj7b9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-ped-bun-vs-bob-maher-sr
 title: Round 2 Feature Match - Ped Bun vs. Bob Maher Sr.
 published: '2000-01-01'
 column_slug: event-coverage

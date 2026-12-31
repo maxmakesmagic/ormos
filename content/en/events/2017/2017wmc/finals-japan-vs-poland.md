@@ -2,7 +2,6 @@
 id: ptvafyrb
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/finals-japan-vs-poland
 title: 'Finals: Japan vs. Poland'
 published: '2017-12-03'
 column_slug: null

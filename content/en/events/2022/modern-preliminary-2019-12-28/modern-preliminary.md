@@ -2,7 +2,6 @@
 id: pyfr0xqj
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2019-12-28/modern-preliminary
 title: Modern Preliminary
 published: '2019-12-28'
 column_slug: null

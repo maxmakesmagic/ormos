@@ -2,7 +2,6 @@
 id: pav1ym0v
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/draft-1-panzer-hunter-vs-your-move-games
 title: 'Draft 1: Panzer Hunter vs. Your Move Games'
 published: null
 column_slug: null

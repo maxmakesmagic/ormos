@@ -2,7 +2,6 @@
 id: gp6stv9c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-top-8-decks-2
 title: Top 8 Decks
 published: '2003-07-13'
 column_slug: event-coverage

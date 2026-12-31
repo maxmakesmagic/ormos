@@ -2,7 +2,6 @@
 id: 1p8vxqh0
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-quarterfinals-thats-the-spirit
 title: 'Pro Tour–Austin Quarterfinals: That''s the Spirit'
 published: '2009-10-18'
 column_slug: null

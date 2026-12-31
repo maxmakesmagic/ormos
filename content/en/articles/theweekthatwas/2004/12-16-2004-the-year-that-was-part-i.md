@@ -2,7 +2,6 @@
 id: z49ptb09
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/12-16-2004-the-year-that-was-part-i
 title: '2004: The Year That Was, Part I'
 published: '2004-12-16'
 column_slug: theweekthatwas

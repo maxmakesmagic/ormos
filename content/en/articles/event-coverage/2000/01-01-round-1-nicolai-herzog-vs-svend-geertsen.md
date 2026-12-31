@@ -2,7 +2,6 @@
 id: tx9exdvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-nicolai-herzog-vs-svend-geertsen
 title: 'Round 1: Nicolai Herzog vs. Svend Geertsen'
 published: '2000-01-01'
 column_slug: event-coverage

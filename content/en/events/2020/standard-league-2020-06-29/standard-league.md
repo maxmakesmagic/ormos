@@ -2,7 +2,6 @@
 id: en26gdqj
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-06-29/standard-league
 title: Standard League
 published: '2020-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 24r1fr9y
 kind: event
 lang: de
-path: /de/events/2015/gpmia15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-03-07'
 column_slug: null

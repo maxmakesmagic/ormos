@@ -2,7 +2,6 @@
 id: kzx1q85y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-20-modern-mono-blue-turns
 title: Modern Mono-Blue Turns
 published: '2015-11-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 0xgas4at
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-13-raphael-levy-vs-eivind-nitter
 title: 'Round 13: Raphael Levy vs. Eivind Nitter'
 published: '2002-10-13'
 column_slug: event-coverage

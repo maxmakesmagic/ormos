@@ -2,7 +2,6 @@
 id: k7wsathn
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-manila-1999day-1-pictures-2
 title: Grand Prix-Manila 1999Day 1 Pictures
 published: null
 column_slug: feature

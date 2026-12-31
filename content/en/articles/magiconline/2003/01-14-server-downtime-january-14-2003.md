@@ -2,7 +2,6 @@
 id: ktsb91e1
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/01-14-server-downtime-january-14-2003
 title: Server Downtime - January 14, 2003
 published: '2003-01-14'
 column_slug: magiconline

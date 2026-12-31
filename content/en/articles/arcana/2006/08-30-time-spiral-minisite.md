@@ -2,7 +2,6 @@
 id: 88m62g3p
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-30-time-spiral-minisite
 title: Time Spiral Minisite!
 published: '2006-08-30'
 column_slug: arcana

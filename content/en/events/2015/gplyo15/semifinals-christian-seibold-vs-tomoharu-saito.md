@@ -2,7 +2,6 @@
 id: k9ywrmht
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/semifinals-christian-seibold-vs-tomoharu-saito
 title: 'Semifinals: Christian Seibold vs. Tomoharu Saito'
 published: '2015-11-01'
 column_slug: null

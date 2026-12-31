@@ -2,7 +2,6 @@
 id: nba1apw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-semifinals-brian-kibler-vs-eugene-harvey
 title: 'Semifinals: Brian Kibler vs. Eugene Harvey'
 published: '2004-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aqtfvt06
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/01-27-monkey-business
 title: Monkey Business
 published: '2005-01-27'
 column_slug: houseofcards

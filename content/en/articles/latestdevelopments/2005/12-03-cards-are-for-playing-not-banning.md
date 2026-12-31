@@ -2,7 +2,6 @@
 id: 4kqefpw7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/12-03-cards-are-for-playing-not-banning
 title: Cards are for Playing, not Banning
 published: '2005-12-03'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: wem8p20e
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/01-26-making-your-mana-work-for-you
 title: Making your Mana Work for You
 published: '2010-01-26'
 column_slug: limitedinformation

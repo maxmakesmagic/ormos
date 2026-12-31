@@ -2,7 +2,6 @@
 id: ab8ypp1a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-04-izzetron
 title: Izzetron
 published: '2011-01-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: asraen87
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-16-disqualification
 title: Round 16 Disqualification
 published: '2019-04-27'
 column_slug: null

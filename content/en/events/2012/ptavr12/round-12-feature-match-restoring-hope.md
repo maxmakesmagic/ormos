@@ -2,7 +2,6 @@
 id: qd7c08jy
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-12-feature-match-restoring-hope
 title: 'Round 12 Feature Match: Restoring Hope'
 published: '2012-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7fjjqn7y
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-1-results-by-player
 title: Round 1 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

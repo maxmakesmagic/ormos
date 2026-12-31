@@ -2,7 +2,6 @@
 id: bg1r06z3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-06-world-magic-cup-winning-decklist-2
 title: World Magic Cup Winning Decklist
 published: '2013-08-06'
 column_slug: daily-deck

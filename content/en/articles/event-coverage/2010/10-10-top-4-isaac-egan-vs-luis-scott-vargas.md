@@ -2,7 +2,6 @@
 id: gf1fbrqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-top-4-isaac-egan-vs-luis-scott-vargas
 title: 'Top 4: Isaac Egan vs Luis Scott-Vargas'
 published: '2010-10-10'
 column_slug: event-coverage

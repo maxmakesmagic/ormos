@@ -2,7 +2,6 @@
 id: r6w8neqx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-7-vs-raphael-levy
 title: 'ラウンド 7: 岡本尋 vs Raphael Levy'
 published: '2002-08-15'
 column_slug: event-coverage

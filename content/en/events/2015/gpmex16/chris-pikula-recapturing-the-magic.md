@@ -2,7 +2,6 @@
 id: p8p97qka
 kind: event
 lang: en
-path: /en/events/2015/gpmex16/chris-pikula-recapturing-the-magic
 title: Chris Pikula – Recapturing the Magic
 published: '2016-01-31'
 column_slug: null

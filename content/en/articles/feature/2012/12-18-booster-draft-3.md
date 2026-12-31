@@ -2,7 +2,6 @@
 id: w24x9sxy
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-18-booster-draft-3
 title: Booster Draft
 published: '2012-12-18'
 column_slug: feature

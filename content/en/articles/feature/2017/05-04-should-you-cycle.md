@@ -2,7 +2,6 @@
 id: 1b4s5ds8
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-04-should-you-cycle
 title: Should You Cycle?
 published: '2017-05-04'
 column_slug: feature

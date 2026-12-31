@@ -2,7 +2,6 @@
 id: h47zpsde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-13-pairings
 title: Grand Prix Utrecht Round 13 Pairings
 published: '2013-03-17'
 column_slug: event-coverage

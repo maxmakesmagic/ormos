@@ -2,7 +2,6 @@
 id: pfqfhg5v
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-1-standings
 title: Grand Prix Valencia 2013 Round 1 Standings
 published: '2013-11-09'
 column_slug: event-coverage

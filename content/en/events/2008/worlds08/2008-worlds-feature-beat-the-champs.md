@@ -2,7 +2,6 @@
 id: 2axcngpc
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-beat-the-champs
 title: '2008 Worlds Feature: Beat the Champs!'
 published: null
 column_slug: null

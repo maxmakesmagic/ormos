@@ -2,7 +2,6 @@
 id: pc12avzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dirk-baberowski-hall-of-fame-top-players
 title: DIRK BABEROWSKI - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

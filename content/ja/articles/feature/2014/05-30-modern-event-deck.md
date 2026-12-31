@@ -2,7 +2,6 @@
 id: 5f18e8gz
 kind: article
 lang: ja
-path: /ja/articles/feature/2014/05-30-modern-event-deck
 title: こちらマジック広報室！！：『Modern Event Deck』であなたも「モダン」デビューしませんか！？
 published: '2014-05-30'
 column_slug: feature

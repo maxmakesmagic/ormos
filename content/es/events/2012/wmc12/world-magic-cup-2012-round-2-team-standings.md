@@ -2,7 +2,6 @@
 id: a9hf2874
 kind: event
 lang: es
-path: /es/events/2012/wmc12/world-magic-cup-2012-round-2-team-standings
 title: World Magic Cup 2012 Round 2 Team Standings
 published: '2012-08-17'
 column_slug: null

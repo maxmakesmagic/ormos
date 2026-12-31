@@ -2,7 +2,6 @@
 id: wgjm1a96
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/07-20-wallpaper-of-the-week-akromas-memorial
 title: 'Wallpaper of the Week: Akroma''s Memorial'
 published: '2007-07-20'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: cgvnx3ws
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-20-spark-trooper-control
 title: Spark Trooper Control
 published: '2013-03-20'
 column_slug: daily-deck

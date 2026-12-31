@@ -2,7 +2,6 @@
 id: 0q2fpp7y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-02-mono-green-overrun
 title: Mono-Green Overrun
 published: '2010-07-02'
 column_slug: daily-deck

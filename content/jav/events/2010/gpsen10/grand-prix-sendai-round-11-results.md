@@ -2,7 +2,6 @@
 id: 9g8nf05x
 kind: event
 lang: jav
-path: /jav/events/2010/gpsen10/grand-prix-sendai-round-11-results
 title: Grand Prix-Sendai Round 11 Results
 published: '2010-06-04'
 column_slug: null

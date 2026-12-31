@@ -2,7 +2,6 @@
 id: 9pesnxh8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/10-30-blue-bracket-standings
 title: Blue Bracket - Standings
 published: '2010-10-30'
 column_slug: event-coverage

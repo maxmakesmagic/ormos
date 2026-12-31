@@ -2,7 +2,6 @@
 id: nd0f0j92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-quick-question-2-gp-antwerps-impact-on-your-metagame-prediction-for-prague
 title: 'Quick Question #2: GP Antwerp''s Impact On Your Metagame Prediction for Prague?'
 published: '2014-01-20'
 column_slug: event-coverage

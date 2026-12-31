@@ -2,7 +2,6 @@
 id: cjeec8wm
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-10-the-magosi-steps
 title: The Magosi Steps
 published: '2020-09-10'
 column_slug: magic-story

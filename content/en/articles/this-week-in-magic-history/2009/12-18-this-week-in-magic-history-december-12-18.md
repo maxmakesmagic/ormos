@@ -2,7 +2,6 @@
 id: mn23qedf
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/12-18-this-week-in-magic-history-december-12-18
 title: 'This Week in Magic History: December 12-18'
 published: '2009-12-18'
 column_slug: this-week-in-magic-history

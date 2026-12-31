@@ -2,7 +2,6 @@
 id: vqzc3kbn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/06-08-spellslinging
 title: Spellslinging
 published: '2012-06-08'
 column_slug: latestdevelopments

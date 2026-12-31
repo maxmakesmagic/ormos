@@ -2,7 +2,6 @@
 id: a14tzykp
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/07-01-card-of-the-day-july-2008
 title: Card of the Day - July, 2008
 published: '2008-07-01'
 column_slug: cardoftheday

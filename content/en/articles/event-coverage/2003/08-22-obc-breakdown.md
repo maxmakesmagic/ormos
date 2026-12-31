@@ -2,7 +2,6 @@
 id: kdfskh1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-obc-breakdown
 title: OBC Breakdown
 published: '2003-08-22'
 column_slug: event-coverage

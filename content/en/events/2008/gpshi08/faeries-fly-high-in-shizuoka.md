@@ -2,7 +2,6 @@
 id: 1676waqy
 kind: event
 lang: en
-path: /en/events/2008/gpshi08/faeries-fly-high-in-shizuoka
 title: Faeries Fly High in Shizuoka!
 published: null
 column_slug: null

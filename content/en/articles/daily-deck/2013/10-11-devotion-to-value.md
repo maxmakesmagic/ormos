@@ -2,7 +2,6 @@
 id: jh89rmf9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-11-devotion-to-value
 title: Devotion to Value
 published: '2013-10-11'
 column_slug: daily-deck

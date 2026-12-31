@@ -2,7 +2,6 @@
 id: rf1jec5f
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-01-04'
 column_slug: null

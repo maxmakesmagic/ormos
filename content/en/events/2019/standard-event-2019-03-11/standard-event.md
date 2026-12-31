@@ -2,7 +2,6 @@
 id: hv896dtf
 kind: event
 lang: en
-path: /en/events/2019/standard-event-2019-03-11/standard-event
 title: Standard Event
 published: '2019-03-11'
 column_slug: null

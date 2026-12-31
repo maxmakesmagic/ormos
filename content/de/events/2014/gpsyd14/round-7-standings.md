@@ -2,7 +2,6 @@
 id: 2mxj2t1f
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-08-23'
 column_slug: null

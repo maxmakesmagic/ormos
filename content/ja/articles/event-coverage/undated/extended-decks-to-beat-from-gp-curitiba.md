@@ -2,7 +2,6 @@
 id: 940zy8tg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/extended-decks-to-beat-from-gp-curitiba
 title: Extended Decks to Beat ～from GP Curitiba～
 published: null
 column_slug: event-coverage

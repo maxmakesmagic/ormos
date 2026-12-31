@@ -2,7 +2,6 @@
 id: sk16zv0q
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-15-results
 title: Round 15 Results
 published: '2018-05-04'
 column_slug: null

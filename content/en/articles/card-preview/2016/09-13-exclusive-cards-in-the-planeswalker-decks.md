@@ -2,7 +2,6 @@
 id: arqnc19v
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-13-exclusive-cards-in-the-planeswalker-decks
 title: Exclusive Cards in the Planeswalker Decks
 published: '2016-09-13'
 column_slug: card-preview

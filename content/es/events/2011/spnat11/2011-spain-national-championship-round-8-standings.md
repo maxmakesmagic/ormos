@@ -2,7 +2,6 @@
 id: gash310m
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-8-standings
 title: 2011 Spain National Championship - Round 8 Standings
 published: '2011-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dhyskm1e
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/full-circle
 title: Full Circle
 published: '2016-04-23'
 column_slug: null

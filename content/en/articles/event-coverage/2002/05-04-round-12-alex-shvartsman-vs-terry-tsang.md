@@ -2,7 +2,6 @@
 id: 9f3ynx8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-12-alex-shvartsman-vs-terry-tsang
 title: 'Round 12: Alex Shvartsman vs. Terry Tsang'
 published: '2002-05-04'
 column_slug: event-coverage

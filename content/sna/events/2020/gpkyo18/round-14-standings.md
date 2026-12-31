@@ -2,7 +2,6 @@
 id: 6a2w2ymh
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-14-standings
 title: Round 14 Standings
 published: '2018-03-15'
 column_slug: null

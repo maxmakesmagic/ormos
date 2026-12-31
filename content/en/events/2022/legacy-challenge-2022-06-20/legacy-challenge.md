@@ -2,7 +2,6 @@
 id: a4n5dswt
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-06-20/legacy-challenge
 title: Legacy Challenge
 published: '2022-06-20'
 column_slug: null

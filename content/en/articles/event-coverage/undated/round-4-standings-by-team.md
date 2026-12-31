@@ -2,7 +2,6 @@
 id: b98t4e6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-standings-by-team
 title: Round 4 Standings (by Team)
 published: null
 column_slug: event-coverage

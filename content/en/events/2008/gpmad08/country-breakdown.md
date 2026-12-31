@@ -2,7 +2,6 @@
 id: 0srckbfp
 kind: event
 lang: en
-path: /en/events/2008/gpmad08/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

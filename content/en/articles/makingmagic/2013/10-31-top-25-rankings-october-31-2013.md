@@ -2,7 +2,6 @@
 id: t4g36rtr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-31-top-25-rankings-october-31-2013
 title: 'Top 25 Rankings: October 31, 2013'
 published: '2013-10-31'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: xgf3vqs9
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-borns-gods
 title: Born's Gods
 published: '2014-03-24'
 column_slug: feature

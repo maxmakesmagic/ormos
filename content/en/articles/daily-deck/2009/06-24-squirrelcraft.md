@@ -2,7 +2,6 @@
 id: 63pzt5kg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-24-squirrelcraft
 title: SquirrelCraft
 published: '2009-06-24'
 column_slug: daily-deck

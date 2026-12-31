@@ -2,7 +2,6 @@
 id: wm6dbkj3
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/14-tom-van-de-logt-vs
 title: 'ラウンド 14: Tom van de Logt vs. 森勝洋'
 published: null
 column_slug: null

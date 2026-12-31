@@ -2,7 +2,6 @@
 id: fvweby24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-12-results
 title: 'Australia Nationals: Round 12 Results'
 published: '2011-07-22'
 column_slug: event-coverage

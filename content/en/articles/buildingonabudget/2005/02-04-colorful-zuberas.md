@@ -2,7 +2,6 @@
 id: 0532d1n3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/02-04-colorful-zuberas
 title: Colorful Zuberas
 published: '2005-02-04'
 column_slug: buildingonabudget

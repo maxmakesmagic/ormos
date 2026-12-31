@@ -2,7 +2,6 @@
 id: rs9vk4mz
 kind: event
 lang: nl
-path: /nl/events/2007/ptny96/pro-tour-new-york-1996-results-2
 title: Pro Tour-New York 1996 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: efmwrdx2
 kind: event
 lang: de
-path: /de/events/2014/gppar14/grand-prix-paris-coverage-round-11-results
 title: Grand Prix Paris Coverage Round 11 Results
 published: '2014-02-16'
 column_slug: null

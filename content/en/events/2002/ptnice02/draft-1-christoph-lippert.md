@@ -2,7 +2,6 @@
 id: 1f2gyx79
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-1-christoph-lippert
 title: 'Draft 1: Christoph Lippert'
 published: null
 column_slug: null

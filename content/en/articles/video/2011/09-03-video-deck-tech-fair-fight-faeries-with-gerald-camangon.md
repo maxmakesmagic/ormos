@@ -2,7 +2,6 @@
 id: 989q8y26
 kind: article
 lang: en
-path: /en/articles/video/2011/09-03-video-deck-tech-fair-fight-faeries-with-gerald-camangon
 title: 'Video Deck Tech: Fair-fight Faeries with Gerald Camangon'
 published: '2011-09-03'
 column_slug: video

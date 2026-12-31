@@ -2,7 +2,6 @@
 id: nvk8ptef
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-25-ten-burning-questions-from-the-ixalan-story
 title: Ten Burning Questions from the Ixalan Story
 published: '2017-10-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s3entsjc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/09-17-lorwyn-at-all-costs
 title: Lorwyn at all Costs
 published: '2007-09-17'
 column_slug: makingmagic

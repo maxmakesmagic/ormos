@@ -2,7 +2,6 @@
 id: st7xavgd
 kind: event
 lang: nob
-path: /nob/events/2003/mastersyok03/gateway-round-4-results
 title: Gateway Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ws5gwyft
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2016/10-22-grand-prix-trial-decklists
 title: Grand Prix Trial Decklists
 published: '2016-10-22'
 column_slug: event-coverage

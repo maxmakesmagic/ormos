@@ -2,7 +2,6 @@
 id: 88hewn71
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-13-decks-of-the-week-10-13-2011
 title: 'Decks of the Week: 10/13/2011'
 published: '2011-10-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j16hkt9z
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-08-magic-online-redemption
 title: 'Magic Online: Redemption'
 published: '2013-12-08'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0qr8pcz9
 kind: deck
 lang: en
-path: /en/decks/vintage-masters-draft-decklists-0qr8pcz9
 title: VINTAGE MASTERS DRAFT DECKLISTS
 published: 2014-09-12
 event_code: null

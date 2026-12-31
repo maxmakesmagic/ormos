@@ -2,7 +2,6 @@
 id: rm1hf2h6
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-07-02'
 column_slug: null

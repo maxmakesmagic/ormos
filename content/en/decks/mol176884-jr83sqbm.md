@@ -2,7 +2,6 @@
 id: jr83sqbm
 kind: deck
 lang: en
-path: /en/decks/mol176884-jr83sqbm
 title: Magic Online Premier Event Top 8 Decklists (mol176884)
 published: null
 event_code: null

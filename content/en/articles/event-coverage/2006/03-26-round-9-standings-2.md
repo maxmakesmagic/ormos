@@ -2,7 +2,6 @@
 id: w57snybj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-9-standings-2
 title: Round 9 Standings
 published: '2006-03-26'
 column_slug: event-coverage

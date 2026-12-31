@@ -2,7 +2,6 @@
 id: xrv3vh0p
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/09-17-the-dave-price-rule-and-the-upper-limit
 title: The Dave Price Rule and the Upper Limit
 published: '2009-09-17'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: xq2mk7ck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-07-final-team-standings
 title: Final Team Standings
 published: '2004-09-07'
 column_slug: event-coverage

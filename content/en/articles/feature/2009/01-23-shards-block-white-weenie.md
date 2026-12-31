@@ -2,7 +2,6 @@
 id: tzqwx0yb
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-23-shards-block-white-weenie
 title: Shards Block White Weenie
 published: '2009-01-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5pn89jbf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/02-08-what-i-learned-on-my-wacky-draft-vacation-part-two
 title: What I Learned on my Wacky Draft Vacation (Part Two)
 published: '2008-02-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: v6awdpk0
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

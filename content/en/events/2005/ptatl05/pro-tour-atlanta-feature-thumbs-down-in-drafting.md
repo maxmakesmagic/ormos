@@ -2,7 +2,6 @@
 id: hvq10srq
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-thumbs-down-in-drafting
 title: 'Pro Tour Atlanta Feature: Thumbs Down in Drafting'
 published: null
 column_slug: null

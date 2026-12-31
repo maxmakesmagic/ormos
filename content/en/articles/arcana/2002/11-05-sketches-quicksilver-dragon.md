@@ -2,7 +2,6 @@
 id: 78dkvykv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-05-sketches-quicksilver-dragon
 title: 'Sketches: Quicksilver Dragon'
 published: '2002-11-05'
 column_slug: arcana

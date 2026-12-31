@@ -2,7 +2,6 @@
 id: n8w7myh5
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-14-results
 title: Round 14 Results
 published: '2010-09-12'
 column_slug: null

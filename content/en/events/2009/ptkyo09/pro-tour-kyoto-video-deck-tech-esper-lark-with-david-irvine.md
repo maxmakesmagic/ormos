@@ -2,7 +2,6 @@
 id: ccxhmt17
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/pro-tour-kyoto-video-deck-tech-esper-lark-with-david-irvine
 title: 'Pro Tour-Kyoto Video Deck Tech: Esper Lark with David Irvine'
 published: '2009-02-27'
 column_slug: null

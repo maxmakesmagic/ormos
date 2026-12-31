@@ -2,7 +2,6 @@
 id: 9c6mv5jp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-grand-prix-antwerp-judges
 title: Grand Prix Antwerp Judges
 published: '2002-03-02'
 column_slug: event-coverage

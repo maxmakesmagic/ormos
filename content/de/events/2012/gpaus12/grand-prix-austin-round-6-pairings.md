@@ -2,7 +2,6 @@
 id: xt24kqpc
 kind: event
 lang: de
-path: /de/events/2012/gpaus12/grand-prix-austin-round-6-pairings
 title: Grand Prix Austin Round 6 Pairings
 published: '2012-01-07'
 column_slug: null

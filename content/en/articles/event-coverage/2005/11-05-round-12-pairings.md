@@ -2,7 +2,6 @@
 id: vy2yyd8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-round-12-pairings
 title: Round 12 Pairings
 published: '2005-11-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 87kgzdvq
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-05-wallpaper-of-the-week-rith-the-awakener
 title: 'Wallpaper of the Week: Rith, the Awakener'
 published: '2005-08-05'
 column_slug: feature

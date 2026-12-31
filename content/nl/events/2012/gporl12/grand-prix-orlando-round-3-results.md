@@ -2,7 +2,6 @@
 id: 0td51m3t
 kind: event
 lang: nl
-path: /nl/events/2012/gporl12/grand-prix-orlando-round-3-results
 title: Grand Prix Orlando Round 3 Results
 published: '2012-01-14'
 column_slug: null

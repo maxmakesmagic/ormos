@@ -2,7 +2,6 @@
 id: 1qranpzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-03-round-12-feature-match
 title: Round 12 Feature Match
 published: '2014-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: echy1bty
 kind: event
 lang: en
-path: /en/events/2005/gpslc05/the-big-man-is-blessed
 title: The Big Man is Blessed!
 published: '2005-08-12'
 column_slug: null

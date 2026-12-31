@@ -2,7 +2,6 @@
 id: 1jdj7j2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-5
 title: Standings Round 5
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h9bsws9q
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-18-grand-prix-san-diego-winning-decklist
 title: Grand Prix San Diego Winning Decklist
 published: '2013-03-18'
 column_slug: feature

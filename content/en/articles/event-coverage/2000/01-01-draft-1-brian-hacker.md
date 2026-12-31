@@ -2,7 +2,6 @@
 id: hdzgf6ev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-brian-hacker
 title: 'Draft 1: Brian Hacker'
 published: '2000-01-01'
 column_slug: event-coverage

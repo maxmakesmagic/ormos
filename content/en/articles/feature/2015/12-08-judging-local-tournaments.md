@@ -2,7 +2,6 @@
 id: b7zext74
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-judging-local-tournaments
 title: Judging Local Tournaments
 published: '2015-12-08'
 column_slug: feature

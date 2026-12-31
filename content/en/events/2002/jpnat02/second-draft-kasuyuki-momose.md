@@ -2,7 +2,6 @@
 id: 9q2zy4bd
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/second-draft-kasuyuki-momose
 title: 'Second Draft: Kasuyuki Momose'
 published: '2002-06-01'
 column_slug: null

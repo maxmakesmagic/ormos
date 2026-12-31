@@ -2,7 +2,6 @@
 id: zf4v93qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-12-pairings
 title: Grand Prix San Diego Round 12 Pairings
 published: '2013-03-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5bjqra17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-pro-tour-paris-round-1-pairings
 title: Pro Tour Paris Round 1 Pairings
 published: '2011-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cqn43hqx
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/quarterfinals-bob-maher-jr-vs-david-linder
 title: 'Quarterfinals: Bob Maher, Jr. vs. David Linder'
 published: null
 column_slug: null

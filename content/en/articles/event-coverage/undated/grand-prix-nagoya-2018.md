@@ -2,7 +2,6 @@
 id: wn46w1j8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-nagoya-2018
 title: Grand Prix Nagoya 2018
 published: null
 column_slug: event-coverage

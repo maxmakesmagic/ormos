@@ -2,7 +2,6 @@
 id: 84baqpn3
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/06-12-zero-to-sixty-single-card-strategies
 title: 'Zero to Sixty: Single Card Strategies'
 published: '2012-06-12'
 column_slug: reconstructed

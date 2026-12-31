@@ -2,7 +2,6 @@
 id: ngy04gb4
 kind: article
 lang: en
-path: /en/articles/announcements/2021/04-05-commander-2021-edition-decklists
 title: Commander (2021 Edition) Decklists
 published: '2021-04-05'
 column_slug: announcements

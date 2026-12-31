@@ -2,7 +2,6 @@
 id: 18mvmfe7
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-9-feature-match-cowboys-and-krovikans
 title: 'Round 9 Feature Match: Cowboys and Krovikans'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: es63hsse
 kind: event
 lang: it
-path: /it/events/2015/ptbng/pro-tour-born-of-the-gods-final-standings
 title: Pro Tour Born of the Gods Final Standings
 published: '2014-02-23'
 column_slug: null

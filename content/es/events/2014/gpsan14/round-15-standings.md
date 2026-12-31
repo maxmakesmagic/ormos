@@ -2,7 +2,6 @@
 id: 5y1m6fbd
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-11-02'
 column_slug: null

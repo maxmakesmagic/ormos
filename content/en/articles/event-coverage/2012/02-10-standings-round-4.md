@@ -2,7 +2,6 @@
 id: 0577ba3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-standings-round-4
 title: Standings Round 4
 published: '2012-02-10'
 column_slug: event-coverage

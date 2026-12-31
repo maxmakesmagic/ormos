@@ -2,7 +2,6 @@
 id: mb2mrqj4
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-mb2mrqj4
 title: Top 8 Decklists
 published: 2017-05-21
 event_code: null

@@ -2,7 +2,6 @@
 id: q5nkra5p
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/semifinals-france-vs-thailand
 title: 'Semifinals: France vs. Thailand'
 published: '2015-12-13'
 column_slug: null

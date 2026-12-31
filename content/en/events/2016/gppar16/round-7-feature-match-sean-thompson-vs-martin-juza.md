@@ -2,7 +2,6 @@
 id: w5tjk9x5
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-7-feature-match-sean-thompson-vs-martin-juza
 title: 'Round 7 Feature Match: Sean Thompson vs. Martin Jůza'
 published: '2016-03-19'
 column_slug: null

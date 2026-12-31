@@ -2,7 +2,6 @@
 id: w4yxsbd3
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-4-pairings-blue
 title: Grand Prix Turin Round 4 Pairings (Blue)
 published: '2012-03-31'
 column_slug: null

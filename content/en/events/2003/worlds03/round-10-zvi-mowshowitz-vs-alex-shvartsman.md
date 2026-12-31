@@ -2,7 +2,6 @@
 id: m85gx8z3
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-10-zvi-mowshowitz-vs-alex-shvartsman
 title: 'Round 10: Zvi Mowshowitz vs. Alex Shvartsman'
 published: null
 column_slug: null

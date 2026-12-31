@@ -2,7 +2,6 @@
 id: 1z2mbtx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-decklists-e-j
 title: 'Decklists: E-J'
 published: '2005-05-07'
 column_slug: event-coverage

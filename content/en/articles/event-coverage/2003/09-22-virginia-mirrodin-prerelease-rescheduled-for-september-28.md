@@ -2,7 +2,6 @@
 id: yxhzgmbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-22-virginia-mirrodin-prerelease-rescheduled-for-september-28
 title: Virginia Mirrodin Prerelease Rescheduled for September 28!
 published: '2003-09-22'
 column_slug: event-coverage

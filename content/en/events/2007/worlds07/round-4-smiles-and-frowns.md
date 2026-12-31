@@ -2,7 +2,6 @@
 id: zstsz7bw
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-4-smiles-and-frowns
 title: 'Round 4: Smiles and Frowns'
 published: null
 column_slug: null

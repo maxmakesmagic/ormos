@@ -2,7 +2,6 @@
 id: g3p8pq0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-09-community-cups-formats-stakes
 title: Community Cup’s Formats & Stakes
 published: '2012-10-09'
 column_slug: event-coverage

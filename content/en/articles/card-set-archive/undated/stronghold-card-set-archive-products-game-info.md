@@ -2,7 +2,6 @@
 id: 6gqbzg8s
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/stronghold-card-set-archive-products-game-info
 title: STRONGHOLD - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

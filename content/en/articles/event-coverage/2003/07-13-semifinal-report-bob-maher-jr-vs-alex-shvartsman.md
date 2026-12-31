@@ -2,7 +2,6 @@
 id: ap2kfth1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-semifinal-report-bob-maher-jr-vs-alex-shvartsman
 title: 'Semifinal Report: Bob Maher, Jr. vs. Alex Shvartsman'
 published: '2003-07-13'
 column_slug: event-coverage

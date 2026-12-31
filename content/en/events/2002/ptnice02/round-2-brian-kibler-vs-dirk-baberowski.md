@@ -2,7 +2,6 @@
 id: e7x3szag
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-2-brian-kibler-vs-dirk-baberowski
 title: 'Round 2: Brian Kibler vs. Dirk Baberowski'
 published: null
 column_slug: null

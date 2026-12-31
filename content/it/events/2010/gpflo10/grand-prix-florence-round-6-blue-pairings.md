@@ -2,7 +2,6 @@
 id: be4skkgc
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-6-blue-pairings
 title: Grand Prix-Florence Round 6 Blue Pairings
 published: '2010-11-27'
 column_slug: null

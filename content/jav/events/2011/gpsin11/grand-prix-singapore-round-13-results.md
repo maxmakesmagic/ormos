@@ -2,7 +2,6 @@
 id: 94tdmv4m
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-13-results
 title: Grand Prix Singapore Round 13 Results
 published: '2011-06-05'
 column_slug: null

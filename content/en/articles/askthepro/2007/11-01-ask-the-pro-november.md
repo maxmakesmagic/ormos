@@ -2,7 +2,6 @@
 id: m2s9j2vb
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/11-01-ask-the-pro-november
 title: 'Ask the Pro: November'
 published: '2007-11-01'
 column_slug: askthepro

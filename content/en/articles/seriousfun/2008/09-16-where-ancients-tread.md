@@ -2,7 +2,6 @@
 id: a2yqe5cv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/09-16-where-ancients-tread
 title: Where Ancients Tread
 published: '2008-09-16'
 column_slug: seriousfun

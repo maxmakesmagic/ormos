@@ -2,7 +2,6 @@
 id: nfjy6gw3
 kind: event
 lang: en
-path: /en/events/2011/warleague-mbs/mirrodin-besieged-war-league
 title: Mirrodin Besieged War League
 published: null
 column_slug: null

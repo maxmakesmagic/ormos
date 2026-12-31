@@ -2,7 +2,6 @@
 id: nvh3gpjc
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-24-creatureless-control
 title: Creatureless Control
 published: '2010-03-24'
 column_slug: feature

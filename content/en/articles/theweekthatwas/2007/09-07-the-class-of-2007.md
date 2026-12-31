@@ -2,7 +2,6 @@
 id: qmchyr9x
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/09-07-the-class-of-2007
 title: The Class of 2007
 published: '2007-09-07'
 column_slug: theweekthatwas

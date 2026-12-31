@@ -2,7 +2,6 @@
 id: pn9jg4xp
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-7-bluff-redux-or-swing-for-two
 title: 'Round 7: Bluff Redux, or Swing for Two?'
 published: null
 column_slug: null

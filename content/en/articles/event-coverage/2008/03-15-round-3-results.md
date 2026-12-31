@@ -2,7 +2,6 @@
 id: pgmd4qdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-3-results
 title: Round 3 Results
 published: '2008-03-15'
 column_slug: event-coverage

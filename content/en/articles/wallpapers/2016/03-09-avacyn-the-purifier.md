@@ -2,7 +2,6 @@
 id: 9123c58b
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/03-09-avacyn-the-purifier
 title: Avacyn the Purifier
 published: '2016-03-09'
 column_slug: wallpapers

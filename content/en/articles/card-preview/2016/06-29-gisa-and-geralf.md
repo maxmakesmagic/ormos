@@ -2,7 +2,6 @@
 id: qj0cr9t5
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/06-29-gisa-and-geralf
 title: Gisa and Geralf
 published: '2016-06-29'
 column_slug: card-preview

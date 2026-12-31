@@ -2,7 +2,6 @@
 id: 9bd15p4d
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-4-pairings-by-table
 title: Round 4 Pairings (by Table)
 published: '2015-12-30'
 column_slug: feature

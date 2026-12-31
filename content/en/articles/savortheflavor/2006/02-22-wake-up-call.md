@@ -2,7 +2,6 @@
 id: 6nx4md7z
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/02-22-wake-up-call
 title: Wake Up Call
 published: '2006-02-22'
 column_slug: savortheflavor

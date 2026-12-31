@@ -2,7 +2,6 @@
 id: 9ka7dcgw
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-9-looking-for-the-sweep
 title: 'Round 9: Looking for the Sweep'
 published: null
 column_slug: null

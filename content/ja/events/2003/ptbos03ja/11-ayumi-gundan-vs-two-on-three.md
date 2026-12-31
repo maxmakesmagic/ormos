@@ -2,7 +2,6 @@
 id: 09e61gct
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/11-ayumi-gundan-vs-two-on-three
 title: 'ラウンド 11: Ayumi Gundan vs Two on Three'
 published: null
 column_slug: null

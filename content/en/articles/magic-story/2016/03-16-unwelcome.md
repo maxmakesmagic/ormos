@@ -2,7 +2,6 @@
 id: 1gtsbhcx
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/03-16-unwelcome
 title: Unwelcome
 published: '2016-03-16'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 0h9stshh
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-3-stijn-cornelissen-vs-victor-van-den-broek
 title: 'Round 3: Stijn Cornelissen vs Victor van den Broek'
 published: null
 column_slug: null

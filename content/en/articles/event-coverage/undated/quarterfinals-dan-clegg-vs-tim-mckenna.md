@@ -2,7 +2,6 @@
 id: kw87py6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-dan-clegg-vs-tim-mckenna
 title: Quarterfinals - Dan Clegg vs. Tim McKenna
 published: null
 column_slug: event-coverage

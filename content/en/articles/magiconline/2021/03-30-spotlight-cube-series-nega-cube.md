@@ -2,7 +2,6 @@
 id: 2h2pdja8
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/03-30-spotlight-cube-series-nega-cube
 title: Spotlight Cube Series – Nega-Cube
 published: '2021-03-30'
 column_slug: magiconline

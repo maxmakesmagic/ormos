@@ -2,7 +2,6 @@
 id: hhxfhj6n
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/11-01-card-of-the-day-november-2006
 title: Card of the Day - November, 2006
 published: '2006-11-01'
 column_slug: cardoftheday

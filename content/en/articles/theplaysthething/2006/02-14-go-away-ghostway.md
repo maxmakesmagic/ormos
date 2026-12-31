@@ -2,7 +2,6 @@
 id: bc15vg0s
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/02-14-go-away-ghostway
 title: Go Away, Ghostway
 published: '2006-02-14'
 column_slug: theplaysthething

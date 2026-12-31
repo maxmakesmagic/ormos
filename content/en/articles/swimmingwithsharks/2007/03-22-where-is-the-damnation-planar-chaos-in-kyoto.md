@@ -2,7 +2,6 @@
 id: ma7yxnx5
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/03-22-where-is-the-damnation-planar-chaos-in-kyoto
 title: Where is the Damnation? (Planar) Chaos in Kyoto
 published: '2007-03-22'
 column_slug: swimmingwithsharks

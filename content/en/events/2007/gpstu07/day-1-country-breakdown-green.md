@@ -2,7 +2,6 @@
 id: yepeba5s
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/day-1-country-breakdown-green
 title: Day 1 Country Breakdown (Green)
 published: null
 column_slug: null

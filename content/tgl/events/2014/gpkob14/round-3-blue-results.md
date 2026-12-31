@@ -2,7 +2,6 @@
 id: 91f3evn1
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-3-blue-results
 title: ROUND 3 BLUE RESULTS
 published: '2014-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bwwv9jpn
 kind: event
 lang: de
-path: /de/events/2016/gppra16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-06-11'
 column_slug: null

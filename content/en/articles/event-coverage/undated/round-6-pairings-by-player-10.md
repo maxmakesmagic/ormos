@@ -2,7 +2,6 @@
 id: xfc6bg4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-pairings-by-player-10
 title: Round 6 Pairings (by Player)
 published: null
 column_slug: event-coverage

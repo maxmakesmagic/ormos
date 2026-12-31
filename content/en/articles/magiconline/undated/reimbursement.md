@@ -2,7 +2,6 @@
 id: vw00z0m2
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/reimbursement
 title: Reimbursement
 published: null
 column_slug: magiconline

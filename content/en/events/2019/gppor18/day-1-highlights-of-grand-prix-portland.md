@@ -2,7 +2,6 @@
 id: 1cvbencv
 kind: event
 lang: en
-path: /en/events/2019/gppor18/day-1-highlights-of-grand-prix-portland
 title: Day 1 Highlights of Grand Prix Portland
 published: '2018-12-09'
 column_slug: null

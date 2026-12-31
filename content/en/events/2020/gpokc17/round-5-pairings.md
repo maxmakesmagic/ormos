@@ -2,7 +2,6 @@
 id: dfmeskkx
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-12-09'
 column_slug: null

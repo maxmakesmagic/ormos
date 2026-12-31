@@ -2,7 +2,6 @@
 id: 5emfcxd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-back-to-beach-house-battling
 title: Back to Beach House Battling
 published: '2012-02-10'
 column_slug: event-coverage

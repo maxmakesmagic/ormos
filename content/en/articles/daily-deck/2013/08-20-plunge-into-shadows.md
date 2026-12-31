@@ -2,7 +2,6 @@
 id: 0btffks4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-20-plunge-into-shadows
 title: Plunge into Shadows
 published: '2013-08-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: be1nz0c6
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-magic-online-championship-profiles
 title: 'Feature: Magic Online Championship Profiles'
 published: '2011-11-17'
 column_slug: null

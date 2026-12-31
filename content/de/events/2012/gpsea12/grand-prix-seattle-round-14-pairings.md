@@ -2,7 +2,6 @@
 id: krnqjqah
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-14-pairings
 title: Grand Prix Seattle Round 14 Pairings
 published: '2012-03-04'
 column_slug: null

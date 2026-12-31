@@ -2,7 +2,6 @@
 id: gwb4tjsg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-09-100-card-singleton-challenge-165717810
 title: '100 Card Singleton Challenge #165717810'
 published: '2010-10-09'
 column_slug: magic-online-results

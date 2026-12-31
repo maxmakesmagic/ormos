@@ -2,7 +2,6 @@
 id: w73zn3mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-6-mark-zajdner-vs-tuomo-nieminen
 title: 'Round 6: Mark Zajdner vs. Tuomo Nieminen'
 published: '2003-08-06'
 column_slug: event-coverage

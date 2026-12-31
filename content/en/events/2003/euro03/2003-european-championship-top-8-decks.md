@@ -2,7 +2,6 @@
 id: hx8n67e9
 kind: event
 lang: en
-path: /en/events/2003/euro03/2003-european-championship-top-8-decks
 title: 2003 European Championship Top 8 Decks
 published: null
 column_slug: null

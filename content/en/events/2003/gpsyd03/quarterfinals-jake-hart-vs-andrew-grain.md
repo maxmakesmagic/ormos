@@ -2,7 +2,6 @@
 id: 5h7zm8d4
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/quarterfinals-jake-hart-vs-andrew-grain
 title: 'Quarterfinals: Jake Hart vs. Andrew Grain'
 published: null
 column_slug: null

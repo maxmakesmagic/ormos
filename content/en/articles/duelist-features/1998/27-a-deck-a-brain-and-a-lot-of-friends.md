@@ -2,7 +2,6 @@
 id: d0d820a2
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/27-a-deck-a-brain-and-a-lot-of-friends
 title: 'A Deck, a Brain, and a Lot of Friends: Many Heads Are Better Than One for Multiplayer Strategy'
 published: '1998'
 column_slug: duelist-features

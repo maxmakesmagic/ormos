@@ -2,7 +2,6 @@
 id: 86wwr9c1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-10-pongified-barbarian
 title: Pongified Barbarian
 published: '2007-04-10'
 column_slug: arcana

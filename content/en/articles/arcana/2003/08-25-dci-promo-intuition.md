@@ -2,7 +2,6 @@
 id: v1h6pyds
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-25-dci-promo-intuition
 title: DCI Promo Intuition
 published: '2003-08-25'
 column_slug: arcana

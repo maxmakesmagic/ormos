@@ -2,7 +2,6 @@
 id: 6jq8ft01
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/11-30-wallpaper-of-the-week-mirror-entity
 title: 'Wallpaper of the Week: Mirror Entity'
 published: '2007-11-30'
 column_slug: wallpapers

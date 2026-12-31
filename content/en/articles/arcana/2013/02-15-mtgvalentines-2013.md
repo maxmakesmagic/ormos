@@ -2,7 +2,6 @@
 id: y6z5k4jc
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-15-mtgvalentines-2013
 title: '#mtgvalentines 2013'
 published: '2013-02-15'
 column_slug: arcana

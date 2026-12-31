@@ -2,7 +2,6 @@
 id: avk01gvd
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-08-13'
 column_slug: null

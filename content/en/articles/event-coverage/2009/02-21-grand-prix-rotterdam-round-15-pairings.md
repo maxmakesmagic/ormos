@@ -2,7 +2,6 @@
 id: d0q9bv9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-15-pairings
 title: 'Grand-Prix Rotterdam: Round 15 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

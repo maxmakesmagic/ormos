@@ -2,7 +2,6 @@
 id: 2ym82ez0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-round-3-dashed-cunning
 title: 'Pro Tour–San Diego Round 3: Dashed Cunning'
 published: '2010-02-19'
 column_slug: event-coverage

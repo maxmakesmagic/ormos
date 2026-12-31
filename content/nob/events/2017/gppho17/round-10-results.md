@@ -2,7 +2,6 @@
 id: nawwa0fa
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-10-29'
 column_slug: null

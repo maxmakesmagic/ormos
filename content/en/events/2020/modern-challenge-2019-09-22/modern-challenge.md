@@ -2,7 +2,6 @@
 id: 63am07p5
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2019-09-22/modern-challenge
 title: Modern Challenge
 published: '2019-09-22'
 column_slug: null

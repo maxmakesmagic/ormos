@@ -2,7 +2,6 @@
 id: jfwt7r0f
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/11-13-mtg-arena-historic-rollout
 title: MTG Arena Historic Rollout
 published: '2019-11-13'
 column_slug: mtg-arena

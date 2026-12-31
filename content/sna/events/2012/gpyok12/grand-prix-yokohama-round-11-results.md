@@ -2,7 +2,6 @@
 id: 01eam72w
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-11-results
 title: Grand Prix Yokohama Round 11 Results
 published: '2012-06-24'
 column_slug: null

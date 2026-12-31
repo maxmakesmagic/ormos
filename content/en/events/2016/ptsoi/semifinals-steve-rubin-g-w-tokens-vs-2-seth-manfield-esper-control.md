@@ -2,7 +2,6 @@
 id: zrjvx62v
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/semifinals-steve-rubin-g-w-tokens-vs-2-seth-manfield-esper-control
 title: 'Semifinals: Steve Rubin (G/W Tokens) vs. (2) Seth Manfield (Esper Control)'
 published: '2016-04-24'
 column_slug: null

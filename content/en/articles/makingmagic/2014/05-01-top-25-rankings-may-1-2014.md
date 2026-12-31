@@ -2,7 +2,6 @@
 id: tv2nrra9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-01-top-25-rankings-may-1-2014
 title: 'Top 25 Rankings: May 1, 2014'
 published: '2014-05-01'
 column_slug: makingmagic

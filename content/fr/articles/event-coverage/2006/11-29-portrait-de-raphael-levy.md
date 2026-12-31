@@ -2,7 +2,6 @@
 id: 1xqvy468
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2006/11-29-portrait-de-raphael-levy
 title: Portrait de Raphaël Lévy
 published: '2006-11-29'
 column_slug: event-coverage

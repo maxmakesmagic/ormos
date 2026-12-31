@@ -2,7 +2,6 @@
 id: 1btnh779
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-23-more-intro-packs-of-alara
 title: More Intro Packs of Alara
 published: '2008-09-23'
 column_slug: arcana

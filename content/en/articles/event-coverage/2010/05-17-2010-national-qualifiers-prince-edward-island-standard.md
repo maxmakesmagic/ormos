@@ -2,7 +2,6 @@
 id: chf3x516
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-prince-edward-island-standard
 title: '2010 National Qualifiers: Prince Edward Island, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

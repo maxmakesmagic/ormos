@@ -2,7 +2,6 @@
 id: y9xncw2x
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/ironroot-chef-rules-and-judging
 title: Ironroot Chef Rules and Judging
 published: '2012-08-30'
 column_slug: null

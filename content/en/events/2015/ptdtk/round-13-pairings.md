@@ -2,7 +2,6 @@
 id: 0d20dfbx
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-04-11'
 column_slug: null

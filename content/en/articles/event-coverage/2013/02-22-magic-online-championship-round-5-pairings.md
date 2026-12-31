@@ -2,7 +2,6 @@
 id: 2w07j8x6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-5-pairings
 title: Magic Online Championship Round 5 Pairings
 published: '2013-02-22'
 column_slug: event-coverage

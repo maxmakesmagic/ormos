@@ -2,7 +2,6 @@
 id: ezn79cfg
 kind: event
 lang: en
-path: /en/events/2016/gppra16/deck-tech-miracles-with-marcus-ewaldh
 title: 'Deck Tech: Miracles with Marcus Ewaldh'
 published: '2016-06-11'
 column_slug: null

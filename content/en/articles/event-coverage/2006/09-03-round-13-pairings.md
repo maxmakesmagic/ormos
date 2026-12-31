@@ -2,7 +2,6 @@
 id: qv1empfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-13-pairings
 title: Round 13 Pairings
 published: '2006-09-03'
 column_slug: event-coverage

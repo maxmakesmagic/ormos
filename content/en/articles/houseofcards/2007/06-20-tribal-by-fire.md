@@ -2,7 +2,6 @@
 id: 48gmsqzn
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/06-20-tribal-by-fire
 title: Tribal By Fire
 published: '2007-06-20'
 column_slug: houseofcards

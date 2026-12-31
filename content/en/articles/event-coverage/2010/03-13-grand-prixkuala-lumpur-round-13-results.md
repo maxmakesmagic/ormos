@@ -2,7 +2,6 @@
 id: rr8vjnqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-13-results
 title: 'Grand Prix–Kuala Lumpur: Round 13 Results'
 published: '2010-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g6x3qbcj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/08-04-johnny-be-good
 title: Johnny Be Good
 published: '2009-08-04'
 column_slug: seriousfun

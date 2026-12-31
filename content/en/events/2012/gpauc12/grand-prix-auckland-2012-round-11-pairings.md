@@ -2,7 +2,6 @@
 id: yanw6kvg
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-round-11-pairings
 title: Grand Prix Auckland 2012 Round 11 Pairings
 published: '2012-11-03'
 column_slug: null

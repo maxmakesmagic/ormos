@@ -2,7 +2,6 @@
 id: bn0rp68g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-04-zendikar-game-day-cosmic-oasis-richmond-kentucky
 title: 'Zendikar Game Day: Cosmic Oasis, Richmond, Kentucky'
 published: '2009-11-04'
 column_slug: event-coverage

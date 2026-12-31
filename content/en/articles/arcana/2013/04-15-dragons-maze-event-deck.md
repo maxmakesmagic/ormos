@@ -2,7 +2,6 @@
 id: 8y2bgrmc
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-15-dragons-maze-event-deck
 title: Dragon's Maze Event Deck
 published: '2013-04-15'
 column_slug: arcana

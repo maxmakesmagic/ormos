@@ -2,7 +2,6 @@
 id: jvp32nte
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-20-round-3-results
 title: Round 3 Results
 published: '2006-10-20'
 column_slug: event-coverage

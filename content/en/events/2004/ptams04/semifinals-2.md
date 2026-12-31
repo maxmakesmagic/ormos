@@ -2,7 +2,6 @@
 id: y0mt9hnv
 kind: event
 lang: en
-path: /en/events/2004/ptams04/semifinals-2
 title: Semifinals
 published: null
 column_slug: null

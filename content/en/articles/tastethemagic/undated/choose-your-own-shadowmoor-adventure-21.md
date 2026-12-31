@@ -2,7 +2,6 @@
 id: dpf6cx5g
 kind: article
 lang: en
-path: /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-21
 title: Choose Your Own Shadowmoor Adventure
 published: null
 column_slug: tastethemagic

@@ -2,7 +2,6 @@
 id: y1pdxb5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-5-standings
 title: Round 5 Standings
 published: '2003-05-31'
 column_slug: event-coverage

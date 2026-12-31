@@ -2,7 +2,6 @@
 id: 43x8e4jr
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-6-team-standings
 title: '2008 World Championships: Round 6 Team Standings'
 published: null
 column_slug: null

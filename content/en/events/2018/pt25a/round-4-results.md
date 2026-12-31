@@ -2,7 +2,6 @@
 id: cf1pbm6v
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-4-results
 title: Round 4 Results
 published: '2018-08-02'
 column_slug: null

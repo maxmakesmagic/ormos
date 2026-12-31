@@ -2,7 +2,6 @@
 id: 0xaxjdj8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-02-a-renewed-devotion-to-white
 title: A Renewed Devotion to White
 published: '2013-12-02'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: qmp3ckt5
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-21-a-minute-with-marshall
 title: A Minute with Marshall
 published: '2014-06-21'
 column_slug: uncategorised

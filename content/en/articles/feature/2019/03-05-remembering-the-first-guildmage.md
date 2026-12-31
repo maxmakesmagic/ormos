@@ -2,7 +2,6 @@
 id: e6w27h1h
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-05-remembering-the-first-guildmage
 title: Remembering the First Guildmage
 published: '2019-03-05'
 column_slug: feature

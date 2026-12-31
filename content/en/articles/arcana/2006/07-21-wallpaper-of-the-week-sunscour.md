@@ -2,7 +2,6 @@
 id: 1d66q3d6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-21-wallpaper-of-the-week-sunscour
 title: 'Wallpaper of the Week: Sunscour'
 published: '2006-07-21'
 column_slug: arcana

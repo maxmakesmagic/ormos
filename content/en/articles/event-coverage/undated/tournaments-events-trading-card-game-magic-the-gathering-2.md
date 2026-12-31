@@ -2,7 +2,6 @@
 id: 9t3gv92t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2
 title: ': Tournaments & Events : Trading Card Game : Magic: The Gathering'
 published: null
 column_slug: event-coverage

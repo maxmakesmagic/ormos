@@ -2,7 +2,6 @@
 id: e054pe4d
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/10-08-city-for-sale
 title: City For Sale
 published: '2005-10-08'
 column_slug: saturdayschool

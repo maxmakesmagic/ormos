@@ -2,7 +2,6 @@
 id: 6refdk5f
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-07-25/standard-challenge
 title: Standard Challenge
 published: '2021-07-25'
 column_slug: null

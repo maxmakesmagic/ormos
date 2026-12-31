@@ -2,7 +2,6 @@
 id: 5x15qh00
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-5-pairings
 title: Round 5 Pairings
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n3ez1yzp
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-pro-tour-nice
 title: Wise Words - Pro Tour-Nice
 published: '2002-05-16'
 column_slug: null

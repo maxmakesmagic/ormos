@@ -2,7 +2,6 @@
 id: qpexfx0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-quarterfinals-josh-layne-vs-jonathon-loucks
 title: Quarterfinals - Josh Layne vs Jonathon Loucks
 published: '2010-09-12'
 column_slug: event-coverage

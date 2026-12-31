@@ -2,7 +2,6 @@
 id: dfdmt9pc
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-16-magic-online-week-preview
 title: Magic Online Week Preview
 published: '2013-12-16'
 column_slug: feature

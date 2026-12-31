@@ -2,7 +2,6 @@
 id: rcp53tx0
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/final-standings
 title: Final Standings
 published: null
 column_slug: null

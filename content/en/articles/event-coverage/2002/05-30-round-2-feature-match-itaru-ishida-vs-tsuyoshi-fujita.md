@@ -2,7 +2,6 @@
 id: kgc7bmvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-round-2-feature-match-itaru-ishida-vs-tsuyoshi-fujita
 title: 'Round 2 Feature Match: Itaru Ishida vs. Tsuyoshi Fujita'
 published: '2002-05-30'
 column_slug: event-coverage

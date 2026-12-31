@@ -2,7 +2,6 @@
 id: wbjy6n2f
 kind: event
 lang: slv
-path: /slv/events/2007/07gamedayeu/russian-magic-gameday-10th-edition-release-events
 title: Russian Magic Gameday 10th Edition Release events
 published: '2007-06-06'
 column_slug: null

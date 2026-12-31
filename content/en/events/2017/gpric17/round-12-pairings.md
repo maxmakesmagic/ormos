@@ -2,7 +2,6 @@
 id: w79yb04n
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-05-07'
 column_slug: null

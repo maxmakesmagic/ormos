@@ -2,7 +2,6 @@
 id: 74vytmtw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-30-battle-of-wits
 title: Battle of Wits
 published: '2012-07-30'
 column_slug: daily-deck

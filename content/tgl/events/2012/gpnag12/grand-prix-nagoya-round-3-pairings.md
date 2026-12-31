@@ -2,7 +2,6 @@
 id: xfrkthd1
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-3-pairings
 title: Grand Prix Nagoya Round 3 Pairings
 published: '2012-12-08'
 column_slug: null

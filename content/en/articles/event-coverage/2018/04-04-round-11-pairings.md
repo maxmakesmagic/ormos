@@ -2,7 +2,6 @@
 id: tdn1kq0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-11-pairings
 title: Round 11 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 860j17my
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-9-results
 title: Grand Prix São Paulo Round 9 Results
 published: '2012-07-21'
 column_slug: null

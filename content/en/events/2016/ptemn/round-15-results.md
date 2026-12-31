@@ -2,7 +2,6 @@
 id: 1wrvb6gj
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ht7z5rvc
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-05-20'
 column_slug: null

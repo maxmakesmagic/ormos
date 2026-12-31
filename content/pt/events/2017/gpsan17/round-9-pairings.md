@@ -2,7 +2,6 @@
 id: hd4gs6az
 kind: event
 lang: pt
-path: /pt/events/2017/gpsan17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-05-20'
 column_slug: null

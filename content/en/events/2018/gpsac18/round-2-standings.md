@@ -2,7 +2,6 @@
 id: x53efb77
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-2-standings
 title: Round 2 Standings
 published: '2018-07-18'
 column_slug: null

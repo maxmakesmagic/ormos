@@ -2,7 +2,6 @@
 id: qe8545s8
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-12-katsuhiro-mori-vs-yusuke-osaka
 title: 'Round 12: Katsuhiro Mori vs. Yusuke Osaka'
 published: null
 column_slug: null

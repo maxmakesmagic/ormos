@@ -2,7 +2,6 @@
 id: 0va0z6v2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/03-20-jersey-boys
 title: Jersey Boys
 published: '2009-03-20'
 column_slug: theweekthatwas

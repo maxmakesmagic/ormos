@@ -2,7 +2,6 @@
 id: 01b5g3qs
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-05-slivers-decklist
 title: Slivers Decklist
 published: '2009-11-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bvkg2gwy
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-09-a-players-guide-to-type-1
 title: A Player’s Guide to Type 1
 published: '2004-08-09'
 column_slug: feature

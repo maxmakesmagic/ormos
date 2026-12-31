@@ -2,7 +2,6 @@
 id: ncxead3h
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-top-modern-decks
 title: Top Modern Decks
 published: '2012-10-21'
 column_slug: feature

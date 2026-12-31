@@ -2,7 +2,6 @@
 id: vamzje0w
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-10-24/standard-league
 title: Standard League
 published: '2019-10-24'
 column_slug: null

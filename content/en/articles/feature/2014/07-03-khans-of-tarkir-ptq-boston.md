@@ -2,7 +2,6 @@
 id: gn7h5t44
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-03-khans-of-tarkir-ptq-boston
 title: Khans of Tarkir PTQ Boston
 published: '2014-07-03'
 column_slug: feature

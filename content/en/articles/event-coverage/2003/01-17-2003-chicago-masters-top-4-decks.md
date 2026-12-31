@@ -2,7 +2,6 @@
 id: fmrmc0rz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-2003-chicago-masters-top-4-decks
 title: 2003 Chicago Masters Top 4 Decks
 published: '2003-01-17'
 column_slug: event-coverage

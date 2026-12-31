@@ -2,7 +2,6 @@
 id: p50b792k
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-alejo-zagalsky-and-argentine-magic
 title: ALEJO ZAGALSKY AND ARGENTINE MAGIC
 published: '2013-12-09'
 column_slug: feature

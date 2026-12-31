@@ -2,7 +2,6 @@
 id: kxyez53y
 kind: event
 lang: en
-path: /en/events/2017/pthou/top-8-profiles
 title: Top 8 Profiles
 published: '2017-07-29'
 column_slug: null

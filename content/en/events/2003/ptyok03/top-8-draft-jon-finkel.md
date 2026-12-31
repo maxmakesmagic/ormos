@@ -2,7 +2,6 @@
 id: jn75fsbz
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/top-8-draft-jon-finkel
 title: 'Top 8 Draft: Jon Finkel'
 published: null
 column_slug: null

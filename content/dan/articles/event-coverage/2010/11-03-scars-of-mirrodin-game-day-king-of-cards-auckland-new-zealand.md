@@ -2,7 +2,6 @@
 id: 451bz5k8
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-king-of-cards-auckland-new-zealand
 title: 'Scars of Mirrodin Game Day: King of Cards, Auckland, New Zealand'
 published: '2010-11-03'
 column_slug: event-coverage

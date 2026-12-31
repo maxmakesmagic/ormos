@@ -2,7 +2,6 @@
 id: 3zf5hrb9
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 194kgpbv
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/01-01-journey-to-eternity
 title: Journey to Eternity
 published: '2018-01-01'
 column_slug: card-preview

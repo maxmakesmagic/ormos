@@ -2,7 +2,6 @@
 id: 22thcdyq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-15-pairings
 title: Round 15 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

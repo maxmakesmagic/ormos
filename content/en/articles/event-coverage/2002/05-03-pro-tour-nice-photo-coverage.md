@@ -2,7 +2,6 @@
 id: pcg6jvbt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-pro-tour-nice-photo-coverage
 title: Pro Tour Nice Photo Coverage
 published: '2002-05-03'
 column_slug: event-coverage

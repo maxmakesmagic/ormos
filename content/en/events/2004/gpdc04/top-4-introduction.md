@@ -2,7 +2,6 @@
 id: 7hjh4c22
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/top-4-introduction
 title: Top 4 Introduction
 published: null
 column_slug: null

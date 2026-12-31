@@ -2,7 +2,6 @@
 id: 3a323vj5
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/09-07-unbowed-part-3
 title: Unbowed, Part 3
 published: '2018-09-07'
 column_slug: magic-story

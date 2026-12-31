@@ -2,7 +2,6 @@
 id: 6zpbwt0e
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-17-you-make-the-card-2-mechanic-submission-agreement
 title: You Make The Card 2 - Mechanic Submission Agreement
 published: '2003-03-17'
 column_slug: feature

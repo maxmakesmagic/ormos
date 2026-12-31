@@ -2,7 +2,6 @@
 id: dwrqcvxb
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

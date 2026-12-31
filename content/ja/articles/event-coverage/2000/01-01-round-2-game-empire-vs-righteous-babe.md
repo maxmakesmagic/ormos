@@ -2,7 +2,6 @@
 id: bdhqg04a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-2-game-empire-vs-righteous-babe
 title: 'Round 2: Game Empire vs. Righteous Babe'
 published: '2000-01-01'
 column_slug: event-coverage

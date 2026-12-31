@@ -2,7 +2,6 @@
 id: 4bm0n1fv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/05-02-today-and-tomorrow
 title: Today and Tomorrow
 published: '2005-05-02'
 column_slug: makingmagic

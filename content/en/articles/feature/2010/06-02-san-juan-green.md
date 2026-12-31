@@ -2,7 +2,6 @@
 id: gq7nnv27
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-02-san-juan-green
 title: San Juan Green
 published: '2010-06-02'
 column_slug: feature

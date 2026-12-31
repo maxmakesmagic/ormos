@@ -2,7 +2,6 @@
 id: cy16d8e1
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-9-jens-krause-vs-martin-struik
 title: 'Round 9: Jens Krause vs. Martin Struik'
 published: null
 column_slug: null

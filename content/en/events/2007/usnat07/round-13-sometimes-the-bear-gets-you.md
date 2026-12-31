@@ -2,7 +2,6 @@
 id: b1wbm5d7
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-13-sometimes-the-bear-gets-you
 title: 'Round 13: Sometimes the Bear Gets You'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1w44dha1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-jan-tomcani-vs-christoph-lippert
 title: 'Round 5: Jan Tomcani vs. Christoph Lippert'
 published: null
 column_slug: event-coverage

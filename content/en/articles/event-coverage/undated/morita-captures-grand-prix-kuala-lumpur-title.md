@@ -2,7 +2,6 @@
 id: 42bwdc2g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/morita-captures-grand-prix-kuala-lumpur-title
 title: Morita captures Grand Prix Kuala Lumpur title
 published: null
 column_slug: event-coverage

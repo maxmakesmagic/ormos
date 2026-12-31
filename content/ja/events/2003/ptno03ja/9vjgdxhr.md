@@ -2,7 +2,6 @@
 id: 9vjgdxhr
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/9vjgdxhr
 title: 準々決勝での試合放棄に関するお知らせ
 published: null
 column_slug: null

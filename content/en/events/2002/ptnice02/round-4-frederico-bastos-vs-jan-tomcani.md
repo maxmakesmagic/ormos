@@ -2,7 +2,6 @@
 id: 9regbtt8
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-4-frederico-bastos-vs-jan-tomcani
 title: 'Round 4: Frederico Bastos vs. Jan Tomcani'
 published: null
 column_slug: null

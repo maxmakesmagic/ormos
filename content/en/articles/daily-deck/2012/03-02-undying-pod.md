@@ -2,7 +2,6 @@
 id: 4b0vnqbw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-02-undying-pod
 title: Undying Pod
 published: '2012-03-02'
 column_slug: daily-deck

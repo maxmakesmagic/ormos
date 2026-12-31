@@ -2,7 +2,6 @@
 id: 14xbmq0x
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/08-05-open-the-vaults
 title: Open the Vaults
 published: '2009-08-05'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: rm03tc1a
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-24-just-out-of-shot-2
 title: Just Out of Shot
 published: '2010-12-24'
 column_slug: arcana

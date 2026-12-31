@@ -2,7 +2,6 @@
 id: f20345ed
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-video-deck-tech-jason-ellis-with-mono-black-aggro
 title: 'VIDEO DECK TECH: JASON ELLIS WITH MONO-BLACK AGGRO'
 published: '2014-05-17'
 column_slug: feature

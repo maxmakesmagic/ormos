@@ -2,7 +2,6 @@
 id: hr9hnkvx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/06-14-gerrard-capashen-boots-54-yard-game-winner
 title: Gerrard Capashen Boots 54-Yard Game-Winner
 published: '2007-06-14'
 column_slug: savortheflavor

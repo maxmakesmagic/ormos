@@ -2,7 +2,6 @@
 id: ht9p6s6x
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurround-11-pairings
 title: Grand Prix-Kuala LumpurRound 11 Pairings
 published: '2000-01-01'
 column_slug: feature

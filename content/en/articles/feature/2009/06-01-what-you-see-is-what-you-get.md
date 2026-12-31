@@ -2,7 +2,6 @@
 id: 758928s5
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-what-you-see-is-what-you-get
 title: What You See Is What You Get
 published: '2009-06-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1mjz7n88
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-08-10'
 column_slug: null

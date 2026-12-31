@@ -2,7 +2,6 @@
 id: wecmdfyx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wecmdfyx
 title: レギオン・リミテッドレビュー：緑
 published: null
 column_slug: event-coverage

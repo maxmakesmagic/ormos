@@ -2,7 +2,6 @@
 id: 8hth442x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-12-results
 title: Grand Prix Kansas City Round 12 Results
 published: '2011-06-19'
 column_slug: event-coverage

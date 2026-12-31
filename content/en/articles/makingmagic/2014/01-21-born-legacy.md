@@ -2,7 +2,6 @@
 id: mcpqvaf8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-21-born-legacy
 title: Born Legacy
 published: '2014-01-21'
 column_slug: makingmagic

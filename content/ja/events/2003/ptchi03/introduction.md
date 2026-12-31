@@ -2,7 +2,6 @@
 id: 739agqze
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/introduction
 title: Introduction
 published: null
 column_slug: null

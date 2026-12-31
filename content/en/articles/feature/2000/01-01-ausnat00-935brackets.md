@@ -2,7 +2,6 @@
 id: a6vycmqh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-ausnat00-935brackets
 title: AUSNAT00-935brackets
 published: '2000-01-01'
 column_slug: feature

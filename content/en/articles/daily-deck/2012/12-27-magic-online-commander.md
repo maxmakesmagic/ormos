@@ -2,7 +2,6 @@
 id: gt0p9f6w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-27-magic-online-commander
 title: Magic Online Commander
 published: '2012-12-27'
 column_slug: daily-deck

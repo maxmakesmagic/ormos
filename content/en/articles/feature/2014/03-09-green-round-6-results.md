@@ -2,7 +2,6 @@
 id: hq17hrty
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-green-round-6-results
 title: GREEN ROUND 6 RESULTS
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: se4nxx5z
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-11-standings
 title: Grand Prix Moscow Round 11 Standings
 published: '2012-09-16'
 column_slug: null

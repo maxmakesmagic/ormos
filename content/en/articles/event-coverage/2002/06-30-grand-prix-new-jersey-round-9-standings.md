@@ -2,7 +2,6 @@
 id: 46b69ysj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grand-prix-new-jersey-round-9-standings
 title: Grand Prix New Jersey Round 9 Standings
 published: '2002-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nae7fsrk
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-kent
 title: '2004 Champs: Kent'
 published: null
 column_slug: null

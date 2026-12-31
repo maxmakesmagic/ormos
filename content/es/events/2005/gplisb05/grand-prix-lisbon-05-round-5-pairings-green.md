@@ -2,7 +2,6 @@
 id: adzz1jpm
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-5-pairings-green
 title: Grand Prix Lisbon 05 - Round 5 Pairings (Green)
 published: null
 column_slug: null

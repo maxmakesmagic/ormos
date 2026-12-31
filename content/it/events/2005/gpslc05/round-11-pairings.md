@@ -2,7 +2,6 @@
 id: mpp7d955
 kind: event
 lang: it
-path: /it/events/2005/gpslc05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

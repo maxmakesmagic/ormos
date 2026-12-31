@@ -2,7 +2,6 @@
 id: yr5aq4xy
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/top-stories-of-grand-prix-milwaukee-2018
 title: Top Stories of Grand Prix Milwaukee 2018
 published: '2018-11-19'
 column_slug: null

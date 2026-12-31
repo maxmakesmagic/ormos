@@ -2,7 +2,6 @@
 id: kc1k9pfz
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-1-results
 title: Grand Prix Anaheim Round 1 Results
 published: '2012-05-26'
 column_slug: null

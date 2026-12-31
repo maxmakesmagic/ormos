@@ -2,7 +2,6 @@
 id: tg7ktpcx
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/10-04-the-october-4-2017-update
 title: The October 4, 2017 Update
 published: '2017-10-04'
 column_slug: daily-magic-update

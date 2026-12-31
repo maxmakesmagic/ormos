@@ -2,7 +2,6 @@
 id: b6898jqj
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/06-10-aura-heights
 title: Aura Heights
 published: '2010-06-10'
 column_slug: from-the-lab

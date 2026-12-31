@@ -2,7 +2,6 @@
 id: 4ztqrypf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-twelve-results-auction-of-champions
 title: Round Twelve Results (Auction of Champions)
 published: '2000-01-01'
 column_slug: event-coverage

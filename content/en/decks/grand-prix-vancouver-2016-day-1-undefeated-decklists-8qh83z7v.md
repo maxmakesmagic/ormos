@@ -2,7 +2,6 @@
 id: 8qh83z7v
 kind: deck
 lang: en
-path: /en/decks/grand-prix-vancouver-2016-day-1-undefeated-decklists-8qh83z7v
 title: Grand Prix Vancouver 2016 Day 1 Undefeated Decklists
 published: 2016-01-31
 event_code: null

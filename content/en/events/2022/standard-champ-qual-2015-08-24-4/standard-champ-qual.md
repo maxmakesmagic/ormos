@@ -2,7 +2,6 @@
 id: ga89vp37
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2015-08-24-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-08-24'
 column_slug: null

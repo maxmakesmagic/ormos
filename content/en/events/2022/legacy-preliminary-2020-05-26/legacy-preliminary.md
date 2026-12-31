@@ -2,7 +2,6 @@
 id: b2mn4r8p
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-05-26/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-05-26'
 column_slug: null

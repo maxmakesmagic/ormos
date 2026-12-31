@@ -2,7 +2,6 @@
 id: cr81vvtr
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/top-5-moments
 title: TOP 5 MOMENTS
 published: '2017-02-19'
 column_slug: null

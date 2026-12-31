@@ -2,7 +2,6 @@
 id: 79fr9nny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-feature-match-janosch-kuhn-vs-jens-petersen
 title: 'Round 3 Feature Match: Janosch Kühn vs. Jens Petersen'
 published: '2015-09-02'
 column_slug: event-coverage

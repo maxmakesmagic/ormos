@@ -2,7 +2,6 @@
 id: a2aqa727
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-a2aqa727
 title: TOP 8 DECKLISTS
 published: 2015-10-12
 event_code: null

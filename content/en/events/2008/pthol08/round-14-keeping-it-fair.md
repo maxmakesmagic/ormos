@@ -2,7 +2,6 @@
 id: 6xjbgdmh
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-14-keeping-it-fair
 title: 'Round 14: Keeping it Fair'
 published: null
 column_slug: null

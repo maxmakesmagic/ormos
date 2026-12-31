@@ -2,7 +2,6 @@
 id: ew4eex33
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/ronde-12-florent-jeudon-contre-franck-canu
 title: 'Ronde 12: Florent Jeudon contre Franck Canu'
 published: null
 column_slug: null

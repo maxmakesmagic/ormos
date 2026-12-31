@@ -2,7 +2,6 @@
 id: frm229bm
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/quick-questions-1
 title: 'Quick Questions #1'
 published: '2015-05-16'
 column_slug: null

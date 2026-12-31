@@ -2,7 +2,6 @@
 id: 3hwjf0yz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-07-standard-rug-pod
 title: Standard RUG Pod
 published: '2012-06-07'
 column_slug: daily-deck

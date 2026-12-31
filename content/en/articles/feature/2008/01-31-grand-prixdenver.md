@@ -2,7 +2,6 @@
 id: zt4g5y95
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-31-grand-prixdenver
 title: Grand Prix–Denver
 published: '2008-01-31'
 column_slug: feature

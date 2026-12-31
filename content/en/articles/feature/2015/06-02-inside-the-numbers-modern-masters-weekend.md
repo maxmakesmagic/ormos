@@ -2,7 +2,6 @@
 id: 01qz6vq0
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-02-inside-the-numbers-modern-masters-weekend
 title: 'Inside the Numbers: Modern Masters Weekend'
 published: '2015-06-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zezxzgvz
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/08-21-magic-online-walkthrough
 title: Magic Online Walkthrough
 published: '2002-08-21'
 column_slug: magiconline

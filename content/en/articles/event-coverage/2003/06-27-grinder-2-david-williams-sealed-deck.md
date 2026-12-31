@@ -2,7 +2,6 @@
 id: qtzb10ss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-2-david-williams-sealed-deck
 title: 'Grinder 2: David Williams Sealed Deck'
 published: '2003-06-27'
 column_slug: event-coverage

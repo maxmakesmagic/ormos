@@ -2,7 +2,6 @@
 id: 6batkywx
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-4-results
 title: Grand Prix Kuala Lumpur Round 4 Results
 published: '2012-03-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ygbs55nj
 kind: event
 lang: en
-path: /en/events/2003/worlds03/quarterfinals-jeroen-remie-vs-daniel-zink
 title: 'Quarterfinals: Jeroen Remie vs. Daniel Zink'
 published: null
 column_slug: null

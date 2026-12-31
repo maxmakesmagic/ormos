@@ -2,7 +2,6 @@
 id: 549ncatc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-08-final-standings
 title: Final Standings
 published: '2005-05-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x37grnhv
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-23-odd-soldiers-for-an-even-fight
 title: Odd Soldiers for an Even Fight
 published: '2007-05-23'
 column_slug: arcana

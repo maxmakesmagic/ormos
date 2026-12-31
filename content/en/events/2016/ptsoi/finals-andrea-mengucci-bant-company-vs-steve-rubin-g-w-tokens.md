@@ -2,7 +2,6 @@
 id: 3shdngnj
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/finals-andrea-mengucci-bant-company-vs-steve-rubin-g-w-tokens
 title: 'Finals: Andrea Mengucci (Bant Company) vs. Steve Rubin (G/W Tokens)'
 published: '2016-04-24'
 column_slug: null

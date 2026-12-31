@@ -2,7 +2,6 @@
 id: 9xps4n49
 kind: event
 lang: en
-path: /en/events/2013/calgary13/grand-prix-calgary-2013-trials
 title: Grand Prix Calgary 2013 Trials
 published: null
 column_slug: null

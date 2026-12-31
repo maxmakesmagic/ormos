@@ -2,7 +2,6 @@
 id: wkts65gh
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-13-feature-match-zvi-mowshowitz-vs-kai-budde
 title: 'Round 13 Feature Match: Zvi Mowshowitz vs. Kai Budde'
 published: null
 column_slug: null

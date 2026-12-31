@@ -2,7 +2,6 @@
 id: q6bwnpkg
 kind: article
 lang: en
-path: /en/articles/adeptarticles/2003/06-04-sleight-of-hand
 title: Sleight Of Hand
 published: '2003-06-04'
 column_slug: adeptarticles

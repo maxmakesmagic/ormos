@@ -2,7 +2,6 @@
 id: ys25mrc3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-first-blood-struck-in-scars-of-mirrodin-draft
 title: First Blood Struck in Scars of Mirrodin Draft
 published: '2011-06-05'
 column_slug: event-coverage

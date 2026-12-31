@@ -2,7 +2,6 @@
 id: q65vgd7x
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/deck-tech-pyromancer-ascension-with-yuuya-watanabe
 title: 'Deck Tech: Pyromancer Ascension with Yuuya Watanabe'
 published: '2011-09-03'
 column_slug: null

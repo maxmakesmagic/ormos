@@ -2,7 +2,6 @@
 id: 2jyv9b04
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w2j3wznp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-round-6-standings-2
 title: Round 6 Standings
 published: '2010-08-20'
 column_slug: event-coverage

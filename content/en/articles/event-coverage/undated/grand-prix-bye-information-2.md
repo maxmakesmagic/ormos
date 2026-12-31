@@ -2,7 +2,6 @@
 id: h1we3zr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-bye-information-2
 title: GRAND PRIX BYE INFORMATION
 published: null
 column_slug: event-coverage

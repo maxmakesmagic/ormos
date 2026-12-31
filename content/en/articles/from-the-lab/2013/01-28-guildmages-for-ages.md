@@ -2,7 +2,6 @@
 id: a1qybmm5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/01-28-guildmages-for-ages
 title: Guildmages for Ages
 published: '2013-01-28'
 column_slug: from-the-lab

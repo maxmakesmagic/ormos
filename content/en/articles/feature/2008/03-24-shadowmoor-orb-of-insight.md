@@ -2,7 +2,6 @@
 id: x00jqzab
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-24-shadowmoor-orb-of-insight
 title: Shadowmoor Orb of Insight
 published: '2008-03-24'
 column_slug: feature

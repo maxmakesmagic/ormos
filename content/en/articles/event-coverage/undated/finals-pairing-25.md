@@ -2,7 +2,6 @@
 id: nmvbpzgq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-25
 title: Finals Pairing
 published: null
 column_slug: event-coverage

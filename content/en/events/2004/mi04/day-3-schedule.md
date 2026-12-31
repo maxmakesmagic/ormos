@@ -2,7 +2,6 @@
 id: 1m3f47cz
 kind: event
 lang: en
-path: /en/events/2004/mi04/day-3-schedule
 title: Day 3 Schedule
 published: null
 column_slug: null

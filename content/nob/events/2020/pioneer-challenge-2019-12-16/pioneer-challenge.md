@@ -2,7 +2,6 @@
 id: k7rtk9kk
 kind: event
 lang: nob
-path: /nob/events/2020/pioneer-challenge-2019-12-16/pioneer-challenge
 title: Pioneer Challenge
 published: '2019-12-16'
 column_slug: null

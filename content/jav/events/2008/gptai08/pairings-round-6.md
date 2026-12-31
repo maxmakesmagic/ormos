@@ -2,7 +2,6 @@
 id: vvsteqn3
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-6
 title: Pairings Round 6
 published: '2008-11-27'
 column_slug: null

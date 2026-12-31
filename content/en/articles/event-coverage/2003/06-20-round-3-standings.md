@@ -2,7 +2,6 @@
 id: epmhnrha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-3-standings
 title: Round 3 Standings
 published: '2003-06-20'
 column_slug: event-coverage

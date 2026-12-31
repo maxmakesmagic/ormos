@@ -2,7 +2,6 @@
 id: vqqamcb9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-results-by-player-6
 title: Round 14 Results (by Player)
 published: null
 column_slug: event-coverage

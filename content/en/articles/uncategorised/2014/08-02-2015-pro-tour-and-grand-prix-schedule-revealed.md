@@ -2,7 +2,6 @@
 id: 71k25zpa
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-02-2015-pro-tour-and-grand-prix-schedule-revealed
 title: 2015 PRO TOUR AND GRAND PRIX SCHEDULE REVEALED
 published: '2014-08-02'
 column_slug: uncategorised

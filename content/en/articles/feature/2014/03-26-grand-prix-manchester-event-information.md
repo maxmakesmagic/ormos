@@ -2,7 +2,6 @@
 id: gfc2tdev
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-26-grand-prix-manchester-event-information
 title: Grand Prix Manchester Event Information
 published: '2014-03-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w6m196nr
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-20-the-champion
 title: The Champion
 published: '2014-06-20'
 column_slug: arcana

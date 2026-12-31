@@ -2,7 +2,6 @@
 id: 5c7731e4
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-04-evolving-eventide
 title: Evolving Eventide
 published: '2008-08-04'
 column_slug: feature

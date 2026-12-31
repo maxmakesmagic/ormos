@@ -2,7 +2,6 @@
 id: 83qq60fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-unexpectedly-undefeated
 title: Unexpectedly Undefeated
 published: '2015-12-18'
 column_slug: event-coverage

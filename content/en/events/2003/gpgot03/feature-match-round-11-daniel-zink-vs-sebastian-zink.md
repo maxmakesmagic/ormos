@@ -2,7 +2,6 @@
 id: 93hany66
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-11-daniel-zink-vs-sebastian-zink
 title: 'Feature Match Round 11: Daniel Zink vs. Sebastian Zink'
 published: null
 column_slug: null

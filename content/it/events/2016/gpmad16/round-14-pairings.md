@@ -2,7 +2,6 @@
 id: d8cwtwsr
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-12-04'
 column_slug: null

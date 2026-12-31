@@ -2,7 +2,6 @@
 id: r57wss6b
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/catching-up-with-the-top-25
 title: Catching up with the Top 25
 published: '2015-05-16'
 column_slug: null

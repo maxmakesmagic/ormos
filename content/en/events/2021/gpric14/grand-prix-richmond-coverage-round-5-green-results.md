@@ -2,7 +2,6 @@
 id: 49bfdnty
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-5-green-results
 title: Grand Prix Richmond Coverage Round 5 Green Results
 published: '2014-03-08'
 column_slug: null

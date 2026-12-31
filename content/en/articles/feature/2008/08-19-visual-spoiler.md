@@ -2,7 +2,6 @@
 id: n2hevas3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-visual-spoiler
 title: Visual Spoiler
 published: '2008-08-19'
 column_slug: feature

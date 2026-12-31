@@ -2,7 +2,6 @@
 id: hqmpa16m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-4-results
 title: ROUND 4 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

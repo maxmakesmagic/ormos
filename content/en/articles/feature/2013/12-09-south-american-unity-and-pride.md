@@ -2,7 +2,6 @@
 id: y3c4ssyc
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-south-american-unity-and-pride
 title: SOUTH AMERICAN UNITY AND PRIDE
 published: '2013-12-09'
 column_slug: feature

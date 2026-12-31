@@ -2,7 +2,6 @@
 id: w9yhd2w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-21-world-championships-report-part-1
 title: World Championships Report, Part 1
 published: '2003-08-21'
 column_slug: event-coverage

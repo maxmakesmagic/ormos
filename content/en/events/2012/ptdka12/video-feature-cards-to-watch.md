@@ -2,7 +2,6 @@
 id: 95t3nced
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2012-02-09'
 column_slug: null

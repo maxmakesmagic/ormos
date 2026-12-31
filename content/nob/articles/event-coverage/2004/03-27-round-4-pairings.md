@@ -2,7 +2,6 @@
 id: deja4yrb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/03-27-round-4-pairings
 title: Round 4 Pairings
 published: '2004-03-27'
 column_slug: event-coverage

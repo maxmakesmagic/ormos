@@ -2,7 +2,6 @@
 id: jaq5kr98
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-13-ben-stark-vs-mike-pustilnik
 title: 'Round 13: Ben Stark vs. Mike Pustilnik'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5dea9qpg
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-5dea9qpg
 title: Grand Prix Trial Winning Decklists
 published: 2018-08-18
 event_code: null

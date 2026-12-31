@@ -2,7 +2,6 @@
 id: gbp0ssxz
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-10-09'
 column_slug: null

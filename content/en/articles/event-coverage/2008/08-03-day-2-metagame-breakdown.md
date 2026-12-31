@@ -2,7 +2,6 @@
 id: bm3fs094
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-03-day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2008-08-03'
 column_slug: event-coverage

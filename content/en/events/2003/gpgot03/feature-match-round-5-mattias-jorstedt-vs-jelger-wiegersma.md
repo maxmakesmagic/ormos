@@ -2,7 +2,6 @@
 id: xydmzn2t
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-5-mattias-jorstedt-vs-jelger-wiegersma
 title: 'Feature Match Round 5: Mattias Jorstedt vs. Jelger Wiegersma'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ste9z71b
 kind: event
 lang: en
-path: /en/events/2003/sd04/pro-tour-san-diego-artist-tom-baxa
 title: 'Pro Tour San Diego Artist: Tom Baxa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ves5d12d
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-4-patrick-cox-vs-david-ochoa
 title: 'ROUND 4: PATRICK COX VS. DAVID OCHOA'
 published: '2014-08-02'
 column_slug: null

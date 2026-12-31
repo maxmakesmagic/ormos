@@ -2,7 +2,6 @@
 id: tegsfqsp
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/2-vs
 title: ラウンド 2 中村聡 vs. 信下淳
 published: '2002-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gvsq9py7
 kind: article
 lang: en
-path: /en/articles/announcements/2020/05-18-may-18-2020-banned-and-restricted-announcement
 title: May 18, 2020 Banned and Restricted Announcement
 published: '2020-05-18'
 column_slug: announcements

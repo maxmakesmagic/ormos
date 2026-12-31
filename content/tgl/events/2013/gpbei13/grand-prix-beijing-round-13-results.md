@@ -2,7 +2,6 @@
 id: 19wnrptg
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-13-results
 title: Grand Prix Beijing Round 13 Results
 published: '2013-05-12'
 column_slug: null

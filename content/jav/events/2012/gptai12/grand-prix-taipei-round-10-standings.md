@@ -2,7 +2,6 @@
 id: pge8wnmz
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-10-standings
 title: Grand Prix Taipei Round 10 Standings
 published: '2012-11-25'
 column_slug: null

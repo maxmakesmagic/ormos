@@ -2,7 +2,6 @@
 id: aq87jept
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-8-feature-match-rich-hoaen-vs-noah-long
 title: 'Round 8: Feature Match - Rich Hoaen vs. Noah Long'
 published: '2011-08-20'
 column_slug: event-coverage

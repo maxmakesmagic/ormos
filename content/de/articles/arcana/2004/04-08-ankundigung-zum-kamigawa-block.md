@@ -2,7 +2,6 @@
 id: jpgv4fw2
 kind: article
 lang: de
-path: /de/articles/arcana/2004/04-08-ankundigung-zum-kamigawa-block
 title: Ankündigung zum Kamigawa Block
 published: '2004-04-08'
 column_slug: arcana

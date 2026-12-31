@@ -2,7 +2,6 @@
 id: 62a6mfga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-16-want-instant-notification-when-your-dci-information-is-updated
 title: Want Instant Notification When Your DCI Information is Updated?
 published: '2004-03-16'
 column_slug: event-coverage

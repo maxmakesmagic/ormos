@@ -2,7 +2,6 @@
 id: 6emwp3k2
 kind: event
 lang: en
-path: /en/events/2014/gpla14/the-perfect-timing
 title: THE PERFECT TIMING
 published: '2014-10-19'
 column_slug: null

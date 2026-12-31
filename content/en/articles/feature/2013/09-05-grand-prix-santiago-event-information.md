@@ -2,7 +2,6 @@
 id: hxnm6r76
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-05-grand-prix-santiago-event-information
 title: Grand Prix Santiago Event Information
 published: '2013-09-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2rt7a49s
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/draft-2-pod-2-dirk-hein
 title: 'Draft 2, Pod 2: Dirk Hein'
 published: null
 column_slug: null

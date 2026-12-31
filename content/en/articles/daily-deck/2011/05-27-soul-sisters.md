@@ -2,7 +2,6 @@
 id: tceyn9fc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-27-soul-sisters
 title: Soul Sisters
 published: '2011-05-27'
 column_slug: daily-deck

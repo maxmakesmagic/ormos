@@ -2,7 +2,6 @@
 id: 80g7ve6f
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2015/08-19-walking-the-planes-episode-33-at-pro-tour-magic-origins-ignition
 title: 'Walking the Planes, Episode 33 at Pro Tour Magic Origins: "Ignition"'
 published: '2015-08-19'
 column_slug: walking-the-planes

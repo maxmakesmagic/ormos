@@ -2,7 +2,6 @@
 id: a416bcz6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/01-16-going-for-gold-in-2009
 title: Going for Gold in 2009
 published: '2009-01-16'
 column_slug: theweekthatwas

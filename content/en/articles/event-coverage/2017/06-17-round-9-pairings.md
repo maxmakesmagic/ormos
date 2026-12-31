@@ -2,7 +2,6 @@
 id: 8emme4e8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

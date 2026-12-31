@@ -2,7 +2,6 @@
 id: wmrv69rb
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2015/12-16-round-1-pairings-by-player
 title: Round 1 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

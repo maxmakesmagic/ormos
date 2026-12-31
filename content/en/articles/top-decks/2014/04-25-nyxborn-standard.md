@@ -2,7 +2,6 @@
 id: djxfra8d
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-25-nyxborn-standard
 title: Nyxborn Standard
 published: '2014-04-25'
 column_slug: top-decks

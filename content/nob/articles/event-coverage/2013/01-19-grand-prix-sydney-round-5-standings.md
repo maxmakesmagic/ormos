@@ -2,7 +2,6 @@
 id: 37anzys5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-19-grand-prix-sydney-round-5-standings
 title: Grand Prix Sydney Round 5 Standings
 published: '2013-01-19'
 column_slug: event-coverage

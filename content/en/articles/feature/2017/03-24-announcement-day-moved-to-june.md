@@ -2,7 +2,6 @@
 id: dc558cz1
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-24-announcement-day-moved-to-june
 title: Announcement Day Moved to June
 published: '2017-03-24'
 column_slug: feature

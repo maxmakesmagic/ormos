@@ -2,7 +2,6 @@
 id: agatm0ph
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/05-07-magic-online-championship-series-2009-season-i
 title: Magic Online Championship Series - 2009 Season I
 published: '2009-05-07'
 column_slug: magic-online-results

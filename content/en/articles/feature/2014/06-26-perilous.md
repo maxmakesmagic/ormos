@@ -2,7 +2,6 @@
 id: s41e9y4k
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-26-perilous
 title: Perilous!
 published: '2014-06-26'
 column_slug: feature

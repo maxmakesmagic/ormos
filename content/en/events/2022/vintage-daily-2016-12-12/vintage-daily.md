@@ -2,7 +2,6 @@
 id: jr5ee6f9
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2016-12-12/vintage-daily
 title: Vintage Daily
 published: '2016-12-12'
 column_slug: null

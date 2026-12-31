@@ -2,7 +2,6 @@
 id: s750c51e
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/03-30-spanning-the-world-magic-cup
 title: Spanning the World Magic Cup
 published: '2012-03-30'
 column_slug: theweekthatwas

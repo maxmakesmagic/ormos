@@ -2,7 +2,6 @@
 id: rc6359mt
 kind: event
 lang: en
-path: /en/events/2003/gpams03/whos-who
 title: Who's Who
 published: null
 column_slug: null

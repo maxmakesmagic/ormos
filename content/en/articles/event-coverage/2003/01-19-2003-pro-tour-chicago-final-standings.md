@@ -2,7 +2,6 @@
 id: ss3x22kx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-2003-pro-tour-chicago-final-standings
 title: 2003 Pro Tour Chicago Final Standings
 published: '2003-01-19'
 column_slug: event-coverage

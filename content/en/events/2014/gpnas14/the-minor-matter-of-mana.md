@@ -2,7 +2,6 @@
 id: 94apzf6t
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/the-minor-matter-of-mana
 title: THE MINOR MATTER OF MANA
 published: '2014-11-01'
 column_slug: null

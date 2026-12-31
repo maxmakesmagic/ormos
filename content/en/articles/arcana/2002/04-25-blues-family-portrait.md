@@ -2,7 +2,6 @@
 id: 4wwgjqxm
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-25-blues-family-portrait
 title: Blue's family portrait
 published: '2002-04-25'
 column_slug: arcana

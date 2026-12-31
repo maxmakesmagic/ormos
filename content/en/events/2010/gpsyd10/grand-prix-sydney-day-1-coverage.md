@@ -2,7 +2,6 @@
 id: 213yn21s
 kind: event
 lang: en
-path: /en/events/2010/gpsyd10/grand-prix-sydney-day-1-coverage
 title: 'Grand-Prix Sydney: Day 1 Coverage'
 published: '2010-10-09'
 column_slug: null

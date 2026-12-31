@@ -2,7 +2,6 @@
 id: pa7a059c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-7-results
 title: Round 7 Results
 published: '2004-07-24'
 column_slug: event-coverage

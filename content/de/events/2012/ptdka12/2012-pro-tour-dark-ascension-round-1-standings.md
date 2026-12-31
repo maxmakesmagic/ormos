@@ -2,7 +2,6 @@
 id: 8q7n2ph3
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-1-standings
 title: 2012 Pro Tour Dark Ascension Round 1 Standings
 published: '2012-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0vwg28th
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/make-it-three
 title: Make it Three!
 published: null
 column_slug: event-coverage

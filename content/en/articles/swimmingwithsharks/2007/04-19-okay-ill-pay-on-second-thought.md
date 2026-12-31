@@ -2,7 +2,6 @@
 id: xh33aqnr
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/04-19-okay-ill-pay-on-second-thought
 title: Okay, I'll Pay! On Second Thought...
 published: '2007-04-19'
 column_slug: swimmingwithsharks

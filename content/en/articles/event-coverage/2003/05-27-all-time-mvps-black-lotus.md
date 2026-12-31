@@ -2,7 +2,6 @@
 id: sxnb3ar7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-27-all-time-mvps-black-lotus
 title: 'All-Time MVPs: Black Lotus'
 published: '2003-05-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: htc6ktrj
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-17-werewolves-in-legacy
 title: Werewolves in Legacy
 published: '2013-04-17'
 column_slug: feature

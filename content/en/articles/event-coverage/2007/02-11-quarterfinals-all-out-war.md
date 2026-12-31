@@ -2,7 +2,6 @@
 id: vzr70f7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-quarterfinals-all-out-war
 title: 'Quarterfinals: All-Out War'
 published: '2007-02-11'
 column_slug: event-coverage

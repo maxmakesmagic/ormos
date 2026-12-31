@@ -2,7 +2,6 @@
 id: fjvrjepz
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-07-soratami-in-art-2
 title: Soratami in Art
 published: '2004-10-07'
 column_slug: arcana

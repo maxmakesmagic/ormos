@@ -2,7 +2,6 @@
 id: rx2geev6
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-round-10-pairings
 title: Grand Prix Auckland 2012 Round 10 Pairings
 published: '2012-11-03'
 column_slug: null

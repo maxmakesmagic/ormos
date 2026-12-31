@@ -2,7 +2,6 @@
 id: pfa4m22a
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-03-wallpaper-of-the-week-azumi-the-last-visitor-and-skyfire-kirin
 title: 'Wallpaper of the Week: Azumi, the Last Visitor and Skyfire Kirin'
 published: '2005-06-03'
 column_slug: feature

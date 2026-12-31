@@ -2,7 +2,6 @@
 id: 1a6r379w
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-10-archenemy-scorch-the-world-with-dragonfire
 title: 'Archenemy : Scorch the World with Dragonfire'
 published: '2010-06-10'
 column_slug: arcana

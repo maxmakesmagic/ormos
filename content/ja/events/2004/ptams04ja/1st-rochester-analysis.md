@@ -2,7 +2,6 @@
 id: s7bsqn2a
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/1st-rochester-analysis
 title: '1st Rochester Analysis:'
 published: null
 column_slug: null

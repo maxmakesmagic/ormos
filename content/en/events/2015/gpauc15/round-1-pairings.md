@@ -2,7 +2,6 @@
 id: awjtj6yz
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-03-15'
 column_slug: null

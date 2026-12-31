@@ -2,7 +2,6 @@
 id: w5p42qej
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-results-round-1
 title: Results Round 1
 published: '2012-02-10'
 column_slug: event-coverage

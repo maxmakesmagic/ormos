@@ -2,7 +2,6 @@
 id: h4zb1njn
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/10-13-zendikar-release-events
 title: Zendikar Release Events
 published: '2009-10-13'
 column_slug: magiconline

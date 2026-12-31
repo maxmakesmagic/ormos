@@ -2,7 +2,6 @@
 id: bvn67km0
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/quick-questions
 title: QUICK QUESTIONS
 published: '2014-11-16'
 column_slug: null

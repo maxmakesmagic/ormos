@@ -2,7 +2,6 @@
 id: 06yya347
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-07-behind-the-scenes-of-streets-of-new-capennas-stylish-booster-fun
 title: Behind the Scenes of Streets of New Capenna's Stylish Booster Fun
 published: '2022-04-07'
 column_slug: feature

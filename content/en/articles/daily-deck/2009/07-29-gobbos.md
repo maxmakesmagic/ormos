@@ -2,7 +2,6 @@
 id: dx4fpa3v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-29-gobbos
 title: Gobbos
 published: '2009-07-29'
 column_slug: daily-deck

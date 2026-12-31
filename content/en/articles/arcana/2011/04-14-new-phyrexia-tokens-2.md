@@ -2,7 +2,6 @@
 id: v43enmf7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-14-new-phyrexia-tokens-2
 title: New Phyrexia Tokens
 published: '2011-04-14'
 column_slug: arcana

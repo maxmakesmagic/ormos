@@ -2,7 +2,6 @@
 id: h1gs4ap3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-worlds-2009-round-11-what-a-kicking
 title: 'Worlds 2009 Round 11: What a Kicking'
 published: '2009-11-20'
 column_slug: event-coverage

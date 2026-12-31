@@ -2,7 +2,6 @@
 id: e99z85vz
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-07-03'
 column_slug: null

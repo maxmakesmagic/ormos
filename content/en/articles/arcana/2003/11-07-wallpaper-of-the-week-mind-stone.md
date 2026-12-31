@@ -2,7 +2,6 @@
 id: 1ekdwg3r
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-07-wallpaper-of-the-week-mind-stone
 title: 'Wallpaper of the Week: Mind Stone'
 published: '2003-11-07'
 column_slug: arcana

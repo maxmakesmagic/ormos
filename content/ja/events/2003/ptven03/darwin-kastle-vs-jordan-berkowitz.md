@@ -2,7 +2,6 @@
 id: bzj4jmgc
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/darwin-kastle-vs-jordan-berkowitz
 title: Darwin Kastle vs. Jordan Berkowitz
 published: null
 column_slug: null

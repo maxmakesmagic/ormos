@@ -2,7 +2,6 @@
 id: 9rvhqcqj
 kind: article
 lang: it
-path: /it/articles/feature/2003/10-09-mirrodin-immagine
 title: Mirrodin Immagine
 published: '2003-10-09'
 column_slug: feature

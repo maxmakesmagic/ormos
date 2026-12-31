@@ -2,7 +2,6 @@
 id: hcbxrk0r
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-09-onslaught-product-images
 title: Onslaught product images
 published: '2002-09-09'
 column_slug: arcana

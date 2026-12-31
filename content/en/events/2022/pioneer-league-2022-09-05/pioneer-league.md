@@ -2,7 +2,6 @@
 id: rxadba7x
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-09-05/pioneer-league
 title: Pioneer League
 published: '2022-09-05'
 column_slug: null

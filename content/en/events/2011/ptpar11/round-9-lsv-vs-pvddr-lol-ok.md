@@ -2,7 +2,6 @@
 id: 4npg9kxq
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-9-lsv-vs-pvddr-lol-ok
 title: 'Round 9: LSV VS PVDDR? LOL, OK'
 published: '2011-02-10'
 column_slug: null

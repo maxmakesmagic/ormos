@@ -2,7 +2,6 @@
 id: 8xm29k6t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/02-13-developing-manifest
 title: Developing Manifest
 published: '2015-02-13'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: za59syv8
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/11-08-the-november-8-2017-update
 title: The November 8, 2017 Update
 published: '2017-11-08'
 column_slug: daily-magic-update

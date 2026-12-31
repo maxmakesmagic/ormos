@@ -2,7 +2,6 @@
 id: pyn0qjds
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-24-decks-of-the-week-8-17-2012
 title: 'Decks of the Week: 8/17/2012'
 published: '2012-08-24'
 column_slug: feature

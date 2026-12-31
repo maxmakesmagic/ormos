@@ -2,7 +2,6 @@
 id: yhgtdwe1
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-20-addressing-concerns-about-wpn-stores-in-europe
 title: Addressing concerns about WPN stores in Europe
 published: '2016-05-20'
 column_slug: feature

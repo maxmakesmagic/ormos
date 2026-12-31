@@ -2,7 +2,6 @@
 id: 8fm7sb0q
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-06-the-next-chapter-for-magic-esports
 title: 'The Next Chapter for Magic: Esports'
 published: '2018-12-06'
 column_slug: feature

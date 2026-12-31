@@ -2,7 +2,6 @@
 id: 7174zy07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-24-grand-prix-san-antonio-round-4-pairings
 title: Grand Prix San Antonio Round 4 Pairings
 published: '2012-11-24'
 column_slug: event-coverage

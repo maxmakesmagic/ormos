@@ -2,7 +2,6 @@
 id: s69ry9mm
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-7
 title: Standings Round 7
 published: '2008-09-13'
 column_slug: null

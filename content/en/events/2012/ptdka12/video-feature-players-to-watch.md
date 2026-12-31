@@ -2,7 +2,6 @@
 id: 4ek1de0h
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2012-02-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zdtgstdr
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/one-minute-with-justin-west
 title: One Minute With Justin West
 published: null
 column_slug: null

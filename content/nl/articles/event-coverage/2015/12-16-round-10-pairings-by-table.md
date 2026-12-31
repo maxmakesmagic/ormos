@@ -2,7 +2,6 @@
 id: 0qz5a4sy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-16-round-10-pairings-by-table
 title: Round 10 Pairings by Table
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y5981vc3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-06-standard-blue-red-ensoul-artifact
 title: Standard Blue-Red Ensoul Artifact
 published: '2015-08-06'
 column_slug: daily-deck

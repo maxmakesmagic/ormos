@@ -2,7 +2,6 @@
 id: jqpn0zh3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/standard-part2
 title: 'Standard : ステロイド Part2'
 published: null
 column_slug: event-coverage

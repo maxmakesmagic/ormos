@@ -2,7 +2,6 @@
 id: 7egbt54c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-new-orleans-day-one
 title: Grand Prix New Orleans Day One
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2mp83qtg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-6-mark-ziegner-vs-victor-van-den-broek
 title: 'Round 6: Mark Ziegner vs. Victor van den Broek'
 published: '2002-11-30'
 column_slug: event-coverage

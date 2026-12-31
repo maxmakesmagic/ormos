@@ -2,7 +2,6 @@
 id: bmy5z9c3
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-10-standings
 title: Pro Tour Paris Round 10 Standings
 published: '2011-02-11'
 column_slug: null

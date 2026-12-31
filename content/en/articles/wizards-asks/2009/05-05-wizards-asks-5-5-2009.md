@@ -2,7 +2,6 @@
 id: yjf0v2va
 kind: article
 lang: en
-path: /en/articles/wizards-asks/2009/05-05-wizards-asks-5-5-2009
 title: 'Wizards Asks: 5/5/2009'
 published: '2009-05-05'
 column_slug: wizards-asks

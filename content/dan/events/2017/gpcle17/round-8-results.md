@@ -2,7 +2,6 @@
 id: xazycjaf
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-06-24'
 column_slug: null

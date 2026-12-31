@@ -2,7 +2,6 @@
 id: 7cs33day
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

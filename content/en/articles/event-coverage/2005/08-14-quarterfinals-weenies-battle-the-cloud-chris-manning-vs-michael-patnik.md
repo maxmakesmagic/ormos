@@ -2,7 +2,6 @@
 id: v7mgfgdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-quarterfinals-weenies-battle-the-cloud-chris-manning-vs-michael-patnik
 title: 'Quarterfinals: Weenies Battle the Cloud:Chris Manning vs. Michael Patnik'
 published: '2005-08-14'
 column_slug: event-coverage

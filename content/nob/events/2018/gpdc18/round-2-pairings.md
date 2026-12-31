@@ -2,7 +2,6 @@
 id: kjn586p0
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-05-24'
 column_slug: null

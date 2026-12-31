@@ -2,7 +2,6 @@
 id: yd1b79ft
 kind: event
 lang: uzb
-path: /uzb/events/2007/gpath06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

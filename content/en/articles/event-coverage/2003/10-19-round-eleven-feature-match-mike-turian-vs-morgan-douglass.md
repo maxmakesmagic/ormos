@@ -2,7 +2,6 @@
 id: s4yyt70t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-eleven-feature-match-mike-turian-vs-morgan-douglass
 title: 'Round Eleven Feature Match: Mike Turian vs. Morgan Douglass'
 published: '2003-10-19'
 column_slug: event-coverage

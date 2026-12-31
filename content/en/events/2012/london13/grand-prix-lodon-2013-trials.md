@@ -2,7 +2,6 @@
 id: t4wp196k
 kind: event
 lang: en
-path: /en/events/2012/london13/grand-prix-lodon-2013-trials
 title: Grand Prix Lodon 2013 Trials
 published: null
 column_slug: null

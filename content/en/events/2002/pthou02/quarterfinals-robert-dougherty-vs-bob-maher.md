@@ -2,7 +2,6 @@
 id: 0ec05k4j
 kind: event
 lang: en
-path: /en/events/2002/pthou02/quarterfinals-robert-dougherty-vs-bob-maher
 title: 'Quarterfinals: Robert Dougherty vs. Bob Maher'
 published: null
 column_slug: null

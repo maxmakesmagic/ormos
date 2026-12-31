@@ -2,7 +2,6 @@
 id: qae2aryp
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-02-10/vintage-challenge
 title: Vintage Challenge
 published: '2019-02-10'
 column_slug: null

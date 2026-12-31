@@ -2,7 +2,6 @@
 id: xbpzmt3p
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/06-16-flavor-draft
 title: Flavor Draft
 published: '2015-06-16'
 column_slug: my-favorite-flavor

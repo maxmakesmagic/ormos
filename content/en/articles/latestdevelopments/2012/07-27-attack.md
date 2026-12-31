@@ -2,7 +2,6 @@
 id: r1zkkqdv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/07-27-attack
 title: Attack!
 published: '2012-07-27'
 column_slug: latestdevelopments

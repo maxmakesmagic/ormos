@@ -2,7 +2,6 @@
 id: gwqbg8sh
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/11-13-shamans-trounce
 title: Shamans Trounce
 published: '2008-11-13'
 column_slug: buildingonabudget

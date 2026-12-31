@@ -2,7 +2,6 @@
 id: 6h1h113v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-12-pairings
 title: Round 12 Pairings
 published: '2010-09-04'
 column_slug: event-coverage

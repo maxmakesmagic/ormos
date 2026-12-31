@@ -2,7 +2,6 @@
 id: qyywwvhk
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mocs-final-steps-showcase-opens-mocs-leaderboard
 title: MOCS FINAL STEPS – Showcase Opens & MOCS Leaderboard
 published: null
 column_slug: magiconline

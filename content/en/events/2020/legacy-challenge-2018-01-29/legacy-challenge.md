@@ -2,7 +2,6 @@
 id: 9ym2hysf
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-01-29/legacy-challenge
 title: Legacy Challenge
 published: '2018-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9cctvcbt
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/07-31-double-masters
 title: Double Masters
 published: '2020-07-31'
 column_slug: card-image-gallery

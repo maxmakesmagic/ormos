@@ -2,7 +2,6 @@
 id: vcvr7ys2
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-new-jersey-standard
 title: '2010 National Qualifiers: New Jersey, Standard'
 published: null
 column_slug: null

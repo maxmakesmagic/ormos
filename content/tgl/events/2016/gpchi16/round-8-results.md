@@ -2,7 +2,6 @@
 id: jh47f1m4
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-11-26'
 column_slug: null

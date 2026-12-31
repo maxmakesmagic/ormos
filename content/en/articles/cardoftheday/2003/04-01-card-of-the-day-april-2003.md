@@ -2,7 +2,6 @@
 id: td7rx36a
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/04-01-card-of-the-day-april-2003
 title: Card of the Day - April, 2003
 published: '2003-04-01'
 column_slug: cardoftheday

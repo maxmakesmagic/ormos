@@ -2,7 +2,6 @@
 id: r69eja5s
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-24-round-4-pairings
 title: Round 4 Pairings
 published: '2004-07-24'
 column_slug: event-coverage

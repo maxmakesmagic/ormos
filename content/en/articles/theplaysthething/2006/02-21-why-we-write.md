@@ -2,7 +2,6 @@
 id: b0ayh83v
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/02-21-why-we-write
 title: Why We Write
 published: '2006-02-21'
 column_slug: theplaysthething

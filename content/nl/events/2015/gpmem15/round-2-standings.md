@@ -2,7 +2,6 @@
 id: nsrdyf57
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-02-21'
 column_slug: null

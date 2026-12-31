@@ -2,7 +2,6 @@
 id: t7f3vemr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-rodrigo-j-carvalho-constanza-vs-sergio-longo-junior
 title: 'Round 3 Feature Match: Rodrigo J. Carvalho Constanza vs. Sergio Longo Junior'
 published: null
 column_slug: event-coverage

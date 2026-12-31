@@ -2,7 +2,6 @@
 id: nfbd39mv
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-14-of-gods-and-monsters
 title: Of Gods and Monsters
 published: '2014-02-14'
 column_slug: top-decks

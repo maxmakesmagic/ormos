@@ -2,7 +2,6 @@
 id: aqaj65q6
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zaz77ymf
 kind: event
 lang: en
-path: /en/events/2016/standard-ptq-2016-03-06/standard-ptq
 title: Standard PTQ
 published: '2016-03-06'
 column_slug: null

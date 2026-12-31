@@ -2,7 +2,6 @@
 id: pj2e3vt1
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/05-24-magic-online-announcements-may-24-2022
 title: Magic Online Announcements, May 24, 2022
 published: '2022-05-24'
 column_slug: magiconline

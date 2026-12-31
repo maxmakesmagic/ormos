@@ -2,7 +2,6 @@
 id: thhkx8ts
 kind: event
 lang: it
-path: /it/events/2004/itnat04/primo-giorno-conclusioni
 title: 'Primo giorno: Conclusioni'
 published: null
 column_slug: null

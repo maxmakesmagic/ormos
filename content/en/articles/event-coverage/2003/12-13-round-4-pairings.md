@@ -2,7 +2,6 @@
 id: jzeg615y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-4-pairings
 title: Round 4 Pairings
 published: '2003-12-13'
 column_slug: event-coverage

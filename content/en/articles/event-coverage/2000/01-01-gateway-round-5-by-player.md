@@ -2,7 +2,6 @@
 id: j1qkan0z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-by-player
 title: Gateway Round 5 (By Player)
 published: '2000-01-01'
 column_slug: event-coverage

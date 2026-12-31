@@ -2,7 +2,6 @@
 id: ba6dp2am
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-7-takayuki-nagaoka-vs-shinsuke-hayashi
 title: 'Round 7: Takayuki Nagaoka vs. Shinsuke Hayashi'
 published: '2003-08-22'
 column_slug: event-coverage

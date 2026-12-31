@@ -2,7 +2,6 @@
 id: k582vys1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-milwaukee-2018
 title: Grand Prix Milwaukee 2018
 published: null
 column_slug: event-coverage

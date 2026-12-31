@@ -2,7 +2,6 @@
 id: axc7tj3b
 kind: event
 lang: en
-path: /en/events/2015/cc15/magic-online-battle-for-zendikar-draft
 title: Magic Online Battle for Zendikar Draft
 published: '2015-09-20'
 column_slug: null

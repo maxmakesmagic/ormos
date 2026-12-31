@@ -2,7 +2,6 @@
 id: dep7m6bh
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-5-results-by-table
 title: Round 5 Results By Table
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: th3pnxe4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-mike-pustilnik-and-bob-maher
 title: 'Draft 2: Mike Pustilnik and Bob Maher'
 published: '2000-01-01'
 column_slug: event-coverage

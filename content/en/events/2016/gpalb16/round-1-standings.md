@@ -2,7 +2,6 @@
 id: k7vfwwc3
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-04-16'
 column_slug: null

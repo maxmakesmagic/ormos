@@ -2,7 +2,6 @@
 id: b2b568t2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-25-standard-daily-98271010
 title: 'Standard Daily #98271010'
 published: '2010-02-25'
 column_slug: magic-online-results

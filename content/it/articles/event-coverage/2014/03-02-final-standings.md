@@ -2,7 +2,6 @@
 id: 81r3n4r7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-02-final-standings
 title: Final Standings
 published: '2014-03-02'
 column_slug: event-coverage

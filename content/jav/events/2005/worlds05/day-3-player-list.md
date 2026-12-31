@@ -2,7 +2,6 @@
 id: vnex5zxb
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/day-3-player-list
 title: Day 3 Player List
 published: null
 column_slug: null

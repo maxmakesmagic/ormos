@@ -2,7 +2,6 @@
 id: 48xkwnj9
 kind: deck
 lang: en
-path: /en/decks/players-tour-online-2-decklists-1-48xkwnj9
 title: Players Tour Online 2 Decklists 1
 published: null
 event_code: null

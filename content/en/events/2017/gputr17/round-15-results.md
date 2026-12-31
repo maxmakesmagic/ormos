@@ -2,7 +2,6 @@
 id: e6zg79a3
 kind: event
 lang: en
-path: /en/events/2017/gputr17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nmjjjhza
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-warsaw-2018-nmjjjhza
 title: Top 8 Decklists of Grand Prix Warsaw 2018
 published: 2018-11-25
 event_code: null

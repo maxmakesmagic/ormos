@@ -2,7 +2,6 @@
 id: 77j8z0y7
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/video-feature-game-time-with-zac-hill
 title: 'Video Feature: Game Time with Zac Hill'
 published: '2013-05-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1h58192n
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-12-02/legacy-challenge
 title: Legacy Challenge
 published: '2019-12-02'
 column_slug: null

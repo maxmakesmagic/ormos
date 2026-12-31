@@ -2,7 +2,6 @@
 id: jy53446w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/05-20-shadows-standard-midseason-retrospective
 title: Shadows Standard Midseason Retrospective
 published: '2016-05-20'
 column_slug: latestdevelopments

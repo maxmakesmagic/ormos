@@ -2,7 +2,6 @@
 id: 0hj90dtf
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-9-standings
 title: Grand Prix Taipei Round 9 Standings
 published: '2012-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 29xa6cvy
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-05-02'
 column_slug: null

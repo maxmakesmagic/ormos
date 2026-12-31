@@ -2,7 +2,6 @@
 id: jphjf9ec
 kind: event
 lang: swe
-path: /swe/events/2012/gpsj12/grand-prix-san-jose-round-10-results
 title: Grand Prix San Jose Round 10 Results
 published: '2012-10-13'
 column_slug: null

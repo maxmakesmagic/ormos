@@ -2,7 +2,6 @@
 id: c0xsp7z1
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-8-standings
 title: 'Grand Prix Minneapolis: Round 8 Standings'
 published: '2009-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j6esyhhd
 kind: event
 lang: en
-path: /en/events/2016/gppra16/old-school-eternal-sideboarding
 title: Old School Eternal Sideboarding
 published: '2016-06-12'
 column_slug: null

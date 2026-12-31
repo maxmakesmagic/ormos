@@ -2,7 +2,6 @@
 id: nfcerte3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/08-03-seeing-red-revisited
 title: Seeing Red Revisited
 published: '2015-08-03'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 6nk5pqpk
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-2014-round-13-pairings
 title: Grand Prix Sacramento 2014 Round 13 Pairings
 published: '2014-01-18'
 column_slug: null

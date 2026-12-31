@@ -2,7 +2,6 @@
 id: e2bwrx8g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/02-10-manifest-destiny
 title: Manifest Destiny
 published: '2015-02-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0j9psgce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-29-2005-legacy-championship
 title: 2005 Legacy Championship
 published: '2005-08-29'
 column_slug: event-coverage

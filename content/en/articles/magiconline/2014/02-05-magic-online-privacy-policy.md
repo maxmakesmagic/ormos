@@ -2,7 +2,6 @@
 id: 3kn2hy3p
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-05-magic-online-privacy-policy
 title: Magic Online Privacy Policy
 published: '2014-02-05'
 column_slug: magiconline

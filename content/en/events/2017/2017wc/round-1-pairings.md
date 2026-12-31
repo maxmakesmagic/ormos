@@ -2,7 +2,6 @@
 id: 1hs44rd6
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-10-06'
 column_slug: null

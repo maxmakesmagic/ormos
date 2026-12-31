@@ -2,7 +2,6 @@
 id: 7ykzadge
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/7ykzadge
 title: 静岡ジュニアトーナメント
 published: null
 column_slug: null

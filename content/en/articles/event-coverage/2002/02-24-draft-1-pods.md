@@ -2,7 +2,6 @@
 id: z3a56mf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-draft-1-pods
 title: Draft 1 Pods
 published: '2002-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 24m3ktac
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

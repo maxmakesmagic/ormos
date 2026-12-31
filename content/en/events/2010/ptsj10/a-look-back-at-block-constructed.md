@@ -2,7 +2,6 @@
 id: 725mh2ck
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/a-look-back-at-block-constructed
 title: A Look Back at Block Constructed
 published: '2010-05-29'
 column_slug: null

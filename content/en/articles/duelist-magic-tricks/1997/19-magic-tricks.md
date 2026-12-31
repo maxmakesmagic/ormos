@@ -2,7 +2,6 @@
 id: be5e56e4
 kind: article
 lang: en
-path: /en/articles/duelist-magic-tricks/1997/19-magic-tricks
 title: Magic Tricks
 published: '1997'
 column_slug: duelist-magic-tricks

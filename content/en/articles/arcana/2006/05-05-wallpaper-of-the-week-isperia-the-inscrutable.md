@@ -2,7 +2,6 @@
 id: 02ty9tt5
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-05-wallpaper-of-the-week-isperia-the-inscrutable
 title: 'Wallpaper of the Week: Isperia the Inscrutable'
 published: '2006-05-05'
 column_slug: arcana

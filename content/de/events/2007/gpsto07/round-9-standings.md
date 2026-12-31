@@ -2,7 +2,6 @@
 id: g27kt7sf
 kind: event
 lang: de
-path: /de/events/2007/gpsto07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0njscs85
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-11-14'
 column_slug: null

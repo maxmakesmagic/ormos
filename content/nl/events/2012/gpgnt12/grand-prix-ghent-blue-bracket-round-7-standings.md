@@ -2,7 +2,6 @@
 id: k8w15nj8
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-7-standings
 title: Grand Prix Ghent Blue Bracket Round 7 Standings
 published: '2012-07-21'
 column_slug: null

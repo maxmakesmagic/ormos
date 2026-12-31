@@ -2,7 +2,6 @@
 id: v24m938w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-02-decklists-grinders-decklists
 title: 'Decklists: Grinders Decklists'
 published: '2005-09-02'
 column_slug: event-coverage

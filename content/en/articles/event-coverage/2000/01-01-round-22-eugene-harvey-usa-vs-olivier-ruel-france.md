@@ -2,7 +2,6 @@
 id: 1e55c3tz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-22-eugene-harvey-usa-vs-olivier-ruel-france
 title: 'Round 22: Eugene Harvey (USA) vs. Olivier Ruel (France)'
 published: '2000-01-01'
 column_slug: event-coverage

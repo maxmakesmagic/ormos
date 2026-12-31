@@ -2,7 +2,6 @@
 id: n0aqtqpn
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-21-now-our-best-work-can-be-yours
 title: Now, our best work can be yours.
 published: '2005-09-21'
 column_slug: feature

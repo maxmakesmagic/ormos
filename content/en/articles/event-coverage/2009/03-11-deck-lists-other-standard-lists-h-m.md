@@ -2,7 +2,6 @@
 id: n1var2h0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-11-deck-lists-other-standard-lists-h-m
 title: 'Deck Lists: Other Standard Lists H-M'
 published: '2009-03-11'
 column_slug: event-coverage

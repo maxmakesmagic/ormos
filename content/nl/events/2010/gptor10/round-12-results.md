@@ -2,7 +2,6 @@
 id: yg7pwcqm
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-12-results
 title: Round 12 Results
 published: '2010-10-23'
 column_slug: null

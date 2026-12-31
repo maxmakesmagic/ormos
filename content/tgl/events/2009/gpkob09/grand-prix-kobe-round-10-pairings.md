@@ -2,7 +2,6 @@
 id: 6rysnk1s
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-10-pairings
 title: 'Grand-Prix Kobe: Round 10 Pairings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b0w35fmk
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-28-drafting-with-limited-information-august-2014
 title: Drafting with Limited Information, August 2014
 published: '2014-08-28'
 column_slug: feature

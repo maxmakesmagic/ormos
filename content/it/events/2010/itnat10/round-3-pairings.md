@@ -2,7 +2,6 @@
 id: 1v9cbrqs
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-07-31'
 column_slug: null

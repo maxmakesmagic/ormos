@@ -2,7 +2,6 @@
 id: ht010236
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/teams-round-3-start-the-beatdown
 title: 'Teams Round 3: "Start the Beatdown!"'
 published: null
 column_slug: event-coverage

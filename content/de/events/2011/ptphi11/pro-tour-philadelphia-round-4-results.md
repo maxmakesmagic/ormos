@@ -2,7 +2,6 @@
 id: f3khfc56
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-4-results
 title: Pro Tour Philadelphia Round 4 Results
 published: '2011-09-02'
 column_slug: null

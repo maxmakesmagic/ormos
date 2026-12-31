@@ -2,7 +2,6 @@
 id: xqd5601b
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-9-standings
 title: Round 9 Standings
 published: '2018-10-04'
 column_slug: null

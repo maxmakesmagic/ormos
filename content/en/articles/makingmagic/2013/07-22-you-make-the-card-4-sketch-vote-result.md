@@ -2,7 +2,6 @@
 id: k466t0rs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-22-you-make-the-card-4-sketch-vote-result
 title: 'You Make the Card 4: Sketch Vote Result'
 published: '2013-07-22'
 column_slug: makingmagic

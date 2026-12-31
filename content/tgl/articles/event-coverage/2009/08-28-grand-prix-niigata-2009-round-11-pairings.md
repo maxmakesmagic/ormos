@@ -2,7 +2,6 @@
 id: n4yhxgs1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/08-28-grand-prix-niigata-2009-round-11-pairings
 title: 'Grand Prix Niigata 2009: Round 11 Pairings'
 published: '2009-08-28'
 column_slug: event-coverage

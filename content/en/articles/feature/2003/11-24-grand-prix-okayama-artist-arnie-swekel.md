@@ -2,7 +2,6 @@
 id: 4ha545ft
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-24-grand-prix-okayama-artist-arnie-swekel
 title: 'Grand Prix Okayama Artist: Arnie Swekel'
 published: '2003-11-24'
 column_slug: feature

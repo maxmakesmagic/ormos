@@ -2,7 +2,6 @@
 id: 1awqs0yp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/09-01-we-all-pay-our-debts-in-the-end
 title: We All Pay Our Debts in the End
 published: '2006-09-01'
 column_slug: latestdevelopments

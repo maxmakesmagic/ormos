@@ -2,7 +2,6 @@
 id: zn8k6w3b
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-07-02'
 column_slug: null

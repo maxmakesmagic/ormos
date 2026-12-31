@@ -2,7 +2,6 @@
 id: 4etj2qc2
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/quarterfinals-karim-aouidad-vs-wilfried-ranque
 title: 'Quarterfinals: Karim Aouidad vs. Wilfried Ranque'
 published: null
 column_slug: null

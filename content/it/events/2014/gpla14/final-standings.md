@@ -2,7 +2,6 @@
 id: 4y4p4wz1
 kind: event
 lang: it
-path: /it/events/2014/gpla14/final-standings
 title: FINAL STANDINGS
 published: '2014-10-20'
 column_slug: null

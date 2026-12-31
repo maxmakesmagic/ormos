@@ -2,7 +2,6 @@
 id: zwamnnh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-world-magic-cup-2013-round-3-standings
 title: World Magic Cup 2013 Round 3 Standings
 published: '2013-08-02'
 column_slug: event-coverage

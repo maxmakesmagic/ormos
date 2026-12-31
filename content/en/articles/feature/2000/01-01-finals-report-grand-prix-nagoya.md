@@ -2,7 +2,6 @@
 id: v2b7zr80
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-report-grand-prix-nagoya
 title: Finals Report - Grand Prix-Nagoya
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nb3k2s9s
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/09-21-the-september-21-2017-update
 title: The September 21, 2017 Update
 published: '2017-09-21'
 column_slug: daily-magic-update

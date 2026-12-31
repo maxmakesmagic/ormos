@@ -2,7 +2,6 @@
 id: 5qxgd367
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-22-ravnica-allegiance-comprehensive-rules-changes
 title: Ravnica Allegiance Comprehensive Rules Changes
 published: '2019-01-22'
 column_slug: feature

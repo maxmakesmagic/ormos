@@ -2,7 +2,6 @@
 id: rf1yrzjr
 kind: event
 lang: nob
-path: /nob/events/2010/gptor10/round-10-white-results
 title: Round 10 White Results
 published: '2010-10-23'
 column_slug: null

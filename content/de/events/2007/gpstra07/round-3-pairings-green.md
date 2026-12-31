@@ -2,7 +2,6 @@
 id: cpyr988e
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-3-pairings-green
 title: Round 3 Pairings (Green)
 published: null
 column_slug: null

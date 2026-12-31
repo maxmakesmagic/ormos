@@ -2,7 +2,6 @@
 id: 0tc8f84p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-13-standings
 title: Grand Prix Detroit 05 - Round 13 Standings
 published: '2005-04-24'
 column_slug: event-coverage

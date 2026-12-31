@@ -2,7 +2,6 @@
 id: 3pc25yyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-semifinals-match
 title: 'Semifinals Match:'
 published: '2003-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cmfh8d43
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-02-torment-product-images-2
 title: Torment Product Images
 published: '2002-01-02'
 column_slug: arcana

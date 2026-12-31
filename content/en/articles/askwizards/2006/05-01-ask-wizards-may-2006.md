@@ -2,7 +2,6 @@
 id: qtcbdrmr
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/05-01-ask-wizards-may-2006
 title: Ask Wizards - May, 2006
 published: '2006-05-01'
 column_slug: askwizards

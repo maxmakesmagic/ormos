@@ -2,7 +2,6 @@
 id: 3khxd6gn
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-14-standings
 title: '2008 World Championships: Round 14 Standings'
 published: null
 column_slug: null

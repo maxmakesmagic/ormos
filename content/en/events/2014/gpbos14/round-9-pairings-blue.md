@@ -2,7 +2,6 @@
 id: 6a143y5c
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-9-pairings-blue
 title: ROUND 9 PAIRINGS - BLUE
 published: '2014-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ydet4z5b
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-07-draft-viewer-7-7-2010
 title: 'Draft Viewer: 7/7/2010'
 published: '2010-07-07'
 column_slug: feature

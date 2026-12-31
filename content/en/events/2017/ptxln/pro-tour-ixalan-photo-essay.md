@@ -2,7 +2,6 @@
 id: hxjv1yz9
 kind: event
 lang: en
-path: /en/events/2017/ptxln/pro-tour-ixalan-photo-essay
 title: Pro Tour Ixalan Photo Essay
 published: '2017-11-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yf1ssemn
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-15-results
 title: Round 15 Results
 published: '2018-08-10'
 column_slug: null

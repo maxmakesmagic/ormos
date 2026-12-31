@@ -2,7 +2,6 @@
 id: 04pgvhgm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-grand-prix-sydney-round-10-results
 title: 'Grand-Prix Sydney: Round 10 Results'
 published: '2010-10-10'
 column_slug: event-coverage

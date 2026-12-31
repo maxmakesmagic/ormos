@@ -2,7 +2,6 @@
 id: 4sthmd39
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-12-standings
 title: Round 12 Standings
 published: '2002-04-07'
 column_slug: event-coverage

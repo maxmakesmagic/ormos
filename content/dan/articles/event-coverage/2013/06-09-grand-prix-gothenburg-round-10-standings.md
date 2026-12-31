@@ -2,7 +2,6 @@
 id: zaftsxh3
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-10-standings
 title: Grand Prix Gothenburg Round 10 Standings
 published: '2013-06-09'
 column_slug: event-coverage

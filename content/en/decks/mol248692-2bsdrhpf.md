@@ -2,7 +2,6 @@
 id: 2bsdrhpf
 kind: deck
 lang: en
-path: /en/decks/mol248692-2bsdrhpf
 title: Magic Online Premier Event Top 8 Decklists (mol248692)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4tr2x5n6
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-03-20'
 column_slug: null

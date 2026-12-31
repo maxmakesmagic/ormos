@@ -2,7 +2,6 @@
 id: 6j01940h
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-05-16'
 column_slug: null

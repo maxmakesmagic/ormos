@@ -2,7 +2,6 @@
 id: tkmdtckc
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/battle-for-zendikar-sealed-with-jason-chung
 title: Battle for Zendikar Sealed with Jason Chung
 published: '2015-10-10'
 column_slug: null

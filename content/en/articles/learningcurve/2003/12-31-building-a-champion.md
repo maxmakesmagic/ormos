@@ -2,7 +2,6 @@
 id: 2pgsttb4
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/12-31-building-a-champion
 title: Building a Champion
 published: '2003-12-31'
 column_slug: learningcurve

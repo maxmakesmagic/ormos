@@ -2,7 +2,6 @@
 id: egcm653s
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-30-rtr-block-constructed-daily-535256813
 title: 'RTR Block Constructed Daily #535256813'
 published: '2013-04-30'
 column_slug: magic-online-results

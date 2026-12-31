@@ -2,7 +2,6 @@
 id: pbwsaddb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-08-day-2-coverage-of-grand-prix-dallas-fort-worth
 title: Day 2 Coverage of Grand Prix Dallas Fort Worth
 published: '2013-12-08'
 column_slug: daily-deck

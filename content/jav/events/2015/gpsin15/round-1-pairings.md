@@ -2,7 +2,6 @@
 id: 2bk79v4s
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-06-27'
 column_slug: null

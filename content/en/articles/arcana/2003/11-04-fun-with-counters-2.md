@@ -2,7 +2,6 @@
 id: f8g25x8j
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-04-fun-with-counters-2
 title: Fun with counters
 published: '2003-11-04'
 column_slug: arcana

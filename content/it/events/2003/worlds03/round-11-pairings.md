@@ -2,7 +2,6 @@
 id: sj0vb5kk
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

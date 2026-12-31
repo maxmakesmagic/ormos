@@ -2,7 +2,6 @@
 id: y7ysr18p
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-6-standings-by-score-4
 title: Round 6 Standings (by Score)
 published: null
 column_slug: event-coverage

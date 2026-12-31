@@ -2,7 +2,6 @@
 id: nhg7ac0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-11-onslaught-preview-mobilization
 title: Onslaught Preview - Mobilization
 published: '2002-09-11'
 column_slug: event-coverage

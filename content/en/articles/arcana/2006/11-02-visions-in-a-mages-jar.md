@@ -2,7 +2,6 @@
 id: h1d62sr8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-02-visions-in-a-mages-jar
 title: Visions in a Mage’s Jar
 published: '2006-11-02'
 column_slug: arcana

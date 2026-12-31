@@ -2,7 +2,6 @@
 id: 2hsdwa2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-7-results
 title: Round 7 Results
 published: '2002-11-23'
 column_slug: event-coverage

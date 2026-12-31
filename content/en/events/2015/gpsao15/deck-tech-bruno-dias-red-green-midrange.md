@@ -2,7 +2,6 @@
 id: b9w1kqqe
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/deck-tech-bruno-dias-red-green-midrange
 title: 'Deck Tech: Bruno Dias'' Red Green Midrange'
 published: '2015-05-02'
 column_slug: null

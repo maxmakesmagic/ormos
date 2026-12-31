@@ -2,7 +2,6 @@
 id: 3zgddf3q
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

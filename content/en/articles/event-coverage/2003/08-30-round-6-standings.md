@@ -2,7 +2,6 @@
 id: 9zq4hmta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-6-standings
 title: Round 6 Standings
 published: '2003-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 16c7fycx
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/04-26-infinite-reflection-the-mailbag
 title: 'Infinite Reflection: The Mailbag'
 published: '2012-04-26'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: z6t5hhez
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-4-standings
 title: Round 4 Standings
 published: '2015-10-25'
 column_slug: null

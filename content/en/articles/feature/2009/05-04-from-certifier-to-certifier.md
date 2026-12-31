@@ -2,7 +2,6 @@
 id: 1db7rjae
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-04-from-certifier-to-certifier
 title: From Certifier to Certifier
 published: '2009-05-04'
 column_slug: feature

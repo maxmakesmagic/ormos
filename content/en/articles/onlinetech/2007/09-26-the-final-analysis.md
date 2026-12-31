@@ -2,7 +2,6 @@
 id: 27wtad58
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/09-26-the-final-analysis
 title: The Final Analysis
 published: '2007-09-26'
 column_slug: onlinetech

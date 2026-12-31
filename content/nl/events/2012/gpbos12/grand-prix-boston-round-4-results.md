@@ -2,7 +2,6 @@
 id: vsa6sega
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-4-results
 title: Grand Prix Boston Round 4 Results
 published: '2012-08-25'
 column_slug: null

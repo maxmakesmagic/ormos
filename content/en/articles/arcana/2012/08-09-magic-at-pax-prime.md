@@ -2,7 +2,6 @@
 id: rbyyzshh
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-09-magic-at-pax-prime
 title: Magic at PAX Prime
 published: '2012-08-09'
 column_slug: arcana

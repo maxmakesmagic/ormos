@@ -2,7 +2,6 @@
 id: c92cwkes
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-04-01'
 column_slug: null

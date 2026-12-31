@@ -2,7 +2,6 @@
 id: 0yafkh6k
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-09-02'
 column_slug: null

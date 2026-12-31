@@ -2,7 +2,6 @@
 id: awbnjhph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-six-feature-match-gerard-fabiano-vs-david-rood
 title: 'Round Six Feature Match: Gerard Fabiano vs. David Rood'
 published: '2003-10-18'
 column_slug: event-coverage

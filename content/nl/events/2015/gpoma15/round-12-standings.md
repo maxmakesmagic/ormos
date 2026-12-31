@@ -2,7 +2,6 @@
 id: 83zq8fdk
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-01-11'
 column_slug: null

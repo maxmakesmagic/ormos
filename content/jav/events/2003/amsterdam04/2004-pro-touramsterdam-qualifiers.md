@@ -2,7 +2,6 @@
 id: swgqkyn2
 kind: event
 lang: jav
-path: /jav/events/2003/amsterdam04/2004-pro-touramsterdam-qualifiers
 title: 2004 Pro Tour–Amsterdam Qualifiers
 published: null
 column_slug: null

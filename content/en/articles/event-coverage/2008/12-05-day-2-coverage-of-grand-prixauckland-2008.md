@@ -2,7 +2,6 @@
 id: 320bbjcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-05-day-2-coverage-of-grand-prixauckland-2008
 title: Day 2 Coverage of Grand Prix–Auckland 2008
 published: '2008-12-05'
 column_slug: event-coverage

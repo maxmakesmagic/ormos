@@ -2,7 +2,6 @@
 id: zrzmfyjv
 kind: event
 lang: it
-path: /it/events/2008/itnat08/day-1-playerlist
 title: Day 1 Playerlist
 published: null
 column_slug: null

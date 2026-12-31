@@ -2,7 +2,6 @@
 id: z43pnj5m
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-08-22'
 column_slug: null

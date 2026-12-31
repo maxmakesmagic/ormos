@@ -2,7 +2,6 @@
 id: 31aztysm
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/draft-2-dirk-baberowski-and-luis-sousa
 title: 'Draft 2: Dirk Baberowski and Luis Sousa'
 published: null
 column_slug: null

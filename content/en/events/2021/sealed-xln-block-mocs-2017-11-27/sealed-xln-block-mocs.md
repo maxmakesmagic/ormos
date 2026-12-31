@@ -2,7 +2,6 @@
 id: xcgj3z3p
 kind: event
 lang: en
-path: /en/events/2021/sealed-xln-block-mocs-2017-11-27/sealed-xln-block-mocs
 title: Sealed XLN Block MOCS
 published: '2017-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jddbxnbw
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-14-kyle-rose-vs-kamiel-cornelissen
 title: 'Round 14: Kyle Rose vs. Kamiel Cornelissen'
 published: null
 column_slug: null

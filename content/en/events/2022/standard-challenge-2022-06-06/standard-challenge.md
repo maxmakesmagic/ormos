@@ -2,7 +2,6 @@
 id: 82d162x1
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-06-06/standard-challenge
 title: Standard Challenge
 published: '2022-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4bz876cm
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/finals-hes-grafty-but-hes-just-my-type
 title: 'Finals: He''s Grafty, but He''s Just My Type'
 published: null
 column_slug: null

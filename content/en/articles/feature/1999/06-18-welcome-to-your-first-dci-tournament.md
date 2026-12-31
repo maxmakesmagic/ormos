@@ -2,7 +2,6 @@
 id: f4k9fnj7
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-18-welcome-to-your-first-dci-tournament
 title: Welcome to Your First DCI Tournament
 published: '1999-06-18'
 column_slug: feature

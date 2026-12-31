@@ -2,7 +2,6 @@
 id: q34fez96
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-24-legacy-loam
 title: Legacy Loam
 published: '2013-04-24'
 column_slug: daily-deck

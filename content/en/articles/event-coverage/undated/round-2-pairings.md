@@ -2,7 +2,6 @@
 id: 24h87qws
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: event-coverage

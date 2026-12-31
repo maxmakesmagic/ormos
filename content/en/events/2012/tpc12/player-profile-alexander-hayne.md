@@ -2,7 +2,6 @@
 id: p0d8ndv2
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-alexander-hayne
 title: 'Player Profile: Alexander Hayne'
 published: null
 column_slug: null

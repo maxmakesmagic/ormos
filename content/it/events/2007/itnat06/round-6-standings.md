@@ -2,7 +2,6 @@
 id: 5nyc3dwb
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

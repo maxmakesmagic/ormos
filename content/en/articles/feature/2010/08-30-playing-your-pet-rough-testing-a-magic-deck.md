@@ -2,7 +2,6 @@
 id: wkyfk9f5
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-30-playing-your-pet-rough-testing-a-magic-deck
 title: 'Playing Your Pet: Rough-Testing A Magic Deck'
 published: '2010-08-30'
 column_slug: feature

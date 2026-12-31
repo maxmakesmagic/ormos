@@ -2,7 +2,6 @@
 id: 5jzr1wj4
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-standings-jeskai
 title: ROUND 7 STANDINGS - JESKAI
 published: '2014-11-16'
 column_slug: null

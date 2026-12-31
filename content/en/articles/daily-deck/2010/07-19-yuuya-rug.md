@@ -2,7 +2,6 @@
 id: 8b5rjzh8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-19-yuuya-rug
 title: Yuuya RUG
 published: '2010-07-19'
 column_slug: daily-deck

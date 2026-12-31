@@ -2,7 +2,6 @@
 id: ppaaq5ye
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-05-lexicon-ravnica-edition-2
 title: 'Lexicon: Ravnica Edition'
 published: '2005-10-05'
 column_slug: arcana

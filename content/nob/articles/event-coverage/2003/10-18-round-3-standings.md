@@ -2,7 +2,6 @@
 id: f89gmvt1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-3-standings
 title: Round 3 Standings
 published: '2003-10-18'
 column_slug: event-coverage

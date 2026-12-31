@@ -2,7 +2,6 @@
 id: dj2jmgjb
 kind: event
 lang: en
-path: /en/events/2004/seattle05/grand-prix-seattle
 title: Grand Prix - Seattle
 published: null
 column_slug: null

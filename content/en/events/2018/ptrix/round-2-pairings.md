@@ -2,7 +2,6 @@
 id: j1akxc3x
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-2-pairings
 title: Round 2 Pairings
 published: '2018-02-02'
 column_slug: null

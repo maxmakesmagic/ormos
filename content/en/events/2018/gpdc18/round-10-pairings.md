@@ -2,7 +2,6 @@
 id: k8apfnrc
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-05-24'
 column_slug: null

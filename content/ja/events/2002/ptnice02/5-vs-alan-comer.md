@@ -2,7 +2,6 @@
 id: 40r2bqf9
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/5-vs-alan-comer
 title: 'ラウンド 5: 石田格 vs. Alan Comer'
 published: null
 column_slug: null

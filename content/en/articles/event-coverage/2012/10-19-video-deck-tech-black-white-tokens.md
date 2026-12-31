@@ -2,7 +2,6 @@
 id: 5thqh7fs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-deck-tech-black-white-tokens
 title: 'Video Deck Tech: Black-white Tokens'
 published: '2012-10-19'
 column_slug: event-coverage

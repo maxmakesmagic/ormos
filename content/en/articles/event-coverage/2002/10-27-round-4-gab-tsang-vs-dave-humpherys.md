@@ -2,7 +2,6 @@
 id: 5pg2mk26
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-4-gab-tsang-vs-dave-humpherys
 title: 'Round 4: Gab Tsang vs. Dave Humpherys'
 published: '2002-10-27'
 column_slug: event-coverage

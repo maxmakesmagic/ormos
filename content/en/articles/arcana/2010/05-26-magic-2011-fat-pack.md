@@ -2,7 +2,6 @@
 id: hqgkbzey
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-26-magic-2011-fat-pack
 title: Magic 2011 Fat Pack
 published: '2010-05-26'
 column_slug: arcana

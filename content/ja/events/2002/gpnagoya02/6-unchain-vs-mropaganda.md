@@ -2,7 +2,6 @@
 id: 23f73wy2
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/6-unchain-vs-mropaganda
 title: 'ラウンド 6: Unchain vs. Mropaganda'
 published: null
 column_slug: null

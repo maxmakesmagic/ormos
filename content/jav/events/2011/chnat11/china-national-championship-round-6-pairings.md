@@ -2,7 +2,6 @@
 id: 9evxdqw3
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-6-pairings
 title: China National Championship Round 6 Pairings
 published: '2011-07-01'
 column_slug: null

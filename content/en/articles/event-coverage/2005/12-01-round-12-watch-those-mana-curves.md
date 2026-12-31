@@ -2,7 +2,6 @@
 id: t0p37n13
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-12-watch-those-mana-curves
 title: 'Round 12: Watch Those Mana Curves'
 published: '2005-12-01'
 column_slug: event-coverage

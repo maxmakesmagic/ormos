@@ -2,7 +2,6 @@
 id: 10ka94kf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-18-final-standings
 title: Final Standings
 published: '2009-07-18'
 column_slug: event-coverage

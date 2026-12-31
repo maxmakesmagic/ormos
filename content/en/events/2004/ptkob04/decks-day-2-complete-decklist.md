@@ -2,7 +2,6 @@
 id: bm8v9rbk
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/decks-day-2-complete-decklist
 title: 'Decks: Day 2 Complete Decklist'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a8anbvnh
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/standard-metagame
 title: STANDARD METAGAME
 published: '2014-12-05'
 column_slug: null

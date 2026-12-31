@@ -2,7 +2,6 @@
 id: n2tmmj7n
 kind: event
 lang: en
-path: /en/events/2009/gbnat09/day-2-coverage-2009-great-britain-national-championship
 title: 'Day 2 Coverage: 2009 Great Britain National Championship'
 published: '2009-08-06'
 column_slug: null

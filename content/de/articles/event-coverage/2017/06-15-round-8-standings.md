@@ -2,7 +2,6 @@
 id: j84taza4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0gwz3ne2
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/04-03-discard-this-deck
 title: Discard (This Deck)
 published: '2006-04-03'
 column_slug: buildingonabudget

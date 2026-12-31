@@ -2,7 +2,6 @@
 id: c2kgpxbd
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-06-04'
 column_slug: null

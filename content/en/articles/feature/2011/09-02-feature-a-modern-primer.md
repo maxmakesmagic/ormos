@@ -2,7 +2,6 @@
 id: akpxa4jd
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-02-feature-a-modern-primer
 title: 'Feature: A Modern Primer'
 published: '2011-09-02'
 column_slug: feature

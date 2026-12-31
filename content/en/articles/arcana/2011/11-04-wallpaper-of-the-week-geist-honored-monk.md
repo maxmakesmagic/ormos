@@ -2,7 +2,6 @@
 id: 4ytdfbcz
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-04-wallpaper-of-the-week-geist-honored-monk
 title: 'Wallpaper of the Week: Geist-Honored Monk'
 published: '2011-11-04'
 column_slug: arcana

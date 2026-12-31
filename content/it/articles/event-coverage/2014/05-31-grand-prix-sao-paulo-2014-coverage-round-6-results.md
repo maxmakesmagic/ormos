@@ -2,7 +2,6 @@
 id: cz2rxn8j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/05-31-grand-prix-sao-paulo-2014-coverage-round-6-results
 title: Grand Prix São Paulo 2014 Coverage Round 6 Results
 published: '2014-05-31'
 column_slug: event-coverage

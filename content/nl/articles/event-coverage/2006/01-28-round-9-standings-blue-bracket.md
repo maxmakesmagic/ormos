@@ -2,7 +2,6 @@
 id: 23gex4nr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-9-standings-blue-bracket
 title: 'Round 9: Standings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

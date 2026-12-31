@@ -2,7 +2,6 @@
 id: f60z251v
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-25-the-almost-different-back
 title: The almost different back
 published: '2002-12-25'
 column_slug: arcana

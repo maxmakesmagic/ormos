@@ -2,7 +2,6 @@
 id: yxf7amwb
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-10-feature-match-tsuyoshi-ikeda-v-jin-okamoto
 title: 'Round 10 Feature Match: Tsuyoshi Ikeda v. Jin Okamoto'
 published: null
 column_slug: null

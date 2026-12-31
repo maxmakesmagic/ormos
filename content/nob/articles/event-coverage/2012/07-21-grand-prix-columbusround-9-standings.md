@@ -2,7 +2,6 @@
 id: 3s58yang
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-21-grand-prix-columbusround-9-standings
 title: Grand Prix ColumbusRound 9 Standings
 published: '2012-07-21'
 column_slug: event-coverage

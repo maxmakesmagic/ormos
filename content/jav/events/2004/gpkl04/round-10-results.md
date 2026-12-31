@@ -2,7 +2,6 @@
 id: 36s2khrx
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

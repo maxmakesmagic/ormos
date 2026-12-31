@@ -2,7 +2,6 @@
 id: rtc51qpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/onslaught-preview-polluted-delta-bloodstained-mine-and-more
 title: 'Onslaught Preview: Polluted Delta, Bloodstained Mine and More'
 published: null
 column_slug: event-coverage

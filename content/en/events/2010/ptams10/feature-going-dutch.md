@@ -2,7 +2,6 @@
 id: pad6ha9s
 kind: event
 lang: en
-path: /en/events/2010/ptams10/feature-going-dutch
 title: 'Feature: Going Dutch'
 published: '2010-09-04'
 column_slug: null

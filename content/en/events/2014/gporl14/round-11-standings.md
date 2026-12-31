@@ -2,7 +2,6 @@
 id: 60s2fa5g
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-10-05'
 column_slug: null

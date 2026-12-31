@@ -2,7 +2,6 @@
 id: g26z7q46
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-19-pro-tour-gatecrash-event-information
 title: Pro Tour Gatecrash Event Information
 published: '2012-11-19'
 column_slug: feature

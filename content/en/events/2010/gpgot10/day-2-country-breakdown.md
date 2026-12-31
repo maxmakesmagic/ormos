@@ -2,7 +2,6 @@
 id: y6gx5bx5
 kind: event
 lang: en
-path: /en/events/2010/gpgot10/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2010-08-29'
 column_slug: null

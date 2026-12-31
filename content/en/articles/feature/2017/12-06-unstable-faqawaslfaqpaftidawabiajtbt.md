@@ -2,7 +2,6 @@
 id: e7e07r20
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-06-unstable-faqawaslfaqpaftidawabiajtbt
 title: Unstable FAQAWASLFAQPAFTIDAWABIAJTBT
 published: '2017-12-06'
 column_slug: feature

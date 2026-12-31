@@ -2,7 +2,6 @@
 id: 5x94khk9
 kind: event
 lang: en
-path: /en/events/2014/occ14/eight-pack-sealed-deck-roundup
 title: EIGHT-PACK SEALED DECK ROUNDUP
 published: '2014-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f42rkbmn
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-setting-up-the-scoreboard
 title: '2008 Worlds Feature: Setting Up the Scoreboard'
 published: null
 column_slug: null

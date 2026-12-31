@@ -2,7 +2,6 @@
 id: 580dhyyr
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-14-multiplayer-concessions
 title: Multiplayer Concessions
 published: '2010-05-14'
 column_slug: feature

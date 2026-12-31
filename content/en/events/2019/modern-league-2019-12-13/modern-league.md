@@ -2,7 +2,6 @@
 id: rrx2667w
 kind: event
 lang: en
-path: /en/events/2019/modern-league-2019-12-13/modern-league
 title: Modern League
 published: '2019-12-13'
 column_slug: null

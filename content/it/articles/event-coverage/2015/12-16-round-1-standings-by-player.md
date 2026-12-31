@@ -2,7 +2,6 @@
 id: jxj00mtk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-1-standings-by-player
 title: Round 1 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

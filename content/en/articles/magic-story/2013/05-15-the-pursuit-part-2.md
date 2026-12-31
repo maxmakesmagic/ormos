@@ -2,7 +2,6 @@
 id: hajxn5zy
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/05-15-the-pursuit-part-2
 title: The Pursuit, Part 2
 published: '2013-05-15'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 04ta4j47
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/09-12-belgium-and-argentina-nationals
 title: Belgium and Argentina Nationals
 published: '2008-09-12'
 column_slug: theweekthatwas

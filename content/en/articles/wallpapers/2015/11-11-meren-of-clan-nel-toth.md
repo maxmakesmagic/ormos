@@ -2,7 +2,6 @@
 id: 4e15r8vm
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/11-11-meren-of-clan-nel-toth
 title: Meren of Clan Nel Toth
 published: '2015-11-11'
 column_slug: wallpapers

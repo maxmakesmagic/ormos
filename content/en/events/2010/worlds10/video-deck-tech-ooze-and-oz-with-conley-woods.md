@@ -2,7 +2,6 @@
 id: 7dsy0reg
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-deck-tech-ooze-and-oz-with-conley-woods
 title: 'Video Deck Tech: Ooze and Oz with Conley Woods'
 published: '2010-12-10'
 column_slug: null

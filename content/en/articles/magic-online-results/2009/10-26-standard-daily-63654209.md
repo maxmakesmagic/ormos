@@ -2,7 +2,6 @@
 id: ya58vjwx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-26-standard-daily-63654209
 title: 'Standard Daily #63654209'
 published: '2009-10-26'
 column_slug: magic-online-results

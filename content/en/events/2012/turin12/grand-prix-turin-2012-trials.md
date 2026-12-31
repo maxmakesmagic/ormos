@@ -2,7 +2,6 @@
 id: g6fekzxx
 kind: event
 lang: en
-path: /en/events/2012/turin12/grand-prix-turin-2012-trials
 title: Grand Prix Turin 2012 Trials
 published: null
 column_slug: null

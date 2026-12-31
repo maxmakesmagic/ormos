@@ -2,7 +2,6 @@
 id: zfpn4m18
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-08-02/standard-league
 title: Standard League
 published: '2021-08-02'
 column_slug: null

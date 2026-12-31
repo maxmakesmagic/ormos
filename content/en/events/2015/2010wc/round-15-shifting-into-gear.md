@@ -2,7 +2,6 @@
 id: 07ewka3p
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-15-shifting-into-gear
 title: 'Round 15: Shifting into Gear'
 published: '2010-12-11'
 column_slug: null

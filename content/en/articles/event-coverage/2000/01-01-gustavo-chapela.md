@@ -2,7 +2,6 @@
 id: q07rgrtq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gustavo-chapela
 title: Gustavo Chapela
 published: '2000-01-01'
 column_slug: event-coverage

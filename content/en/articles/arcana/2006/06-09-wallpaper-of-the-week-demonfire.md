@@ -2,7 +2,6 @@
 id: 5sqe634s
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-09-wallpaper-of-the-week-demonfire
 title: 'Wallpaper of the Week: Demonfire'
 published: '2006-06-09'
 column_slug: arcana

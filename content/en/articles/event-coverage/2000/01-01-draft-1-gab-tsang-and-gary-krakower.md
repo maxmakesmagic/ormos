@@ -2,7 +2,6 @@
 id: 26q4ggds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-gab-tsang-and-gary-krakower
 title: 'Draft 1: Gab Tsang and Gary Krakower'
 published: '2000-01-01'
 column_slug: event-coverage

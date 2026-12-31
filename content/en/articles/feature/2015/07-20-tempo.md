@@ -2,7 +2,6 @@
 id: 6bzc6hbq
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-20-tempo
 title: Tempo
 published: '2015-07-20'
 column_slug: feature

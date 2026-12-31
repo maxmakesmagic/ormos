@@ -2,7 +2,6 @@
 id: ann60khx
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-round-14-standings
 title: Grand Prix Amsterdam 2011 Round 14 Standings
 published: '2011-10-22'
 column_slug: null

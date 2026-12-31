@@ -99,7 +99,7 @@ class SetPage:
         cls, path: str, article: str, content: Path, aliases: list[str]
     ) -> SetPage:
         """Reuse the archived text, including corrections made after import."""
-        entry = ArticleSource.read(content / f"{route(article)[1:]}.md")
+        entry = ArticleSource.read(content / f"{route(article)[1:]}.md", content)
         if entry.document.path != article:
             raise ValueError(f"Incorrect archive path for {path}")
         source = {

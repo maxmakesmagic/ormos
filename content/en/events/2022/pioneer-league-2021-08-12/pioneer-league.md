@@ -2,7 +2,6 @@
 id: 9952sn78
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2021-08-12/pioneer-league
 title: Pioneer League
 published: '2021-08-12'
 column_slug: null

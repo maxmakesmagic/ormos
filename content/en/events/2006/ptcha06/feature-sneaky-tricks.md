@@ -2,7 +2,6 @@
 id: 6n2r02bs
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/feature-sneaky-tricks
 title: 'Feature: Sneaky Tricks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bz29fz73
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-01-round-2-standings
 title: Round 2 Standings
 published: '2008-08-01'
 column_slug: event-coverage

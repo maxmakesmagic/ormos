@@ -2,7 +2,6 @@
 id: mph2v2zp
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/09-07-creeping-inn-to-the-hostile-hostel
 title: Creeping Inn to the Hostile Hostel
 published: '2021-09-07'
 column_slug: card-preview

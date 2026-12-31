@@ -2,7 +2,6 @@
 id: e4tz628p
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-2-standings-green
 title: Round 2 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s781mp9h
 kind: event
 lang: en
-path: /en/events/2017/gplv17/corey-burkhart-building-with-the-mono-grixis-man
 title: Corey Burkhart, Building With the Mono-Grixis Man
 published: '2017-06-16'
 column_slug: null

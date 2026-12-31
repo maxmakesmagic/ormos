@@ -2,7 +2,6 @@
 id: 27gyhxv1
 kind: story
 lang: en
-path: /story/planeswalkers/ral-zarek
 title: RAL ZAREK
 published: null
 authors: []

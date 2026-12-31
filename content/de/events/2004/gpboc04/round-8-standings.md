@@ -2,7 +2,6 @@
 id: s5ashcbd
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

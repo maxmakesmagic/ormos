@@ -2,7 +2,6 @@
 id: 3hdssypj
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-02-round-4-results
 title: Round 4 Results
 published: '2013-11-02'
 column_slug: uncategorised

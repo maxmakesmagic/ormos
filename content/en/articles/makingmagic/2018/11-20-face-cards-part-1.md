@@ -2,7 +2,6 @@
 id: ze39mys0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/11-20-face-cards-part-1
 title: Face Cards, Part 1
 published: '2018-11-20'
 column_slug: makingmagic

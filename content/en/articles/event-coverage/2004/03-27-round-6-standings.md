@@ -2,7 +2,6 @@
 id: a1keadj2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-6-standings
 title: Round 6 Standings
 published: '2004-03-27'
 column_slug: event-coverage

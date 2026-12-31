@@ -2,7 +2,6 @@
 id: p6rh76h8
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-12-13'
 column_slug: null

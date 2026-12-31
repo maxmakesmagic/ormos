@@ -2,7 +2,6 @@
 id: 19fe704t
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-08-phyrexia-all-will-be-one-comprehensive-rules-changes
 title: 'Phyrexia: All Will Be One Comprehensive Rules Changes'
 published: '2023-02-08'
 column_slug: announcements

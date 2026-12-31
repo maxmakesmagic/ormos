@@ -2,7 +2,6 @@
 id: 5jfx2w3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-2012-pro-tour-dark-ascensionround-10-pairings
 title: 2012 Pro Tour Dark AscensionRound 10 Pairings
 published: '2012-02-11'
 column_slug: event-coverage

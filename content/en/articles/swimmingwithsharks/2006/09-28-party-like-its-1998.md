@@ -2,7 +2,6 @@
 id: hedqxk2f
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/09-28-party-like-its-1998
 title: Party Like It’s 1998
 published: '2006-09-28'
 column_slug: swimmingwithsharks

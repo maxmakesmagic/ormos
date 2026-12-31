@@ -2,7 +2,6 @@
 id: 2gjd2xhs
 kind: event
 lang: de
-path: /de/events/2002/gpcle02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

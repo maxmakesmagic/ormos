@@ -2,7 +2,6 @@
 id: cqve5e9a
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/05-17-sending-signals
 title: Sending Signals
 published: '2004-05-17'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: manrevjb
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-19-draft-simulator-11-19-2012
 title: 'Draft Simulator: 11/19/2012'
 published: '2012-11-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cz4q23a3
 kind: event
 lang: de
-path: /de/events/2015/gputr15/black-round-9-pairings
 title: BLACK ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

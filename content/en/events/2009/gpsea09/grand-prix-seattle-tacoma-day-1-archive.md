@@ -2,7 +2,6 @@
 id: h9tf9025
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seattle-tacoma-day-1-archive
 title: 'Grand-Prix Seattle-Tacoma: Day 1 Archive'
 published: '2009-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e6t0ntej
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/04-16-10-decks-in-10-weeks-sheer-pandemonium-w-r
 title: '10 Decks in 10 Weeks: Sheer Pandemonium (W/R)'
 published: '2007-04-16'
 column_slug: buildingonabudget

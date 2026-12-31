@@ -2,7 +2,6 @@
 id: qfsne6s4
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-11-feature-match-osyp-lebedowicz-vs-masashi-ooiso
 title: 'Round 11 Feature Match: Osyp Lebedowicz vs. Masashi Ooiso'
 published: null
 column_slug: null

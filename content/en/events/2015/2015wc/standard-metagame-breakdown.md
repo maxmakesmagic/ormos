@@ -2,7 +2,6 @@
 id: m66npgpq
 kind: event
 lang: en
-path: /en/events/2015/2015wc/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2015-08-28'
 column_slug: null

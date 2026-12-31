@@ -2,7 +2,6 @@
 id: 4b59cqe5
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-quarterfinals-christian-calcano-vs-mark-evaldi
 title: 'QUARTERFINALS: CHRISTIAN CALCANO VS. MARK EVALDI'
 published: '2014-04-13'
 column_slug: feature

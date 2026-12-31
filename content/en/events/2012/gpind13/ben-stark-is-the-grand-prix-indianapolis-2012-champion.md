@@ -2,7 +2,6 @@
 id: wzvwt0rx
 kind: event
 lang: en
-path: /en/events/2012/gpind13/ben-stark-is-the-grand-prix-indianapolis-2012-champion
 title: Ben Stark is the Grand Prix Indianapolis 2012 Champion!
 published: '2012-12-23'
 column_slug: null

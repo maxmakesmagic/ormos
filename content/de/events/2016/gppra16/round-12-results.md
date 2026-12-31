@@ -2,7 +2,6 @@
 id: fktzrdk8
 kind: event
 lang: de
-path: /de/events/2016/gppra16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-06-12'
 column_slug: null

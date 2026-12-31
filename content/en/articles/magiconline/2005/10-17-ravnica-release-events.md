@@ -2,7 +2,6 @@
 id: 6rt00894
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/10-17-ravnica-release-events
 title: Ravnica Release Events
 published: '2005-10-17'
 column_slug: magiconline

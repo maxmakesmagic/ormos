@@ -2,7 +2,6 @@
 id: yjvrg5g4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-19-collecting-the-lord-of-the-rings-tales-of-middle-earthtm-on-mtg-arena
 title: 'Collecting The Lord of the Rings: Tales of Middle-earth™ on MTG Arena'
 published: '2023-06-19'
 column_slug: mtg-arena

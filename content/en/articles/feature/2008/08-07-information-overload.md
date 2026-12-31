@@ -2,7 +2,6 @@
 id: f202gw10
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-information-overload
 title: Information Overload
 published: '2008-08-07'
 column_slug: feature

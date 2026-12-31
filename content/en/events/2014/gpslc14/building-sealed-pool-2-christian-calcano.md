@@ -2,7 +2,6 @@
 id: 0w67690w
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/building-sealed-pool-2-christian-calcano
 title: 'BUILDING SEALED POOL #2: CHRISTIAN CALCANO'
 published: '2014-09-07'
 column_slug: null

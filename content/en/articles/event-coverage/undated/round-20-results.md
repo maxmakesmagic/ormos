@@ -2,7 +2,6 @@
 id: f6eas6b6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-20-results
 title: Round 20 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7ah7wgxj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-round-4-fireball-pros-vs-ligers
 title: 'Pro Tour Atlanta Round 4: Fireball.Pros vs. Ligers'
 published: '2005-03-11'
 column_slug: event-coverage

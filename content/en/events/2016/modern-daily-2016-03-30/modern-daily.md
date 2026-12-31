@@ -2,7 +2,6 @@
 id: 2w2wt544
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-03-30/modern-daily
 title: Modern Daily
 published: '2016-03-30'
 column_slug: null

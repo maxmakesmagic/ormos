@@ -2,7 +2,6 @@
 id: azp4k74v
 kind: event
 lang: de
-path: /de/events/2003/gppra03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

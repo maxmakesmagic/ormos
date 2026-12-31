@@ -2,7 +2,6 @@
 id: kft6p9ff
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-11-standard-ld
 title: Standard LD
 published: '2009-12-11'
 column_slug: feature

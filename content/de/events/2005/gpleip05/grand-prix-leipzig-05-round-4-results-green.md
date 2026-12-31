@@ -2,7 +2,6 @@
 id: avt4mfck
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-4-results-green
 title: Grand Prix Leipzig 05 - Round 4 Results (Green)
 published: null
 column_slug: null

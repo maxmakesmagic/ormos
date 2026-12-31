@@ -2,7 +2,6 @@
 id: encb70fm
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-26-draft-simulator-4-26-2010
 title: 'Draft Simulator: 4/26/2010'
 published: '2010-04-26'
 column_slug: feature

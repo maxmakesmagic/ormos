@@ -2,7 +2,6 @@
 id: gbhhy7g8
 kind: event
 lang: en
-path: /en/events/2015/2010wc/magic-online-day-3
 title: Magic Online Day 3
 published: '2010-12-12'
 column_slug: null

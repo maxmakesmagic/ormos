@@ -2,7 +2,6 @@
 id: 6bfgm5sm
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-17-cascade-control
 title: Cascade Control
 published: '2009-06-17'
 column_slug: feature

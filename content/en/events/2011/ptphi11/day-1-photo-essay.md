@@ -2,7 +2,6 @@
 id: 8qc7sd80
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/day-1-photo-essay
 title: Day 1 Photo Essay
 published: '2011-09-02'
 column_slug: null

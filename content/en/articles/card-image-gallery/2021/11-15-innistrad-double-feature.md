@@ -2,7 +2,6 @@
 id: kxxn1da1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/11-15-innistrad-double-feature
 title: 'Innistrad: Double Feature'
 published: '2021-11-15'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: magma5sp
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2005/01-07-p-s-2-repeats-in-osaka
 title: P.S.2 Repeats in Osaka!
 published: '2005-01-07'
 column_slug: event-coverage

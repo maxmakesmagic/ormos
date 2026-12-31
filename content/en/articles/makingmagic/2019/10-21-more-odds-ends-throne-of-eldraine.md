@@ -2,7 +2,6 @@
 id: wqrr52qd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/10-21-more-odds-ends-throne-of-eldraine
 title: 'More Odds & Ends: Throne of Eldraine'
 published: '2019-10-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: w6anmypg
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/02-16-the-top-limited-decks
 title: The Top Limited Decks
 published: '2016-02-16'
 column_slug: how-to-play-limited

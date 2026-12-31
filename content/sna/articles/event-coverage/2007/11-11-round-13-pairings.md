@@ -2,7 +2,6 @@
 id: qcmxgk26
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-11-round-13-pairings
 title: Round 13 Pairings
 published: '2007-11-11'
 column_slug: event-coverage

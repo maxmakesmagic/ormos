@@ -2,7 +2,6 @@
 id: g7hkenag
 kind: event
 lang: de
-path: /de/events/2020/gptor18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-02-07'
 column_slug: null

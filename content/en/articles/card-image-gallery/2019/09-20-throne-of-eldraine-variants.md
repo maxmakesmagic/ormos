@@ -2,7 +2,6 @@
 id: 17xk18rr
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2019/09-20-throne-of-eldraine-variants
 title: Throne of Eldraine Variants
 published: '2019-09-20'
 column_slug: card-image-gallery

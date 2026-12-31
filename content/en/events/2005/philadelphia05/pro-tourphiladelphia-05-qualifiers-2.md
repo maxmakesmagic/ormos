@@ -2,7 +2,6 @@
 id: fxketpzm
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/pro-tourphiladelphia-05-qualifiers-2
 title: Pro Tour–Philadelphia 05 Qualifiers
 published: null
 column_slug: null

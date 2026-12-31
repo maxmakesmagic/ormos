@@ -2,7 +2,6 @@
 id: s9bk8j1z
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-07-26'
 column_slug: null

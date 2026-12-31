@@ -2,7 +2,6 @@
 id: yfkats6e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix
 title: Grand Prix
 published: '2000-01-01'
 column_slug: feature

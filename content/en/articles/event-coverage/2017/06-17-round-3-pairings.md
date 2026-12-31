@@ -2,7 +2,6 @@
 id: jh5wh6nm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

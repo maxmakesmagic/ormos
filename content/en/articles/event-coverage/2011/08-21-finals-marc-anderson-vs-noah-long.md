@@ -2,7 +2,6 @@
 id: vpd04cvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-finals-marc-anderson-vs-noah-long
 title: Finals - Marc Anderson vs Noah Long
 published: '2011-08-21'
 column_slug: event-coverage

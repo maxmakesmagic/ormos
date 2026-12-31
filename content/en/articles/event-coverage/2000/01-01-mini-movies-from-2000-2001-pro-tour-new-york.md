@@ -2,7 +2,6 @@
 id: rxmr5fzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-mini-movies-from-2000-2001-pro-tour-new-york
 title: Mini-Movies from 2000-2001 Pro Tour New York
 published: '2000-01-01'
 column_slug: event-coverage

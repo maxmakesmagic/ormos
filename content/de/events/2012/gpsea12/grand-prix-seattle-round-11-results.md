@@ -2,7 +2,6 @@
 id: h9dvky9j
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-11-results
 title: Grand Prix Seattle Round 11 Results
 published: '2012-03-04'
 column_slug: null

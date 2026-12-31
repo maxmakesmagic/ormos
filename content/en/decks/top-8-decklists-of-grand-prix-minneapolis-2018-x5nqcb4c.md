@@ -2,7 +2,6 @@
 id: x5nqcb4c
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-minneapolis-2018-x5nqcb4c
 title: Top 8 Decklists of Grand Prix Minneapolis 2018
 published: 2018-07-30
 event_code: null

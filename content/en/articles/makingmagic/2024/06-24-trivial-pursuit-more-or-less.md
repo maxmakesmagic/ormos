@@ -2,7 +2,6 @@
 id: 6zdw2dbv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/06-24-trivial-pursuit-more-or-less
 title: 'Trivial Pursuit: More or Less'
 published: '2024-06-24'
 column_slug: makingmagic

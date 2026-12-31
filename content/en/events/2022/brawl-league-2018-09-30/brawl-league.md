@@ -2,7 +2,6 @@
 id: 6fkqc2z9
 kind: event
 lang: en
-path: /en/events/2022/brawl-league-2018-09-30/brawl-league
 title: Brawl League
 published: '2018-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5e6a89xm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/10-25-top-ten-of-the-morning
 title: Top Ten of the Morning
 published: '2004-10-25'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: nrve2znx
 kind: event
 lang: de
-path: /de/events/2005/gpeind05/live-coverage-of-2005-grand-prix-eindhoven-13
 title: Live Coverage of 2005 Grand Prix Eindhoven
 published: null
 column_slug: null

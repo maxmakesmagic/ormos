@@ -2,7 +2,6 @@
 id: 9715vech
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-magic-state-province-territory-island-champs-connecticut
 title: '2004 Magic State/Province/ Territory/Island Champs: Connecticut'
 published: null
 column_slug: null

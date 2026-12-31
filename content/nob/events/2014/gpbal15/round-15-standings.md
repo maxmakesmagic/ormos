@@ -2,7 +2,6 @@
 id: bymx3gst
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-12-14'
 column_slug: null

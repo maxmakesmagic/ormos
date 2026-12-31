@@ -2,7 +2,6 @@
 id: c55x1143
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/10-06-not-their-time
 title: Not Their Time
 published: '2006-10-06'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: gyvt95dp
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-14-yann-hamon-vs-thijs-wessels
 title: 'Feature Match Round 14: Yann Hamon vs.Thijs Wessels'
 published: null
 column_slug: null

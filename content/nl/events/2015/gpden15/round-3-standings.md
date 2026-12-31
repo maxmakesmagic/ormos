@@ -2,7 +2,6 @@
 id: wrvpnjhe
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-01-03'
 column_slug: null

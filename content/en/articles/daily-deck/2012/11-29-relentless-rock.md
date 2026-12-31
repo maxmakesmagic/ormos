@@ -2,7 +2,6 @@
 id: 7wajvz4q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-29-relentless-rock
 title: Relentless Rock
 published: '2012-11-29'
 column_slug: daily-deck

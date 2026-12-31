@@ -2,7 +2,6 @@
 id: jrgkp60g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-9-feature-match-marcelino-freeman-vs-zachariah-docsett
 title: Round 9 Feature Match – Marcelino Freeman vs. Zachariah Docsett
 published: '2014-02-15'
 column_slug: event-coverage

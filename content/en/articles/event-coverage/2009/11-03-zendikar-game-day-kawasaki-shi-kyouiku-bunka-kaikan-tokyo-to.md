@@ -2,7 +2,6 @@
 id: 850r52t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-kawasaki-shi-kyouiku-bunka-kaikan-tokyo-to
 title: 'Zendikar Game Day: Kawasaki-shi Kyouiku Bunka Kaikan, Tokyo-to'
 published: '2009-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 98gam3hk
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2008/03-15-trial-winners-decklists
 title: Trial Winners Decklists
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 48v96zec
 kind: event
 lang: en
-path: /en/events/2021/standard-constructed-league-2016-01-10/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 50ppztj8
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-01-31'
 column_slug: null

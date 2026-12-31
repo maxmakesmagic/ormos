@@ -2,7 +2,6 @@
 id: 1n3gwq94
 kind: event
 lang: en
-path: /en/events/2013/prague14/grand-prix-prague-event-information
 title: Grand Prix Prague Event Information
 published: null
 column_slug: null

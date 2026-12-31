@@ -2,7 +2,6 @@
 id: pb3cr710
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-12-09'
 column_slug: null

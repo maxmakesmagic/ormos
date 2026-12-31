@@ -2,7 +2,6 @@
 id: 9wasbmw0
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-08-23'
 column_slug: null

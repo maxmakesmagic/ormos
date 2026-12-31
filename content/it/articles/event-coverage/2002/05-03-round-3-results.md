@@ -2,7 +2,6 @@
 id: wxyawbxk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-3-results
 title: Round 3 Results
 published: '2002-05-03'
 column_slug: event-coverage

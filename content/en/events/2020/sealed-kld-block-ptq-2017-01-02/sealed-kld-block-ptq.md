@@ -2,7 +2,6 @@
 id: qtb9agnz
 kind: event
 lang: en
-path: /en/events/2020/sealed-kld-block-ptq-2017-01-02/sealed-kld-block-ptq
 title: Sealed KLD Block PTQ
 published: '2017-01-02'
 column_slug: null

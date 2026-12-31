@@ -2,7 +2,6 @@
 id: 51n8wemq
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-04-grand-prix-richmond-to-have-attendance-cap
 title: Grand Prix Richmond to Have Attendance Cap
 published: '2014-03-04'
 column_slug: feature

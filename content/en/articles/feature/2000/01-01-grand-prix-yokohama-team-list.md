@@ -2,7 +2,6 @@
 id: dcfd7y7q
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-yokohama-team-list
 title: Grand Prix Yokohama Team List
 published: '2000-01-01'
 column_slug: feature

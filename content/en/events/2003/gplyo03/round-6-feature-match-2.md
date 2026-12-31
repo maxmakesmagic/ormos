@@ -2,7 +2,6 @@
 id: farq7dxq
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-6-feature-match-2
 title: 'Round 6 Feature Match:'
 published: null
 column_slug: null

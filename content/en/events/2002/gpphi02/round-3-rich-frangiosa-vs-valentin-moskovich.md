@@ -2,7 +2,6 @@
 id: hea962rp
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-3-rich-frangiosa-vs-valentin-moskovich
 title: 'Round 3: Rich Frangiosa vs. Valentin Moskovich'
 published: null
 column_slug: null

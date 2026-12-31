@@ -2,7 +2,6 @@
 id: 9c4p9pmd
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/finals-rodrigo-lopez-vs-tomoharu-saito
 title: Finals - Rodrigo López vs Tomoharu Saito
 published: '2015-08-30'
 column_slug: null

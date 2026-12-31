@@ -2,7 +2,6 @@
 id: k3025v06
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-08-vintage-super-league-season-2-decklists
 title: VINTAGE SUPER LEAGUE SEASON 2 DECKLISTS
 published: '2015-04-08'
 column_slug: magiconline

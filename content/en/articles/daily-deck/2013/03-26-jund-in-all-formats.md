@@ -2,7 +2,6 @@
 id: w90nm0e1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-26-jund-in-all-formats
 title: Jund in All Formats
 published: '2013-03-26'
 column_slug: daily-deck

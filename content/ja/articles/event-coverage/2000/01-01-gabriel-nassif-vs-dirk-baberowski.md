@@ -2,7 +2,6 @@
 id: ev3svn56
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-gabriel-nassif-vs-dirk-baberowski
 title: '決勝: Gabriel Nassif vs. Dirk Baberowski'
 published: '2000-01-01'
 column_slug: event-coverage

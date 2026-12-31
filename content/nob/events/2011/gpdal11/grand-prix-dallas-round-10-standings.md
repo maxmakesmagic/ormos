@@ -2,7 +2,6 @@
 id: tv1hkn77
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-10-standings
 title: Grand Prix Dallas Round 10 Standings
 published: '2011-04-10'
 column_slug: null

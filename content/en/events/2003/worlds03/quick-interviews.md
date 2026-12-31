@@ -2,7 +2,6 @@
 id: nkepdpdn
 kind: event
 lang: en
-path: /en/events/2003/worlds03/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

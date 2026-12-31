@@ -2,7 +2,6 @@
 id: f17zjf2m
 kind: event
 lang: fr
-path: /fr/events/2012/gplil12/grand-prix-lille-round-9-pairings-blue-bracket
 title: Grand Prix Lille Round 9 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: null

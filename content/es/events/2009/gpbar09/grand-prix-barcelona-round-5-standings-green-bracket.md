@@ -2,7 +2,6 @@
 id: 149a5pvz
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-5-standings-green-bracket
 title: 'Grand-Prix Barcelona: Round 5 Standings (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1d47vgez
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-15-results
 title: Grand Prix Atlanta Round 15 Results
 published: '2012-07-01'
 column_slug: null

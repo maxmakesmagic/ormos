@@ -2,7 +2,6 @@
 id: tggskj8y
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-06-product-architecture-how-a-product-is-made
 title: 'Product Architecture: How a Product Is Made'
 published: '2017-12-06'
 column_slug: feature

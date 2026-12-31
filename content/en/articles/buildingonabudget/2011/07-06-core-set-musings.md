@@ -2,7 +2,6 @@
 id: 0m9j2cm8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/07-06-core-set-musings
 title: Core Set Musings
 published: '2011-07-06'
 column_slug: buildingonabudget

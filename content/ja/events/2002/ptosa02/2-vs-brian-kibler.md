@@ -2,7 +2,6 @@
 id: 55y679zv
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/2-vs-brian-kibler
 title: 'ラウンド 2: 石田 格 vs. Brian Kibler'
 published: null
 column_slug: null

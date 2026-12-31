@@ -2,7 +2,6 @@
 id: rxdywsk0
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-1-standings-by-score-2
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

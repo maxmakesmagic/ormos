@@ -2,7 +2,6 @@
 id: ta39jd0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-top-8-player-profiles
 title: Top 8 - Player Profiles
 published: '2010-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 38m4s0kn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/04-20-winning-less-by-trying-to-win-more
 title: Winning Less by Trying to "Win More"
 published: '2015-04-20'
 column_slug: uncategorised

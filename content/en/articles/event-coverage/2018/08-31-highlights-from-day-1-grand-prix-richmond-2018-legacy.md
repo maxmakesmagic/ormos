@@ -2,7 +2,6 @@
 id: 004crc1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-31-highlights-from-day-1-grand-prix-richmond-2018-legacy
 title: Highlights From Day 1 Grand Prix Richmond 2018 (Legacy)
 published: '2018-08-31'
 column_slug: event-coverage

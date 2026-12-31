@@ -2,7 +2,6 @@
 id: ra7vk4eh
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-12-taking-an-easy-road
 title: 'Round 12: Taking an Easy Road'
 published: null
 column_slug: null

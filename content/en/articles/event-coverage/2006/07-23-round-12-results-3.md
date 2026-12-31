@@ -2,7 +2,6 @@
 id: yctg3y10
 kind: article
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-12-results-3
 title: Round 12 Results
 published: '2006-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xyezx1m4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-26-day-1-playerlist-green
 title: Day 1 Playerlist (Green)
 published: '2008-07-26'
 column_slug: event-coverage

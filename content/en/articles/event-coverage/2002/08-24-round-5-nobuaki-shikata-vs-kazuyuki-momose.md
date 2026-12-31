@@ -2,7 +2,6 @@
 id: 2c4452kf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-5-nobuaki-shikata-vs-kazuyuki-momose
 title: 'Round 5: Nobuaki Shikata vs. Kazuyuki Momose'
 published: '2002-08-24'
 column_slug: event-coverage

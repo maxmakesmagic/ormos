@@ -2,7 +2,6 @@
 id: wdhd81hm
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-01-from-the-vault-lore
 title: 'From The Vault: Lore'
 published: '2016-08-01'
 column_slug: feature

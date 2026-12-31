@@ -2,7 +2,6 @@
 id: 0nsvepg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-11-feature-match-mario-pascoli-vs-benedikt-klauser
 title: 'Round 11 Feature Match: Mario Pascoli vs. Benedikt Klauser'
 published: '2004-05-30'
 column_slug: event-coverage

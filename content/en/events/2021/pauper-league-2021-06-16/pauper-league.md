@@ -2,7 +2,6 @@
 id: 5qbfrjrf
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-06-16/pauper-league
 title: Pauper League
 published: '2021-06-16'
 column_slug: null

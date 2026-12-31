@@ -2,7 +2,6 @@
 id: 2154th5k
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-29-grand-prix-denver-2011-trials
 title: Grand Prix Denver 2011 Trials
 published: '2010-11-29'
 column_slug: feature

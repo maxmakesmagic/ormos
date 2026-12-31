@@ -2,7 +2,6 @@
 id: 34z29gma
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2006/03-03-day-1-player-list
 title: Day 1 Player List
 published: '2006-03-03'
 column_slug: event-coverage

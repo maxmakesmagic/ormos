@@ -2,7 +2,6 @@
 id: ktztvsay
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-05-16'
 column_slug: null

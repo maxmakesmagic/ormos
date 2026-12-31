@@ -2,7 +2,6 @@
 id: ez194bdk
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/10-25-time-spiral-online-release
 title: Time Spiral Online Release
 published: '2006-10-25'
 column_slug: onlinetech

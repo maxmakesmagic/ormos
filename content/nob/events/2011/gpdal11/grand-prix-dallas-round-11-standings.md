@@ -2,7 +2,6 @@
 id: 26xpp6ee
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-11-standings
 title: Grand Prix Dallas Round 11 Standings
 published: '2011-04-10'
 column_slug: null

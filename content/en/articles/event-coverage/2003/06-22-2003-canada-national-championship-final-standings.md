@@ -2,7 +2,6 @@
 id: feq0a2qx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-2003-canada-national-championship-final-standings
 title: 2003 Canada National Championship Final Standings
 published: '2003-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xpmqand7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-the-undefeated-the-9-0-decklists
 title: 'The Undefeated: The 9-0 Decklists.'
 published: '2003-11-23'
 column_slug: event-coverage

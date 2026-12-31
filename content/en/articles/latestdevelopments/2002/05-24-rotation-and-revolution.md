@@ -2,7 +2,6 @@
 id: 0fzs3vx0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/05-24-rotation-and-revolution
 title: Rotation and Revolution
 published: '2002-05-24'
 column_slug: latestdevelopments

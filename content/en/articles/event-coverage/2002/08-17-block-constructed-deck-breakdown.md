@@ -2,7 +2,6 @@
 id: tcx6xjte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-block-constructed-deck-breakdown
 title: Block Constructed Deck Breakdown
 published: '2002-08-17'
 column_slug: event-coverage

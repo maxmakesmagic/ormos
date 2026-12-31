@@ -2,7 +2,6 @@
 id: mh82q5x4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-sunday-3-08-p-m-drafting-with-chapman-sim
 title: Sunday, 3:08 p.m. – Drafting with Chapman Sim
 published: '2014-01-25'
 column_slug: event-coverage

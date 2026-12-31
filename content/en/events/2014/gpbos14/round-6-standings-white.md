@@ -2,7 +2,6 @@
 id: zg1d9ya7
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-6-standings-white
 title: ROUND 6 STANDINGS - WHITE
 published: '2014-07-26'
 column_slug: null

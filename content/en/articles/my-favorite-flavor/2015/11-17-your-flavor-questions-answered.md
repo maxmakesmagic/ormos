@@ -2,7 +2,6 @@
 id: 5vpfe7dz
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/11-17-your-flavor-questions-answered
 title: Your Flavor Questions Answered
 published: '2015-11-17'
 column_slug: my-favorite-flavor

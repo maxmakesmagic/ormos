@@ -2,7 +2,6 @@
 id: 481txc05
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-quarterfinals-monstrous-mayhem
 title: 'Quarterfinals: Monstrous Mayhem'
 published: '2014-05-18'
 column_slug: event-coverage

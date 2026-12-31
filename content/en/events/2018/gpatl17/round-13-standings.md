@@ -2,7 +2,6 @@
 id: j2kt416j
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-11-12'
 column_slug: null

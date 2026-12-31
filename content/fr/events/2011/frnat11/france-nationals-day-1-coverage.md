@@ -2,7 +2,6 @@
 id: ayqryycv
 kind: event
 lang: fr
-path: /fr/events/2011/frnat11/france-nationals-day-1-coverage
 title: 'France Nationals: Day 1 Coverage'
 published: '2011-07-22'
 column_slug: null

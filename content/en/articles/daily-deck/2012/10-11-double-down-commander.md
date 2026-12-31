@@ -2,7 +2,6 @@
 id: zshv1npt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-11-double-down-commander
 title: Double Down Commander
 published: '2012-10-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 6766y8fm
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-17-the-dragon-kami-reborn
 title: The Dragon-Kami Reborn
 published: '2022-01-17'
 column_slug: feature

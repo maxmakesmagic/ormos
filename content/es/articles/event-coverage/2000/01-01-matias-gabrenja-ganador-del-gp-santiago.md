@@ -2,7 +2,6 @@
 id: mqcs7zpt
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-matias-gabrenja-ganador-del-gp-santiago
 title: Matias Gabrenja, Ganador del GP Santiago
 published: '2000-01-01'
 column_slug: event-coverage

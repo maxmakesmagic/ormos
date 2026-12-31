@@ -2,7 +2,6 @@
 id: ksd6z888
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-amazing-discoveries-tucson-arizona
 title: 'Zendikar Game Day: Amazing Discoveries, Tucson, Arizona'
 published: null
 column_slug: null

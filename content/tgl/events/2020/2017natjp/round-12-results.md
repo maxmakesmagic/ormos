@@ -2,7 +2,6 @@
 id: 1sj7yaap
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-09-10'
 column_slug: null

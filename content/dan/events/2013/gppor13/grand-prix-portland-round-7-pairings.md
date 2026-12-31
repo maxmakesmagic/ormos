@@ -2,7 +2,6 @@
 id: 41y7qdj1
 kind: event
 lang: dan
-path: /dan/events/2013/gppor13/grand-prix-portland-round-7-pairings
 title: Grand Prix Portland Round 7 Pairings
 published: '2013-05-11'
 column_slug: null

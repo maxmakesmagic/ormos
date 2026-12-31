@@ -2,7 +2,6 @@
 id: abrqg17k
 kind: event
 lang: en
-path: /en/events/2005/regionals05/2005-regionals-3
 title: 2005 Regionals
 published: null
 column_slug: null

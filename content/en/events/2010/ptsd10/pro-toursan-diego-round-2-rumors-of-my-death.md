@@ -2,7 +2,6 @@
 id: gt9r5kp2
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-2-rumors-of-my-death
 title: 'Pro Tour–San Diego Round 2: "Rumors of my Death ...."'
 published: '2010-02-19'
 column_slug: null

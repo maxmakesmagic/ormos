@@ -2,7 +2,6 @@
 id: pm36rbqe
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-pm36rbqe
 title: Day 1 Undefeated Decklists
 published: 2015-07-26
 event_code: null

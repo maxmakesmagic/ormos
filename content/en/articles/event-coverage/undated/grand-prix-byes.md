@@ -2,7 +2,6 @@
 id: eb203gsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-byes
 title: Grand Prix Byes
 published: null
 column_slug: event-coverage

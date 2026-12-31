@@ -2,7 +2,6 @@
 id: weabz7hw
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-1/iona-round-4-pairings
 title: IONA ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

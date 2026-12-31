@@ -2,7 +2,6 @@
 id: 3k1prxfq
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-11-lars-dam-vs-josh-utter-leyton
 title: 'ROUND 11: LARS DAM VS. JOSH UTTER-LEYTON'
 published: '2014-12-03'
 column_slug: null

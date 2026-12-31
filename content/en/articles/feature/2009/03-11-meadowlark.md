@@ -2,7 +2,6 @@
 id: kv4kc3c6
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-11-meadowlark
 title: MeadowLark
 published: '2009-03-11'
 column_slug: feature

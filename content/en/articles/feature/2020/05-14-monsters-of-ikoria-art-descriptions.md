@@ -2,7 +2,6 @@
 id: jxbjhk5k
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-14-monsters-of-ikoria-art-descriptions
 title: Monsters of Ikoria Art Descriptions
 published: '2020-05-14'
 column_slug: feature

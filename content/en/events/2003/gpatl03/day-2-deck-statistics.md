@@ -2,7 +2,6 @@
 id: 6pche4gk
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/day-2-deck-statistics
 title: Day 2 Deck Statistics
 published: null
 column_slug: null

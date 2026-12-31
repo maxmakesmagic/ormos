@@ -2,7 +2,6 @@
 id: d7486wf8
 kind: event
 lang: en
-path: /en/events/2002/fantasypt/fantasy-pro-tour
 title: Fantasy Pro Tour
 published: null
 column_slug: null

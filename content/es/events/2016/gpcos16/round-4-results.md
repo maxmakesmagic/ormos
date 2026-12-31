@@ -2,7 +2,6 @@
 id: kcgyxjra
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-06-04'
 column_slug: null

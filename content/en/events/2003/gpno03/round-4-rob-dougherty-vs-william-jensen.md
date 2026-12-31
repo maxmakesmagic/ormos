@@ -2,7 +2,6 @@
 id: 3842p8n7
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-4-rob-dougherty-vs-william-jensen
 title: 'Round 4: Rob Dougherty vs. William Jensen'
 published: null
 column_slug: null

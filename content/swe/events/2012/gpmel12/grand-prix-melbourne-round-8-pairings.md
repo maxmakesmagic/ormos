@@ -2,7 +2,6 @@
 id: vdafx188
 kind: event
 lang: swe
-path: /swe/events/2012/gpmel12/grand-prix-melbourne-round-8-pairings
 title: Grand Prix Melbourne Round 8 Pairings
 published: '2012-03-30'
 column_slug: null

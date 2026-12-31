@@ -2,7 +2,6 @@
 id: 5nr2ftc9
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/11-16-into-the-dungeon
 title: Into The Dungeon
 published: '2004-11-16'
 column_slug: intotheaether

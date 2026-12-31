@@ -2,7 +2,6 @@
 id: cwhek7my
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-draft-two-pod-three-coverage-ed-fear-and-antonio-de-rosa
 title: Draft Two, Pod Three Coverage - Ed Fear and Antonio De Rosa
 published: '2003-02-23'
 column_slug: event-coverage

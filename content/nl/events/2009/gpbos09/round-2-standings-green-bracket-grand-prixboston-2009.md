@@ -2,7 +2,6 @@
 id: ve4few4g
 kind: event
 lang: nl
-path: /nl/events/2009/gpbos09/round-2-standings-green-bracket-grand-prixboston-2009
 title: Round 2 Standings - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

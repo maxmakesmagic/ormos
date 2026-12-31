@@ -2,7 +2,6 @@
 id: t1bbnpzy
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/2003-magic-online
 title: マジック・インビテーショナル 2003 ――シアトル（Magic Online）
 published: '2003-09-20'
 column_slug: null

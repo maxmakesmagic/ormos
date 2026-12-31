@@ -2,7 +2,6 @@
 id: 658myxkp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/02-06-confessions-of-a-gunslinger
 title: Confessions of a Gunslinger
 published: '2009-02-06'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: p0dh71zp
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-22-team-pairings
 title: Round 22 Team Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 962t5k0v
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trials-winning-decklists-962t5k0v
 title: Grand Prix Trials Winning Decklists
 published: 2014-07-26
 event_code: null

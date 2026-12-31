@@ -2,7 +2,6 @@
 id: 06r3x8ec
 kind: event
 lang: en
-path: /en/events/2006/cardiff06/grand-prix-cardiff
 title: Grand Prix - Cardiff
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3t7y0a1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-kai-buddes-deck
 title: Kai Budde's Deck
 published: '2000-01-01'
 column_slug: event-coverage

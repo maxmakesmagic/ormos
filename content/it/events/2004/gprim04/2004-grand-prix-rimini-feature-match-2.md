@@ -2,7 +2,6 @@
 id: m0va2np7
 kind: event
 lang: it
-path: /it/events/2004/gprim04/2004-grand-prix-rimini-feature-match-2
 title: 2004 Grand Prix Rimini Feature Match
 published: null
 column_slug: null

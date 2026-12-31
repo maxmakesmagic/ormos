@@ -2,7 +2,6 @@
 id: c9820057
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-26-country-breakdown
 title: Country Breakdown
 published: '2008-07-26'
 column_slug: event-coverage

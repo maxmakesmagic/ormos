@@ -2,7 +2,6 @@
 id: 80r697nw
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/10-19-round-2-results
 title: Round 2 Results
 published: '2006-10-19'
 column_slug: event-coverage

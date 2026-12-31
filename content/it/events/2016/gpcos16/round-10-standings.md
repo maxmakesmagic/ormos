@@ -2,7 +2,6 @@
 id: sqg753br
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-06-05'
 column_slug: null

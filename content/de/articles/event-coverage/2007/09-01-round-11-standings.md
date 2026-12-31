@@ -2,7 +2,6 @@
 id: cna3rz3r
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-11-standings
 title: Round 11 Standings
 published: '2007-09-01'
 column_slug: event-coverage

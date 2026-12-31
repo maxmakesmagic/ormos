@@ -2,7 +2,6 @@
 id: zbaha5t8
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-14-standings
 title: Grand Prix London Round 14 Standings
 published: '2011-05-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: errzbej7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-24-a-statement-regarding-recent-community-concerns
 title: A Statement Regarding Recent Community Concerns
 published: '2014-10-24'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: n39s7fnp
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-07-29'
 column_slug: null

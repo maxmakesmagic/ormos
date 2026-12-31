@@ -2,7 +2,6 @@
 id: 02n00mr9
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-11-pairings
 title: Round 11 Pairings
 published: '2003-04-27'
 column_slug: event-coverage

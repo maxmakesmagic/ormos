@@ -2,7 +2,6 @@
 id: 56c64tjq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/06-23-a-merfolks-tale
 title: A Merfolk's Tale
 published: '2008-06-23'
 column_slug: makingmagic

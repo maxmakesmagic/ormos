@@ -2,7 +2,6 @@
 id: 6e8xsqh0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-rug-delver-with-alexander-hayne
 title: 'Video Deck Tech: RUG Delver with Alexander Hayne'
 published: '2012-08-29'
 column_slug: event-coverage

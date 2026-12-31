@@ -2,7 +2,6 @@
 id: mmag4qqs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-us-national-championship
 title: Live Coverage of 2003 US National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jjgdw114
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-analyzing-the-3-0-decks-from-the-first-draft
 title: Analyzing the 3-0 Decks from the First Draft
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n34m6bnp
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/06-04-grand-prix-sendai-round-11-pairings
 title: Grand Prix-Sendai Round 11 Pairings
 published: '2010-06-04'
 column_slug: event-coverage

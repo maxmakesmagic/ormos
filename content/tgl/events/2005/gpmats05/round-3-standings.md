@@ -2,7 +2,6 @@
 id: 6zaekn9x
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

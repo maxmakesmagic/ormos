@@ -2,7 +2,6 @@
 id: v9bvafwy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-23-explorer-rock
 title: Explorer Rock
 published: '2012-04-23'
 column_slug: daily-deck

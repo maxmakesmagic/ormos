@@ -2,7 +2,6 @@
 id: gztb24mc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-19-werewolf-rug
 title: Werewolf RUG
 published: '2011-10-19'
 column_slug: daily-deck

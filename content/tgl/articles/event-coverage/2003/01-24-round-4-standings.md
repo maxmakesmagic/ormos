@@ -2,7 +2,6 @@
 id: 31sxq27a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-24-round-4-standings
 title: Round 4 Standings
 published: '2003-01-24'
 column_slug: event-coverage

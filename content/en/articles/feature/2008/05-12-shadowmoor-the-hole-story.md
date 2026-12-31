@@ -2,7 +2,6 @@
 id: 70w9xsz8
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-12-shadowmoor-the-hole-story
 title: Shadowmoor – The Hole Story
 published: '2008-05-12'
 column_slug: feature

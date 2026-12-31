@@ -2,7 +2,6 @@
 id: s92r94b2
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/japan-national-team-profile
 title: Japan National Team Profile
 published: null
 column_slug: null

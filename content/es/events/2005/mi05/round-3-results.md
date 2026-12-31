@@ -2,7 +2,6 @@
 id: ffm590ds
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

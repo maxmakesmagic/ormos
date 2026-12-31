@@ -2,7 +2,6 @@
 id: wf3rre2h
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

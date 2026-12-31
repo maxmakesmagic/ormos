@@ -2,7 +2,6 @@
 id: vsa5py9w
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-11-fat-pack-murals-2
 title: 'Fat Pack Murals #2'
 published: '2007-09-11'
 column_slug: arcana

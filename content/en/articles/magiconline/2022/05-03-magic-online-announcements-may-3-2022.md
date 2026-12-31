@@ -2,7 +2,6 @@
 id: jc4gd30d
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/05-03-magic-online-announcements-may-3-2022
 title: Magic Online Announcements, May 3, 2022
 published: '2022-05-03'
 column_slug: magiconline

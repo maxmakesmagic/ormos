@@ -2,7 +2,6 @@
 id: hejm7w0n
 kind: event
 lang: en
-path: /en/events/2002/pthou02/last-chance-qualifier-metagame
 title: Last Chance Qualifier Metagame
 published: null
 column_slug: null

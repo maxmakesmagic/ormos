@@ -2,7 +2,6 @@
 id: 9j28g7yw
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/07-24-join-p-e-s-t
 title: Join P.E.S.T.!
 published: '2002-07-24'
 column_slug: uncommonknowledge

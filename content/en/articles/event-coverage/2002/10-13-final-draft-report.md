@@ -2,7 +2,6 @@
 id: th42dfwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-final-draft-report
 title: Final Draft Report
 published: '2002-10-13'
 column_slug: event-coverage

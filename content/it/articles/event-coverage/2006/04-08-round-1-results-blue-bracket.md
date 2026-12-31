@@ -2,7 +2,6 @@
 id: 5999s7j0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-1-results-blue-bracket
 title: Round 1 Results (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

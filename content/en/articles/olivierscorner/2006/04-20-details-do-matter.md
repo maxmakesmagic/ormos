@@ -2,7 +2,6 @@
 id: 4e2wtkst
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-20-details-do-matter
 title: Details do matter
 published: '2006-04-20'
 column_slug: olivierscorner

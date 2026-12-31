@@ -2,7 +2,6 @@
 id: 0j2fvygj
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-16-gpsendai-champ
 title: GP–Sendai Champ
 published: '2010-06-16'
 column_slug: feature

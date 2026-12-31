@@ -2,7 +2,6 @@
 id: 8h2zeq6v
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-john-avons-zendikar-lands
 title: 'Video Feature: John Avon''s Zendikar Lands'
 published: '2010-05-28'
 column_slug: null

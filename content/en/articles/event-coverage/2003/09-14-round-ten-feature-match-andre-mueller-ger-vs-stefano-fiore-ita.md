@@ -2,7 +2,6 @@
 id: 855dnmq0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-round-ten-feature-match-andre-mueller-ger-vs-stefano-fiore-ita
 title: 'Round Ten Feature Match: Andre Mueller (GER) vs. Stefano Fiore (ITA)'
 published: '2003-09-14'
 column_slug: event-coverage

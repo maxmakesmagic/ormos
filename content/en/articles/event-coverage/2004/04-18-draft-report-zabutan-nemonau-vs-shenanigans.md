@@ -2,7 +2,6 @@
 id: cqdkh5qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-zabutan-nemonau-vs-shenanigans
 title: 'Draft Report: Zabutan Nemonau vs. Shenanigans'
 published: '2004-04-18'
 column_slug: event-coverage

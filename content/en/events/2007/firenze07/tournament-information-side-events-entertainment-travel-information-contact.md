@@ -2,7 +2,6 @@
 id: 54eapf64
 kind: event
 lang: en
-path: /en/events/2007/firenze07/tournament-information-side-events-entertainment-travel-information-contact
 title: Tournament Information Side Events Entertainment Travel Information Contact
   information All European Grand Prix
 published: null

@@ -2,7 +2,6 @@
 id: x16rby0n
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-3-pairings
 title: Round 3 Pairings
 published: '2008-02-23'
 column_slug: event-coverage

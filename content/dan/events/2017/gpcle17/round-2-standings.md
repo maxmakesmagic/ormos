@@ -2,7 +2,6 @@
 id: mjsxng84
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-06-24'
 column_slug: null

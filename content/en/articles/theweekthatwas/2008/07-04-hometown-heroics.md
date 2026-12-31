@@ -2,7 +2,6 @@
 id: dcjac1ef
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/07-04-hometown-heroics
 title: Hometown Heroics
 published: '2008-07-04'
 column_slug: theweekthatwas

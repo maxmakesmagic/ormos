@@ -2,7 +2,6 @@
 id: c6e28g94
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-25-faces-of-urza
 title: Faces of Urza
 published: '2010-03-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: dr4v18hm
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-sao-paulotop-8-decklists
 title: Grand Prix-São PauloTop 8 Decklists
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4y352pc3
 kind: event
 lang: nob
-path: /nob/events/2013/gppor13/grand-prix-portland-round-13-standings
 title: Grand Prix Portland Round 13 Standings
 published: '2013-05-12'
 column_slug: null

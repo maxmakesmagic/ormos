@@ -2,7 +2,6 @@
 id: bts156cr
 kind: event
 lang: en
-path: /en/events/2003/ehi03/4-way-solomon-draft-recap
 title: 4-way Solomon Draft Recap
 published: null
 column_slug: null

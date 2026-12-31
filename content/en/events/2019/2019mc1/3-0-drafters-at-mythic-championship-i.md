@@ -2,7 +2,6 @@
 id: sqq01k15
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/3-0-drafters-at-mythic-championship-i
 title: 3-0 Drafters at Mythic Championship I
 published: '2019-02-23'
 column_slug: null

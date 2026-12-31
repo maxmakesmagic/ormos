@@ -2,7 +2,6 @@
 id: 8hfe3dfa
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-27-alara-reborn-launch-party-card
 title: Alara Reborn Launch Party Card
 published: '2009-04-27'
 column_slug: arcana

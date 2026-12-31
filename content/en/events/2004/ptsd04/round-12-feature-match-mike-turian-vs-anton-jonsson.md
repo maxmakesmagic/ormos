@@ -2,7 +2,6 @@
 id: 8e7j1s6t
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-12-feature-match-mike-turian-vs-anton-jonsson
 title: 'Round 12 Feature Match: Mike Turian vs. Anton Jonsson'
 published: null
 column_slug: null

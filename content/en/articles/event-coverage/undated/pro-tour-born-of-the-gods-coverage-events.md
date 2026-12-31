@@ -2,7 +2,6 @@
 id: n33rr1a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-born-of-the-gods-coverage-events
 title: PRO TOUR BORN OF THE GODS - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

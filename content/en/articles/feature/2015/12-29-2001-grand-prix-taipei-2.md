@@ -2,7 +2,6 @@
 id: prt3p4bm
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-2001-grand-prix-taipei-2
 title: 2001 Grand Prix Taipei
 published: '2015-12-29'
 column_slug: feature

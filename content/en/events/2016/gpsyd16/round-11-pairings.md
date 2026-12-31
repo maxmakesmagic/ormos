@@ -2,7 +2,6 @@
 id: wsshg0k3
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-07-31'
 column_slug: null

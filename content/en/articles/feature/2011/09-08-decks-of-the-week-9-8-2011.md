@@ -2,7 +2,6 @@
 id: scvk8nts
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-08-decks-of-the-week-9-8-2011
 title: 'Decks of the Week: 9/8/2011'
 published: '2011-09-08'
 column_slug: feature

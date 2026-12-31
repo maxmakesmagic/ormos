@@ -2,7 +2,6 @@
 id: kq3c6vgy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/11-24-one-hundred-and-counting
 title: One Hundred and Counting
 published: '2003-11-24'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: h938jh2w
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/09-14-mtg-arena-state-of-the-game-innistrad-midnight-hunt
 title: 'MTG Arena: State of the Game – Innistrad: Midnight Hunt'
 published: '2021-09-14'
 column_slug: mtg-arena

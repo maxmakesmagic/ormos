@@ -2,7 +2,6 @@
 id: y1ner8sg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/04-13-a-twinkle-in-someones-ikoria
 title: A Twinkle in Someone's Ikoria
 published: '2020-04-13'
 column_slug: makingmagic

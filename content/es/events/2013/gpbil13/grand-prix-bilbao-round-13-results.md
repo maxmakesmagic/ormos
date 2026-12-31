@@ -2,7 +2,6 @@
 id: dhh5v0js
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-13-results
 title: Grand Prix Bilbao Round 13 Results
 published: '2013-01-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0p67wy8b
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-18-game-with-fame-on-xbla
 title: Game with Fame on XBLA
 published: '2009-06-18'
 column_slug: arcana

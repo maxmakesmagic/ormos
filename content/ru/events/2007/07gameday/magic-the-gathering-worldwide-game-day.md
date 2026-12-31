@@ -2,7 +2,6 @@
 id: 3ewts03a
 kind: event
 lang: ru
-path: /ru/events/2007/07gameday/magic-the-gathering-worldwide-game-day
 title: 'Всемерный День Игры Magic: The Gathering'
 published: null
 column_slug: null

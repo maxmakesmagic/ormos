@@ -2,7 +2,6 @@
 id: 2dsmnty1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/04-03-mtg-arena-cube-sealed-card-list
 title: MTG Arena Cube Sealed Card List
 published: '2020-04-03'
 column_slug: mtg-arena

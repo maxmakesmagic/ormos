@@ -2,7 +2,6 @@
 id: dwrtb7q9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-2-east-vs-west-a-bombtastic-blowout
 title: 'Round 2: East vs. West – A Bombtastic Blowout'
 published: '2006-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h2k62prj
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-15-results
 title: Grand Prix Manila Round 15 Results
 published: '2012-06-17'
 column_slug: null

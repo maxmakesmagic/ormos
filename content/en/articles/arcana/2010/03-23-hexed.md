@@ -2,7 +2,6 @@
 id: 3w86jnvf
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-23-hexed
 title: Hexed
 published: '2010-03-23'
 column_slug: arcana

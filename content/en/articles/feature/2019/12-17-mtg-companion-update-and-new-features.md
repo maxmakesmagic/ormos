@@ -2,7 +2,6 @@
 id: 0mvv55nd
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-17-mtg-companion-update-and-new-features
 title: MTG Companion Update and New Features
 published: '2019-12-17'
 column_slug: feature

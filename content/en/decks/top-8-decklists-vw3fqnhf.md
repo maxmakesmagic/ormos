@@ -2,7 +2,6 @@
 id: vw3fqnhf
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-vw3fqnhf
 title: Top 8 Decklists
 published: 2017-08-20
 event_code: null

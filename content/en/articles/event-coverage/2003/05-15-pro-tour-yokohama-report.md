@@ -2,7 +2,6 @@
 id: sm5y3kzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-15-pro-tour-yokohama-report
 title: Pro Tour-Yokohama Report
 published: '2003-05-15'
 column_slug: event-coverage

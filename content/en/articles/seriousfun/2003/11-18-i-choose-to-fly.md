@@ -2,7 +2,6 @@
 id: 8zh17rcf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/11-18-i-choose-to-fly
 title: I Choose To Fly!
 published: '2003-11-18'
 column_slug: seriousfun

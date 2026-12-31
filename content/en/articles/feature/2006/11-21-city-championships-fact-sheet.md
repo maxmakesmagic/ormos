@@ -2,7 +2,6 @@
 id: 34sb2eyk
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-21-city-championships-fact-sheet
 title: City Championships Fact Sheet
 published: '2006-11-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vdkjdr4f
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-team-sealed-with-brazils-best
 title: TEAM SEALED WITH BRAZIL'S BEST
 published: '2014-05-31'
 column_slug: feature

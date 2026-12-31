@@ -2,7 +2,6 @@
 id: 49gqffg7
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-6-blue-results
 title: Grand Prix Paris Round 6 Blue Results
 published: '2011-02-12'
 column_slug: null

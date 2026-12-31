@@ -2,7 +2,6 @@
 id: fpaszz8w
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/bant-knightfall-with-eli-kassis
 title: Bant Knightfall with Eli Kassis
 published: '2016-05-22'
 column_slug: null

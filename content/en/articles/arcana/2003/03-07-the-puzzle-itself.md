@@ -2,7 +2,6 @@
 id: g7efemnx
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-07-the-puzzle-itself
 title: The Puzzle Itself
 published: '2003-03-07'
 column_slug: arcana

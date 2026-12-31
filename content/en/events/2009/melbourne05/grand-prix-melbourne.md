@@ -2,7 +2,6 @@
 id: 1vpse9fq
 kind: event
 lang: en
-path: /en/events/2009/melbourne05/grand-prix-melbourne
 title: Grand Prix - Melbourne
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mhprgjsa
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-16-play-boosters-on-mtg-arena
 title: Play Boosters on MTG Arena
 published: '2023-10-16'
 column_slug: mtg-arena

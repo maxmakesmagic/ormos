@@ -2,7 +2,6 @@
 id: fvw53zgr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/03-03-magic-in-the-connected-age
 title: Magic in the Connected Age
 published: '2010-03-03'
 column_slug: savortheflavor

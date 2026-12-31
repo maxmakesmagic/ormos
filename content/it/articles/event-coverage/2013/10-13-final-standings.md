@@ -2,7 +2,6 @@
 id: 4xbf3qtg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/10-13-final-standings
 title: Final Standings
 published: '2013-10-13'
 column_slug: event-coverage

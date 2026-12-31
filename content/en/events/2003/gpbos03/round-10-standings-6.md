@@ -2,7 +2,6 @@
 id: wb2rch8s
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-10-standings-6
 title: Round 10 Standings
 published: null
 column_slug: null

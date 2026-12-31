@@ -2,7 +2,6 @@
 id: w92hspar
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/09-02-the-planes-of-planechase
 title: The Planes of Planechase
 published: '2009-09-02'
 column_slug: savortheflavor

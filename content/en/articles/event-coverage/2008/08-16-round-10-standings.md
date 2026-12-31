@@ -2,7 +2,6 @@
 id: ea500phb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-10-standings
 title: Round 10 Standings
 published: '2008-08-16'
 column_slug: event-coverage

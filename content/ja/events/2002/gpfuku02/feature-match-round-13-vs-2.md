@@ -2,7 +2,6 @@
 id: km7qwvqd
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-13-vs-2
 title: 'Feature Match Round 13: 平林和也 vs. 黒土圭一郎'
 published: null
 column_slug: null

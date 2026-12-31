@@ -2,7 +2,6 @@
 id: dq3n3965
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/deck-tech-red-black-aggro-with-felix-leong
 title: 'Deck Tech: Red-Black Aggro with Felix Leong'
 published: '2016-10-23'
 column_slug: null

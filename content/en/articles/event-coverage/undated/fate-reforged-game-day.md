@@ -2,7 +2,6 @@
 id: g58vk6t5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fate-reforged-game-day
 title: Fate Reforged Game Day
 published: null
 column_slug: event-coverage

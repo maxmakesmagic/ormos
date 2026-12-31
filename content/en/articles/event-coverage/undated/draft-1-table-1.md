@@ -2,7 +2,6 @@
 id: 7kyz7yab
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-table-1
 title: 'Draft 1: Table 1'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nwczh72s
 kind: event
 lang: nob
-path: /nob/events/2012/gpmin12/grand-prix-minneapolis-round-6-pairings
 title: Grand Prix Minneapolis Round 6 Pairings
 published: '2012-05-19'
 column_slug: null

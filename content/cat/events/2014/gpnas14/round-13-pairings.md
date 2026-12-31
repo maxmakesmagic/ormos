@@ -2,7 +2,6 @@
 id: f4p72zph
 kind: event
 lang: cat
-path: /cat/events/2014/gpnas14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-11-02'
 column_slug: null

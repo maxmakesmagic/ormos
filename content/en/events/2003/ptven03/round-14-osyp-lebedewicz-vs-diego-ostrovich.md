@@ -2,7 +2,6 @@
 id: ej1yqzv4
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-14-osyp-lebedewicz-vs-diego-ostrovich
 title: 'Round 14: Osyp Lebedewicz vs. Diego Ostrovich'
 published: null
 column_slug: null

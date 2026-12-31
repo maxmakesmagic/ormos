@@ -2,7 +2,6 @@
 id: krmqwsrf
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-07-phyrexian-wreckage-in-time-spiral-2
 title: Phyrexian Wreckage in Time Spiral
 published: '2006-11-07'
 column_slug: arcana

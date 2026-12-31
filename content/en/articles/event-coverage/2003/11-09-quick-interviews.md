@@ -2,7 +2,6 @@
 id: nw994qy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-quick-interviews
 title: Quick Interviews
 published: '2003-11-09'
 column_slug: event-coverage

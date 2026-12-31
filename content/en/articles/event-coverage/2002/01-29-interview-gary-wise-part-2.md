@@ -2,7 +2,6 @@
 id: 2qfxqgp8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-29-interview-gary-wise-part-2
 title: 'Interview: Gary Wise Part 2'
 published: '2002-01-29'
 column_slug: event-coverage

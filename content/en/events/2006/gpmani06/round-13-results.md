@@ -2,7 +2,6 @@
 id: r1xpwe5x
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

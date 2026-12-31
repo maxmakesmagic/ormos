@@ -2,7 +2,6 @@
 id: rr199ak9
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-10-yohei-yamamoto-vs-osamu-fujita
 title: 'Round 10: Yohei Yamamoto vs. Osamu Fujita'
 published: null
 column_slug: null

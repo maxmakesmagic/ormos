@@ -2,7 +2,6 @@
 id: aa0h37d4
 kind: event
 lang: de
-path: /de/events/2021/gputrecht19/grand-prix-utrecht-2019-final-standings
 title: Grand Prix Utrecht 2019 Final Standings
 published: '2019-10-14'
 column_slug: null

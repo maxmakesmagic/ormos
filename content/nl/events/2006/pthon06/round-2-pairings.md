@@ -2,7 +2,6 @@
 id: zrfgr9xp
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-2-pairings
 title: 'Round 2: Pairings'
 published: null
 column_slug: null

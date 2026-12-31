@@ -2,7 +2,6 @@
 id: f6c9jsyf
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/09-28-coverage-through-pro-tour-ixalan
 title: Coverage Through Pro Tour Ixalan
 published: '2017-09-28'
 column_slug: organized-play

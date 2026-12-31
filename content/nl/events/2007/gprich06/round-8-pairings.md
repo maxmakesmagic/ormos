@@ -2,7 +2,6 @@
 id: 483xynfq
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-8-pairings
 title: 'Round 8: Pairings'
 published: null
 column_slug: null

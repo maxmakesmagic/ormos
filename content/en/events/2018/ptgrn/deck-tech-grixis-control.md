@@ -2,7 +2,6 @@
 id: gz2pdez8
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/deck-tech-grixis-control
 title: 'Deck Tech: Grixis Control'
 published: '2018-11-10'
 column_slug: null

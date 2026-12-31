@@ -2,7 +2,6 @@
 id: pwjn6a4f
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-15-pairings
 title: Grand Prix Beijing Round 15 Pairings
 published: '2013-05-12'
 column_slug: null

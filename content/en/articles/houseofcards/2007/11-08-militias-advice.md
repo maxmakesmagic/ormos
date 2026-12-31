@@ -2,7 +2,6 @@
 id: 13fgk45s
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/11-08-militias-advice
 title: Militia's Advice
 published: '2007-11-08'
 column_slug: houseofcards

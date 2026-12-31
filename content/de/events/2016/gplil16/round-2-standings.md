@@ -2,7 +2,6 @@
 id: pk9sgny5
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-08-24'
 column_slug: null

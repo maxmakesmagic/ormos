@@ -2,7 +2,6 @@
 id: 0z9xfnxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-results-by-table
 title: Round 13 Results (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

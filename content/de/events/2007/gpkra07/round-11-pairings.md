@@ -2,7 +2,6 @@
 id: 66w8xmqd
 kind: event
 lang: de
-path: /de/events/2007/gpkra07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

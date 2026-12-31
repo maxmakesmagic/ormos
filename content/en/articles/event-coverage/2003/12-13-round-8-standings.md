@@ -2,7 +2,6 @@
 id: xq70z2av
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-8-standings
 title: Round 8 Standings
 published: '2003-12-13'
 column_slug: event-coverage

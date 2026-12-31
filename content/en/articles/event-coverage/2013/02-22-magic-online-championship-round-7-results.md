@@ -2,7 +2,6 @@
 id: 93z9hjfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-7-results
 title: Magic Online Championship Round 7 Results
 published: '2013-02-22'
 column_slug: event-coverage

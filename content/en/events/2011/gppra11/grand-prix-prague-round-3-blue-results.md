@@ -2,7 +2,6 @@
 id: cjyfd6pk
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-3-blue-results
 title: Grand Prix Prague Round 3 Blue Results
 published: '2011-05-21'
 column_slug: null

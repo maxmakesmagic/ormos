@@ -2,7 +2,6 @@
 id: zkxx666b
 kind: event
 lang: swe
-path: /swe/events/2014/2014wc/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-12-03'
 column_slug: null

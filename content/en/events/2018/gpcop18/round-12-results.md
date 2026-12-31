@@ -2,7 +2,6 @@
 id: 76650hkd
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-12-results
 title: Round 12 Results
 published: '2018-06-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3nn5c1jh
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-16-standard-super-league-decklists-week-8
 title: 'Standard Super League Decklists: Week 8'
 published: '2015-06-16'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: jk63w4am
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-7-blue-pairings
 title: Grand Prix London Round 7 Blue Pairings
 published: '2011-04-29'
 column_slug: event-coverage

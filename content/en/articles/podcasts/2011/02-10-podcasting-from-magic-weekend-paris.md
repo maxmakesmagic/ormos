@@ -2,7 +2,6 @@
 id: pyq1qw4n
 kind: article
 lang: en
-path: /en/articles/podcasts/2011/02-10-podcasting-from-magic-weekend-paris
 title: Podcasting from Magic Weekend Paris
 published: '2011-02-10'
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: gvvcqevq
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-07-18'
 column_slug: null

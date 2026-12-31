@@ -2,7 +2,6 @@
 id: 4nw7ad1y
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-03-13'
 column_slug: null

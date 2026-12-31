@@ -2,7 +2,6 @@
 id: zftwpbpb
 kind: event
 lang: en
-path: /en/events/2015/modern-constructed-league-2015-12-15/modern-constructed-league
 title: Modern Constructed League
 published: '2015-12-15'
 column_slug: null

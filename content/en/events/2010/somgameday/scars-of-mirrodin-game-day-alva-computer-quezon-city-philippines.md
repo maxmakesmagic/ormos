@@ -2,7 +2,6 @@
 id: 36brawym
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-alva-computer-quezon-city-philippines
 title: 'Scars of Mirrodin Game Day: Alva Computer, Quezon City, Philippines'
 published: null
 column_slug: null

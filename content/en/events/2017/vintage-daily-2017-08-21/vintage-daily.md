@@ -2,7 +2,6 @@
 id: skmn2cwr
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-08-21/vintage-daily
 title: Vintage Daily
 published: '2017-08-21'
 column_slug: null

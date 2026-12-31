@@ -2,7 +2,6 @@
 id: amgvrtwf
 kind: event
 lang: en
-path: /en/events/2002/gprei02/semifinals-patrick-mello-vs-benjamin-caumes
 title: 'Semifinals: Patrick Mello vs. Benjamin Caumes'
 published: null
 column_slug: null

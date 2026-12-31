@@ -2,7 +2,6 @@
 id: st860k06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-1-results
 title: Gateway Round 1 Results
 published: '2003-03-21'
 column_slug: event-coverage

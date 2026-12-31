@@ -2,7 +2,6 @@
 id: gyt8yy8w
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-12-results
 title: Grand Prix Paris Round 12 Results
 published: '2011-02-13'
 column_slug: null

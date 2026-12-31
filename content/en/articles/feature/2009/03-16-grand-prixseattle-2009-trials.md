@@ -2,7 +2,6 @@
 id: 75wv2dw5
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-16-grand-prixseattle-2009-trials
 title: Grand Prix–Seattle 2009 Trials
 published: '2009-03-16'
 column_slug: feature

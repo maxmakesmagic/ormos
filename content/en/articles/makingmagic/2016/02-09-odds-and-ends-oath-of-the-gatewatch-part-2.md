@@ -2,7 +2,6 @@
 id: crq557bq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/02-09-odds-and-ends-oath-of-the-gatewatch-part-2
 title: 'Odds and Ends: Oath of the Gatewatch, Part 2'
 published: '2016-02-09'
 column_slug: makingmagic

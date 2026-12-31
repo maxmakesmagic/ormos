@@ -2,7 +2,6 @@
 id: v7s237pz
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-9-standings
 title: Round 9 Standings
 published: '2010-12-10'
 column_slug: null

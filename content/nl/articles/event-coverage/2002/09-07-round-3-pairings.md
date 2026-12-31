@@ -2,7 +2,6 @@
 id: zr5vs8mj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/09-07-round-3-pairings
 title: Round 3 Pairings
 published: '2002-09-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dhd5ztev
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-14-grand-prix-orlando
 title: Grand Prix - Orlando
 published: '2004-04-14'
 column_slug: feature

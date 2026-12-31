@@ -2,7 +2,6 @@
 id: myhvc30f
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/first-lessons-on-battle-for-zendikar-sealed-deck
 title: First Lessons on Battle for Zendikar Sealed Deck
 published: '2015-10-10'
 column_slug: null

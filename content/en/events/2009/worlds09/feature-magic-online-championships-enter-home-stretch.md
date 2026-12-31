@@ -2,7 +2,6 @@
 id: xx7j0qjt
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-magic-online-championships-enter-home-stretch
 title: 'Feature: Magic Online Championships Enter Home Stretch'
 published: '2009-11-22'
 column_slug: null

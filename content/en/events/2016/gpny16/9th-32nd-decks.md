@@ -2,7 +2,6 @@
 id: z26yq307
 kind: event
 lang: en
-path: /en/events/2016/gpny16/9th-32nd-decks
 title: 9th-32nd Decks
 published: '2016-05-08'
 column_slug: null

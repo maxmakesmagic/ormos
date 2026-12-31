@@ -2,7 +2,6 @@
 id: n1wfd0d9
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-round-5-pairings
 title: '2009 Grand Prix Chicago: Round 5 Pairings'
 published: '2009-03-07'
 column_slug: event-coverage

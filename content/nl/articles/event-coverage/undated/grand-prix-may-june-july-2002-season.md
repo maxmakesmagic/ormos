@@ -2,7 +2,6 @@
 id: 5kf2c51m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/grand-prix-may-june-july-2002-season
 title: Grand Prix May/June/July 2002 Season
 published: null
 column_slug: event-coverage

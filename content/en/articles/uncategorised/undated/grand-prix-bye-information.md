@@ -2,7 +2,6 @@
 id: c9261cf5
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-bye-information
 title: GRAND PRIX BYE INFORMATION
 published: null
 column_slug: uncategorised

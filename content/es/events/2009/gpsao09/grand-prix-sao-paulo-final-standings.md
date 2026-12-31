@@ -2,7 +2,6 @@
 id: vxhh1kq5
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-final-standings
 title: 'Grand-Prix Sao Paulo: Final Standings'
 published: '2009-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ab63jpcd
 kind: deck
 lang: en
-path: /en/decks/mol496236-ab63jpcd
 title: Magic Online Premier Event Top 8 Decklists (mol496236)
 published: null
 event_code: null

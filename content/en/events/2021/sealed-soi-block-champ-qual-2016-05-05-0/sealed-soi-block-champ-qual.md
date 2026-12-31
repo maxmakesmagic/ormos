@@ -2,7 +2,6 @@
 id: aespxea5
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champ-qual-2016-05-05-0/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-05-05'
 column_slug: null

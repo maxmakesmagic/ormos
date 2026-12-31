@@ -2,7 +2,6 @@
 id: 8dwza3mf
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-08-08'
 column_slug: null

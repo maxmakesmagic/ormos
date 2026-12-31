@@ -2,7 +2,6 @@
 id: gy33nscc
 kind: event
 lang: en
-path: /en/events/2016/gppra16/deck-tech-eldrazi-stacks-with-valentin-mackl
 title: 'Deck Tech: Eldrazi Stacks with Valentin Mackl'
 published: '2016-06-12'
 column_slug: null

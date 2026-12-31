@@ -2,7 +2,6 @@
 id: 9g0pgv7d
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/day-one-introduction
 title: Day One Introduction
 published: null
 column_slug: null

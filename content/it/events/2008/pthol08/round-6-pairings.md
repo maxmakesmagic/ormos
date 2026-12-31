@@ -2,7 +2,6 @@
 id: 990c68w4
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

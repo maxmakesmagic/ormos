@@ -2,7 +2,6 @@
 id: egdddrx0
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-5-results
 title: GROUP 1, ROUND 5 RESULTS
 published: '2014-12-13'
 column_slug: null

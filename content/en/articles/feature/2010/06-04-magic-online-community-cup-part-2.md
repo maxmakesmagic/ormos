@@ -2,7 +2,6 @@
 id: 9zydn4fv
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-04-magic-online-community-cup-part-2
 title: Magic Online Community Cup, Part 2
 published: '2010-06-04'
 column_slug: feature

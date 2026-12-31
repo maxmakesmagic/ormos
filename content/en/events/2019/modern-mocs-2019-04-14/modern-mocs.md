@@ -2,7 +2,6 @@
 id: 7725r7wq
 kind: event
 lang: en
-path: /en/events/2019/modern-mocs-2019-04-14/modern-mocs
 title: Modern MOCS
 published: '2019-04-14'
 column_slug: null

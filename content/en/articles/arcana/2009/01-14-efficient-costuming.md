@@ -2,7 +2,6 @@
 id: j4dj161v
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-14-efficient-costuming
 title: Efficient Costuming
 published: '2009-01-14'
 column_slug: arcana

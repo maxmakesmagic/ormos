@@ -2,7 +2,6 @@
 id: kb07n9nw
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/05-20-emrakul-the-aeons-torn-2
 title: Emrakul, the Aeons Torn
 published: '2015-05-20'
 column_slug: wallpapers

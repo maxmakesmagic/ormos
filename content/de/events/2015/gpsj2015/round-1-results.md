@@ -2,7 +2,6 @@
 id: 4y7p7fgc
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mq19h11k
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-7-pairings
 title: Round 7 Pairings
 published: '2004-06-11'
 column_slug: event-coverage

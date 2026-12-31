@@ -2,7 +2,6 @@
 id: tj0ddbe1
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8cstngmr
 kind: event
 lang: en
-path: /en/events/2010/gphou10/yurchick-first-at-last
 title: Yurchick First at Last!
 published: '2010-04-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0p7dafxb
 kind: event
 lang: en
-path: /en/events/2003/gplon03/quarterfinals-frank-karsten-vs-mario-pascoli
 title: 'Quarterfinals: Frank Karsten vs. Mario Pascoli'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xpzynwby
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-28-pro-tour-journey-into-nyx-2014-invitations-2
 title: Pro Tour Journey into Nyx 2014 Invitations
 published: '2014-02-28'
 column_slug: feature

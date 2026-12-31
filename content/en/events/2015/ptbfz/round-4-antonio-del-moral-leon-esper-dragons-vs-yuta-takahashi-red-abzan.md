@@ -2,7 +2,6 @@
 id: 6h5mbd5q
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-4-antonio-del-moral-leon-esper-dragons-vs-yuta-takahashi-red-abzan
 title: 'Round 4: Antonio Del Moral León (Esper Dragons) vs. Yuta Takahashi (Red Abzan)'
 published: '2015-10-16'
 column_slug: null

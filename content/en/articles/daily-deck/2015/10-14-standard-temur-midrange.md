@@ -2,7 +2,6 @@
 id: nzp3fbcg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-14-standard-temur-midrange
 title: Standard Temur Midrange
 published: '2015-10-14'
 column_slug: daily-deck

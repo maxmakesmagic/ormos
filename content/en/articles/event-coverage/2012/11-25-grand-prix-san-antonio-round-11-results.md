@@ -2,7 +2,6 @@
 id: pd07n94a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-san-antonio-round-11-results
 title: Grand Prix San Antonio Round 11 Results
 published: '2012-11-25'
 column_slug: event-coverage

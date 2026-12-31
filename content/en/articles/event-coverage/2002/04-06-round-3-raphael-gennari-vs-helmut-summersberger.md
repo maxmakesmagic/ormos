@@ -2,7 +2,6 @@
 id: rqps8hq0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-round-3-raphael-gennari-vs-helmut-summersberger
 title: 'Round 3: Raphael Gennari vs. Helmut Summersberger'
 published: '2002-04-06'
 column_slug: event-coverage

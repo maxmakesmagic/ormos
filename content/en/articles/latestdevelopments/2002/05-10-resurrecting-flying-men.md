@@ -2,7 +2,6 @@
 id: pj22km60
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/05-10-resurrecting-flying-men
 title: Resurrecting Flying Men
 published: '2002-05-10'
 column_slug: latestdevelopments

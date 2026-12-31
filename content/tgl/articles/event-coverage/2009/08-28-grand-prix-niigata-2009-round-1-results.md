@@ -2,7 +2,6 @@
 id: yzbq8fbq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/08-28-grand-prix-niigata-2009-round-1-results
 title: 'Grand Prix Niigata 2009: Round 1 Results'
 published: '2009-08-28'
 column_slug: event-coverage

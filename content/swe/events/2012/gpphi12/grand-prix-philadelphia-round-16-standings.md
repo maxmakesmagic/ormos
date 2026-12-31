@@ -2,7 +2,6 @@
 id: xxmxvv6t
 kind: event
 lang: swe
-path: /swe/events/2012/gpphi12/grand-prix-philadelphia-round-16-standings
 title: Grand Prix Philadelphia Round 16 Standings
 published: '2012-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5qrda2pk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/teams-round-2-crossing-the-alps
 title: 'Teams Round 2: Crossing the Alps'
 published: null
 column_slug: event-coverage

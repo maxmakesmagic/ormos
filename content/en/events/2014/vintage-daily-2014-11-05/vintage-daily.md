@@ -2,7 +2,6 @@
 id: hsdb3fej
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-11-05/vintage-daily
 title: Vintage Daily
 published: '2014-11-05'
 column_slug: null

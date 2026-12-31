@@ -2,7 +2,6 @@
 id: sv5p584j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-7-dan-clegg-vs-mike-turian
 title: 'Round 7: Dan Clegg vs. Mike Turian'
 published: '2002-06-01'
 column_slug: event-coverage

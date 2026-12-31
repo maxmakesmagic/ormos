@@ -2,7 +2,6 @@
 id: 2x0apwqs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-nagoya-coverage
 title: Grand Prix Nagoya Coverage
 published: null
 column_slug: event-coverage

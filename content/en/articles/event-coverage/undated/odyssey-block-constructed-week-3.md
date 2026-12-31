@@ -2,7 +2,6 @@
 id: wy5p634h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/odyssey-block-constructed-week-3
 title: Odyssey Block Constructed - Week 3
 published: null
 column_slug: event-coverage

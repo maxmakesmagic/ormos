@@ -2,7 +2,6 @@
 id: 2p58phqy
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-team-pairings-round-2
 title: World Championships Team Pairings Round 2
 published: '2011-11-17'
 column_slug: null

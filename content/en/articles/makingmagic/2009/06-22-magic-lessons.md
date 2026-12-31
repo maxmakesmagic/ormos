@@ -2,7 +2,6 @@
 id: p0y4a47q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/06-22-magic-lessons
 title: Magic Lessons
 published: '2009-06-22'
 column_slug: makingmagic

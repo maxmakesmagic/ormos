@@ -2,7 +2,6 @@
 id: 489m0mwz
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-13-wpn-championshipamsterdam-qualifier-tournaments
 title: WPN Championship–Amsterdam Qualifier Tournaments
 published: '2010-07-13'
 column_slug: feature

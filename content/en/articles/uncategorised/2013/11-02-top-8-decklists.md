@@ -2,7 +2,6 @@
 id: 052ymx6q
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-02-top-8-decklists
 title: Top 8 Decklists
 published: '2013-11-02'
 column_slug: uncategorised

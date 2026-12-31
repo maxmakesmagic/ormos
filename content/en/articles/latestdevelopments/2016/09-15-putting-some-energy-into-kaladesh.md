@@ -2,7 +2,6 @@
 id: bct4pwa0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/09-15-putting-some-energy-into-kaladesh
 title: Putting Some Energy Into Kaladesh
 published: '2016-09-15'
 column_slug: latestdevelopments

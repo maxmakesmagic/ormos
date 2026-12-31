@@ -2,7 +2,6 @@
 id: 1rygbcnt
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/current-results
 title: Current Results
 published: '2016-04-19'
 column_slug: null

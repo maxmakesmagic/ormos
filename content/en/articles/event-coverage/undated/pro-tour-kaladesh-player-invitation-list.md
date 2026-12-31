@@ -2,7 +2,6 @@
 id: mtvkgdy8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-kaladesh-player-invitation-list
 title: Pro Tour Kaladesh Player Invitation List
 published: null
 column_slug: event-coverage

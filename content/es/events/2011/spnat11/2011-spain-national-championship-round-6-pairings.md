@@ -2,7 +2,6 @@
 id: 9txkfgj3
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-6-pairings
 title: 2011 Spain National Championship - Round 6 Pairings
 published: '2011-08-13'
 column_slug: null

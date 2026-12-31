@@ -2,7 +2,6 @@
 id: 0tec2yc6
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-15-ripping-a-world-apart
 title: Ripping a World Apart
 published: '2008-09-15'
 column_slug: feature

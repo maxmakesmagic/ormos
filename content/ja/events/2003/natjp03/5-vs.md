@@ -2,7 +2,6 @@
 id: hvkpk4a1
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/5-vs
 title: 'ラウンド5: 窪内 直樹 vs. 桧垣 貴生'
 published: null
 column_slug: null

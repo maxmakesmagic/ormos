@@ -2,7 +2,6 @@
 id: csy3hnyw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/05-08-i-heart-sky-swallower
 title: I Heart Sky Swallower
 published: '2006-05-08'
 column_slug: buildingonabudget

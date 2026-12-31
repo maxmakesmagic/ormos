@@ -2,7 +2,6 @@
 id: 4dn46z7f
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/final-standings
 title: Final Standings
 published: '2017-07-23'
 column_slug: null

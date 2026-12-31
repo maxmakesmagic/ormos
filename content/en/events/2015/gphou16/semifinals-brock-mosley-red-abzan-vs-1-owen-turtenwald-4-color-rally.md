@@ -2,7 +2,6 @@
 id: 80zht3kb
 kind: event
 lang: en
-path: /en/events/2015/gphou16/semifinals-brock-mosley-red-abzan-vs-1-owen-turtenwald-4-color-rally
 title: 'Semifinals: Brock Mosley (Red Abzan) vs. (1) Owen Turtenwald (4-Color Rally)'
 published: '2016-02-28'
 column_slug: null

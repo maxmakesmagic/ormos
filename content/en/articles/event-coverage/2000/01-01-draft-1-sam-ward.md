@@ -2,7 +2,6 @@
 id: jwt2z78h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-sam-ward
 title: 'Draft 1: Sam Ward'
 published: '2000-01-01'
 column_slug: event-coverage

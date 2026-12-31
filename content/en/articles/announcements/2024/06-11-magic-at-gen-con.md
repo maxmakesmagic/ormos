@@ -2,7 +2,6 @@
 id: 0dx9k5xg
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-11-magic-at-gen-con
 title: Magic at Gen Con
 published: '2024-06-11'
 column_slug: announcements

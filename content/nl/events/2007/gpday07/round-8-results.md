@@ -2,7 +2,6 @@
 id: 04hwhvy1
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

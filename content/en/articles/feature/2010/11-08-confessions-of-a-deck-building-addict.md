@@ -2,7 +2,6 @@
 id: e82csnqn
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-08-confessions-of-a-deck-building-addict
 title: Confessions of a Deck-Building Addict
 published: '2010-11-08'
 column_slug: feature

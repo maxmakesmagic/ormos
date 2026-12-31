@@ -2,7 +2,6 @@
 id: 5xcnw704
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-16-the-big-and-the-massive
 title: The Big And The Massive
 published: '2010-04-16'
 column_slug: latestdevelopments

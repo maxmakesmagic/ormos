@@ -2,7 +2,6 @@
 id: jekac562
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-01-the-lost-caverns-of-ixalan-product-delays
 title: The Lost Caverns of Ixalan Product Delays
 published: '2023-11-01'
 column_slug: announcements

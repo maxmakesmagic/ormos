@@ -2,7 +2,6 @@
 id: gc3f9p6d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-10-elvish-melody
 title: Elvish Melody
 published: '2014-04-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 48q1gsar
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/01-05-five-for-fighting
 title: Five for Fighting
 published: '2007-01-05'
 column_slug: latestdevelopments

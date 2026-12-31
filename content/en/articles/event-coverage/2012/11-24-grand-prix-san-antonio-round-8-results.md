@@ -2,7 +2,6 @@
 id: xv2h42k8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-24-grand-prix-san-antonio-round-8-results
 title: Grand Prix San Antonio Round 8 Results
 published: '2012-11-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n5dnfje4
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-innistrad
 title: INNISTRAD
 published: '2013-09-18'
 column_slug: feature

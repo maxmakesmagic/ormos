@@ -2,7 +2,6 @@
 id: wbx10yh4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-1-results
 title: Round 1 Results
 published: '2006-05-05'
 column_slug: event-coverage

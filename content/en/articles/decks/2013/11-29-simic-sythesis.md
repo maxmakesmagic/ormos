@@ -2,7 +2,6 @@
 id: 11dn0ksr
 kind: article
 lang: en
-path: /en/articles/decks/2013/11-29-simic-sythesis
 title: Simic Sythesis
 published: '2013-11-29'
 column_slug: decks

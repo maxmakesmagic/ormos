@@ -2,7 +2,6 @@
 id: mt509tjw
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-12-results
 title: '2009 World Championships: Round 12 Results'
 published: '2009-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vne0ea5r
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-10-standings
 title: Grand Prix Lisbon 05 - Round 10 Standings
 published: null
 column_slug: null

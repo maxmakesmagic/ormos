@@ -2,7 +2,6 @@
 id: 19q7nsv7
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-18-under-pressure
 title: 'Round 18: Under Pressure'
 published: '2010-12-11'
 column_slug: null

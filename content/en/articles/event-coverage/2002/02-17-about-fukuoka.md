@@ -2,7 +2,6 @@
 id: gevmphcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-about-fukuoka
 title: About Fukuoka
 published: '2002-02-17'
 column_slug: event-coverage

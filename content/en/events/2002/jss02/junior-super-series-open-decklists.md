@@ -2,7 +2,6 @@
 id: speksaxq
 kind: event
 lang: en
-path: /en/events/2002/jss02/junior-super-series-open-decklists
 title: Junior Super Series Open Decklists
 published: null
 column_slug: null

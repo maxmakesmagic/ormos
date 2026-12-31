@@ -2,7 +2,6 @@
 id: vs9rszc8
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-14-results
 title: Round 14 Results
 published: '2018-09-11'
 column_slug: null

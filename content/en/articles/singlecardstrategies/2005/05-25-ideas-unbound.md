@@ -2,7 +2,6 @@
 id: bezd908q
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/05-25-ideas-unbound
 title: Ideas Unbound
 published: '2005-05-25'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: hy821mmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-9-frank-van-den-hanenberg-vs-frank-karsten
 title: 'Round 9: Frank van den Hanenberg vs Frank Karsten'
 published: '2003-04-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vdnwanwk
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/10-04-p-review
 title: P/review
 published: '2007-10-04'
 column_slug: houseofcards

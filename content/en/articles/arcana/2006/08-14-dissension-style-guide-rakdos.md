@@ -2,7 +2,6 @@
 id: fk943mkg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-14-dissension-style-guide-rakdos
 title: 'Dissension Style Guide: Rakdos'
 published: '2006-08-14'
 column_slug: arcana

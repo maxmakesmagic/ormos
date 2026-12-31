@@ -2,7 +2,6 @@
 id: x99arfp7
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-28-tempest-playtest-cards
 title: Tempest Playtest Cards
 published: '2015-04-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: mrgd9d5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-round-1-getting-ffreaky
 title: 'Pro Tour–Honolulu Round 1: Getting FFreaky'
 published: '2009-06-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vep7z1y3
 kind: event
 lang: nob
-path: /nob/events/2015/ptbfz/current-pairings
 title: CURRENT PAIRINGS
 published: '2015-10-15'
 column_slug: null

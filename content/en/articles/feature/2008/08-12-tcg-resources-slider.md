@@ -2,7 +2,6 @@
 id: 7jwtse4z
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-tcg-resources-slider
 title: TCG Resources Slider
 published: '2008-08-12'
 column_slug: feature

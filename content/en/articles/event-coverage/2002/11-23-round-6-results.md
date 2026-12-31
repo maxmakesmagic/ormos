@@ -2,7 +2,6 @@
 id: hpen0zz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-6-results
 title: Round 6 Results
 published: '2002-11-23'
 column_slug: event-coverage

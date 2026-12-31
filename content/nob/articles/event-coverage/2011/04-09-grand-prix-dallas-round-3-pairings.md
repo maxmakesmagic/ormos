@@ -2,7 +2,6 @@
 id: a2ce3pmd
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/04-09-grand-prix-dallas-round-3-pairings
 title: Grand Prix Dallas Round 3 Pairings
 published: '2011-04-09'
 column_slug: event-coverage

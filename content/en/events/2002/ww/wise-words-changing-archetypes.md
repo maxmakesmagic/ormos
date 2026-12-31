@@ -2,7 +2,6 @@
 id: 8de5tb97
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-changing-archetypes
 title: Wise Words - Changing Archetypes
 published: '2002-02-25'
 column_slug: null

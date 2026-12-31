@@ -2,7 +2,6 @@
 id: n10575b6
 kind: event
 lang: de
-path: /de/events/2021/gptor19/round-11-standings
 title: Round 11 Standings
 published: '2019-02-07'
 column_slug: null

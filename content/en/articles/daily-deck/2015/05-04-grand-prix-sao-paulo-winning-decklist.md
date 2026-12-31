@@ -2,7 +2,6 @@
 id: g7j4d00q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-04-grand-prix-sao-paulo-winning-decklist
 title: Grand Prix São Paulo Winning Decklist
 published: '2015-05-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: nk6s1ak0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/03-14-feeling-the-draft
 title: Feeling the Draft
 published: '2005-03-14'
 column_slug: makingmagic

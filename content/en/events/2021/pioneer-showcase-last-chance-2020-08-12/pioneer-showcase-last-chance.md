@@ -2,7 +2,6 @@
 id: gx324b1t
 kind: event
 lang: en
-path: /en/events/2021/pioneer-showcase-last-chance-2020-08-12/pioneer-showcase-last-chance
 title: Pioneer Showcase Last Chance
 published: '2020-08-12'
 column_slug: null

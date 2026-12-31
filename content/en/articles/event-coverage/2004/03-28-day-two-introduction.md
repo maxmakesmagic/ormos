@@ -2,7 +2,6 @@
 id: 7x3y1w7c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-day-two-introduction
 title: Day Two Introduction
 published: '2004-03-28'
 column_slug: event-coverage

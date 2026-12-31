@@ -2,7 +2,6 @@
 id: cd1qfxy6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-5-richard-grace-vs-andrew-varga
 title: 'Round 5: Richard Grace vs. Andrew Varga'
 published: '2003-10-04'
 column_slug: event-coverage

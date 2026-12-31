@@ -2,7 +2,6 @@
 id: r64780rm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-my-team-part-17-vs-metagames
 title: 'Round 7: My Team Part 17 vs. Metagames'
 published: null
 column_slug: event-coverage

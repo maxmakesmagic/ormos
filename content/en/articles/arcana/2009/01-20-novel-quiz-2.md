@@ -2,7 +2,6 @@
 id: mz32zdag
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-20-novel-quiz-2
 title: Novel Quiz
 published: '2009-01-20'
 column_slug: arcana

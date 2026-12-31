@@ -2,7 +2,6 @@
 id: afv8cg1w
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-8-results-sultai
 title: ROUND 8 RESULTS - SULTAI
 published: '2014-11-16'
 column_slug: null

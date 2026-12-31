@@ -2,7 +2,6 @@
 id: 8as1835d
 kind: event
 lang: pt
-path: /pt/events/2002/gpbar02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

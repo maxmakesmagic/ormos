@@ -2,7 +2,6 @@
 id: e6grz52e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/12-15-2009-magic-online-player-of-the-year-standings-3
 title: 2009 Magic Online Player of the Year Standings
 published: '2009-12-15'
 column_slug: buildingonabudget

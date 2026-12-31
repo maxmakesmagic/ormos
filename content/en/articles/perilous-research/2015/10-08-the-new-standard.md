@@ -2,7 +2,6 @@
 id: 9q739nh8
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/10-08-the-new-standard
 title: The New Standard
 published: '2015-10-08'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 3s1h21n1
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-gifu
 title: '2005 Champs Decklists: Gifu'
 published: null
 column_slug: null

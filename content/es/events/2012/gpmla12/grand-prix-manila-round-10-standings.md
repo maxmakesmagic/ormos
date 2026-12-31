@@ -2,7 +2,6 @@
 id: 6g7z0n2m
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-10-standings
 title: Grand Prix Manila Round 10 Standings
 published: '2012-06-17'
 column_slug: null

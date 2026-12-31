@@ -2,7 +2,6 @@
 id: q24efbq8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-02-you-make-the-card-4-color
 title: 'You Make the Card 4: Color'
 published: '2013-04-02'
 column_slug: makingmagic

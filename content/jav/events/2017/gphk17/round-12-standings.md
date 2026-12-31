@@ -2,7 +2,6 @@
 id: sw3wxz64
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1kwwvv76
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-20-connected-text
 title: Connected text
 published: '2002-03-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: aje9nd4y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-phoenix-foundation-vs-the-brockafellers-2
 title: '準決勝: Phoenix Foundation vs. The Brockafellers'
 published: '2003-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8wkvkda7
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-01-battle-for-zendikar-packaging
 title: Battle for Zendikar Packaging
 published: '2015-09-01'
 column_slug: arcana

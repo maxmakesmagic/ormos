@@ -2,7 +2,6 @@
 id: dxn31vjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-10-standings
 title: Round 10 Standings
 published: '2002-10-27'
 column_slug: event-coverage

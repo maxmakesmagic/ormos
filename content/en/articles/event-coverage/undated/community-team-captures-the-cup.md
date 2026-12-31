@@ -2,7 +2,6 @@
 id: 4jhbdvwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/community-team-captures-the-cup
 title: Community Team Captures the Cup
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pbcetd8c
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-05-alara-reborn-slideshow-2
 title: Alara Reborn Slideshow
 published: '2008-11-05'
 column_slug: arcana

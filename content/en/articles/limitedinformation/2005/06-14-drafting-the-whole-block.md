@@ -2,7 +2,6 @@
 id: vkh2d33y
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/06-14-drafting-the-whole-block
 title: Drafting the Whole Block
 published: '2005-06-14'
 column_slug: limitedinformation

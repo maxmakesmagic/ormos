@@ -2,7 +2,6 @@
 id: fjx6gzek
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/smiter-abzan-with-florian-koch
 title: SMITER ABZAN WITH FLORIAN KOCH
 published: '2014-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5etd8z05
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/heroics-in-the-heartland
 title: Heroics in the Heartland
 published: null
 column_slug: event-coverage

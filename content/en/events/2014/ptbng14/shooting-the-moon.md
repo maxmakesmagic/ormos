@@ -2,7 +2,6 @@
 id: h8mr6h82
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/shooting-the-moon
 title: Shooting the Moon
 published: '2014-02-22'
 column_slug: null

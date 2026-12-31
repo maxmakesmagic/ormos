@@ -2,7 +2,6 @@
 id: grm98ac7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-06-grand-prix-vienna-coverage
 title: Grand Prix Vienna Coverage
 published: '2001-10-06'
 column_slug: event-coverage

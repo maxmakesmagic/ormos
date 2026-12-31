@@ -2,7 +2,6 @@
 id: sqg5m8kg
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-ad-nauseam-with-frank-karsten
 title: 'Video Deck Tech: Ad Nauseam with Frank Karsten'
 published: '2010-09-03'
 column_slug: null

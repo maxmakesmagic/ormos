@@ -2,7 +2,6 @@
 id: bn9qn72n
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/zebutan-nemonaut-vs-original-slackers
 title: '準決勝 チームロチェスター: Zebutan Nemonaut vs. Original Slackers'
 published: null
 column_slug: null

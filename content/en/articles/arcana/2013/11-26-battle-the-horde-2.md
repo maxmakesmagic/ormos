@@ -2,7 +2,6 @@
 id: qvx3722w
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-26-battle-the-horde-2
 title: Battle the Horde
 published: '2013-11-26'
 column_slug: arcana

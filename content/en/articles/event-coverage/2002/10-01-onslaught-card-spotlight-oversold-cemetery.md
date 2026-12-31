@@ -2,7 +2,6 @@
 id: 6jkj56nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-01-onslaught-card-spotlight-oversold-cemetery
 title: 'Onslaught Card Spotlight: Oversold Cemetery'
 published: '2002-10-01'
 column_slug: event-coverage

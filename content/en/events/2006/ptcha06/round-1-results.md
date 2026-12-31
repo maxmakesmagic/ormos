@@ -2,7 +2,6 @@
 id: 2s3pe3xs
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

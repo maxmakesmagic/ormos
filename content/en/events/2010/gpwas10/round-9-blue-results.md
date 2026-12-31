@@ -2,7 +2,6 @@
 id: ak1t8p0x
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-9-blue-results
 title: Round 9 Blue Results
 published: '2010-05-22'
 column_slug: null

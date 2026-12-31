@@ -2,7 +2,6 @@
 id: rq4kn4mf
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/01-10-the-kaladesh-limited-up-and-down
 title: The Kaladesh Limited Up and Down
 published: '2017-01-10'
 column_slug: how-to-play-limited

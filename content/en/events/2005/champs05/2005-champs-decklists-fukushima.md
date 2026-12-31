@@ -2,7 +2,6 @@
 id: berhf90g
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-fukushima
 title: '2005 Champs Decklists: Fukushima'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k3kz126y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-15-titanic
 title: Titanic
 published: '2010-07-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2gxj9j6b
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/02-11-results-round-7
 title: Results Round 7
 published: '2012-02-11'
 column_slug: event-coverage

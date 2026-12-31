@@ -2,7 +2,6 @@
 id: 97qhqjkv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-13-a-maze-ing-cycle
 title: A-Maze-ing Cycle
 published: '2013-05-13'
 column_slug: arcana

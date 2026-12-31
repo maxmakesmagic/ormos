@@ -2,7 +2,6 @@
 id: x922b3qf
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-01-the-wizards-eyeball
 title: The Wizard's Eyeball
 published: '2005-11-01'
 column_slug: feature

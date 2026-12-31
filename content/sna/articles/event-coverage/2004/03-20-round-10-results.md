@@ -2,7 +2,6 @@
 id: 4dngrp7a
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-10-results
 title: Round 10 Results
 published: '2004-03-20'
 column_slug: event-coverage

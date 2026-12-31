@@ -2,7 +2,6 @@
 id: n5ctzvrh
 kind: event
 lang: en
-path: /en/events/2003/gpno03/quarterfinals-jeff-cunningham-vs-zvi-mowshowitz
 title: 'Quarterfinals: Jeff Cunningham vs. Zvi Mowshowitz'
 published: null
 column_slug: null

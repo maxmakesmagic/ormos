@@ -2,7 +2,6 @@
 id: 39htj7wc
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/draft-one-reports-from-the-floor
 title: 'Draft One: Reports From the Floor'
 published: null
 column_slug: null

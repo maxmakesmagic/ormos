@@ -2,7 +2,6 @@
 id: ferkxyy1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-04-2002-pro-tour-houston-photo-coverage
 title: 2002 Pro Tour Houston Photo Coverage
 published: '2002-11-04'
 column_slug: event-coverage

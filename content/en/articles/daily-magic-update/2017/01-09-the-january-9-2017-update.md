@@ -2,7 +2,6 @@
 id: kcr32mg2
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-09-the-january-9-2017-update
 title: The January 9, 2017 Update
 published: '2017-01-09'
 column_slug: daily-magic-update

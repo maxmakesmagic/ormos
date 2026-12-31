@@ -2,7 +2,6 @@
 id: defqs1t3
 kind: deck
 lang: en
-path: /en/decks/mol132786-defqs1t3
 title: Magic Online Premier Event Top 8 Decklists (mol132786)
 published: null
 event_code: null

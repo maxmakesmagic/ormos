@@ -2,7 +2,6 @@
 id: tjcek0r5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-10-pairings
 title: Grand Prix Montreal Round 10 Pairings
 published: '2011-09-18'
 column_slug: event-coverage

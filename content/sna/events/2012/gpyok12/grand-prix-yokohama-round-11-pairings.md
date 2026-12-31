@@ -2,7 +2,6 @@
 id: 77cm6ejg
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-11-pairings
 title: Grand Prix Yokohama Round 11 Pairings
 published: '2012-06-24'
 column_slug: null

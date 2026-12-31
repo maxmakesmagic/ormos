@@ -2,7 +2,6 @@
 id: m95ktpdn
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/03-05-magic-online-announcements-march-5-2019
 title: Magic Online Announcements, March 5, 2019
 published: '2019-03-05'
 column_slug: magiconline

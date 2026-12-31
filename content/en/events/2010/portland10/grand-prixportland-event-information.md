@@ -2,7 +2,6 @@
 id: 3a8m98dc
 kind: event
 lang: en
-path: /en/events/2010/portland10/grand-prixportland-event-information
 title: Grand Prix–Portland Event Information
 published: '2010-06-28'
 column_slug: null

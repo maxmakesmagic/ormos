@@ -2,7 +2,6 @@
 id: 3hyttrj0
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/08-12-core-split-emerald-division-decklists
 title: Core Split Emerald Division Decklists
 published: '2019-08-12'
 column_slug: competitive-gaming

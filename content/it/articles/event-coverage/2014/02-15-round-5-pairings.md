@@ -2,7 +2,6 @@
 id: dhchbbjp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-5-pairings
 title: Round 5 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

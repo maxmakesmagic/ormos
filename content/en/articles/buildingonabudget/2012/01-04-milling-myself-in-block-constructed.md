@@ -2,7 +2,6 @@
 id: 68fsng9n
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/01-04-milling-myself-in-block-constructed
 title: Milling Myself in Block Constructed
 published: '2012-01-04'
 column_slug: buildingonabudget

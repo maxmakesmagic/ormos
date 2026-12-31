@@ -2,7 +2,6 @@
 id: gkmrwwyb
 kind: event
 lang: en
-path: /en/events/2002/euro02/european-championship-top-8-decks
 title: European Championship Top 8 Decks
 published: null
 column_slug: null

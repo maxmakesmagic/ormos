@@ -2,7 +2,6 @@
 id: 9a97nfvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-alan-comer-vs-jeff-fung
 title: 'Round 11: Alan Comer vs. Jeff Fung'
 published: '2000-01-01'
 column_slug: event-coverage

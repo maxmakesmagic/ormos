@@ -2,7 +2,6 @@
 id: 0hy2sb12
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-6-pairings
 title: Round 6 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

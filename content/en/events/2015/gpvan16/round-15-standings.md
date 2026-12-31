@@ -2,7 +2,6 @@
 id: wtrghbxe
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-01-31'
 column_slug: null

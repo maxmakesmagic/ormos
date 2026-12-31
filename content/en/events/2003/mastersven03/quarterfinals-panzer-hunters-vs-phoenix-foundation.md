@@ -2,7 +2,6 @@
 id: zr8ph142
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/quarterfinals-panzer-hunters-vs-phoenix-foundation
 title: 'Quarterfinals: Panzer Hunters vs. Phoenix Foundation'
 published: null
 column_slug: null

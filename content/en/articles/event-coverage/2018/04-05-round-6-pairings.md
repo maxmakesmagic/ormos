@@ -2,7 +2,6 @@
 id: zxf8t4rx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-6-pairings
 title: Round 6 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

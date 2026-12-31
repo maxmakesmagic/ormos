@@ -2,7 +2,6 @@
 id: 8v3160ba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-10-team-standings
 title: Round 10 Team Standings
 published: '2002-08-15'
 column_slug: event-coverage

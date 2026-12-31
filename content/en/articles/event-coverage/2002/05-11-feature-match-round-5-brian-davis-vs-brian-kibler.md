@@ -2,7 +2,6 @@
 id: 2w8edzxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-feature-match-round-5-brian-davis-vs-brian-kibler
 title: Feature Match Round 5 - Brian Davis vs. Brian Kibler
 published: '2002-05-11'
 column_slug: event-coverage

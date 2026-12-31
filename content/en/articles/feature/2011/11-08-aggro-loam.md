@@ -2,7 +2,6 @@
 id: fdwprcex
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-08-aggro-loam
 title: Aggro Loam
 published: '2011-11-08'
 column_slug: feature

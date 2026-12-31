@@ -2,7 +2,6 @@
 id: 4j4mck2k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/09-07-2002-grand-prix-cleveland-player-list
 title: 2002 Grand Prix Cleveland Player List
 published: '2002-09-07'
 column_slug: event-coverage

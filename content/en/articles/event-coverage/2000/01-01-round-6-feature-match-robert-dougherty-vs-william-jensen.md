@@ -2,7 +2,6 @@
 id: gebgqhcc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-robert-dougherty-vs-william-jensen
 title: 'Round 6 Feature Match: Robert Dougherty vs. William Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

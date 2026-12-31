@@ -2,7 +2,6 @@
 id: 2xx82mvy
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-2xx82mvy
 title: Day 1 Undefeated Decklists
 published: 2016-01-30
 event_code: null

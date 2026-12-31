@@ -2,7 +2,6 @@
 id: 4q8ms23g
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2015/09-19-cube-stipulations-draft
 title: Cube Stipulations Draft
 published: '2015-09-19'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: pc6x8mdx
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-13-results
 title: Grand Prix Costa Rica Round 13 Results
 published: '2012-09-16'
 column_slug: null

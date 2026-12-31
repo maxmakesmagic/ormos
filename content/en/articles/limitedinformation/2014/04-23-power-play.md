@@ -2,7 +2,6 @@
 id: he76hdnh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/04-23-power-play
 title: Power Play
 published: '2014-04-23'
 column_slug: limitedinformation

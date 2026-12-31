@@ -2,7 +2,6 @@
 id: fs633mp8
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-10-the-wild-son-part-2
 title: The Wild Son, Part 2
 published: '2009-12-10'
 column_slug: feature

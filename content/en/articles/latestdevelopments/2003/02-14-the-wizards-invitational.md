@@ -2,7 +2,6 @@
 id: btpa1tph
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/02-14-the-wizards-invitational
 title: The Wizards Invitational
 published: '2003-02-14'
 column_slug: latestdevelopments

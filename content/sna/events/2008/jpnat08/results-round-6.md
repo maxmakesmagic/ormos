@@ -2,7 +2,6 @@
 id: zd1xz1en
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/results-round-6
 title: Results Round 6
 published: '2008-09-13'
 column_slug: null

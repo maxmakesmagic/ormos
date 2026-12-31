@@ -2,7 +2,6 @@
 id: 9kw64gtn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-26-burnt
 title: bURnt
 published: '2012-09-26'
 column_slug: daily-deck

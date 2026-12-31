@@ -2,7 +2,6 @@
 id: 76kcft9p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-15-grand-prix-montreal-coverage-round-8-standings
 title: Grand Prix Montreal Coverage Round 8 Standings
 published: '2014-03-15'
 column_slug: daily-deck

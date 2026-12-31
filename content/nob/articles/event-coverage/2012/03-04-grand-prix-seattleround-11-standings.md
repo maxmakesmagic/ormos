@@ -2,7 +2,6 @@
 id: 7smzd030
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-04-grand-prix-seattleround-11-standings
 title: Grand Prix SeattleRound 11 Standings
 published: '2012-03-04'
 column_slug: event-coverage

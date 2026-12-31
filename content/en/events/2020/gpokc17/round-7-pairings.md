@@ -2,7 +2,6 @@
 id: k9dmjmsy
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-12-09'
 column_slug: null

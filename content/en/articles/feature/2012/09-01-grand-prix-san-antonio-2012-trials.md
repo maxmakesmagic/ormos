@@ -2,7 +2,6 @@
 id: 34pvr3j4
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-01-grand-prix-san-antonio-2012-trials
 title: Grand Prix San Antonio 2012 Trials
 published: '2012-09-01'
 column_slug: feature

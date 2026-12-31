@@ -2,7 +2,6 @@
 id: ffk84z6s
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/07-23-khans-expanded-cube
 title: Khans Expanded Cube
 published: '2019-07-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: bgbads4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-chris-pikula-vs-tommi-hovi
 title: 'Round 1: Chris Pikula vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

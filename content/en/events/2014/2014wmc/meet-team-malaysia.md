@@ -2,7 +2,6 @@
 id: hm78pevg
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/meet-team-malaysia
 title: MEET TEAM MALAYSIA
 published: '2014-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t1qfccw1
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-11-grand-prix-nottingham-2005side-events-schedule
 title: Grand Prix Nottingham 2005Side Events Schedule
 published: '2005-10-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xj57zh8s
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-12-ben-seck-vs-raffaele-lo-moro
 title: 'Round 12: Ben Seck vs. Raffaele Lo Moro'
 published: null
 column_slug: null

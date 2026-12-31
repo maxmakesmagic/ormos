@@ -2,7 +2,6 @@
 id: rb2dtxat
 kind: article
 lang: en
-path: /en/articles/play-design/2018/02-09-the-m-files-rivals-of-ixalan-edition-red-through-lands
 title: 'The M-Files: Rivals of Ixalan Edition – Red through Lands'
 published: '2018-02-09'
 column_slug: play-design

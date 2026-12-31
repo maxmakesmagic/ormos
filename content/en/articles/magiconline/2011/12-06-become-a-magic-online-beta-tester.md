@@ -2,7 +2,6 @@
 id: fjyjt3vm
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/12-06-become-a-magic-online-beta-tester
 title: Become a Magic Online Beta Tester!
 published: '2011-12-06'
 column_slug: magiconline

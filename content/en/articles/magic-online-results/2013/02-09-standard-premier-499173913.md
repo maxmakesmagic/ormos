@@ -2,7 +2,6 @@
 id: sbwhw170
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/02-09-standard-premier-499173913
 title: 'Standard Premier #499173913'
 published: '2013-02-09'
 column_slug: magic-online-results

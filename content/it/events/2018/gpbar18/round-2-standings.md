@@ -2,7 +2,6 @@
 id: n71phbtn
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-2-standings
 title: Round 2 Standings
 published: '2018-06-29'
 column_slug: null

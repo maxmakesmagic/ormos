@@ -2,7 +2,6 @@
 id: r04rm8wx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-23-magics-first-world-championships
 title: Magic’s First World Championships
 published: '2004-08-23'
 column_slug: event-coverage

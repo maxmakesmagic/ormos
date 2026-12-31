@@ -2,7 +2,6 @@
 id: 8047sbg2
 kind: event
 lang: sna
-path: /sna/events/2006/jpnat06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

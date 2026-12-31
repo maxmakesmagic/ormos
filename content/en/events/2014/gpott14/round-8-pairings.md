@@ -2,7 +2,6 @@
 id: bvacq1gj
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-11-22'
 column_slug: null

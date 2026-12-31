@@ -2,7 +2,6 @@
 id: k1ya5zer
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/03-13-look-up-look-way-up
 title: Look Up, Look Way Up
 published: '2008-03-13'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 62wq3gmk
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-6-standings
 title: Pro Tour Avacyn Restored Barcelona Round 6 Standings
 published: '2012-05-11'
 column_slug: null

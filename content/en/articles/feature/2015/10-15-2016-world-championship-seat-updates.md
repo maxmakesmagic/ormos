@@ -2,7 +2,6 @@
 id: jjn086wd
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-15-2016-world-championship-seat-updates
 title: 2016 World Championship Seat Updates
 published: '2015-10-15'
 column_slug: feature

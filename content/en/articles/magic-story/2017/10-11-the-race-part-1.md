@@ -2,7 +2,6 @@
 id: q2m76afj
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/10-11-the-race-part-1
 title: The Race, Part 1
 published: '2017-10-11'
 column_slug: magic-story

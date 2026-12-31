@@ -2,7 +2,6 @@
 id: hvfqmn0c
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/kai-budde-contre-le-reste-du-monde
 title: Kai Budde contre le reste du monde
 published: null
 column_slug: null

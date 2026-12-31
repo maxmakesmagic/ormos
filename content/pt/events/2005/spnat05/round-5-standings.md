@@ -2,7 +2,6 @@
 id: 4yat33r1
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

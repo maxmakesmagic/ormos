@@ -2,7 +2,6 @@
 id: 17xeb3qk
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/11-13-first-among-equals
 title: First among Equals
 published: '2008-11-13'
 column_slug: top-decks

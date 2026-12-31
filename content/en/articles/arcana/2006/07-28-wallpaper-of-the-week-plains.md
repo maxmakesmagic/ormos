@@ -2,7 +2,6 @@
 id: kstgxhc3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-28-wallpaper-of-the-week-plains
 title: 'Wallpaper of the Week: Plains'
 published: '2006-07-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t6k09szs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/02-21-power-or-consistency
 title: Power or Consistency?
 published: '2005-02-21'
 column_slug: limitedinformation

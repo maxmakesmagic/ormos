@@ -2,7 +2,6 @@
 id: chjrwdex
 kind: event
 lang: ja
-path: /ja/events/2004/sendai04/grand-prix-sendai
 title: グランプリ仙台
 published: null
 column_slug: null

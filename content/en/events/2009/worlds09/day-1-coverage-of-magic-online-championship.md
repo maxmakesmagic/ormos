@@ -2,7 +2,6 @@
 id: h9g8ts48
 kind: event
 lang: en
-path: /en/events/2009/worlds09/day-1-coverage-of-magic-online-championship
 title: Day 1 Coverage of Magic Online Championship
 published: '2009-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m1hzew3g
 kind: event
 lang: en
-path: /en/events/2018/ptdom/card-spotlight-goblin-chainwhirler
 title: 'Card Spotlight: Goblin Chainwhirler'
 published: '2018-06-01'
 column_slug: null

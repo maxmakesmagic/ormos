@@ -2,7 +2,6 @@
 id: vy1v21em
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rookie-of-the-year-yuuya-watanabe
 title: 'Rookie of the Year: Yuuya Watanabe'
 published: null
 column_slug: event-coverage

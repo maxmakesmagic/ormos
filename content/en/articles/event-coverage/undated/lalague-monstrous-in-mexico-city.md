@@ -2,7 +2,6 @@
 id: azq5kdsz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lalague-monstrous-in-mexico-city
 title: Lalague Monstrous in Mexico City
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wv9w4bjv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/10-26-2002-grand-prix-philadelphia-player-list
 title: 2002 Grand Prix Philadelphia Player List
 published: '2002-10-26'
 column_slug: event-coverage

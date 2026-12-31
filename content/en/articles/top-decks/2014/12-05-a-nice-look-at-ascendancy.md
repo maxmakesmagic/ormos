@@ -2,7 +2,6 @@
 id: kdfjca9k
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/12-05-a-nice-look-at-ascendancy
 title: A Nice Look at Ascendancy
 published: '2014-12-05'
 column_slug: top-decks

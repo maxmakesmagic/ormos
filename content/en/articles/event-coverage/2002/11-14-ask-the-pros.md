@@ -2,7 +2,6 @@
 id: fg3ja9kz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-14-ask-the-pros
 title: Ask the Pros
 published: '2002-11-14'
 column_slug: event-coverage

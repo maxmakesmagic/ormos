@@ -2,7 +2,6 @@
 id: g4w5exna
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/alara-reborn-launch-party-schedule-2
 title: Alara Reborn Launch Party Schedule
 published: null
 column_slug: event-coverage

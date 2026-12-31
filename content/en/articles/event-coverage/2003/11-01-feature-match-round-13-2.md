@@ -2,7 +2,6 @@
 id: bhn43p63
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-13-2
 title: 'Feature Match - Round 13:'
 published: '2003-11-01'
 column_slug: event-coverage

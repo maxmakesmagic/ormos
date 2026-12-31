@@ -2,7 +2,6 @@
 id: net0xaaj
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

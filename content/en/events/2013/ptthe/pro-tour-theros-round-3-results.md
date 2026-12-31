@@ -2,7 +2,6 @@
 id: jy1c00v4
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-3-results
 title: Pro Tour Theros Round 3 Results
 published: '2013-10-11'
 column_slug: null

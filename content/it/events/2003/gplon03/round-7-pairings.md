@@ -2,7 +2,6 @@
 id: twsxsedn
 kind: event
 lang: it
-path: /it/events/2003/gplon03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

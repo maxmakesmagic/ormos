@@ -2,7 +2,6 @@
 id: q9py6z74
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-7-pairings-by-player-3
 title: Round 7 Pairings (by Player)
 published: null
 column_slug: event-coverage

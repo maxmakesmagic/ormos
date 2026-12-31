@@ -2,7 +2,6 @@
 id: b98w9tzk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-semifinals-thank-you-sir-may-i-have-another
 title: 'Semifinals: Thank You, Sir…May I Have Another?'
 published: '2005-07-10'
 column_slug: event-coverage

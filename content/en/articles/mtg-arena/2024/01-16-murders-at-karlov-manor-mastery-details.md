@@ -2,7 +2,6 @@
 id: wbk6zmhk
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/01-16-murders-at-karlov-manor-mastery-details
 title: Murders at Karlov Manor Mastery Details
 published: '2024-01-16'
 column_slug: mtg-arena

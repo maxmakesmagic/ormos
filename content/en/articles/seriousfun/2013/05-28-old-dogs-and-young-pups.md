@@ -2,7 +2,6 @@
 id: 88htxpcp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/05-28-old-dogs-and-young-pups
 title: Old Dogs and Young Pups
 published: '2013-05-28'
 column_slug: seriousfun

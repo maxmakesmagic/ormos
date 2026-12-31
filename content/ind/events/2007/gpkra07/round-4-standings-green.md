@@ -2,7 +2,6 @@
 id: 5kk759hz
 kind: event
 lang: ind
-path: /ind/events/2007/gpkra07/round-4-standings-green
 title: Round 4 Standings (Green)
 published: null
 column_slug: null

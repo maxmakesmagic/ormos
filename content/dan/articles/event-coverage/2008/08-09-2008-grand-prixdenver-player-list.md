@@ -2,7 +2,6 @@
 id: 84hk4x9b
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2008/08-09-2008-grand-prixdenver-player-list
 title: 2008 Grand Prix–Denver Player List
 published: '2008-08-09'
 column_slug: event-coverage

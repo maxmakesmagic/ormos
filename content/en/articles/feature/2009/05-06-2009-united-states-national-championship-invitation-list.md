@@ -2,7 +2,6 @@
 id: na966tnh
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-2009-united-states-national-championship-invitation-list
 title: 2009 United States National Championship Invitation List
 published: '2009-05-06'
 column_slug: feature

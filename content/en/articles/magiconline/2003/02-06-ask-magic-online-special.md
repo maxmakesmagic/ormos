@@ -2,7 +2,6 @@
 id: q0kfcwk7
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-06-ask-magic-online-special
 title: Ask Magic Online Special
 published: '2003-02-06'
 column_slug: magiconline

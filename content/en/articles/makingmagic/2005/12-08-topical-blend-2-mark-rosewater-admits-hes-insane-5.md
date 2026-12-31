@@ -2,7 +2,6 @@
 id: vs9besyp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/12-08-topical-blend-2-mark-rosewater-admits-hes-insane-5
 title: 'Topical Blend #2: “Mark Rosewater Admits He’s %#@$ Insane!”'
 published: '2005-12-08'
 column_slug: makingmagic

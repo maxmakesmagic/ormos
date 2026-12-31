@@ -2,7 +2,6 @@
 id: 86dtf7es
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-24-metamorphosis-redux
 title: Metamorphosis Redux
 published: '2015-08-24'
 column_slug: feature

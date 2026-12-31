@@ -2,7 +2,6 @@
 id: t091jnja
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-22-limited-informations-gruul-commons
 title: 'Limited informations: Gruul commons'
 published: '2006-04-22'
 column_slug: olivierscorner

@@ -2,7 +2,6 @@
 id: 8w615d0z
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/metagame-breakdown-modern-day-two
 title: 'Metagame Breakdown: Modern Day Two'
 published: '2011-09-03'
 column_slug: null

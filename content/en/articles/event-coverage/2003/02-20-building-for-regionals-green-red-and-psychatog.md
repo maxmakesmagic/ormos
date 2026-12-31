@@ -2,7 +2,6 @@
 id: vvahec2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-20-building-for-regionals-green-red-and-psychatog
 title: 'Building for Regionals: Green-Red and Psychatog'
 published: '2003-02-20'
 column_slug: event-coverage

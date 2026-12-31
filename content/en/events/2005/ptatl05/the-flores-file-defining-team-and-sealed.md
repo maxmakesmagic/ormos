@@ -2,7 +2,6 @@
 id: xsyft9nn
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/the-flores-file-defining-team-and-sealed
 title: 'The Flores File: Defining "Team" and "Sealed"'
 published: null
 column_slug: null

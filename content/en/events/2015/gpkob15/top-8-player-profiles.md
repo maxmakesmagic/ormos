@@ -2,7 +2,6 @@
 id: 1ps6yf9j
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-11-22'
 column_slug: null

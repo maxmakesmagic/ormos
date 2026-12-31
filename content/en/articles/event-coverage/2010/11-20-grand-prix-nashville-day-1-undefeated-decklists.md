@@ -2,7 +2,6 @@
 id: 6t8r4bpn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-day-1-undefeated-decklists
 title: Grand Prix-Nashville Day 1 Undefeated Decklists
 published: '2010-11-20'
 column_slug: event-coverage

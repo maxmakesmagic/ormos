@@ -2,7 +2,6 @@
 id: 0a35fyhz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-09-red-white-forgemaster
 title: Red-White Forgemaster
 published: '2011-12-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: anr7t62z
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quarterfinals-park-jun-young-vs-james-zhang
 title: 'QUARTERFINALS: PARK JUN YOUNG VS. JAMES ZHANG'
 published: '2014-08-24'
 column_slug: null

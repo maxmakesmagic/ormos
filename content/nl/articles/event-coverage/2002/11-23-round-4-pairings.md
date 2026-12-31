@@ -2,7 +2,6 @@
 id: rm6ec780
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-23-round-4-pairings
 title: Round 4 Pairings
 published: '2002-11-23'
 column_slug: event-coverage

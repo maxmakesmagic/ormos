@@ -2,7 +2,6 @@
 id: q8e783vy
 kind: event
 lang: en
-path: /en/events/2016/gptor16/josh-buitenhuis-and-black-white-eldrazi
 title: Josh Buitenhuis and Black-White Eldrazi
 published: '2016-05-01'
 column_slug: null

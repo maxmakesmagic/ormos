@@ -2,7 +2,6 @@
 id: c03cdrxr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gateway-draft-itaru-ishida
 title: 'Gateway Draft: Itaru Ishida'
 published: null
 column_slug: event-coverage

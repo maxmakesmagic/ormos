@@ -2,7 +2,6 @@
 id: 2k6k7tvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-27-grand-prix-florence-day-1-country-breakdown-green
 title: Grand Prix-Florence Day 1 Country Breakdown Green
 published: '2010-11-27'
 column_slug: event-coverage

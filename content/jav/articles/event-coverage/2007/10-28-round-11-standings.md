@@ -2,7 +2,6 @@
 id: vfk1wms3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-28-round-11-standings
 title: Round 11 Standings
 published: '2007-10-28'
 column_slug: event-coverage

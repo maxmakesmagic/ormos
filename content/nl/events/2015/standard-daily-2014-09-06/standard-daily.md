@@ -2,7 +2,6 @@
 id: 35kba7ta
 kind: event
 lang: nl
-path: /nl/events/2015/standard-daily-2014-09-06/standard-daily
 title: Standard Daily
 published: '2014-09-06'
 column_slug: null

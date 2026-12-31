@@ -2,7 +2,6 @@
 id: ne1teq2d
 kind: deck
 lang: en
-path: /en/decks/mol248702-ne1teq2d
 title: Magic Online Premier Event Top 8 Decklists (mol248702)
 published: null
 event_code: null

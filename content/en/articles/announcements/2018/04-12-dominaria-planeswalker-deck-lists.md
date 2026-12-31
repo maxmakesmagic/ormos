@@ -2,7 +2,6 @@
 id: b9fh5az5
 kind: article
 lang: en
-path: /en/articles/announcements/2018/04-12-dominaria-planeswalker-deck-lists
 title: Dominaria Planeswalker Deck Lists
 published: '2018-04-12'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 1q9mjzgm
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/02-13-modern-reforged
 title: Modern Reforged
 published: '2015-02-13'
 column_slug: top-decks

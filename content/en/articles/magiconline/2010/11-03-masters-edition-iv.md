@@ -2,7 +2,6 @@
 id: 75tcx0j2
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/11-03-masters-edition-iv
 title: Masters Edition IV
 published: '2010-11-03'
 column_slug: magiconline

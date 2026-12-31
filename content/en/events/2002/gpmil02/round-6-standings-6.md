@@ -2,7 +2,6 @@
 id: wrnrf82s
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-6-standings-6
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ssrre9pn
 kind: event
 lang: en
-path: /en/events/2017/ptaer/deck-tech-blue-red-no-saheeli-in-sight
 title: 'Deck Tech: Blue-Red, No Saheeli in Sight'
 published: '2017-02-04'
 column_slug: null

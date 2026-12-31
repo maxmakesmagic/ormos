@@ -2,7 +2,6 @@
 id: ngb39sx9
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2017-04-06/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-04-06'
 column_slug: null

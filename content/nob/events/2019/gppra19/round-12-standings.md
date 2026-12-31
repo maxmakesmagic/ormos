@@ -2,7 +2,6 @@
 id: 0gx655z9
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-12-standings
 title: Round 12 Standings
 published: '2019-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8c9a9da0
 kind: article
 lang: en
-path: /en/articles/duelist-murk-dwellers/1996/13-murk-dwellers
 title: 'Murk Dwellers: Expert Advice'
 published: '1996'
 column_slug: duelist-murk-dwellers

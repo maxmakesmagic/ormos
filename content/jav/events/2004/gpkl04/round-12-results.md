@@ -2,7 +2,6 @@
 id: 1pagj7nj
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

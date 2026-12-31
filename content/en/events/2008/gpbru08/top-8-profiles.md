@@ -2,7 +2,6 @@
 id: 99wf3prs
 kind: event
 lang: en
-path: /en/events/2008/gpbru08/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

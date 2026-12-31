@@ -2,7 +2,6 @@
 id: 831hjcbj
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y6e92994
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-4-results
 title: Grand Prix Bilbao Round 4 Results
 published: '2013-01-19'
 column_slug: null

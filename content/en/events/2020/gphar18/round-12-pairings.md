@@ -2,7 +2,6 @@
 id: zsh9j5ap
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-04-13'
 column_slug: null

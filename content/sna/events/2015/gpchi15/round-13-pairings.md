@@ -2,7 +2,6 @@
 id: 4sm9t69g
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-05-31'
 column_slug: null

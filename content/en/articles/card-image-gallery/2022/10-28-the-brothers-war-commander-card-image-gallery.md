@@ -2,7 +2,6 @@
 id: xn7najmj
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/10-28-the-brothers-war-commander-card-image-gallery
 title: The Brothers' War Commander Card Image Gallery
 published: '2022-10-28'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: xryef08d
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-arlequin-cuauhtemoc-colonia-roma-mexico
 title: 'Zendikar Game Day: Arlequin Cuauhtemoc, Colonia Roma, Mexico'
 published: null
 column_slug: null

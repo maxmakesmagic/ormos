@@ -2,7 +2,6 @@
 id: vcb8p3hd
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2004/06-11-2004-north-american-challenge-round-7-standings
 title: 2004 North American Challenge Round 7 Standings
 published: '2004-06-11'
 column_slug: event-coverage

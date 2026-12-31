@@ -2,7 +2,6 @@
 id: vdw1s61v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-04-round-12-pairings
 title: Round 12 Pairings
 published: '2007-03-04'
 column_slug: event-coverage

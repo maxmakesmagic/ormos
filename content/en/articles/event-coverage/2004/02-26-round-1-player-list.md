@@ -2,7 +2,6 @@
 id: fpam1mg5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-26-round-1-player-list
 title: Round 1 Player List
 published: '2004-02-26'
 column_slug: event-coverage

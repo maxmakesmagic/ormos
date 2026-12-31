@@ -2,7 +2,6 @@
 id: kfd3jy23
 kind: event
 lang: en
-path: /en/events/2009/hanover09/grand-prixhanover-event-information
 title: Grand Prix–Hanover Event Information
 published: '2009-02-05'
 column_slug: null

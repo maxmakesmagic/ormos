@@ -2,7 +2,6 @@
 id: sx2s1b9e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-jens-thoren-vs-ryan-fuller
 title: 'Finals Feature Match: Jens Thoren vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

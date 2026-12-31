@@ -2,7 +2,6 @@
 id: q701zq37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-7-pairings
 title: Round 7 Pairings
 published: '2004-01-16'
 column_slug: event-coverage

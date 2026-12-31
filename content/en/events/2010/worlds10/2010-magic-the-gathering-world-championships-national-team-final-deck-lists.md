@@ -2,7 +2,6 @@
 id: 9h9y6518
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-national-team-final-deck-lists
 title: '2010 Magic: The Gathering World Championships: National Team Final Deck Lists'
 published: '2010-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 42p2phba
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/08-05-two-is-better-than-one
 title: Two Is Better Than One
 published: '2005-08-05'
 column_slug: theweekthatwas

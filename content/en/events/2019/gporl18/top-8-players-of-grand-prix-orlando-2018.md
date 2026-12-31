@@ -2,7 +2,6 @@
 id: dqmkxpta
 kind: event
 lang: en
-path: /en/events/2019/gporl18/top-8-players-of-grand-prix-orlando-2018
 title: Top 8 Players of Grand Prix Orlando 2018
 published: '2018-08-12'
 column_slug: null

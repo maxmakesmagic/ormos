@@ -2,7 +2,6 @@
 id: sth8g2rh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-3-matt-vienneau-vs-mauro-bongiovanni
 title: 'Round 3: Matt Vienneau vs. Mauro Bongiovanni'
 published: '2002-06-14'
 column_slug: event-coverage

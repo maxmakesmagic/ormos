@@ -2,7 +2,6 @@
 id: 1b8r8686
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/12-16-type-cast
 title: Type-Cast
 published: '2003-12-16'
 column_slug: seriousfun

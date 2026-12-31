@@ -2,7 +2,6 @@
 id: jtcqazde
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-magic-weekend-mad-man
 title: 'Feature: Magic Weekend Mad Man'
 published: null
 column_slug: null

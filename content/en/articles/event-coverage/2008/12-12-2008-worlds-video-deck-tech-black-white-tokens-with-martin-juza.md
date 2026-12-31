@@ -2,7 +2,6 @@
 id: mpyqtdj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-video-deck-tech-black-white-tokens-with-martin-juza
 title: '2008 Worlds Video Deck Tech: Black-white Tokens with Martin Juza'
 published: '2008-12-12'
 column_slug: event-coverage

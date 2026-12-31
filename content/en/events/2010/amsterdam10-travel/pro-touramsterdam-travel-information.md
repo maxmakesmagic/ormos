@@ -2,7 +2,6 @@
 id: 6sfy7jwd
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-travel/pro-touramsterdam-travel-information
 title: Pro Tour–Amsterdam Travel Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w7fff874
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/top-4-draft-illuminati-vs-team-cardshark
 title: 'Top 4 Draft: Illuminati vs. Team CardShark'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zvc3jfj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-17-sunday-2-55-p-m-a-legacy-of-interesting-ideas
 title: Sunday, 2:55 p.m. – A Legacy of Interesting Ideas
 published: '2014-02-17'
 column_slug: event-coverage

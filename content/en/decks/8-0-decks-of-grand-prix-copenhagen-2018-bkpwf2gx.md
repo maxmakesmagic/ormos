@@ -2,7 +2,6 @@
 id: bkpwf2gx
 kind: deck
 lang: en
-path: /en/decks/8-0-decks-of-grand-prix-copenhagen-2018-bkpwf2gx
 title: 8-0 Decks of Grand Prix Copenhagen 2018
 published: 2018-06-10
 event_code: null

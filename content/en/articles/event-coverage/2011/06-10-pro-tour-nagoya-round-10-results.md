@@ -2,7 +2,6 @@
 id: ynpadznw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-10-results
 title: Pro Tour Nagoya Round 10 Results
 published: '2011-06-10'
 column_slug: event-coverage

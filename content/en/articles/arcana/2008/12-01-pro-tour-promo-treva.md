@@ -2,7 +2,6 @@
 id: 20fs8w32
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-01-pro-tour-promo-treva
 title: 'Pro Tour Promo: Treva!'
 published: '2008-12-01'
 column_slug: arcana

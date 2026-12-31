@@ -2,7 +2,6 @@
 id: ypz5m0ty
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-29-oath-of-the-gatewatch-update-bulletin
 title: Oath of the Gatewatch Update Bulletin
 published: '2016-01-29'
 column_slug: feature

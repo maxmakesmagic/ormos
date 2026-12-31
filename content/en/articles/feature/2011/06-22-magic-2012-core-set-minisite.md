@@ -2,7 +2,6 @@
 id: 8nf8aqz4
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-magic-2012-core-set-minisite
 title: Magic 2012 Core Set Minisite
 published: '2011-06-22'
 column_slug: feature

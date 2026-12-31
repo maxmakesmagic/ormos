@@ -2,7 +2,6 @@
 id: 2gv3b8bp
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-24-artist-easter-eggs
 title: Artist "Easter eggs"
 published: '2004-12-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7466s1e9
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-1-pairings
 title: Grand Prix Sydney Round 1 Pairings
 published: '2013-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5b711432
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-05-a-prisoners-dilemma-attempted-evolution-of-blue-prison
 title: A Prisoner’s Dilemma – Attempted Evolution of Blue Prison
 published: '2016-06-05'
 column_slug: event-coverage

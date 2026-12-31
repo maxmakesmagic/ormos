@@ -2,7 +2,6 @@
 id: 4dkpshg1
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-02-announcing-duel-decks-blessed-vs-cursed
 title: 'Announcing Duel Decks: Blessed vs. Cursed'
 published: '2015-11-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2a4en39h
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-3-standings
 title: Round 3 Standings
 published: '2018-02-02'
 column_slug: null

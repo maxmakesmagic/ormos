@@ -2,7 +2,6 @@
 id: 33ekmr7r
 kind: event
 lang: en
-path: /en/events/2002/canat02/draft-1-jeff-fung-and-louis-boileau
 title: 'Draft 1: Jeff Fung and Louis Boileau'
 published: null
 column_slug: null

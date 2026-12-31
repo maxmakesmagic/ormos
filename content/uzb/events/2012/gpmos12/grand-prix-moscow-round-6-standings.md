@@ -2,7 +2,6 @@
 id: abp9dwkg
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-6-standings
 title: Grand Prix Moscow Round 6 Standings
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7vvzys22
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-finals
 title: FINALS
 published: '2014-05-31'
 column_slug: feature

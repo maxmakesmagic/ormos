@@ -2,7 +2,6 @@
 id: d17xzpe0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/01-26-phyrexia-the-strong-and-the-scattered
 title: 'Phyrexia: The Strong and the Scattered'
 published: '2011-01-26'
 column_slug: savortheflavor

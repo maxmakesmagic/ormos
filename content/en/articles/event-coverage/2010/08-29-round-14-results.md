@@ -2,7 +2,6 @@
 id: 5s308y3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-round-14-results
 title: Round 14 Results
 published: '2010-08-29'
 column_slug: event-coverage

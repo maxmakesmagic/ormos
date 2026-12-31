@@ -2,7 +2,6 @@
 id: 4gzbh2wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-10-florent-jeudon-vs-xavier-petit
 title: 'Round 10: Florent Jeudon vs. Xavier Petit'
 published: '2002-03-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7jwzcmv5
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2008-u-s-nationals-standard-decklists-h-p
 title: 2008 U.S. Nationals Standard Decklists (H-P)
 published: null
 column_slug: uncategorised

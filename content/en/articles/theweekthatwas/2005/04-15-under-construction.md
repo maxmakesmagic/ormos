@@ -2,7 +2,6 @@
 id: 2ktbe7e9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/04-15-under-construction
 title: Under Construction
 published: '2005-04-15'
 column_slug: theweekthatwas

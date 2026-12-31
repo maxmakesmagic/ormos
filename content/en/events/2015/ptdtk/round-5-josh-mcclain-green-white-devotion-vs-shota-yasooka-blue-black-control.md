@@ -2,7 +2,6 @@
 id: cb3bftd1
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-5-josh-mcclain-green-white-devotion-vs-shota-yasooka-blue-black-control
 title: 'Round 5: Josh McClain (Green-White Devotion) VS. Shota Yasooka (Blue-Black
   Control)'
 published: '2015-04-10'

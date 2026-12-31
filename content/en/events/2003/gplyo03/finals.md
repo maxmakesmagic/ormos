@@ -2,7 +2,6 @@
 id: jy04qb3h
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/finals
 title: 'Finals:'
 published: null
 column_slug: null

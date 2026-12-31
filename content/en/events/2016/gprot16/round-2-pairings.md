@@ -2,7 +2,6 @@
 id: xm0tp01j
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-11-12'
 column_slug: null

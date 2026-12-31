@@ -2,7 +2,6 @@
 id: 3ry8gkdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-16-pairings
 title: Round 16 Pairings
 published: '2008-05-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3wkd5d2r
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-07-wallpaper-of-the-week-godsire
 title: 'Wallpaper of the Week: Godsire'
 published: '2008-11-07'
 column_slug: feature

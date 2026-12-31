@@ -2,7 +2,6 @@
 id: 1abj7wnn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-finals-ari-lax-vs-gerry-thompson
 title: Finals – Ari Lax vs. Gerry Thompson
 published: '2010-11-20'
 column_slug: event-coverage

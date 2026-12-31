@@ -2,7 +2,6 @@
 id: fr5c65ta
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4hdm2ngv
 kind: event
 lang: it
-path: /it/events/2012/tpc12/magic-players-championship-2012-round-12-pairings
 title: Magic Players Championship 2012 Round 12 Pairings
 published: '2012-08-30'
 column_slug: null

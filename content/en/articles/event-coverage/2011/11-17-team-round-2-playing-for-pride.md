@@ -2,7 +2,6 @@
 id: h1br054b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-team-round-2-playing-for-pride
 title: 'Team Round 2: Playing for Pride'
 published: '2011-11-17'
 column_slug: event-coverage

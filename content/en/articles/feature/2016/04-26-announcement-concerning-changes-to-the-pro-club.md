@@ -2,7 +2,6 @@
 id: 714spv9b
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-26-announcement-concerning-changes-to-the-pro-club
 title: Announcement Concerning Changes to the Pro Club
 published: '2016-04-26'
 column_slug: feature

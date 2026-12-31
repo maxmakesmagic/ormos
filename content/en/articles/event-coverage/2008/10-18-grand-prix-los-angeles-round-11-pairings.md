@@ -2,7 +2,6 @@
 id: bt7cpbd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-11-pairings
 title: 'Grand-Prix Los Angeles: Round 11 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

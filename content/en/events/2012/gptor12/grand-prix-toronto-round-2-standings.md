@@ -2,7 +2,6 @@
 id: m03hdf63
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-2-standings
 title: Grand Prix Toronto Round 2 Standings
 published: '2012-12-08'
 column_slug: null

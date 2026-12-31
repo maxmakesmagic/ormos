@@ -2,7 +2,6 @@
 id: ejw86wqg
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/07-11-developing-your-griselbrand
 title: Developing Your Griselbrand
 published: '2014-07-11'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 5gpfwyfs
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-03-cosplay-at-modern-masters-weekend
 title: Cosplay at Modern Masters Weekend
 published: '2015-06-03'
 column_slug: feature

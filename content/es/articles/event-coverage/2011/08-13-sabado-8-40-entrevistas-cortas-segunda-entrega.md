@@ -2,7 +2,6 @@
 id: fvzs6ehg
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-sabado-8-40-entrevistas-cortas-segunda-entrega
 title: Sábado 8:40 - Entrevistas cortas, segunda entrega
 published: '2011-08-13'
 column_slug: event-coverage

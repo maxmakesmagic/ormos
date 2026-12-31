@@ -2,7 +2,6 @@
 id: sxqhaq1d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-nicolai-herzog-vs-erno-ekebom-stompy-vs-ponza
 title: 'Round 4: Nicolai Herzog vs. Erno Ekebom Stompy vs. Ponza'
 published: '2000-01-01'
 column_slug: feature

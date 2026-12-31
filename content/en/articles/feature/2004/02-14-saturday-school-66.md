@@ -2,7 +2,6 @@
 id: 77x5b0nj
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-14-saturday-school-66
 title: 'Saturday School #66'
 published: '2004-02-14'
 column_slug: feature

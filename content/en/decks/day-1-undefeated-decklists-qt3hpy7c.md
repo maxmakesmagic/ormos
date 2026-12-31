@@ -2,7 +2,6 @@
 id: qt3hpy7c
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-qt3hpy7c
 title: Day 1 Undefeated Decklists
 published: 2015-04-19
 event_code: null

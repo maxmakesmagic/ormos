@@ -2,7 +2,6 @@
 id: zsdscdmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-03-sunday-2-00-pm-tell-us-about-your-best-blowout-plays
 title: Sunday, 2:00 pm - Tell us about your best Blowout Plays!
 published: '2014-03-03'
 column_slug: event-coverage

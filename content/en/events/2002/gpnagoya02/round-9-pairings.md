@@ -2,7 +2,6 @@
 id: zrcqnngr
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

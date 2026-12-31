@@ -2,7 +2,6 @@
 id: gvqzkdmx
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-06-08/modern-challenge
 title: Modern Challenge
 published: '2020-06-08'
 column_slug: null

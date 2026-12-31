@@ -2,7 +2,6 @@
 id: p8ccn6mk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-finals
 title: Finals
 published: '2003-11-02'
 column_slug: event-coverage

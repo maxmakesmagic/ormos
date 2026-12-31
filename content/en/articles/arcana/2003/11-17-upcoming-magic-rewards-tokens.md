@@ -2,7 +2,6 @@
 id: 8hggdbzt
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-17-upcoming-magic-rewards-tokens
 title: Upcoming Magic Rewards tokens
 published: '2003-11-17'
 column_slug: arcana

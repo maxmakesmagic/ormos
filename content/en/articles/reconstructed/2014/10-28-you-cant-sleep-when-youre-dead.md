@@ -2,7 +2,6 @@
 id: x4fmnqzq
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/10-28-you-cant-sleep-when-youre-dead
 title: You Can't Sleep When You're Dead
 published: '2014-10-28'
 column_slug: reconstructed

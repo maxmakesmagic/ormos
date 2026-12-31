@@ -2,7 +2,6 @@
 id: 0a593hpq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/03-21-what-they-want
 title: What They Want
 published: '2006-03-21'
 column_slug: seriousfun

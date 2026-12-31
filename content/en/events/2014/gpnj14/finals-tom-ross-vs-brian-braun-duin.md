@@ -2,7 +2,6 @@
 id: 466avmrt
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/finals-tom-ross-vs-brian-braun-duin
 title: 'Finals: Tom Ross vs. Brian Braun-Duin'
 published: '2014-11-17'
 column_slug: null

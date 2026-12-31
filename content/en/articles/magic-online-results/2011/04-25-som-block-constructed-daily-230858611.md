@@ -2,7 +2,6 @@
 id: pwvpxbw2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-25-som-block-constructed-daily-230858611
 title: 'SOM Block Constructed Daily #230858611'
 published: '2011-04-25'
 column_slug: magic-online-results

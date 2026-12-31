@@ -2,7 +2,6 @@
 id: mxkc2zyc
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-04-vraska-the-unseen
 title: Vraska the Unseen
 published: '2017-10-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3a5113d4
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-5-standings
 title: Round 5 Standings
 published: '2018-05-04'
 column_slug: null

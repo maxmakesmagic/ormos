@@ -2,7 +2,6 @@
 id: dgza8rct
 kind: event
 lang: en
-path: /en/events/2003/atlanta03/grand-prix-atlanta-trial-byes
 title: Grand Prix - Atlanta Trial Byes
 published: null
 column_slug: null

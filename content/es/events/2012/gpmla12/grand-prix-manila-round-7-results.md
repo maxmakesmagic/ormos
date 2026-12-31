@@ -2,7 +2,6 @@
 id: b21md84k
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-7-results
 title: Grand Prix Manila Round 7 Results
 published: '2012-06-16'
 column_slug: null

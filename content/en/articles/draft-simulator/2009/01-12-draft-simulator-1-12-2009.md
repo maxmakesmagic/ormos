@@ -2,7 +2,6 @@
 id: hgcffer8
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/01-12-draft-simulator-1-12-2009
 title: 'Draft Simulator: 1/12/2009'
 published: '2009-01-12'
 column_slug: draft-simulator

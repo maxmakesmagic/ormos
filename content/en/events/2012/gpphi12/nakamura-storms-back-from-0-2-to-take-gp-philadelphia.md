@@ -2,7 +2,6 @@
 id: yv4ararp
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/nakamura-storms-back-from-0-2-to-take-gp-philadelphia
 title: Nakamura storms back from 0-2 to take GP Philadelphia!
 published: '2012-10-28'
 column_slug: null

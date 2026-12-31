@@ -2,7 +2,6 @@
 id: e7hs0nbc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-27-round-10-results
 title: Round 10 Results
 published: '2005-07-27'
 column_slug: event-coverage

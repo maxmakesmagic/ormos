@@ -2,7 +2,6 @@
 id: tps0wr0r
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8w26cq49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-3-only-right-answers
 title: 'Pro Tour–Berlin Round 3: Only Right Answers'
 published: '2008-10-31'
 column_slug: event-coverage

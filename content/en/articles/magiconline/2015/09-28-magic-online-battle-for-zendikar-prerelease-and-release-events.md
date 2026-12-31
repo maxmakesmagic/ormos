@@ -2,7 +2,6 @@
 id: ayckdby3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-28-magic-online-battle-for-zendikar-prerelease-and-release-events
 title: Magic Online Battle for Zendikar Prerelease and Release Events
 published: '2015-09-28'
 column_slug: magiconline

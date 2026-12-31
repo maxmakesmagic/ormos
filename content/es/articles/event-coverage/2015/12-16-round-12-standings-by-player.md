@@ -2,7 +2,6 @@
 id: 3dxy3jz8
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-12-standings-by-player
 title: Round 12 Standings By Player
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rghesebt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-13-standard-premier-110953310
 title: 'Standard Premier #110953310'
 published: '2010-04-13'
 column_slug: magic-online-results

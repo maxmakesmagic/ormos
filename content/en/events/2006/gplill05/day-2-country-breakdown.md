@@ -2,7 +2,6 @@
 id: y44e08dy
 kind: event
 lang: en
-path: /en/events/2006/gplill05/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

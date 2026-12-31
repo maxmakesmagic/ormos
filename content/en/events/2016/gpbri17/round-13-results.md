@@ -2,7 +2,6 @@
 id: zs45qty5
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-13-results
 title: Round 13 Results
 published: '2017-02-19'
 column_slug: null

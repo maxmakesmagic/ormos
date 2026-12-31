@@ -2,7 +2,6 @@
 id: x189g2vz
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-24-magic-2011-boosters-2
 title: Magic 2011 Boosters
 published: '2010-05-24'
 column_slug: arcana

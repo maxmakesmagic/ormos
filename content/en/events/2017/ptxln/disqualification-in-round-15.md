@@ -2,7 +2,6 @@
 id: hdqx5tf9
 kind: event
 lang: en
-path: /en/events/2017/ptxln/disqualification-in-round-15
 title: Disqualification in Round 15
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jc223nt0
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-28-draft-theros-block-draft-champs-703574414
 title: 'Draft Theros Block Draft Champs #703574414'
 published: '2014-04-28'
 column_slug: magic-online-results

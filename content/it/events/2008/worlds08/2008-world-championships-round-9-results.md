@@ -2,7 +2,6 @@
 id: cm2w0257
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-9-results
 title: '2008 World Championships: Round 9 Results'
 published: null
 column_slug: null

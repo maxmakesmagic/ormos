@@ -2,7 +2,6 @@
 id: z7es8v4t
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-z7es8v4t
 title: Day 1 Undefeated Decklists
 published: 2015-05-10
 event_code: null

@@ -2,7 +2,6 @@
 id: hy1k9jwn
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/11-07-the-magic-of-home
 title: The Magic of Home
 published: '2016-11-07'
 column_slug: magic-lifestyle

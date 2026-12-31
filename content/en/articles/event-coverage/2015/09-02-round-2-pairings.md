@@ -2,7 +2,6 @@
 id: qs20kqwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-pairings
 title: Round 2 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dedkekq2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/01-13-transformation-transformed
 title: Transformation Transformed
 published: '2012-01-13'
 column_slug: latestdevelopments

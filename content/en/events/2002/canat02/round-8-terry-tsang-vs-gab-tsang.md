@@ -2,7 +2,6 @@
 id: rg15e0ch
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-8-terry-tsang-vs-gab-tsang
 title: 'Round 8: Terry Tsang vs. Gab Tsang'
 published: null
 column_slug: null

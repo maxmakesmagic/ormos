@@ -2,7 +2,6 @@
 id: 6ndnmmwc
 kind: event
 lang: en
-path: /en/events/2016/gppor16/quick-questions-liliana-or-emrakul
 title: 'Quick Questions: Liliana or Emrakul?'
 published: '2016-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ntfedxap
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/11-20-on-the-stack
 title: On The Stack
 published: '2006-11-20'
 column_slug: greatdesignersearch

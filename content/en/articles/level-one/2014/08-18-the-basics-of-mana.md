@@ -2,7 +2,6 @@
 id: 4vtv3b7c
 kind: article
 lang: en
-path: /en/articles/level-one/2014/08-18-the-basics-of-mana
 title: The Basics of Mana
 published: '2014-08-18'
 column_slug: level-one

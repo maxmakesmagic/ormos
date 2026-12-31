@@ -2,7 +2,6 @@
 id: vvtass04
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/11-07-player-list
 title: Player List
 published: '2003-11-07'
 column_slug: event-coverage

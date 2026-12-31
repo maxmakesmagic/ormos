@@ -2,7 +2,6 @@
 id: bkwrv8t4
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/06-16-the-lore-of-core-set-2021-on-the-cards
 title: The Lore of Core Set 2021 on the Cards
 published: '2020-06-16'
 column_slug: magic-story

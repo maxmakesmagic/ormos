@@ -2,7 +2,6 @@
 id: ww32dhw4
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-28-magic-online-announcements-august-28-2014-client-stability-update
 title: 'Magic Online Announcements August 28, 2014: Client Stability Update'
 published: '2014-08-28'
 column_slug: magiconline

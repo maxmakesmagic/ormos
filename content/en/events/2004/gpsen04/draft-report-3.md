@@ -2,7 +2,6 @@
 id: ykh7x7te
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/draft-report-3
 title: 'Draft Report:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: de3qnt55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-12-pairings
 title: Round 12 Pairings
 published: '2003-12-07'
 column_slug: event-coverage

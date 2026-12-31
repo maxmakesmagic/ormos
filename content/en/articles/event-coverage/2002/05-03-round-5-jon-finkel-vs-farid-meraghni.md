@@ -2,7 +2,6 @@
 id: y5301b1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-5-jon-finkel-vs-farid-meraghni
 title: 'Round 5: Jon Finkel vs. Farid Meraghni'
 published: '2002-05-03'
 column_slug: event-coverage

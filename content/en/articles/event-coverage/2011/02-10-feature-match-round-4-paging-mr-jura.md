@@ -2,7 +2,6 @@
 id: 7zvkbw22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-feature-match-round-4-paging-mr-jura
 title: 'Feature Match Round 4: Paging Mr. Jura'
 published: '2011-02-10'
 column_slug: event-coverage

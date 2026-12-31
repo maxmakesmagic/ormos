@@ -2,7 +2,6 @@
 id: gv2pnvg9
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-decktech-mono-red-with-david-caplan-standard
 title: 'Video DeckTech: Mono-Red with David Caplan (Standard)'
 published: '2011-11-18'
 column_slug: null

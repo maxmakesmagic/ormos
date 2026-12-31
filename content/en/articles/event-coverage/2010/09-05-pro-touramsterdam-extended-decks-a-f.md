@@ -2,7 +2,6 @@
 id: cy0gsadn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-pro-touramsterdam-extended-decks-a-f
 title: Pro Tour–Amsterdam Extended Decks A-F
 published: '2010-09-05'
 column_slug: event-coverage

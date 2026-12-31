@@ -2,7 +2,6 @@
 id: g7nafwhz
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/08-07-power-at-a-price
 title: Power at a Price
 published: '2002-08-07'
 column_slug: uncommonknowledge

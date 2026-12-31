@@ -2,7 +2,6 @@
 id: 73vye3gw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/08-31-round-7-results
 title: Round 7 Results
 published: '2007-08-31'
 column_slug: event-coverage

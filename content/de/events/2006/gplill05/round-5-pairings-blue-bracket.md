@@ -2,7 +2,6 @@
 id: 8cj38nqk
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-5-pairings-blue-bracket
 title: Round 5 Pairings (Blue Bracket)
 published: null
 column_slug: null

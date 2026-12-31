@@ -2,7 +2,6 @@
 id: rwy57fhk
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-9-standings
 title: 'Grand Prix Kitakyushu 2009: Round 9 Standings'
 published: '2009-10-24'
 column_slug: null

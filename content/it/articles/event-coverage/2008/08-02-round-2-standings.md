@@ -2,7 +2,6 @@
 id: dv899wdf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-2-standings
 title: Round 2 Standings
 published: '2008-08-02'
 column_slug: event-coverage

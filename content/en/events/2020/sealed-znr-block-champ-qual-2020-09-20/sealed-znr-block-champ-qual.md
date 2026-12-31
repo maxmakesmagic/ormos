@@ -2,7 +2,6 @@
 id: d5xpm592
 kind: event
 lang: en
-path: /en/events/2020/sealed-znr-block-champ-qual-2020-09-20/sealed-znr-block-champ-qual
 title: Sealed ZNR Block Champ Qual
 published: '2020-09-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hjpphmbb
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-4-swallow-this
 title: 'Round 4: Swallow This!'
 published: null
 column_slug: null

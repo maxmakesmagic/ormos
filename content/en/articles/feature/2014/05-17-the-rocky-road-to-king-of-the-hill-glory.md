@@ -2,7 +2,6 @@
 id: yeabp1q9
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-the-rocky-road-to-king-of-the-hill-glory
 title: THE ROCKY ROAD TO KING OF THE HILL GLORY
 published: '2014-05-17'
 column_slug: feature

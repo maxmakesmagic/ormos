@@ -2,7 +2,6 @@
 id: 451ad69t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-ryan-fuller-u-w-b-vs-dave-williams-r-b
 title: 'Round 8 Feature Match: Ryan Fuller (U/W/b) vs. Dave Williams (R/B)'
 published: '2000-01-01'
 column_slug: event-coverage

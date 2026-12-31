@@ -2,7 +2,6 @@
 id: wpgnqjf2
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/01-25-the-arbiter-of-law-left-chaos-in-his-wake
 title: The Arbiter of Law Left Chaos in His Wake
 published: '2018-01-25'
 column_slug: magic-story

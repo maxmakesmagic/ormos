@@ -2,7 +2,6 @@
 id: j40a7bpf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-09-pro-tour-journey-into-nyx-qualifier-season-top-8-standard-decklists-5
 title: 'Pro Tour Journey Into Nyx Qualifier Season: Top 8 Standard Decklists'
 published: '2014-01-09'
 column_slug: event-coverage

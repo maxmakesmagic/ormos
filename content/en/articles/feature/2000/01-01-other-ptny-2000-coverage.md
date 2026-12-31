@@ -2,7 +2,6 @@
 id: y5kvfb4n
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-other-ptny-2000-coverage
 title: Other PTNY 2000 Coverage
 published: '2000-01-01'
 column_slug: feature

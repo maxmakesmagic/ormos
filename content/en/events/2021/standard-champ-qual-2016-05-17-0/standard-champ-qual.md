@@ -2,7 +2,6 @@
 id: 9c6g8agv
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2016-05-17-0/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-17'
 column_slug: null

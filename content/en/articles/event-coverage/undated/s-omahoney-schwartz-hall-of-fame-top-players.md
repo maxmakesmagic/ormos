@@ -2,7 +2,6 @@
 id: qthzzg74
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/s-omahoney-schwartz-hall-of-fame-top-players
 title: S. O'MAHONEY-SCHWARTZ - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

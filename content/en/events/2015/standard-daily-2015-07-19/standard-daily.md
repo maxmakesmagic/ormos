@@ -2,7 +2,6 @@
 id: th2hn353
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-07-19/standard-daily
 title: Standard Daily
 published: '2015-07-19'
 column_slug: null

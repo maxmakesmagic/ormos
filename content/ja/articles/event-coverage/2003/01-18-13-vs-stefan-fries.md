@@ -2,7 +2,6 @@
 id: wpy7sdzm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-18-13-vs-stefan-fries
 title: 'ラウンド 13: 真木孝一郎 vs. Stefan Fries'
 published: '2003-01-18'
 column_slug: event-coverage

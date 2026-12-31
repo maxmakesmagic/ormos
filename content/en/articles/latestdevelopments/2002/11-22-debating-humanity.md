@@ -2,7 +2,6 @@
 id: raqb8zr3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/11-22-debating-humanity
 title: Debating Humanity
 published: '2002-11-22'
 column_slug: latestdevelopments

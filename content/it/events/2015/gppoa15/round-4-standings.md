@@ -2,7 +2,6 @@
 id: 88kfnezf
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-4-standings
 title: Round 4 Standings
 published: '2015-11-01'
 column_slug: null

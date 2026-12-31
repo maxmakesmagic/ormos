@@ -2,7 +2,6 @@
 id: j8qasma9
 kind: event
 lang: en
-path: /en/events/2014/gpla14/deck-tech-sidisi-with-eugene-hwang
 title: 'DECK TECH: SIDISI WITH EUGENE HWANG'
 published: '2014-10-19'
 column_slug: null

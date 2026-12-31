@@ -2,7 +2,6 @@
 id: 2pshwj2f
 kind: article
 lang: en
-path: /en/articles/level-one/2014/07-14-metagame
 title: Metagame
 published: '2014-07-14'
 column_slug: level-one

@@ -2,7 +2,6 @@
 id: 5ne2t6jy
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-4-jean-denis-lacourse-vs-geordie-tait
 title: 'Round 4: Jean-Denis Lacourse vs. Geordie Tait'
 published: null
 column_slug: null

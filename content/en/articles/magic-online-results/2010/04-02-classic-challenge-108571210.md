@@ -2,7 +2,6 @@
 id: jbjfy47k
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-02-classic-challenge-108571210
 title: 'Classic Challenge #108571210'
 published: '2010-04-02'
 column_slug: magic-online-results

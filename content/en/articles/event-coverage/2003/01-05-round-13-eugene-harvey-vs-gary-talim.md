@@ -2,7 +2,6 @@
 id: mvkz3tty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-13-eugene-harvey-vs-gary-talim
 title: 'Round 13: Eugene Harvey vs. Gary Talim'
 published: '2003-01-05'
 column_slug: event-coverage

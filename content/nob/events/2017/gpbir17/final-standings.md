@@ -2,7 +2,6 @@
 id: es61n343
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/final-standings
 title: Final Standings
 published: '2017-08-14'
 column_slug: null

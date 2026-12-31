@@ -2,7 +2,6 @@
 id: adtsknyc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/adtsknyc
 title: オンスロート・リミテッドレビュー ：ウィザード
 published: null
 column_slug: event-coverage

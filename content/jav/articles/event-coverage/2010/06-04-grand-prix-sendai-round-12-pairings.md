@@ -2,7 +2,6 @@
 id: qhtehs7f
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/06-04-grand-prix-sendai-round-12-pairings
 title: Grand Prix-Sendai Round 12 Pairings
 published: '2010-06-04'
 column_slug: event-coverage

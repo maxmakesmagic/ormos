@@ -2,7 +2,6 @@
 id: 6eg5xp79
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fire-squad-2016-17-team-series
 title: Fire Squad | 2016-17 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kks7t37e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/continental-championships-prize-redistribution
 title: Continental Championships Prize Redistribution
 published: null
 column_slug: event-coverage

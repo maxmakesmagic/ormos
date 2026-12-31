@@ -2,7 +2,6 @@
 id: k6th0qm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-chiba-2016
 title: GRAND PRIX CHIBA 2016
 published: null
 column_slug: event-coverage

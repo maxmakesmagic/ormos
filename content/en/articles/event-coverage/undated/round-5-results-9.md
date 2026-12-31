@@ -2,7 +2,6 @@
 id: hz8xanm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-results-9
 title: Round 5 Results
 published: null
 column_slug: event-coverage

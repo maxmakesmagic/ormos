@@ -2,7 +2,6 @@
 id: 167rfa34
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-17-premier-play-leaderboard
 title: 2016-17 Premier Play Leaderboard
 published: null
 column_slug: event-coverage

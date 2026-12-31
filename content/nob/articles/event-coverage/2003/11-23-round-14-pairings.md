@@ -2,7 +2,6 @@
 id: t75vky1x
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-23-round-14-pairings
 title: Round 14 Pairings
 published: '2003-11-23'
 column_slug: event-coverage

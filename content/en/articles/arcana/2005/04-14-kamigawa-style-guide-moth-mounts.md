@@ -2,7 +2,6 @@
 id: vn2476pr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-14-kamigawa-style-guide-moth-mounts
 title: 'Kamigawa Style Guide: Moth Mounts'
 published: '2005-04-14'
 column_slug: arcana

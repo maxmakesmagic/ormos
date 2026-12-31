@@ -2,7 +2,6 @@
 id: vq2e6wes
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-5-chris-pikula-vs-dave-humpherys
 title: 'Round 5: Chris Pikula vs. Dave Humpherys'
 published: null
 column_slug: null

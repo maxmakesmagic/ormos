@@ -2,7 +2,6 @@
 id: 1dh0gcp0
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/07-09-ye-olde-merchant-scroll
 title: Ye Olde Merchant Scroll
 published: '2003-07-09'
 column_slug: learningcurve

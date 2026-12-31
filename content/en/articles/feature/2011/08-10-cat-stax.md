@@ -2,7 +2,6 @@
 id: ndqs2fv3
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-10-cat-stax
 title: Cat Stax
 published: '2011-08-10'
 column_slug: feature

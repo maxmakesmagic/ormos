@@ -2,7 +2,6 @@
 id: bavxzy9d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/12-16-championship-talk
 title: Championship Talk
 published: '2011-12-16'
 column_slug: theweekthatwas

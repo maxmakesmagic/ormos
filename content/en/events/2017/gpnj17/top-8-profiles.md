@@ -2,7 +2,6 @@
 id: ajjwb2fm
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-03-12'
 column_slug: null

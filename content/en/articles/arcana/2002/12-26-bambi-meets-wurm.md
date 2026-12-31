@@ -2,7 +2,6 @@
 id: 8zx76jm7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-26-bambi-meets-wurm
 title: Bambi Meets Wurm
 published: '2002-12-26'
 column_slug: arcana

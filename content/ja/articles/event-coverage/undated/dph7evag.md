@@ -2,7 +2,6 @@
 id: dph7evag
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/dph7evag
 title: スタンダードデッキ解説：黒コン
 published: null
 column_slug: event-coverage

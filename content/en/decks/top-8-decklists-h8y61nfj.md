@@ -2,7 +2,6 @@
 id: h8y61nfj
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-h8y61nfj
 title: Top 8 Decklists
 published: 2015-05-10
 event_code: null

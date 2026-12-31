@@ -2,7 +2,6 @@
 id: mg39c49v
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

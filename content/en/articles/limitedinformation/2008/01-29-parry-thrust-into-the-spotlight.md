@@ -2,7 +2,6 @@
 id: bb8tckk8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/01-29-parry-thrust-into-the-spotlight
 title: Parry, Thrust into the Spotlight
 published: '2008-01-29'
 column_slug: limitedinformation

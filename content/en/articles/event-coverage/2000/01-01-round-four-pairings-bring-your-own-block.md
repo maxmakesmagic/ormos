@@ -2,7 +2,6 @@
 id: 1t5z6mxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-four-pairings-bring-your-own-block
 title: Round Four Pairings (Bring Your Own Block)
 published: '2000-01-01'
 column_slug: event-coverage

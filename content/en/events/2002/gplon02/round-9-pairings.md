@@ -2,7 +2,6 @@
 id: 9e96gww5
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

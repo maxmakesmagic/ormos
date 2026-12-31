@@ -2,7 +2,6 @@
 id: q0z179q8
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-14-teruya-kakumae-vs-akihiro-takakuwa
 title: 'Round 14: Teruya Kakumae vs. Akihiro Takakuwa'
 published: null
 column_slug: null

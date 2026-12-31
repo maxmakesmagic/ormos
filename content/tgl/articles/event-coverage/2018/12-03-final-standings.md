@@ -2,7 +2,6 @@
 id: qg4t8s2c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/12-03-final-standings
 title: Final Standings
 published: '2018-12-03'
 column_slug: event-coverage

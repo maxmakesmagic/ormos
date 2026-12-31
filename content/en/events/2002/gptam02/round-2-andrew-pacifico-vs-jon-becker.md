@@ -2,7 +2,6 @@
 id: k88mckwz
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-2-andrew-pacifico-vs-jon-becker
 title: 'Round 2: Andrew Pacifico vs. Jon Becker.'
 published: null
 column_slug: null

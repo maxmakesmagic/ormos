@@ -2,7 +2,6 @@
 id: bjqgx48c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-11-singleton-goblins
 title: Singleton Goblins
 published: '2009-09-11'
 column_slug: daily-deck

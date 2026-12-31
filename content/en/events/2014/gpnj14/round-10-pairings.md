@@ -2,7 +2,6 @@
 id: 6dancccs
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-11-16'
 column_slug: null

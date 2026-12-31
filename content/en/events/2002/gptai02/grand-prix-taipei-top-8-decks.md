@@ -2,7 +2,6 @@
 id: 4y0y05xq
 kind: event
 lang: en
-path: /en/events/2002/gptai02/grand-prix-taipei-top-8-decks
 title: Grand Prix Taipei Top 8 Decks
 published: null
 column_slug: null

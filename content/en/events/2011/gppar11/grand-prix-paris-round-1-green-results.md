@@ -2,7 +2,6 @@
 id: 9v7x76r3
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-round-1-green-results
 title: Grand Prix Paris Round 1 Green Results
 published: '2011-02-12'
 column_slug: null

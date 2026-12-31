@@ -2,7 +2,6 @@
 id: wdv6fke9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999review-of-saturdays-coverage
 title: Pro Tour-New York 1999Review of Saturday's Coverage
 published: '2000-01-01'
 column_slug: event-coverage

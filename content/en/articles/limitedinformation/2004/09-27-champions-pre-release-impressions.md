@@ -2,7 +2,6 @@
 id: egk96157
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/09-27-champions-pre-release-impressions
 title: 'Champions: Pre-release Impressions'
 published: '2004-09-27'
 column_slug: limitedinformation

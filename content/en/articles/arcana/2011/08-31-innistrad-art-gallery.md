@@ -2,7 +2,6 @@
 id: sgagphce
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-31-innistrad-art-gallery
 title: Innistrad Art Gallery
 published: '2011-08-31'
 column_slug: arcana

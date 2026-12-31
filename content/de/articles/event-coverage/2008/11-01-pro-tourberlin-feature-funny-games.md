@@ -2,7 +2,6 @@
 id: 9hd2w1s0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-feature-funny-games
 title: 'Pro Tour–Berlin Feature: Funny Games'
 published: '2008-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6vmjjdyz
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eldritch-moon-events
 title: Eldritch Moon Events
 published: null
 column_slug: uncategorised

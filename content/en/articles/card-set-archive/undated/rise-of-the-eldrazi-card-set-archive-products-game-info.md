@@ -2,7 +2,6 @@
 id: vnssssp7
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/rise-of-the-eldrazi-card-set-archive-products-game-info
 title: RISE OF THE ELDRAZI - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

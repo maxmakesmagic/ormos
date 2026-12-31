@@ -2,7 +2,6 @@
 id: 3g9ntf60
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kuala-lumpur-coverage
 title: Grand Prix Kuala Lumpur Coverage
 published: null
 column_slug: event-coverage

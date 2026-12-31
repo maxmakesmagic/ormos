@@ -2,7 +2,6 @@
 id: c2gxgtgr
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-9-standings-blue-bracket
 title: Round 9 Standings (Blue Bracket)
 published: null
 column_slug: null

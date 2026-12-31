@@ -2,7 +2,6 @@
 id: mm0hqtnf
 kind: deck
 lang: en
-path: /en/decks/mol261267-mm0hqtnf
 title: Magic Online Premier Event Top 8 Decklists (mol261267)
 published: null
 event_code: null

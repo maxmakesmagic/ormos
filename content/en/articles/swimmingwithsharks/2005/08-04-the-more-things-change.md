@@ -2,7 +2,6 @@
 id: cztsae92
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/08-04-the-more-things-change
 title: The More Things Change...
 published: '2005-08-04'
 column_slug: swimmingwithsharks

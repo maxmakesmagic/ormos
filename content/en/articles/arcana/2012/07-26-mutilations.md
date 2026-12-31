@@ -2,7 +2,6 @@
 id: 733h4h6y
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-26-mutilations
 title: Mutilations
 published: '2012-07-26'
 column_slug: arcana

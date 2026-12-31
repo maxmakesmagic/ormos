@@ -2,7 +2,6 @@
 id: 2974hbxx
 kind: event
 lang: cym
-path: /cym/events/2008/gpbir08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t11rq3c1
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-3-standings
 title: Round 3 Standings
 published: '2018-08-17'
 column_slug: null

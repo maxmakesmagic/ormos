@@ -2,7 +2,6 @@
 id: tgjev8s3
 kind: event
 lang: sna
-path: /sna/events/2003/natjp03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

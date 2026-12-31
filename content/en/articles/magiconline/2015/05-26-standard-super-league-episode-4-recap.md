@@ -2,7 +2,6 @@
 id: g6j9vp9w
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-26-standard-super-league-episode-4-recap
 title: Standard Super League Episode 4 Recap
 published: '2015-05-26'
 column_slug: magiconline

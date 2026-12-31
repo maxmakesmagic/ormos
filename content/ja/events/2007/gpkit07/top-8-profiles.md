@@ -2,7 +2,6 @@
 id: q4w4fd78
 kind: event
 lang: ja
-path: /ja/events/2007/gpkit07/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

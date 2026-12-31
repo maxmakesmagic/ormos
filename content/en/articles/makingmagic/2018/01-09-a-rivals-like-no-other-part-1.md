@@ -2,7 +2,6 @@
 id: sjcxhy2d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/01-09-a-rivals-like-no-other-part-1
 title: A Rivals Like No Other, Part 1
 published: '2018-01-09'
 column_slug: makingmagic

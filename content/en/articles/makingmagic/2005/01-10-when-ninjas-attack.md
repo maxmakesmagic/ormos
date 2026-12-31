@@ -2,7 +2,6 @@
 id: 05zb342k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/01-10-when-ninjas-attack
 title: When Ninjas Attack
 published: '2005-01-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 3phx33s3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/03-15-fun-off-part-2-electric-bugaloo
 title: 'Fun-Off, Part 2: Electric Bugaloo'
 published: '2010-03-15'
 column_slug: makingmagic

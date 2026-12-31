@@ -2,7 +2,6 @@
 id: x3m7zprk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-round-13-pairings
 title: Grand Prix Kyoto 2013 Round 13 Pairings
 published: '2013-11-24'
 column_slug: event-coverage

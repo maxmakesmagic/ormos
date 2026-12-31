@@ -2,7 +2,6 @@
 id: m0bvw4hq
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-03-08'
 column_slug: null

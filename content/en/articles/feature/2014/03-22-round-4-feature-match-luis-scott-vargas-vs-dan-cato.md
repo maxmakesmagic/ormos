@@ -2,7 +2,6 @@
 id: ww87m8ar
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-4-feature-match-luis-scott-vargas-vs-dan-cato
 title: ROUND 4 FEATURE MATCH - LUIS SCOTT-VARGAS VS. DAN CATO
 published: '2014-03-22'
 column_slug: feature

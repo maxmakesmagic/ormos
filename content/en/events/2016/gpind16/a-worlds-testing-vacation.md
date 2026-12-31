@@ -2,7 +2,6 @@
 id: mtshvb02
 kind: event
 lang: en
-path: /en/events/2016/gpind16/a-worlds-testing-vacation
 title: A Worlds Testing Vacation
 published: '2016-08-28'
 column_slug: null

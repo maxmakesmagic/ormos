@@ -2,7 +2,6 @@
 id: r7eazxrj
 kind: article
 lang: en
-path: /en/articles/feature/2024/01-12-where-to-find-murders-at-karlov-manor-previews
 title: Where to Find Murders at Karlov Manor Previews
 published: '2024-01-12'
 column_slug: feature

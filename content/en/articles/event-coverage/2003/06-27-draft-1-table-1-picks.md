@@ -2,7 +2,6 @@
 id: c37gv7t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-draft-1-table-1-picks
 title: 'Draft 1: Table 1 Picks'
 published: '2003-06-27'
 column_slug: event-coverage

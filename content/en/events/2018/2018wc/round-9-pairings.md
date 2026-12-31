@@ -2,7 +2,6 @@
 id: sgpg1j4q
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-9-pairings
 title: Round 9 Pairings
 published: '2018-09-19'
 column_slug: null

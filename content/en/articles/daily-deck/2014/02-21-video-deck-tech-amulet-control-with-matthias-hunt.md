@@ -2,7 +2,6 @@
 id: kepfck7f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-video-deck-tech-amulet-control-with-matthias-hunt
 title: 'Video Deck Tech: Amulet Control with Matthias Hunt'
 published: '2014-02-21'
 column_slug: daily-deck

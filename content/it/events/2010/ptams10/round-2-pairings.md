@@ -2,7 +2,6 @@
 id: gt0r4nc4
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-2-pairings
 title: Round 2 Pairings
 published: '2010-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8zqx06bv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-6-standings-by-player
 title: Round 6 Standings (by Player)
 published: null
 column_slug: event-coverage

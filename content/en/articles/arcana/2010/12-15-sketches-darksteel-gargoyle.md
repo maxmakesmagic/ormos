@@ -2,7 +2,6 @@
 id: 8c01js41
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-15-sketches-darksteel-gargoyle
 title: 'Sketches: Darksteel Gargoyle'
 published: '2010-12-15'
 column_slug: arcana

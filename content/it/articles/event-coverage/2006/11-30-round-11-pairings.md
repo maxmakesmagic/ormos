@@ -2,7 +2,6 @@
 id: 99xdhg1d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-11-pairings
 title: Round 11 Pairings
 published: '2006-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1krbb0j3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/09-24-use-your-outside-voices-please
 title: Use Your Outside Voices, Please!
 published: '2002-09-24'
 column_slug: seriousfun

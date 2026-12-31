@@ -2,7 +2,6 @@
 id: wbz7bszm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/02-08-deck-spotlight
 title: Deck Spotlight
 published: '2014-02-08'
 column_slug: uncategorised

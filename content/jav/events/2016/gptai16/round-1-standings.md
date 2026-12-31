@@ -2,7 +2,6 @@
 id: 944tv9w7
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-06-25'
 column_slug: null

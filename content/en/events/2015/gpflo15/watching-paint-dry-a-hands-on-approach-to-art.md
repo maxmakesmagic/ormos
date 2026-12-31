@@ -2,7 +2,6 @@
 id: 9ad0s3e1
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/watching-paint-dry-a-hands-on-approach-to-art
 title: Watching Paint Dry (A Hands-On Approach to Art)
 published: '2015-05-17'
 column_slug: null

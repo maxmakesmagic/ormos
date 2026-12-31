@@ -2,7 +2,6 @@
 id: qpegk4xb
 kind: event
 lang: en
-path: /en/events/2004/ptsea04/qpegk4xb
 title: Untitled document
 published: null
 column_slug: null

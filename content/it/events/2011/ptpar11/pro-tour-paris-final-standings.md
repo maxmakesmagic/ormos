@@ -2,7 +2,6 @@
 id: s3r6mjmf
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-final-standings
 title: Pro Tour Paris Final Standings
 published: '2011-02-13'
 column_slug: null

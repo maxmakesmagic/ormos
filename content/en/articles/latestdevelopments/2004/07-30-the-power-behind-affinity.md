@@ -2,7 +2,6 @@
 id: dykxra48
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/07-30-the-power-behind-affinity
 title: The Power Behind Affinity
 published: '2004-07-30'
 column_slug: latestdevelopments

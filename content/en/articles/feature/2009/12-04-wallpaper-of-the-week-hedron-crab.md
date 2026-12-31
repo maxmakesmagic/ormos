@@ -2,7 +2,6 @@
 id: 1g90nxk3
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-04-wallpaper-of-the-week-hedron-crab
 title: 'Wallpaper of the Week: Hedron Crab'
 published: '2009-12-04'
 column_slug: feature

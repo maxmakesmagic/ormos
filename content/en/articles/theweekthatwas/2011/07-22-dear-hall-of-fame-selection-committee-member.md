@@ -2,7 +2,6 @@
 id: 68bajqvw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/07-22-dear-hall-of-fame-selection-committee-member
 title: Dear Hall of Fame Selection Committee Member...
 published: '2011-07-22'
 column_slug: theweekthatwas

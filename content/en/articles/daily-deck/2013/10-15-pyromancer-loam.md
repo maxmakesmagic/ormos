@@ -2,7 +2,6 @@
 id: gbhybayd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-15-pyromancer-loam
 title: Pyromancer Loam
 published: '2013-10-15'
 column_slug: daily-deck

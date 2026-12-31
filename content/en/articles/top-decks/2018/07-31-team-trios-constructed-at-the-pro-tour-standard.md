@@ -2,7 +2,6 @@
 id: rk8d03p8
 kind: article
 lang: en
-path: /en/articles/top-decks/2018/07-31-team-trios-constructed-at-the-pro-tour-standard
 title: Team Trios Constructed at the Pro Tour – Standard
 published: '2018-07-31'
 column_slug: top-decks

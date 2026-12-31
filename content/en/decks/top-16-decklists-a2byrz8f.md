@@ -2,7 +2,6 @@
 id: a2byrz8f
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-a2byrz8f
 title: Top 16 Decklists
 published: 2018-09-16
 event_code: null

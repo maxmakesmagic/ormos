@@ -2,7 +2,6 @@
 id: y0qttbq3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-deck-tech-team-punisher
 title: 'Deck Tech: Team Punisher'
 published: '2002-08-16'
 column_slug: event-coverage

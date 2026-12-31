@@ -2,7 +2,6 @@
 id: 1wj8tqbd
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-06-sketches-pride-guardian
 title: 'Sketches: Pride Guardian'
 published: '2011-07-06'
 column_slug: arcana

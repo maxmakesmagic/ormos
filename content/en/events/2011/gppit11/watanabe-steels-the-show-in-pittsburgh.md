@@ -2,7 +2,6 @@
 id: v1b83nnp
 kind: event
 lang: en
-path: /en/events/2011/gppit11/watanabe-steels-the-show-in-pittsburgh
 title: Watanabe Steels the Show in Pittsburgh
 published: '2011-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rnwdszx
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-03-20'
 column_slug: null

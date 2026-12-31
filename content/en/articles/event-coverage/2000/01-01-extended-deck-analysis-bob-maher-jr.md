@@ -2,7 +2,6 @@
 id: ja2xrwz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-extended-deck-analysis-bob-maher-jr
 title: 'Extended Deck Analysis: Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

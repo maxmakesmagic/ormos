@@ -2,7 +2,6 @@
 id: kme83qna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-16-pairings
 title: Pro Tour Nagoya Round 16 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

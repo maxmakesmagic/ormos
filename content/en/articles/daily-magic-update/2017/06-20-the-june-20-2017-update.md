@@ -2,7 +2,6 @@
 id: brakk9wv
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/06-20-the-june-20-2017-update
 title: The June 20, 2017 Update
 published: '2017-06-20'
 column_slug: daily-magic-update

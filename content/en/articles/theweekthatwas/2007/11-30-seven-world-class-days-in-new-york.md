@@ -2,7 +2,6 @@
 id: 033mcq79
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/11-30-seven-world-class-days-in-new-york
 title: Seven World-Class Days in New York
 published: '2007-11-30'
 column_slug: theweekthatwas

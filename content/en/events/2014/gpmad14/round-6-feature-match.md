@@ -2,7 +2,6 @@
 id: 1vgd7m2y
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/round-6-feature-match
 title: ROUND 6 FEATURE MATCH
 published: '2014-11-15'
 column_slug: null

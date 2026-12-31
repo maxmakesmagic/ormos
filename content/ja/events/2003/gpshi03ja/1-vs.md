@@ -2,7 +2,6 @@
 id: mcy0y63a
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/1-vs
 title: 'ラウンド 1: 山原 稔久 vs. 山田 慶一'
 published: null
 column_slug: null

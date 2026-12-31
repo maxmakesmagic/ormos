@@ -2,7 +2,6 @@
 id: hxvbdra2
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-5-pairings
 title: Grand Prix Melbourne Coverage Round 5 Pairings
 published: '2014-03-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hpmqdvj1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sideboard-headline-2002-01-06-2002-01-16-part-1
 title: SideBoard Headline [2002/01/06 - 2002/01/16] Part 1
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bvxryv7c
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/12-08-the-nonhuman-cultures-of-mirrodin
 title: The Nonhuman Cultures of Mirrodin
 published: '2010-12-08'
 column_slug: savortheflavor

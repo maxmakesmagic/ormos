@@ -2,7 +2,6 @@
 id: nmvyvt7v
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-15-valentines-special
 title: Valentine's Special
 published: '2010-02-15'
 column_slug: feature

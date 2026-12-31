@@ -2,7 +2,6 @@
 id: x8w0wptd
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-08-state-of-standard
 title: State of Standard
 published: '2006-11-08'
 column_slug: feature

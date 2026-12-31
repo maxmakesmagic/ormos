@@ -2,7 +2,6 @@
 id: jpv2cjav
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/03-09-downtime-coverage-continues-2
 title: Downtime Coverage Continues
 published: '2004-03-09'
 column_slug: inside-magic-online

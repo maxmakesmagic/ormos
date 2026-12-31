@@ -2,7 +2,6 @@
 id: mfftaxs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-2-results-blue
 title: Round 2 Results (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

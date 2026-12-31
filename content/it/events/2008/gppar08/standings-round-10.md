@@ -2,7 +2,6 @@
 id: ns1esxq7
 kind: event
 lang: it
-path: /it/events/2008/gppar08/standings-round-10
 title: Standings Round 10
 published: '2008-10-18'
 column_slug: null

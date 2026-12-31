@@ -2,7 +2,6 @@
 id: j6rbcysg
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/grand-prix-vancouver-2014-round-6-results
 title: Grand Prix Vancouver 2014 Round 6 Results
 published: '2014-01-25'
 column_slug: null

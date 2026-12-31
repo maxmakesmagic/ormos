@@ -2,7 +2,6 @@
 id: pzrjvt83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-11-week-in-review-sep-4-11-2003
 title: 'Week in Review: Sep. 4-11 2003'
 published: '2003-09-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g1bgk3b6
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/02-18-got-surf
 title: Got Surf?
 published: '2006-02-18'
 column_slug: saturdayschool

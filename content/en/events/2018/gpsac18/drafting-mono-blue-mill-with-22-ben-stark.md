@@ -2,7 +2,6 @@
 id: h30vwqtw
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/drafting-mono-blue-mill-with-22-ben-stark
 title: Drafting Mono Blue Mill with (22) Ben Stark
 published: '2018-07-22'
 column_slug: null

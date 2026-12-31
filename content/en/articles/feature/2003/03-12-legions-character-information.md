@@ -2,7 +2,6 @@
 id: jmfhfkmm
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-12-legions-character-information
 title: Legions Character Information
 published: '2003-03-12'
 column_slug: feature

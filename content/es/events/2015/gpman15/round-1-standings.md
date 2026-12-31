@@ -2,7 +2,6 @@
 id: dhxmy4hk
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-01-03'
 column_slug: null

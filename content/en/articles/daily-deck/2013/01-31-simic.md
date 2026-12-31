@@ -2,7 +2,6 @@
 id: 1nq5tqey
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-31-simic
 title: Simic
 published: '2013-01-31'
 column_slug: daily-deck

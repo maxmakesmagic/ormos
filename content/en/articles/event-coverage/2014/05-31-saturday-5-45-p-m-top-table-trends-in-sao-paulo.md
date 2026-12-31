@@ -2,7 +2,6 @@
 id: 7mysdgn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-saturday-5-45-p-m-top-table-trends-in-sao-paulo
 title: Saturday, 5:45 p.m. – Top Table Trends in São Paulo
 published: '2014-05-31'
 column_slug: event-coverage

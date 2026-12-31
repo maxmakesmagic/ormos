@@ -2,7 +2,6 @@
 id: cn28zp25
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-3-report-antoine-ruel
 title: 'Draft 3 Report: Antoine Ruel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cze8gvh2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-20-magic-online-updates-first-month
 title: 'Magic Online Updates: First Month'
 published: '2014-08-20'
 column_slug: magiconline

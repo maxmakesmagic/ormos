@@ -2,7 +2,6 @@
 id: 2995cass
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-coverage
 title: Grand Prix New Jersey Coverage
 published: '2002-06-29'
 column_slug: event-coverage

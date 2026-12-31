@@ -2,7 +2,6 @@
 id: jfq7f8a5
 kind: event
 lang: en
-path: /en/events/2018/ptdom/quarterfinals-ernest-lim-vs-goncalo-pinto
 title: 'Quarterfinals: Ernest Lim vs. Gonçalo Pinto'
 published: '2018-06-03'
 column_slug: null

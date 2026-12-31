@@ -2,7 +2,6 @@
 id: gc9tmctf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-1-results
 title: Magic Online Championship Round 1 Results
 published: '2013-02-22'
 column_slug: event-coverage

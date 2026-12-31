@@ -2,7 +2,6 @@
 id: 8m736h6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-justin-west-vs-nathan-russell
 title: 'Quarterfinals: Justin West vs. Nathan Russell'
 published: '2000-01-01'
 column_slug: event-coverage

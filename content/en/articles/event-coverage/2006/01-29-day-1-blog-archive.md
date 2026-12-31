@@ -2,7 +2,6 @@
 id: 5h8vbatm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-01-29'
 column_slug: event-coverage

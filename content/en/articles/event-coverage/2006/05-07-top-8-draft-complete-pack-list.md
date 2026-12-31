@@ -2,7 +2,6 @@
 id: 1a5a98s3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-top-8-draft-complete-pack-list
 title: 'Top 8 Draft: Complete Pack List'
 published: '2006-05-07'
 column_slug: event-coverage

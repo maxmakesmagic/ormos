@@ -2,7 +2,6 @@
 id: 8yda62gx
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/2003-pro-tour-boston-final-standings
 title: 2003 Pro Tour Boston Final Standings
 published: null
 column_slug: null

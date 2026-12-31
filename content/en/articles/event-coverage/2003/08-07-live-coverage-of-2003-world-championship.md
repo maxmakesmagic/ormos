@@ -2,7 +2,6 @@
 id: kbaez5sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship
 title: Live Coverage of 2003 World Championship
 published: '2003-08-07'
 column_slug: event-coverage

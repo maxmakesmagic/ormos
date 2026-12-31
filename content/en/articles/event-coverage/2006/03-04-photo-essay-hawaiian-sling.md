@@ -2,7 +2,6 @@
 id: yyybjppd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-photo-essay-hawaiian-sling
 title: 'Photo Essay: Hawaiian Sling'
 published: '2006-03-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 200hvpdw
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-finals-play-by-play-murray-evans-canada-vs-chris-benafel-usa
 title: 'Team Finals Play-by-Play: Murray Evans (Canada) vs. Chris Benafel (USA)'
 published: '2000-01-01'
 column_slug: feature

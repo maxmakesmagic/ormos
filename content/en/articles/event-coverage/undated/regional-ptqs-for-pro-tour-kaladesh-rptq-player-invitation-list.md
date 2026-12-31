@@ -2,7 +2,6 @@
 id: y9z7211n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-kaladesh-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Kaladesh - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

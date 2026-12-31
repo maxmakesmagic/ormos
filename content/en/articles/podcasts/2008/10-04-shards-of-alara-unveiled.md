@@ -2,7 +2,6 @@
 id: 2esj89e4
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/10-04-shards-of-alara-unveiled
 title: Shards of Alara Unveiled
 published: '2008-10-04'
 column_slug: podcasts

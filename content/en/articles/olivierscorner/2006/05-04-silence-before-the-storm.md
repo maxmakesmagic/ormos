@@ -2,7 +2,6 @@
 id: 2j3102hv
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-04-silence-before-the-storm
 title: Silence before the storm
 published: '2006-05-04'
 column_slug: olivierscorner

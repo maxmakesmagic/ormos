@@ -2,7 +2,6 @@
 id: zkc2q2sc
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-08-14'
 column_slug: null

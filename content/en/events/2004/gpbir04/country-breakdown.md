@@ -2,7 +2,6 @@
 id: 14epdmbb
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

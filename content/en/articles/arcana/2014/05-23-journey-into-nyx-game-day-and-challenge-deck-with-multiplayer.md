@@ -2,7 +2,6 @@
 id: rnrm4xsn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-23-journey-into-nyx-game-day-and-challenge-deck-with-multiplayer
 title: Journey into Nyx Game Day and Challenge Deck (with Multiplayer)
 published: '2014-05-23'
 column_slug: arcana

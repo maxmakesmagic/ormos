@@ -2,7 +2,6 @@
 id: kst2vr2p
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-38
 title: 2008 Regionals
 published: null
 column_slug: null

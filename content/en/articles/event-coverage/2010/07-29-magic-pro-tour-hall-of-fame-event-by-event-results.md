@@ -2,7 +2,6 @@
 id: ekqr978f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-29-magic-pro-tour-hall-of-fame-event-by-event-results
 title: Magic Pro Tour Hall of Fame Event by Event Results
 published: '2010-07-29'
 column_slug: event-coverage

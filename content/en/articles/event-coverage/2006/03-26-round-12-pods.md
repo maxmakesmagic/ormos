@@ -2,7 +2,6 @@
 id: c7rake89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-12-pods
 title: Round 12 Pods
 published: '2006-03-26'
 column_slug: event-coverage

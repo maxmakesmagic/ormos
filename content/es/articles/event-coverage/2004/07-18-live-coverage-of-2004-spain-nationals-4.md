@@ -2,7 +2,6 @@
 id: 4c7xnnz7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-4
 title: Live Coverage of 2004 Spain Nationals
 published: '2004-07-18'
 column_slug: event-coverage

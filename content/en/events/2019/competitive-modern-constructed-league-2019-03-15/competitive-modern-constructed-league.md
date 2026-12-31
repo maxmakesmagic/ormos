@@ -2,7 +2,6 @@
 id: 0gch4c2n
 kind: event
 lang: en
-path: /en/events/2019/competitive-modern-constructed-league-2019-03-15/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2019-03-15'
 column_slug: null

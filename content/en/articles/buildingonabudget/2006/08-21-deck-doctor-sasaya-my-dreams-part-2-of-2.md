@@ -2,7 +2,6 @@
 id: axr3hfdw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/08-21-deck-doctor-sasaya-my-dreams-part-2-of-2
 title: 'Deck Doctor: Sasaya My Dreams! (Part 2 of 2)'
 published: '2006-08-21'
 column_slug: buildingonabudget

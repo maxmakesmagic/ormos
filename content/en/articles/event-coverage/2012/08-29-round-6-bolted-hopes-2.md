@@ -2,7 +2,6 @@
 id: x4ywvkfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-round-6-bolted-hopes-2
 title: 'Round 6: Bolted Hopes'
 published: '2012-08-29'
 column_slug: event-coverage

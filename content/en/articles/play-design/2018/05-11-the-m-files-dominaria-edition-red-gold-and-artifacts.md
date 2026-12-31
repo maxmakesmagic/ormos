@@ -2,7 +2,6 @@
 id: 88mwkj65
 kind: article
 lang: en
-path: /en/articles/play-design/2018/05-11-the-m-files-dominaria-edition-red-gold-and-artifacts
 title: 'The M-Files: Dominaria Edition – Red, Gold, and Artifacts'
 published: '2018-05-11'
 column_slug: play-design

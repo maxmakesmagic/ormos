@@ -2,7 +2,6 @@
 id: jspz027q
 kind: event
 lang: en
-path: /en/events/2016/gppra17/drafting-with-6-lukas-blohon
 title: Drafting with (6) Lukas Blohon
 published: '2017-01-29'
 column_slug: null

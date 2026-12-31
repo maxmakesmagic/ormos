@@ -2,7 +2,6 @@
 id: 1n92k5qk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-draft-2-jelger-wiegersma
 title: 'Draft 2: Jelger Wiegersma'
 published: '2002-04-07'
 column_slug: event-coverage

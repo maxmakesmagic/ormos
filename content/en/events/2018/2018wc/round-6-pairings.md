@@ -2,7 +2,6 @@
 id: 2x9tc49d
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-6-pairings
 title: Round 6 Pairings
 published: '2018-09-19'
 column_slug: null

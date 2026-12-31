@@ -2,7 +2,6 @@
 id: zvrgwq2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-draft-1-pods
 title: Draft 1 Pods
 published: '2003-10-19'
 column_slug: event-coverage

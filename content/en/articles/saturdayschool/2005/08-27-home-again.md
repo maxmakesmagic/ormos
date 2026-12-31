@@ -2,7 +2,6 @@
 id: db8v4kqa
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/08-27-home-again
 title: Home Again
 published: '2005-08-27'
 column_slug: saturdayschool

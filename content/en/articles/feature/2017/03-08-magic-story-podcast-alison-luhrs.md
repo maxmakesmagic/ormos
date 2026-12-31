@@ -2,7 +2,6 @@
 id: aagq5g7f
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-08-magic-story-podcast-alison-luhrs
 title: 'Magic Story Podcast: Alison Luhrs'
 published: '2017-03-08'
 column_slug: feature

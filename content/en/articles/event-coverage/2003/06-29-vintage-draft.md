@@ -2,7 +2,6 @@
 id: 4vws202s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-vintage-draft
 title: Vintage Draft
 published: '2003-06-29'
 column_slug: event-coverage

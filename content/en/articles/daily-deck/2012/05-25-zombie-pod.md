@@ -2,7 +2,6 @@
 id: xnm4atha
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-25-zombie-pod
 title: Zombie Pod
 published: '2012-05-25'
 column_slug: daily-deck

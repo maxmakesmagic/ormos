@@ -2,7 +2,6 @@
 id: e19smpy0
 kind: event
 lang: en
-path: /en/events/2008/buenosaires08/grand-prixbuenos-aires
 title: Grand Prix–Buenos Aires
 published: null
 column_slug: null

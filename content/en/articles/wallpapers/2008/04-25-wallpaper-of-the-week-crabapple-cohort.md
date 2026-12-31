@@ -2,7 +2,6 @@
 id: k16k27yb
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/04-25-wallpaper-of-the-week-crabapple-cohort
 title: 'Wallpaper of the Week: Crabapple Cohort'
 published: '2008-04-25'
 column_slug: wallpapers

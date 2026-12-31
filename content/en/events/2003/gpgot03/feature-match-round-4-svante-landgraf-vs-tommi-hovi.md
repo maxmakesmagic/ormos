@@ -2,7 +2,6 @@
 id: fcr84grm
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-4-svante-landgraf-vs-tommi-hovi
 title: 'Feature Match Round 4: Svante Landgraf vs. Tommi Hovi'
 published: null
 column_slug: null

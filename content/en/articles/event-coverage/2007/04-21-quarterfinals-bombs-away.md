@@ -2,7 +2,6 @@
 id: fsj16z2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-quarterfinals-bombs-away
 title: 'Quarterfinals: Bombs Away!'
 published: '2007-04-21'
 column_slug: event-coverage

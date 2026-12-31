@@ -2,7 +2,6 @@
 id: 3n0mmgg0
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-8-standings
 title: Round 8 Standings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tc6n0c35
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-12-feature-match-arndt-meier-vs-dennis-schmitz
 title: 'Round 12 Feature Match: Arndt Meier vs Dennis Schmitz'
 published: null
 column_slug: null

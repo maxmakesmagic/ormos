@@ -2,7 +2,6 @@
 id: 0t5ekd54
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-6-results-by-table
 title: Round 6 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

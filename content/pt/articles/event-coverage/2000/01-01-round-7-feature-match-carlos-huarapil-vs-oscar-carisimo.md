@@ -2,7 +2,6 @@
 id: 0057113k
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2000/01-01-round-7-feature-match-carlos-huarapil-vs-oscar-carisimo
 title: 'Round 7 Feature Match: Carlos Huarapil vs. Oscar Carisimo'
 published: '2000-01-01'
 column_slug: event-coverage

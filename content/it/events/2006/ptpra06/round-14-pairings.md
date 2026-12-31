@@ -2,7 +2,6 @@
 id: 6k752qrn
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

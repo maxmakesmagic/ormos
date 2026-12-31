@@ -2,7 +2,6 @@
 id: sxrnw5rj
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-19-battle-for-the-ninth
 title: Battle for the Ninth
 published: '2013-06-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s2hb1a1v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/01-03-core-developments-for-standard
 title: Core Developments for Standard
 published: '2014-01-03'
 column_slug: latestdevelopments

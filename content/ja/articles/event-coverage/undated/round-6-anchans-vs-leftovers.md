@@ -2,7 +2,6 @@
 id: pkek3swc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-6-anchans-vs-leftovers
 title: 'Round 6: Anchans vs. LEFTOVERS'
 published: null
 column_slug: event-coverage

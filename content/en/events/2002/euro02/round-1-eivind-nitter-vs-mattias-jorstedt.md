@@ -2,7 +2,6 @@
 id: c1m7e6cg
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-1-eivind-nitter-vs-mattias-jorstedt
 title: 'Round 1: Eivind Nitter vs. Mattias Jorstedt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t44af8x7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/community-team-learns-the-sorrow-of-defeat
 title: Community Team Learns the Sorrow of Defeat
 published: null
 column_slug: event-coverage

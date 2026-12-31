@@ -2,7 +2,6 @@
 id: 6e4g8qzv
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/02-18-bitter-brimaz
 title: Bitter Brimaz
 published: '2014-02-18'
 column_slug: reconstructed

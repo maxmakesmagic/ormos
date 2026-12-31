@@ -2,7 +2,6 @@
 id: 5f95bpg1
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-24-wedding-crashers
 title: Wedding Crashers
 published: '2021-11-24'
 column_slug: feature

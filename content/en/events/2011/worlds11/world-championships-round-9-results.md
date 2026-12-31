@@ -2,7 +2,6 @@
 id: 41mrd5k1
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-9-results
 title: World Championships Round 9 Results
 published: '2011-11-18'
 column_slug: null

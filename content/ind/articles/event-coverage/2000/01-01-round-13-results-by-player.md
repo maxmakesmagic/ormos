@@ -2,7 +2,6 @@
 id: edn17e3w
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2000/01-01-round-13-results-by-player
 title: Round 13 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

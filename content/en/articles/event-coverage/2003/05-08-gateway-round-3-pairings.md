@@ -2,7 +2,6 @@
 id: cmfb0s17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-3-pairings
 title: Gateway Round 3 Pairings
 published: '2003-05-08'
 column_slug: event-coverage

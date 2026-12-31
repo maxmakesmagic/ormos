@@ -2,7 +2,6 @@
 id: qf4mded4
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-qf4mded4
 title: TOP 8 DECKLISTS
 published: 2016-05-08
 event_code: null

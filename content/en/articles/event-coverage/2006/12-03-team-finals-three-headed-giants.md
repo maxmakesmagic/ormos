@@ -2,7 +2,6 @@
 id: 471g1kdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-team-finals-three-headed-giants
 title: 'Team Finals: Three-Headed Giants'
 published: '2006-12-03'
 column_slug: event-coverage

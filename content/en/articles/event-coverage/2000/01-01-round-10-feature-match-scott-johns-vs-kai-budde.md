@@ -2,7 +2,6 @@
 id: m8tr2k9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-scott-johns-vs-kai-budde
 title: 'Round 10 Feature Match: Scott Johns vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

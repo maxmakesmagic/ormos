@@ -2,7 +2,6 @@
 id: 3zghhjyz
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/03-25-you-say-you-want-annihilation
 title: You Say You Want Annihilation
 published: '2015-03-25'
 column_slug: uncategorised

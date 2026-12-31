@@ -2,7 +2,6 @@
 id: p8rv3mxh
 kind: article
 lang: ja
-path: /ja/articles/latestdevelopments/2004/09-10-legendary-rules-changes
 title: 伝説のルール変更
 published: '2004-09-10'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: c6k4g3hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-brett-shears-vs-danny-mandel
 title: 'Finals: Brett Shears vs. Danny Mandel'
 published: '2000-01-01'
 column_slug: event-coverage

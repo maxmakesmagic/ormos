@@ -2,7 +2,6 @@
 id: 3faq52th
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-09-extended-beasts
 title: Extended Beasts
 published: '2009-03-09'
 column_slug: daily-deck

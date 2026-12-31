@@ -2,7 +2,6 @@
 id: t0cwjxsd
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-17-standings
 title: Round 17 Standings
 published: '2010-12-11'
 column_slug: null

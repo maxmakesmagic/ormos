@@ -2,7 +2,6 @@
 id: 8dhysje3
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/01-12-fate-reforged-prerelease-and-release-events
 title: Fate Reforged Prerelease and Release Events
 published: '2014-01-12'
 column_slug: magiconline

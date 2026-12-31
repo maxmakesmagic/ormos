@@ -2,7 +2,6 @@
 id: yzp86fs6
 kind: event
 lang: en
-path: /en/events/2014/gpbar14/bold-band-of-brothers-best-barcelona
 title: Bold, Band of Brothers Best Barcelona
 published: '2014-03-02'
 column_slug: null

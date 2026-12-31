@@ -2,7 +2,6 @@
 id: yr1xpw9y
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-july-2003
 title: Ask the Pros - July, 2003
 published: null
 column_slug: null

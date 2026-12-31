@@ -2,7 +2,6 @@
 id: nc810eps
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/01-31-two-cards-to-bring-them-all-and-in-fairness-bind-them
 title: Two Cards To Bring Them All (And In Fairness Bind Them)
 published: '2012-01-31'
 column_slug: seriousfun

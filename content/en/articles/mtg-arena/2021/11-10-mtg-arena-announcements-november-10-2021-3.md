@@ -2,7 +2,6 @@
 id: q7rj73h1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/11-10-mtg-arena-announcements-november-10-2021-3
 title: MTG Arena Announcements, November 10, 2021
 published: '2021-11-10'
 column_slug: mtg-arena

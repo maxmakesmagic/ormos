@@ -2,7 +2,6 @@
 id: nqf91c89
 kind: event
 lang: en
-path: /en/events/2015/gputr15/around-the-multiverse-grand-prix-utrecht-edition
 title: 'Around the Multiverse: Grand Prix Utrecht Edition'
 published: '2015-05-31'
 column_slug: null

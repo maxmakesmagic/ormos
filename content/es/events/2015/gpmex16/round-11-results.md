@@ -2,7 +2,6 @@
 id: vyyjs92b
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: btcwpq58
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/2003-grand-prix-shizuoka-top-8-decks
 title: 2003 Grand Prix Shizuoka Top 8 Decks
 published: null
 column_slug: null

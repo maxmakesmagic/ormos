@@ -2,7 +2,6 @@
 id: x3xa2b8k
 kind: event
 lang: dan
-path: /dan/events/2015/standard-daily-2015-04-15-18/standard-daily
 title: Standard Daily
 published: '2015-04-15'
 column_slug: null

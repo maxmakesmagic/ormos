@@ -2,7 +2,6 @@
 id: p9bmhzgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-3-pairings-2
 title: Round 3 Pairings
 published: '2004-03-27'
 column_slug: event-coverage

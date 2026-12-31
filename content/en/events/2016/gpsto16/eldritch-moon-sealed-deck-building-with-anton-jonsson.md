@@ -2,7 +2,6 @@
 id: xyqv823k
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/eldritch-moon-sealed-deck-building-with-anton-jonsson
 title: Eldritch Moon Sealed Deck Building with Anton Jonsson
 published: '2016-07-30'
 column_slug: null

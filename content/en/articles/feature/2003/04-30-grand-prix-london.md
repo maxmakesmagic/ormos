@@ -2,7 +2,6 @@
 id: 3j453hg5
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-30-grand-prix-london
 title: Grand Prix - London
 published: '2003-04-30'
 column_slug: feature

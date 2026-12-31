@@ -2,7 +2,6 @@
 id: cg01zdk5
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-3-white-pairings
 title: ROUND 3 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null

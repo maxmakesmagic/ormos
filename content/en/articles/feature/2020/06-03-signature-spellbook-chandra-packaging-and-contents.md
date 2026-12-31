@@ -2,7 +2,6 @@
 id: qmrtgwm0
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-03-signature-spellbook-chandra-packaging-and-contents
 title: 'Signature Spellbook: Chandra Packaging and Contents'
 published: '2020-06-03'
 column_slug: feature

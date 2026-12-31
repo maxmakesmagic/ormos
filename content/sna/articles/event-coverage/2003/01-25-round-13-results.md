@@ -2,7 +2,6 @@
 id: bycsaer0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/01-25-round-13-results
 title: Round 13 Results
 published: '2003-01-25'
 column_slug: event-coverage

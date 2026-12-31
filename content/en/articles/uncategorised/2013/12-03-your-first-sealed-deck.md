@@ -2,7 +2,6 @@
 id: n30512f5
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/12-03-your-first-sealed-deck
 title: Your First Sealed Deck
 published: '2013-12-03'
 column_slug: uncategorised

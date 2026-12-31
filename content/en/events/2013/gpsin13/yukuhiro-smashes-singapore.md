@@ -2,7 +2,6 @@
 id: 52d4x4vt
 kind: event
 lang: en
-path: /en/events/2013/gpsin13/yukuhiro-smashes-singapore
 title: Yukuhiro Smashes Singapore!
 published: '2013-01-13'
 column_slug: null

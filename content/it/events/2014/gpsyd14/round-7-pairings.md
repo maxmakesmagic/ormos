@@ -2,7 +2,6 @@
 id: f0k7d7sm
 kind: event
 lang: it
-path: /it/events/2014/gpsyd14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-08-23'
 column_slug: null

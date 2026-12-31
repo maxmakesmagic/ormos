@@ -2,7 +2,6 @@
 id: 52e6qk54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-25-grand-prix-kuala-lumpur-round-15-results
 title: Grand Prix Kuala Lumpur Round 15 Results
 published: '2012-03-25'
 column_slug: event-coverage

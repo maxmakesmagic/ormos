@@ -2,7 +2,6 @@
 id: 0s97qg31
 kind: event
 lang: de
-path: /de/events/2012/gpaus12/grand-prix-austin-round-6-results
 title: Grand Prix Austin Round 6 Results
 published: '2012-01-07'
 column_slug: null

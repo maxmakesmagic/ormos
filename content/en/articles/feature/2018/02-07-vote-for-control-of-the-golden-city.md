@@ -2,7 +2,6 @@
 id: e9t481f9
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-07-vote-for-control-of-the-golden-city
 title: Vote for Control of the Golden City!
 published: '2018-02-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8khsaxw7
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-3-pairings
 title: Grand Prix Atlanta Round 3 Pairings
 published: '2012-06-30'
 column_slug: null

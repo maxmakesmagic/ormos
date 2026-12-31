@@ -2,7 +2,6 @@
 id: 3tmenh5c
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-10-team-standings
 title: Round 10 Team Standings
 published: null
 column_slug: null

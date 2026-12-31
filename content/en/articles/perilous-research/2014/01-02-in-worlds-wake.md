@@ -2,7 +2,6 @@
 id: ct8ctc10
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/01-02-in-worlds-wake
 title: In World's Wake
 published: '2014-01-02'
 column_slug: perilous-research

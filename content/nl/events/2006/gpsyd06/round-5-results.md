@@ -2,7 +2,6 @@
 id: 5wn78vgz
 kind: event
 lang: nl
-path: /nl/events/2006/gpsyd06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

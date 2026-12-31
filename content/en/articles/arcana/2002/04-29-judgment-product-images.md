@@ -2,7 +2,6 @@
 id: 67qfqjpg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-29-judgment-product-images
 title: Judgment product images
 published: '2002-04-29'
 column_slug: arcana

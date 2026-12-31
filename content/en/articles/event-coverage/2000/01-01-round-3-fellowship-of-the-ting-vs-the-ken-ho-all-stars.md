@@ -2,7 +2,6 @@
 id: qr0m8yvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-fellowship-of-the-ting-vs-the-ken-ho-all-stars
 title: 'Round 3: Fellowship of the Ting vs. The Ken Ho All-Stars'
 published: '2000-01-01'
 column_slug: event-coverage

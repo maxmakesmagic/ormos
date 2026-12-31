@@ -2,7 +2,6 @@
 id: 09nvt5x0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-04-final-standings
 title: Final Standings
 published: '2008-05-04'
 column_slug: event-coverage

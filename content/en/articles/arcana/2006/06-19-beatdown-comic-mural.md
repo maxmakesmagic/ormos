@@ -2,7 +2,6 @@
 id: 10hs4ys1
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-19-beatdown-comic-mural
 title: Beatdown Comic Mural
 published: '2006-06-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ssvws37v
 kind: event
 lang: nl
-path: /nl/events/2007/aunat06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1k3yq829
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/07-03-stepping-into-the-ring-part-3
 title: Stepping Into the Ring, Part 3
 published: '2023-07-03'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 3nxrqwg8
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-3nxrqwg8
 title: TOP 8 DECKLISTS
 published: 2017-02-12
 event_code: null

@@ -2,7 +2,6 @@
 id: nrm74pss
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-12-results
 title: Round 12 Results
 published: '2010-12-10'
 column_slug: null

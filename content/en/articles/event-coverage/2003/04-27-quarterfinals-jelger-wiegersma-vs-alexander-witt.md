@@ -2,7 +2,6 @@
 id: 8117hn4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-quarterfinals-jelger-wiegersma-vs-alexander-witt
 title: 'Quarterfinals: Jelger Wiegersma vs Alexander Witt'
 published: '2003-04-27'
 column_slug: event-coverage

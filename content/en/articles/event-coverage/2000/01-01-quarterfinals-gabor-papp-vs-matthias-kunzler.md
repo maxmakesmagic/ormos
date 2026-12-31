@@ -2,7 +2,6 @@
 id: dj657zqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-gabor-papp-vs-matthias-kunzler
 title: 'Quarterfinals: Gabor Papp vs. Matthias Künzler'
 published: '2000-01-01'
 column_slug: event-coverage

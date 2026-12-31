@@ -2,7 +2,6 @@
 id: hcj5cape
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-12-drawing-fire
 title: 'Round 12: Drawing Fire'
 published: null
 column_slug: null

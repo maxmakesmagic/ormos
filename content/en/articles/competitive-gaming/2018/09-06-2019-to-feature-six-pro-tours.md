@@ -2,7 +2,6 @@
 id: hcta7va3
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/09-06-2019-to-feature-six-pro-tours
 title: 2019 to Feature Six Pro Tours!
 published: '2018-09-06'
 column_slug: competitive-gaming

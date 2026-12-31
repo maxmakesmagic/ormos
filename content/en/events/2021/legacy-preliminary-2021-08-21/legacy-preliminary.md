@@ -2,7 +2,6 @@
 id: pecp3qkx
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-08-21/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-08-21'
 column_slug: null

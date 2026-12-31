@@ -2,7 +2,6 @@
 id: anr3c049
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-the-tuga-who-qualified-twice
 title: The "Tuga" who qualified twice
 published: '2015-12-18'
 column_slug: event-coverage

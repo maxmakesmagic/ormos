@@ -2,7 +2,6 @@
 id: ggwdr9g0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-semifinals-bram-snepvangers-vs-christoph-holzl
 title: 'Semifinals: Bram Snepvangers vs Christoph Hölzl'
 published: '2002-09-01'
 column_slug: event-coverage

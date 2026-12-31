@@ -2,7 +2,6 @@
 id: 45q76tc2
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-29-how-to-build-with-zombies
 title: How to Build with Zombies
 published: '2016-03-29'
 column_slug: feature

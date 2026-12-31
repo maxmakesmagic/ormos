@@ -2,7 +2,6 @@
 id: 8csfqr21
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-5-results-blue
 title: Round 5 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

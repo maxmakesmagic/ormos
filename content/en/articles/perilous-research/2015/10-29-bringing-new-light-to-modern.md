@@ -2,7 +2,6 @@
 id: 3nka47vw
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/10-29-bringing-new-light-to-modern
 title: Bringing New Light to Modern
 published: '2015-10-29'
 column_slug: perilous-research

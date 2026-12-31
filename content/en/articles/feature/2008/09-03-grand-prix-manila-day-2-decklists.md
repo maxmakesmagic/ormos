@@ -2,7 +2,6 @@
 id: 08728ejg
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-03-grand-prix-manila-day-2-decklists
 title: Grand Prix Manila Day 2 Decklists
 published: '2008-09-03'
 column_slug: feature

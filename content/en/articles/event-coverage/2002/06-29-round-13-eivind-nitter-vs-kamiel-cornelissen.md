@@ -2,7 +2,6 @@
 id: n6181qk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-13-eivind-nitter-vs-kamiel-cornelissen
 title: 'Round 13: Eivind Nitter vs. Kamiel Cornelissen'
 published: '2002-06-29'
 column_slug: event-coverage

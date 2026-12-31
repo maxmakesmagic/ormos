@@ -2,7 +2,6 @@
 id: r4jztmep
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/10-18-soratami-and-samurai
 title: Soratami and Samurai
 published: '2004-10-18'
 column_slug: limitedinformation

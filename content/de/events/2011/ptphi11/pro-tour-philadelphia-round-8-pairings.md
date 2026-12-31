@@ -2,7 +2,6 @@
 id: k0594sp8
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-8-pairings
 title: Pro Tour Philadelphia Round 8 Pairings
 published: '2011-09-02'
 column_slug: null

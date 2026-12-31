@@ -2,7 +2,6 @@
 id: bjpnx1x2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-eduardo-albareda-fires-vs-lucas-ramirez-black-red-green
 title: Round 10 - Eduardo Albareda (Fires) vs. Lucas Ramirez (Black/Red/Green)
 published: null
 column_slug: event-coverage

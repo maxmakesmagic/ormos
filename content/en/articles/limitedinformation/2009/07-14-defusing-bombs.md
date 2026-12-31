@@ -2,7 +2,6 @@
 id: v2xr1y4g
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/07-14-defusing-bombs
 title: Defusing Bombs
 published: '2009-07-14'
 column_slug: limitedinformation

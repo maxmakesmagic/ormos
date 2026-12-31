@@ -2,7 +2,6 @@
 id: gper81fs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-24-day-1-coverage
 title: Day 1 Coverage
 published: '2008-08-24'
 column_slug: event-coverage

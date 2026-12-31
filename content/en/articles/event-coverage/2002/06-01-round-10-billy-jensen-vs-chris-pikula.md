@@ -2,7 +2,6 @@
 id: py3jkch2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-10-billy-jensen-vs-chris-pikula
 title: 'Round 10: Billy Jensen vs. Chris Pikula'
 published: '2002-06-01'
 column_slug: event-coverage

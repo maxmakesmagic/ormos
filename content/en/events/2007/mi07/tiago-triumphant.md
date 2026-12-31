@@ -2,7 +2,6 @@
 id: 5edy1066
 kind: event
 lang: en
-path: /en/events/2007/mi07/tiago-triumphant
 title: Tiago Triumphant
 published: null
 column_slug: null

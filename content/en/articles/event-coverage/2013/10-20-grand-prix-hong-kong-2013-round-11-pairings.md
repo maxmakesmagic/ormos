@@ -2,7 +2,6 @@
 id: 7cq78wbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-20-grand-prix-hong-kong-2013-round-11-pairings
 title: Grand Prix Hong Kong 2013 Round 11 Pairings
 published: '2013-10-20'
 column_slug: event-coverage

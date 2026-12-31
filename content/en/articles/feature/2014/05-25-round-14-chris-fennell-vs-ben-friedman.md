@@ -2,7 +2,6 @@
 id: wpqzaa62
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-14-chris-fennell-vs-ben-friedman
 title: 'ROUND 14: CHRIS FENNELL VS. BEN FRIEDMAN'
 published: '2014-05-25'
 column_slug: feature

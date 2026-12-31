@@ -2,7 +2,6 @@
 id: cj4yqnqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-14-michael-dove-vs-valentin-moskovich
 title: 'Round 14: Michael Dove vs. Valentin Moskovich'
 published: '2002-09-08'
 column_slug: event-coverage

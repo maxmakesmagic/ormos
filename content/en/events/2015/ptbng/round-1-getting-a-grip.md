@@ -2,7 +2,6 @@
 id: 8ve7kqwk
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-1-getting-a-grip
 title: 'Round 1: Getting a Grip'
 published: '2014-02-21'
 column_slug: null

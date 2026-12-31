@@ -2,7 +2,6 @@
 id: 08rq57g0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-draft-sigurd-eskeland-norway-and-mike-bregoli-usa
 title: 'Feature Draft: Sigurd Eskeland (Norway) and Mike Bregoli (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

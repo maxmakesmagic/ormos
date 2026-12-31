@@ -2,7 +2,6 @@
 id: 92nessxf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-21-announcing-duel-decks-jace-vs-vraska
 title: 'Announcing Duel Decks: Jace vs. Vraska'
 published: '2013-10-21'
 column_slug: arcana

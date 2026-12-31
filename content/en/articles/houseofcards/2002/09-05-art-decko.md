@@ -2,7 +2,6 @@
 id: agym068v
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/09-05-art-decko
 title: Art Decko
 published: '2002-09-05'
 column_slug: houseofcards

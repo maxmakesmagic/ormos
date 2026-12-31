@@ -2,7 +2,6 @@
 id: y8hwn9gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-top-8-decks
 title: Top 8 Decks
 published: '2002-11-09'
 column_slug: event-coverage

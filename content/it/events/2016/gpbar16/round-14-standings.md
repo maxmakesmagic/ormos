@@ -2,7 +2,6 @@
 id: gnsynf1s
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-04-18'
 column_slug: null

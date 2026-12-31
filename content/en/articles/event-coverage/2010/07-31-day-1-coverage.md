@@ -2,7 +2,6 @@
 id: 92zagqyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-day-1-coverage
 title: Day 1 Coverage
 published: '2010-07-31'
 column_slug: event-coverage

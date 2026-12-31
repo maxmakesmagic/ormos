@@ -2,7 +2,6 @@
 id: 0m31vp8q
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-1-zvi-mowshowitz
 title: 'Draft 1: Zvi Mowshowitz'
 published: null
 column_slug: null

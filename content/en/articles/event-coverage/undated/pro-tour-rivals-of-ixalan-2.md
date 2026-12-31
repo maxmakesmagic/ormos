@@ -2,7 +2,6 @@
 id: p2xc1ggq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-rivals-of-ixalan-2
 title: Pro Tour Rivals of Ixalan
 published: null
 column_slug: event-coverage

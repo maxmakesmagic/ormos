@@ -2,7 +2,6 @@
 id: x3q47fvk
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-03-card-updates-coming-with-khans-of-tarkir-on-mtg-arena
 title: Card Updates Coming with Khans of Tarkir on MTG Arena
 published: '2023-11-03'
 column_slug: announcements

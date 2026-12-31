@@ -2,7 +2,6 @@
 id: 12ht2pbc
 kind: event
 lang: en
-path: /en/events/2016/gplou17/setting-the-scene-saturday-at-grand-prix-louisville
 title: 'Setting the Scene: Saturday at Grand Prix Louisville'
 published: '2017-01-07'
 column_slug: null

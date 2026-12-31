@@ -2,7 +2,6 @@
 id: hqka0r3c
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-hqka0r3c
 title: TOP 8 DECKLISTS
 published: 2016-10-23
 event_code: null

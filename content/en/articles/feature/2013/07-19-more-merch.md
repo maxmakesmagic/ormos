@@ -2,7 +2,6 @@
 id: m9e5r15f
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-19-more-merch
 title: More Merch
 published: '2013-07-19'
 column_slug: feature

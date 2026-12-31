@@ -2,7 +2,6 @@
 id: qkb6t95v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-26-a-knight-and-his-cat
 title: A Knight and His Cat
 published: '2014-08-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: w9k62zgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-event-recap
 title: Event Recap
 published: '2015-12-18'
 column_slug: event-coverage

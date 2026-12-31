@@ -2,7 +2,6 @@
 id: wya05mvj
 kind: event
 lang: it
-path: /it/events/2003/masterschi03/round-1-results-3
 title: Round 1 Results
 published: null
 column_slug: null

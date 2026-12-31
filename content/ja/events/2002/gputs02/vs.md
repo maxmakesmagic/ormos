@@ -2,7 +2,6 @@
 id: 4se0zv8q
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/vs
 title: '準々決勝: 橋本玲 vs 小林正典'
 published: null
 column_slug: null

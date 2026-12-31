@@ -2,7 +2,6 @@
 id: tw425mhq
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-6-results
 title: Round 6 Results
 published: '2015-11-01'
 column_slug: null

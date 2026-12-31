@@ -2,7 +2,6 @@
 id: dy8h2dq7
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-5-craig-wescoe-vs-alan-comer
 title: 'Round 5: Craig Wescoe vs. Alan Comer'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hjrh2zx8
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-8-blue-pairings
 title: ROUND 8 BLUE PAIRINGS
 published: '2014-08-23'
 column_slug: null

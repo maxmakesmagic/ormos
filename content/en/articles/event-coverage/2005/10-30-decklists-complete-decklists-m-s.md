@@ -2,7 +2,6 @@
 id: j6he99fr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-decklists-complete-decklists-m-s
 title: 'Decklists: Complete Decklists M-S'
 published: '2005-10-30'
 column_slug: event-coverage

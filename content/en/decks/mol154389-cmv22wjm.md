@@ -2,7 +2,6 @@
 id: cmv22wjm
 kind: deck
 lang: en
-path: /en/decks/mol154389-cmv22wjm
 title: Magic Online Premier Event Top 8 Decklists (mol154389)
 published: null
 event_code: null

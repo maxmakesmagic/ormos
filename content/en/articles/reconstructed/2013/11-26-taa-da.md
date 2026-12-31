@@ -2,7 +2,6 @@
 id: mvmtw1jt
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/11-26-taa-da
 title: Taa-Da!
 published: '2013-11-26'
 column_slug: reconstructed

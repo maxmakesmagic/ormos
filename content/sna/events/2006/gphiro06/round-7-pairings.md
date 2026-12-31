@@ -2,7 +2,6 @@
 id: 3prn712v
 kind: event
 lang: sna
-path: /sna/events/2006/gphiro06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

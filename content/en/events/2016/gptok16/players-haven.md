@@ -2,7 +2,6 @@
 id: fe9f4ekj
 kind: event
 lang: en
-path: /en/events/2016/gptok16/players-haven
 title: Player's Haven
 published: '2016-05-08'
 column_slug: null

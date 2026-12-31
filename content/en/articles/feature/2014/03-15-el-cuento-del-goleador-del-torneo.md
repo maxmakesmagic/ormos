@@ -2,7 +2,6 @@
 id: kpckkamn
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-el-cuento-del-goleador-del-torneo
 title: EL CUENTO DEL GOLEADOR DEL TORNEO
 published: '2014-03-15'
 column_slug: feature

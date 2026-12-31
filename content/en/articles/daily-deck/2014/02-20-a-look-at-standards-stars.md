@@ -2,7 +2,6 @@
 id: mbptt3nc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-20-a-look-at-standards-stars
 title: A Look at Standard's Stars
 published: '2014-02-20'
 column_slug: daily-deck

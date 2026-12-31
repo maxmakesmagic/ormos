@@ -2,7 +2,6 @@
 id: rfk690fn
 kind: event
 lang: it
-path: /it/events/2002/gpla02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

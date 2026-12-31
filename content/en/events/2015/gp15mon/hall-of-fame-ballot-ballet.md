@@ -2,7 +2,6 @@
 id: 6g5qenx7
 kind: event
 lang: en
-path: /en/events/2015/gp15mon/hall-of-fame-ballot-ballet
 title: Hall of Fame Ballot Ballet
 published: '2015-07-04'
 column_slug: null

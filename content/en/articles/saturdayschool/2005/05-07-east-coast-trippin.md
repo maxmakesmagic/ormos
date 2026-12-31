@@ -2,7 +2,6 @@
 id: 4ztag5td
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/05-07-east-coast-trippin
 title: East Coast Trippin’
 published: '2005-05-07'
 column_slug: saturdayschool

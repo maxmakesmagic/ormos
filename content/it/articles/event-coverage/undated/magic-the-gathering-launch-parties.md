@@ -2,7 +2,6 @@
 id: 2t1294e0
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/magic-the-gathering-launch-parties
 title: 'Tornei di Lancio di Magic: The Gathering'
 published: null
 column_slug: event-coverage

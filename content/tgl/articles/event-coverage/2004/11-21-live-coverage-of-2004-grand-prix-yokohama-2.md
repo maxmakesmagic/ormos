@@ -2,7 +2,6 @@
 id: 8r4n6cdh
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-2
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: '2004-11-21'
 column_slug: event-coverage

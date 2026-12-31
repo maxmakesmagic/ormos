@@ -2,7 +2,6 @@
 id: 9r6axa87
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-round-2-the-more-the-meditant
 title: 'Pro Tour–Honolulu Round 2: The More the Meditant'
 published: '2009-06-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: prqp119x
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-2012
 title: Duels of the Planeswalkers 2012
 published: '2009-06-03'
 column_slug: feature

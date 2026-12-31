@@ -2,7 +2,6 @@
 id: 2vek22mh
 kind: event
 lang: en
-path: /en/events/2007/worlds07/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

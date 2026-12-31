@@ -2,7 +2,6 @@
 id: 2g8ns95s
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-13-franck-canu-vs-jon-finkel
 title: 'Round 13: Franck Canu vs. Jon Finkel'
 published: null
 column_slug: null

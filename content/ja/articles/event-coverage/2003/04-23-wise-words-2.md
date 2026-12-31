@@ -2,7 +2,6 @@
 id: ya4xrpme
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/04-23-wise-words-2
 title: 'Wise Words: 2度目の引っ越し'
 published: '2003-04-23'
 column_slug: event-coverage

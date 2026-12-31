@@ -2,7 +2,6 @@
 id: kcw1c6ws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-17-roger-sorino-vs-david-williams
 title: 'Round 17: Roger Sorino vs. David Williams'
 published: '2000-01-01'
 column_slug: event-coverage

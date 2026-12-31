@@ -2,7 +2,6 @@
 id: sxwjbk3q
 kind: event
 lang: lat
-path: /lat/events/2009/worlds09/2009-world-championships-team-1-pairings
 title: '2009 World Championships: Team 1 Pairings'
 published: '2009-11-14'
 column_slug: null

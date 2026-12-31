@@ -2,7 +2,6 @@
 id: 73edy1ze
 kind: event
 lang: en
-path: /en/events/2016/gpden16/simone-aiken-pays-it-forward
 title: Simone Aiken Pays it Forward
 published: '2016-12-03'
 column_slug: null

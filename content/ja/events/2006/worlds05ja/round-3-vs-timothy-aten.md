@@ -2,7 +2,6 @@
 id: 0ecyqyrn
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-3-vs-timothy-aten
 title: Round 3:小室 修（東京） vs. Timothy Aten（アメリカ）
 published: null
 column_slug: null

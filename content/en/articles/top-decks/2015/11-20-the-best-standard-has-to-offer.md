@@ -2,7 +2,6 @@
 id: a9kv2n26
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/11-20-the-best-standard-has-to-offer
 title: The Best Standard Has to Offer
 published: '2015-11-20'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: vgfrryd8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-02-fertile-control
 title: Fertile Control
 published: '2009-07-02'
 column_slug: daily-deck

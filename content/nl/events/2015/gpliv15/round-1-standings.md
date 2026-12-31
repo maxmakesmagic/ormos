@@ -2,7 +2,6 @@
 id: 6b9y3kk6
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-03-07'
 column_slug: null

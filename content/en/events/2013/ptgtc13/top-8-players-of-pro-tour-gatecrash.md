@@ -2,7 +2,6 @@
 id: 0nxrvwr0
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/top-8-players-of-pro-tour-gatecrash
 title: Top 8 Players of Pro Tour Gatecrash
 published: '2013-02-16'
 column_slug: null

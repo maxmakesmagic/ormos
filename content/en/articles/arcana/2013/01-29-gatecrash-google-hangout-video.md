@@ -2,7 +2,6 @@
 id: 26zksrcr
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-29-gatecrash-google-hangout-video
 title: Gatecrash Google+ Hangout Video
 published: '2013-01-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0acay049
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-12-gabriel-nassif-vs-kamiel-cornelissen
 title: 'Round 12: Gabriel Nassif vs. Kamiel Cornelissen'
 published: null
 column_slug: null

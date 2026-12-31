@@ -2,7 +2,6 @@
 id: nw0chs6n
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-06-sketches-lovisa-coldeyes
 title: 'Sketches: Lovisa Coldeyes'
 published: '2006-07-06'
 column_slug: arcana

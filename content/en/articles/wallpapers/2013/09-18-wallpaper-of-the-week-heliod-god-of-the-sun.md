@@ -2,7 +2,6 @@
 id: qe7f8fj5
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/09-18-wallpaper-of-the-week-heliod-god-of-the-sun
 title: 'Wallpaper of the Week: Heliod, God of the Sun'
 published: '2013-09-18'
 column_slug: wallpapers

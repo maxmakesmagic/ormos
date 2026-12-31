@@ -2,7 +2,6 @@
 id: 3qnfrn4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-feature-match-the-littlest-necromancer
 title: 'Feature Match: The Littlest Necromancer'
 published: '2008-05-25'
 column_slug: event-coverage

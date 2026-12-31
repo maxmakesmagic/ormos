@@ -2,7 +2,6 @@
 id: ds7eb4kr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-29-amulet-blood-at-gp-omaha
 title: Amulet Blood at GP Omaha
 published: '2015-01-29'
 column_slug: daily-deck

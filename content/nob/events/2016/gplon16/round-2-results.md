@@ -2,7 +2,6 @@
 id: 85n685cf
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-10-08'
 column_slug: null

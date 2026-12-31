@@ -2,7 +2,6 @@
 id: rm7a5baf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-03-polymorph
 title: Polymorph
 published: '2010-05-03'
 column_slug: daily-deck

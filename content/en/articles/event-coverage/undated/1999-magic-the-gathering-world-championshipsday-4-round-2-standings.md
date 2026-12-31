@@ -2,7 +2,6 @@
 id: 27afnbsc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-4-round-2-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 4 Round 2 Standings'
 published: null
 column_slug: event-coverage

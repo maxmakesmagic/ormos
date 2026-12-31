@@ -2,7 +2,6 @@
 id: f0c5n1qv
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-16-duels-of-the-planeswalkers-official-terms
 title: Duels of the Planeswalkers Official Terms
 published: '2008-12-16'
 column_slug: feature

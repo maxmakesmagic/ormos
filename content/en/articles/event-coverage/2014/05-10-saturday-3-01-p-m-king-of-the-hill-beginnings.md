@@ -2,7 +2,6 @@
 id: 118124xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-3-01-p-m-king-of-the-hill-beginnings
 title: Saturday, 3:01 p.m. – King of the Hill – Beginnings
 published: '2014-05-10'
 column_slug: event-coverage

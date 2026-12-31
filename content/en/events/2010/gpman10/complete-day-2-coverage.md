@@ -2,7 +2,6 @@
 id: 8s4cr3n0
 kind: event
 lang: en
-path: /en/events/2010/gpman10/complete-day-2-coverage
 title: Complete Day 2 Coverage
 published: '2010-06-13'
 column_slug: null

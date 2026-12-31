@@ -2,7 +2,6 @@
 id: w2s56hd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-8-pairings
 title: Round 8 Pairings
 published: '2006-06-17'
 column_slug: event-coverage

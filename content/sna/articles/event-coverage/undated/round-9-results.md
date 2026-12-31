@@ -2,7 +2,6 @@
 id: ntjjd2nm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-9-results
 title: Round 9 Results
 published: null
 column_slug: event-coverage

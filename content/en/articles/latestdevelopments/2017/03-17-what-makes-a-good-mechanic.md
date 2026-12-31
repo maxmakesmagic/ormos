@@ -2,7 +2,6 @@
 id: 55z24er5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/03-17-what-makes-a-good-mechanic
 title: What Makes a Good Mechanic
 published: '2017-03-17'
 column_slug: latestdevelopments

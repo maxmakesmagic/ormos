@@ -2,7 +2,6 @@
 id: 66q3whnk
 kind: event
 lang: en
-path: /en/events/2019/competitive-legacy-constructed-league-2019-04-13/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2019-04-13'
 column_slug: null

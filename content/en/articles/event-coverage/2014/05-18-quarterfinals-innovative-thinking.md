@@ -2,7 +2,6 @@
 id: 67bw1mys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-quarterfinals-innovative-thinking
 title: 'Quarterfinals: Innovative Thinking'
 published: '2014-05-18'
 column_slug: event-coverage

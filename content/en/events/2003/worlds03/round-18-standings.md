@@ -2,7 +2,6 @@
 id: nth79e3t
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-18-standings
 title: Round 18 Standings
 published: null
 column_slug: null

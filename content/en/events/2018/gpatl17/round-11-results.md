@@ -2,7 +2,6 @@
 id: ytex60se
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-11-12'
 column_slug: null

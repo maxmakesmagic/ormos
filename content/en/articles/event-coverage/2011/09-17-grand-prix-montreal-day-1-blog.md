@@ -2,7 +2,6 @@
 id: bmyrnknh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-grand-prix-montreal-day-1-blog
 title: Grand Prix Montreal Day 1 Blog
 published: '2011-09-17'
 column_slug: event-coverage

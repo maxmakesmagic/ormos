@@ -2,7 +2,6 @@
 id: xxqpj8dx
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-12-pairings
 title: Round 12 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g8jv54am
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

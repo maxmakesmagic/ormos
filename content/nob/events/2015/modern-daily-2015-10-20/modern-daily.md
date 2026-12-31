@@ -2,7 +2,6 @@
 id: mhbcwzeq
 kind: event
 lang: nob
-path: /nob/events/2015/modern-daily-2015-10-20/modern-daily
 title: Modern Daily
 published: '2015-10-20'
 column_slug: null

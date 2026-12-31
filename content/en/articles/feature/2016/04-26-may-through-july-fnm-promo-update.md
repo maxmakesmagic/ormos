@@ -2,7 +2,6 @@
 id: mdc29zhz
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-26-may-through-july-fnm-promo-update
 title: May through July FNM Promo Update
 published: '2016-04-26'
 column_slug: feature

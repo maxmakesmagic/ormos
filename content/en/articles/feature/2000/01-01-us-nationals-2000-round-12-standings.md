@@ -2,7 +2,6 @@
 id: msz42mzv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-round-12-standings
 title: US Nationals 2000 Round 12 Standings
 published: '2000-01-01'
 column_slug: feature

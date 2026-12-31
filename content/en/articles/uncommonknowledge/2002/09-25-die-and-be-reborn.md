@@ -2,7 +2,6 @@
 id: ftssmmej
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/09-25-die-and-be-reborn
 title: Die and Be Reborn
 published: '2002-09-25'
 column_slug: uncommonknowledge

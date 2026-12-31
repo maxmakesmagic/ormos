@@ -2,7 +2,6 @@
 id: grkpdqtk
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-30-grand-prix-utrecht-2013-trials
 title: Grand Prix Utrecht 2013 Trials
 published: '2012-10-30'
 column_slug: feature

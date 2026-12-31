@@ -2,7 +2,6 @@
 id: zb9fdfgk
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-20-arena-open-phyrexia-all-will-be-one-march-45
 title: 'Arena Open: Phyrexia: All Will Be One March 4–5'
 published: '2023-02-20'
 column_slug: mtg-arena

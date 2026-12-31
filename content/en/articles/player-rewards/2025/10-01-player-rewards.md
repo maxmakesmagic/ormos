@@ -2,7 +2,6 @@
 id: 7s91nrpe
 kind: article
 lang: en
-path: /en/articles/player-rewards/2025/10-01-player-rewards
 title: 'Magic Online Player Rewards: October 1, 2025'
 column_slug: player-rewards
 column: Player Rewards

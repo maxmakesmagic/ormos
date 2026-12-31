@@ -2,7 +2,6 @@
 id: 2n582pyq
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-hall-of-fame-video-retrospectives
 title: '2008 Worlds Feature: Hall of Fame Video Retrospectives'
 published: null
 column_slug: null

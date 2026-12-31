@@ -2,7 +2,6 @@
 id: qjrsxw25
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/03-17-experiencing-soi-at-your-store
 title: Experiencing SOI at Your Store
 published: '2016-03-17'
 column_slug: organized-play

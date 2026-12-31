@@ -2,7 +2,6 @@
 id: szjhwc29
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-18-grand-prixmelbourne-2009-trials
 title: Grand Prix–Melbourne 2009 Trials
 published: '2009-08-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qjfefth8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-15-katsuhiro-mori-vs-tsuyoshi-fujita
 title: 'Round 15: Katsuhiro Mori vs. Tsuyoshi Fujita'
 published: '2003-08-23'
 column_slug: event-coverage

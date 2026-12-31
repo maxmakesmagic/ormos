@@ -2,7 +2,6 @@
 id: yvpf8h48
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/bram-snepvangers-vs-brian-davis
 title: '準決勝: Bram Snepvangers vs. Brian Davis'
 published: null
 column_slug: null

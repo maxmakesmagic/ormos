@@ -2,7 +2,6 @@
 id: a8gjd710
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-20-wallpaper-of-the-week-kor-aeronaut
 title: 'Wallpaper of the Week: Kor Aeronaut'
 published: '2009-11-20'
 column_slug: feature

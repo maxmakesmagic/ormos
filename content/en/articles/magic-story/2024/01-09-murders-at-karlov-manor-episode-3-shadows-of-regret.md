@@ -2,7 +2,6 @@
 id: cw13tvvs
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-09-murders-at-karlov-manor-episode-3-shadows-of-regret
 title: 'Murders at Karlov Manor | Episode 3: Shadows of Regret'
 published: '2024-01-09'
 column_slug: magic-story

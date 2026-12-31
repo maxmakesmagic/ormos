@@ -2,7 +2,6 @@
 id: sp1ya1yd
 kind: article
 lang: en
-path: /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-34
 title: Choose Your Own Shadowmoor Adventure
 published: null
 column_slug: tastethemagic

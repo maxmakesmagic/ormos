@@ -2,7 +2,6 @@
 id: mt4427kh
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/06-07-magic-online-9th-anniversary-celebration
 title: Magic Online 9th Anniversary Celebration
 published: '2011-06-07'
 column_slug: magiconline

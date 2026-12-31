@@ -2,7 +2,6 @@
 id: tg6qy48r
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-10-05'
 column_slug: null

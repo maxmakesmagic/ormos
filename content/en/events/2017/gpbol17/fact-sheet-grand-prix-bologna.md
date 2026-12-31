@@ -2,7 +2,6 @@
 id: nkc7s50g
 kind: event
 lang: en
-path: /en/events/2017/gpbol17/fact-sheet-grand-prix-bologna
 title: FACT SHEET GRAND PRIX BOLOGNA
 published: null
 column_slug: null

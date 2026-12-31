@@ -2,7 +2,6 @@
 id: a95herta
 kind: event
 lang: en
-path: /en/events/2017/gpman17/top-8-players-of-grand-prix-manila-2017
 title: Top 8 Players of Grand Prix Manila 2017
 published: '2017-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kjsaj897
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-12-results
 title: Grand Prix Bangkok Round 12 Results
 published: '2013-06-23'
 column_slug: null

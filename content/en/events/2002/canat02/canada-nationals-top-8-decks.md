@@ -2,7 +2,6 @@
 id: bdzenjyp
 kind: event
 lang: en
-path: /en/events/2002/canat02/canada-nationals-top-8-decks
 title: Canada Nationals Top 8 Decks
 published: null
 column_slug: null

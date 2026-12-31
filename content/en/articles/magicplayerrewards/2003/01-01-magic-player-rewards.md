@@ -2,7 +2,6 @@
 id: 15p4hg9b
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/2003/01-01-magic-player-rewards
 title: Magic Player Rewards
 published: '2003-01-01'
 column_slug: magicplayerrewards

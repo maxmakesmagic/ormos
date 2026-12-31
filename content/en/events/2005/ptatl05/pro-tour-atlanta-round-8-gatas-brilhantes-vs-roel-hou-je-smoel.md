@@ -2,7 +2,6 @@
 id: fbfaek8b
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-8-gatas-brilhantes-vs-roel-hou-je-smoel
 title: 'Pro Tour Atlanta Round 8: Gatas Brilhantes vs. Roel hou je smoel'
 published: null
 column_slug: null

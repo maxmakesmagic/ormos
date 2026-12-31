@@ -2,7 +2,6 @@
 id: qa1vmbr7
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-10-18'
 column_slug: null

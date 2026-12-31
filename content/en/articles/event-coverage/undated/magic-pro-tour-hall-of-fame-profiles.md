@@ -2,7 +2,6 @@
 id: 2da7mbpx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-profiles
 title: Magic Pro Tour Hall of Fame Profiles
 published: null
 column_slug: event-coverage

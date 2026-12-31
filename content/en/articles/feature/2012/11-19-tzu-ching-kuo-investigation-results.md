@@ -2,7 +2,6 @@
 id: c845q07w
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-19-tzu-ching-kuo-investigation-results
 title: Tzu-Ching Kuo Investigation Results
 published: '2012-11-19'
 column_slug: feature

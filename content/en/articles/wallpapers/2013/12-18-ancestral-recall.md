@@ -2,7 +2,6 @@
 id: 5cv67fh4
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/12-18-ancestral-recall
 title: Ancestral Recall
 published: '2013-12-18'
 column_slug: wallpapers

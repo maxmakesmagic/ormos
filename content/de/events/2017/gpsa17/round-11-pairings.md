@@ -2,7 +2,6 @@
 id: zx6zhhgz
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-04-02'
 column_slug: null

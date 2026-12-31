@@ -2,7 +2,6 @@
 id: qt5qne7j
 kind: event
 lang: cym
-path: /cym/events/2008/gpbir08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

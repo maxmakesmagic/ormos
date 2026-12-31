@@ -2,7 +2,6 @@
 id: 0s5g27gm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/11-11-elevens
 title: Elevens
 published: '2003-11-11'
 column_slug: seriousfun

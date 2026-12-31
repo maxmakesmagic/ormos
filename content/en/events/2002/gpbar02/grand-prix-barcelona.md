@@ -2,7 +2,6 @@
 id: hapy5ejm
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/grand-prix-barcelona
 title: Grand Prix Barcelona
 published: null
 column_slug: null

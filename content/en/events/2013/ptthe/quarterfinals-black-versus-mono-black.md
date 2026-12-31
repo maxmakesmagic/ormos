@@ -2,7 +2,6 @@
 id: nw84tret
 kind: event
 lang: en
-path: /en/events/2013/ptthe/quarterfinals-black-versus-mono-black
 title: 'Quarterfinals: Black versus Mono-Black'
 published: '2013-10-13'
 column_slug: null

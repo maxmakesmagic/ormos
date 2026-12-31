@@ -2,7 +2,6 @@
 id: gwt744c4
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/05-14-block-boros-beatdown
 title: Block Boros Beatdown
 published: '2013-05-14'
 column_slug: reconstructed

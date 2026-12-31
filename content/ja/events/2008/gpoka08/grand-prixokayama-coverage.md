@@ -2,7 +2,6 @@
 id: m2pbkpyz
 kind: event
 lang: ja
-path: /ja/events/2008/gpoka08/grand-prixokayama-coverage
 title: Grand Prix–Okayama Coverage
 published: '2008-11-21'
 column_slug: null

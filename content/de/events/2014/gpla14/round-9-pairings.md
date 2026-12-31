@@ -2,7 +2,6 @@
 id: xxexse4j
 kind: event
 lang: de
-path: /de/events/2014/gpla14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-10-19'
 column_slug: null

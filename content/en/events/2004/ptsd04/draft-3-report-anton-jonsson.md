@@ -2,7 +2,6 @@
 id: fxsyaw62
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-3-report-anton-jonsson
 title: 'Draft 3 Report: Anton Jonsson'
 published: null
 column_slug: null

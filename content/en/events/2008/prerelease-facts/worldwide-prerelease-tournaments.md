@@ -2,7 +2,6 @@
 id: cav0y5zm
 kind: event
 lang: en
-path: /en/events/2008/prerelease-facts/worldwide-prerelease-tournaments
 title: Worldwide Prerelease Tournaments
 published: null
 column_slug: null

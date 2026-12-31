@@ -2,7 +2,6 @@
 id: pqewnje2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-1-pairings
 title: Round 1 Pairings
 published: '2002-11-30'
 column_slug: event-coverage

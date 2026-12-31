@@ -2,7 +2,6 @@
 id: gsy764fr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/01-18-playing-better-with-others
 title: Playing Better With Others
 published: '2005-01-18'
 column_slug: seriousfun

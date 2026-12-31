@@ -2,7 +2,6 @@
 id: m1tyk36z
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/12-23-modern-magic-2015-mayhem
 title: Modern Magic 2015 Mayhem
 published: '2014-12-23'
 column_slug: reconstructed

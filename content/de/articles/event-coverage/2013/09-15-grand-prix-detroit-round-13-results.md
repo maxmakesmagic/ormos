@@ -2,7 +2,6 @@
 id: gsxnyt4d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/09-15-grand-prix-detroit-round-13-results
 title: Grand Prix Detroit Round 13 Results
 published: '2013-09-15'
 column_slug: event-coverage

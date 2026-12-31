@@ -2,7 +2,6 @@
 id: bnjmwbe3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/09-01-just-plane-fun
 title: Just Plane Fun
 published: '2009-09-01'
 column_slug: seriousfun

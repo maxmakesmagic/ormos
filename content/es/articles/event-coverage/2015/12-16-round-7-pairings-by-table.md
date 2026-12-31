@@ -2,7 +2,6 @@
 id: ngdn3g4s
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-7-pairings-by-table
 title: Round 7 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6t8e8gfb
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-16-standings
 title: Round 16 Standings
 published: '2010-12-11'
 column_slug: null

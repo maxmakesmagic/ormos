@@ -2,7 +2,6 @@
 id: a9fwtb0j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-11-pairings
 title: Round 11 Pairings
 published: '2004-06-13'
 column_slug: event-coverage

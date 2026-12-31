@@ -2,7 +2,6 @@
 id: dnf0qs11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-08-grand-prix-dallas-fort-worth-2013-day-1-blog
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - DAY 1 BLOG
 published: '2013-12-08'
 column_slug: event-coverage

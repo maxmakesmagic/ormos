@@ -2,7 +2,6 @@
 id: 6sde9c73
 kind: event
 lang: en
-path: /en/events/2018/gpsan18/top-4-teams-of-grand-prix-santiago-2018
 title: Top 4 Teams of Grand Prix Santiago 2018
 published: '2018-03-11'
 column_slug: null

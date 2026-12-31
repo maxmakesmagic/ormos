@@ -2,7 +2,6 @@
 id: xwz44ymg
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-25-draft-simulator-3-25-2013
 title: 'Draft Simulator: 3/25/2013'
 published: '2013-03-25'
 column_slug: feature

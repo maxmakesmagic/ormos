@@ -2,7 +2,6 @@
 id: z3qfvypp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-round-5-always-a-vialable-2
 title: 'Round 5: Always A-Vialable'
 published: '2012-08-29'
 column_slug: event-coverage

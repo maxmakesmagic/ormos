@@ -2,7 +2,6 @@
 id: 7fz9hp4f
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-8-joel-larsson-vs-piotr-wald
 title: 'ROUND 8: JOEL LARSSON VS. PIOTR WALD'
 published: '2014-05-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6m2wqmxb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/04-21-dissensions-enhancements
 title: Dissension’s Enhancements
 published: '2006-04-21'
 column_slug: latestdevelopments

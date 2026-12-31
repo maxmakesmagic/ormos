@@ -2,7 +2,6 @@
 id: 3tt55e3f
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-bye-list
 title: Bye List
 published: '2015-12-29'
 column_slug: feature

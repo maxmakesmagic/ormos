@@ -2,7 +2,6 @@
 id: t5apz62j
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

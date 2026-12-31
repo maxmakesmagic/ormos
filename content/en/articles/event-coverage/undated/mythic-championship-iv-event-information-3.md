@@ -2,7 +2,6 @@
 id: z6yz1m8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-iv-event-information-3
 title: Mythic Championship IV Event Information
 published: null
 column_slug: event-coverage

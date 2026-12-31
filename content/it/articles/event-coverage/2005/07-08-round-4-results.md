@@ -2,7 +2,6 @@
 id: 38evz40d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-08-round-4-results
 title: Round 4 Results
 published: '2005-07-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zx28e844
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-35
 title: Finals Pairing
 published: null
 column_slug: event-coverage

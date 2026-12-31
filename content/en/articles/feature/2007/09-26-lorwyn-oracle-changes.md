@@ -2,7 +2,6 @@
 id: d0qpp2h3
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-26-lorwyn-oracle-changes
 title: Lorwyn Oracle Changes
 published: '2007-09-26'
 column_slug: feature

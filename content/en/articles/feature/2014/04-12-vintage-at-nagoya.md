@@ -2,7 +2,6 @@
 id: s5hdsk77
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-vintage-at-nagoya
 title: VINTAGE AT NAGOYA
 published: '2014-04-12'
 column_slug: feature

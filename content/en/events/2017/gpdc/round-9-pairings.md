@@ -2,7 +2,6 @@
 id: qn4hkqb1
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-09-02'
 column_slug: null

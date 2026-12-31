@@ -2,7 +2,6 @@
 id: mkqqbdxt
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-19-skitgubbe-rules
 title: Skitgubbe Rules
 published: '2002-04-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6nkbmyks
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-31-alara-reborn-prerelease-schedule-2
 title: Alara Reborn Prerelease Schedule
 published: '2009-03-31'
 column_slug: feature

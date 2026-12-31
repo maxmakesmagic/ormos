@@ -2,7 +2,6 @@
 id: dktamf9z
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-03-dissension-orb-of-insight
 title: Dissension Orb of Insight
 published: '2006-04-03'
 column_slug: feature

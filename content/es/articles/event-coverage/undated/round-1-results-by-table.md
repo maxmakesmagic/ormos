@@ -2,7 +2,6 @@
 id: s1y58btg
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-1-results-by-table
 title: Round 1 Results (by Table)
 published: null
 column_slug: event-coverage

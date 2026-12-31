@@ -2,7 +2,6 @@
 id: b2feth7j
 kind: event
 lang: dan
-path: /dan/events/2020/gplyo17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-11-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3bw9w8zr
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/3bw9w8zr
 title: 準々決勝
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vy5wffh0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-14-results-2
 title: Round 14 Results
 published: '2018-06-14'
 column_slug: event-coverage

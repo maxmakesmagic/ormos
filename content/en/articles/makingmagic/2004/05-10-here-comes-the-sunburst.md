@@ -2,7 +2,6 @@
 id: 156qex3r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/05-10-here-comes-the-sunburst
 title: Here Comes the Sunburst
 published: '2004-05-10'
 column_slug: makingmagic

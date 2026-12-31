@@ -2,7 +2,6 @@
 id: 24hgj1dg
 kind: event
 lang: de
-path: /de/events/2011/frnat11/france-nationals-round-14-pairings
 title: 'France Nationals: Round 14 Pairings'
 published: '2011-07-23'
 column_slug: null

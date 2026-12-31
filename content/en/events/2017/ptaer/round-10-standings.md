@@ -2,7 +2,6 @@
 id: kxxqwq0s
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-02-04'
 column_slug: null

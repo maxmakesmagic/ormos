@@ -2,7 +2,6 @@
 id: t8h6zzcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-14-gabriel-nassif-vs-helmut-summersberger
 title: 'Round 14: Gabriel Nassif vs. Helmut Summersberger'
 published: '2003-07-05'
 column_slug: event-coverage

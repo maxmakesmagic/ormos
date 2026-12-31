@@ -2,7 +2,6 @@
 id: sz4wkzwa
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

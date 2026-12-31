@@ -2,7 +2,6 @@
 id: c6ngav1s
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hannover-round-1-standings-blue-bracket
 title: 'Grand-Prix Hannover: Round 1 Standings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

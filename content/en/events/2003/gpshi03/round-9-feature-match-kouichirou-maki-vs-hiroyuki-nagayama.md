@@ -2,7 +2,6 @@
 id: vpfc4v3w
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-9-feature-match-kouichirou-maki-vs-hiroyuki-nagayama
 title: 'Round 9 Feature Match: Kouichirou Maki vs. Hiroyuki Nagayama'
 published: null
 column_slug: null

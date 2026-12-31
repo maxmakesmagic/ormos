@@ -2,7 +2,6 @@
 id: vd7y4221
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/03-13-laying-the-groundwork
 title: Laying the Groundwork
 published: '2007-03-13'
 column_slug: limitedinformation

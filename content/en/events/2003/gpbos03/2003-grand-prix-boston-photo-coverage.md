@@ -2,7 +2,6 @@
 id: wc88agwf
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/2003-grand-prix-boston-photo-coverage
 title: 2003 Grand Prix Boston Photo Coverage
 published: null
 column_slug: null

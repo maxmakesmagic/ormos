@@ -2,7 +2,6 @@
 id: q67gtqak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-3-gary-wise-vs-neil-reeves
 title: 'Round 3: Gary Wise vs. Neil Reeves'
 published: '2003-01-17'
 column_slug: event-coverage

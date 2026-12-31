@@ -2,7 +2,6 @@
 id: 007qzn9z
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-20-the-mirrodin-cycle
 title: The Mirrodin Cycle
 published: '2011-04-20'
 column_slug: feature

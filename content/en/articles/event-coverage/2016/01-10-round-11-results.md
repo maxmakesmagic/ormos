@@ -2,7 +2,6 @@
 id: wwyz9tkp
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/01-10-round-11-results
 title: ROUND 11 RESULTS
 published: '2016-01-10'
 column_slug: event-coverage

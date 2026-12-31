@@ -2,7 +2,6 @@
 id: 25kyp41z
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-5-blue-standings
 title: Grand Prix Philadelphia Round 5 Blue Standings
 published: '2012-10-27'
 column_slug: null

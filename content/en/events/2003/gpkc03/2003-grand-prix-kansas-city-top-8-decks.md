@@ -2,7 +2,6 @@
 id: d1hyeq6g
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/2003-grand-prix-kansas-city-top-8-decks
 title: 2003 Grand Prix Kansas City Top 8 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6z43kqaz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-8-raphael-levy-vs-franck-canu
 title: 'ラウンド 8: Raphael Levy vs. Franck Canu'
 published: '2003-05-09'
 column_slug: event-coverage

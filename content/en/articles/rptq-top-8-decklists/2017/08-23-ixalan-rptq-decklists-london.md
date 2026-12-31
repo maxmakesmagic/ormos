@@ -2,7 +2,6 @@
 id: b4v87d6y
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-23-ixalan-rptq-decklists-london
 title: Ixalan RPTQ Decklists London
 published: '2017-08-23'
 column_slug: rptq-top-8-decklists

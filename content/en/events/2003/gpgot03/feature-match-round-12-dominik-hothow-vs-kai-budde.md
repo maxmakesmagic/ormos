@@ -2,7 +2,6 @@
 id: hfawvms5
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-12-dominik-hothow-vs-kai-budde
 title: 'Feature Match Round 12: Dominik Hothow vs Kai Budde'
 published: null
 column_slug: null

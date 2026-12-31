@@ -2,7 +2,6 @@
 id: chz73pa1
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-15-results
 title: ROUND 15 RESULTS
 published: '2014-06-29'
 column_slug: feature

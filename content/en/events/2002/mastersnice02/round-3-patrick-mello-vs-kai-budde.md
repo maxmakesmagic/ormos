@@ -2,7 +2,6 @@
 id: en5bgkz8
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/round-3-patrick-mello-vs-kai-budde
 title: 'Round 3: Patrick Mello vs. Kai Budde'
 published: null
 column_slug: null

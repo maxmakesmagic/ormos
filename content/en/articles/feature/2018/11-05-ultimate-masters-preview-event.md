@@ -2,7 +2,6 @@
 id: agjztezm
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-05-ultimate-masters-preview-event
 title: Ultimate Masters Preview Event!
 published: '2018-11-05'
 column_slug: feature

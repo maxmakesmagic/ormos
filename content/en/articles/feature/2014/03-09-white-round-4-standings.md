@@ -2,7 +2,6 @@
 id: kr3at342
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-4-standings
 title: WHITE ROUND 4 STANDINGS
 published: '2014-03-09'
 column_slug: feature

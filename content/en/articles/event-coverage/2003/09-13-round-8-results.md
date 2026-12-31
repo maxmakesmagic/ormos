@@ -2,7 +2,6 @@
 id: sk4hnr3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-8-results
 title: Round 8 Results
 published: '2003-09-13'
 column_slug: event-coverage

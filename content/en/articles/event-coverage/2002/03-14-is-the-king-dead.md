@@ -2,7 +2,6 @@
 id: r1c6k7fh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-is-the-king-dead
 title: Is the King Dead?
 published: '2002-03-14'
 column_slug: event-coverage

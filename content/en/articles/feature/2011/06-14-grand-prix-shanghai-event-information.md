@@ -2,7 +2,6 @@
 id: 46qexb2f
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-14-grand-prix-shanghai-event-information
 title: Grand Prix Shanghai Event Information
 published: '2011-06-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cpfqf6hx
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-13
 title: 'Round 13:'
 published: null
 column_slug: null

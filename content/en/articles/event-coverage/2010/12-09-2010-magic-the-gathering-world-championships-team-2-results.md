@@ -2,7 +2,6 @@
 id: 3x2ybqs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-team-2-results
 title: '2010 Magic: The Gathering World Championships Team 2 Results'
 published: '2010-12-09'
 column_slug: event-coverage

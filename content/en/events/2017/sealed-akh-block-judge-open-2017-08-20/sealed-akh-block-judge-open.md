@@ -2,7 +2,6 @@
 id: d82wzw25
 kind: event
 lang: en
-path: /en/events/2017/sealed-akh-block-judge-open-2017-08-20/sealed-akh-block-judge-open
 title: Sealed AKH Block Judge Open
 published: '2017-08-20'
 column_slug: null

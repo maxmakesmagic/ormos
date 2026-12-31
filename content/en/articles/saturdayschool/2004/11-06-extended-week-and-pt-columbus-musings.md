@@ -2,7 +2,6 @@
 id: b8q1pady
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/11-06-extended-week-and-pt-columbus-musings
 title: Extended Week and PT Columbus Musings
 published: '2004-11-06'
 column_slug: saturdayschool

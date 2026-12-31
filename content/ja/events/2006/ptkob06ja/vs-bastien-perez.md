@@ -2,7 +2,6 @@
 id: 9z4txqqz
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/vs-bastien-perez
 title: '準々決勝 : 津村 健志(広島) vs. Bastien Perez(フランス)'
 published: null
 column_slug: null

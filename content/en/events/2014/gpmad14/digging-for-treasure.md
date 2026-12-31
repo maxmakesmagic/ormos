@@ -2,7 +2,6 @@
 id: ce0srzqc
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/digging-for-treasure
 title: DIGGING FOR TREASURE
 published: '2014-11-16'
 column_slug: null

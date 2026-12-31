@@ -2,7 +2,6 @@
 id: cksgd5kv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-3-results-green-bracket
 title: Round 3 Results (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

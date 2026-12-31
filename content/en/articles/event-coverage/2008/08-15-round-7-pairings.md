@@ -2,7 +2,6 @@
 id: jtw5kmks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-7-pairings
 title: Round 7 Pairings
 published: '2008-08-15'
 column_slug: event-coverage

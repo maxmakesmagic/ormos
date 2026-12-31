@@ -2,7 +2,6 @@
 id: pewjneg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-standard-decks
 title: Top Standard Decks
 published: null
 column_slug: event-coverage

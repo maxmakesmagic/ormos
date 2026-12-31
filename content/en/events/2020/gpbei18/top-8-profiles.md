@@ -2,7 +2,6 @@
 id: 83q58fh4
 kind: event
 lang: en
-path: /en/events/2020/gpbei18/top-8-profiles
 title: Top 8 Profiles
 published: '2018-05-06'
 column_slug: null

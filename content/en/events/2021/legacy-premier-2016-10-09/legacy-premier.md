@@ -2,7 +2,6 @@
 id: 4d4bdbe2
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2016-10-09/legacy-premier
 title: Legacy Premier
 published: '2016-10-09'
 column_slug: null

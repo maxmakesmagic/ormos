@@ -2,7 +2,6 @@
 id: xk1q40jn
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-16-2014-magic-online-championship-in-seattle
 title: 2014 Magic Online Championship in Seattle
 published: '2015-02-16'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: n2f7s5d7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-results-round-4
 title: Results Round 4
 published: '2011-11-17'
 column_slug: event-coverage

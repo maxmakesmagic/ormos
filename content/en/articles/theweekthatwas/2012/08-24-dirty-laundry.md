@@ -2,7 +2,6 @@
 id: hbd9pz38
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/08-24-dirty-laundry
 title: Dirty Laundry
 published: '2012-08-24'
 column_slug: theweekthatwas

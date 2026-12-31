@@ -2,7 +2,6 @@
 id: tq97m4wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-13-mirror-master
 title: 'Round 13: Mirror Master'
 published: '2014-05-17'
 column_slug: event-coverage

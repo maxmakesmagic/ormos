@@ -2,7 +2,6 @@
 id: 9ef99rw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-decklists-modern
 title: 'Decklists: Modern'
 published: '2013-08-01'
 column_slug: event-coverage

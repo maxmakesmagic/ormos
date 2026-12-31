@@ -2,7 +2,6 @@
 id: 69d8jf9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-10-results
 title: Round 10 Results
 published: '2003-12-07'
 column_slug: event-coverage

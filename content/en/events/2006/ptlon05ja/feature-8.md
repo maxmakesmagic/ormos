@@ -2,7 +2,6 @@
 id: x9mzg0c5
 kind: event
 lang: en
-path: /en/events/2006/ptlon05ja/feature-8
 title: 'Feature: トップ８プロフィール'
 published: null
 column_slug: null

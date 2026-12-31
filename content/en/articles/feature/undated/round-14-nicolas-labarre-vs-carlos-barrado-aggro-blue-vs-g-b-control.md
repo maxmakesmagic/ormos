@@ -2,7 +2,6 @@
 id: 9tcfmprp
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-14-nicolas-labarre-vs-carlos-barrado-aggro-blue-vs-g-b-control
 title: 'Round 14: Nicolas Labarre vs. Carlos Barrado Aggro Blue vs. G/B Control'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1v59w6rh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-1-pairings
 title: Gateway Round 1 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

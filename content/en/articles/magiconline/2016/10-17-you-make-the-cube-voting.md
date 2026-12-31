@@ -2,7 +2,6 @@
 id: 4ysb822t
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-17-you-make-the-cube-voting
 title: You Make the Cube Voting
 published: '2016-10-17'
 column_slug: magiconline

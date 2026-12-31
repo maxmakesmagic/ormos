@@ -2,7 +2,6 @@
 id: gyssv5bm
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/03-29-what-you-expect-to-see
 title: What You Expect to See
 published: '2022-03-29'
 column_slug: magic-story

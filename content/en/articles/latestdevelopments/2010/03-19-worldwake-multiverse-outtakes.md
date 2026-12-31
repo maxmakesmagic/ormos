@@ -2,7 +2,6 @@
 id: pmpaax8d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/03-19-worldwake-multiverse-outtakes
 title: Worldwake Multiverse Outtakes
 published: '2010-03-19'
 column_slug: latestdevelopments

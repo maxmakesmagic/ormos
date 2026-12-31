@@ -2,7 +2,6 @@
 id: mmhq935b
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-21-wallpaper-of-the-week-hum-of-the-radix
 title: 'Wallpaper of the Week: Hum of the Radix'
 published: '2003-11-21'
 column_slug: feature

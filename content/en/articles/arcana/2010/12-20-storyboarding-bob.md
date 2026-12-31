@@ -2,7 +2,6 @@
 id: 743pd6fe
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-20-storyboarding-bob
 title: Storyboarding Bob
 published: '2010-12-20'
 column_slug: arcana

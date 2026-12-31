@@ -2,7 +2,6 @@
 id: 98342szx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-09-gunslinger-aaron-forsythe
 title: 'Gunslinger: Aaron Forsythe'
 published: '2009-10-09'
 column_slug: daily-deck

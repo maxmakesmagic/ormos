@@ -2,7 +2,6 @@
 id: pqp093pv
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/09-06-birds-and-elves-team-up-again
 title: Birds and Elves team up again
 published: '2006-09-06'
 column_slug: onlinetech

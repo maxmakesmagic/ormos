@@ -2,7 +2,6 @@
 id: kwk83hrx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-29-blue-black-control
 title: Blue-Black Control
 published: '2011-03-29'
 column_slug: daily-deck

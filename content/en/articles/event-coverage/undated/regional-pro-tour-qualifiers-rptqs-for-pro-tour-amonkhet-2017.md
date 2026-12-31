@@ -2,7 +2,6 @@
 id: nv4mpr3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-amonkhet-2017
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Amonkhet 2017
 published: null
 column_slug: event-coverage

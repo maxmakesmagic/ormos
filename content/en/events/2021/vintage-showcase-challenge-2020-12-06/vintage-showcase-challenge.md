@@ -2,7 +2,6 @@
 id: b85bc05a
 kind: event
 lang: en
-path: /en/events/2021/vintage-showcase-challenge-2020-12-06/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2020-12-06'
 column_slug: null

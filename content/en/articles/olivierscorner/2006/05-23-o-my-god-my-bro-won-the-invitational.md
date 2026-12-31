@@ -2,7 +2,6 @@
 id: a0w28t6x
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-23-o-my-god-my-bro-won-the-invitational
 title: O My God, My Bro Won The Invitational
 published: '2006-05-23'
 column_slug: olivierscorner

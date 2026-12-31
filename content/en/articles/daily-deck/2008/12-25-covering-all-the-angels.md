@@ -2,7 +2,6 @@
 id: ctw41mja
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-25-covering-all-the-angels
 title: Covering All the Angels
 published: '2008-12-25'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: edm6q7f3
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-12-results
 title: Round 12 Results
 published: '2015-11-02'
 column_slug: null

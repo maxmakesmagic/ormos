@@ -2,7 +2,6 @@
 id: 3nte9wkm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/07-31-fun-by-the-numbers
 title: Fun by the Numbers
 published: '2012-07-31'
 column_slug: seriousfun

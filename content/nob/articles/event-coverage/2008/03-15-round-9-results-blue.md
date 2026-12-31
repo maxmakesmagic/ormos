@@ -2,7 +2,6 @@
 id: f8zy61h0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/03-15-round-9-results-blue
 title: Round 9 Results (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

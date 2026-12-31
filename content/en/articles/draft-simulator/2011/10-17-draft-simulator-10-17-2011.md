@@ -2,7 +2,6 @@
 id: 92apt14t
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2011/10-17-draft-simulator-10-17-2011
 title: 'Draft Simulator: 10/17/2011'
 published: '2011-10-17'
 column_slug: draft-simulator

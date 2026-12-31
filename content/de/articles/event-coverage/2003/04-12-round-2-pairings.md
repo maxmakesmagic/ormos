@@ -2,7 +2,6 @@
 id: xcf72hth
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-2-pairings
 title: Round 2 Pairings
 published: '2003-04-12'
 column_slug: event-coverage

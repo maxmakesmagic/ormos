@@ -2,7 +2,6 @@
 id: 2e3f6s4n
 kind: event
 lang: en
-path: /en/events/2006/usnat06/decklists-4-0-ravnica-booster-draft
 title: 'Decklists: 4-0 Ravnica Booster Draft'
 published: null
 column_slug: null

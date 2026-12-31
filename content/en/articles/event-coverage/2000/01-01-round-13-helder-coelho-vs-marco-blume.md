@@ -2,7 +2,6 @@
 id: w601cqr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-helder-coelho-vs-marco-blume
 title: 'Round 13: Helder Coelho vs. Marco Blume'
 published: '2000-01-01'
 column_slug: event-coverage

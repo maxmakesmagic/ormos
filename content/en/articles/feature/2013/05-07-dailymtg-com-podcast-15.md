@@ -2,7 +2,6 @@
 id: fcpqgs9m
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-07-dailymtg-com-podcast-15
 title: 'DailyMTG.com Podcast #15'
 published: '2013-05-07'
 column_slug: feature

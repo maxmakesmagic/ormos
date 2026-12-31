@@ -2,7 +2,6 @@
 id: 3ncqskt9
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-12-kenichi-fujita-vs-kenji-tsumura
 title: 'Round 12: Ken’ichi Fujita vs. Kenji Tsumura'
 published: null
 column_slug: null

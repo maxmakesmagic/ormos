@@ -2,7 +2,6 @@
 id: s6ts4j1x
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/02-28-affinitys-reign-2
 title: Affinity's Reign
 published: '2007-02-28'
 column_slug: onlinetech

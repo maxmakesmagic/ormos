@@ -2,7 +2,6 @@
 id: fjn57ypz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-worlds-2009-day-one-wrap-up
 title: 'Video: Worlds 2009 Day One Wrap-up'
 published: '2009-11-19'
 column_slug: event-coverage

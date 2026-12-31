@@ -2,7 +2,6 @@
 id: py56jwy6
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-09-13/standard-challenge
 title: Standard Challenge
 published: '2020-09-13'
 column_slug: null

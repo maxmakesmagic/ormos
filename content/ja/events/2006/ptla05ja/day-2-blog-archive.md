@@ -2,7 +2,6 @@
 id: 28sd2fpp
 kind: event
 lang: ja
-path: /ja/events/2006/ptla05ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

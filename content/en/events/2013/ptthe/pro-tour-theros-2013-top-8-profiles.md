@@ -2,7 +2,6 @@
 id: zvag5e0r
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-2013-top-8-profiles
 title: Pro Tour Theros 2013 - Top 8 Profiles
 published: '2013-10-12'
 column_slug: null

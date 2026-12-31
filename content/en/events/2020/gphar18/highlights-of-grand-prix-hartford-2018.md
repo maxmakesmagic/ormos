@@ -2,7 +2,6 @@
 id: qy2sbrqd
 kind: event
 lang: en
-path: /en/events/2020/gphar18/highlights-of-grand-prix-hartford-2018
 title: Highlights of Grand Prix Hartford 2018
 published: '2018-04-16'
 column_slug: null

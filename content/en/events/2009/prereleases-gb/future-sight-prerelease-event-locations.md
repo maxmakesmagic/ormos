@@ -2,7 +2,6 @@
 id: 0j8mx33y
 kind: event
 lang: en
-path: /en/events/2009/prereleases-gb/future-sight-prerelease-event-locations
 title: Future Sight Prerelease Event Locations
 published: null
 column_slug: null

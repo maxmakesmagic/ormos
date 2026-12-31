@@ -2,7 +2,6 @@
 id: pdhfv4s2
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-variations-on-standard-monsters
 title: 'VARIATIONS ON STANDARD: MONSTERS'
 published: '2014-03-22'
 column_slug: feature

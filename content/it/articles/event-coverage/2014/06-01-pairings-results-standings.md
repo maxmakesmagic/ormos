@@ -2,7 +2,6 @@
 id: jsvdv633
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/06-01-pairings-results-standings
 title: Pairings, Results & Standings
 published: '2014-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: enq0y81d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-09-100-card-singleton-challenge-84795310
 title: '100 Card Singleton Challenge #84795310'
 published: '2010-01-09'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: rjkf97rt
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-11-22'
 column_slug: null

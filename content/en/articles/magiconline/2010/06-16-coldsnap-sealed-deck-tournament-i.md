@@ -2,7 +2,6 @@
 id: 9g8szw1j
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-16-coldsnap-sealed-deck-tournament-i
 title: Coldsnap Sealed Deck Tournament I
 published: '2010-06-16'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: hn4nnk58
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-19-blue-black-zombies
 title: Blue-Black Zombies
 published: '2013-04-19'
 column_slug: feature

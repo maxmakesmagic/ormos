@@ -2,7 +2,6 @@
 id: dqexmdfc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/semifinal-vs
 title: 'Semifinal: 森田雅彦 vs. 塩津龍馬'
 published: null
 column_slug: event-coverage

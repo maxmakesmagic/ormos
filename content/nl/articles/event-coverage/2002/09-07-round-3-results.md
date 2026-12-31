@@ -2,7 +2,6 @@
 id: s3krbszy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/09-07-round-3-results
 title: Round 3 Results
 published: '2002-09-07'
 column_slug: event-coverage

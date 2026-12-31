@@ -2,7 +2,6 @@
 id: 5k9gxa38
 kind: event
 lang: en
-path: /en/events/2004/rimini04/grand-prix-rimini
 title: Grand Prix - Rimini
 published: '2004-07-20'
 column_slug: null

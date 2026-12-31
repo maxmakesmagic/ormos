@@ -2,7 +2,6 @@
 id: 9mpvxjae
 kind: deck
 lang: en
-path: /en/decks/mol336739-9mpvxjae
 title: Magic Online Premier Event Top 8 Decklists (mol336739)
 published: null
 event_code: null

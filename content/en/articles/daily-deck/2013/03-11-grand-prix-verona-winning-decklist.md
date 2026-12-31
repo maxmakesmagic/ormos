@@ -2,7 +2,6 @@
 id: mxn9974d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-11-grand-prix-verona-winning-decklist
 title: Grand Prix Verona Winning Decklist
 published: '2013-03-11'
 column_slug: daily-deck

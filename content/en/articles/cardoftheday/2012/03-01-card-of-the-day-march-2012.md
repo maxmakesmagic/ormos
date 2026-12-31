@@ -2,7 +2,6 @@
 id: 4kw9ae89
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2012/03-01-card-of-the-day-march-2012
 title: Card of the Day - March, 2012
 published: '2012-03-01'
 column_slug: cardoftheday

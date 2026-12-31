@@ -2,7 +2,6 @@
 id: y56rk6y8
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston
 title: Bolding Thunders to Victory in Charleston
 published: '2012-11-18'
 column_slug: null

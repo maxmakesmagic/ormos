@@ -2,7 +2,6 @@
 id: jc20hr7m
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2012/11-09-decks-of-the-week-11-9-2012
 title: 'Decks of the Week: 11/9/2012'
 published: '2012-11-09'
 column_slug: decks-of-the-week

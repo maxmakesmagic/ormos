@@ -2,7 +2,6 @@
 id: 75za53mk
 kind: event
 lang: en
-path: /en/events/2021/sealed-khm-block-champ-qual-2021-03-01/sealed-khm-block-champ-qual
 title: Sealed KHM Block Champ Qual
 published: '2021-03-01'
 column_slug: null

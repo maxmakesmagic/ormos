@@ -2,7 +2,6 @@
 id: bfpwqdk6
 kind: event
 lang: en
-path: /en/events/2016/ptkld/current-standings
 title: CURRENT STANDINGS
 published: '2016-10-14'
 column_slug: null

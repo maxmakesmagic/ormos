@@ -2,7 +2,6 @@
 id: ye1syxyc
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-1-blake-quelle
 title: 'Draft 1: Blake Quelle'
 published: null
 column_slug: null

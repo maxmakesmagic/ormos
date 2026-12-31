@@ -2,7 +2,6 @@
 id: pc3djtxr
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-13-where-to-find-commander-legends-battle-for-baldurs-gate-previews
 title: 'Where to Find Commander Legends: Battle for Baldur''s Gate Previews'
 published: '2022-05-13'
 column_slug: feature

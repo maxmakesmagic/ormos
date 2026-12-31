@@ -2,7 +2,6 @@
 id: 3cx2d2hj
 kind: event
 lang: en
-path: /en/events/2007/europe2007/european-grand-prix
 title: European Grand Prix
 published: null
 column_slug: null

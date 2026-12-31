@@ -2,7 +2,6 @@
 id: 7dwzvqf1
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-3-standings
 title: Grand Prix-Manila Round 3 Standings
 published: '2010-06-12'
 column_slug: null

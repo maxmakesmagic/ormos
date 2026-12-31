@@ -2,7 +2,6 @@
 id: 99g50btg
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-17-phyrexia-all-will-be-one-mechanics
 title: 'Phyrexia: All Will Be One Mechanics'
 published: '2023-01-17'
 column_slug: feature

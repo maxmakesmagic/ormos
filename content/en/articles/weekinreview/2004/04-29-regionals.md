@@ -2,7 +2,6 @@
 id: dwy6whmx
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/04-29-regionals
 title: Regionals
 published: '2004-04-29'
 column_slug: weekinreview

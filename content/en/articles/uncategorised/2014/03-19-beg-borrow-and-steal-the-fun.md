@@ -2,7 +2,6 @@
 id: ysj1fh9e
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-19-beg-borrow-and-steal-the-fun
 title: Beg, Borrow, and Steal (The Fun)
 published: '2014-03-19'
 column_slug: uncategorised

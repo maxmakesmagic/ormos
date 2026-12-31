@@ -2,7 +2,6 @@
 id: rh012ng7
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3851qw9
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-07-26/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-07-26'
 column_slug: null

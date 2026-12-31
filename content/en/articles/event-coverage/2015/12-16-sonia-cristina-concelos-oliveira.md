@@ -2,7 +2,6 @@
 id: a7p8ywkw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-sonia-cristina-concelos-oliveira
 title: Sonia Cristina Concelos Oliveira
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dyt2zfzh
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

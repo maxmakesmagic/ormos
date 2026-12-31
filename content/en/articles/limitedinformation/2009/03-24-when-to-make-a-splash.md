@@ -2,7 +2,6 @@
 id: pae0srdk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/03-24-when-to-make-a-splash
 title: When to Make a Splash
 published: '2009-03-24'
 column_slug: limitedinformation

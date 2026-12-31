@@ -2,7 +2,6 @@
 id: hn9zyz1d
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/vs-3
 title: '準決勝: 浅原 晃 vs. 加藤 一貴'
 published: null
 column_slug: null

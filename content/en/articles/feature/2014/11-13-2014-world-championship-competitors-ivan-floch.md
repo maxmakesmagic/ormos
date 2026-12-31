@@ -2,7 +2,6 @@
 id: 912en9w5
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-13-2014-world-championship-competitors-ivan-floch
 title: '2014 World Championship Competitors: Ivan Floch'
 published: '2014-11-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: er5eeh8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-7-results
 title: Round 7 Results
 published: '2018-04-05'
 column_slug: event-coverage

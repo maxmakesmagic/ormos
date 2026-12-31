@@ -2,7 +2,6 @@
 id: y9ncdzrc
 kind: event
 lang: en
-path: /en/events/2007/ennat05/live-coverage-of-the-2005-english-national-championship
 title: Live Coverage of the 2005 English National Championship!
 published: null
 column_slug: null

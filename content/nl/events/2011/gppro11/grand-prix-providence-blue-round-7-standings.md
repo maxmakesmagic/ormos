@@ -2,7 +2,6 @@
 id: 4cd76969
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-blue-round-7-standings
 title: Grand Prix Providence Blue Round 7 Standings
 published: '2011-05-28'
 column_slug: null

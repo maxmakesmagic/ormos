@@ -2,7 +2,6 @@
 id: 3d8nsk2g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-singapore-round-15-results
 title: Grand Prix Singapore Round 15 Results
 published: '2013-01-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4nbgmfy8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-27-final-standings
 title: Final Standings
 published: '2008-07-27'
 column_slug: event-coverage

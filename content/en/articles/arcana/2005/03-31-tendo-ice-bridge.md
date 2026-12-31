@@ -2,7 +2,6 @@
 id: mt8mc6yc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-31-tendo-ice-bridge
 title: Tendo Ice Bridge
 published: '2005-03-31'
 column_slug: arcana

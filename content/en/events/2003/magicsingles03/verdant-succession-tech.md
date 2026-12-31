@@ -2,7 +2,6 @@
 id: epj567h0
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/verdant-succession-tech
 title: Verdant Succession Tech
 published: null
 column_slug: null

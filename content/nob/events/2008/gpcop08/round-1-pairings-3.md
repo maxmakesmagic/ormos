@@ -2,7 +2,6 @@
 id: arcw7bsp
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-1-pairings-3
 title: Round 1 Pairings
 published: null
 column_slug: null

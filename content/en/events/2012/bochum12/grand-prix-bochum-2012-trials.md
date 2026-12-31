@@ -2,7 +2,6 @@
 id: bxyt0av0
 kind: event
 lang: en
-path: /en/events/2012/bochum12/grand-prix-bochum-2012-trials
 title: Grand Prix Bochum 2012 Trials
 published: null
 column_slug: null

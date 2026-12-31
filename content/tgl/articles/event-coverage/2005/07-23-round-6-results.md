@@ -2,7 +2,6 @@
 id: 9b1zbd5b
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-23-round-6-results
 title: Round 6 Results
 published: '2005-07-23'
 column_slug: event-coverage

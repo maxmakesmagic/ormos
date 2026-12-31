@@ -2,7 +2,6 @@
 id: tg8s7qts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-feature-match-round-thirteen-mikey-pustilnik-usa-vs-luis-massaro-bra
 title: 'Feature Match Round Thirteen: Mikey Pustilnik (USA) vs. Luis Massaro (BRA)'
 published: '2002-07-14'
 column_slug: event-coverage

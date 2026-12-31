@@ -2,7 +2,6 @@
 id: 4vq9wzmf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/03-20-the-m-files-dragons-of-tarkir-part-1
 title: 'The M Files: Dragons of Tarkir, Part 1'
 published: '2015-03-20'
 column_slug: latestdevelopments

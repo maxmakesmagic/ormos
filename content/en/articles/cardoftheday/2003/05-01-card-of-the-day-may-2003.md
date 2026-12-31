@@ -2,7 +2,6 @@
 id: jg1c6n8b
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/05-01-card-of-the-day-may-2003
 title: Card of the Day - May, 2003
 published: '2003-05-01'
 column_slug: cardoftheday

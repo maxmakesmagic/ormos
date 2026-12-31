@@ -2,7 +2,6 @@
 id: 3qkg8d3p
 kind: event
 lang: en
-path: /en/events/2016/gppra17/top-5-moments-of-grand-prix-prague-2017
 title: Top 5 Moments of Grand Prix Prague 2017
 published: '2017-01-29'
 column_slug: null

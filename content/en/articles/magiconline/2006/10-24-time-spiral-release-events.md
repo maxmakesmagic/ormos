@@ -2,7 +2,6 @@
 id: n4hxg8a0
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/10-24-time-spiral-release-events
 title: Time Spiral Release Events
 published: '2006-10-24'
 column_slug: magiconline

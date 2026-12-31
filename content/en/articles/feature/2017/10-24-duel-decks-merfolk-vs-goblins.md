@@ -2,7 +2,6 @@
 id: xsj0s00e
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-24-duel-decks-merfolk-vs-goblins
 title: 'Duel Decks: Merfolk vs. Goblins'
 published: '2017-10-24'
 column_slug: feature

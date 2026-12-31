@@ -2,7 +2,6 @@
 id: bdg8929g
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations
 title: Planar Chaos Worldwide Prerelease Locations
 published: '2007-01-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h6jxwvmr
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-12-results
 title: Grand Prix Kuala Lumpur Round 12 Results
 published: null
 column_slug: null

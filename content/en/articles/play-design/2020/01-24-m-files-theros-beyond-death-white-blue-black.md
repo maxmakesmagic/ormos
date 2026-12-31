@@ -2,7 +2,6 @@
 id: 7a4tq432
 kind: article
 lang: en
-path: /en/articles/play-design/2020/01-24-m-files-theros-beyond-death-white-blue-black
 title: 'M-Files: Theros Beyond Death – White, Blue, Black'
 published: '2020-01-24'
 column_slug: play-design

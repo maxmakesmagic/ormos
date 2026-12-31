@@ -2,7 +2,6 @@
 id: 5xeh63s0
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-27-wizards-team-player-profiles-part-1
 title: 'Wizards Team Player Profiles: Part 1'
 published: '2014-08-27'
 column_slug: magiconline

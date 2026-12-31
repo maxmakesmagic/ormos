@@ -2,7 +2,6 @@
 id: 6r9gwzyn
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-1-pairings
 title: Grand Prix Bochum Green Round 1 Pairings
 published: '2012-11-17'
 column_slug: null

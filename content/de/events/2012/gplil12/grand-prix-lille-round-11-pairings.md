@@ -2,7 +2,6 @@
 id: 3nx0g46c
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-11-pairings
 title: Grand Prix Lille Round 11 Pairings
 published: '2012-03-04'
 column_slug: null

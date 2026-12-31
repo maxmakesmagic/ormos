@@ -2,7 +2,6 @@
 id: tbze99e5
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/06-13-selecting-ninth-edition
 title: Selecting Ninth Edition
 published: '2004-06-13'
 column_slug: selecting9e

@@ -2,7 +2,6 @@
 id: qhd4ca4p
 kind: event
 lang: tgl
-path: /tgl/events/2004/atlanta05/pro-touratlanta-05-qualifiers
 title: Pro Tour–Atlanta 05 Qualifiers
 published: null
 column_slug: null

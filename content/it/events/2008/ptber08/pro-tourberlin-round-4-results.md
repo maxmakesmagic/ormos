@@ -2,7 +2,6 @@
 id: 97bx1q1z
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-4-results
 title: Pro Tour–Berlin Round 4 Results
 published: null
 column_slug: null

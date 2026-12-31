@@ -2,7 +2,6 @@
 id: 3kgn1khn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/04-06-finding-the-winning-combination
 title: Finding the Winning Combination
 published: '2006-04-06'
 column_slug: swimmingwithsharks

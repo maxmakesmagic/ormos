@@ -2,7 +2,6 @@
 id: k62mgfws
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-sealed-deck-scotland-and-england-first-deckbuild
 title: 'Team Sealed Deck: Scotland and England First Deckbuild'
 published: '2000-01-01'
 column_slug: feature

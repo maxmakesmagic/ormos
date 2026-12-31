@@ -2,7 +2,6 @@
 id: 7hqv81nj
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-11-something-old-something-cool
 title: Something Old, Something Cool...
 published: '2003-07-11'
 column_slug: feature

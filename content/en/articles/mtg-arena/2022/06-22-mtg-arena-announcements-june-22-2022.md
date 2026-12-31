@@ -2,7 +2,6 @@
 id: emm3na03
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-22-mtg-arena-announcements-june-22-2022
 title: MTG Arena Announcements, June 22, 2022
 published: '2022-06-22'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: wtqsgrr3
 kind: event
 lang: ind
-path: /ind/events/2012/gpkl12/grand-prix-kuala-lumpur-round-9-pairings
 title: Grand Prix Kuala Lumpur Round 9 Pairings
 published: '2012-03-24'
 column_slug: null

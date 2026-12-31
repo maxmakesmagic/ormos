@@ -2,7 +2,6 @@
 id: 32hkshp3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-12-loxodon-sketch-quiz
 title: Loxodon Sketch Quiz
 published: '2004-01-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5vtw23se
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/finals-nicolai-herzog-vs-kai-budde
 title: 'Finals: Nicolai Herzog vs. Kai Budde'
 published: null
 column_slug: null

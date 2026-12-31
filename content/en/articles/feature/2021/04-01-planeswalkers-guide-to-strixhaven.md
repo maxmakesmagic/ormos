@@ -2,7 +2,6 @@
 id: 9stvad01
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-01-planeswalkers-guide-to-strixhaven
 title: Planeswalker's Guide to Strixhaven
 published: '2021-04-01'
 column_slug: feature

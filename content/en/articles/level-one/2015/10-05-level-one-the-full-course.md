@@ -2,7 +2,6 @@
 id: 9wgdv903
 kind: article
 lang: en
-path: /en/articles/level-one/2015/10-05-level-one-the-full-course
 title: 'Level One: The Full Course'
 published: '2015-10-05'
 column_slug: level-one

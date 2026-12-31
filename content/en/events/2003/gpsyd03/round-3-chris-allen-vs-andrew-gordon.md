@@ -2,7 +2,6 @@
 id: t6g6t9t0
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-3-chris-allen-vs-andrew-gordon
 title: 'Round 3: Chris Allen vs. Andrew Gordon'
 published: null
 column_slug: null

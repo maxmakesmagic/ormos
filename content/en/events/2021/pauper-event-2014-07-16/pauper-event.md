@@ -2,7 +2,6 @@
 id: t8a04mad
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-16/pauper-event
 title: Pauper Event
 published: '2014-07-16'
 column_slug: null

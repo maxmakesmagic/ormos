@@ -2,7 +2,6 @@
 id: 1tzkttvx
 kind: deck
 lang: en
-path: /en/decks/9th-16th-decklists-1tzkttvx
 title: 9th - 16th Decklists
 published: 2018-12-01
 event_code: null

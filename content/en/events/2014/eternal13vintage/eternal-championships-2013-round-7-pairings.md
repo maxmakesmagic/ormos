@@ -2,7 +2,6 @@
 id: 4q6hnyj2
 kind: event
 lang: en
-path: /en/events/2014/eternal13vintage/eternal-championships-2013-round-7-pairings
 title: Eternal Championships 2013 Round 7 Pairings
 published: '2013-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hr7awg9b
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-23-dragon-quiz
 title: Dragon Quiz
 published: '2015-03-23'
 column_slug: arcana

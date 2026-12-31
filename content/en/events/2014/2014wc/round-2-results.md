@@ -2,7 +2,6 @@
 id: vcrdc2fx
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-12-02'
 column_slug: null

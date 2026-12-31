@@ -2,7 +2,6 @@
 id: 36cgyvfa
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/02-13-the-best-non-tribal-budget-cards-in-morningtide
 title: The Best Non-Tribal Budget Cards in Morningtide
 published: '2008-02-13'
 column_slug: buildingonabudget

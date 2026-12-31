@@ -2,7 +2,6 @@
 id: 3zj83nja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-03-pro-tour-philadelphia-preview
 title: Pro Tour-Philadelphia Preview
 published: '2005-05-03'
 column_slug: event-coverage

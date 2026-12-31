@@ -2,7 +2,6 @@
 id: 0h9dj978
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-08-10'
 column_slug: null

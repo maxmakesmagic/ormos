@@ -2,7 +2,6 @@
 id: gnagv707
 kind: event
 lang: es
-path: /es/events/2003/kobe04/2004-pro-tourkobe-qualifiers
 title: 2004 Pro Tour–Kobe Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rxdb39w3
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/09-16-version-2-0
 title: Version 2.0
 published: '2010-09-16'
 column_slug: top-decks

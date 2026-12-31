@@ -2,7 +2,6 @@
 id: hxfs6zy7
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-12-standings
 title: Grand Prix Paris Round 12 Standings
 published: '2011-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cxqtjtn6
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/event-coverage-archive
 title: Event Coverage Archive
 published: null
 column_slug: event-coverage

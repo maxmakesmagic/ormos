@@ -2,7 +2,6 @@
 id: 5r5j1xy3
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-10-bill-macey-vs-fletcher-peatross
 title: 'Round 10: Bill Macey vs. Fletcher Peatross'
 published: '2016-01-04'
 column_slug: feature

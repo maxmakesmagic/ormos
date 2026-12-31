@@ -2,7 +2,6 @@
 id: e8d095qz
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-21-grand-prixkitakyuushuu
 title: Grand Prix–Kitakyuushuu
 published: '2007-08-21'
 column_slug: feature

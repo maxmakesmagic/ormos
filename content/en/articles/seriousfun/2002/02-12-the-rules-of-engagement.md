@@ -2,7 +2,6 @@
 id: agfe7fqa
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/02-12-the-rules-of-engagement
 title: The Rules of Engagement
 published: '2002-02-12'
 column_slug: seriousfun

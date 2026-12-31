@@ -2,7 +2,6 @@
 id: w1pk47x3
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-06-kuala-lumpur-photos
 title: Kuala Lumpur Photos
 published: '2016-01-06'
 column_slug: feature

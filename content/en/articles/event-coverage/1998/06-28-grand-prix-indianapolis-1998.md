@@ -2,7 +2,6 @@
 id: m8cxykbk
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/06-28-grand-prix-indianapolis-1998
 title: Grand Prix Indianapolis 1998
 published: '1998-06-28'
 column_slug: event-coverage

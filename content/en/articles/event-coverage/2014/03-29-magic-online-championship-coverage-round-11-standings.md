@@ -2,7 +2,6 @@
 id: w3cgftjb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-coverage-round-11-standings
 title: Magic Online Championship Coverage Round 11 Standings
 published: '2014-03-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 86haqay5
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2021-04-01/standard-preliminary
 title: Standard Preliminary
 published: '2021-04-01'
 column_slug: null

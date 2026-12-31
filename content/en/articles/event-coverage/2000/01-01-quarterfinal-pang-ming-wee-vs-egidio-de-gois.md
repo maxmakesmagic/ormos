@@ -2,7 +2,6 @@
 id: k6rjtevn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-pang-ming-wee-vs-egidio-de-gois
 title: 'Quarterfinal: Pang Ming Wee vs. Egidio de Gois'
 published: '2000-01-01'
 column_slug: event-coverage

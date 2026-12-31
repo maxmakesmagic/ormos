@@ -2,7 +2,6 @@
 id: bnf4ffe3
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/09-05-weaving-nightmares
 title: Weaving Nightmares
 published: '2013-09-05'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: g9rmm938
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/09-14-renegade-prime
 title: Renegade Prime
 published: '2016-09-14'
 column_slug: magic-story

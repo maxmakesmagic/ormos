@@ -2,7 +2,6 @@
 id: aq8p24s2
 kind: event
 lang: en
-path: /en/events/2020/gpokc/grand-prix-oklahoma-city-day-1-highlights
 title: Grand Prix Oklahoma City Day 1 Highlights
 published: '2017-12-10'
 column_slug: null

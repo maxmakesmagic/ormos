@@ -2,7 +2,6 @@
 id: w9ardeap
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-30-brief-history-of-worlds
 title: Brief History Of Worlds
 published: '2004-08-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f8bq2t0k
 kind: event
 lang: en
-path: /en/events/2003/gpams03/semifinals-object-of-affection-vs-ace-ten-off
 title: 'Semifinals: Object of Affection vs. Ace Ten Off'
 published: null
 column_slug: null

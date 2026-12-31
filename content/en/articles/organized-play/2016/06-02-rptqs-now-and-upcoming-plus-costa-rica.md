@@ -2,7 +2,6 @@
 id: n0s8b8n8
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/06-02-rptqs-now-and-upcoming-plus-costa-rica
 title: RPTQs Now and Upcoming, Plus Costa Rica
 published: '2016-06-02'
 column_slug: organized-play

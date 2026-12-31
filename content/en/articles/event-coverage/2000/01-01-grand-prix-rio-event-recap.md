@@ -2,7 +2,6 @@
 id: bjrxd1ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-rio-event-recap
 title: Grand Prix Rio Event Recap
 published: '2000-01-01'
 column_slug: event-coverage

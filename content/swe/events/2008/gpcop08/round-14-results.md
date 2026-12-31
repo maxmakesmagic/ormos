@@ -2,7 +2,6 @@
 id: pqvw5sth
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

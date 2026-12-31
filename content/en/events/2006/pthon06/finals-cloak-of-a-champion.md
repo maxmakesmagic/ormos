@@ -2,7 +2,6 @@
 id: 9qfxf6jm
 kind: event
 lang: en
-path: /en/events/2006/pthon06/finals-cloak-of-a-champion
 title: 'Finals: Cloak of a Champion'
 published: null
 column_slug: null

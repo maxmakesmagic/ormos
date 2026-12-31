@@ -2,7 +2,6 @@
 id: jc5yr7ne
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fmgr082e
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-01-ask-wizards
 title: Ask Wizards
 published: '2014-04-01'
 column_slug: feature

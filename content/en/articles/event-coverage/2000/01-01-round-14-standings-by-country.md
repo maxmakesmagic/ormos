@@ -2,7 +2,6 @@
 id: dp4rrgsz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-standings-by-country
 title: Round 14 Standings (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

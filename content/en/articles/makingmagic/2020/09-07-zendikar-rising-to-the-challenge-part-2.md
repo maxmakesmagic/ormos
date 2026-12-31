@@ -2,7 +2,6 @@
 id: ptpgfkvv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/09-07-zendikar-rising-to-the-challenge-part-2
 title: Zendikar Rising to the Challenge, Part 2
 published: '2020-09-07'
 column_slug: makingmagic

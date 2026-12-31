@@ -2,7 +2,6 @@
 id: f1qdh67q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-standings-by-score-4
 title: Round 13 Standings (by Score)
 published: null
 column_slug: event-coverage

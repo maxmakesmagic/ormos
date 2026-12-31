@@ -2,7 +2,6 @@
 id: 9r18agcb
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-8-pairings-green-bracket
 title: Round 8 Pairings (Green Bracket)
 published: null
 column_slug: null

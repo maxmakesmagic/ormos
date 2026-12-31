@@ -2,7 +2,6 @@
 id: 574tqh8c
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-17-sketches-selective-memory
 title: 'Sketches: Selective Memory'
 published: '2010-03-17'
 column_slug: arcana

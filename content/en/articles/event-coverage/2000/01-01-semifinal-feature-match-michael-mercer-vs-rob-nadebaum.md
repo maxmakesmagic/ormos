@@ -2,7 +2,6 @@
 id: z1v0p1ef
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-michael-mercer-vs-rob-nadebaum
 title: 'Semifinal Feature Match: Michael Mercer vs. Rob Nadebaum'
 published: '2000-01-01'
 column_slug: event-coverage

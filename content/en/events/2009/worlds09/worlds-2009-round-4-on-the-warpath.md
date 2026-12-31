@@ -2,7 +2,6 @@
 id: e6d3tdsn
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-4-on-the-warpath
 title: 'Worlds 2009 Round 4: On the Warpath'
 published: '2009-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d3bggg4d
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-09-16/modern-preliminary
 title: Modern Preliminary
 published: '2022-09-16'
 column_slug: null

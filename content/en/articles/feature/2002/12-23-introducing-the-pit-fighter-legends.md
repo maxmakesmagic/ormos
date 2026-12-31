@@ -2,7 +2,6 @@
 id: j2hbp6tb
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-23-introducing-the-pit-fighter-legends
 title: Introducing the Pit Fighter Legends
 published: '2002-12-23'
 column_slug: feature

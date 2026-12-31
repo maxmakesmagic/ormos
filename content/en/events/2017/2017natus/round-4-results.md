@@ -2,7 +2,6 @@
 id: jgxwy3fe
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-10-14'
 column_slug: null

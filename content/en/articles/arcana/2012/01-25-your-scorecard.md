@@ -2,7 +2,6 @@
 id: 03c6s001
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-25-your-scorecard
 title: Your Scorecard
 published: '2012-01-25'
 column_slug: arcana

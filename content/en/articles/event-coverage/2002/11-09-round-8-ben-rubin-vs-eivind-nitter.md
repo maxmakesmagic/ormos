@@ -2,7 +2,6 @@
 id: t50spm7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-8-ben-rubin-vs-eivind-nitter
 title: 'Round 8: Ben Rubin vs. Eivind Nitter'
 published: '2002-11-09'
 column_slug: event-coverage

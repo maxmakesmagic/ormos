@@ -2,7 +2,6 @@
 id: 1t1mdadp
 kind: event
 lang: nl
-path: /nl/events/2003/anaheim03/grand-prix-anaheim-trial-byes
 title: Grand Prix - Anaheim Trial Byes
 published: null
 column_slug: null

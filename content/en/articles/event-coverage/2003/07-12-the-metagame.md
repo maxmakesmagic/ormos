@@ -2,7 +2,6 @@
 id: 92twztnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-the-metagame
 title: The Metagame
 published: '2003-07-12'
 column_slug: event-coverage

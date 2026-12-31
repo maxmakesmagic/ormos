@@ -2,7 +2,6 @@
 id: 5tec2adv
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-30-the-hunter-and-the-veil-part-1
 title: 'The Hunter and the Veil: Part 1'
 published: '2008-07-30'
 column_slug: feature

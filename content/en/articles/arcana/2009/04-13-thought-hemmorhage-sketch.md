@@ -2,7 +2,6 @@
 id: f50ea4nb
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-13-thought-hemmorhage-sketch
 title: Thought Hemmorhage Sketch
 published: '2009-04-13'
 column_slug: arcana

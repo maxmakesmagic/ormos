@@ -2,7 +2,6 @@
 id: gvqvr6wf
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-beijing-2017-gvqvr6wf
 title: Grand Prix Trial Winning Decklists of Grand Prix Beijing 2017
 published: 2017-05-06
 event_code: null

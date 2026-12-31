@@ -2,7 +2,6 @@
 id: nyk05qtj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-02-counters-in-commander
 title: Counters in Commander
 published: '2013-04-02'
 column_slug: daily-deck

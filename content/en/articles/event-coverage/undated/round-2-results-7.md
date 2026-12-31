@@ -2,7 +2,6 @@
 id: rmqg2fv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-results-7
 title: Round 2 Results
 published: null
 column_slug: event-coverage

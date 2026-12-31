@@ -2,7 +2,6 @@
 id: tdwfjaz6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/08-12-codename-of-the-game
 title: Codename of the Game
 published: '2002-08-12'
 column_slug: makingmagic

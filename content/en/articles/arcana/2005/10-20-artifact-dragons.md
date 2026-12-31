@@ -2,7 +2,6 @@
 id: n1s5bkpe
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-20-artifact-dragons
 title: Artifact dragons
 published: '2005-10-20'
 column_slug: arcana

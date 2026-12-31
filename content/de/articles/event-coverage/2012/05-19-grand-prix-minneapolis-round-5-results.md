@@ -2,7 +2,6 @@
 id: mcfs0zj0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/05-19-grand-prix-minneapolis-round-5-results
 title: Grand Prix Minneapolis Round 5 Results
 published: '2012-05-19'
 column_slug: event-coverage

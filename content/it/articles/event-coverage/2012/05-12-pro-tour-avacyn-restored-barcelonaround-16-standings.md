@@ -2,7 +2,6 @@
 id: aq3n4bj5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/05-12-pro-tour-avacyn-restored-barcelonaround-16-standings
 title: Pro Tour Avacyn Restored BarcelonaRound 16 Standings
 published: '2012-05-12'
 column_slug: event-coverage

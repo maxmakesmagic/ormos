@@ -2,7 +2,6 @@
 id: djmfeqyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vancouver-2015
 title: GRAND PRIX VANCOUVER 2015
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fm1qm4tf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/05-21-third-times-the-charm-part-1
 title: Third Time's the Charm, Part 1
 published: '2024-05-21'
 column_slug: makingmagic

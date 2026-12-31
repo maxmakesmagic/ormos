@@ -2,7 +2,6 @@
 id: dzpbadph
 kind: event
 lang: en
-path: /en/events/2009/gpsin09/saito-slaughters-singapore
 title: Saito Slaughters Singapore
 published: '2009-03-21'
 column_slug: null

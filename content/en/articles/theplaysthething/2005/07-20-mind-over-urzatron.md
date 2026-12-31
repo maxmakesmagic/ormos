@@ -2,7 +2,6 @@
 id: n71fe7ch
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/07-20-mind-over-urzatron
 title: Mind Over Urzatron
 published: '2005-07-20'
 column_slug: theplaysthething

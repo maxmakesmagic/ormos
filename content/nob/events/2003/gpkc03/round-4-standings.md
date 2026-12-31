@@ -2,7 +2,6 @@
 id: bxp5jz51
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

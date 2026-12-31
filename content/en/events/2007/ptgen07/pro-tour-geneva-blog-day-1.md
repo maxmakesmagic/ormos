@@ -2,7 +2,6 @@
 id: 5hervdpz
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/pro-tour-geneva-blog-day-1
 title: Pro Tour Geneva Blog - Day 1
 published: null
 column_slug: null

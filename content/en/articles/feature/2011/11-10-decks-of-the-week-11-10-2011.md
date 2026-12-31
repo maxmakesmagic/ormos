@@ -2,7 +2,6 @@
 id: c6pmd1ev
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-10-decks-of-the-week-11-10-2011
 title: 'Decks of the Week: 11/10/2011'
 published: '2011-11-10'
 column_slug: feature

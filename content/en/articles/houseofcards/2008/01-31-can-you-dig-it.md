@@ -2,7 +2,6 @@
 id: 5qdxfnpj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/01-31-can-you-dig-it
 title: Can You Dig It?
 published: '2008-01-31'
 column_slug: houseofcards

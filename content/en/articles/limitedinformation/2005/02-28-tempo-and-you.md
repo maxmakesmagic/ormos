@@ -2,7 +2,6 @@
 id: 2jn5h36b
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/02-28-tempo-and-you
 title: Tempo and You
 published: '2005-02-28'
 column_slug: limitedinformation

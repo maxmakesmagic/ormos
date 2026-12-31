@@ -2,7 +2,6 @@
 id: rb3pmd8h
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/feature-remise-des-trophees-regionaux
 title: 'Feature: Remise des trophées régionaux'
 published: null
 column_slug: null

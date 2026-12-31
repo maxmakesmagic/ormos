@@ -2,7 +2,6 @@
 id: vezvzv95
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/09-18-modern-insight
 title: Modern Insight
 published: '2015-09-18'
 column_slug: theweekthatwas

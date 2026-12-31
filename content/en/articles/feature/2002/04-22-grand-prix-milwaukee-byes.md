@@ -2,7 +2,6 @@
 id: 642k0e7w
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-22-grand-prix-milwaukee-byes
 title: Grand Prix Milwaukee Byes
 published: '2002-04-22'
 column_slug: feature

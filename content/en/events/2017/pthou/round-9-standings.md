@@ -2,7 +2,6 @@
 id: gejv9f47
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-07-29'
 column_slug: null

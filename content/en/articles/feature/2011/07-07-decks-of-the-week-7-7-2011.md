@@ -2,7 +2,6 @@
 id: d8vp1z91
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-07-decks-of-the-week-7-7-2011
 title: 'Decks of the Week: 7/7/2011'
 published: '2011-07-07'
 column_slug: feature

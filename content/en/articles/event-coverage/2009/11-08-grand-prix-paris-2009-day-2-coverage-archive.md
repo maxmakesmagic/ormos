@@ -2,7 +2,6 @@
 id: t0zdwwfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-08-grand-prix-paris-2009-day-2-coverage-archive
 title: 'Grand Prix Paris 2009: Day 2 Coverage Archive'
 published: '2009-11-08'
 column_slug: event-coverage

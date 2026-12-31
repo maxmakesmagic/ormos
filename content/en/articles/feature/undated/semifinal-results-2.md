@@ -2,7 +2,6 @@
 id: z70ep2ky
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinal-results-2
 title: Semifinal Results
 published: null
 column_slug: feature

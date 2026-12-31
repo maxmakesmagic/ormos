@@ -2,7 +2,6 @@
 id: 1j7kn6sf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-29-standard-stompy
 title: Standard Stompy
 published: '2013-03-29'
 column_slug: daily-deck

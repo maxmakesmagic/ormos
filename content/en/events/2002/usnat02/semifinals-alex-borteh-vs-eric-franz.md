@@ -2,7 +2,6 @@
 id: nv0vakpd
 kind: event
 lang: en
-path: /en/events/2002/usnat02/semifinals-alex-borteh-vs-eric-franz
 title: 'Semifinals: Alex Borteh vs. Eric Franz'
 published: null
 column_slug: null

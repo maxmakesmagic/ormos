@@ -2,7 +2,6 @@
 id: h9e8gc5r
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-4-results
 title: Round 4 Results
 published: '2002-05-31'
 column_slug: null

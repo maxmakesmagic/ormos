@@ -2,7 +2,6 @@
 id: k1h1rddc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/07-14-round-7-pairings
 title: Round 7 Pairings
 published: '2002-07-14'
 column_slug: event-coverage

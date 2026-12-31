@@ -2,7 +2,6 @@
 id: y06n5k7k
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/07-08-building-on-a-budget-ring-the-bell
 title: Building On A Budget - Ring The Bell
 published: '2003-07-08'
 column_slug: buildingonabudget

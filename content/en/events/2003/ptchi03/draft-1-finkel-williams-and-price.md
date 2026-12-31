@@ -2,7 +2,6 @@
 id: f10je5sx
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-1-finkel-williams-and-price
 title: 'Draft 1: Finkel, Williams, and Price'
 published: null
 column_slug: null

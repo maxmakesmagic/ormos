@@ -2,7 +2,6 @@
 id: 6z12sczz
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-round-10-pairings
 title: Grand Prix Charlotte Round 10 Pairings
 published: '2013-02-24'
 column_slug: null

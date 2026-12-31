@@ -2,7 +2,6 @@
 id: qrv5k0d3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-12-results
 title: Grand Prix Montreal Round 12 Results
 published: '2011-09-18'
 column_slug: event-coverage

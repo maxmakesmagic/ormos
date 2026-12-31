@@ -2,7 +2,6 @@
 id: 4y4gp47t
 kind: story
 lang: en
-path: /story/planeswalkers/nissa-revane
 title: NISSA REVANE
 published: null
 authors: []

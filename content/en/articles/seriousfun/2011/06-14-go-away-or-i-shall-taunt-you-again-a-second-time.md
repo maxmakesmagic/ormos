@@ -2,7 +2,6 @@
 id: qa49xr64
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/06-14-go-away-or-i-shall-taunt-you-again-a-second-time
 title: Go Away! Or I Shall Taunt You Again a Second Time!
 published: '2011-06-14'
 column_slug: seriousfun

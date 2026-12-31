@@ -2,7 +2,6 @@
 id: azcstatv
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-extended-metagame-breakdown
 title: 'Feature: Extended Metagame Breakdown'
 published: null
 column_slug: null

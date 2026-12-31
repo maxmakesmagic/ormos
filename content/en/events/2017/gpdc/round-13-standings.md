@@ -2,7 +2,6 @@
 id: 0dt98qzb
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-09-03'
 column_slug: null

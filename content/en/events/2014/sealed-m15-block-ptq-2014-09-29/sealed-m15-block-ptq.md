@@ -2,7 +2,6 @@
 id: m3wrkp56
 kind: event
 lang: en
-path: /en/events/2014/sealed-m15-block-ptq-2014-09-29/sealed-m15-block-ptq
 title: Sealed M15 Block PTQ
 published: '2014-09-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ay6t5yh
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/abraham-snepvangers-vs-nicolai-herzog
 title: '準々決勝: Abraham Snepvangers vs. Nicolai Herzog'
 published: null
 column_slug: null

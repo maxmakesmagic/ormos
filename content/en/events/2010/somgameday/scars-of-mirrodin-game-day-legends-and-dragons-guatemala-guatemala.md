@@ -2,7 +2,6 @@
 id: 1tsbadm3
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-legends-and-dragons-guatemala-guatemala
 title: 'Scars of Mirrodin Game Day: Legends and Dragons, Guatemala, Guatemala'
 published: null
 column_slug: null

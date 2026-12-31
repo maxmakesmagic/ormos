@@ -2,7 +2,6 @@
 id: cwa7qhkg
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-01-card-of-the-day-december-2011
 title: Card of the Day - December, 2011
 published: '2011-12-01'
 column_slug: feature

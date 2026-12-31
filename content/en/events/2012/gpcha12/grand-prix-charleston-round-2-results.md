@@ -2,7 +2,6 @@
 id: 71jysm11
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-2-results
 title: Grand Prix Charleston Round 2 Results
 published: '2012-11-17'
 column_slug: null

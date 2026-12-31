@@ -2,7 +2,6 @@
 id: 64k1cch8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-pairings-round-8
 title: Pairings Round 8
 published: '2011-11-18'
 column_slug: event-coverage

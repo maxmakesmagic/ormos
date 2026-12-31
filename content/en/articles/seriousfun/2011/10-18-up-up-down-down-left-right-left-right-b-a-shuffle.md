@@ -2,7 +2,6 @@
 id: 2bxq600y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/10-18-up-up-down-down-left-right-left-right-b-a-shuffle
 title: Up Up Down Down Left Right Left Right B A Shuffle
 published: '2011-10-18'
 column_slug: seriousfun

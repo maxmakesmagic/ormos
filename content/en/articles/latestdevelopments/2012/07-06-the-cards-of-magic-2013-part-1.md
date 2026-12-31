@@ -2,7 +2,6 @@
 id: t2yyxspa
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/07-06-the-cards-of-magic-2013-part-1
 title: The Cards of Magic 2013, Part 1
 published: '2012-07-06'
 column_slug: latestdevelopments

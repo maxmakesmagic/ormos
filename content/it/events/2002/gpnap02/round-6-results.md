@@ -2,7 +2,6 @@
 id: w07br44x
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

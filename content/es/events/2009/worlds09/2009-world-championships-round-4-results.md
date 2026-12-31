@@ -2,7 +2,6 @@
 id: ras29eft
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-4-results
 title: '2009 World Championships: Round 4 Results'
 published: '2009-11-14'
 column_slug: null

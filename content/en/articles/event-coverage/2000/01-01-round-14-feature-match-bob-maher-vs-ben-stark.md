@@ -2,7 +2,6 @@
 id: knmtvd6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-bob-maher-vs-ben-stark
 title: 'Round 14 Feature Match: Bob Maher vs. Ben Stark'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cf0vf3bs
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/03-16-evolving-event-decks-into-the-breach
 title: 'Evolving Event Decks: Into the Breach'
 published: '2011-03-16'
 column_slug: buildingonabudget

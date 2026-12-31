@@ -2,7 +2,6 @@
 id: r1qyjch5
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/obc
 title: ＯＢＣメタゲーム
 published: null
 column_slug: null

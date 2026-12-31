@@ -2,7 +2,6 @@
 id: 71kem6pw
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-07-30'
 column_slug: null

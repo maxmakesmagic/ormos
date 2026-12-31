@@ -2,7 +2,6 @@
 id: 5a0bca15
 kind: event
 lang: en
-path: /en/events/2012/vancouver12/grand-prix-vancouver-event-information
 title: Grand Prix Vancouver Event Information
 published: null
 column_slug: null

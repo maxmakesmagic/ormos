@@ -2,7 +2,6 @@
 id: 7qx5w93v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-round-2-tarou-kageyama-vs-takayuki-kawahara
 title: 'Round 2: Tarou Kageyama vs. Takayuki Kawahara'
 published: '2003-01-24'
 column_slug: event-coverage

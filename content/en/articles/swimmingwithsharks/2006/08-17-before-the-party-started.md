@@ -2,7 +2,6 @@
 id: ec1yt13v
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/08-17-before-the-party-started
 title: Before the Party Started
 published: '2006-08-17'
 column_slug: swimmingwithsharks

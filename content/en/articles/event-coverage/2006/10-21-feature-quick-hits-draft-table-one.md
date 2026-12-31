@@ -2,7 +2,6 @@
 id: ps75pyvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-feature-quick-hits-draft-table-one
 title: 'Feature: Quick Hits, Draft Table One'
 published: '2006-10-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: er1vmckj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-deck-tech-midnight-special-with-conley-woods
 title: 'Video Deck Tech: Midnight Special with Conley Woods'
 published: '2010-09-03'
 column_slug: event-coverage

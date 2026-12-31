@@ -2,7 +2,6 @@
 id: 293hevry
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/01-09-theros-beyond-death-promos
 title: Theros Beyond Death Promos
 published: '2020-01-09'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 461j55qp
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-13-standings
 title: Grand Prix Moscow Round 13 Standings
 published: '2012-09-16'
 column_slug: null

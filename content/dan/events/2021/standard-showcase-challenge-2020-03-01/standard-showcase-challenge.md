@@ -2,7 +2,6 @@
 id: my6b7f1p
 kind: event
 lang: dan
-path: /dan/events/2021/standard-showcase-challenge-2020-03-01/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-03-01'
 column_slug: null

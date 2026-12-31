@@ -2,7 +2,6 @@
 id: 8e5970ej
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-reiji-ando-vs-satoshi-nakamura
 title: 'Round 7 Feature Match: Reiji Ando vs. Satoshi Nakamura'
 published: '2000-01-01'
 column_slug: event-coverage

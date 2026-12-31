@@ -2,7 +2,6 @@
 id: vgedsq79
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-2011-slovenia-national-championship
 title: 2011 Slovenia National Championship
 published: '2009-05-13'
 column_slug: feature

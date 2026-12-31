@@ -2,7 +2,6 @@
 id: 1vhnzk1h
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999round-7-feature-match
 title: Pro Tour-Chicago 1999Round 7 Feature Match
 published: '2000-01-01'
 column_slug: feature

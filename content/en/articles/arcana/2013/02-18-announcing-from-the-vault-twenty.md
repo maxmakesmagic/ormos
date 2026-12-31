@@ -2,7 +2,6 @@
 id: 6q1t3tkr
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-18-announcing-from-the-vault-twenty
 title: 'Announcing From the Vault: Twenty'
 published: '2013-02-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1mda1ygy
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-19-alchemy-and-historic-rebalancing-for-january-17-2023
 title: Alchemy and Historic Rebalancing for January 17, 2023
 published: '2023-01-19'
 column_slug: mtg-arena

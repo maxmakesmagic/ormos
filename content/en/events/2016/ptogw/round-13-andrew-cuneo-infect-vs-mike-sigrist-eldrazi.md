@@ -2,7 +2,6 @@
 id: zwffnwxg
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-13-andrew-cuneo-infect-vs-mike-sigrist-eldrazi
 title: 'Round 13: Andrew Cuneo (Infect) vs. Mike Sigrist (Eldrazi)'
 published: '2016-02-06'
 column_slug: null

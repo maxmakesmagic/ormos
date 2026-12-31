@@ -2,7 +2,6 @@
 id: wg9appgw
 kind: article
 lang: de
-path: /de/articles/card-checklists/2003/05-17-scourge
 title: Plagen
 published: '2003-05-17'
 column_slug: card-checklists

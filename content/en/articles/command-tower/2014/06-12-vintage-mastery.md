@@ -2,7 +2,6 @@
 id: r6jb664g
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/06-12-vintage-mastery
 title: Vintage Mastery
 published: '2014-06-12'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: mwdadv2m
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-individual-semifinals-pairings
 title: Individual Semifinals Pairings
 published: '2000-01-01'
 column_slug: feature

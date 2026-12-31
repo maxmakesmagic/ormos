@@ -2,7 +2,6 @@
 id: ndz5xs40
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-7-feature-match-chris-fennell-abzan-control-vs-scott-lipp-jeskai
 title: 'Round 7 Feature Match: Chris Fennell (Abzan Control) vs. Scott Lipp (Jeskai)'
 published: '2015-02-21'
 column_slug: null

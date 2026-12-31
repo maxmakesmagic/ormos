@@ -2,7 +2,6 @@
 id: gpdxecxk
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-13-round-11-standings
 title: Round 11 Standings
 published: '2003-04-13'
 column_slug: event-coverage

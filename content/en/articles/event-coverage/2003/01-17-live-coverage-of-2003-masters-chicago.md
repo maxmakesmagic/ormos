@@ -2,7 +2,6 @@
 id: wfn6863j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-live-coverage-of-2003-masters-chicago
 title: Live Coverage of 2003 Masters Chicago
 published: '2003-01-17'
 column_slug: event-coverage

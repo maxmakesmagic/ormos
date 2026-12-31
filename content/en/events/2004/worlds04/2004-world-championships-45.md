@@ -2,7 +2,6 @@
 id: x876at8v
 kind: event
 lang: en
-path: /en/events/2004/worlds04/2004-world-championships-45
 title: 2004 World Championships
 published: null
 column_slug: null

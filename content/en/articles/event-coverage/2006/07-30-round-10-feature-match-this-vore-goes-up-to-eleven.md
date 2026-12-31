@@ -2,7 +2,6 @@
 id: znx7b0ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-round-10-feature-match-this-vore-goes-up-to-eleven
 title: 'Round 10 Feature Match: This Vore Goes up to Eleven!'
 published: '2006-07-30'
 column_slug: event-coverage

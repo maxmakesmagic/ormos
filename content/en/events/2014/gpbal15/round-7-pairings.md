@@ -2,7 +2,6 @@
 id: wgsmxhkm
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-12-14'
 column_slug: null

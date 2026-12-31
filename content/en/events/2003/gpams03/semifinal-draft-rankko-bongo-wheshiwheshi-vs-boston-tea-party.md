@@ -2,7 +2,6 @@
 id: ne57ya88
 kind: event
 lang: en
-path: /en/events/2003/gpams03/semifinal-draft-rankko-bongo-wheshiwheshi-vs-boston-tea-party
 title: 'Semifinal Draft: Rankko Bongo Wheshiwheshi vs. Boston Tea Party'
 published: null
 column_slug: null

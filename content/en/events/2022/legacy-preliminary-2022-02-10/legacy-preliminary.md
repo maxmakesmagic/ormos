@@ -2,7 +2,6 @@
 id: tq33hcdj
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-02-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-02-10'
 column_slug: null

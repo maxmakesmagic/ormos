@@ -2,7 +2,6 @@
 id: 7rs84y4n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/02-05-a-brief-history-of-tap-lands
 title: A Brief History of Tap Lands
 published: '2010-02-05'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 572gryx4
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-9-fold-spindle-turn-to-slag
 title: '2010 Magic: The Gathering World Championships Round 9: Fold, Spindle & Turn
   to Slag'
 published: '2010-12-10'

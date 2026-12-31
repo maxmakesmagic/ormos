@@ -2,7 +2,6 @@
 id: a9k15kkx
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-profile-gary-talim
 title: 'Top 8 Profile: Gary Talim'
 published: null
 column_slug: null

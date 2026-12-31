@@ -2,7 +2,6 @@
 id: xee25tj1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-19-life-as-a-resource-generally
 title: Life as a Resource (Generally)
 published: '2014-05-19'
 column_slug: makingmagic

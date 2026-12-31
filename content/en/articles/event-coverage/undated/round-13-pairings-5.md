@@ -2,7 +2,6 @@
 id: cywt3nhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-pairings-5
 title: Round 13 Pairings
 published: null
 column_slug: event-coverage

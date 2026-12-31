@@ -2,7 +2,6 @@
 id: 03kj41n8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-round-13-diego-ostrovich-vs-franck-canu
 title: 'Round 13: Diego Ostrovich vs. Franck Canu'
 published: '2002-11-10'
 column_slug: event-coverage

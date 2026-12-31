@@ -2,7 +2,6 @@
 id: 4xxrpqgx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-1-a-scene-of-day-1-morning
 title: 朝の１コマ 〜a Scene of Day 1 Morning〜
 published: '2000-01-01'
 column_slug: event-coverage

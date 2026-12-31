@@ -2,7 +2,6 @@
 id: mc45the2
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-20-explanation-of-june-20-2012-b-r-changes
 title: Explanation of June 20, 2012, B&R Changes
 published: '2012-06-20'
 column_slug: feature

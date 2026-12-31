@@ -2,7 +2,6 @@
 id: zjb1mdeh
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-09-developing-dragons-of-tarkir
 title: Developing Dragons of Tarkir
 published: '2015-03-09'
 column_slug: feature

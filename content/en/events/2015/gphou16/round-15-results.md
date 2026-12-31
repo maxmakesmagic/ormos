@@ -2,7 +2,6 @@
 id: wwn9qmbb
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-02-28'
 column_slug: null

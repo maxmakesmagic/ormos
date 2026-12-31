@@ -2,7 +2,6 @@
 id: g607xbvt
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-11-pairings
 title: Round 11 Pairings
 published: '2019-02-19'
 column_slug: null

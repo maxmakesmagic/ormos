@@ -2,7 +2,6 @@
 id: mmcaz4ak
 kind: deck
 lang: en
-path: /en/decks/mol121579-mmcaz4ak
 title: Magic Online Premier Event Top 8 Decklists (mol121579)
 published: null
 event_code: null

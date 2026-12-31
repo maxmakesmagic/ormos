@@ -2,7 +2,6 @@
 id: f0mte5qh
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-24-the-history-of-legends
 title: The History of Legends
 published: '2002-12-24'
 column_slug: feature

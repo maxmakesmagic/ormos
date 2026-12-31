@@ -2,7 +2,6 @@
 id: 75d6wyth
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/08-13-dragon-war-numot-the-devastator
 title: 'Dragon War: Numot, the Devastator!'
 published: '2007-08-13'
 column_slug: buildingonabudget

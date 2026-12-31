@@ -2,7 +2,6 @@
 id: e7tjmwkx
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/final-standings
 title: Final Standings
 published: null
 column_slug: null

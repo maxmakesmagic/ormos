@@ -2,7 +2,6 @@
 id: 0e3g0cjd
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-15-vs-andre-coimbra
 title: 'Round 15: 齋藤 友晴(東京) vs. Andre Coimbra(ポルトガル)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gv8zfenr
 kind: event
 lang: en
-path: /en/events/2002/mi02/finals-jens-thoren-vs-tomi-walamies
 title: 'Finals: Jens Thoren vs. Tomi Walamies'
 published: null
 column_slug: null

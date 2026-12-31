@@ -2,7 +2,6 @@
 id: c9waq8x1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-1-thomas-preyer-when-colors-dry-up
 title: 'Draft 1: Thomas Preyer. When colors dry up...'
 published: '2000-01-01'
 column_slug: feature

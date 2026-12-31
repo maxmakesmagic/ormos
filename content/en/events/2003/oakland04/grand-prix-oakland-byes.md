@@ -2,7 +2,6 @@
 id: 1mzve9t6
 kind: event
 lang: en
-path: /en/events/2003/oakland04/grand-prix-oakland-byes
 title: Grand Prix Oakland Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xaxqzszq
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-05-09'
 column_slug: null

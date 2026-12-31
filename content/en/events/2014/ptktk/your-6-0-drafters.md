@@ -2,7 +2,6 @@
 id: mb9wgm7k
 kind: event
 lang: en
-path: /en/events/2014/ptktk/your-6-0-drafters
 title: YOUR 6-0 DRAFTERS
 published: '2014-10-12'
 column_slug: null

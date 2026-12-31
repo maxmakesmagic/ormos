@@ -2,7 +2,6 @@
 id: rgcwbps0
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-11-tomi-walamies-vs-eivind-nitter
 title: 'Round 11: Tomi Walamies vs. Eivind Nitter'
 published: null
 column_slug: null

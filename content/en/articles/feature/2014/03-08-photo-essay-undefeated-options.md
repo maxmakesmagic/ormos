@@ -2,7 +2,6 @@
 id: kd1w6j70
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-photo-essay-undefeated-options
 title: 'PHOTO ESSAY: UNDEFEATED OPTIONS'
 published: '2014-03-08'
 column_slug: feature

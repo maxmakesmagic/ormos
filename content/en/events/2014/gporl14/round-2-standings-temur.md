@@ -2,7 +2,6 @@
 id: 464km2qj
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-2-standings-temur
 title: ROUND 2 STANDINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

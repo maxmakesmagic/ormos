@@ -2,7 +2,6 @@
 id: ax4yn6m5
 kind: event
 lang: en
-path: /en/events/2014/gpsna14/top-5-cards
 title: Top 5 Cards
 published: '2014-11-30'
 column_slug: null

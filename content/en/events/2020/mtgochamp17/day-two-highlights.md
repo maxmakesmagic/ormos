@@ -2,7 +2,6 @@
 id: 8ft09kbg
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/day-two-highlights
 title: Day Two Highlights
 published: '2018-03-04'
 column_slug: null

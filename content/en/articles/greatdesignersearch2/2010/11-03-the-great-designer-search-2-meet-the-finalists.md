@@ -2,7 +2,6 @@
 id: pfn1k33z
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-meet-the-finalists
 title: The Great Designer Search 2 – Meet the Finalists
 published: '2010-11-03'
 column_slug: greatdesignersearch2

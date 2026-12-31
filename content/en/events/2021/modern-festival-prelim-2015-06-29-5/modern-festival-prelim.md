@@ -2,7 +2,6 @@
 id: fe5awvpj
 kind: event
 lang: en
-path: /en/events/2021/modern-festival-prelim-2015-06-29-5/modern-festival-prelim
 title: Modern Festival Prelim
 published: '2015-06-29'
 column_slug: null

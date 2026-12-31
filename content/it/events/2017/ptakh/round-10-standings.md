@@ -2,7 +2,6 @@
 id: x58kfq3c
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-05-13'
 column_slug: null

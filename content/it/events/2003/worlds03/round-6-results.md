@@ -2,7 +2,6 @@
 id: w0tyd9x7
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

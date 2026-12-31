@@ -2,7 +2,6 @@
 id: qfww4mrm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-14-feature-match-4
 title: 'Round 14 Feature Match:'
 published: '2004-03-28'
 column_slug: event-coverage

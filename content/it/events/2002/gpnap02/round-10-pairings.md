@@ -2,7 +2,6 @@
 id: 2d33tx2k
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

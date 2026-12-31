@@ -2,7 +2,6 @@
 id: 6r8egw9n
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-12-dragons-maze-intro-packs
 title: Dragon's Maze Intro Packs
 published: '2013-04-12'
 column_slug: arcana

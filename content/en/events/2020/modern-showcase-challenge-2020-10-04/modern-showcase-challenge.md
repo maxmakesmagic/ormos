@@ -2,7 +2,6 @@
 id: 2v8vpacq
 kind: event
 lang: en
-path: /en/events/2020/modern-showcase-challenge-2020-10-04/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2020-10-04'
 column_slug: null

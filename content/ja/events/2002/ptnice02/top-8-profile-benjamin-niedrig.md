@@ -2,7 +2,6 @@
 id: zc86z1db
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-profile-benjamin-niedrig
 title: Top 8 :Benjamin Niedrig
 published: null
 column_slug: null

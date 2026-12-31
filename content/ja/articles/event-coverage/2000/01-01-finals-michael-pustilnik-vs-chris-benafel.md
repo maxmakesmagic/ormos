@@ -2,7 +2,6 @@
 id: qhyc84gn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-finals-michael-pustilnik-vs-chris-benafel
 title: 'Finals: Michael Pustilnik vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

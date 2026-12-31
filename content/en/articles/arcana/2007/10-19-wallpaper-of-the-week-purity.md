@@ -2,7 +2,6 @@
 id: 7anjfp83
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-19-wallpaper-of-the-week-purity
 title: 'Wallpaper of the Week: Purity'
 published: '2007-10-19'
 column_slug: arcana

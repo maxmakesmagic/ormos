@@ -2,7 +2,6 @@
 id: 1dqd5amj
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2024/02-27-card-list
 title: 'Magic Online Treasure Chests: February 27, 2024'
 column_slug: treasure-chests
 column: Treasure Chests

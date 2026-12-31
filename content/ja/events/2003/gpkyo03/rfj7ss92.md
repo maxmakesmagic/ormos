@@ -2,7 +2,6 @@
 id: rfj7ss92
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/rfj7ss92
 title: 新スタンダードを目指して
 published: null
 column_slug: null

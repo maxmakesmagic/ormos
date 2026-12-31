@@ -2,7 +2,6 @@
 id: 8sk642b0
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/draft-report-chickens-pickin-but-will-it-add-up
 title: 'Draft Report: Chickens Pickin'', but Will It Add Up?'
 published: null
 column_slug: null

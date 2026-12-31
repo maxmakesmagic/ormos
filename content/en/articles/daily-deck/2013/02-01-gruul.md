@@ -2,7 +2,6 @@
 id: kg68y0vp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-01-gruul
 title: Gruul
 published: '2013-02-01'
 column_slug: daily-deck

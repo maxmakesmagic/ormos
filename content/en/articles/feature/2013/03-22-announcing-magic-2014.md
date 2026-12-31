@@ -2,7 +2,6 @@
 id: 04y255s1
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-22-announcing-magic-2014
 title: Announcing Magic 2014
 published: '2013-03-22'
 column_slug: feature

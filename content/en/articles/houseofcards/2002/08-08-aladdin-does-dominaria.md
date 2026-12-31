@@ -2,7 +2,6 @@
 id: 5gfc56f9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/08-08-aladdin-does-dominaria
 title: Aladdin Does Dominaria
 published: '2002-08-08'
 column_slug: houseofcards

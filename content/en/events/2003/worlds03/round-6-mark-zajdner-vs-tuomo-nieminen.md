@@ -2,7 +2,6 @@
 id: gqnj6a90
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-6-mark-zajdner-vs-tuomo-nieminen
 title: 'Round 6: Mark Zajdner vs. Tuomo Nieminen'
 published: null
 column_slug: null

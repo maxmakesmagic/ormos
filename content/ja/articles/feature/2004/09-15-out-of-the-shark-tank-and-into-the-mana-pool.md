@@ -2,7 +2,6 @@
 id: d5zkj296
 kind: article
 lang: ja
-path: /ja/articles/feature/2004/09-15-out-of-the-shark-tank-and-into-the-mana-pool
 title: 本気プレイヤーの水槽からマナ・プールへ
 published: '2004-09-15'
 column_slug: feature

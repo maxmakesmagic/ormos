@@ -2,7 +2,6 @@
 id: npb8fsyv
 kind: event
 lang: en
-path: /en/events/2021/gpphoenix19/grand-prix-phoenix-2019-final-standings
 title: Grand Prix Phoenix 2019 Final Standings
 published: '2019-10-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: emm4wrep
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-09-30'
 column_slug: null

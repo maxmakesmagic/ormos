@@ -2,7 +2,6 @@
 id: kszmfgr8
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/11-05-of-angels-and-confluences
 title: Of Angels and Confluences
 published: '2015-11-05'
 column_slug: perilous-research

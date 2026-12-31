@@ -2,7 +2,6 @@
 id: mdyj6raw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/04-27-twenty-things-you-might-not-have-known-about-tempest
 title: Twenty Things You Might Not Have Known About Tempest
 published: '2015-04-27'
 column_slug: makingmagic

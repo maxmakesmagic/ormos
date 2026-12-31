@@ -2,7 +2,6 @@
 id: r8ddkvpm
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/feature-the-best-player-in-japan
 title: 'Feature: The Best Player in Japan'
 published: null
 column_slug: null

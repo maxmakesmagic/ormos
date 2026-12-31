@@ -2,7 +2,6 @@
 id: wsjys0gq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-4-standings
 title: Grand Prix Warsaw Round 4 Standings
 published: '2013-08-10'
 column_slug: event-coverage

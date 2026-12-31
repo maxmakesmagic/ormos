@@ -2,7 +2,6 @@
 id: 2hym7444
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-pairings-by-team
 title: Round 7 Pairings (by Team)
 published: '2000-01-01'
 column_slug: feature

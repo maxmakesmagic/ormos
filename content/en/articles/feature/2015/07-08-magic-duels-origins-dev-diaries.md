@@ -2,7 +2,6 @@
 id: 45dvaq0a
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-08-magic-duels-origins-dev-diaries
 title: 'Magic Duels: Origins Dev Diaries'
 published: '2015-07-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xhxyvy7k
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-on-the-road-again
 title: 'Wise Words: On the Road… Again'
 published: '2003-04-07'
 column_slug: null

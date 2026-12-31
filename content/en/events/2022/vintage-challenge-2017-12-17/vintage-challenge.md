@@ -2,7 +2,6 @@
 id: dd48xwd6
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2017-12-17/vintage-challenge
 title: Vintage Challenge
 published: '2017-12-17'
 column_slug: null

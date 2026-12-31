@@ -2,7 +2,6 @@
 id: 1cr5537j
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-9-pairings-by-table
 title: Round 9 Pairings (by Table)
 published: '2015-12-30'
 column_slug: feature

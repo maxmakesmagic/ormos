@@ -2,7 +2,6 @@
 id: rw8n4n5k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-green-pairings
 title: 'Grand Prix–Brussels: Round 9 Green Pairings'
 published: '2010-03-27'
 column_slug: event-coverage

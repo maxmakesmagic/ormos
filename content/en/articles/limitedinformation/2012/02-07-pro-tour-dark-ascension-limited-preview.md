@@ -2,7 +2,6 @@
 id: 1mtn89fr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/02-07-pro-tour-dark-ascension-limited-preview
 title: Pro Tour Dark Ascension Limited Preview
 published: '2012-02-07'
 column_slug: limitedinformation

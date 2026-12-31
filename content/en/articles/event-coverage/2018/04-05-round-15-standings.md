@@ -2,7 +2,6 @@
 id: 2576nyj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-15-standings
 title: Round 15 Standings
 published: '2018-04-05'
 column_slug: event-coverage

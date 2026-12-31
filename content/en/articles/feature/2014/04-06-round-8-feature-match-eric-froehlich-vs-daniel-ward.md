@@ -2,7 +2,6 @@
 id: x2h2fkqc
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-round-8-feature-match-eric-froehlich-vs-daniel-ward
 title: 'ROUND 8 FEATURE MATCH: ERIC FROEHLICH VS. DANIEL WARD'
 published: '2014-04-06'
 column_slug: feature

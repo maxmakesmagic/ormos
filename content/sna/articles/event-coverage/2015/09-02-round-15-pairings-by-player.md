@@ -2,7 +2,6 @@
 id: yh2tjby1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-15-pairings-by-player
 title: Round 15 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

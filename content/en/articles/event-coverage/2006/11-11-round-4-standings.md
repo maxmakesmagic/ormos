@@ -2,7 +2,6 @@
 id: ga768n52
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-4-standings
 title: Round 4 Standings
 published: '2006-11-11'
 column_slug: event-coverage

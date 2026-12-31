@@ -2,7 +2,6 @@
 id: jgbx2e5n
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-16-theros-release-notes
 title: Theros Release Notes
 published: '2013-09-16'
 column_slug: feature

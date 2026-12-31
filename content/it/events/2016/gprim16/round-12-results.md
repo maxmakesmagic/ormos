@@ -2,7 +2,6 @@
 id: kthrvzav
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-08-14'
 column_slug: null

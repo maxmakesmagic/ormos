@@ -2,7 +2,6 @@
 id: vcz5f2kb
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-vcz5f2kb
 title: TOP 8 DECKLISTS
 published: 2016-06-12
 event_code: null

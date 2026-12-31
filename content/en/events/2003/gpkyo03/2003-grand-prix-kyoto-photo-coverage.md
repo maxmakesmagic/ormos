@@ -2,7 +2,6 @@
 id: z1jr573e
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/2003-grand-prix-kyoto-photo-coverage
 title: 2003 Grand Prix Kyoto Photo Coverage
 published: null
 column_slug: null

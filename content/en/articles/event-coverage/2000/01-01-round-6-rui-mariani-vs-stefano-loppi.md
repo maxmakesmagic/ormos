@@ -2,7 +2,6 @@
 id: 9w8ed4av
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-rui-mariani-vs-stefano-loppi
 title: 'Round 6: Rui Mariani vs. Stefano Loppi'
 published: '2000-01-01'
 column_slug: event-coverage

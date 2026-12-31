@@ -2,7 +2,6 @@
 id: sj5sbmcm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-11-extended-white-weenie
 title: Extended White Weenie
 published: '2010-02-11'
 column_slug: daily-deck

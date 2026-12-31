@@ -2,7 +2,6 @@
 id: 4wddw6f1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/10-06-there-wolf
 title: There Wolf
 published: '2011-10-06'
 column_slug: from-the-lab

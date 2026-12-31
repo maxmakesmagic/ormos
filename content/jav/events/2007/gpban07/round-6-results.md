@@ -2,7 +2,6 @@
 id: cy065jsq
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

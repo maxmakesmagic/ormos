@@ -2,7 +2,6 @@
 id: 3ft31b6y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-13-soul-searching
 title: Soul Searching
 published: '2012-11-13'
 column_slug: daily-deck

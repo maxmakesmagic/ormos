@@ -2,7 +2,6 @@
 id: 04jsqj64
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-19-ruel-n-toast
 title: Ruel ‘N Toast
 published: '2008-09-19'
 column_slug: daily-deck

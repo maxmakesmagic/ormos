@@ -2,7 +2,6 @@
 id: a2vcxg3x
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2017-05-24/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-05-24'
 column_slug: null

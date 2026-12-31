@@ -2,7 +2,6 @@
 id: 8zhmmytn
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/09-03-core-split-sapphire-division-decklists
 title: Core Split Sapphire Division Decklists
 published: '2019-09-03'
 column_slug: competitive-gaming

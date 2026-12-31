@@ -2,7 +2,6 @@
 id: hx83sbtb
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-6-jon-finkel-black-green-control-vs-luis-scott-vargas-black-green
 title: 'Round 6: Jon Finkel (Black-Green Control) vs. Luis Scott-Vargas (Black-Green
   Aristocrats)'
 published: '2016-04-22'

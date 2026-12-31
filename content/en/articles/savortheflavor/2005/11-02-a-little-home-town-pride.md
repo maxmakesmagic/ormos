@@ -2,7 +2,6 @@
 id: awg8e4ck
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/11-02-a-little-home-town-pride
 title: A Little Home Town Pride
 published: '2005-11-02'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: trp1c8t6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-top-8-decks-of-protour-dragons-maze
 title: Top 8 Decks of ProTour Dragon's Maze
 published: '2013-05-18'
 column_slug: event-coverage

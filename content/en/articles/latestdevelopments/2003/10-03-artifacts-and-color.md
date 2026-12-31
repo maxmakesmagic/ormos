@@ -2,7 +2,6 @@
 id: cperv2ac
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/10-03-artifacts-and-color
 title: Artifacts and Color
 published: '2003-10-03'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 5b1jbtst
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-quarterfinals-hot-under-the-collar
 title: 'Pro Tour–San Diego Quarterfinals: Hot under the Collar'
 published: '2010-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jpff2mh6
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/06-14-saturday-school-32
 title: 'Saturday School #32'
 published: '2003-06-14'
 column_slug: saturdayschool

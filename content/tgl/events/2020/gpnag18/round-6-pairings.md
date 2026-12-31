@@ -2,7 +2,6 @@
 id: 9j0mq5x3
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-10-11'
 column_slug: null

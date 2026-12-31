@@ -2,7 +2,6 @@
 id: 10bsdfeg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-31-misevaluating-akromas-vengeance
 title: Misevaluating Akroma's Vengeance
 published: '2003-01-31'
 column_slug: event-coverage

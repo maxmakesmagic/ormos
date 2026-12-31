@@ -2,7 +2,6 @@
 id: h9xnx5rf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-08-grand-prix-curitiba-coverage
 title: Grand Prix Curitiba Coverage
 published: '2001-12-08'
 column_slug: event-coverage

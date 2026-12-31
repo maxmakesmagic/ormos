@@ -2,7 +2,6 @@
 id: 1mc4zvah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-auction-of-the-people
 title: Auction of the People
 published: '2002-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3d4w3xq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-27-2006-magic-invitational-auction-of-the-geniuses
 title: 2006 Magic Invitational Auction of the Geniuses
 published: '2006-04-27'
 column_slug: event-coverage

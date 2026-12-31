@@ -2,7 +2,6 @@
 id: 39b8fth8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-jake-hart-vs-adrian-rimmer
 title: 'Round 5: Jake Hart vs. Adrian Rimmer'
 published: '2000-01-01'
 column_slug: event-coverage

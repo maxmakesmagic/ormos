@@ -2,7 +2,6 @@
 id: ez4ds4mj
 kind: event
 lang: en
-path: /en/events/2015/standard-champs-2015-06-30/standard-champs
 title: Standard Champs
 published: '2015-06-30'
 column_slug: null

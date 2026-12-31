@@ -2,7 +2,6 @@
 id: g7mxp16v
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-07-qualifiers-for-pro-tour-in-atlanta
 title: Qualifiers for Pro Tour in Atlanta
 published: '2013-11-07'
 column_slug: feature

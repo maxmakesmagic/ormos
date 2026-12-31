@@ -2,7 +2,6 @@
 id: m1xxbjfj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-06-morphs-on-tarkir
 title: Morphs on Tarkir
 published: '2014-11-06'
 column_slug: arcana

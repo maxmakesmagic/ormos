@@ -2,7 +2,6 @@
 id: jg44ynj5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-2
 title: MTGO奮闘記 第2回
 published: null
 column_slug: event-coverage

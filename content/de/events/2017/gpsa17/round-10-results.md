@@ -2,7 +2,6 @@
 id: 075kattj
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-04-02'
 column_slug: null

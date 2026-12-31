@@ -2,7 +2,6 @@
 id: xg9dszy7
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/finals-jelger-wiegersma-vs-tommi-hovi
 title: 'Finals: Jelger Wiegersma vs. Tommi Hovi'
 published: null
 column_slug: null

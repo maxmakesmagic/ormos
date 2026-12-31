@@ -2,7 +2,6 @@
 id: g0h3474v
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-limits-2011-season-gateway-3-winners
 title: The Limits 2011 Season Gateway 3 Winners
 published: null
 column_slug: event-coverage

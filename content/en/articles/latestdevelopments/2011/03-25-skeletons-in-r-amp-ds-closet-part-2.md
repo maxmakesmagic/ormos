@@ -2,7 +2,6 @@
 id: 4ygnwfvr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2
 title: Skeletons in R&amp;D's Closet, Part 2
 published: '2011-03-25'
 column_slug: latestdevelopments

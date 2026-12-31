@@ -2,7 +2,6 @@
 id: d1e6hr0x
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-29-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-06-29'
 column_slug: uncategorised

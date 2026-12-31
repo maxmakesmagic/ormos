@@ -2,7 +2,6 @@
 id: sghwkfd4
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-08-22'
 column_slug: null

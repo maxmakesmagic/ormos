@@ -2,7 +2,6 @@
 id: 2evn6ktr
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/02-28-shadows-over-innistrad-rptq-decklists-littleton
 title: Shadows over Innistrad RPTQ Decklists Littleton
 published: '2016-02-28'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: tnvx3147
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/08-31-grand-prix-prague-round-8-results
 title: Grand Prix Prague Round 8 Results
 published: '2013-08-31'
 column_slug: event-coverage

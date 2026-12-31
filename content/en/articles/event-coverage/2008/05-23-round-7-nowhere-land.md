@@ -2,7 +2,6 @@
 id: 6szsszkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-7-nowhere-land
 title: 'Round 7: Nowhere Land'
 published: '2008-05-23'
 column_slug: event-coverage

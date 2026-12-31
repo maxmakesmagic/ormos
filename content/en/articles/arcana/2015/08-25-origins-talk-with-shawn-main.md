@@ -2,7 +2,6 @@
 id: hvdqtny4
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-25-origins-talk-with-shawn-main
 title: Origins Talk with Shawn Main
 published: '2015-08-25'
 column_slug: arcana

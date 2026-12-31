@@ -2,7 +2,6 @@
 id: epv805ka
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/07-19-selecting-ninth-edition-week-6-2
 title: Selecting Ninth Edition Week 6
 published: '2004-07-19'
 column_slug: selecting9e

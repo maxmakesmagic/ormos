@@ -2,7 +2,6 @@
 id: 4p7wx27e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-quarterfinals-brian-kibler-vs-ben-rubin
 title: 'Quarterfinals: Brian Kibler vs. Ben Rubin'
 published: '2003-02-23'
 column_slug: event-coverage

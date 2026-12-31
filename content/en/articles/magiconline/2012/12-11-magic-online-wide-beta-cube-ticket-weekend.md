@@ -2,7 +2,6 @@
 id: h8kmhxnk
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-11-magic-online-wide-beta-cube-ticket-weekend
 title: Magic Online Wide Beta Cube Ticket Weekend
 published: '2012-12-11'
 column_slug: magiconline

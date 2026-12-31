@@ -2,7 +2,6 @@
 id: 5mmw00qt
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-country-breakdown
 title: Pro Tour–Berlin Country Breakdown
 published: null
 column_slug: null

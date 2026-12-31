@@ -2,7 +2,6 @@
 id: rcez5s26
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-2011-great-britain-national-championship-round-11-pairings
 title: 2011 Great Britain National Championship - Round 11 Pairings
 published: '2011-08-20'
 column_slug: event-coverage

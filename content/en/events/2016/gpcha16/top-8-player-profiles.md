@@ -2,7 +2,6 @@
 id: 6bd4j7dh
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-05-22'
 column_slug: null

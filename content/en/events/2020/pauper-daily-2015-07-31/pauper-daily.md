@@ -2,7 +2,6 @@
 id: 5hbb79ze
 kind: event
 lang: en
-path: /en/events/2020/pauper-daily-2015-07-31/pauper-daily
 title: Pauper Daily
 published: '2015-07-31'
 column_slug: null

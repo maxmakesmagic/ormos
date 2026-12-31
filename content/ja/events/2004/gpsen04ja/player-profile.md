@@ -2,7 +2,6 @@
 id: d5t52e9x
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/player-profile
 title: 'Player Profile:'
 published: null
 column_slug: null

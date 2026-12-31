@@ -2,7 +2,6 @@
 id: 1ds027yn
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/10-03-2007-world-championship-qualifier
 title: 2007 World Championship Qualifier
 published: '2007-10-03'
 column_slug: magiconline

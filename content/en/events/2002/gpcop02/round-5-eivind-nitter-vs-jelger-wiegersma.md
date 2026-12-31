@@ -2,7 +2,6 @@
 id: 1gkz1pr4
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-5-eivind-nitter-vs-jelger-wiegersma
 title: 'Round 5: Eivind Nitter vs. Jelger Wiegersma'
 published: null
 column_slug: null

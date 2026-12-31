@@ -2,7 +2,6 @@
 id: 0ads62jb
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-27-whose-ultimatum
 title: Whose Ultimatum?
 published: '2008-10-27'
 column_slug: arcana

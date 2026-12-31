@@ -2,7 +2,6 @@
 id: z8hkj4qk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-13-results
 title: Round 13 Results
 published: '2004-08-15'
 column_slug: event-coverage

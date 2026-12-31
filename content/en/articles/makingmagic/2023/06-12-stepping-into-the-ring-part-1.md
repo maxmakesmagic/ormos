@@ -2,7 +2,6 @@
 id: vhh55y4c
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/06-12-stepping-into-the-ring-part-1
 title: Stepping Into the Ring, Part 1
 published: '2023-06-12'
 column_slug: makingmagic

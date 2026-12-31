@@ -2,7 +2,6 @@
 id: g61dstgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-the-flores-file-defining-team-and-sealed
 title: 'The Flores File: Defining "Team" and "Sealed"'
 published: '2005-03-11'
 column_slug: event-coverage

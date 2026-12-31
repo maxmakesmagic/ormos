@@ -2,7 +2,6 @@
 id: 0bdxk5xg
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-07-31'
 column_slug: null

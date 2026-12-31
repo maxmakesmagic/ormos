@@ -2,7 +2,6 @@
 id: 8b2s2wsk
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-01-08'
 column_slug: null

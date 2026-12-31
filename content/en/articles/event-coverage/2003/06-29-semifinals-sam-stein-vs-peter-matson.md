@@ -2,7 +2,6 @@
 id: 9rkkf8d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-semifinals-sam-stein-vs-peter-matson
 title: 'Semifinals: Sam Stein vs. Peter Matson'
 published: '2003-06-29'
 column_slug: event-coverage

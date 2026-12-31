@@ -2,7 +2,6 @@
 id: 7qvp8scr
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-7-standings
 title: Magic Online Championship Round 7 Standings
 published: '2013-02-22'
 column_slug: null

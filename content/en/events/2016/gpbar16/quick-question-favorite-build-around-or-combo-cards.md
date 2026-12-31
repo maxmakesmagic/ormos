@@ -2,7 +2,6 @@
 id: 6j2jr5r3
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/quick-question-favorite-build-around-or-combo-cards
 title: 'Quick Question: Favorite Build-Around or Combo Cards?'
 published: '2016-04-17'
 column_slug: null

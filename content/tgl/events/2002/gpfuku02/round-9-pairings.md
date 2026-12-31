@@ -2,7 +2,6 @@
 id: xgebp62m
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

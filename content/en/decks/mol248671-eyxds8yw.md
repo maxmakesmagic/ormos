@@ -2,7 +2,6 @@
 id: eyxds8yw
 kind: deck
 lang: en
-path: /en/decks/mol248671-eyxds8yw
 title: Magic Online Premier Event Top 8 Decklists (mol248671)
 published: null
 event_code: null

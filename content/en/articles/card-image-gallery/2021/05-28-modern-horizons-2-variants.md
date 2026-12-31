@@ -2,7 +2,6 @@
 id: fe0k7ap2
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/05-28-modern-horizons-2-variants
 title: Modern Horizons 2 Variants
 published: '2021-05-28'
 column_slug: card-image-gallery

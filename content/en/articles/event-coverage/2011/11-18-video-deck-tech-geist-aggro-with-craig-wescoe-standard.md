@@ -2,7 +2,6 @@
 id: 3jx42f03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-video-deck-tech-geist-aggro-with-craig-wescoe-standard
 title: 'Video Deck Tech: Geist Aggro with Craig Wescoe (Standard)'
 published: '2011-11-18'
 column_slug: event-coverage

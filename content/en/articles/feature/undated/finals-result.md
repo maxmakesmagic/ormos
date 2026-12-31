@@ -2,7 +2,6 @@
 id: whjwkqgf
 kind: article
 lang: en
-path: /en/articles/feature/undated/finals-result
 title: Finals Result
 published: null
 column_slug: feature

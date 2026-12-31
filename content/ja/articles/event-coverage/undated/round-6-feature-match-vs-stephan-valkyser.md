@@ -2,7 +2,6 @@
 id: 6tetwv3k
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-6-feature-match-vs-stephan-valkyser
 title: 'Round 6 Feature Match: 森勝洋 VS Stephan Valkyser'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r66grtx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-draft-2-antonino-de-rosa
 title: 'Draft 2: Antonino De Rosa'
 published: '2002-02-24'
 column_slug: event-coverage

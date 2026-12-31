@@ -2,7 +2,6 @@
 id: pgvyg0dp
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-16-avacyn-restored-preview-soulbond
 title: 'Avacyn Restored Preview: Soulbond'
 published: '2012-04-16'
 column_slug: feature

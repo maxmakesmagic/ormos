@@ -2,7 +2,6 @@
 id: bpa3gtk3
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/01-10-round-12-results
 title: ROUND 12 RESULTS
 published: '2016-01-10'
 column_slug: event-coverage

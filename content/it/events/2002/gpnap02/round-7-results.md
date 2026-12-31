@@ -2,7 +2,6 @@
 id: qdbbn7yp
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

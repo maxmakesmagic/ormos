@@ -2,7 +2,6 @@
 id: tc0zqbq3
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-29-beckett-magic-the-gathering-issue-3
 title: 'Beckett Magic: The Gathering Issue 3'
 published: '2005-09-29'
 column_slug: feature

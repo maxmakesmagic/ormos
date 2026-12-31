@@ -2,7 +2,6 @@
 id: 4zgdfqsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-day-2-player-list
 title: Day 2 Player List
 published: '2007-11-04'
 column_slug: event-coverage

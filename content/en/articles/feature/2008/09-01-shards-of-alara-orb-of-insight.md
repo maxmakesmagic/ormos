@@ -2,7 +2,6 @@
 id: 3dadecg9
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-shards-of-alara-orb-of-insight
 title: Shards of Alara Orb of Insight
 published: '2008-09-01'
 column_slug: feature

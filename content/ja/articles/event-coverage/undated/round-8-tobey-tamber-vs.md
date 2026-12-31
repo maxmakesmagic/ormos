@@ -2,7 +2,6 @@
 id: 5a1kjvm8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-8-tobey-tamber-vs
 title: 'Round 8: Tobey Tamber vs. 藤田剛史'
 published: null
 column_slug: event-coverage

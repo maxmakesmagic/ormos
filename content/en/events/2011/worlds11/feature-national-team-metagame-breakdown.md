@@ -2,7 +2,6 @@
 id: xdvapynf
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-national-team-metagame-breakdown
 title: 'Feature: National Team Metagame Breakdown'
 published: '2011-11-19'
 column_slug: null

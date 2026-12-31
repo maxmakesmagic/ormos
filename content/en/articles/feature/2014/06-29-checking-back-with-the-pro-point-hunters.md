@@ -2,7 +2,6 @@
 id: 70xd0q7m
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-checking-back-with-the-pro-point-hunters
 title: Checking Back with the Pro Point Hunters
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q8x0wfan
 kind: event
 lang: de
-path: /de/events/2006/ptkob06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

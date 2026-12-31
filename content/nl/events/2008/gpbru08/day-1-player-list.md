@@ -2,7 +2,6 @@
 id: vwskr83x
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9gwer47z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-round-10-feature-match-15-martin-juza-vs-joel-calafell
 title: Round 10 Feature Match – (15) Martin Juza vs. Joel Calafell
 published: '2014-01-19'
 column_slug: event-coverage

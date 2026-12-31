@@ -2,7 +2,6 @@
 id: 80c1f284
 kind: story
 lang: en
-path: /story/planes/kaladesh
 title: Kaladesh
 published: null
 authors: []

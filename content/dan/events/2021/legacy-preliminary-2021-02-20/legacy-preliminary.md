@@ -2,7 +2,6 @@
 id: wqmsb6ky
 kind: event
 lang: dan
-path: /dan/events/2021/legacy-preliminary-2021-02-20/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-02-20'
 column_slug: null

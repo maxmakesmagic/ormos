@@ -2,7 +2,6 @@
 id: a7thve5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-worlds-2009-round-6-no-wrong-questions
 title: 'Worlds 2009 Round 6: No Wrong Questions'
 published: '2009-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6af8v4qp
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-9-pairings-blue
 title: Grand Prix Lisbon 05 - Round 9 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: thz0961n
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-3-blue-results
 title: Grand Prix Lisbon Round 3 Blue Results
 published: '2012-12-01'
 column_slug: null

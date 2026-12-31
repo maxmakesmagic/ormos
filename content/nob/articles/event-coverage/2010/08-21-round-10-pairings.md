@@ -2,7 +2,6 @@
 id: n18e3085
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-21-round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

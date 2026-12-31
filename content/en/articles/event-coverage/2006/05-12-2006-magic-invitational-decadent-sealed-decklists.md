@@ -2,7 +2,6 @@
 id: t8j2hvjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-2006-magic-invitational-decadent-sealed-decklists
 title: 2006 Magic Invitational Decadent Sealed Decklists
 published: '2006-05-12'
 column_slug: event-coverage

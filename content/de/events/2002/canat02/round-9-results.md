@@ -2,7 +2,6 @@
 id: j62tcn9j
 kind: event
 lang: de
-path: /de/events/2002/canat02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

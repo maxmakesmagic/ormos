@@ -2,7 +2,6 @@
 id: s37jz53k
 kind: event
 lang: it
-path: /it/events/2003/ptchi03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

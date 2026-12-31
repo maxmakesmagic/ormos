@@ -2,7 +2,6 @@
 id: samw8agc
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2011/04-11-draft-simulator-04-11-2011
 title: 'Draft Simulator: 04/11/2011'
 published: '2011-04-11'
 column_slug: draft-simulator

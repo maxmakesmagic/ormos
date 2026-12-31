@@ -2,7 +2,6 @@
 id: rm03hg81
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-20-blue-black-block-control
 title: Blue-Black Block Control
 published: '2011-05-20'
 column_slug: daily-deck

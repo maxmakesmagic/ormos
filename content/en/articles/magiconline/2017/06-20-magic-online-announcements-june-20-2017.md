@@ -2,7 +2,6 @@
 id: ckaqhg6z
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/06-20-magic-online-announcements-june-20-2017
 title: Magic Online Announcements June 20, 2017
 published: '2017-06-20'
 column_slug: magiconline

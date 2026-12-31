@@ -2,7 +2,6 @@
 id: apngj922
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-03-who-gets-the-axe
 title: Who Gets the Axe?
 published: '2015-09-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 89az1w74
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

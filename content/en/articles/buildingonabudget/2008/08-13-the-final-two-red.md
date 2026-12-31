@@ -2,7 +2,6 @@
 id: 8sbcy3dp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/08-13-the-final-two-red
 title: 'The Final Two: Red!'
 published: '2008-08-13'
 column_slug: buildingonabudget

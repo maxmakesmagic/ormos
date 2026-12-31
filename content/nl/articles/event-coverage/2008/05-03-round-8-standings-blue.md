@@ -2,7 +2,6 @@
 id: 8bs6t73m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

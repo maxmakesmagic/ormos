@@ -2,7 +2,6 @@
 id: 9crncngt
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-3-results-green-bracket
 title: 'Round 3: Results (Green Bracket)'
 published: null
 column_slug: null

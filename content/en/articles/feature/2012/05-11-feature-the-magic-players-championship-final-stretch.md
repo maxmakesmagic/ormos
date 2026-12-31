@@ -2,7 +2,6 @@
 id: k7peszhx
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-feature-the-magic-players-championship-final-stretch
 title: 'Feature: The Magic Players Championship Final Stretch'
 published: '2012-05-11'
 column_slug: feature

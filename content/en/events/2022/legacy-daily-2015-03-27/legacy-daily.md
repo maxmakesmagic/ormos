@@ -2,7 +2,6 @@
 id: h32bwes0
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-03-27/legacy-daily
 title: Legacy Daily
 published: '2015-03-27'
 column_slug: null

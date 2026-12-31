@@ -2,7 +2,6 @@
 id: ds34084h
 kind: event
 lang: en
-path: /en/events/2007/ptval07/video-deck-techs
 title: Video Deck Techs
 published: null
 column_slug: null

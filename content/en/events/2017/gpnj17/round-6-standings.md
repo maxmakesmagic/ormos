@@ -2,7 +2,6 @@
 id: 7r7vb990
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-03-11'
 column_slug: null

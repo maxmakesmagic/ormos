@@ -2,7 +2,6 @@
 id: 6cjcntvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-feature-forget-about-drafting-the-shardslets-talk-about-alara
 title: '2008 Worlds Feature: Forget About Drafting the Shards—Let’s Talk About Alara'
 published: '2008-12-12'
 column_slug: event-coverage

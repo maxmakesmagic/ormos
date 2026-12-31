@@ -2,7 +2,6 @@
 id: 21cqgsx5
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-30-grand-prix-yokohama-event-information
 title: Grand Prix Yokohama Event Information
 published: '2012-04-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x6av8bf5
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-10-pairings
 title: Round 10 Pairings
 published: '2009-07-18'
 column_slug: null

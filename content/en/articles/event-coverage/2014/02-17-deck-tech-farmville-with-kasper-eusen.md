@@ -2,7 +2,6 @@
 id: s2m4645p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-17-deck-tech-farmville-with-kasper-eusen
 title: 'Deck Tech: Farmville with Kasper Eusen'
 published: '2014-02-17'
 column_slug: event-coverage

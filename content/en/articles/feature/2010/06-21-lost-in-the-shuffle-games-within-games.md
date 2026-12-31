@@ -2,7 +2,6 @@
 id: a5nvtayr
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-21-lost-in-the-shuffle-games-within-games
 title: 'Lost in the Shuffle: Games Within Games'
 published: '2010-06-21'
 column_slug: feature

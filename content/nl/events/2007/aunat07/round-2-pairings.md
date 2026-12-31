@@ -2,7 +2,6 @@
 id: gre6t9nb
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

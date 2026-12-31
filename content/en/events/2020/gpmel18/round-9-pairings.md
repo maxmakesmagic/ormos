@@ -2,7 +2,6 @@
 id: zwyej8y9
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fsxtcb5c
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/12-30-i-choose-to-fly
 title: I Choose To Fly!
 published: '2003-12-30'
 column_slug: seriousfun

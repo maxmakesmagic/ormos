@@ -2,7 +2,6 @@
 id: qb6b5hk8
 kind: article
 lang: en
-path: /en/articles/announcements/2022/12-13-march-of-the-machine-arrives-in-2023
 title: March of the Machine Arrives in 2023
 published: '2022-12-13'
 column_slug: announcements

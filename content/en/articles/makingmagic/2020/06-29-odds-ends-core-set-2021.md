@@ -2,7 +2,6 @@
 id: veh0718t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/06-29-odds-ends-core-set-2021
 title: 'Odds & Ends: Core Set 2021'
 published: '2020-06-29'
 column_slug: makingmagic

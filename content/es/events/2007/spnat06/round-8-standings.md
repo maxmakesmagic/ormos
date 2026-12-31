@@ -2,7 +2,6 @@
 id: p7vwv3ds
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

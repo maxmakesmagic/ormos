@@ -2,7 +2,6 @@
 id: 88gfzebv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-osaka-coverage
 title: Pro Tour Osaka Coverage
 published: null
 column_slug: event-coverage

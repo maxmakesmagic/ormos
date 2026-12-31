@@ -2,7 +2,6 @@
 id: mwekse4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mwekse4w
 title: Untitled document
 published: null
 column_slug: event-coverage

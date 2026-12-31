@@ -2,7 +2,6 @@
 id: kyxkppp3
 kind: event
 lang: dan
-path: /dan/events/2015/gpmia15/additional-gp-miami-day-2-exemplars
 title: Additional GP Miami Day 2 Exemplars
 published: '2015-03-09'
 column_slug: null

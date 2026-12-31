@@ -2,7 +2,6 @@
 id: tba21dm8
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-03-decks-of-the-week-5-3-2013
 title: 'Decks of the Week: 5/3/2013'
 published: '2013-05-03'
 column_slug: feature

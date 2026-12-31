@@ -2,7 +2,6 @@
 id: rnrv4sx9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-us-nationals-2000
 title: Photo Coverage of US Nationals 2000
 published: '2000-01-01'
 column_slug: feature

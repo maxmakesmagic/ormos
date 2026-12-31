@@ -2,7 +2,6 @@
 id: hxrgrs4p
 kind: event
 lang: en
-path: /en/events/2021/vintage-champ-qual-2014-08-24/vintage-champ-qual
 title: Vintage Champ Qual
 published: '2014-08-24'
 column_slug: null

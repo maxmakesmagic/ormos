@@ -2,7 +2,6 @@
 id: q0hyyxj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-the-rookies-race
 title: The Rookies' Race
 published: '2003-05-09'
 column_slug: event-coverage

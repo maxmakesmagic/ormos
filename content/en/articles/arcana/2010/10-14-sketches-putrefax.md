@@ -2,7 +2,6 @@
 id: cn4yape2
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-14-sketches-putrefax
 title: 'Sketches: Putrefax'
 published: '2010-10-14'
 column_slug: arcana

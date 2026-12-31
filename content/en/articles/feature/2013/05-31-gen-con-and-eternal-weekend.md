@@ -2,7 +2,6 @@
 id: 27ezceps
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-31-gen-con-and-eternal-weekend
 title: Gen Con and Eternal Weekend
 published: '2013-05-31'
 column_slug: feature

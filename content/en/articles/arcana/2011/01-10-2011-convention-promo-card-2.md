@@ -2,7 +2,6 @@
 id: jc28w28q
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-10-2011-convention-promo-card-2
 title: 2011 Convention Promo Card
 published: '2011-01-10'
 column_slug: arcana

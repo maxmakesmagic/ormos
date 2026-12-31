@@ -2,7 +2,6 @@
 id: nk71fs5h
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/04-15-progenitor-simic
 title: Progenitor Simic
 published: '2013-04-15'
 column_slug: from-the-lab

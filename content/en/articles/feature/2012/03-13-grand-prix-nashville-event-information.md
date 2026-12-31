@@ -2,7 +2,6 @@
 id: yghjt7qw
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-13-grand-prix-nashville-event-information
 title: Grand Prix Nashville Event Information
 published: '2012-03-13'
 column_slug: feature

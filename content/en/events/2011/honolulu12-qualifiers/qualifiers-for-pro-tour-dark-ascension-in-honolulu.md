@@ -2,7 +2,6 @@
 id: 0qzwkqs1
 kind: event
 lang: en
-path: /en/events/2011/honolulu12-qualifiers/qualifiers-for-pro-tour-dark-ascension-in-honolulu
 title: Qualifiers for Pro Tour Dark Ascension in Honolulu
 published: null
 column_slug: null

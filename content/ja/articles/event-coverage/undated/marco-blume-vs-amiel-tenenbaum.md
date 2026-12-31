@@ -2,7 +2,6 @@
 id: ww8c64by
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/marco-blume-vs-amiel-tenenbaum
 title: '決勝: Marco Blume vs. Amiel Tenenbaum'
 published: null
 column_slug: event-coverage

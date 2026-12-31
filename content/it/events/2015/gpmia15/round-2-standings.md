@@ -2,7 +2,6 @@
 id: t7xcv5m5
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-03-07'
 column_slug: null

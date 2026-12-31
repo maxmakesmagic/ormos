@@ -2,7 +2,6 @@
 id: 8zq3n6ht
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-11-jon-stern-vs-jasper-johnson-epstein
 title: 'ROUND 11: JON STERN VS. JASPER JOHNSON-EPSTEIN'
 published: '2014-05-25'
 column_slug: feature

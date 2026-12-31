@@ -2,7 +2,6 @@
 id: 63850hes
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8ee6861d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-katsuhiro-mori-vs-reiji-ando
 title: 'Round 13: Katsuhiro Mori vs. Reiji Ando'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fz9qdddb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-11-pairings
 title: Grand Prix Atlanta 2011 Round 11 Pairings
 published: '2011-01-23'
 column_slug: event-coverage

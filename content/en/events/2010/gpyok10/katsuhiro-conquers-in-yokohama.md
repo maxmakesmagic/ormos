@@ -2,7 +2,6 @@
 id: ap40cg0q
 kind: event
 lang: en
-path: /en/events/2010/gpyok10/katsuhiro-conquers-in-yokohama
 title: Katsuhiro Conquers in Yokohama
 published: '2010-03-21'
 column_slug: null

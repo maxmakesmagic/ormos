@@ -2,7 +2,6 @@
 id: 24q2mqsb
 kind: event
 lang: en
-path: /en/events/2014/eternal13vintage/eternal-championships-2013-round-2-results
 title: Eternal Championships 2013 Round 2 Results
 published: '2013-11-03'
 column_slug: null

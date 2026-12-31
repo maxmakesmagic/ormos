@@ -2,7 +2,6 @@
 id: 1nj9exgb
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-01-11'
 column_slug: null

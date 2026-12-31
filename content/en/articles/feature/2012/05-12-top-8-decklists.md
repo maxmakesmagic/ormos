@@ -2,7 +2,6 @@
 id: 23zqnppp
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-12-top-8-decklists
 title: Top 8 Decklists
 published: '2012-05-12'
 column_slug: feature

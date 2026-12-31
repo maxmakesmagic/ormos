@@ -2,7 +2,6 @@
 id: bs3nqctm
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-7-match-of-the-mimic
 title: 'Round 7: Match of the Mimic'
 published: null
 column_slug: null

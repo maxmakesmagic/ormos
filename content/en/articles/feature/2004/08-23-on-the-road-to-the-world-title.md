@@ -2,7 +2,6 @@
 id: v042pfj5
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-on-the-road-to-the-world-title
 title: On The Road To The World Title
 published: '2004-08-23'
 column_slug: feature

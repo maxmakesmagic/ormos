@@ -2,7 +2,6 @@
 id: e1zqgmxb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/01-24-now-morn-ever
 title: Now Morn Ever
 published: '2008-01-24'
 column_slug: houseofcards

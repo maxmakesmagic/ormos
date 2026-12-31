@@ -2,7 +2,6 @@
 id: 63qdgye5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-deck-tech-top-8-team-constructed-decks
 title: 'Deck Tech: Top 8 Team Constructed Decks'
 published: '2012-08-18'
 column_slug: event-coverage

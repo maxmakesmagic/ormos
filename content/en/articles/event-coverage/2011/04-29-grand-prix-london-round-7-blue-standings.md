@@ -2,7 +2,6 @@
 id: grs8mzg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-7-blue-standings
 title: Grand Prix London Round 7 Blue Standings
 published: '2011-04-29'
 column_slug: event-coverage

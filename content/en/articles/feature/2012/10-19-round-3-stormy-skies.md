@@ -2,7 +2,6 @@
 id: jt1yrsvm
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-3-stormy-skies
 title: 'Round 3: Stormy Skies'
 published: '2012-10-19'
 column_slug: feature

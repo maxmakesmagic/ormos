@@ -2,7 +2,6 @@
 id: tb58etry
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-early-september-2009-update-bulletin-3
 title: Early September 2009 Update Bulletin
 published: '2009-09-03'
 column_slug: feature

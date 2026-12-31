@@ -2,7 +2,6 @@
 id: 527c15f4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-deck-tech-uwr-delver
 title: 'Video Deck Tech: UWR Delver'
 published: '2012-10-19'
 column_slug: event-coverage

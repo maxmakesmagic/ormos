@@ -2,7 +2,6 @@
 id: 06fe4097
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-22-results
 title: Round 22 Results
 published: null
 column_slug: null

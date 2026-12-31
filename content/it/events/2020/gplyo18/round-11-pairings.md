@@ -2,7 +2,6 @@
 id: qj9n8wbs
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-02-14'
 column_slug: null

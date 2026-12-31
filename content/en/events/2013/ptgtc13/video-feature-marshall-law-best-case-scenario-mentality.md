@@ -2,7 +2,6 @@
 id: ny729x5j
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-marshall-law-best-case-scenario-mentality
 title: 'Video Feature: Marshall Law - "Best Case Scenario Mentality"'
 published: '2013-02-15'
 column_slug: null

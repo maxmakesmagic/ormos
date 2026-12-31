@@ -2,7 +2,6 @@
 id: 1kf4nr9x
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

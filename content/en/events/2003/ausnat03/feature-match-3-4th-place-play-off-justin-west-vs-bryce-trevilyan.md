@@ -2,7 +2,6 @@
 id: m3kvrjg2
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-3-4th-place-play-off-justin-west-vs-bryce-trevilyan
 title: 'Feature Match 3/4th place play off: Justin West vs Bryce Trevilyan'
 published: null
 column_slug: null

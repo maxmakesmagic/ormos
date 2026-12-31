@@ -2,7 +2,6 @@
 id: yzvvag7m
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

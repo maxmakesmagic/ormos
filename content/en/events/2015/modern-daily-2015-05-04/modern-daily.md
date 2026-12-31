@@ -2,7 +2,6 @@
 id: kv96g32n
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-05-04/modern-daily
 title: Modern Daily
 published: '2015-05-04'
 column_slug: null

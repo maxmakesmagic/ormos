@@ -2,7 +2,6 @@
 id: 8a78van2
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-7-choose-your-own-adventure
 title: 'Round 7: Choose Your Own Adventure'
 published: null
 column_slug: null

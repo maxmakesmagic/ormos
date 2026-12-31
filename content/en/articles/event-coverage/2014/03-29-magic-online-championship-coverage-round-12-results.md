@@ -2,7 +2,6 @@
 id: g5bt85h2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-coverage-round-12-results
 title: Magic Online Championship Coverage Round 12 Results
 published: '2014-03-29'
 column_slug: event-coverage

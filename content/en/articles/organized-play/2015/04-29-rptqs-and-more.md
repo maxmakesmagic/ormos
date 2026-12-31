@@ -2,7 +2,6 @@
 id: herdrhaz
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/04-29-rptqs-and-more
 title: RPTQs and More!
 published: '2015-04-29'
 column_slug: organized-play

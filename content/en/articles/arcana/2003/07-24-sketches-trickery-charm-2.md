@@ -2,7 +2,6 @@
 id: t6c8kkf1
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-24-sketches-trickery-charm-2
 title: 'Sketches: Trickery Charm'
 published: '2003-07-24'
 column_slug: arcana

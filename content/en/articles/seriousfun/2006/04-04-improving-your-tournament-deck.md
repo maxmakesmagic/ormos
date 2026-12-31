@@ -2,7 +2,6 @@
 id: hc744kvx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/04-04-improving-your-tournament-deck
 title: Improving Your Tournament Deck
 published: '2006-04-04'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: keaf0jf7
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-deck-tech-trading-post-with-peter-vieren
 title: 'Video Deck Tech: Trading Post with Peter Vieren'
 published: '2012-08-17'
 column_slug: null

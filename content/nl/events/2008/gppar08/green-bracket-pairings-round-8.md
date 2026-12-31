@@ -2,7 +2,6 @@
 id: 6ypztbj7
 kind: event
 lang: nl
-path: /nl/events/2008/gppar08/green-bracket-pairings-round-8
 title: 'Green Bracket: Pairings Round 8'
 published: '2008-10-18'
 column_slug: null

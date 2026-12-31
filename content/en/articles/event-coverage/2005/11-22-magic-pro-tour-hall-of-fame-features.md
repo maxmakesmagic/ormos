@@ -2,7 +2,6 @@
 id: z22jtp79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-22-magic-pro-tour-hall-of-fame-features
 title: Magic Pro Tour Hall of Fame Features
 published: '2005-11-22'
 column_slug: event-coverage

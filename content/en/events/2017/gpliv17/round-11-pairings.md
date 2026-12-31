@@ -2,7 +2,6 @@
 id: 98n3nqee
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-10-29'
 column_slug: null

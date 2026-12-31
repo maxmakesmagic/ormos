@@ -2,7 +2,6 @@
 id: cpk00qqp
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-02-01'
 column_slug: null

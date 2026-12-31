@@ -2,7 +2,6 @@
 id: 647e03y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-09-semifinals-shots-from-the-gassy-knoll
 title: 'Semifinals: Shots from the Gassy Knoll'
 published: '2007-12-09'
 column_slug: event-coverage

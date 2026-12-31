@@ -2,7 +2,6 @@
 id: pjpmvccg
 kind: article
 lang: en
-path: /en/articles/decks/2015/09-13-zac-elsiks-lantern-control
 title: Zac Elsik's Lantern Control
 published: '2015-09-13'
 column_slug: decks

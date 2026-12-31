@@ -2,7 +2,6 @@
 id: 5ejq31g1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-16-round-12-standings
 title: Round 12 Standings
 published: '2008-03-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2qeeddck
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/10-gary-wise-vs-matthew-cory
 title: 'ラウンド 10: Gary Wise vs. Matthew Cory'
 published: null
 column_slug: null

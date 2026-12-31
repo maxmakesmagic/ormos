@@ -2,7 +2,6 @@
 id: rw7fk21f
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-27-guidelines-for-the-plays-the-thing-submissions
 title: Guidelines for The Play’s The Thing Submissions
 published: '2005-09-27'
 column_slug: feature

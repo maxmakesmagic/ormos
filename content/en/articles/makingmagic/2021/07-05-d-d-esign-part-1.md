@@ -2,7 +2,6 @@
 id: 7ytwy75p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/07-05-d-d-esign-part-1
 title: D&D-esign, Part 1
 published: '2021-07-05'
 column_slug: makingmagic

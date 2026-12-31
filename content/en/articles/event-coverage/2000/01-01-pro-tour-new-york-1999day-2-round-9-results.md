@@ -2,7 +2,6 @@
 id: sjfr92b7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999day-2-round-9-results
 title: Pro Tour-New York 1999Day 2 Round 9 Results
 published: '2000-01-01'
 column_slug: event-coverage

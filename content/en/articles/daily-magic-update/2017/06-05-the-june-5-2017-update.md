@@ -2,7 +2,6 @@
 id: rb1xfem7
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/06-05-the-june-5-2017-update
 title: The June 5, 2017 Update
 published: '2017-06-05'
 column_slug: daily-magic-update

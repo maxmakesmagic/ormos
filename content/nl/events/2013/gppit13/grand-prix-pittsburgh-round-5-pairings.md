@@ -2,7 +2,6 @@
 id: 1axcj1x4
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-5-pairings
 title: Grand Prix Pittsburgh Round 5 Pairings
 published: '2013-03-23'
 column_slug: null

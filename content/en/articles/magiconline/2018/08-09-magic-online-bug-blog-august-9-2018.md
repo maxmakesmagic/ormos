@@ -2,7 +2,6 @@
 id: z5d746ey
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-09-magic-online-bug-blog-august-9-2018
 title: Magic Online Bug Blog August 9, 2018
 published: '2018-08-09'
 column_slug: magiconline

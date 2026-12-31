@@ -2,7 +2,6 @@
 id: d9mms8gh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-09-grand-prix-richmond-coverage-round-15-standings
 title: Grand Prix Richmond Coverage Round 15 Standings
 published: '2014-03-09'
 column_slug: daily-deck

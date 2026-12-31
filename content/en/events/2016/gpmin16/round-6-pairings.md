@@ -2,7 +2,6 @@
 id: wy6h9m2g
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-05-28'
 column_slug: null

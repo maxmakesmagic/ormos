@@ -2,7 +2,6 @@
 id: w087kres
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/06-10-june-july-and-august-grand-prix-abound
 title: June, July, and August Grand Prix Abound!
 published: '2015-06-10'
 column_slug: organized-play

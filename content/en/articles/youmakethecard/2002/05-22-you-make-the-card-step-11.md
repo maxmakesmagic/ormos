@@ -2,7 +2,6 @@
 id: 9n77f6qs
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/05-22-you-make-the-card-step-11
 title: You Make The Card - Step 11
 published: '2002-05-22'
 column_slug: youmakethecard

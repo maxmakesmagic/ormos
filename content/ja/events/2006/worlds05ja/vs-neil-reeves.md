@@ -2,7 +2,6 @@
 id: vspg500g
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-neil-reeves
 title: '団体戦決勝: 大礒 正嗣(広島) vs. Neil Reeves(アメリカ)'
 published: null
 column_slug: null

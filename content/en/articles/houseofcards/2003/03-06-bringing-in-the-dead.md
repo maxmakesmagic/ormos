@@ -2,7 +2,6 @@
 id: 4ksckhze
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/03-06-bringing-in-the-dead
 title: Bringing In the Dead
 published: '2003-03-06'
 column_slug: houseofcards

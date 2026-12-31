@@ -2,7 +2,6 @@
 id: 40h27bhn
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-07-23'
 column_slug: null

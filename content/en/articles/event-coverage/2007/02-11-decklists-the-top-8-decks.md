@@ -2,7 +2,6 @@
 id: 6nbv10rp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2007-02-11'
 column_slug: event-coverage

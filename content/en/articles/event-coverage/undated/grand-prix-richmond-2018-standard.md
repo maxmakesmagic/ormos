@@ -2,7 +2,6 @@
 id: r1hfn08d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-richmond-2018-standard
 title: Grand Prix Richmond 2018 (Standard)
 published: null
 column_slug: event-coverage

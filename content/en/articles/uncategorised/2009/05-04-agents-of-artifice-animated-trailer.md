@@ -2,7 +2,6 @@
 id: b17b75ns
 kind: article
 lang: en
-path: /en/articles/uncategorised/2009/05-04-agents-of-artifice-animated-trailer
 title: Agents of Artifice Animated Trailer
 published: '2009-05-04'
 column_slug: uncategorised

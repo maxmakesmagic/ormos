@@ -2,7 +2,6 @@
 id: spt143yg
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/7-vs-jose-barbero-2
 title: 'ラウンド 7: 藤田 剛史 vs. Jose Barbero'
 published: null
 column_slug: null

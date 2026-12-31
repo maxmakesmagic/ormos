@@ -2,7 +2,6 @@
 id: g14k5jps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-draft-2-pods
 title: Draft 2 Pods
 published: '2003-01-17'
 column_slug: event-coverage

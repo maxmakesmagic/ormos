@@ -2,7 +2,6 @@
 id: 8wses192
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-24-core-set-constructed-premier-63643709
 title: 'Core Set Constructed Premier #63643709'
 published: '2009-10-24'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 5zrdgxr9
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/11-06-the-legendary-characters-of-commander-legends-part-2
 title: The Legendary Characters of Commander Legends, Part 2
 published: '2020-11-06'
 column_slug: card-preview

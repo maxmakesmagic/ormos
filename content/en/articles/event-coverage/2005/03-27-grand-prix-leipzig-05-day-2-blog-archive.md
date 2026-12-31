@@ -2,7 +2,6 @@
 id: 64ewphav
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-day-2-blog-archive
 title: Grand Prix Leipzig 05 - Day 2 Blog Archive
 published: '2005-03-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8hxs1rkj
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/01-07-crux-of-fate
 title: Crux of Fate
 published: '2015-01-07'
 column_slug: wallpapers

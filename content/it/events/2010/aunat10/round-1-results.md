@@ -2,7 +2,6 @@
 id: phj69sbd
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-1-results
 title: Round 1 Results
 published: '2010-07-23'
 column_slug: null

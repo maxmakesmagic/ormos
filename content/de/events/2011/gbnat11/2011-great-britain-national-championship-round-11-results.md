@@ -2,7 +2,6 @@
 id: br74v9pk
 kind: event
 lang: de
-path: /de/events/2011/gbnat11/2011-great-britain-national-championship-round-11-results
 title: 2011 Great Britain National Championship - Round 11 Results
 published: '2011-08-20'
 column_slug: null

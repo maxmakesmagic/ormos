@@ -2,7 +2,6 @@
 id: w1zrdamw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-xavier-curto-vives-top-8-profile
 title: Xavier Curto Vives Top 8 Profile
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 08gqn35v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-9-pairings
 title: Round 9 Pairings
 published: '2002-02-24'
 column_slug: event-coverage

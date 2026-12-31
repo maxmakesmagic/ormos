@@ -2,7 +2,6 @@
 id: wgdff7js
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-tsuyoshi-douyama-vs-masahiko-morita
 title: 'Round 12: Tsuyoshi Douyama vs. Masahiko Morita'
 published: null
 column_slug: event-coverage

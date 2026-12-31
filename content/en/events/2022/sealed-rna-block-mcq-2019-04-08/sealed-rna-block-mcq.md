@@ -2,7 +2,6 @@
 id: 3sttrhy2
 kind: event
 lang: en
-path: /en/events/2022/sealed-rna-block-mcq-2019-04-08/sealed-rna-block-mcq
 title: Sealed RNA Block MCQ
 published: '2019-04-08'
 column_slug: null

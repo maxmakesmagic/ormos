@@ -2,7 +2,6 @@
 id: tx64bdzy
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-15-magic-online-announcements-march-15-2016
 title: Magic Online Announcements March 15, 2016
 published: '2016-03-15'
 column_slug: magiconline

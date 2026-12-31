@@ -2,7 +2,6 @@
 id: z42kdj6x
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-02-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fz16cvr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-30-red-deck-wins
 title: Red Deck Wins
 published: '2010-04-30'
 column_slug: daily-deck

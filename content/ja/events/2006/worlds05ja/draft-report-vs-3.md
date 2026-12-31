@@ -2,7 +2,6 @@
 id: ef1ddqhz
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-vs-3
 title: 'Draft Report: 日本代表 vs. ポルトガル代表'
 published: null
 column_slug: null

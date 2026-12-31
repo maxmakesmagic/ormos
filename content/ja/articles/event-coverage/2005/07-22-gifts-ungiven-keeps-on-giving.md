@@ -2,7 +2,6 @@
 id: 141n85p5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/07-22-gifts-ungiven-keeps-on-giving
 title: Gifts Ungiven Keeps on Giving
 published: '2005-07-22'
 column_slug: event-coverage

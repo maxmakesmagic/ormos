@@ -2,7 +2,6 @@
 id: zw3ryzc7
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-5-jin-okamoto-vs-kenji-sato
 title: 'Round 5: Jin Okamoto vs. Kenji Sato'
 published: null
 column_slug: null

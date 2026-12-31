@@ -2,7 +2,6 @@
 id: e3vjnx2y
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-3-results
 title: Grand Prix London Round 3 Results
 published: '2013-02-09'
 column_slug: null

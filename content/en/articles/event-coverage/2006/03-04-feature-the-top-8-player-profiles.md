@@ -2,7 +2,6 @@
 id: 6bcbnrn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2006-03-04'
 column_slug: event-coverage

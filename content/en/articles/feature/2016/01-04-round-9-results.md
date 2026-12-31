@@ -2,7 +2,6 @@
 id: hvp5c0hh
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-9-results
 title: Round 9 Results
 published: '2016-01-04'
 column_slug: feature

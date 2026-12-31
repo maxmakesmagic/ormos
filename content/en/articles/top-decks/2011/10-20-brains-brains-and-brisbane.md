@@ -2,7 +2,6 @@
 id: f5ayv48x
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/10-20-brains-brains-and-brisbane
 title: Brains! Brains! (and Brisbane)
 published: '2011-10-20'
 column_slug: top-decks

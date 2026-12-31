@@ -2,7 +2,6 @@
 id: gjaa4p47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-2003-pro-tour-venice-photo-coverage
 title: 2003 Pro Tour Venice Photo Coverage
 published: '2003-03-23'
 column_slug: event-coverage

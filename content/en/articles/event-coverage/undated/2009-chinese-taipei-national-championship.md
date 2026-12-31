@@ -2,7 +2,6 @@
 id: zf6kv542
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-chinese-taipei-national-championship
 title: 2009 Chinese Taipei National Championship
 published: null
 column_slug: event-coverage

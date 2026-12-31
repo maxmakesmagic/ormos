@@ -2,7 +2,6 @@
 id: qpchsrx9
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2009-season-gateway-1-winners
 title: The Limits 2009 Season Gateway 1 Winners
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bzjb6t5p
 kind: event
 lang: en
-path: /en/events/2014/ptm15/a-whole-new-world-standard-after-the-pro-tour
 title: A WHOLE NEW WORLD - STANDARD AFTER THE PRO TOUR
 published: '2014-08-03'
 column_slug: null

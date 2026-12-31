@@ -2,7 +2,6 @@
 id: r32efc09
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-28'
 column_slug: null

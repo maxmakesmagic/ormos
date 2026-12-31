@@ -2,7 +2,6 @@
 id: 7nmyf6ac
 kind: article
 lang: es
-path: /es/articles/academy/2006/07-15-gratificacion-instantanea
 title: Gratificación Instantánea
 published: '2006-07-15'
 column_slug: academy

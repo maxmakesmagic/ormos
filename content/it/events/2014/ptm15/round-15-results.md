@@ -2,7 +2,6 @@
 id: pqsvxtx5
 kind: event
 lang: it
-path: /it/events/2014/ptm15/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-08-02'
 column_slug: null

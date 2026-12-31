@@ -2,7 +2,6 @@
 id: e73dc75p
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

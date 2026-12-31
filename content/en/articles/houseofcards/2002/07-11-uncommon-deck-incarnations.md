@@ -2,7 +2,6 @@
 id: mav2f38k
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/07-11-uncommon-deck-incarnations
 title: Uncommon Deck Incarnations
 published: '2002-07-11'
 column_slug: houseofcards

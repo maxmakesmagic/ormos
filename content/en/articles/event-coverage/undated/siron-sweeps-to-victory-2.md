@@ -2,7 +2,6 @@
 id: zbpzbgdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/siron-sweeps-to-victory-2
 title: Siron Sweeps to Victory
 published: null
 column_slug: event-coverage

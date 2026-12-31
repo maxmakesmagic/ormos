@@ -2,7 +2,6 @@
 id: na2s9hfs
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-22-noland-control
 title: Noland Control
 published: '2010-11-22'
 column_slug: feature

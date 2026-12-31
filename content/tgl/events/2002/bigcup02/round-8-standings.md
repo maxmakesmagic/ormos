@@ -2,7 +2,6 @@
 id: 0axfq8ky
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

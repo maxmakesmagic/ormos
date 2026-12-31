@@ -2,7 +2,6 @@
 id: 576cy6b8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-28-blast-from-the-past
 title: Blast from the Past
 published: '2006-11-28'
 column_slug: arcana

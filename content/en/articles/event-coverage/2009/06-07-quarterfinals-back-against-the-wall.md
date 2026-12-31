@@ -2,7 +2,6 @@
 id: 3pa91wj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-quarterfinals-back-against-the-wall
 title: 'Quarterfinals: Back Against the Wall'
 published: '2009-06-07'
 column_slug: event-coverage

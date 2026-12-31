@@ -2,7 +2,6 @@
 id: k94pddnn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-12-standings
 title: Round 12 Standings
 published: '2005-08-13'
 column_slug: event-coverage

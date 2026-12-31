@@ -2,7 +2,6 @@
 id: mgsd89gc
 kind: event
 lang: en
-path: /en/events/2021/sealed-bfz-block-ptq-2015-11-23/sealed-bfz-block-ptq
 title: Sealed BFZ Block PTQ
 published: '2015-11-23'
 column_slug: null

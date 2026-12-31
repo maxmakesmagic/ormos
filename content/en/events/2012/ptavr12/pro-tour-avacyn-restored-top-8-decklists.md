@@ -2,7 +2,6 @@
 id: q7bmp57n
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/pro-tour-avacyn-restored-top-8-decklists
 title: Pro Tour Avacyn Restored Top 8 Decklists
 published: '2012-05-12'
 column_slug: null

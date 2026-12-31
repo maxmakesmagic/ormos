@@ -2,7 +2,6 @@
 id: 46eh2tag
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2002/09-27-scs-artificial-evolution
 title: 'SCS: Artificial Evolution'
 published: '2002-09-27'
 column_slug: singlecardstrategies

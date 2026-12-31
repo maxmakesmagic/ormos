@@ -2,7 +2,6 @@
 id: mfjbgm4d
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-27-september-fnm-promo
 title: September FNM Promo
 published: '2014-06-27'
 column_slug: feature

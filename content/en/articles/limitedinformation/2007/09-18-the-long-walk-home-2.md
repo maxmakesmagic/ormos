@@ -2,7 +2,6 @@
 id: 9wgr7kcx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/09-18-the-long-walk-home-2
 title: The Long Walk Home
 published: '2007-09-18'
 column_slug: limitedinformation

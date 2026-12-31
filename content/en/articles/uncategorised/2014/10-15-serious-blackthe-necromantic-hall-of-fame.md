@@ -2,7 +2,6 @@
 id: 3w3g1pee
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-15-serious-blackthe-necromantic-hall-of-fame
 title: Serious Black—The Necromantic Hall of Fame
 published: '2014-10-15'
 column_slug: uncategorised

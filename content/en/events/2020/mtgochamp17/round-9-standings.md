@@ -2,7 +2,6 @@
 id: 4qs8sjvg
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2018-02-28'
 column_slug: null

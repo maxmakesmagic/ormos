@@ -2,7 +2,6 @@
 id: 4byhn8r1
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-03-11/standard-daily
 title: Standard Daily
 published: '2016-03-11'
 column_slug: null

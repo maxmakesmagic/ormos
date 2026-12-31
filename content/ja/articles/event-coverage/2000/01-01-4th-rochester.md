@@ -2,7 +2,6 @@
 id: 40tdd5ka
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-4th-rochester
 title: 4th Rochester:岡本尋
 published: '2000-01-01'
 column_slug: event-coverage

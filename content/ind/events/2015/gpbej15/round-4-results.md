@@ -2,7 +2,6 @@
 id: 6vhzbjk5
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-4-results
 title: Round 4 Results
 published: '2015-10-24'
 column_slug: null

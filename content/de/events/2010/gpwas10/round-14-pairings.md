@@ -2,7 +2,6 @@
 id: 8wgmv0qp
 kind: event
 lang: de
-path: /de/events/2010/gpwas10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-05-22'
 column_slug: null

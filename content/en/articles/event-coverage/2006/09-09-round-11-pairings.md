@@ -2,7 +2,6 @@
 id: wwaaad47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-09-round-11-pairings
 title: Round 11 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

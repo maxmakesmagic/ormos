@@ -2,7 +2,6 @@
 id: ydpsa7xj
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-ydpsa7xj
 title: Tournament Results & Decklists
 published: null
 event_code: null

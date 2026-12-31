@@ -2,7 +2,6 @@
 id: js85vps1
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-15-round-13-results
 title: ROUND 13 RESULTS
 published: '2015-11-15'
 column_slug: event-coverage

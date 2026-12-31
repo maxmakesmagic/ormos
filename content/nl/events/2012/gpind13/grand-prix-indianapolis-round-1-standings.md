@@ -2,7 +2,6 @@
 id: 9dxyzg0b
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-1-standings
 title: Grand Prix Indianapolis Round 1 Standings
 published: '2012-12-22'
 column_slug: null

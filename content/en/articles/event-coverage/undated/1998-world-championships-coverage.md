@@ -2,7 +2,6 @@
 id: mq99q3xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1998-world-championships-coverage
 title: 1998 World Championships Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gkne50qq
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-12-standings
 title: Round 12 Standings
 published: '2018-08-10'
 column_slug: null

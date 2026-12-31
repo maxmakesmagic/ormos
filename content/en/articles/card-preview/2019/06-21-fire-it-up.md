@@ -2,7 +2,6 @@
 id: 0nkrk4yj
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-21-fire-it-up
 title: Fire It Up
 published: '2019-06-21'
 column_slug: card-preview

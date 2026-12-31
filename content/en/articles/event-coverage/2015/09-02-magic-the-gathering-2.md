@@ -2,7 +2,6 @@
 id: dk1h1j3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-magic-the-gathering-2
 title: '| MAGIC: THE GATHERING'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: db8ectbk
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-11-bram-snepvangers-vs-chris-benafel
 title: 'Round 11: Bram Snepvangers vs. Chris Benafel'
 published: null
 column_slug: null

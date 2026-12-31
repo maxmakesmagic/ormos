@@ -2,7 +2,6 @@
 id: xz4nmjrz
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-8-pairings
 title: Grand Prix Santiago 2011 Round 8 Pairings
 published: '2011-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vzfnj5q1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-6-standings
 title: Round 6 Standings
 published: '2002-10-12'
 column_slug: event-coverage

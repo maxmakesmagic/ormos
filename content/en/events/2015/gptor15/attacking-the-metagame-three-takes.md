@@ -2,7 +2,6 @@
 id: 90c56ae7
 kind: event
 lang: en
-path: /en/events/2015/gptor15/attacking-the-metagame-three-takes
 title: Attacking the Metagame – Three Takes
 published: '2015-05-02'
 column_slug: null

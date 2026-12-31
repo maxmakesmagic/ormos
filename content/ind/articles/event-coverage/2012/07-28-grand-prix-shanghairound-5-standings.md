@@ -2,7 +2,6 @@
 id: t2kdnt64
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-5-standings
 title: Grand Prix ShanghaiRound 5 Standings
 published: '2012-07-28'
 column_slug: event-coverage

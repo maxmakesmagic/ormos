@@ -2,7 +2,6 @@
 id: vh1endmd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/04-20-parallel-design
 title: Parallel Design
 published: '2015-04-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: xjtb1d58
 kind: event
 lang: it
-path: /it/events/2002/pthou02/2002-pro-tour-houston-final-standings
 title: 2002 Pro Tour Houston Final Standings
 published: null
 column_slug: null

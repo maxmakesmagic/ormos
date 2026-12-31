@@ -2,7 +2,6 @@
 id: t5kbz75c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-seven-pairings-solomon-draft
 title: Round Seven Pairings (Solomon Draft)
 published: '2000-01-01'
 column_slug: event-coverage

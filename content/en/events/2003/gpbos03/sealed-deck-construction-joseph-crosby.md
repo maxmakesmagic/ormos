@@ -2,7 +2,6 @@
 id: agtc45sf
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/sealed-deck-construction-joseph-crosby
 title: Sealed Deck Construction- Joseph Crosby
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7j31g5bg
 kind: event
 lang: dan
-path: /dan/events/2006/canat06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

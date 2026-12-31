@@ -2,7 +2,6 @@
 id: 2zw9qghz
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-19-innistrad-playtest-names
 title: Innistrad Playtest Names
 published: '2011-10-19'
 column_slug: arcana

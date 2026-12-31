@@ -2,7 +2,6 @@
 id: p5f23qjh
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-15-results-6
 title: Round 15 Results
 published: null
 column_slug: null

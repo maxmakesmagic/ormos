@@ -2,7 +2,6 @@
 id: 0ef2gssd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-02-rw-heroic-from-pro-tour-journey-into-nyx
 title: RW Heroic from Pro Tour Journey into Nyx
 published: '2014-10-02'
 column_slug: daily-deck

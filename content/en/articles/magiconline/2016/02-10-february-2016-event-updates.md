@@ -2,7 +2,6 @@
 id: yw1fgfrw
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-10-february-2016-event-updates
 title: February 2016 Event Updates
 published: '2016-02-10'
 column_slug: magiconline

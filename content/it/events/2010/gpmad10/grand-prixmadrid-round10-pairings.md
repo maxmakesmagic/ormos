@@ -2,7 +2,6 @@
 id: kj5ay280
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round10-pairings
 title: 'Grand Prix–Madrid: Round10 Pairings'
 published: '2010-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4efb54qy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-rochester-draft-pods
 title: Rochester Draft Pods
 published: '2002-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r0y1a95a
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-01-amonkhet-rptq-decklists-buenos-aires
 title: Amonkhet RPTQ Decklists Buenos Aires
 published: '2017-03-01'
 column_slug: rptq-top-8-decklists

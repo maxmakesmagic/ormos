@@ -2,7 +2,6 @@
 id: j9bkgvb3
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-5-pairings-jeskai
 title: ROUND 5 PAIRINGS - JESKAI
 published: '2014-10-04'
 column_slug: null

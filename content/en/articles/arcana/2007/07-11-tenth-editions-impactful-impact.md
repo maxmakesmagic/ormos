@@ -2,7 +2,6 @@
 id: y9yc9sg6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-11-tenth-editions-impactful-impact
 title: Tenth Edition's Impactful Impact
 published: '2007-07-11'
 column_slug: arcana

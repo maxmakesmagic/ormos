@@ -2,7 +2,6 @@
 id: q5q8hpxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-christian-luehrs-germany-vs-alex-shvartsman-usa
 title: 'Round 3 Feature Match: Christian Luehrs (Germany) vs. Alex Shvartsman (USA)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1x1txewz
 kind: event
 lang: it
-path: /it/events/2012/tpc12/cube-draft-pods
 title: Cube Draft Pods
 published: null
 column_slug: null

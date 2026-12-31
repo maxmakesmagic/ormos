@@ -2,7 +2,6 @@
 id: 2ah9rv90
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-saturday-9-29-a-m-the-legacy-format-in-32-sentences
 title: Saturday, 9:29 a.m. – The Legacy Format in 32 Sentences
 published: '2014-02-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 64g8hhbn
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-14-feature-match
 title: ROUND 14 FEATURE MATCH
 published: '2014-10-12'
 column_slug: null

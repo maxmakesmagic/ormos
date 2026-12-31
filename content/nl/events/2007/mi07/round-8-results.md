@@ -2,7 +2,6 @@
 id: 0p7p3ap0
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

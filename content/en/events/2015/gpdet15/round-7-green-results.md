@@ -2,7 +2,6 @@
 id: pj3zb467
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-7-green-results
 title: ROUND 7 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

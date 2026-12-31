@@ -2,7 +2,6 @@
 id: 9g84415j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-quick-question-1-what-are-the-top-decks-in-modern
 title: 'Quick Question #1: What Are the Top Decks in Modern?'
 published: '2014-01-20'
 column_slug: event-coverage

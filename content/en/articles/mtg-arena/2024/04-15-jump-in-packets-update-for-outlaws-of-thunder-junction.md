@@ -2,7 +2,6 @@
 id: 23rngq0e
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/04-15-jump-in-packets-update-for-outlaws-of-thunder-junction
 title: Jump In! Packets Update for Outlaws of Thunder Junction
 published: '2024-04-15'
 column_slug: mtg-arena

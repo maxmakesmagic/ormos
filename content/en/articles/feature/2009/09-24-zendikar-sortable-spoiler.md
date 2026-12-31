@@ -2,7 +2,6 @@
 id: y1ja2aeh
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-24-zendikar-sortable-spoiler
 title: Zendikar Sortable Spoiler
 published: '2009-09-24'
 column_slug: feature

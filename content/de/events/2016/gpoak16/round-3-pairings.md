@@ -2,7 +2,6 @@
 id: '0xd57f7f'
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-01-09'
 column_slug: null

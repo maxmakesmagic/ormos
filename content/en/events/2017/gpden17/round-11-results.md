@@ -2,7 +2,6 @@
 id: c6z3z5mz
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-08-20'
 column_slug: null

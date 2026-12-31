@@ -2,7 +2,6 @@
 id: d9syqavg
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/02-08-the-epoch-engine
 title: The Epoch Engine
 published: '2022-02-08'
 column_slug: magic-story

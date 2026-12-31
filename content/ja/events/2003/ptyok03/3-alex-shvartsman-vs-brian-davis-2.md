@@ -2,7 +2,6 @@
 id: 0tgs0k04
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/3-alex-shvartsman-vs-brian-davis-2
 title: 'ラウンド 3: Alex Shvartsman vs. Brian Davis'
 published: null
 column_slug: null

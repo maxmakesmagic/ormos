@@ -2,7 +2,6 @@
 id: 1x47mnmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-semifinals-hron-hayne-hoaen-vs-yasooka-mori-saito
 title: Semifinals - Hron/Hayne/Hoaen vs. Yasooka/Mori/Saito
 published: '2013-11-24'
 column_slug: event-coverage

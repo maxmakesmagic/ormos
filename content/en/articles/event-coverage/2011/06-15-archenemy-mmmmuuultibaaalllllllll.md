@@ -2,7 +2,6 @@
 id: 02ckw143
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-15-archenemy-mmmmuuultibaaalllllllll
 title: 'Archenemy: MMMMUUULTIBAAALLLLLLLLL!!!!!'
 published: '2011-06-15'
 column_slug: event-coverage

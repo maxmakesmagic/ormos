@@ -2,7 +2,6 @@
 id: 0a67a140
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-17-october-17-2017-banned-and-restricted-announcement
 title: October 17, 2017 Banned and Restricted Announcement
 published: '2017-10-17'
 column_slug: feature

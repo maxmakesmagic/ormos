@@ -2,7 +2,6 @@
 id: aer8x33a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-zvi-mowshowitz-usa-vs-mattias-jorstedt-sweden
 title: 'Round 12 Feature Match: Zvi Mowshowitz (USA) vs. Mattias Jorstedt (Sweden)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zppwd3mf
 kind: deck
 lang: en
-path: /en/decks/mol238454-zppwd3mf
 title: Magic Online Premier Event Top 8 Decklists (mol238454)
 published: null
 event_code: null

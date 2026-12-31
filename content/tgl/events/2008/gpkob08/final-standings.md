@@ -2,7 +2,6 @@
 id: j9jtcyz7
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/final-standings
 title: Final Standings
 published: null
 column_slug: null

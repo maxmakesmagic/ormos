@@ -2,7 +2,6 @@
 id: bgm7bz1p
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-draft-tech-red-white-with-martin-juza
 title: 'Video Draft Tech: Red-white with Martin Juza'
 published: '2009-10-17'
 column_slug: null

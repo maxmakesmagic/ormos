@@ -2,7 +2,6 @@
 id: mt8s32d1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-noah-boeken-netherlands-vs-thomas-preyer-austria
 title: 'Round 3: Noah Boeken (Netherlands) vs. Thomas Preyer (Austria)'
 published: '2000-01-01'
 column_slug: feature

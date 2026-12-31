@@ -2,7 +2,6 @@
 id: 4drqey0e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-30-round-8-results
 title: Round 8 Results
 published: '2007-06-30'
 column_slug: event-coverage

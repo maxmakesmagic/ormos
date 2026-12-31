@@ -2,7 +2,6 @@
 id: 70r6a6sq
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2023/06-19-card-list
 title: 'Magic Online Treasure Chests: June 19, 2023'
 column_slug: treasure-chests
 column: Treasure Chests

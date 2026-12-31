@@ -2,7 +2,6 @@
 id: q07twsbx
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

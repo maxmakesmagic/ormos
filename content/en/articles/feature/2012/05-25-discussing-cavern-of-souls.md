@@ -2,7 +2,6 @@
 id: ze86359d
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-25-discussing-cavern-of-souls
 title: Discussing Cavern of Souls
 published: '2012-05-25'
 column_slug: feature

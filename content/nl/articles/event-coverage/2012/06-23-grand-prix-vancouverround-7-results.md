@@ -2,7 +2,6 @@
 id: crwexr9f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/06-23-grand-prix-vancouverround-7-results
 title: Grand Prix VancouverRound 7 Results
 published: '2012-06-23'
 column_slug: event-coverage

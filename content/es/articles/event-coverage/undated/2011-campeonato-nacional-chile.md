@@ -2,7 +2,6 @@
 id: m77w67tz
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-chile
 title: 2011 Campeonato Nacional Chile
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wgwfgpt5
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-14-planting-the-flag
 title: 'Round 14: Planting the Flag'
 published: '2010-05-29'
 column_slug: null

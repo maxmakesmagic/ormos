@@ -2,7 +2,6 @@
 id: 6m13fczf
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-13-standings
 title: Grand Prix Melbourne Round 13 Standings
 published: '2012-03-30'
 column_slug: null

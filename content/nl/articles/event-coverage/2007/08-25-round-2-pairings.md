@@ -2,7 +2,6 @@
 id: q1839bw1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-2-pairings
 title: Round 2 Pairings
 published: '2007-08-25'
 column_slug: event-coverage

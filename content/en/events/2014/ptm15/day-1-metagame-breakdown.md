@@ -2,7 +2,6 @@
 id: mv5qnsq0
 kind: event
 lang: en
-path: /en/events/2014/ptm15/day-1-metagame-breakdown
 title: DAY 1 METAGAME BREAKDOWN
 published: '2014-08-01'
 column_slug: null

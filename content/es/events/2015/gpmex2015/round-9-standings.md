@@ -2,7 +2,6 @@
 id: ffgkb5s3
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9b3dn73k
 kind: event
 lang: en
-path: /en/events/2015/ptbng/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2014-02-21'
 column_slug: null

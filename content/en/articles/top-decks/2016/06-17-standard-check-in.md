@@ -2,7 +2,6 @@
 id: tp71chvm
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/06-17-standard-check-in
 title: Standard Check-In
 published: '2016-06-17'
 column_slug: top-decks

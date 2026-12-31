@@ -2,7 +2,6 @@
 id: 32n3n4gz
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-02-07'
 column_slug: null

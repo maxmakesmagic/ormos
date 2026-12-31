@@ -2,7 +2,6 @@
 id: qw4mkk79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-draft-2-pod-2-overview
 title: Draft 2 Pod 2 Overview
 published: '2003-11-23'
 column_slug: event-coverage

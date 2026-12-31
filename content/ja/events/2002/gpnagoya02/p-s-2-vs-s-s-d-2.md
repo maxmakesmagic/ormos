@@ -2,7 +2,6 @@
 id: ek8kep0q
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/p-s-2-vs-s-s-d-2
 title: '決勝: 森田雅彦(P.S.2) vs 今井公雄(S.S.D)'
 published: null
 column_slug: null

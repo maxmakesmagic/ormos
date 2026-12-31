@@ -2,7 +2,6 @@
 id: ha3r0anv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-draft-two-pod-two-franck-canu
 title: 'Draft Two, Pod Two: Franck Canu'
 published: '2001-02-25'
 column_slug: event-coverage

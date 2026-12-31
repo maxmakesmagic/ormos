@@ -2,7 +2,6 @@
 id: p2mbvm70
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/catching-up-with-team-face-to-face
 title: Catching up with Team Face-to-Face
 published: '2016-01-31'
 column_slug: null

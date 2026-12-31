@@ -2,7 +2,6 @@
 id: de0znd3z
 kind: event
 lang: es
-path: /es/events/2008/release-la/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

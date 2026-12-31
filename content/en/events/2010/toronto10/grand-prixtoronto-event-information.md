@@ -2,7 +2,6 @@
 id: 68bxrfpv
 kind: event
 lang: en
-path: /en/events/2010/toronto10/grand-prixtoronto-event-information
 title: Grand Prix–Toronto Event Information
 published: '2010-07-23'
 column_slug: null

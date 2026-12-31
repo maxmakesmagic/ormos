@@ -2,7 +2,6 @@
 id: c65e8g5b
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-quarter-final-noah-boeken-vs-gunnar-refsdal
 title: Grand Prix Copenhagen 2000 - Quarter-Final Noah Boeken vs. Gunnar Refsdal
 published: null
 column_slug: feature

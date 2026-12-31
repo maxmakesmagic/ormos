@@ -2,7 +2,6 @@
 id: pfvrm8bw
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-8-dirk-baberowski-vs-tommi-hovi
 title: 'Feature Match Round 8: Dirk Baberowski vs Tommi Hovi'
 published: null
 column_slug: null

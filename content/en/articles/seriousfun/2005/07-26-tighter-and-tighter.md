@@ -2,7 +2,6 @@
 id: f6fsetft
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/07-26-tighter-and-tighter
 title: Tighter And Tighter
 published: '2005-07-26'
 column_slug: seriousfun

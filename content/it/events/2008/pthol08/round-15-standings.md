@@ -2,7 +2,6 @@
 id: ag3w1k5y
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kmcb6p3k
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/grand-prix-san-jose-finals
 title: Grand Prix San Jose Finals
 published: '2017-01-29'
 column_slug: null

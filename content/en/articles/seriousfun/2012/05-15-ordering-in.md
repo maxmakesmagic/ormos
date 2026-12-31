@@ -2,7 +2,6 @@
 id: 4jfvtvg1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/05-15-ordering-in
 title: Ordering In
 published: '2012-05-15'
 column_slug: seriousfun

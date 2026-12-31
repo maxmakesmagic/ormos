@@ -2,7 +2,6 @@
 id: j8m7q8kn
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-09-07'
 column_slug: null

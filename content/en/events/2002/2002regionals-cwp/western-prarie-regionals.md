@@ -2,7 +2,6 @@
 id: 3qq6hqds
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-cwp/western-prarie-regionals
 title: Western Prarie Regionals
 published: null
 column_slug: null

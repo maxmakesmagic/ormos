@@ -2,7 +2,6 @@
 id: ak9r4b2t
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-01-08'
 column_slug: null

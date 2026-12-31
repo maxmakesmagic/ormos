@@ -2,7 +2,6 @@
 id: t1qkn28g
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-round-7-standings
 title: Round 7 Standings
 published: '2004-01-16'
 column_slug: event-coverage

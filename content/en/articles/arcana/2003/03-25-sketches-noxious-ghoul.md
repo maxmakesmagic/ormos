@@ -2,7 +2,6 @@
 id: fp7pfp3x
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-25-sketches-noxious-ghoul
 title: 'Sketches: Noxious Ghoul'
 published: '2003-03-25'
 column_slug: arcana

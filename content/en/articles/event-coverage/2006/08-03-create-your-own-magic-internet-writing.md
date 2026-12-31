@@ -2,7 +2,6 @@
 id: 0qtpq6xg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-03-create-your-own-magic-internet-writing
 title: 'Create Your Own Magic: Internet Writing'
 published: '2006-08-03'
 column_slug: event-coverage

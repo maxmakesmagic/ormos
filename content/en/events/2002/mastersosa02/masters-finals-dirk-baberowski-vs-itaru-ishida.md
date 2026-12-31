@@ -2,7 +2,6 @@
 id: 6arwjjrv
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/masters-finals-dirk-baberowski-vs-itaru-ishida
 title: 'Masters Finals: Dirk Baberowski vs. Itaru Ishida'
 published: null
 column_slug: null

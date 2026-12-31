@@ -2,7 +2,6 @@
 id: 6w8pyfze
 kind: event
 lang: en
-path: /en/events/2003/natfra03/2003-france-national-championships-photo-coverage
 title: 2003 France National Championships Photo Coverage
 published: null
 column_slug: null

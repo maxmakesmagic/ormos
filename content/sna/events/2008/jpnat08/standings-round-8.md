@@ -2,7 +2,6 @@
 id: c1ph9c12
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-8
 title: Standings Round 8
 published: '2008-09-13'
 column_slug: null

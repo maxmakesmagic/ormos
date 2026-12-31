@@ -2,7 +2,6 @@
 id: t6n975kt
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-28-amonkhet-update-bulletincomprehensive-rules-changes
 title: Amonkhet Update Bulletin—Comprehensive Rules Changes
 published: '2017-04-28'
 column_slug: feature

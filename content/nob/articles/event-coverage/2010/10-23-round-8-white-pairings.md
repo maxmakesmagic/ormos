@@ -2,7 +2,6 @@
 id: 4z1mszz8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/10-23-round-8-white-pairings
 title: Round 8 White Pairings
 published: '2010-10-23'
 column_slug: event-coverage

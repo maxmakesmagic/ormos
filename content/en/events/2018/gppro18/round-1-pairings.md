@@ -2,7 +2,6 @@
 id: 9ckby1db
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-08-17'
 column_slug: null

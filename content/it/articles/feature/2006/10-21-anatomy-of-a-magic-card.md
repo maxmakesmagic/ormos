@@ -2,7 +2,6 @@
 id: s4rzw324
 kind: article
 lang: it
-path: /it/articles/feature/2006/10-21-anatomy-of-a-magic-card
 title: Anatomia di una carta di Magic
 published: '2006-10-21'
 column_slug: feature

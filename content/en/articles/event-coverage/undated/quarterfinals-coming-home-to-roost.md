@@ -2,7 +2,6 @@
 id: 6f7rpagk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-coming-home-to-roost
 title: 'Quarterfinals: Coming Home to Roost'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ydrt0mqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-top-notch-tech-miss-america
 title: 'Top Notch Tech: Miss America'
 published: '2002-06-12'
 column_slug: event-coverage

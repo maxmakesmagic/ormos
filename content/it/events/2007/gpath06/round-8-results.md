@@ -2,7 +2,6 @@
 id: espt17am
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

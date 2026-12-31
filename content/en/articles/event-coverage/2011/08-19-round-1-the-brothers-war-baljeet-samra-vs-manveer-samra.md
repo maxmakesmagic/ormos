@@ -2,7 +2,6 @@
 id: wp1x7dbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-round-1-the-brothers-war-baljeet-samra-vs-manveer-samra
 title: 'Round 1: The Brothers'' War - Baljeet Samra vs. Manveer Samra'
 published: '2011-08-19'
 column_slug: event-coverage

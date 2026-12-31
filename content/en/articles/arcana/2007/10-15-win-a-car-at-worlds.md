@@ -2,7 +2,6 @@
 id: 4j74vbw7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-15-win-a-car-at-worlds
 title: Win a Car at Worlds!
 published: '2007-10-15'
 column_slug: arcana

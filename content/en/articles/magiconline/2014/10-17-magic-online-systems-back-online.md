@@ -2,7 +2,6 @@
 id: nhkcamew
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-17-magic-online-systems-back-online
 title: Magic Online Systems Back Online
 published: '2014-10-17'
 column_slug: magiconline

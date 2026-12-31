@@ -2,7 +2,6 @@
 id: vnxsj7nb
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/at-the-5-0-tables
 title: AT THE 5-0 TABLES
 published: '2014-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 17qq5x6t
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-4-pairings-green-bracket
 title: Round 4 Pairings (Green Bracket)
 published: null
 column_slug: null

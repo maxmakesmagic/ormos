@@ -2,7 +2,6 @@
 id: kv4f3g6z
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-03-28/vintage-challenge
 title: Vintage Challenge
 published: '2022-03-28'
 column_slug: null

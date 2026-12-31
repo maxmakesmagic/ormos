@@ -2,7 +2,6 @@
 id: 5akg7k8a
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-25-round-13-results
 title: Round 13 Results
 published: '2015-10-25'
 column_slug: event-coverage

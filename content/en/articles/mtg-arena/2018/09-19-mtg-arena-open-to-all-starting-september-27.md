@@ -2,7 +2,6 @@
 id: tpwczaa9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/09-19-mtg-arena-open-to-all-starting-september-27
 title: MTG Arena Open to All Starting September 27
 published: '2018-09-19'
 column_slug: mtg-arena

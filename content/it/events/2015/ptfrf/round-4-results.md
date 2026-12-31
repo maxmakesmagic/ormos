@@ -2,7 +2,6 @@
 id: khn5tr0h
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-02-06'
 column_slug: null

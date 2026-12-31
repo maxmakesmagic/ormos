@@ -2,7 +2,6 @@
 id: fx8q2bz6
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-30-fate-reforged-ptq-roanoke
 title: Fate Reforged PTQ Roanoke
 published: '2014-10-30'
 column_slug: feature

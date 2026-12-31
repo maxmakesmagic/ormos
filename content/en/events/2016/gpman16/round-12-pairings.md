@@ -2,7 +2,6 @@
 id: krgc1pez
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-05-29'
 column_slug: null

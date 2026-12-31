@@ -2,7 +2,6 @@
 id: edr3wztf
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7xsvgkw0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston
 title: Live Coverage of 2005 Grand Prix Boston
 published: '2005-02-05'
 column_slug: event-coverage

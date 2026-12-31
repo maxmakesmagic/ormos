@@ -2,7 +2,6 @@
 id: f79e3fxd
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/01-26-puppets
 title: Puppets
 published: '2017-01-26'
 column_slug: magic-story

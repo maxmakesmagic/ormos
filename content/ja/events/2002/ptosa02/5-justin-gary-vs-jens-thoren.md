@@ -2,7 +2,6 @@
 id: 69rq8dg9
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/5-justin-gary-vs-jens-thoren
 title: 'ラウンド 5: Justin Gary vs. Jens Thoren'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gfna4rgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-5-lesslie-ross-vs-guillaume-daoust
 title: 'Round 5: Lesslie Ross vs. Guillaume Daoust'
 published: '2003-06-20'
 column_slug: event-coverage

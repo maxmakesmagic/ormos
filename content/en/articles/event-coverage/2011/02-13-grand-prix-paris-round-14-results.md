@@ -2,7 +2,6 @@
 id: 4s1qzcsm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-14-results
 title: Grand Prix Paris Round 14 Results
 published: '2011-02-13'
 column_slug: event-coverage

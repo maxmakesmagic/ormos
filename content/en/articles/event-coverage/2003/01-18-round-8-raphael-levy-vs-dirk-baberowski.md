@@ -2,7 +2,6 @@
 id: xvftbv28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-8-raphael-levy-vs-dirk-baberowski
 title: 'Round 8: Raphael Levy vs. Dirk Baberowski'
 published: '2003-01-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x1ccpm1w
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dbx11yqz
 kind: article
 lang: fr
-path: /fr/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks
 title: 'Drafter comme un pro : une introduction aux decks de 40 cartes'
 published: '2006-10-07'
 column_slug: feature

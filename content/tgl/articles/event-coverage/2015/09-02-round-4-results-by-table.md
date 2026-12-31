@@ -2,7 +2,6 @@
 id: cnag6yfd
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-4-results-by-table
 title: Round 4 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

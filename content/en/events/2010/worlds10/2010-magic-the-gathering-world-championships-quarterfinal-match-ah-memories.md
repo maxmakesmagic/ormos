@@ -2,7 +2,6 @@
 id: b5p3g739
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-quarterfinal-match-ah-memories
 title: '2010 Magic: The Gathering World Championships Quarterfinal Match: Ah, Memories'
 published: '2010-12-12'
 column_slug: null

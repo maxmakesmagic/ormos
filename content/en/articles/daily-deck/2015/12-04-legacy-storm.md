@@ -2,7 +2,6 @@
 id: 9wntcg3f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-04-legacy-storm
 title: Legacy Storm
 published: '2015-12-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: j6sx5c8q
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

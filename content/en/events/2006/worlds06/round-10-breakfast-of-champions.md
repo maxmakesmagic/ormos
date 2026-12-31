@@ -2,7 +2,6 @@
 id: h81cd85z
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-10-breakfast-of-champions
 title: 'Round 10: Breakfast of Champions'
 published: null
 column_slug: null

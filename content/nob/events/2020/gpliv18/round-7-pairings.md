@@ -2,7 +2,6 @@
 id: q5dxrwyt
 kind: event
 lang: nob
-path: /nob/events/2020/gpliv18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-12-06'
 column_slug: null

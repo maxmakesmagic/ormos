@@ -2,7 +2,6 @@
 id: n194dr3a
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-16-vs-terry-soh
 title: 'Round 16: 岡本 尋(愛知) vs. Terry Soh(マレーシア)'
 published: null
 column_slug: null

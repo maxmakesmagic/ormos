@@ -2,7 +2,6 @@
 id: v5qj32vr
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-17-pro-tour-kyoto-2009-qualifiers
 title: Pro Tour Kyoto 2009 - Qualifiers
 published: '2008-09-17'
 column_slug: feature

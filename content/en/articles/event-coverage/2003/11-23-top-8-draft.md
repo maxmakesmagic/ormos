@@ -2,7 +2,6 @@
 id: 6jszsgjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-top-8-draft
 title: Top 8 Draft
 published: '2003-11-23'
 column_slug: event-coverage

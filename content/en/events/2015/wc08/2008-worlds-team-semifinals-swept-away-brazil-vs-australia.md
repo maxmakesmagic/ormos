@@ -2,7 +2,6 @@
 id: 7cyn0g7w
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-team-semifinals-swept-away-brazil-vs-australia
 title: '2008 WORLDS TEAM SEMIFINALS: SWEPT AWAY - BRAZIL VS AUSTRALIA'
 published: '2008-12-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tj726mc2
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-16-william-jensen-world-champion
 title: William Jensen, World Champion
 published: '2017-10-16'
 column_slug: organized-play

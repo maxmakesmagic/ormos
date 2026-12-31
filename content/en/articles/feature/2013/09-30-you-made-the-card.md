@@ -2,7 +2,6 @@
 id: ceqxhnxp
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-30-you-made-the-card
 title: You Made the Card!
 published: '2013-09-30'
 column_slug: feature

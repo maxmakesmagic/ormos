@@ -2,7 +2,6 @@
 id: 0jfkf3j7
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-22-conventional-magic-the-best-four-days-in-magic
 title: Conventional Magic - The Best Four Days In Magic
 published: '2005-07-22'
 column_slug: feature

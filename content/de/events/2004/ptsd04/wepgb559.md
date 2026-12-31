@@ -2,7 +2,6 @@
 id: wepgb559
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/wepgb559
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rne0c0g3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-14-scourge-preview-decree-of-annihilation
 title: 'Scourge Preview: Decree of Annihilation'
 published: '2003-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ya4hxvqy
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0wr4n43p
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-19-dailymtg-com-podcast-22
 title: 'DailyMTG.com Podcast #22'
 published: '2013-11-19'
 column_slug: feature

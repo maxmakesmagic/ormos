@@ -2,7 +2,6 @@
 id: 1e4sdmqq
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-27-player-rewards-tokens
 title: Player Rewards tokens
 published: '2002-05-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sdpmw3ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

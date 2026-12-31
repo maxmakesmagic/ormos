@@ -2,7 +2,6 @@
 id: j07r20nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-quarterfinals-josh-rider-vs-guillame-cardin
 title: 'Quarterfinals: Josh Rider vs. Guillame Cardin'
 published: '2003-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1hq8zs8x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-blue-bracket-standings
 title: Blue Bracket - Standings
 published: '2010-05-22'
 column_slug: event-coverage

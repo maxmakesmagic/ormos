@@ -2,7 +2,6 @@
 id: 68tsv99c
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-21-theme-weeks-for-all
 title: Theme Weeks For All!
 published: '2012-09-21'
 column_slug: feature

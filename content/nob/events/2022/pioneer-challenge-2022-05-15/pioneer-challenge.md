@@ -2,7 +2,6 @@
 id: kqbazre1
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-challenge-2022-05-15/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-05-15'
 column_slug: null

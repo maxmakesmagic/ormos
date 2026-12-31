@@ -2,7 +2,6 @@
 id: 9w27c0ak
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/05-22-war-of-the-spark-ravnica-rallying-the-reluctant
 title: 'War of the Spark: Ravnica – Rallying the Reluctant'
 published: '2019-05-22'
 column_slug: magic-story

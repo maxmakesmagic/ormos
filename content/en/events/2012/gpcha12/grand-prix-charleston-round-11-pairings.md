@@ -2,7 +2,6 @@
 id: awbjdmv3
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-11-pairings
 title: Grand Prix Charleston Round 11 Pairings
 published: '2012-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f1jhzby8
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-4-results-green
 title: Round 4 Results (Green)
 published: null
 column_slug: null

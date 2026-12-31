@@ -2,7 +2,6 @@
 id: s3j10tvm
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5wfjwwgn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-world-championships-prize-payout
 title: 2008 World Championships Prize Payout
 published: null
 column_slug: event-coverage

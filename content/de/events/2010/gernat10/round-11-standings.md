@@ -2,7 +2,6 @@
 id: xcgctwp4
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-11-standings
 title: Round 11 Standings
 published: '2010-08-21'
 column_slug: null

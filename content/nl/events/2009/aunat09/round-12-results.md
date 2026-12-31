@@ -2,7 +2,6 @@
 id: 6n236993
 kind: event
 lang: nl
-path: /nl/events/2009/aunat09/round-12-results
 title: Round 12 Results
 published: '2009-07-18'
 column_slug: null

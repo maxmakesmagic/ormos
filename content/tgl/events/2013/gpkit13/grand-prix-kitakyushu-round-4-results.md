@@ -2,7 +2,6 @@
 id: q7kv20my
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-4-results
 title: Grand Prix Kitakyushu Round 4 Results
 published: '2013-08-24'
 column_slug: null

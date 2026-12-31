@@ -2,7 +2,6 @@
 id: emh3w1va
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

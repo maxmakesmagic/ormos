@@ -2,7 +2,6 @@
 id: 3aqnefpy
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-halbfinale-matej-zatlkaj-vs-sebastian-thaler
 title: 'Pro Tour–Berlin Halbfinale: Matej Zatlkaj vs. Sebastian Thaler'
 published: null
 column_slug: null

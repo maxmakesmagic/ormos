@@ -2,7 +2,6 @@
 id: dyrwrcn1
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2011/07-03-china-national-championship-day-2-coverage
 title: China National Championship Day 2 Coverage
 published: '2011-07-03'
 column_slug: event-coverage

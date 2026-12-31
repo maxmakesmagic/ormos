@@ -2,7 +2,6 @@
 id: 8mz84590
 kind: event
 lang: en
-path: /en/events/2015/ptbng/top-modern-decks
 title: Top Modern Decks
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ef7jp5zx
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/ef7jp5zx
 title: 直前トライアル入賞デッキリスト
 published: null
 column_slug: null

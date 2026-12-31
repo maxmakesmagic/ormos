@@ -2,7 +2,6 @@
 id: a5t24x26
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/finals-raphael-levy-vs-magnus-lantto
 title: 'Finals: Raphaël Lévy vs. Magnus Lantto'
 published: '2015-10-11'
 column_slug: null

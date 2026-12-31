@@ -2,7 +2,6 @@
 id: 07rnf0g1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-feature-day-1-photo-essay
 title: 'Feature: Day 1 Photo Essay'
 published: '2011-06-10'
 column_slug: event-coverage

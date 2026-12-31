@@ -2,7 +2,6 @@
 id: 9x6qndvm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-27-duels-gold-bundle
 title: Duels Gold Bundle
 published: '2012-03-27'
 column_slug: arcana

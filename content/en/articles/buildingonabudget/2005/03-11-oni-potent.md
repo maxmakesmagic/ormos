@@ -2,7 +2,6 @@
 id: exzd14sg
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/03-11-oni-potent
 title: Oni-potent
 published: '2005-03-11'
 column_slug: buildingonabudget

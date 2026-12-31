@@ -2,7 +2,6 @@
 id: tyhawka8
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-03-round-6-pairings
 title: Round 6 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

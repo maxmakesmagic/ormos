@@ -2,7 +2,6 @@
 id: 91fgkmhs
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-round-3-da-wang-vs-zhiyang-zhang
 title: 'ROUND 3: DA WANG VS. ZHIYANG ZHANG'
 published: '2014-03-29'
 column_slug: feature

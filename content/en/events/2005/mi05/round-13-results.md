@@ -2,7 +2,6 @@
 id: dbys88n8
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3bx53mxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-14-results
 title: Round 14 Results
 published: '2003-10-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0mt54vt8
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/17-dave-humpherys-vs-zvi-mowshowitz
 title: 'ラウンド 17: Dave Humpherys vs. Zvi Mowshowitz'
 published: null
 column_slug: null

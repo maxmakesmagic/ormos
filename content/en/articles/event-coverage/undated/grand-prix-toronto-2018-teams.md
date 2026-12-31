@@ -2,7 +2,6 @@
 id: jjxmhj68
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-toronto-2018-teams
 title: Grand Prix Toronto 2018 (Teams)
 published: null
 column_slug: event-coverage

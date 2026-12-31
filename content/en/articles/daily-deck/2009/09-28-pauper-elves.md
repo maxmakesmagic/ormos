@@ -2,7 +2,6 @@
 id: fvvgcn25
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-28-pauper-elves
 title: Pauper Elves
 published: '2009-09-28'
 column_slug: daily-deck

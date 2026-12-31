@@ -2,7 +2,6 @@
 id: mf0xahnr
 kind: event
 lang: en
-path: /en/events/2008/hollywood08-uk/pro-tour-hollywood-08-qualifiers
 title: Pro Tour Hollywood '08 - Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a6m0fdgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2012-10-19'
 column_slug: event-coverage

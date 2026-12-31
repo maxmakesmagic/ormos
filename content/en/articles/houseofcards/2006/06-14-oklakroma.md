@@ -2,7 +2,6 @@
 id: n6ccfxzp
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/06-14-oklakroma
 title: Oklakroma!
 published: '2006-06-14'
 column_slug: houseofcards

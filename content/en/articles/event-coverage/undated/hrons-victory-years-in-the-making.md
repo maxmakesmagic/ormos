@@ -2,7 +2,6 @@
 id: sq9w8b8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hrons-victory-years-in-the-making
 title: Hron’s Victory Years in the Making
 published: null
 column_slug: event-coverage

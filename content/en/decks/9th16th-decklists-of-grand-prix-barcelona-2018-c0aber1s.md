@@ -2,7 +2,6 @@
 id: c0aber1s
 kind: deck
 lang: en
-path: /en/decks/9th16th-decklists-of-grand-prix-barcelona-2018-c0aber1s
 title: 9th–16th Decklists of Grand Prix Barcelona 2018
 published: 2018-07-01
 event_code: null

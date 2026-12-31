@@ -2,7 +2,6 @@
 id: qspy80re
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-sigurd-eskeland-vs-satoshi-nakamura
 title: 'Round 2 Feature Match: Sigurd Eskeland vs. Satoshi Nakamura'
 published: '2000-01-01'
 column_slug: event-coverage

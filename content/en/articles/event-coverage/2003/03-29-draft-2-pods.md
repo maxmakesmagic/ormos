@@ -2,7 +2,6 @@
 id: 8cswk59e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-draft-2-pods
 title: Draft 2 Pods
 published: '2003-03-29'
 column_slug: event-coverage

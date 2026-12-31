@@ -2,7 +2,6 @@
 id: yf2t8rr2
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-29-2009-world-championships-prize-payout
 title: 2009 World Championships Prize Payout
 published: '2009-04-29'
 column_slug: feature

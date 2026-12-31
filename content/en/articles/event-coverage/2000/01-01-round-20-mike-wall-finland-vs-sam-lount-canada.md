@@ -2,7 +2,6 @@
 id: 9s0c51k9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-20-mike-wall-finland-vs-sam-lount-canada
 title: 'Round 20: Mike Wall (Finland) vs. Sam Lount (Canada)'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 13cxdhba
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-draft-tech-blue-white-with-sebastian-thaler
 title: 'Video Draft Tech: Blue-white with Sebastian Thaler'
 published: '2009-06-05'
 column_slug: null

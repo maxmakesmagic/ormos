@@ -2,7 +2,6 @@
 id: 8acet9v6
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 541218c6
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/33-a-few-minutes-with-richard-garfield
 title: A Few Minutes with Richard Garfield
 published: '1999'
 column_slug: duelist-features

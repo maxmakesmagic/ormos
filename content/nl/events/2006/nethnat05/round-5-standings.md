@@ -2,7 +2,6 @@
 id: 6gf9km4k
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

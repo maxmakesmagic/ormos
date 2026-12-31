@@ -2,7 +2,6 @@
 id: 09k442f3
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-6-results
 title: Grand Prix Verona Round 6 Results
 published: '2013-03-09'
 column_slug: null

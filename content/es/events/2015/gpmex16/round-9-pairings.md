@@ -2,7 +2,6 @@
 id: 1e3gacpd
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 77pwvjyz
 kind: event
 lang: en
-path: /en/events/2014/sealed-ktk-block-champ-qual-2014-12-11-13/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2014-12-11'
 column_slug: null

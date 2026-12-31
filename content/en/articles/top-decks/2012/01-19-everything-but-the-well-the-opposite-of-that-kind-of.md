@@ -2,7 +2,6 @@
 id: 2s53w3bk
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/01-19-everything-but-the-well-the-opposite-of-that-kind-of
 title: Everything but the... Well, the Opposite of That (kind of)
 published: '2012-01-19'
 column_slug: top-decks

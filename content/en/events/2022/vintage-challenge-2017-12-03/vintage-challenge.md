@@ -2,7 +2,6 @@
 id: gswa1svc
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2017-12-03/vintage-challenge
 title: Vintage Challenge
 published: '2017-12-03'
 column_slug: null

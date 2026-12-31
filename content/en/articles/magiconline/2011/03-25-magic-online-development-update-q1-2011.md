@@ -2,7 +2,6 @@
 id: ev7zgepw
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/03-25-magic-online-development-update-q1-2011
 title: Magic Online Development Update Q1 2011
 published: '2011-03-25'
 column_slug: magiconline

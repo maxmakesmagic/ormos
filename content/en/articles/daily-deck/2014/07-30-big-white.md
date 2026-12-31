@@ -2,7 +2,6 @@
 id: k8s05t7j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-30-big-white
 title: Big White
 published: '2014-07-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: qc8htm31
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/final-standings
 title: Final Standings
 published: null
 column_slug: null

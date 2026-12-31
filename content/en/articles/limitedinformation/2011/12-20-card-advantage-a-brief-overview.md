@@ -2,7 +2,6 @@
 id: 16q33wzf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/12-20-card-advantage-a-brief-overview
 title: 'Card Advantage: A Brief Overview'
 published: '2011-12-20'
 column_slug: limitedinformation

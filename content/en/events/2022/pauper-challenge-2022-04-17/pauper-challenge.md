@@ -2,7 +2,6 @@
 id: 2aa83m43
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-04-17/pauper-challenge
 title: Pauper Challenge
 published: '2022-04-17'
 column_slug: null

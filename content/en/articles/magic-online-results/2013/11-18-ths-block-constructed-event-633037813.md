@@ -2,7 +2,6 @@
 id: ag20hpbp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/11-18-ths-block-constructed-event-633037813
 title: 'THS Block Constructed Event #633037813'
 published: '2013-11-18'
 column_slug: magic-online-results

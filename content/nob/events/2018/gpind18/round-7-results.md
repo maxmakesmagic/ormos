@@ -2,7 +2,6 @@
 id: fxgtd80d
 kind: event
 lang: nob
-path: /nob/events/2018/gpind18/round-7-results
 title: Round 7 Results
 published: '2018-01-17'
 column_slug: null

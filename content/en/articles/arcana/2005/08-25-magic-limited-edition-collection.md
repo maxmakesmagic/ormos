@@ -2,7 +2,6 @@
 id: en05e2z5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-25-magic-limited-edition-collection
 title: Magic Limited Edition Collection
 published: '2005-08-25'
 column_slug: arcana

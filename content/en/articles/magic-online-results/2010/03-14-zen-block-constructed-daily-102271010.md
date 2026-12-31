@@ -2,7 +2,6 @@
 id: kpafrgdw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-14-zen-block-constructed-daily-102271010
 title: 'ZEN Block Constructed Daily #102271010'
 published: '2010-03-14'
 column_slug: magic-online-results

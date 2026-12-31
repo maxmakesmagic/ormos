@@ -2,7 +2,6 @@
 id: 506exr4d
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/quick-questions-3
 title: 'Quick Questions #3'
 published: '2015-05-17'
 column_slug: null

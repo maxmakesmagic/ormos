@@ -2,7 +2,6 @@
 id: 1wy5v1vw
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/01-14-when-one-just-isnt-enough
 title: When One Just Isn't Enough
 published: '2003-01-14'
 column_slug: magiconline

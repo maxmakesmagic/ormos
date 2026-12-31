@@ -2,7 +2,6 @@
 id: bb5snh9y
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

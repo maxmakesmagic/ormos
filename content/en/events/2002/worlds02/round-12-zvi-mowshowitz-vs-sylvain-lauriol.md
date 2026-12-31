@@ -2,7 +2,6 @@
 id: 5xtmxqkh
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-12-zvi-mowshowitz-vs-sylvain-lauriol
 title: 'Round 12: Zvi Mowshowitz vs. Sylvain Lauriol'
 published: null
 column_slug: null

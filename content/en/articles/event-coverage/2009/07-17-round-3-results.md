@@ -2,7 +2,6 @@
 id: exyzb1jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-3-results
 title: Round 3 Results
 published: '2009-07-17'
 column_slug: event-coverage

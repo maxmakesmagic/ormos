@@ -2,7 +2,6 @@
 id: rh6a304c
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-7-results-2
 title: ROUND 7 RESULTS
 published: '2014-05-10'
 column_slug: feature

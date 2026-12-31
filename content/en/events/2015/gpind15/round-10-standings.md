@@ -2,7 +2,6 @@
 id: 6vg1d7t9
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-10-standings
 title: Round 10 Standings
 published: '2015-11-01'
 column_slug: null

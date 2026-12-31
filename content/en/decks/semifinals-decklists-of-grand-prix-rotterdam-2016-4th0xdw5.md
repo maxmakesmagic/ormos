@@ -2,7 +2,6 @@
 id: 4th0xdw5
 kind: deck
 lang: en
-path: /en/decks/semifinals-decklists-of-grand-prix-rotterdam-2016-4th0xdw5
 title: Semifinals Decklists of Grand Prix Rotterdam 2016
 published: 2016-11-13
 event_code: null

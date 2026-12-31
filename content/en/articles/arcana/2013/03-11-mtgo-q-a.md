@@ -2,7 +2,6 @@
 id: fgjwx45r
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-11-mtgo-q-a
 title: MTGO Q&A
 published: '2013-03-11'
 column_slug: arcana

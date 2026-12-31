@@ -2,7 +2,6 @@
 id: gcgvy0pw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-6-results
 title: Round 6 Results
 published: '2002-10-12'
 column_slug: event-coverage

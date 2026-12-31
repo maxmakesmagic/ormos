@@ -2,7 +2,6 @@
 id: nx2dcfbe
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-3-better-lucky-than-good
 title: 'Round 3: Better Lucky than Good'
 published: null
 column_slug: null

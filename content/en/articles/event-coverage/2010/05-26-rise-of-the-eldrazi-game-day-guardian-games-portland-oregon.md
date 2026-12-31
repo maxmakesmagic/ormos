@@ -2,7 +2,6 @@
 id: c4nr0z2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-guardian-games-portland-oregon
 title: 'Rise of the Eldrazi Game Day: Guardian Games, Portland, Oregon'
 published: '2010-05-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3ngydaj0
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/03-12-fate-is-a-strong-word
 title: Fate is a Strong Word
 published: '2014-03-12'
 column_slug: from-the-lab

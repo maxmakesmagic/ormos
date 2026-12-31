@@ -2,7 +2,6 @@
 id: mt00kp3r
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-national-teams-top-4-team-profiles
 title: '2008 Worlds National Teams: Top 4 Team Profiles'
 published: null
 column_slug: null

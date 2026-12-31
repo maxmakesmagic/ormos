@@ -2,7 +2,6 @@
 id: jssfpgfj
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-04-modern-masters-2015-edition-packaging
 title: Modern Masters 2015 Edition Packaging
 published: '2015-05-04'
 column_slug: arcana

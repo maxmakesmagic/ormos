@@ -2,7 +2,6 @@
 id: bdtcferr
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-06-27/modern-challenge
 title: Modern Challenge
 published: '2022-06-27'
 column_slug: null

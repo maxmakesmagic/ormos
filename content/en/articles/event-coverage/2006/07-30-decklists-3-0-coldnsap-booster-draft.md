@@ -2,7 +2,6 @@
 id: xr6ym3x1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-decklists-3-0-coldnsap-booster-draft
 title: 'Decklists: 3-0 Coldnsap Booster Draft'
 published: '2006-07-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2268prv6
 kind: event
 lang: en
-path: /en/events/2012/chicago12/grand-prix-chicago-2012-trials
 title: Grand Prix Chicago 2012 Trials
 published: null
 column_slug: null

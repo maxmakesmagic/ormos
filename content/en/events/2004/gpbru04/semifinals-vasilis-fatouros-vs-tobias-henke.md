@@ -2,7 +2,6 @@
 id: k94fy97v
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/semifinals-vasilis-fatouros-vs-tobias-henke
 title: 'Semifinals: Vasilis Fatouros vs. Tobias Henke'
 published: null
 column_slug: null

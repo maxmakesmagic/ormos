@@ -2,7 +2,6 @@
 id: 0j9kdhyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-finals-florent-jeudon-vs-kai-budde
 title: 'Finals: Florent Jeudon vs. Kai Budde'
 published: '2002-03-05'
 column_slug: event-coverage

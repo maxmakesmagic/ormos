@@ -2,7 +2,6 @@
 id: 7vbv602a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/05-27-third-times-the-charm-part-2
 title: Third Time's the Charm, Part 2
 published: '2024-05-27'
 column_slug: makingmagic

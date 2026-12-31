@@ -2,7 +2,6 @@
 id: ecebdcz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-13-david-ball-vs-josh-rider
 title: 'Feature Match Round 13: David Ball vs. Josh Rider'
 published: '2003-08-24'
 column_slug: event-coverage

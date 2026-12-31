@@ -2,7 +2,6 @@
 id: 8y7rdwrs
 kind: event
 lang: it
-path: /it/events/2006/mi06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

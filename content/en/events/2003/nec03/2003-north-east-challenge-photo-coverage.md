@@ -2,7 +2,6 @@
 id: j05gbwdt
 kind: event
 lang: en
-path: /en/events/2003/nec03/2003-north-east-challenge-photo-coverage
 title: 2003 North East Challenge Photo Coverage
 published: null
 column_slug: null

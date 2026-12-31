@@ -2,7 +2,6 @@
 id: xn8sy51s
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-5-feature-match-dragons-beat-tokens
 title: 'Round 5 Feature Match: Dragons Beat Tokens'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r5rc3e7n
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-4-marco-blume-vs-franck-canu
 title: 'Round 4: Marco Blume vs. Franck Canu'
 published: null
 column_slug: null

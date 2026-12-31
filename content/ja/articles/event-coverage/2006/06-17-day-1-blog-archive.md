@@ -2,7 +2,6 @@
 id: zacpzrmh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2006/06-17-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-06-17'
 column_slug: event-coverage

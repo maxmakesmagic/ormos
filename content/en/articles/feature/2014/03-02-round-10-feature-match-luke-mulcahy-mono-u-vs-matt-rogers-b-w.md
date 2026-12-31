@@ -2,7 +2,6 @@
 id: 17f58jcd
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-round-10-feature-match-luke-mulcahy-mono-u-vs-matt-rogers-b-w
 title: ROUND 10 FEATURE MATCH - LUKE MULCAHY (MONO-U) VS. MATT ROGERS (B/W)
 published: '2014-03-02'
 column_slug: feature

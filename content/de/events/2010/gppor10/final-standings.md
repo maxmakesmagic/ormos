@@ -2,7 +2,6 @@
 id: yxnppetj
 kind: event
 lang: de
-path: /de/events/2010/gppor10/final-standings
 title: Final Standings
 published: '2010-09-12'
 column_slug: null

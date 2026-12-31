@@ -2,7 +2,6 @@
 id: 146h9ay1
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-12-standings
 title: Grand Prix Kansas City Round 12 Standings
 published: '2011-06-19'
 column_slug: null

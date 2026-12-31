@@ -2,7 +2,6 @@
 id: cxmrxhjp
 kind: event
 lang: jav
-path: /jav/events/2007/gpath06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

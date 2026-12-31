@@ -2,7 +2,6 @@
 id: wrh4g5wr
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-10-23'
 column_slug: null

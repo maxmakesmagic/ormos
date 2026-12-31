@@ -2,7 +2,6 @@
 id: jkyg7nf7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/car-acrobatic-team
 title: Car Acrobatic Team
 published: null
 column_slug: event-coverage

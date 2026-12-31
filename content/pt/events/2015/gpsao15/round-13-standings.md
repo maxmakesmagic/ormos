@@ -2,7 +2,6 @@
 id: 3mjd6ac1
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-03'
 column_slug: null

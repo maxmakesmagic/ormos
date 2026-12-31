@@ -2,7 +2,6 @@
 id: g4qg9456
 kind: article
 lang: ja
-path: /ja/articles/feature/2004/09-01-the-end-of-time
 title: 時の終わり
 published: '2004-09-01'
 column_slug: feature

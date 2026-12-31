@@ -2,7 +2,6 @@
 id: z2q8d3y4
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-2012-world-magic-cup-captains-set
 title: 'Feature: 2012 World Magic Cup Captains Set!'
 published: '2012-05-13'
 column_slug: null

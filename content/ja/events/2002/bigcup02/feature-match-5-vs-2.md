@@ -2,7 +2,6 @@
 id: kypq6c3q
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-5-vs-2
 title: 'Feature Match ラウンド 5: 藤田剛史 vs. 田中友規'
 published: null
 column_slug: null

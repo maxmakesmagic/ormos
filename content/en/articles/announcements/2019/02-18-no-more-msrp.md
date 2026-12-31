@@ -2,7 +2,6 @@
 id: cmza3bfk
 kind: article
 lang: en
-path: /en/articles/announcements/2019/02-18-no-more-msrp
 title: No More MSRP
 published: '2019-02-18'
 column_slug: announcements

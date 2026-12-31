@@ -2,7 +2,6 @@
 id: k1wrt7vq
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-teachings-with-guillaume-wafo-tapa
 title: 'Video Deck Tech: Teachings with Guillaume Wafo-Tapa'
 published: '2010-09-04'
 column_slug: null

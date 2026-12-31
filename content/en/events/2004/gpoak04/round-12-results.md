@@ -2,7 +2,6 @@
 id: gacrqz1c
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

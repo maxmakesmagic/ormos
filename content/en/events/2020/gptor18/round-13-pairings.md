@@ -2,7 +2,6 @@
 id: 52p5sryg
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-02-07'
 column_slug: null

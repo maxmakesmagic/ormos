@@ -2,7 +2,6 @@
 id: tmwed9xg
 kind: event
 lang: it
-path: /it/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-15-results
 title: Grand Prix Manchester 2014 Coverage Round 15 Results
 published: '2014-06-01'
 column_slug: null

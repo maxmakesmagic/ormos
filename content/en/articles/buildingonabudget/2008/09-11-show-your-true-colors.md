@@ -2,7 +2,6 @@
 id: dtkd52ph
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/09-11-show-your-true-colors
 title: Show Your True Colors
 published: '2008-09-11'
 column_slug: buildingonabudget

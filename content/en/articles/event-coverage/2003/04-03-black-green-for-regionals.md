@@ -2,7 +2,6 @@
 id: ph3927xs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-03-black-green-for-regionals
 title: Black-Green for Regionals
 published: '2003-04-03'
 column_slug: event-coverage

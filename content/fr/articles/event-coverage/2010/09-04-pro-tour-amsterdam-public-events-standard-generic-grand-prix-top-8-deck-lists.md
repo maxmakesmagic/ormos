@@ -2,7 +2,6 @@
 id: 3a1kyakk
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/09-04-pro-tour-amsterdam-public-events-standard-generic-grand-prix-top-8-deck-lists
 title: 'Pro Tour-Amsterdam Public Events: Standard Generic Grand Prix Top 8 Deck Lists'
 published: '2010-09-04'
 column_slug: event-coverage

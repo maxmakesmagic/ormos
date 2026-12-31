@@ -2,7 +2,6 @@
 id: n8b210cj
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-11-the-world-of-dark-ascension
 title: The World of Dark Ascension
 published: '2012-01-11'
 column_slug: feature

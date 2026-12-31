@@ -2,7 +2,6 @@
 id: v9yda8n8
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fk21d4d6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-standings-by-player-2
 title: Round 9 Standings By Player
 published: '2015-12-16'
 column_slug: event-coverage

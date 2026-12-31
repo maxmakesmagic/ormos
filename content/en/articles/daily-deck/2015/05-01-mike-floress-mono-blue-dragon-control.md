@@ -2,7 +2,6 @@
 id: ec4mqatp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-01-mike-floress-mono-blue-dragon-control
 title: Mike Flores’s Mono-Blue Dragon Control
 published: '2015-05-01'
 column_slug: daily-deck

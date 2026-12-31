@@ -2,7 +2,6 @@
 id: 501yzbzr
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-23-playtest-name-quiz
 title: Playtest Name Quiz
 published: '2014-12-23'
 column_slug: arcana

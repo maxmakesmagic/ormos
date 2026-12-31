@@ -2,7 +2,6 @@
 id: 8bt5gh2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-pro-toursan-diego-photo-essay
 title: Pro Tour–San Diego Photo Essay
 published: '2010-02-20'
 column_slug: event-coverage

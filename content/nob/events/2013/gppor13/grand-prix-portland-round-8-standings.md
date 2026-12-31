@@ -2,7 +2,6 @@
 id: df5awqbt
 kind: event
 lang: nob
-path: /nob/events/2013/gppor13/grand-prix-portland-round-8-standings
 title: Grand Prix Portland Round 8 Standings
 published: '2013-05-11'
 column_slug: null

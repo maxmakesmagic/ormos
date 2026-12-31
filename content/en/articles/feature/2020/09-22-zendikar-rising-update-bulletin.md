@@ -2,7 +2,6 @@
 id: dvj3x2s0
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-22-zendikar-rising-update-bulletin
 title: Zendikar Rising Update Bulletin
 published: '2020-09-22'
 column_slug: feature

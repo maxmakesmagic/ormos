@@ -2,7 +2,6 @@
 id: p9g4cswv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/05-27-legacy-writers-roundtable
 title: Legacy Writers Roundtable
 published: '2011-05-27'
 column_slug: theweekthatwas

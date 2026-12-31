@@ -2,7 +2,6 @@
 id: dkt7ap3q
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-12-peer-kroger-vs-jeroen-remie
 title: 'Round 12: Peer Kröger vs. Jeroen Remie'
 published: null
 column_slug: null

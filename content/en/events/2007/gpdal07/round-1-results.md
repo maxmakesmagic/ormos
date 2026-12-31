@@ -2,7 +2,6 @@
 id: kcjd7q9j
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

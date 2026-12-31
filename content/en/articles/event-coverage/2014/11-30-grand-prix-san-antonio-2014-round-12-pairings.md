@@ -2,7 +2,6 @@
 id: 89dypar3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-30-grand-prix-san-antonio-2014-round-12-pairings
 title: Grand Prix San Antonio 2014 Round 12 Pairings
 published: '2014-11-30'
 column_slug: event-coverage

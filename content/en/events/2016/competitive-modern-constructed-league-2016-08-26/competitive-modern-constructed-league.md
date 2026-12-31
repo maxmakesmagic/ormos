@@ -2,7 +2,6 @@
 id: aq40c9ec
 kind: event
 lang: en
-path: /en/events/2016/competitive-modern-constructed-league-2016-08-26/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2016-08-26'
 column_slug: null

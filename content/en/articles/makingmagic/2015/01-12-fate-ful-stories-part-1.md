@@ -2,7 +2,6 @@
 id: n1fcftqs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/01-12-fate-ful-stories-part-1
 title: Fate-ful Stories, Part 1
 published: '2015-01-12'
 column_slug: makingmagic

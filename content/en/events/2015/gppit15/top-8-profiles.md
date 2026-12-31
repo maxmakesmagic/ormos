@@ -2,7 +2,6 @@
 id: g5w78wg5
 kind: event
 lang: en
-path: /en/events/2015/gppit15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2015-11-22'
 column_slug: null

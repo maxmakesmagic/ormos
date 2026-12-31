@@ -2,7 +2,6 @@
 id: sy6t13z9
 kind: event
 lang: nob
-path: /nob/events/2010/gpgot10/round-8-blue-results
 title: Round 8 Blue Results
 published: '2010-08-28'
 column_slug: null

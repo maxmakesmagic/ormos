@@ -2,7 +2,6 @@
 id: 3wsqbj7n
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-15-statement-on-german-language-seven-tail-mentor-cards
 title: Statement on German-Language Seven-Tail Mentor Cards
 published: '2022-02-15'
 column_slug: feature

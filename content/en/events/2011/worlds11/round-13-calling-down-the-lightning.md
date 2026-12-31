@@ -2,7 +2,6 @@
 id: n5rbw6bm
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-13-calling-down-the-lightning
 title: 'Round 13: Calling Down The Lightning'
 published: '2011-11-18'
 column_slug: null

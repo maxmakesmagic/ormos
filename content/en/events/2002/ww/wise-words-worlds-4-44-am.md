@@ -2,7 +2,6 @@
 id: pydthnp7
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-worlds-4-44-am
 title: 'Wise Words – Worlds: 4:44 AM'
 published: '2002-08-16'
 column_slug: null

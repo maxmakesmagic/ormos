@@ -2,7 +2,6 @@
 id: t16twey9
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/2002-grand-prix-sapporo-coverage
 title: 2002 Grand Prix Sapporo Coverage
 published: '2002-08-23'
 column_slug: null

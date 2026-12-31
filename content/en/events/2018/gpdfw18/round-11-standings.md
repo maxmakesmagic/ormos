@@ -2,7 +2,6 @@
 id: x5kgafcw
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-11-standings
 title: Round 11 Standings
 published: '2018-05-04'
 column_slug: null

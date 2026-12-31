@@ -2,7 +2,6 @@
 id: e9q8dbds
 kind: event
 lang: en
-path: /en/events/2004/jpnat04ja/e9q8dbds
 title: オープン予選通過者デッキリスト
 published: null
 column_slug: null

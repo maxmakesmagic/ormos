@@ -2,7 +2,6 @@
 id: x7qvb6fq
 kind: event
 lang: en
-path: /en/events/2016/gppra16/deck-tech-death-and-taxes-with-thomas-enevoldsen
 title: 'Deck Tech: Death and Taxes with Thomas Enevoldsen'
 published: '2016-06-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7scfeq0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourcharleston-qualifying-season-top-4-team-standard-decklists
 title: 'Pro Tour–Charleston Qualifying Season: Top 4 Team Standard Decklists'
 published: null
 column_slug: event-coverage

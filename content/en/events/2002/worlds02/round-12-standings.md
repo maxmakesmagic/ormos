@@ -2,7 +2,6 @@
 id: my2666vn
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5p3syq5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-quarterfinals-2
 title: Quarterfinals
 published: '2007-11-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qktg0hps
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/03-10-the-sundering-titan-challenge
 title: The Sundering Titan Challenge
 published: '2004-03-10'
 column_slug: singlecardstrategies

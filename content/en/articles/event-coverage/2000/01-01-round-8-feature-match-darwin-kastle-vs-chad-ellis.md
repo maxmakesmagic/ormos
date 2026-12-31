@@ -2,7 +2,6 @@
 id: jzrr4dzk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-darwin-kastle-vs-chad-ellis
 title: 'Round 8 Feature Match: Darwin Kastle vs. Chad Ellis'
 published: '2000-01-01'
 column_slug: event-coverage

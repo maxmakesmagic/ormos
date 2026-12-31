@@ -2,7 +2,6 @@
 id: 9q2g6af1
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/04-11-more-than-a-memory
 title: More Than a Memory
 published: '2016-04-11'
 column_slug: magic-lifestyle

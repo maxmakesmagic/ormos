@@ -2,7 +2,6 @@
 id: p2ysq8at
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-12-feature-match-2
 title: 'Round 12 Feature Match:'
 published: '2004-01-17'
 column_slug: event-coverage

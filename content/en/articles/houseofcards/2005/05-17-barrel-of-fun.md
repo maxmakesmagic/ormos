@@ -2,7 +2,6 @@
 id: v436j3zx
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/05-17-barrel-of-fun
 title: Barrel of Fun
 published: '2005-05-17'
 column_slug: houseofcards

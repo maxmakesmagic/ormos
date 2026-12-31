@@ -2,7 +2,6 @@
 id: s7knt3xp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-5-results-blue
 title: Round 5 Results (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

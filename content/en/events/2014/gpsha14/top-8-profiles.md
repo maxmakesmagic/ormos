@@ -2,7 +2,6 @@
 id: xqxx0st3
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-10-05'
 column_slug: null

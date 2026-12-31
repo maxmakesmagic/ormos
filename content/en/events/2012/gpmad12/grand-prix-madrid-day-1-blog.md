@@ -2,7 +2,6 @@
 id: 78fsrd3b
 kind: event
 lang: en
-path: /en/events/2012/gpmad12/grand-prix-madrid-day-1-blog
 title: Grand Prix Madrid Day 1 Blog
 published: '2012-02-25'
 column_slug: null

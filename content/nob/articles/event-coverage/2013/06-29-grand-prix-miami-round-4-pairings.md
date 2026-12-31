@@ -2,7 +2,6 @@
 id: 7sabpk1h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-29-grand-prix-miami-round-4-pairings
 title: Grand Prix Miami Round 4 Pairings
 published: '2013-06-29'
 column_slug: event-coverage

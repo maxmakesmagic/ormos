@@ -2,7 +2,6 @@
 id: gppsy1xd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-7-pairings-by-table-2
 title: Round 7 Pairings (by Table)
 published: null
 column_slug: event-coverage

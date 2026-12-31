@@ -2,7 +2,6 @@
 id: c3pb4qrf
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/youre-the-real-winner-here-a-world-player-check-in
 title: “You’re the Real Winner Here” A World Player Check-In
 published: '2015-05-31'
 column_slug: null

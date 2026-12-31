@@ -2,7 +2,6 @@
 id: kd66r9t0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-attendance-breakdown
 title: Attendance Breakdown
 published: '2015-12-18'
 column_slug: event-coverage

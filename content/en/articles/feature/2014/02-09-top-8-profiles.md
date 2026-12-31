@@ -2,7 +2,6 @@
 id: rcm17me3
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-top-8-profiles
 title: Top 8 Profiles
 published: '2014-02-09'
 column_slug: feature

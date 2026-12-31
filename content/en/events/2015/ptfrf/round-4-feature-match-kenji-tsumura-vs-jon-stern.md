@@ -2,7 +2,6 @@
 id: 23r6vhzy
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-4-feature-match-kenji-tsumura-vs-jon-stern
 title: 'Round 4 Feature Match: Kenji Tsumura vs. Jon Stern'
 published: '2015-02-06'
 column_slug: null

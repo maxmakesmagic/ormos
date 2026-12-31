@@ -2,7 +2,6 @@
 id: gkw4g696
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-decklists-the-top-4-trials-decklists
 title: 'Decklists: The Top 4 Trials Decklists'
 published: '2004-07-24'
 column_slug: event-coverage

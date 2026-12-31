@@ -2,7 +2,6 @@
 id: y60fdr21
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/final-standings
 title: Final Standings
 published: null
 column_slug: null

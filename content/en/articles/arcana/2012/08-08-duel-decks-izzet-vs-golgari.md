@@ -2,7 +2,6 @@
 id: 94hxdr7m
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-08-duel-decks-izzet-vs-golgari
 title: 'Duel Decks: Izzet vs. Golgari'
 published: '2012-08-08'
 column_slug: arcana

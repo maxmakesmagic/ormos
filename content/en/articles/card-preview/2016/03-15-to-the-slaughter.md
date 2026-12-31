@@ -2,7 +2,6 @@
 id: hsjwp6qd
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-15-to-the-slaughter
 title: To the Slaughter
 published: '2016-03-15'
 column_slug: card-preview

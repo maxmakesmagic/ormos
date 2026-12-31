@@ -2,7 +2,6 @@
 id: we6yj608
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-7-pairings
 title: Round 7 Pairings
 published: '2003-01-04'
 column_slug: event-coverage

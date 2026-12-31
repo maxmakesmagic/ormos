@@ -2,7 +2,6 @@
 id: sfrdqwqv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-29-round-9-standings
 title: Round 9 Standings
 published: '2002-09-29'
 column_slug: event-coverage

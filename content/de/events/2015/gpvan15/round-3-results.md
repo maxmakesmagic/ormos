@@ -2,7 +2,6 @@
 id: hr0mqcba
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-02-22'
 column_slug: null

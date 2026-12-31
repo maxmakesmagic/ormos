@@ -2,7 +2,6 @@
 id: vv47g822
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-kai-budde-vs-ryan-fuller
 title: 'Round 10: Kai Budde vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

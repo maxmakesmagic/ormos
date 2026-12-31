@@ -2,7 +2,6 @@
 id: n9m21ftc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-satoshi-nakamura-vs-gordon-lin
 title: 'Semifinal Feature Match: Satoshi Nakamura vs. Gordon Lin'
 published: '2015-12-16'
 column_slug: event-coverage

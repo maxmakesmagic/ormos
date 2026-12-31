@@ -2,7 +2,6 @@
 id: vy146p48
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-20-whos-on-first
 title: Who's on First?
 published: '2013-06-20'
 column_slug: top-decks

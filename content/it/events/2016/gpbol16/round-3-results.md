@@ -2,7 +2,6 @@
 id: 28q2dkyd
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-03-05'
 column_slug: null

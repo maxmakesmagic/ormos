@@ -2,7 +2,6 @@
 id: zm3rg9q3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/11-14-grave-consequences-part-1
 title: Grave Consequences, Part 1
 published: '2011-11-14'
 column_slug: makingmagic

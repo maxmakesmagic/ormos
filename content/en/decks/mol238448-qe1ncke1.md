@@ -2,7 +2,6 @@
 id: qe1ncke1
 kind: deck
 lang: en
-path: /en/decks/mol238448-qe1ncke1
 title: Magic Online Premier Event Top 8 Decklists (mol238448)
 published: null
 event_code: null

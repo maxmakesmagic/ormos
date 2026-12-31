@@ -2,7 +2,6 @@
 id: r6em1cr3
 kind: event
 lang: nl
-path: /nl/events/2013/gpcal13/grand-prix-calgary-round-1-pairings
 title: Grand Prix Calgary Round 1 Pairings
 published: '2013-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n129vf8b
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-12-a-planeswalkers-guide-to-alara
 title: A Planeswalker's Guide to Alara
 published: '2009-02-12'
 column_slug: feature

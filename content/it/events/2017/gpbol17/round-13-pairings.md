@@ -2,7 +2,6 @@
 id: g92qnprs
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-05-07'
 column_slug: null

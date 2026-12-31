@@ -2,7 +2,6 @@
 id: ac2800a6
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/quarterfinals-nobuaki-shikata-vs-satoshi-nakamura
 title: 'Quarterfinals: Nobuaki Shikata vs. Satoshi Nakamura'
 published: null
 column_slug: null

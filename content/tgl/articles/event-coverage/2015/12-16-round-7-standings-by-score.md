@@ -2,7 +2,6 @@
 id: j8tr0c2m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-7-standings-by-score
 title: Round 7 Standings (By Score)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5rt8rqza
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-finals-2009-season-gateway-3-winners
 title: The Finals 2009 Season Gateway 3 Winners
 published: null
 column_slug: event-coverage

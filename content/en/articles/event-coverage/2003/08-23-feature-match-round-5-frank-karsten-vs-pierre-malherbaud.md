@@ -2,7 +2,6 @@
 id: 495aerwa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-5-frank-karsten-vs-pierre-malherbaud
 title: 'Feature Match Round 5: Frank Karsten vs. Pierre Malherbaud'
 published: '2003-08-23'
 column_slug: event-coverage

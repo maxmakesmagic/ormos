@@ -2,7 +2,6 @@
 id: tgap51as
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-dominik-hothow-netherlands-vs-justin-gary-usa
 title: 'Round 13 Feature Match: Dominik Hothow (Netherlands) vs. Justin Gary (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

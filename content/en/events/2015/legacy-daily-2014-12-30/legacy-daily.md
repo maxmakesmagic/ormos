@@ -2,7 +2,6 @@
 id: fj0d0kbg
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2014-12-30/legacy-daily
 title: Legacy Daily
 published: '2014-12-30'
 column_slug: null

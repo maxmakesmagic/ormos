@@ -2,7 +2,6 @@
 id: 16rezfh2
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-darksteel
 title: Darksteel
 published: '2008-08-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xt2mqdd9
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-02-07'
 column_slug: null

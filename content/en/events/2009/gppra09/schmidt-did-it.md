@@ -2,7 +2,6 @@
 id: ynhtf41k
 kind: event
 lang: en
-path: /en/events/2009/gppra09/schmidt-did-it
 title: Schmidt Did It!
 published: '2009-09-05'
 column_slug: null

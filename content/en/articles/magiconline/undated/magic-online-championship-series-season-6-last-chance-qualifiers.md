@@ -2,7 +2,6 @@
 id: 7xdaedxn
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-championship-series-season-6-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 6 Last Chance Qualifiers
 published: null
 column_slug: magiconline

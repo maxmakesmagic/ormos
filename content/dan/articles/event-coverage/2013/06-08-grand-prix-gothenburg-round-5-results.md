@@ -2,7 +2,6 @@
 id: 46t0h67z
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-5-results
 title: Grand Prix Gothenburg Round 5 Results
 published: '2013-06-08'
 column_slug: event-coverage

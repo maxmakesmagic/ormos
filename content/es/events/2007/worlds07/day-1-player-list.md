@@ -2,7 +2,6 @@
 id: nzvpshqn
 kind: event
 lang: es
-path: /es/events/2007/worlds07/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

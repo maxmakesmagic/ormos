@@ -2,7 +2,6 @@
 id: 13kfqw62
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/08-15-in-a-bad-trance
 title: In a Bad Trance
 published: '2002-08-15'
 column_slug: houseofcards

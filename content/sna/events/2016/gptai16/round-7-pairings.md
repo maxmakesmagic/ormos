@@ -2,7 +2,6 @@
 id: y6hfkh9d
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-06-26'
 column_slug: null

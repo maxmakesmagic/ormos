@@ -2,7 +2,6 @@
 id: ja8m3z0q
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-16-wallpaper-of-the-week-dakmor-sorceress
 title: 'Wallpaper of the Week: Dakmor Sorceress'
 published: '2004-07-16'
 column_slug: feature

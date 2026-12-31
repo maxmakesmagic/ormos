@@ -2,7 +2,6 @@
 id: pb5swzey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-national-team-round-3-its-all-about-the-math
 title: 'National Team Round 3: It’s All About the Math'
 published: '2008-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mfrbxzkp
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-05-17-5/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-17'
 column_slug: null

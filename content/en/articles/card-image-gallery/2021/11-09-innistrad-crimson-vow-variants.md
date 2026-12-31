@@ -2,7 +2,6 @@
 id: wermmhhe
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/11-09-innistrad-crimson-vow-variants
 title: 'Innistrad: Crimson Vow Variants'
 published: '2021-11-09'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: c6vqxj1c
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-11-gab-tsang-vs-nick-page
 title: 'Round 11: Gab Tsang vs. Nick Page'
 published: null
 column_slug: null

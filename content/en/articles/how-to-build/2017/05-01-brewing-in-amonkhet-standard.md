@@ -2,7 +2,6 @@
 id: kkw90ymx
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/05-01-brewing-in-amonkhet-standard
 title: Brewing in Amonkhet Standard
 published: '2017-05-01'
 column_slug: how-to-build

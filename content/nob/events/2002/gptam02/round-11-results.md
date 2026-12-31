@@ -2,7 +2,6 @@
 id: tw6adq4c
 kind: event
 lang: nob
-path: /nob/events/2002/gptam02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

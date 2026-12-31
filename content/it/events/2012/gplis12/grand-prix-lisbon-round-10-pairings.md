@@ -2,7 +2,6 @@
 id: yktv64cz
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-10-pairings
 title: Grand Prix Lisbon Round 10 Pairings
 published: '2012-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kk4085fv
 kind: event
 lang: en
-path: /en/events/2017/gpcop/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-05-28'
 column_slug: null

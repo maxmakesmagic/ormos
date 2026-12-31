@@ -2,7 +2,6 @@
 id: 9gat7ch7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-semifinals-2
 title: Semifinals
 published: '2004-06-27'
 column_slug: event-coverage

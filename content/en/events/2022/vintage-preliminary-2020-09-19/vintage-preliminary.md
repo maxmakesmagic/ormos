@@ -2,7 +2,6 @@
 id: m0jmzqb8
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-09-19/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-09-19'
 column_slug: null

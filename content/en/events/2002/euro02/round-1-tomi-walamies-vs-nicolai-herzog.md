@@ -2,7 +2,6 @@
 id: b0pan7h2
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-1-tomi-walamies-vs-nicolai-herzog
 title: 'Round 1: Tomi Walamies vs. Nicolai Herzog'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yx1e24sp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-game-empire-vs-my-team-part-17
 title: 'Round 5: Game Empire vs. My Team Part 17'
 published: null
 column_slug: event-coverage

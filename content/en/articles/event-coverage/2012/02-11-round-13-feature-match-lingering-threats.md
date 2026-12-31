@@ -2,7 +2,6 @@
 id: ad4krw16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-round-13-feature-match-lingering-threats
 title: 'Round 13 Feature Match: Lingering Threats'
 published: '2012-02-11'
 column_slug: event-coverage

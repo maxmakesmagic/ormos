@@ -2,7 +2,6 @@
 id: eg5anseg
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-round-12-results-by-player
 title: Round 12 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

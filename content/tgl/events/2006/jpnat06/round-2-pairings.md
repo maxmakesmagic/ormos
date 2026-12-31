@@ -2,7 +2,6 @@
 id: q3kt2av8
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

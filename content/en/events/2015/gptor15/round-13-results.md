@@ -2,7 +2,6 @@
 id: 2pr3zkcj
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-05-03'
 column_slug: null

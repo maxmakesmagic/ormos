@@ -2,7 +2,6 @@
 id: 3mmtw38w
 kind: event
 lang: en
-path: /en/events/2015/gplil15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-07-05'
 column_slug: null

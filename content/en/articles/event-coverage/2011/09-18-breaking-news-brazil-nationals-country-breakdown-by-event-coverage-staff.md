@@ -2,7 +2,6 @@
 id: ww0mc1ee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-breaking-news-brazil-nationals-country-breakdown-by-event-coverage-staff
 title: Breaking News - Brazil Nationals Country Breakdown by Event Coverage Staff
 published: '2011-09-18'
 column_slug: event-coverage

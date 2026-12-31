@@ -2,7 +2,6 @@
 id: pacehg2t
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

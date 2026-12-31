@@ -2,7 +2,6 @@
 id: bha2991d
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-8-green-results
 title: Round 8 Green Results
 published: '2010-05-22'
 column_slug: null

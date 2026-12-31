@@ -2,7 +2,6 @@
 id: pqajghp2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/10-19-on-top-of-his-game
 title: On Top of His Game
 published: '2007-10-19'
 column_slug: theweekthatwas

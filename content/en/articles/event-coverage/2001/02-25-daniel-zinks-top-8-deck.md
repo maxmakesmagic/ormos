@@ -2,7 +2,6 @@
 id: 70khnh26
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-daniel-zinks-top-8-deck
 title: Daniel Zink's Top 8 Deck
 published: '2001-02-25'
 column_slug: event-coverage

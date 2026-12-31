@@ -2,7 +2,6 @@
 id: chqt1jr1
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-29-magic-2014-core-set
 title: Magic 2014 Core Set
 published: '2013-04-29'
 column_slug: feature

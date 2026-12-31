@@ -2,7 +2,6 @@
 id: ygawyft9
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-6
 title: Standings Round 6
 published: '2008-11-21'
 column_slug: null

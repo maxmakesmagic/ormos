@@ -2,7 +2,6 @@
 id: 6v6zyfa6
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-04-tournament-fact-sheet
 title: Tournament Fact Sheet
 published: '2007-12-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x64nc9b7
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-5-pairings-5
 title: Round 5 Pairings
 published: null
 column_slug: null

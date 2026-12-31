@@ -2,7 +2,6 @@
 id: bxqp6gmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-draft-analysis-takamasa-fukata
 title: 'Finals Draft Analysis: Takamasa Fukata'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fckvt8cd
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-14-mono-black-infect
 title: Mono-Black Infect
 published: '2011-06-14'
 column_slug: feature

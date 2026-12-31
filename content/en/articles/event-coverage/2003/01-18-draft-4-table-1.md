@@ -2,7 +2,6 @@
 id: 3bp87rw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-draft-4-table-1
 title: 'Draft 4: Table 1'
 published: '2003-01-18'
 column_slug: event-coverage

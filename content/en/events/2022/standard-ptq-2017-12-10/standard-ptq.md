@@ -2,7 +2,6 @@
 id: 2qpb0cth
 kind: event
 lang: en
-path: /en/events/2022/standard-ptq-2017-12-10/standard-ptq
 title: Standard PTQ
 published: '2017-12-10'
 column_slug: null

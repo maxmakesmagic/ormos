@@ -2,7 +2,6 @@
 id: cj53ajey
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/09-12-epic-experiment
 title: Epic Experiment
 published: '2012-09-12'
 column_slug: seriousfun

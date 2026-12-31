@@ -2,7 +2,6 @@
 id: fmryjh45
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

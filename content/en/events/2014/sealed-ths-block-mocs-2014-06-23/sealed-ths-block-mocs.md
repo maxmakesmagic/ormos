@@ -2,7 +2,6 @@
 id: reghb8hv
 kind: event
 lang: en
-path: /en/events/2014/sealed-ths-block-mocs-2014-06-23/sealed-ths-block-mocs
 title: Sealed THS Block MOCS
 published: '2014-06-23'
 column_slug: null

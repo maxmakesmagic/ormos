@@ -2,7 +2,6 @@
 id: 16azm47c
 kind: event
 lang: en
-path: /en/events/2002/mi02/magic-invitational-2002-schedule
 title: Magic Invitational 2002 Schedule
 published: null
 column_slug: null

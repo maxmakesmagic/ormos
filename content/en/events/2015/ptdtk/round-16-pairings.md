@@ -2,7 +2,6 @@
 id: w5xz5182
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2015-04-11'
 column_slug: null

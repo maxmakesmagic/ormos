@@ -2,7 +2,6 @@
 id: yp94sdfc
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-5-standings
 title: Round 5 Standings
 published: '2018-12-12'
 column_slug: null

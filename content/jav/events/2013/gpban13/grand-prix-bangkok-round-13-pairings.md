@@ -2,7 +2,6 @@
 id: 4d2h913x
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-13-pairings
 title: Grand Prix Bangkok Round 13 Pairings
 published: '2013-06-23'
 column_slug: null

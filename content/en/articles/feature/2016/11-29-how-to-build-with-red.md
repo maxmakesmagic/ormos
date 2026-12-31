@@ -2,7 +2,6 @@
 id: ksdzsjah
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-29-how-to-build-with-red
 title: How to Build with Red
 published: '2016-11-29'
 column_slug: feature

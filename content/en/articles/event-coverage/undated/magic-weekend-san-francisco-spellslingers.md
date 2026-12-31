@@ -2,7 +2,6 @@
 id: abbdfyyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-weekend-san-francisco-spellslingers
 title: Magic Weekend San Francisco Spellslingers
 published: null
 column_slug: event-coverage

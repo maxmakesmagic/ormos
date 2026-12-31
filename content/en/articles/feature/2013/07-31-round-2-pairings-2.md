@@ -2,7 +2,6 @@
 id: rq4acagr
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-2-pairings-2
 title: ROUND 2 PAIRINGS
 published: '2013-07-31'
 column_slug: feature

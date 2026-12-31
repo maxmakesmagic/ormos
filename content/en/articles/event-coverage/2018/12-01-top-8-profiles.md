@@ -2,7 +2,6 @@
 id: 7s302gc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/12-01-top-8-profiles
 title: Top 8 Profiles
 published: '2018-12-01'
 column_slug: event-coverage

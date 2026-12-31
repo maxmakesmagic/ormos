@@ -2,7 +2,6 @@
 id: 59jkm4gs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/05-22-development-risks-in-modern
 title: Development Risks in Modern
 published: '2015-05-22'
 column_slug: latestdevelopments

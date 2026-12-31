@@ -2,7 +2,6 @@
 id: qmy0tv39
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-9-standings-blue
 title: Round 9 Standings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jh81zxkq
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-14-sphinx-control
 title: Sphinx Control
 published: '2009-10-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gpasjwww
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-9-vs-3
 title: 'Round 9: 塩津龍馬 vs. 鈴木慧'
 published: '2000-01-01'
 column_slug: event-coverage

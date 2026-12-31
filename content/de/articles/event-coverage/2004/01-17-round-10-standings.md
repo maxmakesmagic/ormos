@@ -2,7 +2,6 @@
 id: 242kg1y5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-17-round-10-standings
 title: Round 10 Standings
 published: '2004-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jhtxnw5p
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-26-the-return-of-fireball
 title: The return of Fireball
 published: '2004-01-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: mzdb68ga
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-9-results
 title: Grand Prix Indianapolis Round 9 Results
 published: '2012-12-22'
 column_slug: null

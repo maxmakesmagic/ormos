@@ -2,7 +2,6 @@
 id: bax3yzqn
 kind: event
 lang: est
-path: /est/events/2007/gpkra07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

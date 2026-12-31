@@ -2,7 +2,6 @@
 id: 5byw5f3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-4-pods
 title: Round 4 Pods
 published: '2008-08-15'
 column_slug: event-coverage

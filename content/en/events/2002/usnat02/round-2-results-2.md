@@ -2,7 +2,6 @@
 id: exx0dfvw
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-2-results-2
 title: Round 2 Results
 published: null
 column_slug: null

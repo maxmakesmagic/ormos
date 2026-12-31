@@ -2,7 +2,6 @@
 id: zvh3dkq1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-31-zak-dolan-first-world-champ
 title: Zak Dolan, First World Champ
 published: '2008-12-31'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jk392rpg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-16-magic-artists-at-gen-con-part-2
 title: Magic Artists at Gen Con, Part 2
 published: '2008-09-16'
 column_slug: arcana

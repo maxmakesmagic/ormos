@@ -2,7 +2,6 @@
 id: cxex6jyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-11-sealed-deck-masahiko-morita
 title: 'Sealed Deck: Masahiko Morita'
 published: '2002-10-11'
 column_slug: event-coverage

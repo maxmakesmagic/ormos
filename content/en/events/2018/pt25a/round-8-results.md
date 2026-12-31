@@ -2,7 +2,6 @@
 id: hb2z822y
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-8-results
 title: Round 8 Results
 published: '2018-08-02'
 column_slug: null

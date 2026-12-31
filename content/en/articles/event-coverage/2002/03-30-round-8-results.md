@@ -2,7 +2,6 @@
 id: m2xe5azj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-8-results
 title: Round 8 Results
 published: '2002-03-30'
 column_slug: event-coverage

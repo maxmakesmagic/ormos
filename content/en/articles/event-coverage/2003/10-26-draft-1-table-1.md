@@ -2,7 +2,6 @@
 id: w7dh4etf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-draft-1-table-1
 title: 'Draft 1: Table 1'
 published: '2003-10-26'
 column_slug: event-coverage

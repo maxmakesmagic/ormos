@@ -2,7 +2,6 @@
 id: d1ah2xgc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/05-23-wedded-to-new-formats
 title: Wedded To New Formats
 published: '2006-05-23'
 column_slug: seriousfun

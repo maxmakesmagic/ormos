@@ -2,7 +2,6 @@
 id: r85xa14f
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-4-team-standings
 title: Round 4 Team Standings
 published: null
 column_slug: null

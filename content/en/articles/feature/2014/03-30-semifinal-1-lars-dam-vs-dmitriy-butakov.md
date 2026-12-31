@@ -2,7 +2,6 @@
 id: 58y8v0cc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-semifinal-1-lars-dam-vs-dmitriy-butakov
 title: 'SEMIFINAL 1: LARS DAM VS. DMITRIY BUTAKOV'
 published: '2014-03-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 64mb6nxt
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-7-results
 title: Round 7 Results
 published: '2018-12-28'
 column_slug: null

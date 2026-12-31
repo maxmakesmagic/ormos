@@ -2,7 +2,6 @@
 id: d8h38y7y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/09-10-where-are-we-i-cant-read-this-expedition-map
 title: Where Are We? I Can't Read This Expedition Map
 published: '2010-09-10'
 column_slug: theweekthatwas

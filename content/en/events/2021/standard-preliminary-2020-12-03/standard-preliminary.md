@@ -2,7 +2,6 @@
 id: 8xazwpbq
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2020-12-03/standard-preliminary
 title: Standard Preliminary
 published: '2020-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1scw7scz
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-08-10'
 column_slug: null

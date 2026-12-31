@@ -2,7 +2,6 @@
 id: 4xn8f3gz
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-11-matias-gabrenja-vs-david-rood
 title: 'Round 11: Matias Gabrenja vs. David Rood'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4dks1j63
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-3-results
 title: Round 3 Results
 published: '2010-08-14'
 column_slug: null

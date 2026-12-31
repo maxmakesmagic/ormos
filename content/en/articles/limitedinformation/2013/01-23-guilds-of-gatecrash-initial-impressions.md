@@ -2,7 +2,6 @@
 id: dcsznpbw
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/01-23-guilds-of-gatecrash-initial-impressions
 title: Guilds of Gatecrash Initial Impressions
 published: '2013-01-23'
 column_slug: limitedinformation

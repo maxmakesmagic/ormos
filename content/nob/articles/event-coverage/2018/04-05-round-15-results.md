@@ -2,7 +2,6 @@
 id: 2yx2fw0x
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-15-results
 title: Round 15 Results
 published: '2018-04-05'
 column_slug: event-coverage

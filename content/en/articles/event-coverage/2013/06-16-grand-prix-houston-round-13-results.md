@@ -2,7 +2,6 @@
 id: 4f8a0a2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-13-results
 title: Grand Prix Houston Round 13 Results
 published: '2013-06-16'
 column_slug: event-coverage

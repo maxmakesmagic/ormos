@@ -2,7 +2,6 @@
 id: er10vkwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-2009-pro-touraustin-round-12-pairings
 title: '2009 Pro Tour–Austin: Round 12 Pairings'
 published: '2009-10-17'
 column_slug: event-coverage

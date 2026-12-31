@@ -2,7 +2,6 @@
 id: vyhq2xec
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-15-pairings
 title: Grand Prix-Florence Round 15 Pairings
 published: '2010-11-28'
 column_slug: null

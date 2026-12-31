@@ -2,7 +2,6 @@
 id: b1fbetpv
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-3-pairings
 title: GROUP 1, ROUND 3 PAIRINGS
 published: '2014-12-13'
 column_slug: null

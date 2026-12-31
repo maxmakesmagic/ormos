@@ -2,7 +2,6 @@
 id: a0rsxbat
 kind: article
 lang: ja
-path: /ja/articles/saturdayschool/2005/01-15-a0rsxbat
 title: 謀叛はすぐそこに
 published: '2005-01-15'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: 0768m5xq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-27-vintage-on-magic-online
 title: Vintage on Magic Online
 published: '2014-06-27'
 column_slug: daily-deck

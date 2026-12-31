@@ -2,7 +2,6 @@
 id: 54css475
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-11-dailymtg-com-podcast-16
 title: 'DailyMTG.com Podcast #16'
 published: '2013-06-11'
 column_slug: feature

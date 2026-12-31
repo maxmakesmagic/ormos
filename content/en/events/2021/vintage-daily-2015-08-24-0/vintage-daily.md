@@ -2,7 +2,6 @@
 id: 2twnkj1s
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-08-24-0/vintage-daily
 title: Vintage Daily
 published: '2015-08-24'
 column_slug: null

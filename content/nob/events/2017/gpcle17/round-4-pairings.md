@@ -2,7 +2,6 @@
 id: 3w1rz6j2
 kind: event
 lang: nob
-path: /nob/events/2017/gpcle17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-06-24'
 column_slug: null

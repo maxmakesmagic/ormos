@@ -2,7 +2,6 @@
 id: w9baz16q
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-1-pairings-7
 title: Round 1 Pairings
 published: null
 column_slug: null

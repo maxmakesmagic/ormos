@@ -2,7 +2,6 @@
 id: c996tpyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-feature-2
 title: 'Feature:'
 published: '2004-01-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tp5nacex
 kind: event
 lang: en
-path: /en/events/2013/gpgua13/coverage-of-grand-prix-guadalajara-day-2
 title: Coverage of Grand Prix Guadalajara Day 2
 published: '2013-05-25'
 column_slug: null

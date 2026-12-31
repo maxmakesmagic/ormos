@@ -2,7 +2,6 @@
 id: e2rt5feb
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/the-evolution-of-standard
 title: The Evolution of Standard
 published: '2015-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: spmpqtx8
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-10-march-of-the-machine-the-aftermath-commander-gameplay-with-elder-dragon-social
 title: 'March of the Machine: The Aftermath Commander Gameplay with Elder Dragon Social
   Club'
 published: '2023-05-10'

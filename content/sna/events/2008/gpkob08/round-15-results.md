@@ -2,7 +2,6 @@
 id: 28r8z13w
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

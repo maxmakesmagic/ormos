@@ -2,7 +2,6 @@
 id: 14ntra1a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/03-04-dear-mr-garfield
 title: Dear Mr. Garfield
 published: '2008-03-04'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: esyv7g9x
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/blue-bracket-round-8-results
 title: BLUE BRACKET ROUND 8 RESULTS
 published: '2010-11-21'
 column_slug: null

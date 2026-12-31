@@ -2,7 +2,6 @@
 id: k49kwq6z
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/07-20-measuring-up-the-cup
 title: Measuring Up the Cup
 published: '2012-07-20'
 column_slug: theweekthatwas

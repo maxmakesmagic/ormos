@@ -2,7 +2,6 @@
 id: k78tt2cs
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-10-29'
 column_slug: null

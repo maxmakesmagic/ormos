@@ -2,7 +2,6 @@
 id: arhfhfm3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-7-results
 title: Round 7 Results
 published: '2004-06-11'
 column_slug: event-coverage

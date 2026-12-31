@@ -2,7 +2,6 @@
 id: b5xm8rjr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-2-results
 title: Pro Tour–Berlin Round 2 Results
 published: '2008-10-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0qb1exkz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/05-21-reflections
 title: Reflections
 published: '2004-05-21'
 column_slug: buildingonabudget

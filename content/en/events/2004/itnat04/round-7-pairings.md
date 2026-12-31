@@ -2,7 +2,6 @@
 id: 4tc63pfk
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

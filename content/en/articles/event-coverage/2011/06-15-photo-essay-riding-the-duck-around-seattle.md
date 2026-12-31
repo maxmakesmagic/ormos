@@ -2,7 +2,6 @@
 id: yxq388xa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-15-photo-essay-riding-the-duck-around-seattle
 title: 'Photo Essay: Riding the Duck Around Seattle'
 published: '2011-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tzrex7y9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-pittsburgh-2016
 title: GRAND PRIX PITTSBURGH 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mkqgasec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-nationals-report-day-1
 title: 'Nationals Report: Day 1'
 published: '2003-07-18'
 column_slug: event-coverage

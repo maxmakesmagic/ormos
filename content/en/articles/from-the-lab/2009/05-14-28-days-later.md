@@ -2,7 +2,6 @@
 id: 0zmckcqh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/05-14-28-days-later
 title: 28 Days Later
 published: '2009-05-14'
 column_slug: from-the-lab

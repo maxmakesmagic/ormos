@@ -2,7 +2,6 @@
 id: 5t59q07n
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

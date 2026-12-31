@@ -2,7 +2,6 @@
 id: 809fmyw9
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/04-21-the-highlight-reel
 title: The Highlight Reel
 published: '2011-04-21'
 column_slug: top-decks

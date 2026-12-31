@@ -2,7 +2,6 @@
 id: s56s9t0y
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/drafting-with-the-undefeated-world-champion
 title: Drafting with the Undefeated World Champion
 published: '2016-04-17'
 column_slug: null

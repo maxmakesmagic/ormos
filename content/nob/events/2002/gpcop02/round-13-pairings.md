@@ -2,7 +2,6 @@
 id: cg52mr3z
 kind: event
 lang: nob
-path: /nob/events/2002/gpcop02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

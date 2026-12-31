@@ -2,7 +2,6 @@
 id: 8sgmbbsq
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-29-ultimate-masters-release-notes
 title: Ultimate Masters Release Notes
 published: '2018-11-29'
 column_slug: feature

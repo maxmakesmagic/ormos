@@ -2,7 +2,6 @@
 id: rh4drcp2
 kind: event
 lang: es
-path: /es/events/2008/gpman08/playerlist-round-9
 title: Playerlist Round 9
 published: '2008-08-29'
 column_slug: null

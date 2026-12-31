@@ -2,7 +2,6 @@
 id: akf1q69a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-06-round-1-standings
 title: Round 1 Standings
 published: '2003-08-06'
 column_slug: event-coverage

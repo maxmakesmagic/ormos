@@ -2,7 +2,6 @@
 id: 4nm451jw
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-03-18/legacy-challenge
 title: Legacy Challenge
 published: '2019-03-18'
 column_slug: null

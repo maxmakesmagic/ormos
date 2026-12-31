@@ -2,7 +2,6 @@
 id: 8k8atqgs
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/sealed-deck-building-with-no-24-fabrizio-anteri
 title: Sealed Deck Building With No. 24 Fabrizio Anteri
 published: '2015-10-31'
 column_slug: null

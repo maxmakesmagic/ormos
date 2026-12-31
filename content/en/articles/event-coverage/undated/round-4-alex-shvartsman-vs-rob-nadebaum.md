@@ -2,7 +2,6 @@
 id: ey5rydz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-alex-shvartsman-vs-rob-nadebaum
 title: 'Round 4: Alex Shvartsman vs. Rob Nadebaum'
 published: null
 column_slug: event-coverage

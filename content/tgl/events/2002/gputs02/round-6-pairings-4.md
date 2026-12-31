@@ -2,7 +2,6 @@
 id: rfpxjjda
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-6-pairings-4
 title: Round 6 Pairings
 published: null
 column_slug: null

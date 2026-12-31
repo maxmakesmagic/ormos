@@ -2,7 +2,6 @@
 id: ata3sfeh
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-24-returning-home-a-guide-for-returning-magic-players
 title: 'Returning Home: A Guide for Returning Magic Players'
 published: '2018-04-24'
 column_slug: feature

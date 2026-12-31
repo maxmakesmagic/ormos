@@ -2,7 +2,6 @@
 id: vk62e8g6
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-1-results
 title: Round 1 Results
 published: '2018-12-12'
 column_slug: null

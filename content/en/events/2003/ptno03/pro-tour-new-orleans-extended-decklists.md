@@ -2,7 +2,6 @@
 id: 4mts0zmt
 kind: event
 lang: en
-path: /en/events/2003/ptno03/pro-tour-new-orleans-extended-decklists
 title: Pro Tour New Orleans Extended Decklists
 published: null
 column_slug: null

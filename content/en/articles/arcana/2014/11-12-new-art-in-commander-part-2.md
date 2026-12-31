@@ -2,7 +2,6 @@
 id: mehf3hm8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-12-new-art-in-commander-part-2
 title: New Art in Commander, Part 2
 published: '2014-11-12'
 column_slug: arcana

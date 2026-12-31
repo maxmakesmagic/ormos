@@ -2,7 +2,6 @@
 id: 4ytyca8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-14-on-the-precipice
 title: 'Round 14: On the Precipice'
 published: '2007-07-28'
 column_slug: event-coverage

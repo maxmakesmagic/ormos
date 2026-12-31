@@ -2,7 +2,6 @@
 id: 465bzebc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-indianapolis-2016
 title: GRAND PRIX INDIANAPOLIS 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g3f9gyn3
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-14-standings
 title: Grand Prix Moscow Round 14 Standings
 published: '2012-09-16'
 column_slug: null

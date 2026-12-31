@@ -2,7 +2,6 @@
 id: 3nvc750d
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/08-05-you-make-the-card-2-step-8
 title: You Make The Card 2 - Step 8
 published: '2003-08-05'
 column_slug: youmakethecard2

@@ -2,7 +2,6 @@
 id: z1ab0c35
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-9-standings-by-player
 title: Round 9 Standings by Player
 published: '2015-12-16'
 column_slug: event-coverage

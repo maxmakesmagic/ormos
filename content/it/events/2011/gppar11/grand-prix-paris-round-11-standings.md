@@ -2,7 +2,6 @@
 id: erpts74x
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-11-standings
 title: Grand Prix Paris Round 11 Standings
 published: '2011-02-13'
 column_slug: null

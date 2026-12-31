@@ -2,7 +2,6 @@
 id: qvpddmb3
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-7-feature-match-naoto-yoshimura-vs-tadahiko-ueda
 title: 'ROUND 7 FEATURE MATCH: NAOTO YOSHIMURA VS. TADAHIKO UEDA'
 published: '2015-01-10'
 column_slug: null

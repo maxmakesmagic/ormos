@@ -2,7 +2,6 @@
 id: vy1f0cbb
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3
 title: Saviors of Kamigawa Sortable Spoiler
 published: '2005-05-23'
 column_slug: feature

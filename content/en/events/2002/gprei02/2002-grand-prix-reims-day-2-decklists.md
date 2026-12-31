@@ -2,7 +2,6 @@
 id: ycsrvm9e
 kind: event
 lang: en
-path: /en/events/2002/gprei02/2002-grand-prix-reims-day-2-decklists
 title: 2002 Grand Prix Reims Day 2 Decklists
 published: null
 column_slug: null

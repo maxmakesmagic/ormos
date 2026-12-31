@@ -2,7 +2,6 @@
 id: djmght25
 kind: event
 lang: sna
-path: /sna/events/2007/gpsin07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yg1cbwhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-feature-day-2-metagame-breakdown
 title: 'Pro Tour–Honolulu Feature: Day 2 Metagame Breakdown'
 published: '2009-06-06'
 column_slug: event-coverage

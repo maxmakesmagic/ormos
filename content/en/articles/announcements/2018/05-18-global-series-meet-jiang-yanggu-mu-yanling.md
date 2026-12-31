@@ -2,7 +2,6 @@
 id: jrq8deca
 kind: article
 lang: en
-path: /en/articles/announcements/2018/05-18-global-series-meet-jiang-yanggu-mu-yanling
 title: 'Global Series: Meet Jiang Yanggu & Mu Yanling'
 published: '2018-05-18'
 column_slug: announcements

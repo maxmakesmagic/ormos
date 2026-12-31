@@ -2,7 +2,6 @@
 id: h8w25cfp
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-10-28'
 column_slug: null

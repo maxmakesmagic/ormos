@@ -2,7 +2,6 @@
 id: kqqwekss
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/genesis-2016-17-team-series
 title: Genesis | 2016-17 Team Series
 published: null
 column_slug: event-coverage

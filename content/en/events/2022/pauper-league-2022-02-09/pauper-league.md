@@ -2,7 +2,6 @@
 id: 14za8e13
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-02-09/pauper-league
 title: Pauper League
 published: '2022-02-09'
 column_slug: null

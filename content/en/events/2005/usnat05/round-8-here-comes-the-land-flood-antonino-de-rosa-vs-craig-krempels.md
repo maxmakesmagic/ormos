@@ -2,7 +2,6 @@
 id: p5jy59wb
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-8-here-comes-the-land-flood-antonino-de-rosa-vs-craig-krempels
 title: 'Round 8: Here Comes the Land Flood: Antonino De Rosa vs. Craig Krempels'
 published: null
 column_slug: null

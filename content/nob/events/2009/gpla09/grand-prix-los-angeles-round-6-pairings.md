@@ -2,7 +2,6 @@
 id: pmmcpfx9
 kind: event
 lang: nob
-path: /nob/events/2009/gpla09/grand-prix-los-angeles-round-6-pairings
 title: 'Grand-Prix Los Angeles: Round 6 Pairings'
 published: '2008-10-18'
 column_slug: null

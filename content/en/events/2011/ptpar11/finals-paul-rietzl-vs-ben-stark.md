@@ -2,7 +2,6 @@
 id: gy7v8b0j
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/finals-paul-rietzl-vs-ben-stark
 title: 'Finals: Paul Rietzl vs. Ben Stark'
 published: '2011-02-13'
 column_slug: null

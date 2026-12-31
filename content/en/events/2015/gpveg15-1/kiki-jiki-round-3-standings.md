@@ -2,7 +2,6 @@
 id: 3ygampb7
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-3-standings
 title: KIKI-JIKI ROUND 3 STANDINGS
 published: '2015-05-30'
 column_slug: null

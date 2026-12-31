@@ -2,7 +2,6 @@
 id: cf9kn702
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-10-feature-match-evan-parker-vs-florian-koch
 title: 'Round 10 Feature Match: Evan Parker vs Florian Koch'
 published: '2015-02-22'
 column_slug: null

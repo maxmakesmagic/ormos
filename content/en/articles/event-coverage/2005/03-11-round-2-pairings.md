@@ -2,7 +2,6 @@
 id: 2ng091tv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-2-pairings
 title: Round 2 Pairings
 published: '2005-03-11'
 column_slug: event-coverage

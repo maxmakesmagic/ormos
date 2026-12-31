@@ -2,7 +2,6 @@
 id: 95jbvp9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-2-standings
 title: Team Round 2 Standings
 published: '2002-08-17'
 column_slug: event-coverage

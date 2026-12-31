@@ -2,7 +2,6 @@
 id: 09a07g81
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-09-magic-2010-boosters
 title: Magic 2010 Boosters
 published: '2009-06-09'
 column_slug: arcana

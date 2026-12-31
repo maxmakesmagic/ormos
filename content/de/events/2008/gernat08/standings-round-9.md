@@ -2,7 +2,6 @@
 id: b31e0bes
 kind: event
 lang: de
-path: /de/events/2008/gernat08/standings-round-9
 title: Standings Round 9
 published: '2008-08-29'
 column_slug: null

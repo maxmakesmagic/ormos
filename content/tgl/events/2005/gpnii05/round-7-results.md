@@ -2,7 +2,6 @@
 id: 3pb2c9w8
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v2bn1tsc
 kind: event
 lang: en
-path: /en/events/2007/geneva07ptq/pro-tourgeneva-qualifying-season-top-8-decklists-31
 title: 'Pro Tour–Geneva Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

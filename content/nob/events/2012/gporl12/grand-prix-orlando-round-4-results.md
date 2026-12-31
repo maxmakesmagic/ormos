@@ -2,7 +2,6 @@
 id: 2wkkzzvc
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-4-results
 title: Grand Prix Orlando Round 4 Results
 published: '2012-01-14'
 column_slug: null

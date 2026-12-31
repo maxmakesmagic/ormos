@@ -2,7 +2,6 @@
 id: 9ara321m
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-8-standings
 title: WHITE ROUND 8 STANDINGS
 published: '2015-05-30'
 column_slug: null

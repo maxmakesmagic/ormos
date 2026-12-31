@@ -2,7 +2,6 @@
 id: vn5g9v9n
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/quarterfinals-mike-sigrist-vs-stephen-whelan-jelger-wiegersma-vs-gautier-cousin
 title: 'Quarterfinals: Mike Sigrist vs. Stephen Whelan; Jelger Wiegersma vs. Gautier
   Cousin'
 published: '2015-07-06'

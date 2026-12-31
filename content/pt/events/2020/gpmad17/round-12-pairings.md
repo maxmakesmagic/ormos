@@ -2,7 +2,6 @@
 id: bdsb6t55
 kind: event
 lang: pt
-path: /pt/events/2020/gpmad17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-12-10'
 column_slug: null

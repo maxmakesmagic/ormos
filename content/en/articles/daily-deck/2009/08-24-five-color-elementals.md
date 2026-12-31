@@ -2,7 +2,6 @@
 id: j1sgczmv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-24-five-color-elementals
 title: Five-Color Elementals
 published: '2009-08-24'
 column_slug: daily-deck

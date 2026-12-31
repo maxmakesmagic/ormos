@@ -2,7 +2,6 @@
 id: gkr4yfa5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-7-a-quick-exit
 title: 'Round 7: A Quick Exit'
 published: '2005-10-28'
 column_slug: event-coverage

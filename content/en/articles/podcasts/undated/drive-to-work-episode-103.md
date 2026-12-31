@@ -2,7 +2,6 @@
 id: senaxt46
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-103
 title: 'Drive to Work: Episode 103'
 published: null
 column_slug: podcasts

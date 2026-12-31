@@ -2,7 +2,6 @@
 id: 7616jnqf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-15-magic-puzzle
 title: Magic Puzzle
 published: '2002-11-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 034p2r9b
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

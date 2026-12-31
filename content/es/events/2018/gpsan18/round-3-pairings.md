@@ -2,7 +2,6 @@
 id: kfz22375
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-03-08'
 column_slug: null

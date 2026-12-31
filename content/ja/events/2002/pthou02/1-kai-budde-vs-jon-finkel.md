@@ -2,7 +2,6 @@
 id: 2hgkzpjq
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/1-kai-budde-vs-jon-finkel
 title: 'ラウンド 1: Kai Budde vs. Jon Finkel'
 published: null
 column_slug: null

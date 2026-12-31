@@ -2,7 +2,6 @@
 id: 33xf3jfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-day-2-player-breakdown
 title: Day 2 Player Breakdown
 published: '2002-03-03'
 column_slug: event-coverage

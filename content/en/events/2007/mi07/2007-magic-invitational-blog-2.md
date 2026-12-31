@@ -2,7 +2,6 @@
 id: jkz3g6pv
 kind: event
 lang: en
-path: /en/events/2007/mi07/2007-magic-invitational-blog-2
 title: 2007 Magic Invitational Blog
 published: null
 column_slug: null

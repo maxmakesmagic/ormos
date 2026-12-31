@@ -2,7 +2,6 @@
 id: xn5e33yv
 kind: event
 lang: en
-path: /en/events/2010/gpman10/pro-tour-qualifiers-top-8-decks
 title: Pro Tour Qualifiers Top 8 Decks
 published: '2010-06-13'
 column_slug: null

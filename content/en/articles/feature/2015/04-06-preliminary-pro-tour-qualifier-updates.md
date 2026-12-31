@@ -2,7 +2,6 @@
 id: vwr758tm
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-06-preliminary-pro-tour-qualifier-updates
 title: Preliminary Pro Tour Qualifier Updates
 published: '2015-04-06'
 column_slug: feature

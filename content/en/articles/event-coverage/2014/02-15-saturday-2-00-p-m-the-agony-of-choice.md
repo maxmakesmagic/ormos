@@ -2,7 +2,6 @@
 id: ds4tpjpx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-2-00-p-m-the-agony-of-choice
 title: Saturday 2:00 p.m. – The Agony of Choice
 published: '2014-02-15'
 column_slug: event-coverage

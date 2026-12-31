@@ -2,7 +2,6 @@
 id: 35bmftes
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/drafting-with-jelger-wiegersma
 title: Drafting with Jelger Wiegersma
 published: '2015-04-11'
 column_slug: null

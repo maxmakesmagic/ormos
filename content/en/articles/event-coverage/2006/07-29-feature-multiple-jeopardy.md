@@ -2,7 +2,6 @@
 id: 743ayaz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-feature-multiple-jeopardy
 title: 'Feature: Multiple Jeopardy'
 published: '2006-07-29'
 column_slug: event-coverage

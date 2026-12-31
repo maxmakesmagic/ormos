@@ -2,7 +2,6 @@
 id: 18fetyzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/teams-round-6-you-keep-giggling
 title: 'Teams Round 6: "You Keep Giggling..."'
 published: null
 column_slug: event-coverage

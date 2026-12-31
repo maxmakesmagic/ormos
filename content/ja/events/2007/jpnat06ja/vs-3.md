@@ -2,7 +2,6 @@
 id: f0c9fcxp
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/vs-3
 title: '準決勝 : 片山 英典（大阪） vs. 山本 昇平（広島）'
 published: null
 column_slug: null

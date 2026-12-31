@@ -2,7 +2,6 @@
 id: 89t8jmf9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-03-mtg-arena-announcements-august-3-2022
 title: MTG Arena Announcements, August 3, 2022
 published: '2022-08-03'
 column_slug: mtg-arena

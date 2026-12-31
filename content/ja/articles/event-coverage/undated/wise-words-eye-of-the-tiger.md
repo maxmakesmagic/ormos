@@ -2,7 +2,6 @@
 id: 9a5phsdr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-eye-of-the-tiger
 title: 'Wise Words: Eye of the Tiger'
 published: null
 column_slug: event-coverage

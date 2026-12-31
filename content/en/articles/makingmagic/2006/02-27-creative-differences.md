@@ -2,7 +2,6 @@
 id: n9x9artj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/02-27-creative-differences
 title: Creative Differences
 published: '2006-02-27'
 column_slug: makingmagic

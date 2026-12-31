@@ -2,7 +2,6 @@
 id: x63qmchn
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/11-09-the-november-9-2017-update
 title: The November 9, 2017 Update
 published: '2017-11-09'
 column_slug: daily-magic-update

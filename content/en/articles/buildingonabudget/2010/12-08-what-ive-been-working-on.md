@@ -2,7 +2,6 @@
 id: 4bfce9m0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/12-08-what-ive-been-working-on
 title: What I've Been Working On
 published: '2010-12-08'
 column_slug: buildingonabudget

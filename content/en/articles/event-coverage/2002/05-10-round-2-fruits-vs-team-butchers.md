@@ -2,7 +2,6 @@
 id: 56y66xdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-round-2-fruits-vs-team-butchers
 title: 'Round 2: Fruits vs. Team Butchers'
 published: '2002-05-10'
 column_slug: event-coverage

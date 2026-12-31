@@ -2,7 +2,6 @@
 id: sfkh4gt8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-14-5-vs-albertus-law
 title: 'ラウンド 5: 森勝洋 vs. Albertus Law'
 published: '2002-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sd9yhrgr
 kind: event
 lang: en
-path: /en/events/2015/sealed-dtk-block-champ-qual-2015-06-13-3/sealed-dtk-block-champ-qual
 title: Sealed DTK Block Champ Qual
 published: '2015-06-13'
 column_slug: null

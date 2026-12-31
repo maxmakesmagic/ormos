@@ -2,7 +2,6 @@
 id: q9f9mv0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-grand-prix-melbourne-coverage-round-7-pairings
 title: Grand Prix Melbourne Coverage Round 7 Pairings
 published: '2014-03-01'
 column_slug: event-coverage

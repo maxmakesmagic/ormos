@@ -2,7 +2,6 @@
 id: mmhavrpp
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-10-vs-neil-reeves
 title: 'Round 10: 津村 健志(広島) vs. Neil Reeves(アメリカ)'
 published: null
 column_slug: null

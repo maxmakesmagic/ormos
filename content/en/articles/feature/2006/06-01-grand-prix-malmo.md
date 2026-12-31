@@ -2,7 +2,6 @@
 id: vpa9ke6r
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-01-grand-prix-malmo
 title: Grand Prix - Malmö
 published: '2006-06-01'
 column_slug: feature

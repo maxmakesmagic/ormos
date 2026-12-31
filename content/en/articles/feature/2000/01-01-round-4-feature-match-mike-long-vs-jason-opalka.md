@@ -2,7 +2,6 @@
 id: y662tpnd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-feature-match-mike-long-vs-jason-opalka
 title: Round 4 Feature Match - Mike Long vs. Jason Opalka
 published: '2000-01-01'
 column_slug: feature

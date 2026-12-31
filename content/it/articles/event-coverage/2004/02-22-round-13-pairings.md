@@ -2,7 +2,6 @@
 id: 1sqev21e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-22-round-13-pairings
 title: Round 13 Pairings
 published: '2004-02-22'
 column_slug: event-coverage

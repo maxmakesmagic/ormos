@@ -2,7 +2,6 @@
 id: dgh4r0f1
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

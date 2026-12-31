@@ -2,7 +2,6 @@
 id: e4bgrt5b
 kind: event
 lang: en
-path: /en/events/2008/gpbir08/2008-grand-prixbirmingham-top-8-profiles
 title: 2008 Grand Prix–Birmingham Top 8 Profiles
 published: null
 column_slug: null

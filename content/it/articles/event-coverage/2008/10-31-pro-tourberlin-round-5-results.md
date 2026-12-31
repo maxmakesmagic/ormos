@@ -2,7 +2,6 @@
 id: d21q4jd4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-5-results
 title: Pro Tour–Berlin Round 5 Results
 published: '2008-10-31'
 column_slug: event-coverage

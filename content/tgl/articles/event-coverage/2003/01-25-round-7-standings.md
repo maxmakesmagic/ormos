@@ -2,7 +2,6 @@
 id: a5fzam8x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-7-standings
 title: Round 7 Standings
 published: '2003-01-25'
 column_slug: event-coverage

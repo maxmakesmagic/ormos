@@ -2,7 +2,6 @@
 id: g88z3r9b
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

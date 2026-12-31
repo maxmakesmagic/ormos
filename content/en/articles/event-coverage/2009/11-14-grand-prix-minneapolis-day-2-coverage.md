@@ -2,7 +2,6 @@
 id: w0qej679
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-grand-prix-minneapolis-day-2-coverage
 title: 'Grand Prix Minneapolis: Day 2 Coverage'
 published: '2009-11-14'
 column_slug: event-coverage

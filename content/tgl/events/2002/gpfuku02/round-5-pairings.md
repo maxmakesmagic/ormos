@@ -2,7 +2,6 @@
 id: 4cy7092y
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

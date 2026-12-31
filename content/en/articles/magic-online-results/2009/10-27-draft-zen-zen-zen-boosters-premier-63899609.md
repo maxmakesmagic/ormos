@@ -2,7 +2,6 @@
 id: cckk3ew3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-27-draft-zen-zen-zen-boosters-premier-63899609
 title: 'Draft ZEN ZEN ZEN Boosters Premier #63899609'
 published: '2009-10-27'
 column_slug: magic-online-results

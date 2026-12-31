@@ -2,7 +2,6 @@
 id: anfxygxa
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-25-magic-online-announcements-august-25-2014
 title: Magic Online Announcements August 25, 2014
 published: '2014-08-25'
 column_slug: magiconline

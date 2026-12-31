@@ -2,7 +2,6 @@
 id: hbme700n
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-23-dark-ascension-rules-quiz
 title: Dark Ascension Rules Quiz
 published: '2012-02-23'
 column_slug: arcana

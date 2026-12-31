@@ -2,7 +2,6 @@
 id: qxyhpbzk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-color-breakdown
 title: Draft 2 Color Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y0nef1bz
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/04-12-stuff-we-all-like
 title: Stuff We All Like
 published: '2012-04-12'
 column_slug: top-decks

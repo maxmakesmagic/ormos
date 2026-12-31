@@ -2,7 +2,6 @@
 id: m8a0a3g6
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-11-22'
 column_slug: null

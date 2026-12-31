@@ -2,7 +2,6 @@
 id: e51q2p1a
 kind: event
 lang: en
-path: /en/events/2003/gpban03/judge-list
 title: Judge List
 published: null
 column_slug: null

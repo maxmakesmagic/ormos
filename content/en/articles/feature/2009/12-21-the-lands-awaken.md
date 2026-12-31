@@ -2,7 +2,6 @@
 id: e7p9351m
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-the-lands-awaken
 title: The Lands Awaken
 published: '2009-12-21'
 column_slug: feature

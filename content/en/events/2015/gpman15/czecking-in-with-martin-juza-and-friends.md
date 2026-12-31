@@ -2,7 +2,6 @@
 id: ch4jcfer
 kind: event
 lang: en
-path: /en/events/2015/gpman15/czecking-in-with-martin-juza-and-friends
 title: CZECKING IN WITH MARTIN JŮZA AND FRIENDS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47sbtgj3
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/09-14-innistrad-midnight-hunt-commander
 title: 'Innistrad: Midnight Hunt Commander'
 published: '2021-09-14'
 column_slug: card-image-gallery

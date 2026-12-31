@@ -2,7 +2,6 @@
 id: 1xjsp31p
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-08-18/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-08-18'
 column_slug: null

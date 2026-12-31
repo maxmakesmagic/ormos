@@ -2,7 +2,6 @@
 id: 8drd7b1f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-18-magic-online-draft
 title: Magic Online Draft
 published: '2012-12-18'
 column_slug: daily-deck

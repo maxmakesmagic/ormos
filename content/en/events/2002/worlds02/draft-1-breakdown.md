@@ -2,7 +2,6 @@
 id: zavn2pr6
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-1-breakdown
 title: Draft 1 Breakdown
 published: null
 column_slug: null

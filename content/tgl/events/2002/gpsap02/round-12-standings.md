@@ -2,7 +2,6 @@
 id: 8jphg6ba
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

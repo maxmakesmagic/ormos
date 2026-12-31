@@ -2,7 +2,6 @@
 id: 7p9qhzjd
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/quarterfinal-eduardo-dos-santos-vieira-vs-mario-flores
 title: 'Quarterfinal: Eduardo dos Santos Vieira vs. Mario Flores'
 published: '2015-02-01'
 column_slug: null

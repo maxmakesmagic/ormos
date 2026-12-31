@@ -2,7 +2,6 @@
 id: 6vat2zde
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/finals-valentin-moskovich-vs-gabriel-tsang
 title: 'Finals: Valentin Moskovich vs. Gabriel Tsang'
 published: null
 column_slug: null

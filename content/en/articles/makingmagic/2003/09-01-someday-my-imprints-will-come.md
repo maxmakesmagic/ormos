@@ -2,7 +2,6 @@
 id: 29qxtfg0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come
 title: Someday My Imprints Will Come
 published: '2003-09-01'
 column_slug: makingmagic

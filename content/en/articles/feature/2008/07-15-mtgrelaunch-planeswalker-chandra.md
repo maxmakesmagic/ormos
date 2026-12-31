@@ -2,7 +2,6 @@
 id: e0x0rf03
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-chandra
 title: mtgrelaunch_planeswalker_chandra
 published: '2008-07-15'
 column_slug: feature

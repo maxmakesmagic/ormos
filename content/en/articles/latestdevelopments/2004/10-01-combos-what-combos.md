@@ -2,7 +2,6 @@
 id: w31xg2vz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/10-01-combos-what-combos
 title: Combos? What Combos?
 published: '2004-10-01'
 column_slug: latestdevelopments

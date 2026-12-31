@@ -2,7 +2,6 @@
 id: 9bkr44e3
 kind: event
 lang: en
-path: /en/events/2020/gpsha17/fact-sheet-grand-prix-shanghai-2017
 title: FACT SHEET GRAND PRIX SHANGHAI 2017
 published: null
 column_slug: null

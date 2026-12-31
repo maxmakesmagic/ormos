@@ -2,7 +2,6 @@
 id: 0jj94my1
 kind: event
 lang: de
-path: /de/events/2005/vintage05/2005-vintage-championship
 title: 2005 Vintage Championship
 published: '2005-08-29'
 column_slug: null

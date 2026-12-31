@@ -2,7 +2,6 @@
 id: 7jwzqtse
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

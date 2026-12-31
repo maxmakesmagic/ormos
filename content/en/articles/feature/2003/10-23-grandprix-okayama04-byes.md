@@ -2,7 +2,6 @@
 id: 82e93cdj
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-23-grandprix-okayama04-byes
 title: grandprix_okayama04_byes
 published: '2003-10-23'
 column_slug: feature

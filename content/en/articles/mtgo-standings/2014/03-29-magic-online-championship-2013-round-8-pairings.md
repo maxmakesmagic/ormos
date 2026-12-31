@@ -2,7 +2,6 @@
 id: w0m1kj6m
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-29-magic-online-championship-2013-round-8-pairings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 8 PAIRINGS
 published: '2014-03-29'
 column_slug: mtgo-standings

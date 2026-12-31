@@ -2,7 +2,6 @@
 id: 4512ebxr
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/07-12-news-and-updates
 title: News and Updates
 published: '2013-07-12'
 column_slug: magiconline

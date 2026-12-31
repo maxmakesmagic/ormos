@@ -2,7 +2,6 @@
 id: chj7f5ee
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-with-8-match-points-or-better-chj7f5ee
 title: Standard Decklists with 8 Match Points or Better
 published: 2016-01-24
 event_code: null

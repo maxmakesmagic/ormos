@@ -2,7 +2,6 @@
 id: q5f6b348
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-16-week-in-review-april-5-11
 title: 'Week in Review: April 5-11'
 published: '2003-04-16'
 column_slug: event-coverage

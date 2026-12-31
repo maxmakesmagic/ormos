@@ -2,7 +2,6 @@
 id: bce67ma8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-round-13-feature-match-brandon-nelson-vs-christian-valenti
 title: 'Round 13: Feature Match – Brandon Nelson vs. Christian Valenti'
 published: '2011-08-06'
 column_slug: event-coverage

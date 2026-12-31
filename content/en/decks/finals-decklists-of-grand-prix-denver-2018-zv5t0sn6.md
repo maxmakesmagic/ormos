@@ -2,7 +2,6 @@
 id: zv5t0sn6
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-denver-2018-zv5t0sn6
 title: Finals Decklists of Grand Prix Denver 2018
 published: 2018-10-15
 event_code: null

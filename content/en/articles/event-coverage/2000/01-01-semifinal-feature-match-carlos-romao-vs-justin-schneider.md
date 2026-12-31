@@ -2,7 +2,6 @@
 id: jbv5850p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-carlos-romao-vs-justin-schneider
 title: 'Semifinal Feature Match: Carlos Romao vs. Justin Schneider'
 published: '2000-01-01'
 column_slug: event-coverage

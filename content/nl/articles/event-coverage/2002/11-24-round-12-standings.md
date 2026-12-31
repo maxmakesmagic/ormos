@@ -2,7 +2,6 @@
 id: sj5rp835
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-24-round-12-standings
 title: Round 12 Standings
 published: '2002-11-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hkcth3e8
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/03-31-magic-online-announcements-march-31-2020
 title: Magic Online Announcements, March 31, 2020
 published: '2020-03-31'
 column_slug: magiconline

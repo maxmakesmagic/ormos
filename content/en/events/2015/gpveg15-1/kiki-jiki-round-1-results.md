@@ -2,7 +2,6 @@
 id: qp8vcamv
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-1-results
 title: KIKI-JIKI ROUND 1 RESULTS
 published: '2015-05-30'
 column_slug: null

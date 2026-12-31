@@ -2,7 +2,6 @@
 id: 896reck0
 kind: event
 lang: en
-path: /en/events/2013/utrecht13/grand-prix-utrecht-event-information
 title: Grand Prix Utrecht Event Information
 published: null
 column_slug: null

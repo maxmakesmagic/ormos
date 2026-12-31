@@ -2,7 +2,6 @@
 id: 9ztr8wkg
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-quarterfinals-broken-ambitions
 title: '2008 Worlds Feature: Quarterfinals: Broken Ambitions'
 published: null
 column_slug: null

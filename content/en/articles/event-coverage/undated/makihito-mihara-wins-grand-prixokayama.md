@@ -2,7 +2,6 @@
 id: px44qtts
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/makihito-mihara-wins-grand-prixokayama
 title: Makihito Mihara Wins Grand Prix–Okayama
 published: null
 column_slug: event-coverage

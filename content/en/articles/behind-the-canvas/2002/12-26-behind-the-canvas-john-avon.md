@@ -2,7 +2,6 @@
 id: djn7fr4w
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2002/12-26-behind-the-canvas-john-avon
 title: 'Behind the Canvas: John Avon'
 published: '2002-12-26'
 column_slug: behind-the-canvas

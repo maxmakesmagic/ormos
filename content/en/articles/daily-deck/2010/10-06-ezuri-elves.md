@@ -2,7 +2,6 @@
 id: nmnsgebn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-06-ezuri-elves
 title: Ezuri Elves
 published: '2010-10-06'
 column_slug: daily-deck

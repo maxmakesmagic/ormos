@@ -2,7 +2,6 @@
 id: g2jbpnsv
 kind: deck
 lang: en
-path: /en/decks/9-16-decklists-g2jbpnsv
 title: 9-16 Decklists
 published: 2015-11-22
 event_code: null

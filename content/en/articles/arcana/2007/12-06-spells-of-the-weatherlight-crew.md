@@ -2,7 +2,6 @@
 id: 2tmxrtm0
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-06-spells-of-the-weatherlight-crew
 title: Spells of the Weatherlight Crew
 published: '2007-12-06'
 column_slug: arcana

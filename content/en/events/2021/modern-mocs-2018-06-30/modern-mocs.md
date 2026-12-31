@@ -2,7 +2,6 @@
 id: fqv8kwj8
 kind: event
 lang: en
-path: /en/events/2021/modern-mocs-2018-06-30/modern-mocs
 title: Modern MOCS
 published: '2018-06-30'
 column_slug: null

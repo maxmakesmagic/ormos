@@ -2,7 +2,6 @@
 id: 7y8q6sbf
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

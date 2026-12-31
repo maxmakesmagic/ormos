@@ -2,7 +2,6 @@
 id: vczf81y4
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/feature-the-dci-does-digital
 title: 'Feature: The DCI Does Digital'
 published: null
 column_slug: null

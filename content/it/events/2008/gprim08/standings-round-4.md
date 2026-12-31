@@ -2,7 +2,6 @@
 id: 5j4thbcq
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-4
 title: Standings Round 4
 published: '2008-09-13'
 column_slug: null

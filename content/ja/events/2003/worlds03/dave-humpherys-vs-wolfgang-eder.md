@@ -2,7 +2,6 @@
 id: 32fj2d78
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/dave-humpherys-vs-wolfgang-eder
 title: '準々決勝: Dave Humpherys vs. Wolfgang Eder'
 published: null
 column_slug: null

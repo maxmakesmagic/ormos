@@ -2,7 +2,6 @@
 id: bgkvn1wf
 kind: event
 lang: de
-path: /de/events/2002/gptam02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

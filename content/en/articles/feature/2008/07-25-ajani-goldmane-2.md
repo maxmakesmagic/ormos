@@ -2,7 +2,6 @@
 id: dg75a1yx
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-ajani-goldmane-2
 title: Ajani Goldmane
 published: '2008-07-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3x0jmh40
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-day-2-coverage-of-grand-prix-buenos-aires-2014
 title: Day 2 Coverage of Grand Prix Buenos Aires 2014
 published: '2014-03-16'
 column_slug: daily-deck

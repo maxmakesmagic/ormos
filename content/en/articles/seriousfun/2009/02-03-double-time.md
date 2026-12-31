@@ -2,7 +2,6 @@
 id: pt34jfhc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/02-03-double-time
 title: Double Time
 published: '2009-02-03'
 column_slug: seriousfun

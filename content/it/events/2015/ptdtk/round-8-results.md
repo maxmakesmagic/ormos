@@ -2,7 +2,6 @@
 id: 1710frwz
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-04-10'
 column_slug: null

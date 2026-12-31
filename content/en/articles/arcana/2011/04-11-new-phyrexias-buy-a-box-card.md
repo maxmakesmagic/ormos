@@ -2,7 +2,6 @@
 id: 6pp3j799
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-11-new-phyrexias-buy-a-box-card
 title: New Phyrexia's Buy-a-Box card
 published: '2011-04-11'
 column_slug: arcana

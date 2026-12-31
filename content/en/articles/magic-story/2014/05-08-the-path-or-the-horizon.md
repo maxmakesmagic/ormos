@@ -2,7 +2,6 @@
 id: 6wgrxj0b
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/05-08-the-path-or-the-horizon
 title: The Path or the Horizon
 published: '2014-05-08'
 column_slug: magic-story

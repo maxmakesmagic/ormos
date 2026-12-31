@@ -2,7 +2,6 @@
 id: 06z66g8r
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-24-squirrelcraft
 title: SquirrelCraft
 published: '2009-06-24'
 column_slug: feature

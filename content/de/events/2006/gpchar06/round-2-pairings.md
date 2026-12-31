@@ -2,7 +2,6 @@
 id: 8f96b67f
 kind: event
 lang: de
-path: /de/events/2006/gpchar06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

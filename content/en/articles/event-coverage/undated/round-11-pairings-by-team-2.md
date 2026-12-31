@@ -2,7 +2,6 @@
 id: vd94d7pw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-pairings-by-team-2
 title: Round 11 Pairings (by Team)
 published: null
 column_slug: event-coverage

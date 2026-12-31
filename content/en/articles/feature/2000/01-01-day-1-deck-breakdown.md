@@ -2,7 +2,6 @@
 id: 43nsnft1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-day-1-deck-breakdown
 title: Day 1 Deck Breakdown
 published: '2000-01-01'
 column_slug: feature

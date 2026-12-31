@@ -2,7 +2,6 @@
 id: 1m03mj7q
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-19-pro-tour-trivia
 title: Pro Tour Trivia
 published: '2008-02-19'
 column_slug: arcana

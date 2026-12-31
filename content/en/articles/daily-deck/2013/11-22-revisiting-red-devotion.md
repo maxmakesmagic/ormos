@@ -2,7 +2,6 @@
 id: d9az077b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-22-revisiting-red-devotion
 title: Revisiting Red Devotion
 published: '2013-11-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ej39ydx0
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-18-standings
 title: Round 18 Standings
 published: null
 column_slug: null

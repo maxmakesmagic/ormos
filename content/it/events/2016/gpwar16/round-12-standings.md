@@ -2,7 +2,6 @@
 id: v3znt53e
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-10-26'
 column_slug: null

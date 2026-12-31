@@ -2,7 +2,6 @@
 id: r0r9wszs
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-10-pairings
 title: Grand Prix Guadalajara Round 10 Pairings
 published: '2013-05-26'
 column_slug: null

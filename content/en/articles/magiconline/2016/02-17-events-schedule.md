@@ -2,7 +2,6 @@
 id: sdq6qrwq
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-17-events-schedule
 title: EVENTS SCHEDULE
 published: '2016-02-17'
 column_slug: magiconline

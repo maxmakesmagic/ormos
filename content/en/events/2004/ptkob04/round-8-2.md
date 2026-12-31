@@ -2,7 +2,6 @@
 id: jgpvc4a3
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-8-2
 title: 'Round 8:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3j28xv1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinals-ryan-fuller-vs-terry-lau
 title: 'Semifinals: Ryan Fuller vs. Terry Lau'
 published: '2015-09-02'
 column_slug: event-coverage

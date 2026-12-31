@@ -2,7 +2,6 @@
 id: gx33te3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-pro-tour-nice-masters-bracket
 title: Pro Tour Nice Masters Bracket
 published: '2002-05-02'
 column_slug: event-coverage

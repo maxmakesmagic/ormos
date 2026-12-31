@@ -2,7 +2,6 @@
 id: 4vh6pb88
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/01-14-guillaume-tell
 title: Guillaume Tell
 published: '2011-01-14'
 column_slug: theweekthatwas

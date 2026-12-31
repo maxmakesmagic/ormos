@@ -2,7 +2,6 @@
 id: bhfwpmqb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-16-chad-meyer-state-champ
 title: Chad Meyer, State Champ
 published: '2008-10-16'
 column_slug: daily-deck

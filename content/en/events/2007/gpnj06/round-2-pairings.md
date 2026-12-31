@@ -2,7 +2,6 @@
 id: 515dcdfk
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ksyzbadp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-08-a-stentorian-roar-2
 title: A "Stentorian Roar"
 published: '2005-02-08'
 column_slug: arcana

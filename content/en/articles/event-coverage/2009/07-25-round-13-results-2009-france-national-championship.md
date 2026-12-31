@@ -2,7 +2,6 @@
 id: c2e8sn8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-25-round-13-results-2009-france-national-championship
 title: Round 13 Results 2009 France National Championship
 published: '2009-07-25'
 column_slug: event-coverage

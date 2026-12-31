@@ -2,7 +2,6 @@
 id: 3zhv89yq
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-instant-gratification
 title: Instant Gratification
 published: '2013-12-03'
 column_slug: feature

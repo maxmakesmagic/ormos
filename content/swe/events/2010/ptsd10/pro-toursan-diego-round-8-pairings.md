@@ -2,7 +2,6 @@
 id: anjxt6ea
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-8-pairings
 title: Pro Tour–San Diego Round 8 Pairings
 published: '2010-02-19'
 column_slug: null

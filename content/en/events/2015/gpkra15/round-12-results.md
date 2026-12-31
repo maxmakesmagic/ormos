@@ -2,7 +2,6 @@
 id: zsjekz03
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-04-19'
 column_slug: null

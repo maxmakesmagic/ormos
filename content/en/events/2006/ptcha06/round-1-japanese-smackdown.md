@@ -2,7 +2,6 @@
 id: r49htgy9
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-1-japanese-smackdown
 title: 'Round 1: Japanese Smackdown'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zypn1ey3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-18-semifinals-patrick-chapin-vs-josh-utter-leyton
 title: 'SEMIFINALS: PATRICK CHAPIN VS. JOSH UTTER-LEYTON'
 published: '2014-05-18'
 column_slug: uncategorised

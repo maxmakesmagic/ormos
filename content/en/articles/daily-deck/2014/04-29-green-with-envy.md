@@ -2,7 +2,6 @@
 id: vf5phrga
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-29-green-with-envy
 title: Green with Envy
 published: '2014-04-29'
 column_slug: daily-deck

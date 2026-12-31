@@ -2,7 +2,6 @@
 id: vkcj410t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-1-stan-van-der-velden-vs-stefan-fung
 title: 'Round 1: Stan van der Velden vs. Stefan Fung'
 published: '2002-03-02'
 column_slug: event-coverage

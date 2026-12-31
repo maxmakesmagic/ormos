@@ -2,7 +2,6 @@
 id: 1tgnyra9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-quarterfinal-4-jonathan-melamed-vs-matias-soler
 title: QUARTERFINAL 4 - JONATHAN MELAMED VS. MATIAS SOLER
 published: '2013-11-07'
 column_slug: event-coverage

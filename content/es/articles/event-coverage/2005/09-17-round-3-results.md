@@ -2,7 +2,6 @@
 id: 9993rwmd
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-17-round-3-results
 title: Round 3 Results
 published: '2005-09-17'
 column_slug: event-coverage

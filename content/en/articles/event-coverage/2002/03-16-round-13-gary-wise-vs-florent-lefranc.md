@@ -2,7 +2,6 @@
 id: h6g3ffz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-13-gary-wise-vs-florent-lefranc
 title: 'Round 13: Gary Wise vs. Florent Lefranc'
 published: '2002-03-16'
 column_slug: event-coverage

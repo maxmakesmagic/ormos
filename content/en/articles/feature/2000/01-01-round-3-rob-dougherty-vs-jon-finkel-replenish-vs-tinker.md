@@ -2,7 +2,6 @@
 id: xgb2468z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-rob-dougherty-vs-jon-finkel-replenish-vs-tinker
 title: 'Round 3: Rob Dougherty vs. Jon Finkel Replenish vs. Tinker'
 published: '2000-01-01'
 column_slug: feature

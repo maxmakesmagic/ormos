@@ -2,7 +2,6 @@
 id: prj90xjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-15-torment-card-preview-mutilate
 title: 'Torment Card Preview: Mutilate'
 published: '2002-01-15'
 column_slug: event-coverage

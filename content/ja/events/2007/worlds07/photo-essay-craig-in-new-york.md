@@ -2,7 +2,6 @@
 id: 77ahc6pf
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/photo-essay-craig-in-new-york
 title: 'Photo Essay : 天才 Craig 写真館 in New York'
 published: null
 column_slug: null

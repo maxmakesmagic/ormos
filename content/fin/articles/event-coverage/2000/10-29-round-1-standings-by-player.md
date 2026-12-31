@@ -2,7 +2,6 @@
 id: zet3zxw4
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-1-standings-by-player
 title: Round 1 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

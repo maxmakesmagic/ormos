@@ -2,7 +2,6 @@
 id: gnhjsasa
 kind: event
 lang: sna
-path: /sna/events/2005/gpnii05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

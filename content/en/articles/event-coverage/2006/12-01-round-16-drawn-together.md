@@ -2,7 +2,6 @@
 id: zb60f5b5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-16-drawn-together
 title: 'Round 16: Drawn Together'
 published: '2006-12-01'
 column_slug: event-coverage

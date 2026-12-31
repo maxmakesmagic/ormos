@@ -2,7 +2,6 @@
 id: 9fsm4arz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-dave-price-vs-steve-jarvis
 title: 'Round 12 Feature Match: Dave Price vs. Steve Jarvis'
 published: '2000-01-01'
 column_slug: event-coverage

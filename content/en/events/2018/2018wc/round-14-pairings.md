@@ -2,7 +2,6 @@
 id: henf2ccj
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-14-pairings
 title: Round 14 Pairings
 published: '2018-09-19'
 column_slug: null

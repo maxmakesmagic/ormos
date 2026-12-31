@@ -2,7 +2,6 @@
 id: qv4jkbhf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/standard-metagame
 title: Standard Metagame
 published: null
 column_slug: event-coverage

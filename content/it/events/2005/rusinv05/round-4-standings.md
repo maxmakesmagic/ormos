@@ -2,7 +2,6 @@
 id: gzmgcbra
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

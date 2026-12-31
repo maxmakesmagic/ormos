@@ -2,7 +2,6 @@
 id: gc7cpz4a
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-21-boseiju-reaches-skyward
 title: Boseiju Reaches Skyward
 published: '2022-01-21'
 column_slug: feature

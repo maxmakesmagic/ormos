@@ -2,7 +2,6 @@
 id: a9bnhde9
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-a9bnhde9
 title: Day 1 Undefeated Decklists
 published: 2015-10-25
 event_code: null

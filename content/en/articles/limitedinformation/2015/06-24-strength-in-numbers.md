@@ -2,7 +2,6 @@
 id: q1zesy0f
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/06-24-strength-in-numbers
 title: Strength in Numbers
 published: '2015-06-24'
 column_slug: limitedinformation

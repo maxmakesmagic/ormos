@@ -2,7 +2,6 @@
 id: 8eg5zvws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-21-round-3-kazuya-hirabayashi-vs-tomoya-taniguchi
 title: 'Round 3: Kazuya Hirabayashi vs. Tomoya Taniguchi'
 published: '2003-08-21'
 column_slug: event-coverage

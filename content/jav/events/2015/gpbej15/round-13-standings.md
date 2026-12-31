@@ -2,7 +2,6 @@
 id: rxtj3jwr
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-13-standings
 title: Round 13 Standings
 published: '2015-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nrd1akm4
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/the-amazing-modern-decks-in-london
 title: The Amazing Modern Decks in London
 published: '2019-04-27'
 column_slug: null

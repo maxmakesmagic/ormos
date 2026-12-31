@@ -2,7 +2,6 @@
 id: c8am4bsy
 kind: article
 lang: en
-path: /en/articles/feature/1999/12-22-the-delphi-test-1
 title: 'The Delphi Test #1'
 published: '1999-12-22'
 column_slug: feature

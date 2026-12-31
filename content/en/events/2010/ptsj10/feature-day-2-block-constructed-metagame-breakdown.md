@@ -2,7 +2,6 @@
 id: 7h2ff42m
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-day-2-block-constructed-metagame-breakdown
 title: 'Feature: Day 2 Block Constructed Metagame Breakdown'
 published: '2010-05-29'
 column_slug: null

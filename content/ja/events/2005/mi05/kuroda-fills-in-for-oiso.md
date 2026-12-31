@@ -2,7 +2,6 @@
 id: qn8wzy4g
 kind: event
 lang: ja
-path: /ja/events/2005/mi05/kuroda-fills-in-for-oiso
 title: アジア太平洋地区投票
 published: null
 column_slug: null

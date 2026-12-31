@@ -2,7 +2,6 @@
 id: zgwka7tx
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-08-27'
 column_slug: null

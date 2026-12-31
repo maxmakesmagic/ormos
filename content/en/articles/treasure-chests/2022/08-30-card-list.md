@@ -2,7 +2,6 @@
 id: 6dw8g98x
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2022/08-30-card-list
 title: 'Magic Online Treasure Chests: August 30, 2022'
 column_slug: treasure-chests
 column: Treasure Chests

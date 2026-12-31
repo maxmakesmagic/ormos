@@ -2,7 +2,6 @@
 id: g4zxm2mn
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/day-1-wrap-up
 title: Day 1 Wrap-Up
 published: null
 column_slug: null

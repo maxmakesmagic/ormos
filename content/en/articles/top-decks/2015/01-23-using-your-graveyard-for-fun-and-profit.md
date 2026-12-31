@@ -2,7 +2,6 @@
 id: wx0g70k2
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/01-23-using-your-graveyard-for-fun-and-profit
 title: Using Your Graveyard for Fun and Profit
 published: '2015-01-23'
 column_slug: top-decks

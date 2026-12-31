@@ -2,7 +2,6 @@
 id: 9hfbxrw5
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2019-03-08/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2019-03-08'
 column_slug: null

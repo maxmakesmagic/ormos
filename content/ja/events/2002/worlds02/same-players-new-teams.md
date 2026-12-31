@@ -2,7 +2,6 @@
 id: qtjw5hy2
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/same-players-new-teams
 title: Same Players, New Teams
 published: null
 column_slug: null

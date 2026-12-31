@@ -2,7 +2,6 @@
 id: vdvm3kgj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/02-27-the-mulligan-and-the-mox
 title: The Mulligan and the Mox
 published: '2004-02-27'
 column_slug: latestdevelopments

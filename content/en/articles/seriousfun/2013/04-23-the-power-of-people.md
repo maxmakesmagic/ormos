@@ -2,7 +2,6 @@
 id: 2m80hemg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/04-23-the-power-of-people
 title: The Power of People
 published: '2013-04-23'
 column_slug: seriousfun

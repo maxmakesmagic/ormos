@@ -2,7 +2,6 @@
 id: q8y9kv7v
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-10-wallpaper-of-the-week-martyred-rusalka
 title: 'Wallpaper of the Week: Martyred Rusalka'
 published: '2006-02-10'
 column_slug: arcana

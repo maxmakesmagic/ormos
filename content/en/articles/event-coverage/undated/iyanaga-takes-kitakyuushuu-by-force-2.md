@@ -2,7 +2,6 @@
 id: vrzjcnex
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/iyanaga-takes-kitakyuushuu-by-force-2
 title: Iyanaga Takes Kitakyuushuu by Force
 published: null
 column_slug: event-coverage

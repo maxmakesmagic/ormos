@@ -2,7 +2,6 @@
 id: feg2b2qj
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-8-standings
 title: Round 8 Standings
 published: '2015-10-31'
 column_slug: null

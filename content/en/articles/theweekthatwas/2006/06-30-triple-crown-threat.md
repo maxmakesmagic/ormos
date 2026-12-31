@@ -2,7 +2,6 @@
 id: 2f27fwdz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/06-30-triple-crown-threat
 title: Triple Crown Threat
 published: '2006-06-30'
 column_slug: theweekthatwas

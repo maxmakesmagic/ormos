@@ -2,7 +2,6 @@
 id: axwcdc6r
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-10-pairings-by-table
 title: Round 10 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dzxavq1y
 kind: event
 lang: en
-path: /en/events/2003/gppra03/draft-1-jelger-wiegersma
 title: 'Draft 1: Jelger Wiegersma'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pxpayksh
 kind: event
 lang: en
-path: /en/events/2020/sealed-rna-block-finals-2019-02-24/sealed-rna-block-finals
 title: Sealed RNA Block Finals
 published: '2019-02-24'
 column_slug: null

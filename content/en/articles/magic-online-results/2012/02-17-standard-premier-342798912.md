@@ -2,7 +2,6 @@
 id: fbtmqaax
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/02-17-standard-premier-342798912
 title: 'Standard Premier #342798912'
 published: '2012-02-17'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: k4k1fxmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-10-results-classic
 title: 'Magic: The Gathering Invitational 2000Round 10 Results (Classic)'
 published: '2015-12-18'
 column_slug: event-coverage

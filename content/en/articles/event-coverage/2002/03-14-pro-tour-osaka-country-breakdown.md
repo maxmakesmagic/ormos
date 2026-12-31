@@ -2,7 +2,6 @@
 id: 3p8gs9ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-pro-tour-osaka-country-breakdown
 title: Pro Tour Osaka Country Breakdown
 published: '2002-03-14'
 column_slug: event-coverage

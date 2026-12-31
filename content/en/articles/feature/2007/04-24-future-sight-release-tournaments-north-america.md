@@ -2,7 +2,6 @@
 id: 7de7dpph
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-24-future-sight-release-tournaments-north-america
 title: Future Sight Release Tournaments - North America
 published: '2007-04-24'
 column_slug: feature

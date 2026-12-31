@@ -2,7 +2,6 @@
 id: 6yrgdvrm
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/2nd-draft
 title: 2nd Draft ：モリカツ
 published: '2002-06-01'
 column_slug: null

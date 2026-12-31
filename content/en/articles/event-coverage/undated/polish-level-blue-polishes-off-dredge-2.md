@@ -2,7 +2,6 @@
 id: yn44s513
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/polish-level-blue-polishes-off-dredge-2
 title: Polish Level Blue Polishes Off Dredge
 published: null
 column_slug: event-coverage

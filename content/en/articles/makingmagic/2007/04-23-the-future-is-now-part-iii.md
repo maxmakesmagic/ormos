@@ -2,7 +2,6 @@
 id: ceee1ca4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/04-23-the-future-is-now-part-iii
 title: The Future Is Now, Part III
 published: '2007-04-23'
 column_slug: makingmagic

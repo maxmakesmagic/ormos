@@ -2,7 +2,6 @@
 id: bgq5fpfy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/02-02-tom-shifted
 title: Tom-Shifted
 published: '2007-02-02'
 column_slug: latestdevelopments

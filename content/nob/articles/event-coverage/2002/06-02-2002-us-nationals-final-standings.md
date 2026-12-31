@@ -2,7 +2,6 @@
 id: 2187br8t
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/06-02-2002-us-nationals-final-standings
 title: 2002 US Nationals Final Standings
 published: '2002-06-02'
 column_slug: event-coverage

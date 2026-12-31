@@ -2,7 +2,6 @@
 id: yxabm6nm
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/kai-budde-vs-alexander-witt
 title: '準決勝: Kai Budde vs Alexander Witt'
 published: null
 column_slug: null

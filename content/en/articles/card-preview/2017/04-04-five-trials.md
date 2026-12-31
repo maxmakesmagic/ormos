@@ -2,7 +2,6 @@
 id: vchyztsx
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-04-five-trials
 title: Five Trials
 published: '2017-04-04'
 column_slug: card-preview

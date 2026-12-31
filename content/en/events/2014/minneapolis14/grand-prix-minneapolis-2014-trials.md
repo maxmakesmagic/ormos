@@ -2,7 +2,6 @@
 id: e9m2tt6w
 kind: event
 lang: en
-path: /en/events/2014/minneapolis14/grand-prix-minneapolis-2014-trials
 title: Grand Prix Minneapolis 2014 Trials
 published: null
 column_slug: null

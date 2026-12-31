@@ -2,7 +2,6 @@
 id: xqc1fsyj
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/01-25-2010-magic-online-live-series
 title: 2010 Magic Online Live Series
 published: '2010-01-25'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: h41a7vtx
 kind: event
 lang: en
-path: /en/events/2008/gpmad08/nrgaard-withers-to-victory-in-madrid
 title: Nørgaard Withers to Victory in Madrid
 published: null
 column_slug: null

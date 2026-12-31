@@ -2,7 +2,6 @@
 id: qh9vncnw
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/top-stories-of-grand-prix-vancouver-2018
 title: Top Stories of Grand Prix Vancouver 2018
 published: '2018-12-31'
 column_slug: null

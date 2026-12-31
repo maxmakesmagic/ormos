@@ -2,7 +2,6 @@
 id: dws4b49k
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-14-morningtide-prerelease-primer
 title: Morningtide Prerelease Primer
 published: '2008-01-14'
 column_slug: feature

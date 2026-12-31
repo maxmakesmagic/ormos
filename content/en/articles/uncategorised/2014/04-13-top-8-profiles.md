@@ -2,7 +2,6 @@
 id: 12bjxvxn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/04-13-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-04-13'
 column_slug: uncategorised

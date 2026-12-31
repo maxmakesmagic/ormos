@@ -2,7 +2,6 @@
 id: rzcp1g7r
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/05-05-the-may-5-2016-update
 title: The May 5, 2016 Update
 published: '2016-05-05'
 column_slug: daily-magic-update

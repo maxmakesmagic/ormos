@@ -2,7 +2,6 @@
 id: g3qyh2x7
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/05-01-building-brawl
 title: Building Brawl
 published: '2018-05-01'
 column_slug: how-to-build

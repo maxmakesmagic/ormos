@@ -2,7 +2,6 @@
 id: v1t4ed6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-magic-online-championship-coverage-round-3-pairings
 title: Magic Online Championship Coverage Round 3 Pairings
 published: '2014-03-28'
 column_slug: event-coverage

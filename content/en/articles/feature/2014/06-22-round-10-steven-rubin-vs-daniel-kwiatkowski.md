@@ -2,7 +2,6 @@
 id: tz4trn4j
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-round-10-steven-rubin-vs-daniel-kwiatkowski
 title: 'Round 10: Steven Rubin vs. Daniel Kwiatkowski'
 published: '2014-06-22'
 column_slug: feature

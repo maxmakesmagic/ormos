@@ -2,7 +2,6 @@
 id: n9gxz8as
 kind: event
 lang: ind
-path: /ind/events/2010/ptams10/round-15-pairings
 title: Round 15 Pairings
 published: '2010-09-04'
 column_slug: null

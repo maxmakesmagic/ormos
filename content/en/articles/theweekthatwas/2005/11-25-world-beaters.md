@@ -2,7 +2,6 @@
 id: cr5se29p
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/11-25-world-beaters
 title: World Beaters
 published: '2005-11-25'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: f3qsgjmx
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/01-23-wallpaper-of-the-week-gideon-champion-of-justice
 title: 'Wallpaper of the Week: Gideon, Champion of Justice'
 published: '2013-01-23'
 column_slug: wallpapers

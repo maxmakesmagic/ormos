@@ -2,7 +2,6 @@
 id: fpm86v1y
 kind: event
 lang: en
-path: /en/events/2013/gpden13/wijaya-slices-through-the-competition
 title: Wijaya Slices Through the Competition!
 published: '2013-01-06'
 column_slug: null

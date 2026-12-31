@@ -2,7 +2,6 @@
 id: j6vkhxwf
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2019-07-29/standard-league
 title: Standard League
 published: '2019-07-29'
 column_slug: null

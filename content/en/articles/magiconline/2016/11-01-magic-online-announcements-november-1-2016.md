@@ -2,7 +2,6 @@
 id: 0v476ssr
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-01-magic-online-announcements-november-1-2016
 title: Magic Online Announcements November 1, 2016
 published: '2016-11-01'
 column_slug: magiconline

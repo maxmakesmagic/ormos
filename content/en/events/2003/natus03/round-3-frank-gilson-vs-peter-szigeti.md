@@ -2,7 +2,6 @@
 id: c66shyve
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-3-frank-gilson-vs-peter-szigeti
 title: 'Round 3: Frank Gilson vs. Peter Szigeti'
 published: null
 column_slug: null

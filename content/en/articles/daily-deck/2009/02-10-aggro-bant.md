@@ -2,7 +2,6 @@
 id: 0nxv6zhv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-10-aggro-bant
 title: Aggro Bant
 published: '2009-02-10'
 column_slug: daily-deck

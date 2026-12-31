@@ -2,7 +2,6 @@
 id: 3sa0x0kd
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/02-25-vorthos-award-results-and-keyword-flavor
 title: Vorthos Award Results and Keyword Flavor
 published: '2009-02-25'
 column_slug: savortheflavor

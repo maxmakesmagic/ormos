@@ -2,7 +2,6 @@
 id: stx2w4d9
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-brian-kibler-2
 title: 'Magic Invitational Report: Brian Kibler'
 published: null
 column_slug: null

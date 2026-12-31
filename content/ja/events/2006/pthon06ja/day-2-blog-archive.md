@@ -2,7 +2,6 @@
 id: sh5fcfhn
 kind: event
 lang: ja
-path: /ja/events/2006/pthon06ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3pg2bd67
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

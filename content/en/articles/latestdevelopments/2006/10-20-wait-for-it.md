@@ -2,7 +2,6 @@
 id: jzwgtzjh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/10-20-wait-for-it
 title: Wait For It...
 published: '2006-10-20'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: s9xkyj54
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/03-21-the-guardian-the-witch-and-the-angel
 title: The Guardian, the Witch, and the Angel
 published: '2012-03-21'
 column_slug: savortheflavor

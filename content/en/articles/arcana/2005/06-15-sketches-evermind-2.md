@@ -2,7 +2,6 @@
 id: my94sk5r
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-15-sketches-evermind-2
 title: 'Sketches: Evermind'
 published: '2005-06-15'
 column_slug: arcana

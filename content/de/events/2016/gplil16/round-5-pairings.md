@@ -2,7 +2,6 @@
 id: e91wt6sz
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-08-24'
 column_slug: null

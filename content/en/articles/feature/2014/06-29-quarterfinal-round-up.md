@@ -2,7 +2,6 @@
 id: tz6c2sem
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-quarterfinal-round-up
 title: Quarterfinal Round-up
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7qrwb8a3
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

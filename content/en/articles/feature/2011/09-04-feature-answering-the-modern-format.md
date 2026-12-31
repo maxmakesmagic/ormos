@@ -2,7 +2,6 @@
 id: 4gcg6xv1
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-04-feature-answering-the-modern-format
 title: 'Feature: Answering the Modern Format'
 published: '2011-09-04'
 column_slug: feature

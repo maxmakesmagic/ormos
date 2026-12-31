@@ -2,7 +2,6 @@
 id: zawd53qe
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

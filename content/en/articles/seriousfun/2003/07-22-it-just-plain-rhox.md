@@ -2,7 +2,6 @@
 id: 9ehq5yrs
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/07-22-it-just-plain-rhox
 title: It Just Plain Rhox
 published: '2003-07-22'
 column_slug: seriousfun

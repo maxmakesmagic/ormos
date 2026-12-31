@@ -2,7 +2,6 @@
 id: p7hcg5eb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-semifinals-achieving-the-improbable
 title: '2008 Worlds Semifinals: Achieving the Improbable'
 published: '2008-12-14'
 column_slug: event-coverage

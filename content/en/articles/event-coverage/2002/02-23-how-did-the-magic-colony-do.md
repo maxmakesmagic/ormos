@@ -2,7 +2,6 @@
 id: 855832fh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-how-did-the-magic-colony-do
 title: How did the Magic Colony do?
 published: '2002-02-23'
 column_slug: event-coverage

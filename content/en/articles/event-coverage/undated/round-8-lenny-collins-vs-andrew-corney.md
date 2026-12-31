@@ -2,7 +2,6 @@
 id: zme6e83y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-lenny-collins-vs-andrew-corney
 title: 'Round 8: Lenny Collins vs. Andrew Corney'
 published: null
 column_slug: event-coverage

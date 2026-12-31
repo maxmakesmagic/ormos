@@ -2,7 +2,6 @@
 id: 86fp5kks
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/09-28-draft-simulator-9-28-2009
 title: 'Draft Simulator: 9/28/2009'
 published: '2009-09-28'
 column_slug: draft-simulator

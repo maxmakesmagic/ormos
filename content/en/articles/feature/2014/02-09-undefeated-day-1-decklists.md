@@ -2,7 +2,6 @@
 id: atjmq0qy
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-undefeated-day-1-decklists
 title: Undefeated Day 1 Decklists
 published: '2014-02-09'
 column_slug: feature

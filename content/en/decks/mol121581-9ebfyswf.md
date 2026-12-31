@@ -2,7 +2,6 @@
 id: 9ebfyswf
 kind: deck
 lang: en
-path: /en/decks/mol121581-9ebfyswf
 title: Magic Online Premier Event Top 8 Decklists (mol121581)
 published: null
 event_code: null

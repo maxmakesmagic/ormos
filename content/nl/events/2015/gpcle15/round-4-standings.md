@@ -2,7 +2,6 @@
 id: b9k848bg
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-03-15'
 column_slug: null

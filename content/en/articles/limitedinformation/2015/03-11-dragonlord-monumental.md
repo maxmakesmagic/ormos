@@ -2,7 +2,6 @@
 id: 07n1s0qx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/03-11-dragonlord-monumental
 title: Dragonlord Monumental
 published: '2015-03-11'
 column_slug: limitedinformation

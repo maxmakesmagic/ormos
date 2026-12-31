@@ -2,7 +2,6 @@
 id: pd1bwdc2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/08-07-lessons-learned-part-5
 title: Lessons Learned, Part 5
 published: '2023-08-07'
 column_slug: makingmagic

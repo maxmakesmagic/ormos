@@ -2,7 +2,6 @@
 id: ckapymgn
 kind: event
 lang: en
-path: /en/events/2002/worlds02/all-odyssey-block-decks-n-z
 title: All Odyssey Block Decks (N-Z)
 published: null
 column_slug: null

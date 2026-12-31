@@ -2,7 +2,6 @@
 id: fzcz6f5q
 kind: event
 lang: en
-path: /en/events/2006/mi06/mike-flores-is-the-resident-genius
 title: Mike Flores is the Resident Genius!
 published: '2006-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e2pwgwdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-hector-fuentes-spain-vs-carlos-barrado-spain
 title: 'Round 8: Hector Fuentes (Spain) vs. Carlos Barrado (Spain)'
 published: '2015-12-18'
 column_slug: event-coverage

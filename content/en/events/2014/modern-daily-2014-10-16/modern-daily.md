@@ -2,7 +2,6 @@
 id: dft5tgfp
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-10-16/modern-daily
 title: Modern Daily
 published: '2014-10-16'
 column_slug: null

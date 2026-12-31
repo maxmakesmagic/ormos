@@ -2,7 +2,6 @@
 id: 5myvv3r7
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/02-27-roguish-charm
 title: Roguish Charm
 published: '2008-02-27'
 column_slug: savortheflavor

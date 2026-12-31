@@ -2,7 +2,6 @@
 id: w149hnbf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-grand-prix-vienna-2013-round-10-pairings
 title: Grand Prix Vienna 2013 Round 10 Pairings
 published: '2013-12-01'
 column_slug: event-coverage

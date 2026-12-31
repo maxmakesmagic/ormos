@@ -2,7 +2,6 @@
 id: jw9qjz0d
 kind: event
 lang: nl
-path: /nl/events/2009/gpbri09/round-4-results-2009-grand-prixbrighton
 title: 'Round 4 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

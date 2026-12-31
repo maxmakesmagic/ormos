@@ -2,7 +2,6 @@
 id: 1hgyr7yz
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/12-06-friday-nights-a-very-friday-night
 title: 'Friday Nights: "A Very Friday Night"'
 published: '2013-12-06'
 column_slug: friday-night-magic

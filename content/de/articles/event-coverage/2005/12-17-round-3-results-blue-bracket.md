@@ -2,7 +2,6 @@
 id: gpd134dt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-3-results-blue-bracket
 title: Round 3 Results (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8pe8anhf
 kind: deck
 lang: en
-path: /en/decks/mol76718-8pe8anhf
 title: Magic Online Premiere Event Top 8 Decklists (mol76718)
 published: null
 event_code: null

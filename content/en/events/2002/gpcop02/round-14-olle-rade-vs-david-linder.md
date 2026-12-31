@@ -2,7 +2,6 @@
 id: fkp15npz
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-14-olle-rade-vs-david-linder
 title: 'Round 14: Olle Rade vs. David Linder'
 published: null
 column_slug: null

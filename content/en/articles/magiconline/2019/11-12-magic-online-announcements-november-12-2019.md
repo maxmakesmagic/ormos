@@ -2,7 +2,6 @@
 id: akvs30c6
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/11-12-magic-online-announcements-november-12-2019
 title: Magic Online Announcements, November 12, 2019
 published: '2019-11-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: pv05shxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-11-standings
 title: Grand Prix Miami Round 11 Standings
 published: '2013-06-30'
 column_slug: event-coverage

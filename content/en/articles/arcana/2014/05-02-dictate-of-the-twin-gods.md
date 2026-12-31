@@ -2,7 +2,6 @@
 id: 5n0012py
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-02-dictate-of-the-twin-gods
 title: Dictate of the Twin Gods
 published: '2014-05-02'
 column_slug: arcana

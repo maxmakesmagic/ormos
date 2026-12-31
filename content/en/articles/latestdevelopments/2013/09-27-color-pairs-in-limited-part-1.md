@@ -2,7 +2,6 @@
 id: 3h9qs91p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/09-27-color-pairs-in-limited-part-1
 title: Color Pairs in Limited, Part 1
 published: '2013-09-27'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 9487g7t7
 kind: event
 lang: en
-path: /en/events/2016/gpind16/setting-the-stage-in-indianapolis
 title: Setting the Stage in Indianapolis
 published: '2016-08-27'
 column_slug: null

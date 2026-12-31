@@ -2,7 +2,6 @@
 id: dhd3vn3h
 kind: event
 lang: en
-path: /en/events/2018/gplon18/grand-prix-london-2018-day-1-highlights
 title: Grand Prix London 2018 Day 1 Highlights
 published: '2018-01-27'
 column_slug: null

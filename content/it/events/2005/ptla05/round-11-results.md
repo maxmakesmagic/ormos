@@ -2,7 +2,6 @@
 id: jhj7z3r7
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

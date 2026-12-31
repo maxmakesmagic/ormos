@@ -2,7 +2,6 @@
 id: radr4ery
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-11-standings
 title: Round 11 Standings
 published: '2015-11-01'
 column_slug: null

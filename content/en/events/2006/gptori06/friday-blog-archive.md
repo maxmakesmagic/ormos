@@ -2,7 +2,6 @@
 id: g36zk1rt
 kind: event
 lang: en
-path: /en/events/2006/gptori06/friday-blog-archive
 title: Friday Blog Archive
 published: null
 column_slug: null

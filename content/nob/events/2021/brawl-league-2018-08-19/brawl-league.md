@@ -2,7 +2,6 @@
 id: epxrby8e
 kind: event
 lang: nob
-path: /nob/events/2021/brawl-league-2018-08-19/brawl-league
 title: Brawl League
 published: '2018-08-19'
 column_slug: null

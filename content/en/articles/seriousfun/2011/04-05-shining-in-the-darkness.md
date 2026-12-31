@@ -2,7 +2,6 @@
 id: e6ke0q39
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/04-05-shining-in-the-darkness
 title: Shining in the Darkness
 published: '2011-04-05'
 column_slug: seriousfun

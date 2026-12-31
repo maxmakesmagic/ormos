@@ -2,7 +2,6 @@
 id: qnz66p80
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/02-16-cunning-bandit-and-azamuki-treachery-incarnate
 title: Cunning Bandit (and Azamuki, Treachery Incarnate)
 published: '2005-02-16'
 column_slug: singlecardstrategies

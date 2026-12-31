@@ -2,7 +2,6 @@
 id: tj2qxj1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-mike-turian-vs-kamiel-cornelissen
 title: 'Round 9: Mike Turian vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4hzm37jh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-draft-report-china-vs-japan
 title: 'Draft Report: China vs. Japan'
 published: '2005-12-02'
 column_slug: event-coverage

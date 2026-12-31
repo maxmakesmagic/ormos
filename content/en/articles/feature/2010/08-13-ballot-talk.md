@@ -2,7 +2,6 @@
 id: pec7w66x
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-13-ballot-talk
 title: Ballot Talk
 published: '2010-08-13'
 column_slug: feature

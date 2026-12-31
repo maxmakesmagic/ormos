@@ -2,7 +2,6 @@
 id: dgkcrqjc
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-metagaming-madness
 title: 'Feature: Metagaming Madness'
 published: '2012-08-30'
 column_slug: null

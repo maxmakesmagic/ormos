@@ -2,7 +2,6 @@
 id: qprhtbv0
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-12-wallpaper-of-the-week-butcher-of-malakir
 title: 'Wallpaper of the Week: Butcher of Malakir'
 published: '2010-02-12'
 column_slug: feature

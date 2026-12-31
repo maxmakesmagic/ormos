@@ -2,7 +2,6 @@
 id: 8wqta4ht
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/final-standings
 title: Final Standings
 published: '2018-02-19'
 column_slug: null

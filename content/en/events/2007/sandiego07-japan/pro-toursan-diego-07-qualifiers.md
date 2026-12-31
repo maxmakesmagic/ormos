@@ -2,7 +2,6 @@
 id: p50t0p60
 kind: event
 lang: en
-path: /en/events/2007/sandiego07-japan/pro-toursan-diego-07-qualifiers
 title: Pro Tour–San Diego 07 Qualifiers
 published: null
 column_slug: null

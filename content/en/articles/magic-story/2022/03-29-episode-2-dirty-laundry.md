@@ -2,7 +2,6 @@
 id: gbsetxsf
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/03-29-episode-2-dirty-laundry
 title: 'Episode 2: Dirty Laundry'
 published: '2022-03-29'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 4h0j88hy
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-4-svend-geertsen-vs-helmut-summersberger
 title: 'Round 4: Svend Geertsen vs. Helmut Summersberger'
 published: null
 column_slug: null

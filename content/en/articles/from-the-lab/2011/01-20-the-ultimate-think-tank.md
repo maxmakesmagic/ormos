@@ -2,7 +2,6 @@
 id: dzfzr9pv
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/01-20-the-ultimate-think-tank
 title: The Ultimate Think Tank
 published: '2011-01-20'
 column_slug: from-the-lab

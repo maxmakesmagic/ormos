@@ -2,7 +2,6 @@
 id: 2rrey0w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/12-18-live-coverage-of-2004-grand-prix-chicago-3
 title: Live Coverage of 2004 Grand Prix Chicago
 published: '2004-12-18'
 column_slug: event-coverage

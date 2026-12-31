@@ -2,7 +2,6 @@
 id: rmqpdxah
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/04-24-magic-online-announcements-april-24-2018
 title: Magic Online Announcements, April 24, 2018
 published: '2018-04-24'
 column_slug: magiconline

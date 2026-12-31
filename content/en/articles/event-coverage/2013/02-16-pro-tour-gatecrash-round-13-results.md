@@ -2,7 +2,6 @@
 id: 2yma3fm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-pro-tour-gatecrash-round-13-results
 title: Pro Tour Gatecrash Round 13 Results
 published: '2013-02-16'
 column_slug: event-coverage

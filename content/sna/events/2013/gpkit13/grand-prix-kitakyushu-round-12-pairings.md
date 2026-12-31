@@ -2,7 +2,6 @@
 id: yk74q85g
 kind: event
 lang: sna
-path: /sna/events/2013/gpkit13/grand-prix-kitakyushu-round-12-pairings
 title: Grand Prix Kitakyushu Round 12 Pairings
 published: '2013-08-25'
 column_slug: null

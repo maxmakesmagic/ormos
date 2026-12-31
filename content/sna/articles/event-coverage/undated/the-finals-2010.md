@@ -2,7 +2,6 @@
 id: bp2fj0q7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-finals-2010
 title: The Finals 2010 地区予選通過者
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: czaqb8ry
 kind: event
 lang: de
-path: /de/events/2008/gpkc08/results-round-14
 title: Results Round 14
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yyzzd8zs
 kind: article
 lang: fr
-path: /fr/articles/arcana/2008/02-01-wallpaper-of-the-week-winnower-patrol
 title: 'Fond d''écran de la semaine : Patrouille de vanneurs'
 published: '2008-02-01'
 column_slug: arcana

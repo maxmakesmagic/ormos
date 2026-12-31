@@ -2,7 +2,6 @@
 id: 9he5bnd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-ukraine-national-championship
 title: 2011 Ukraine National Championship
 published: null
 column_slug: event-coverage

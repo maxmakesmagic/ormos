@@ -2,7 +2,6 @@
 id: tma27ny4
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/04-12-caldera-aeolipile-mortiphobia
 title: cal·de·ra, ae·o·li·pile, mor·ti·pho·bia
 published: '2002-04-12'
 column_slug: thelexicon

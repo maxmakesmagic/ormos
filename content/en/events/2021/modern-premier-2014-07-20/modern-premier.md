@@ -2,7 +2,6 @@
 id: gakptqy3
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2014-07-20/modern-premier
 title: Modern Premier
 published: '2014-07-20'
 column_slug: null

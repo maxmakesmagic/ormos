@@ -2,7 +2,6 @@
 id: x4c6xt2t
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-22-dissension-sketch-quickies
 title: Dissension Sketch Quickies
 published: '2006-06-22'
 column_slug: arcana

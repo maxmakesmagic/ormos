@@ -2,7 +2,6 @@
 id: 1866eyhz
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-11-b-vs-truly-lazy-men
 title: 'Round 11: :B vs. Truly Lazy Men'
 published: null
 column_slug: null

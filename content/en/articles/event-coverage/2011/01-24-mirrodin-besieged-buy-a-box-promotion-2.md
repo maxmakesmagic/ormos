@@ -2,7 +2,6 @@
 id: 7d2aerh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/01-24-mirrodin-besieged-buy-a-box-promotion-2
 title: Mirrodin Besieged Buy a Box Promotion
 published: '2011-01-24'
 column_slug: event-coverage

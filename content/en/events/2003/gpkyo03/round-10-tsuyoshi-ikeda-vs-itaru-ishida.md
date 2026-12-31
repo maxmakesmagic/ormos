@@ -2,7 +2,6 @@
 id: 4t5qb0bq
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-10-tsuyoshi-ikeda-vs-itaru-ishida
 title: 'Round 10: Tsuyoshi Ikeda vs. Itaru Ishida'
 published: null
 column_slug: null

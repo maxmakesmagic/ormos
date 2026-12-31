@@ -2,7 +2,6 @@
 id: g4wsw3q6
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-4-results
 title: Round 4 Results
 published: '2018-07-18'
 column_slug: null

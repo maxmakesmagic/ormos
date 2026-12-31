@@ -2,7 +2,6 @@
 id: bn1a096x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-03-wallpaper-of-the-week-archangel-of-strife
 title: 'Wallpaper of the Week: Archangel of Strife'
 published: '2011-06-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bp9xn7z6
 kind: event
 lang: en
-path: /en/events/2017/gplv17/gp-vegas-limited-day-1-highlights
 title: GP Vegas Limited Day 1 Highlights
 published: '2017-06-16'
 column_slug: null

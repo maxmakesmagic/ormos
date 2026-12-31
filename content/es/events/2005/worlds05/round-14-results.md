@@ -2,7 +2,6 @@
 id: dvqhh8g7
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

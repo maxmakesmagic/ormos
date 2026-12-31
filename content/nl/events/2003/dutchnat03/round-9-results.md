@@ -2,7 +2,6 @@
 id: fqa9mj34
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

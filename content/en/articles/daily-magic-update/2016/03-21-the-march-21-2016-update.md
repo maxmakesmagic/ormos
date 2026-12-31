@@ -2,7 +2,6 @@
 id: fzm3mbtm
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-21-the-march-21-2016-update
 title: The March 21, 2016 Update
 published: '2016-03-21'
 column_slug: daily-magic-update

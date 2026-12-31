@@ -2,7 +2,6 @@
 id: 2h5m16rp
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-8-alex-shvartsman-vs-osyp-lebedowicz
 title: 'Round 8: Alex Shvartsman vs. Osyp Lebedowicz'
 published: null
 column_slug: null

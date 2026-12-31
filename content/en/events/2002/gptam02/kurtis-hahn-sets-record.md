@@ -2,7 +2,6 @@
 id: k4zwkc3y
 kind: event
 lang: en
-path: /en/events/2002/gptam02/kurtis-hahn-sets-record
 title: Kurtis Hahn Sets Record
 published: null
 column_slug: null

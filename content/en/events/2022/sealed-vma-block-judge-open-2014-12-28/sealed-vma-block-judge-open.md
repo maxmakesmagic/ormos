@@ -2,7 +2,6 @@
 id: 98h0jngd
 kind: event
 lang: en
-path: /en/events/2022/sealed-vma-block-judge-open-2014-12-28/sealed-vma-block-judge-open
 title: Sealed VMA Block Judge Open
 published: '2014-12-28'
 column_slug: null

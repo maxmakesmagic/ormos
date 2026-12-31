@@ -2,7 +2,6 @@
 id: h425m6mx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-one-team-pairings
 title: Teams Round One Team Pairings
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pggq9d5z
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-07-31'
 column_slug: null

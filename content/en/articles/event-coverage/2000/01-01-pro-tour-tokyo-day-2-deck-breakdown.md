@@ -2,7 +2,6 @@
 id: cnkh5vex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-tokyo-day-2-deck-breakdown
 title: Pro Tour Tokyo Day 2 Deck Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tyex2ht2
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-1-feature-match-set-that-alarm
 title: 'Round 1 Feature Match: Set that Alarm!'
 published: null
 column_slug: null

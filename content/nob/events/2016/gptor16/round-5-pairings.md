@@ -2,7 +2,6 @@
 id: avq4shth
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-04-30'
 column_slug: null

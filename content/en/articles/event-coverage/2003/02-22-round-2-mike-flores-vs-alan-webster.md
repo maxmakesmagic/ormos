@@ -2,7 +2,6 @@
 id: f924jrv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-2-mike-flores-vs-alan-webster
 title: 'Round 2: Mike Flores vs. Alan Webster'
 published: '2003-02-22'
 column_slug: event-coverage

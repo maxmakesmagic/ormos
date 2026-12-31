@@ -2,7 +2,6 @@
 id: 2y3pcqw8
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-12
 title: Results Round 12
 published: '2008-09-13'
 column_slug: null

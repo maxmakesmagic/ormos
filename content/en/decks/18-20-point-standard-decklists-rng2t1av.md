@@ -2,7 +2,6 @@
 id: rng2t1av
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-rng2t1av
 title: 18-20 Point Standard Decklists
 published: 2016-04-24
 event_code: null

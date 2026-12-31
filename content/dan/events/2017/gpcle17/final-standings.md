@@ -2,7 +2,6 @@
 id: x2wyhynx
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/final-standings
 title: Final Standings
 published: '2017-06-26'
 column_slug: null

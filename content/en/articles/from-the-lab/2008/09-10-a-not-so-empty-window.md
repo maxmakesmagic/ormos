@@ -2,7 +2,6 @@
 id: d971t55s
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/09-10-a-not-so-empty-window
 title: A Not-So-Empty Window
 published: '2008-09-10'
 column_slug: from-the-lab

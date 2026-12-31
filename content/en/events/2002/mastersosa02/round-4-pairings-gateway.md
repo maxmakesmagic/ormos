@@ -2,7 +2,6 @@
 id: kwzr3snc
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/round-4-pairings-gateway
 title: Round 4 Pairings - Gateway
 published: null
 column_slug: null

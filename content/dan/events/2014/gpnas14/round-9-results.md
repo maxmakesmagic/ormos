@@ -2,7 +2,6 @@
 id: g5vrpa9w
 kind: event
 lang: dan
-path: /dan/events/2014/gpnas14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-11-01'
 column_slug: null

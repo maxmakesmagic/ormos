@@ -2,7 +2,6 @@
 id: kbkp41mn
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/03-01-rebounds-and-the-new-old-kid-in-town
 title: Rebounds and the New Old Kid in Town
 published: '2012-03-01'
 column_slug: top-decks

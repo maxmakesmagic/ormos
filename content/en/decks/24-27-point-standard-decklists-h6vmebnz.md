@@ -2,7 +2,6 @@
 id: h6vmebnz
 kind: deck
 lang: en
-path: /en/decks/24-27-point-standard-decklists-h6vmebnz
 title: 24-27 Point Standard Decklists
 published: 2016-10-16
 event_code: null

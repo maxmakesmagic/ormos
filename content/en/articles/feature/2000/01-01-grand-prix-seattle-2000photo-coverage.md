@@ -2,7 +2,6 @@
 id: e52dvkst
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-seattle-2000photo-coverage
 title: Grand Prix-Seattle 2000Photo Coverage
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 160krp37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-9-standings
 title: Grand Prix Houston Round 9 Standings
 published: '2013-06-15'
 column_slug: event-coverage

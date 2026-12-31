@@ -2,7 +2,6 @@
 id: 4pgv76sa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/05-03-2003-french-nationals-player-list
 title: 2003 French Nationals Player List
 published: '2003-05-03'
 column_slug: event-coverage

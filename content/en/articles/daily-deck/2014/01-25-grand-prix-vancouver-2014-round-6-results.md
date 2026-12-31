@@ -2,7 +2,6 @@
 id: ef96415f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-25-grand-prix-vancouver-2014-round-6-results
 title: Grand Prix Vancouver 2014 Round 6 Results
 published: '2014-01-25'
 column_slug: daily-deck

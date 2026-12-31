@@ -2,7 +2,6 @@
 id: 7j0f63vg
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-02-saviors-logo-concepts
 title: Saviors Logo Concepts
 published: '2005-03-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: v4dtaawe
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-31-sketches-keening-banshee
 title: 'Sketches: Keening Banshee'
 published: '2005-10-31'
 column_slug: feature

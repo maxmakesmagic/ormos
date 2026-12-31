@@ -2,7 +2,6 @@
 id: j27ga0n3
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-13-premium-jace-and-vraska
 title: Premium Jace and Vraska
 published: '2014-03-13'
 column_slug: arcana

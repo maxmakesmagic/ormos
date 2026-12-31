@@ -2,7 +2,6 @@
 id: 1jk7etpv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-pro-tour-journey-into-nyx-2014-coverage-round-9-results
 title: Pro Tour Journey into Nyx 2014 Coverage Round 9 Results
 published: '2014-05-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t72b9mem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-25-finals-shinichi-kumagai-vs-masahiko-morita
 title: 'Finals: Shinichi Kumagai vs. Masahiko Morita'
 published: '2002-08-25'
 column_slug: event-coverage

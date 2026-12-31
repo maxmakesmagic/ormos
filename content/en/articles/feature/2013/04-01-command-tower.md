@@ -2,7 +2,6 @@
 id: zq3ygqn8
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-01-command-tower
 title: Command Tower
 published: '2013-04-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cc22ag92
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-shuhei-nakamura
 title: 'Player Profile: Shuhei Nakamura'
 published: null
 column_slug: null

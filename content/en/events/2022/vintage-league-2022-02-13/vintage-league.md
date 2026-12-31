@@ -2,7 +2,6 @@
 id: 229jj2wk
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2022-02-13/vintage-league
 title: Vintage League
 published: '2022-02-13'
 column_slug: null

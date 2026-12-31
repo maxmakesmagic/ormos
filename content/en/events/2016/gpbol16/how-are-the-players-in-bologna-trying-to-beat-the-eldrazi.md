@@ -2,7 +2,6 @@
 id: ny3yfysm
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/how-are-the-players-in-bologna-trying-to-beat-the-eldrazi
 title: How are the players in Bologna trying to beat the Eldrazi?
 published: '2016-03-05'
 column_slug: null

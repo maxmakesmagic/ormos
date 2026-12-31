@@ -2,7 +2,6 @@
 id: bqqpzx48
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/10-05-two-new-blocks
 title: Two New Blocks
 published: '2007-10-05'
 column_slug: theweekthatwas

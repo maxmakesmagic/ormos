@@ -2,7 +2,6 @@
 id: v20mntr4
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

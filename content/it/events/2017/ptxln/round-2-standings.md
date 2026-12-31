@@ -2,7 +2,6 @@
 id: 32jvv8f7
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-11-03'
 column_slug: null

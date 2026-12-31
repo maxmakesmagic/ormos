@@ -2,7 +2,6 @@
 id: 98rmjdjg
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/08-20-dear-stybsy
 title: Dear Stybsy
 published: '2015-08-20'
 column_slug: command-tower

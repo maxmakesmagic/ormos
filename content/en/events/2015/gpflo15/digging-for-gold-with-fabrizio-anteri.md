@@ -2,7 +2,6 @@
 id: q749cpnx
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/digging-for-gold-with-fabrizio-anteri
 title: Digging for Gold with Fabrizio Anteri
 published: '2015-05-16'
 column_slug: null

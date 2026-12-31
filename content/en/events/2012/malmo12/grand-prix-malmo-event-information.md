@@ -2,7 +2,6 @@
 id: q909v6ye
 kind: event
 lang: en
-path: /en/events/2012/malmo12/grand-prix-malmo-event-information
 title: Grand Prix Malmo Event Information
 published: null
 column_slug: null

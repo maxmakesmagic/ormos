@@ -2,7 +2,6 @@
 id: m3dznfpm
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-3-results
 title: Round 3 Results
 published: '2010-07-23'
 column_slug: null

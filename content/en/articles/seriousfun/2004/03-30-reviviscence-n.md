@@ -2,7 +2,6 @@
 id: serza6jd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/03-30-reviviscence-n
 title: RE·VI·VIS·CENCE, n.
 published: '2004-03-30'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: dej8nwpm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-grinder-winning-decklists
 title: Grinder Winning Decklists
 published: '2002-05-30'
 column_slug: event-coverage

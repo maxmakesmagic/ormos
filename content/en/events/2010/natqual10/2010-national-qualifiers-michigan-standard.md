@@ -2,7 +2,6 @@
 id: 3r886zre
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-michigan-standard
 title: '2010 National Qualifiers: Michigan, Standard'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y84hq7bb
 kind: event
 lang: it
-path: /it/events/2016/gptor16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-05-01'
 column_slug: null

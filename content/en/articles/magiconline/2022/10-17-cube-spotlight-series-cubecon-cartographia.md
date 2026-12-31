@@ -2,7 +2,6 @@
 id: 1x3hfyk7
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/10-17-cube-spotlight-series-cubecon-cartographia
 title: 'Cube Spotlight Series: CubeCon Cartographia'
 published: '2022-10-17'
 column_slug: magiconline

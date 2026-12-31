@@ -2,7 +2,6 @@
 id: xc7n3t9d
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-08-type-x-whats-in-a-name
 title: 'Type X: What’s In A Name?'
 published: '2005-12-08'
 column_slug: feature

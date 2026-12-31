@@ -2,7 +2,6 @@
 id: h9jk222v
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/04-23-building-dragons-maze-sealed
 title: Building Dragon's Maze Sealed
 published: '2013-04-23'
 column_slug: reconstructed

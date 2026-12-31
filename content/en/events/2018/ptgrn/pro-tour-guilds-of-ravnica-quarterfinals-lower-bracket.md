@@ -2,7 +2,6 @@
 id: mk06x1wh
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-quarterfinals-lower-bracket
 title: 'Pro Tour Guilds of Ravnica Quarterfinals: Lower Bracket'
 published: '2018-11-11'
 column_slug: null

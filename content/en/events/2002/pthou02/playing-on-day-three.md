@@ -2,7 +2,6 @@
 id: 6yjm295j
 kind: event
 lang: en
-path: /en/events/2002/pthou02/playing-on-day-three
 title: Playing on Day Three
 published: null
 column_slug: null

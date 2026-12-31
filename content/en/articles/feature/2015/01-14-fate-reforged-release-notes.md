@@ -2,7 +2,6 @@
 id: gmcj1srp
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-14-fate-reforged-release-notes
 title: Fate Reforged Release Notes
 published: '2015-01-14'
 column_slug: feature

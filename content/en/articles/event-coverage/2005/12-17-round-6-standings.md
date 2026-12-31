@@ -2,7 +2,6 @@
 id: 6tjs1jqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-6-standings
 title: Round 6 Standings
 published: '2005-12-17'
 column_slug: event-coverage

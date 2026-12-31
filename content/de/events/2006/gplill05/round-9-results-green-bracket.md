@@ -2,7 +2,6 @@
 id: hz11fd1g
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-9-results-green-bracket
 title: Round 9 Results (Green Bracket)
 published: null
 column_slug: null

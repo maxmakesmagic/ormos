@@ -2,7 +2,6 @@
 id: pn1xk60j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-day-two-modern-metagame-breakdown
 title: Day Two Modern Metagame Breakdown
 published: '2014-02-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 7bww8vhx
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-09-grand-prix-madrid-byes
 title: Grand Prix Madrid Byes
 published: '2004-01-09'
 column_slug: feature

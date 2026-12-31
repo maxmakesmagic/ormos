@@ -2,7 +2,6 @@
 id: 1xz4fnw6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-9-pairings
 title: Round 9 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

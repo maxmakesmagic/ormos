@@ -2,7 +2,6 @@
 id: 77wtwd1s
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/10-29-the-top-10-best-budget-cards-of-all-time
 title: The Top 10 Best Budget Cards of All Time
 published: '2004-10-29'
 column_slug: buildingonabudget

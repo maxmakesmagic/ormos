@@ -2,7 +2,6 @@
 id: w1vw9z60
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-02-commonly-good-reprints
 title: Commonly Good Reprints
 published: '2015-07-02'
 column_slug: arcana

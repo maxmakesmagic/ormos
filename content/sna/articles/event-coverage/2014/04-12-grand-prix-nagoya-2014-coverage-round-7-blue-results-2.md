@@ -2,7 +2,6 @@
 id: q4j7f7kt
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-7-blue-results-2
 title: Grand Prix Nagoya 2014 Coverage Round 7 Blue Results
 published: '2014-04-12'
 column_slug: event-coverage

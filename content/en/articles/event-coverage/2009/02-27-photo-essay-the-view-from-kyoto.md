@@ -2,7 +2,6 @@
 id: pd76dawp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-photo-essay-the-view-from-kyoto
 title: 'Photo Essay: The View from Kyoto'
 published: '2009-02-27'
 column_slug: event-coverage

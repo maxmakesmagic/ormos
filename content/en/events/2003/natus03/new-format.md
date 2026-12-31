@@ -2,7 +2,6 @@
 id: f7p3j81b
 kind: event
 lang: en
-path: /en/events/2003/natus03/new-format
 title: New Format
 published: null
 column_slug: null

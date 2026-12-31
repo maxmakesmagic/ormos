@@ -2,7 +2,6 @@
 id: h27sx6f1
 kind: deck
 lang: en
-path: /en/decks/33rd-64th-decklists-h27sx6f1
 title: 33rd - 64th Decklists
 published: 2016-11-27
 event_code: null

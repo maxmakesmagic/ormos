@@ -2,7 +2,6 @@
 id: wyzdrfyd
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-27-grand-prix-kyoto-sold-out
 title: Grand Prix Kyōto Sold Out
 published: '2015-02-27'
 column_slug: feature

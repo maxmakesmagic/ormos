@@ -2,7 +2,6 @@
 id: sfrg4p40
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-10-blue-results
 title: Grand Prix Utrecht Round 10 Blue Results
 published: '2013-03-16'
 column_slug: event-coverage

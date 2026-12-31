@@ -2,7 +2,6 @@
 id: b6vwgxg3
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-victor-van-den-broek
 title: '準決勝: 石田 格 vs. Victor van den Broek'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dszvz9cx
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-13-pairings
 title: Grand Prix Pittsburgh 2011 - Round 13 Pairings
 published: '2011-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z0t6nq15
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-01-28'
 column_slug: null

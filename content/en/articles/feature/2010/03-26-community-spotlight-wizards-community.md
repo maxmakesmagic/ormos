@@ -2,7 +2,6 @@
 id: rx24j4ce
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-26-community-spotlight-wizards-community
 title: 'Community Spotlight: Wizards Community'
 published: '2010-03-26'
 column_slug: feature

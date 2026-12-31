@@ -2,7 +2,6 @@
 id: 02mzgm6b
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/03-25-how-extended-works
 title: How Extended Works
 published: '2010-03-25'
 column_slug: top-decks

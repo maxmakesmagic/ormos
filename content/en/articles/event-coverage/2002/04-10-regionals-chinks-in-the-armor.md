@@ -2,7 +2,6 @@
 id: 6yzzad5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-10-regionals-chinks-in-the-armor
 title: 'Regionals: Chinks in the Armor'
 published: '2002-04-10'
 column_slug: event-coverage

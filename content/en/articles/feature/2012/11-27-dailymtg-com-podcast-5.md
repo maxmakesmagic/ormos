@@ -2,7 +2,6 @@
 id: bd3s9s9f
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-27-dailymtg-com-podcast-5
 title: 'DailyMTG.com Podcast #5'
 published: '2012-11-27'
 column_slug: feature

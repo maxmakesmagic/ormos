@@ -2,7 +2,6 @@
 id: x7efc5vx
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

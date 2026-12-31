@@ -2,7 +2,6 @@
 id: 7kdqkt62
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2020-05-03/vintage-league
 title: Vintage League
 published: '2020-05-03'
 column_slug: null

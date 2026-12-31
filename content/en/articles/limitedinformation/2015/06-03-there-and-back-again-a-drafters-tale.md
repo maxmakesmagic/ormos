@@ -2,7 +2,6 @@
 id: r0tvk74a
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/06-03-there-and-back-again-a-drafters-tale
 title: There and Back Again, a Drafter's Tale
 published: '2015-06-03'
 column_slug: limitedinformation

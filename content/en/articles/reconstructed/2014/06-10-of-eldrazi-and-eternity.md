@@ -2,7 +2,6 @@
 id: gzj83ak2
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/06-10-of-eldrazi-and-eternity
 title: Of Eldrazi and Eternity
 published: '2014-06-10'
 column_slug: reconstructed

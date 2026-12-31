@@ -2,7 +2,6 @@
 id: fb5css9m
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-10-28'
 column_slug: null

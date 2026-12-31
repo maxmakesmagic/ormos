@@ -2,7 +2,6 @@
 id: 6va4cd8e
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-11-grand-prixcolumbus-trials
 title: Grand Prix–Columbus Trials
 published: '2010-05-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: enzzvd5r
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-03-enchantress
 title: Enchantress
 published: '2010-03-03'
 column_slug: feature

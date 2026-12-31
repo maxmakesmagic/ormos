@@ -2,7 +2,6 @@
 id: 79wq061s
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-3-results
 title: Grand Prix Austin Round 3 Results
 published: '2012-01-07'
 column_slug: null

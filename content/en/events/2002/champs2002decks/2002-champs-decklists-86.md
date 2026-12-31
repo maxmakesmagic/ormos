@@ -2,7 +2,6 @@
 id: psfar6fx
 kind: event
 lang: en
-path: /en/events/2002/champs2002decks/2002-champs-decklists-86
 title: 2002 Champs Decklists
 published: '2002-11-12'
 column_slug: null

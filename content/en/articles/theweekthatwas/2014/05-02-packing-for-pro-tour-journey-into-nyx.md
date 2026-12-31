@@ -2,7 +2,6 @@
 id: cwvrdc5j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/05-02-packing-for-pro-tour-journey-into-nyx
 title: Packing for Pro Tour Journey into Nyx
 published: '2014-05-02'
 column_slug: theweekthatwas

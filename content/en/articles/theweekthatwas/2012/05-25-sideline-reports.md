@@ -2,7 +2,6 @@
 id: 0na52112
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/05-25-sideline-reports
 title: Sideline Reports
 published: '2012-05-25'
 column_slug: theweekthatwas

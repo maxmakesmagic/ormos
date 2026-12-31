@@ -2,7 +2,6 @@
 id: er6efmnx
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/04-15-post-dragons
 title: Post-Dragons
 published: '2015-04-15'
 column_slug: organized-play

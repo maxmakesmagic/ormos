@@ -2,7 +2,6 @@
 id: hf4me5na
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-results-round-11
 title: Results Round 11
 published: '2008-08-29'
 column_slug: event-coverage

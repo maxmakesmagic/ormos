@@ -2,7 +2,6 @@
 id: dthhv7zr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/12-14-bad-reflexes
 title: Bad Reflexes
 published: '2010-12-14'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: gb3e2fxy
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-5-pairings
 title: Grand Prix Pittsburgh 2011 - Round 5 Pairings
 published: '2011-08-27'
 column_slug: null

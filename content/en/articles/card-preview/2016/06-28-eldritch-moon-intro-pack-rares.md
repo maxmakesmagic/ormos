@@ -2,7 +2,6 @@
 id: ssckq3yw
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/06-28-eldritch-moon-intro-pack-rares
 title: Eldritch Moon Intro Pack Rares
 published: '2016-06-28'
 column_slug: card-preview

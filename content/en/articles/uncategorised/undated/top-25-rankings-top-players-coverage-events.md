@@ -2,7 +2,6 @@
 id: rt43dv0s
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/top-25-rankings-top-players-coverage-events
 title: TOP 25 RANKINGS - TOP PLAYERS - COVERAGE - EVENTS
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 7zmaqfdd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-green-round-9-pairings
 title: Grand Prix Shizuoka 2013 Green Round 9 Pairings
 published: '2013-12-21'
 column_slug: event-coverage

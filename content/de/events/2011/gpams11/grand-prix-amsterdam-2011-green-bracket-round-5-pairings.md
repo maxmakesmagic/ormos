@@ -2,7 +2,6 @@
 id: f7b4zam6
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-green-bracket-round-5-pairings
 title: Grand Prix Amsterdam 2011 Green Bracket Round 5 Pairings
 published: '2011-10-15'
 column_slug: null

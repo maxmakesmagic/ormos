@@ -2,7 +2,6 @@
 id: bfxhdgqv
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-9-results
 title: Grand Prix Singapore Round 9 Results
 published: '2011-06-04'
 column_slug: null

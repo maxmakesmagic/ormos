@@ -2,7 +2,6 @@
 id: dz5gnkty
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-11-magic-2010-sneak-peek
 title: Magic 2010 Sneak Peek
 published: '2009-05-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kg5ysarg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-player-list
 title: Player List
 published: '2004-01-16'
 column_slug: event-coverage

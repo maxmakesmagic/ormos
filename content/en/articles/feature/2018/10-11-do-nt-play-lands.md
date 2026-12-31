@@ -2,7 +2,6 @@
 id: 4kw93zed
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-11-do-nt-play-lands
 title: Do(n't) Play Lands
 published: '2018-10-11'
 column_slug: feature

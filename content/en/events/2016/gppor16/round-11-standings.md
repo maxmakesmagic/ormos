@@ -2,7 +2,6 @@
 id: b6tqemgj
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-08-09'
 column_slug: null

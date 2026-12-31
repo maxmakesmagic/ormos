@@ -2,7 +2,6 @@
 id: b3c8rhjc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-finals-philippe-monlevade-vs-demian-tejo
 title: 'FINALS: PHILIPPE MONLEVADE VS. DEMIAN TEJO'
 published: '2014-03-16'
 column_slug: feature

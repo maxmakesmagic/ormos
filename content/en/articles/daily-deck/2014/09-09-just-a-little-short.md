@@ -2,7 +2,6 @@
 id: mves0q1z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-09-just-a-little-short
 title: Just a Little Short
 published: '2014-09-09'
 column_slug: daily-deck

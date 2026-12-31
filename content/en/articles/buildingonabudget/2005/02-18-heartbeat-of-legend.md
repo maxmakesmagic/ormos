@@ -2,7 +2,6 @@
 id: a3ehz945
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/02-18-heartbeat-of-legend
 title: Heartbeat of Legend
 published: '2005-02-18'
 column_slug: buildingonabudget

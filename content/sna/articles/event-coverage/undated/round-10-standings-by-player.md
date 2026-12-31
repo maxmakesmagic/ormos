@@ -2,7 +2,6 @@
 id: 81qnj02g
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-10-standings-by-player
 title: Round 10 Standings (by Player)
 published: null
 column_slug: event-coverage

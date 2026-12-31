@@ -2,7 +2,6 @@
 id: m3a917g3
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/2008-france-national-championship-2
 title: 2008 France National Championship
 published: null
 column_slug: event-coverage

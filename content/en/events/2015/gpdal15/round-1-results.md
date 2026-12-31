@@ -2,7 +2,6 @@
 id: ptwxezqc
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-07-25'
 column_slug: null

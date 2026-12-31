@@ -2,7 +2,6 @@
 id: d5faawz6
 kind: event
 lang: nl
-path: /nl/events/2007/gpphx06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

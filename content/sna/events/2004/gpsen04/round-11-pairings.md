@@ -2,7 +2,6 @@
 id: tz12q9ww
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

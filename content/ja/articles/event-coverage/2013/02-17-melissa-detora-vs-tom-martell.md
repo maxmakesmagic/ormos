@@ -2,7 +2,6 @@
 id: 2bn4hzb6
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/02-17-melissa-detora-vs-tom-martell
 title: 準々決勝：私たちがこのゲームをやる理由 Melissa DeTora(アメリカ) vs. Tom Martell(アメリカ)
 published: '2013-02-17'
 column_slug: event-coverage

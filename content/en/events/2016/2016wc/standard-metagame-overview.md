@@ -2,7 +2,6 @@
 id: k0q9dskc
 kind: event
 lang: en
-path: /en/events/2016/2016wc/standard-metagame-overview
 title: Standard Metagame Overview
 published: '2016-09-01'
 column_slug: null

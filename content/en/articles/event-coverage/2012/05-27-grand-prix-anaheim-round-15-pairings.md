@@ -2,7 +2,6 @@
 id: 7rbst0dx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-27-grand-prix-anaheim-round-15-pairings
 title: Grand Prix Anaheim Round 15 Pairings
 published: '2012-05-27'
 column_slug: event-coverage

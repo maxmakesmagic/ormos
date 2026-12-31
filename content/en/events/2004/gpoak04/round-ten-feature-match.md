@@ -2,7 +2,6 @@
 id: bvnvt4st
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-ten-feature-match
 title: 'Round Ten Feature Match:'
 published: null
 column_slug: null

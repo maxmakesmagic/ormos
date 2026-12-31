@@ -2,7 +2,6 @@
 id: nb26fqfz
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-sao-paulo-2018-nb26fqfz
 title: Top 8 Decklists of Grand Prix São Paulo 2018
 published: 2018-07-08
 event_code: null

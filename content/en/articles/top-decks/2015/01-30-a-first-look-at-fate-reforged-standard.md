@@ -2,7 +2,6 @@
 id: pqbwagk7
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/01-30-a-first-look-at-fate-reforged-standard
 title: A First Look at Fate Reforged Standard
 published: '2015-01-30'
 column_slug: top-decks

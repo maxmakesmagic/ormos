@@ -2,7 +2,6 @@
 id: 31bktdz9
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

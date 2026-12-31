@@ -2,7 +2,6 @@
 id: hjefb2m7
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-07-berthouds-thirst-for-vengeance
 title: Berthoud's Thirst for Vengeance
 published: '2019-03-07'
 column_slug: competitive-gaming

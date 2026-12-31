@@ -2,7 +2,6 @@
 id: r2vf1jra
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-by-table-19
 title: Round 11 Results (by Table)
 published: null
 column_slug: event-coverage

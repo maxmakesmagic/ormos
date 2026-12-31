@@ -2,7 +2,6 @@
 id: v1wjpnck
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/07-11-leagues-ahead
 title: Leagues Ahead
 published: '2007-07-11'
 column_slug: onlinetech

@@ -2,7 +2,6 @@
 id: k6gew6df
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

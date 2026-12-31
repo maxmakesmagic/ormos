@@ -2,7 +2,6 @@
 id: k6rpgbwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-9-pairings
 title: Round 9 Pairings
 published: '2002-11-23'
 column_slug: event-coverage

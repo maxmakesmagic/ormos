@@ -2,7 +2,6 @@
 id: nwpytrwq
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-02-12/modern-league-2
 title: Modern League
 published: '2021-02-12'
 column_slug: null

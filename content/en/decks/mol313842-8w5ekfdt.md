@@ -2,7 +2,6 @@
 id: 8w5ekfdt
 kind: deck
 lang: en
-path: /en/decks/mol313842-8w5ekfdt
 title: Magic Online Premier Event Top 8 Decklists (mol313842)
 published: null
 event_code: null

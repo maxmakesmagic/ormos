@@ -2,7 +2,6 @@
 id: e91p8ej9
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-26-entreat-the-dead
 title: Entreat the Dead
 published: '2018-07-26'
 column_slug: card-preview

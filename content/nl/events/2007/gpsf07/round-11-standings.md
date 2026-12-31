@@ -2,7 +2,6 @@
 id: 76akshfw
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

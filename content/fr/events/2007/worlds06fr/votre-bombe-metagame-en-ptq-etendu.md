@@ -2,7 +2,6 @@
 id: 65af36vb
 kind: event
 lang: fr
-path: /fr/events/2007/worlds06fr/votre-bombe-metagame-en-ptq-etendu
 title: Votre bombe metagame en PTQ Étendu
 published: null
 column_slug: null

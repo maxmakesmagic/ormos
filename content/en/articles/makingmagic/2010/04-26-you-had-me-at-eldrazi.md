@@ -2,7 +2,6 @@
 id: 0fp8dfa1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/04-26-you-had-me-at-eldrazi
 title: You Had Me at Eldrazi
 published: '2010-04-26'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: es3b77w0
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-10-release-notes
 title: RELEASE NOTES
 published: '2014-11-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ndp2yzza
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/08-15-of-avatars-and-overlap
 title: Of Avatars and Overlap
 published: '2007-08-15'
 column_slug: onlinetech

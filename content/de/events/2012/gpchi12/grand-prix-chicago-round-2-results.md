@@ -2,7 +2,6 @@
 id: y4s1tq2c
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-2-results
 title: Grand Prix Chicago Round 2 Results
 published: '2012-11-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jxzkmr22
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2017/10-24-beyond-the-game
 title: Beyond the Game
 published: '2017-10-24'
 column_slug: beyond-the-basics

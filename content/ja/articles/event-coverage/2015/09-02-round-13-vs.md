@@ -2,7 +2,6 @@
 id: czscqsds
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-13-vs
 title: 'Round 13: 石田格 vs. 深田崇聖'
 published: '2015-09-02'
 column_slug: event-coverage

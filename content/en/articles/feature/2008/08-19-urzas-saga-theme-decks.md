@@ -2,7 +2,6 @@
 id: rw1w2ptf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-urzas-saga-theme-decks
 title: Urza's Saga Theme Decks
 published: '2008-08-19'
 column_slug: feature

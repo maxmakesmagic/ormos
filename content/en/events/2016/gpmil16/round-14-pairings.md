@@ -2,7 +2,6 @@
 id: 1vdr13sa
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-12-11'
 column_slug: null

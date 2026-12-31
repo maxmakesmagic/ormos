@@ -2,7 +2,6 @@
 id: xkadn7wg
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/urzas-legacy-card-set-archive-products-game-info
 title: URZA'S LEGACY - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

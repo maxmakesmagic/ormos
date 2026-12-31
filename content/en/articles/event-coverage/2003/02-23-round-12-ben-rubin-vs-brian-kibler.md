@@ -2,7 +2,6 @@
 id: mh91cy3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-12-ben-rubin-vs-brian-kibler
 title: 'Round 12: Ben Rubin vs. Brian Kibler'
 published: '2003-02-23'
 column_slug: event-coverage

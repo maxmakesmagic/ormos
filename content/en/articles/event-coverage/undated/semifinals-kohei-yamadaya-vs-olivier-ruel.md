@@ -2,7 +2,6 @@
 id: 6mnnt8q3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-kohei-yamadaya-vs-olivier-ruel
 title: 'Semifinals: Kohei Yamadaya vs. Olivier Ruel'
 published: null
 column_slug: event-coverage

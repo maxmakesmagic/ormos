@@ -2,7 +2,6 @@
 id: 5dgr0f2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-11-kai-budde-vs-seppo-toikka
 title: 'Round 11: Kai Budde vs. Seppo Toikka'
 published: '2002-10-13'
 column_slug: event-coverage

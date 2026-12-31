@@ -2,7 +2,6 @@
 id: ry2cmwfh
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-16-eighth-edition-core-game-decklists
 title: Eighth Edition Core Game Decklists
 published: '2004-07-16'
 column_slug: feature

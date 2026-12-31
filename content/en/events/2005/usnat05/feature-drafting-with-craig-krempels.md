@@ -2,7 +2,6 @@
 id: cc5wrm7t
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-drafting-with-craig-krempels
 title: 'Feature: Drafting with Craig Krempels'
 published: null
 column_slug: null

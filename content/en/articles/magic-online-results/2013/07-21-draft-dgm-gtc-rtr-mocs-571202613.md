@@ -2,7 +2,6 @@
 id: 9cpxkm3g
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/07-21-draft-dgm-gtc-rtr-mocs-571202613
 title: 'Draft DGM GTC RTR MOCS #571202613'
 published: '2013-07-21'
 column_slug: magic-online-results

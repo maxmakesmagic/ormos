@@ -2,7 +2,6 @@
 id: wzy73kxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-2-andrew-pacifico-vs-jon-becker
 title: 'Round 2: Andrew Pacifico vs. Jon Becker.'
 published: '2002-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5p8p1dx6
 kind: event
 lang: en
-path: /en/events/2008/statistics/premier-event-statistics
 title: Premier Event Statistics
 published: null
 column_slug: null

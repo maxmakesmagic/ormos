@@ -2,7 +2,6 @@
 id: dzs0zav6
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-7-standings
 title: Grand Prix London Round 7 Standings
 published: '2013-02-09'
 column_slug: null

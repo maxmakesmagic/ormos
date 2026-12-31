@@ -2,7 +2,6 @@
 id: t7ag2rh5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-7-0-decks
 title: The 7-0 decks
 published: '2000-01-01'
 column_slug: feature

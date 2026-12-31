@@ -2,7 +2,6 @@
 id: 6687mqar
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/semifinal-marcio-carvalho-vs-nikolas-labahn
 title: 'Semifinal: Marcio Carvalho vs. Nikolas Labahn'
 published: '2015-03-08'
 column_slug: null

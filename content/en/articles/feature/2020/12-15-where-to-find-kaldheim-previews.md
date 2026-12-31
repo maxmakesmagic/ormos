@@ -2,7 +2,6 @@
 id: 394zr8qw
 kind: article
 lang: en
-path: /en/articles/feature/2020/12-15-where-to-find-kaldheim-previews
 title: Where to Find Kaldheim Previews
 published: '2020-12-15'
 column_slug: feature

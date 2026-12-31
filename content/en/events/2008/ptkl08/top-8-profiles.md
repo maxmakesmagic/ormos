@@ -2,7 +2,6 @@
 id: x46p1c3s
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

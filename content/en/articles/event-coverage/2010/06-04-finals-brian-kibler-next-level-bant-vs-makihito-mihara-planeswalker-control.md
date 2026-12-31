@@ -2,7 +2,6 @@
 id: fzh2r9mz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-finals-brian-kibler-next-level-bant-vs-makihito-mihara-planeswalker-control
 title: Finals - Brian Kibler (Next Level Bant) vs. Makihito Mihara (Planeswalker Control)
 published: '2010-06-04'
 column_slug: event-coverage

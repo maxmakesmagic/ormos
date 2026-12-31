@@ -2,7 +2,6 @@
 id: nec3ckeb
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-03-new-series-preview-what-the-deck
 title: 'New Series Preview: What the Deck'
 published: '2019-05-03'
 column_slug: feature

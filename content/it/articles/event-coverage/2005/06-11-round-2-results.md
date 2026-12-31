@@ -2,7 +2,6 @@
 id: 2ck9a2d3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-2-results
 title: Round 2 Results
 published: '2005-06-11'
 column_slug: event-coverage

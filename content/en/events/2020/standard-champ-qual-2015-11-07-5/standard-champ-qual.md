@@ -2,7 +2,6 @@
 id: g0h6mthd
 kind: event
 lang: en
-path: /en/events/2020/standard-champ-qual-2015-11-07-5/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-07'
 column_slug: null

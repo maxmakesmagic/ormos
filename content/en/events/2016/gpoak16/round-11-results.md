@@ -2,7 +2,6 @@
 id: 157j0ax4
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-01-10'
 column_slug: null

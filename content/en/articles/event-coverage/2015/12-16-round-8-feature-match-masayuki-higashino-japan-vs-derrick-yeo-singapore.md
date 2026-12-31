@@ -2,7 +2,6 @@
 id: fxakr1gs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-masayuki-higashino-japan-vs-derrick-yeo-singapore
 title: 'Round 8 Feature Match: Masayuki Higashino (Japan) vs. Derrick Yeo (Singapore)'
 published: '2015-12-16'
 column_slug: event-coverage

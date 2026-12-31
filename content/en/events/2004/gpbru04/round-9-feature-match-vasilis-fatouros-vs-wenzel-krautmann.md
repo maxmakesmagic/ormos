@@ -2,7 +2,6 @@
 id: sb77rm9z
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-9-feature-match-vasilis-fatouros-vs-wenzel-krautmann
 title: 'Round 9 Feature Match: Vasilis Fatouros vs. Wenzel Krautmann'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1b89ew3q
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-11
 title: 'Feature Match - Round 11:'
 published: null
 column_slug: null

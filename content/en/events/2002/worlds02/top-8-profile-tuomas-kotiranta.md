@@ -2,7 +2,6 @@
 id: et4bvatk
 kind: event
 lang: en
-path: /en/events/2002/worlds02/top-8-profile-tuomas-kotiranta
 title: 'Top 8 Profile: Tuomas Kotiranta'
 published: null
 column_slug: null

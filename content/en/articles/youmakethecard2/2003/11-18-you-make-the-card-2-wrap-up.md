@@ -2,7 +2,6 @@
 id: gfkvn526
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/11-18-you-make-the-card-2-wrap-up
 title: You Make the Card 2 Wrap-up
 published: '2003-11-18'
 column_slug: youmakethecard2

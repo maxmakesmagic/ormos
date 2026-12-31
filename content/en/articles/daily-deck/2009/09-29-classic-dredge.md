@@ -2,7 +2,6 @@
 id: bc0s6kxv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-29-classic-dredge
 title: Classic Dredge
 published: '2009-09-29'
 column_slug: daily-deck

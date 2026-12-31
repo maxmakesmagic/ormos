@@ -2,7 +2,6 @@
 id: 6w4e7xnp
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/warsaw-video-coverage-plan-for-day-two
 title: Warsaw Video Coverage Plan for Day Two
 published: '2016-10-29'
 column_slug: null

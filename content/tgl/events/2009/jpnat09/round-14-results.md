@@ -2,7 +2,6 @@
 id: 4jjff62w
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-14-results
 title: Round 14 Results
 published: '2009-07-17'
 column_slug: null

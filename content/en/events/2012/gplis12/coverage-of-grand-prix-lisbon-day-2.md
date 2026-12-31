@@ -2,7 +2,6 @@
 id: 3vnq07qe
 kind: event
 lang: en
-path: /en/events/2012/gplis12/coverage-of-grand-prix-lisbon-day-2
 title: Coverage of Grand Prix Lisbon Day 2
 published: '2012-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fawjjsna
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/02-02-isshin-two-heavens-as-one
 title: Isshin, Two Heavens as One
 published: '2022-02-02'
 column_slug: card-preview

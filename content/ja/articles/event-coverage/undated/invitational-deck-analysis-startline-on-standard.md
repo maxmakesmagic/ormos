@@ -2,7 +2,6 @@
 id: fhg8dqqz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/invitational-deck-analysis-startline-on-standard
 title: Invitational Deck Analysis - Startline on Standard
 published: null
 column_slug: event-coverage

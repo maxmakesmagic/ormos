@@ -2,7 +2,6 @@
 id: 4r50fbw2
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-07-dragons-maze-s-strength-of-selesnya-decklist
 title: Dragon's Maze 's Strength of Selesnya Decklist
 published: '2013-05-07'
 column_slug: arcana

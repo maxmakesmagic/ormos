@@ -2,7 +2,6 @@
 id: 9qaxpgte
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/building-the-japanese-community-with-hareruya
 title: Building the Japanese Community with Hareruya
 published: '2016-11-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8ygcm64r
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rh37hd4r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-12-white-black-pox
 title: White-Black Pox
 published: '2010-04-12'
 column_slug: daily-deck

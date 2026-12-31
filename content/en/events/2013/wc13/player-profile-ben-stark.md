@@ -2,7 +2,6 @@
 id: 2aya9wnn
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-ben-stark
 title: 'Player Profile: Ben Stark'
 published: null
 column_slug: null

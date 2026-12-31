@@ -2,7 +2,6 @@
 id: 220ce9va
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/final-standings
 title: Final Standings
 published: '2018-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: je7taxye
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: etgqr9da
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-11-mystery-booster-release-notes
 title: Mystery Booster Release Notes
 published: '2019-11-11'
 column_slug: feature

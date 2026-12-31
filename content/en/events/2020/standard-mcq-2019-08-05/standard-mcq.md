@@ -2,7 +2,6 @@
 id: 3vj8qxxr
 kind: event
 lang: en
-path: /en/events/2020/standard-mcq-2019-08-05/standard-mcq
 title: Standard MCQ
 published: '2019-08-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2bz061cj
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-17-standings
 title: Round 17 Standings
 published: '2010-05-22'
 column_slug: null

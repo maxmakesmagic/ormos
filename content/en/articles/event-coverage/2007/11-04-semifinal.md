@@ -2,7 +2,6 @@
 id: me44hkzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-semifinal
 title: Semifinal
 published: '2007-11-04'
 column_slug: event-coverage

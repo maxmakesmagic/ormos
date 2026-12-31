@@ -2,7 +2,6 @@
 id: 4yp3zvy1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-quick-questions
 title: Quick Questions
 published: '2011-06-10'
 column_slug: event-coverage

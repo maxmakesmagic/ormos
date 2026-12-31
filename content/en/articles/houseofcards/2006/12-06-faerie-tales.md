@@ -2,7 +2,6 @@
 id: ejfrrxw5
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/12-06-faerie-tales
 title: Faerie Tales
 published: '2006-12-06'
 column_slug: houseofcards

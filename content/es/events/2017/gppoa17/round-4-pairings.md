@@ -2,7 +2,6 @@
 id: 2zx74r05
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-03-18'
 column_slug: null

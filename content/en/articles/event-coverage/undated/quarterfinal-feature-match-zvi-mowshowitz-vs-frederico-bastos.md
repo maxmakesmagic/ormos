@@ -2,7 +2,6 @@
 id: eq8bvptj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-zvi-mowshowitz-vs-frederico-bastos
 title: 'Quarterfinal Feature Match: Zvi Mowshowitz vs. Frederico Bastos'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n8rn729n
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-10-all-star-studded
 title: All-Star Studded
 published: '2004-05-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5br133ks
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/03-29-fumarole-kudzu-hypnox
 title: fu·ma·role, kud·zu, Hyp·nox
 published: '2002-03-29'
 column_slug: thelexicon

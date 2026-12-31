@@ -2,7 +2,6 @@
 id: 7j36pjfe
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-03-oyobi-spirit-token-art
 title: Oyobi Spirit Token Art
 published: '2005-05-03'
 column_slug: arcana

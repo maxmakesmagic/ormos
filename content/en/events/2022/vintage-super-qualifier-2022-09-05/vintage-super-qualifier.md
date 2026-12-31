@@ -2,7 +2,6 @@
 id: xvyazhqa
 kind: event
 lang: en
-path: /en/events/2022/vintage-super-qualifier-2022-09-05/vintage-super-qualifier
 title: Vintage Super Qualifier
 published: '2022-09-05'
 column_slug: null

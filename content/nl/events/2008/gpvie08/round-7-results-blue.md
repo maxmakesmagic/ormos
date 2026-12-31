@@ -2,7 +2,6 @@
 id: dwr1tvnx
 kind: event
 lang: nl
-path: /nl/events/2008/gpvie08/round-7-results-blue
 title: Round 7 Results (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 44z69jgq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-9-results-green
 title: Round 9 Results (Green)
 published: '2008-03-15'
 column_slug: event-coverage

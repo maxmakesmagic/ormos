@@ -2,7 +2,6 @@
 id: 4aj2tcd5
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-01-reminder-throne-of-eldraine-deluxe-collection-on-sale-tomorrow
 title: 'Reminder: Throne of Eldraine Deluxe Collection on Sale Tomorrow'
 published: '2019-10-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ee8zez0z
 kind: article
 lang: en
-path: /en/articles/play-design/2018/10-19-first-look-guilds-of-ravnica-future-future-league
 title: 'First Look: Guilds of Ravnica Future Future League'
 published: '2018-10-19'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: jc4hynxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-standings-6
 title: Round 12 Standings
 published: null
 column_slug: event-coverage

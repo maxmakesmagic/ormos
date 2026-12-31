@@ -2,7 +2,6 @@
 id: hw3qktxe
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/03-24-votre-premier-deck-agro
 title: Votre premier deck Agro
 published: '2007-03-24'
 column_slug: academy

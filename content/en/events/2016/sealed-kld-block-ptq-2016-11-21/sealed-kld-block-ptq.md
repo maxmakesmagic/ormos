@@ -2,7 +2,6 @@
 id: 29p7gcsn
 kind: event
 lang: en
-path: /en/events/2016/sealed-kld-block-ptq-2016-11-21/sealed-kld-block-ptq
 title: Sealed KLD Block PTQ
 published: '2016-11-21'
 column_slug: null

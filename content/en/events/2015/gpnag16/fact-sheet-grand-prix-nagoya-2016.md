@@ -2,7 +2,6 @@
 id: 140zmftt
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/fact-sheet-grand-prix-nagoya-2016
 title: FACT SHEET GRAND PRIX NAGOYA 2016
 published: null
 column_slug: null

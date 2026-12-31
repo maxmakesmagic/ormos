@@ -2,7 +2,6 @@
 id: 1k2xh6rp
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/11-christian-luhrs-vs-matt-linde
 title: 'ラウンド 11: Christian Luhrs vs. Matt Linde'
 published: null
 column_slug: null

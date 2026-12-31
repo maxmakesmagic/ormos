@@ -2,7 +2,6 @@
 id: 60e08axa
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/people-are-going-to-start-respecting-lands
 title: '"People are going to start respecting Lands."'
 published: '2015-06-13'
 column_slug: null

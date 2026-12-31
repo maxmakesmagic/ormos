@@ -2,7 +2,6 @@
 id: k2gtxnfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-7-kazuya-hirabayashi-vs-katsuhiro-mori
 title: 'Round 7: Kazuya Hirabayashi vs. Katsuhiro Mori'
 published: '2003-06-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4475e6z1
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/10-03-the-decks-of-gods
 title: The Decks of Gods
 published: '2013-10-03'
 column_slug: command-tower

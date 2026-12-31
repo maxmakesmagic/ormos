@@ -2,7 +2,6 @@
 id: 1zgxan0c
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-02-18'
 column_slug: null

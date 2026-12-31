@@ -2,7 +2,6 @@
 id: b5hqpwtt
 kind: event
 lang: en
-path: /en/events/2004/nac04/2004-north-american-challenge-quarterfinals-feature-match
 title: 2004 North American Challenge Quarterfinals Feature Match
 published: null
 column_slug: null

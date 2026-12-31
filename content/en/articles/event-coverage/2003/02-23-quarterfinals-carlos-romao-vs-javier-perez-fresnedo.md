@@ -2,7 +2,6 @@
 id: 2t2904mt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-quarterfinals-carlos-romao-vs-javier-perez-fresnedo
 title: 'Quarterfinals: Carlos Romão vs. Javier Perez Fresnedo'
 published: '2003-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 54mr6j7j
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/01-15-bouncing-back
 title: Bouncing Back
 published: '2013-01-15'
 column_slug: seriousfun

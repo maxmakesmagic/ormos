@@ -2,7 +2,6 @@
 id: v0bq854k
 kind: event
 lang: nl
-path: /nl/events/2011/ptphi11/pro-tour-philadelphia-round-10-results
 title: Pro Tour Philadelphia Round 10 Results
 published: '2011-09-03'
 column_slug: null

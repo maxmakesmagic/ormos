@@ -2,7 +2,6 @@
 id: n2bp9b42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-eight-standings
 title: Round Eight Standings
 published: '2000-01-01'
 column_slug: event-coverage

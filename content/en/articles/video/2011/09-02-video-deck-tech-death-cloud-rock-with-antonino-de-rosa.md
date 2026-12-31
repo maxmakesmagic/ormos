@@ -2,7 +2,6 @@
 id: dw2y1nnx
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-deck-tech-death-cloud-rock-with-antonino-de-rosa
 title: 'Video Deck Tech: Death Cloud Rock with Antonino De Rosa'
 published: '2011-09-02'
 column_slug: video

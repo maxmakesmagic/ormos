@@ -2,7 +2,6 @@
 id: tt0gdby5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-gab-tsang-vs-gary-krakower
 title: 'Round 2: Gab Tsang vs. Gary Krakower'
 published: '2000-01-01'
 column_slug: event-coverage

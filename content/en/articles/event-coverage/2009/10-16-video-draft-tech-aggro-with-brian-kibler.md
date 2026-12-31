@@ -2,7 +2,6 @@
 id: w80s5rbm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-video-draft-tech-aggro-with-brian-kibler
 title: 'Video Draft Tech: Aggro with Brian Kibler'
 published: '2009-10-16'
 column_slug: event-coverage

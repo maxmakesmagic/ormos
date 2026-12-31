@@ -2,7 +2,6 @@
 id: he074m3t
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/kai-budde-vs-bram-snepvangers
 title: '準々決勝: Kai Budde vs Bram Snepvangers'
 published: null
 column_slug: null

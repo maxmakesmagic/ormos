@@ -2,7 +2,6 @@
 id: npphpgg0
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/09-11-state-of-formats-in-mtg-arena
 title: State of Formats in MTG Arena
 published: '2023-09-11'
 column_slug: mtg-arena

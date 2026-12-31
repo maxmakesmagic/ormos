@@ -2,7 +2,6 @@
 id: n1whrtxn
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-16-plane-shift-kaladesh
 title: 'Plane Shift: Kaladesh'
 published: '2017-02-16'
 column_slug: feature

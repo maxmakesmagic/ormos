@@ -2,7 +2,6 @@
 id: 1jb0cfd7
 kind: event
 lang: en
-path: /en/events/2009/worlds09/deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: '2009-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6fzhfz1r
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/01-13-its-easy-being-green
 title: It’s Easy Being Green
 published: '2006-01-13'
 column_slug: theweekthatwas

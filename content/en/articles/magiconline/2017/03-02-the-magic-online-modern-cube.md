@@ -2,7 +2,6 @@
 id: n31c1fje
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-02-the-magic-online-modern-cube
 title: The Magic Online Modern Cube
 published: '2017-03-02'
 column_slug: magiconline

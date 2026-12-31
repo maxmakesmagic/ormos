@@ -2,7 +2,6 @@
 id: svywhqxh
 kind: event
 lang: it
-path: /it/events/2004/gpmad04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

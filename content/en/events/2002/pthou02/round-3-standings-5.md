@@ -2,7 +2,6 @@
 id: rh4r409n
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-3-standings-5
 title: Round 3 Standings
 published: null
 column_slug: null

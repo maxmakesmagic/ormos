@@ -2,7 +2,6 @@
 id: k9wzqgvk
 kind: article
 lang: en
-path: /en/articles/feature/2020/02-26-announcing-secret-lair-drop-series-international-womens-day-2020
 title: 'Announcing Secret Lair Drop Series: International Women''s Day 2020'
 published: '2020-02-26'
 column_slug: feature

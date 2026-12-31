@@ -2,7 +2,6 @@
 id: 2jyfp45r
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-13-frank-karsten-affinity-vs-jelger-wiegersma-splinter-twin
 title: 'Round 13: Frank Karsten (Affinity) vs. Jelger Wiegersma (Splinter Twin)'
 published: '2015-02-07'
 column_slug: null

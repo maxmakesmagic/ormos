@@ -2,7 +2,6 @@
 id: f9we9szy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/12-16-kaladesh-standard-retrospective
 title: Kaladesh Standard Retrospective
 published: '2016-12-16'
 column_slug: latestdevelopments

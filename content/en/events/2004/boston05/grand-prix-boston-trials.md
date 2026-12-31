@@ -2,7 +2,6 @@
 id: nhbvtnzx
 kind: event
 lang: en
-path: /en/events/2004/boston05/grand-prix-boston-trials
 title: Grand Prix - Boston Trials
 published: null
 column_slug: null

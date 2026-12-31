@@ -2,7 +2,6 @@
 id: 3jh4yre5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/11-05-allied-strategies
 title: Allied Strategies
 published: '2009-11-05'
 column_slug: from-the-lab

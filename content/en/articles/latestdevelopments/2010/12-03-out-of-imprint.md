@@ -2,7 +2,6 @@
 id: nt40ca2s
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/12-03-out-of-imprint
 title: Out of Imprint
 published: '2010-12-03'
 column_slug: latestdevelopments

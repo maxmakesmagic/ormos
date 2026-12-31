@@ -2,7 +2,6 @@
 id: dgxwatbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-semifinals-alex-mack-vs-emmanuel-vernay
 title: 'Semifinals: Alex Mack vs. Emmanuel Vernay'
 published: '2002-12-01'
 column_slug: event-coverage

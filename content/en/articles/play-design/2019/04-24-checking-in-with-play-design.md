@@ -2,7 +2,6 @@
 id: 9t5y4bq6
 kind: article
 lang: en
-path: /en/articles/play-design/2019/04-24-checking-in-with-play-design
 title: Checking in with Play Design
 published: '2019-04-24'
 column_slug: play-design

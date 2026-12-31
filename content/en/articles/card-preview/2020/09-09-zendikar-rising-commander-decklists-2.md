@@ -2,7 +2,6 @@
 id: zfcr387z
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/09-09-zendikar-rising-commander-decklists-2
 title: Zendikar Rising Commander Decklists
 published: '2020-09-09'
 column_slug: card-preview

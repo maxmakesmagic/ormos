@@ -2,7 +2,6 @@
 id: rj1dvkvg
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/masters-finals-marco-blume-vs-reiji-andou
 title: '決勝: 安藤玲二 vs. Marco Blume'
 published: null
 column_slug: null

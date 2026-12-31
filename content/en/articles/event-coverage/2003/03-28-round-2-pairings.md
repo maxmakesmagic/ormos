@@ -2,7 +2,6 @@
 id: jwh7an2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-round-2-pairings
 title: Round 2 Pairings
 published: '2003-03-28'
 column_slug: event-coverage

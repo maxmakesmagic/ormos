@@ -2,7 +2,6 @@
 id: ze8w5jxt
 kind: event
 lang: en
-path: /en/events/2022/sealed-dmu-block-super-qualifier-2022-09-11/sealed-dmu-block-super-qualifier
 title: Sealed DMU Block Super Qualifier
 published: '2022-09-11'
 column_slug: null

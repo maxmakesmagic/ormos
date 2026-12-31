@@ -2,7 +2,6 @@
 id: a5wzxtce
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-10-gary-wise-vs-danny-mandel
 title: 'Round 10: Gary Wise vs. Danny Mandel'
 published: null
 column_slug: null

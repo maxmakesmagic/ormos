@@ -2,7 +2,6 @@
 id: hfcp385r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-draft-1-panzer-hunter-vs-your-move-games
 title: 'Draft 1: Panzer Hunter vs. Your Move Games'
 published: '2002-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 879f5t0v
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/07-26-limited-pointing-the-results
 title: 'Limited Pointing: The Results!'
 published: '2004-07-26'
 column_slug: limitedinformation

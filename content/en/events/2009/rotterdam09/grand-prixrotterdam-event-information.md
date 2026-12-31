@@ -2,7 +2,6 @@
 id: b7ydg367
 kind: event
 lang: en
-path: /en/events/2009/rotterdam09/grand-prixrotterdam-event-information
 title: Grand Prix–Rotterdam Event Information
 published: '2009-01-15'
 column_slug: null

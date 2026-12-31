@@ -2,7 +2,6 @@
 id: wqa5ry6c
 kind: event
 lang: en
-path: /en/events/2005/worlds05/final-draft-packs-skew-to-japan
 title: 'Final Draft: Packs Skew to Japan'
 published: null
 column_slug: null

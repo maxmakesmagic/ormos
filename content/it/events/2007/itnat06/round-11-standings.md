@@ -2,7 +2,6 @@
 id: 1j5f77y8
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

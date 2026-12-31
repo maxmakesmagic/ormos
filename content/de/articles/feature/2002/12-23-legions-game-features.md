@@ -2,7 +2,6 @@
 id: bgze19dy
 kind: article
 lang: de
-path: /de/articles/feature/2002/12-23-legions-game-features
 title: Neue Eigenschaften im Legionen
 published: '2002-12-23'
 column_slug: feature

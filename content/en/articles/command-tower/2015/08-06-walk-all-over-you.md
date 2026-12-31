@@ -2,7 +2,6 @@
 id: vpf7knaj
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/08-06-walk-all-over-you
 title: Walk All Over You
 published: '2015-08-06'
 column_slug: command-tower

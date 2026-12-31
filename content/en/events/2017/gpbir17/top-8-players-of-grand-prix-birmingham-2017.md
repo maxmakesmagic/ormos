@@ -2,7 +2,6 @@
 id: 9hdykt98
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/top-8-players-of-grand-prix-birmingham-2017
 title: Top 8 Players of Grand Prix Birmingham 2017
 published: '2017-08-13'
 column_slug: null

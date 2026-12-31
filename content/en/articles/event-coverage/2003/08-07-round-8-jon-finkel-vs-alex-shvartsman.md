@@ -2,7 +2,6 @@
 id: yr8a06wt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-8-jon-finkel-vs-alex-shvartsman
 title: 'Round 8: Jon Finkel vs. Alex Shvartsman'
 published: '2003-08-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j3kxs8q4
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-04-ravnica-style-guide-boros
 title: 'Ravnica Style Guide: Boros'
 published: '2006-01-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: za2rtmn1
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-4-pairings
 title: Grand Prix Atlanta Round 4 Pairings
 published: '2012-06-30'
 column_slug: null

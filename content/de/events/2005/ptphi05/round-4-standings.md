@@ -2,7 +2,6 @@
 id: 0hqrhp93
 kind: event
 lang: de
-path: /de/events/2005/ptphi05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

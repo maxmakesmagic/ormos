@@ -2,7 +2,6 @@
 id: tn58vd5e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/11-26-the-only-hard-and-fast-rule
 title: The Only Hard and Fast Rule
 published: '2002-11-26'
 column_slug: seriousfun

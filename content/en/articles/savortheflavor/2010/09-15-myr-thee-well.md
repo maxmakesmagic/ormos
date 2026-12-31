@@ -2,7 +2,6 @@
 id: swkd8bzb
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/09-15-myr-thee-well
 title: Myr Thee Well
 published: '2010-09-15'
 column_slug: savortheflavor

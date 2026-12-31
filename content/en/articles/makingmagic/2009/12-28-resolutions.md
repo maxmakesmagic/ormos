@@ -2,7 +2,6 @@
 id: r4yyqq2s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/12-28-resolutions
 title: Resolutions
 published: '2009-12-28'
 column_slug: makingmagic

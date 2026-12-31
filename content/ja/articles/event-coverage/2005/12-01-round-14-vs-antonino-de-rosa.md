@@ -2,7 +2,6 @@
 id: e9v7s7vn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-14-vs-antonino-de-rosa
 title: 'Round 14: 中村 修平(大阪) vs. Antonino De Rosa(アメリカ)'
 published: '2005-12-01'
 column_slug: event-coverage

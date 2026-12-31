@@ -2,7 +2,6 @@
 id: qj6608gm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/08-18-world-magic-cup-2012final-standings
 title: World Magic Cup 2012Final Standings
 published: '2012-08-18'
 column_slug: event-coverage

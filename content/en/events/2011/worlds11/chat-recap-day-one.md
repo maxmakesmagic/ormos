@@ -2,7 +2,6 @@
 id: k8zc6npk
 kind: event
 lang: en
-path: /en/events/2011/worlds11/chat-recap-day-one
 title: 'Chat Recap: Day One'
 published: '2011-11-17'
 column_slug: null

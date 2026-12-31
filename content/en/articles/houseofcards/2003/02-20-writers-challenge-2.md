@@ -2,7 +2,6 @@
 id: 1wgf9g3w
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/02-20-writers-challenge-2
 title: Writer's Challenge 2
 published: '2003-02-20'
 column_slug: houseofcards

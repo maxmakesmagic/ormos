@@ -2,7 +2,6 @@
 id: m2rb2wqj
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-10-ben-rubin-vs-josh-smith
 title: 'Round 10: Ben Rubin vs. Josh Smith'
 published: '2016-01-04'
 column_slug: feature

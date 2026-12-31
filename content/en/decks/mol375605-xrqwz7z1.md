@@ -2,7 +2,6 @@
 id: xrqwz7z1
 kind: deck
 lang: en
-path: /en/decks/mol375605-xrqwz7z1
 title: Magic Online Premier Event Top 8 Decklists (mol375605)
 published: null
 event_code: null

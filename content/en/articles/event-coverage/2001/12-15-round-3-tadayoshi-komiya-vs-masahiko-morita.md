@@ -2,7 +2,6 @@
 id: mc47wce0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-3-tadayoshi-komiya-vs-masahiko-morita
 title: 'Round 3: Tadayoshi Komiya vs. Masahiko Morita'
 published: '2001-12-15'
 column_slug: event-coverage

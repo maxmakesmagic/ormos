@@ -2,7 +2,6 @@
 id: 7m6dx1wn
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-29-the-secretist-part-3-released
 title: The Secretist, Part 3 Released!
 published: '2013-05-29'
 column_slug: arcana

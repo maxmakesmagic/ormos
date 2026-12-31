@@ -2,7 +2,6 @@
 id: g7hev2wc
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-03-28/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-28'
 column_slug: null

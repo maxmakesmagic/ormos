@@ -2,7 +2,6 @@
 id: yk5j460y
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/day-1-coverage
 title: Day 1 Coverage
 published: null
 column_slug: null

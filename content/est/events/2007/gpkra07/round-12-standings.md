@@ -2,7 +2,6 @@
 id: grvtkm5z
 kind: event
 lang: est
-path: /est/events/2007/gpkra07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

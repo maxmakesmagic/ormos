@@ -2,7 +2,6 @@
 id: 9f81de3f
 kind: event
 lang: en
-path: /en/events/2014/gpla14/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-10-19'
 column_slug: null

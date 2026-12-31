@@ -2,7 +2,6 @@
 id: hwm5nhrm
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/quarterfinals-zvi-mowshowitz-vs-mark-zajdner
 title: 'Quarterfinals: Zvi Mowshowitz vs. Mark Zajdner'
 published: null
 column_slug: null

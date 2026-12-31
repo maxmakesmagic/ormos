@@ -2,7 +2,6 @@
 id: d6swz289
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-11-22'
 column_slug: null

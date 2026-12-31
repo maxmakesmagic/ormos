@@ -2,7 +2,6 @@
 id: pvfqqq6d
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/07-01-ask-the-pro-july
 title: 'Ask the Pro: July'
 published: '2007-07-01'
 column_slug: askthepro

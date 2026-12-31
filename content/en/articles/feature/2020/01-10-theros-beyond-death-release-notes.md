@@ -2,7 +2,6 @@
 id: hpsrrz2a
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-10-theros-beyond-death-release-notes
 title: Theros Beyond Death Release Notes
 published: '2020-01-10'
 column_slug: feature

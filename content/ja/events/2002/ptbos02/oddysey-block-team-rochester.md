@@ -2,7 +2,6 @@
 id: evs8rtg9
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/oddysey-block-team-rochester
 title: Oddysey Block Team Rochester
 published: null
 column_slug: null

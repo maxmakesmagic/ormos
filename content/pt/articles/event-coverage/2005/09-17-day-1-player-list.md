@@ -2,7 +2,6 @@
 id: 13q2pks9
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/09-17-day-1-player-list
 title: Day 1 Player List
 published: '2005-09-17'
 column_slug: event-coverage

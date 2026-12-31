@@ -2,7 +2,6 @@
 id: ygcm30nm
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-top-5-cards-of-pro-tour-gatecrash
 title: Top 5 Cards of Pro Tour Gatecrash
 published: '2013-02-17'
 column_slug: feature

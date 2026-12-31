@@ -2,7 +2,6 @@
 id: 8cypp4d4
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-20-decks-of-the-week-9-20-2013
 title: 'Decks of the Week: 9/20/2013'
 published: '2013-09-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sw942mfy
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-10-pairings-7
 title: Round 10 Pairings
 published: null
 column_slug: null

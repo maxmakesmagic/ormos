@@ -2,7 +2,6 @@
 id: 0f1px7b9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/09-20-i-have-found-it
 title: I Have Found It!
 published: '2006-09-20'
 column_slug: houseofcards

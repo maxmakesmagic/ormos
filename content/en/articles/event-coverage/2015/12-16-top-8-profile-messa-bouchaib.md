@@ -2,7 +2,6 @@
 id: vshf51m8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-messa-bouchaib
 title: Top 8 Profile - Messa Bouchaib
 published: '2015-12-16'
 column_slug: event-coverage

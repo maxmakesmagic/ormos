@@ -2,7 +2,6 @@
 id: dsf5p0qh
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/semifinals-gary-wise-vs-raphael-levy
 title: 'Semifinals: Gary Wise vs. Raphael Levy'
 published: null
 column_slug: null

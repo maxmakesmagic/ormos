@@ -2,7 +2,6 @@
 id: c8rq5xaj
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/semifinals-drawing-a-blank
 title: 'Semifinals: Drawing a Blank'
 published: '2011-06-11'
 column_slug: null

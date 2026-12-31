@@ -2,7 +2,6 @@
 id: s6qpex0b
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/09-11-echinacea-incorporated
 title: Echinacea, Incorporated
 published: '2008-09-11'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 2zkktch9
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-20-playing-combo-at-regionals
 title: Playing Combo at Regionals
 published: '2005-06-20'
 column_slug: feature

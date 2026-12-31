@@ -2,7 +2,6 @@
 id: 7pqx5k7t
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-01-30'
 column_slug: null

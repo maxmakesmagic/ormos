@@ -2,7 +2,6 @@
 id: qahav6rs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-13-pairings
 title: Round 13 Pairings
 published: '2003-12-07'
 column_slug: event-coverage

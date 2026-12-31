@@ -2,7 +2,6 @@
 id: dc5k7d0j
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-01-grand-prix-bochum-event-information
 title: Grand Prix Bochum Event Information
 published: '2012-10-01'
 column_slug: feature

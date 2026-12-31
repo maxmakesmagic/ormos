@@ -2,7 +2,6 @@
 id: ydpbdz4w
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-24-playtest-cards
 title: Playtest Cards!
 published: '2009-08-24'
 column_slug: arcana

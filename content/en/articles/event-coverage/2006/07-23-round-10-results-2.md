@@ -2,7 +2,6 @@
 id: s69z8ddj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-10-results-2
 title: Round 10 Results
 published: '2006-07-23'
 column_slug: event-coverage

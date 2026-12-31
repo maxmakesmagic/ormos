@@ -2,7 +2,6 @@
 id: dfvdm2ak
 kind: event
 lang: en
-path: /en/events/2017/pauper-daily-2017-05-22/pauper-daily
 title: Pauper Daily
 published: '2017-05-22'
 column_slug: null

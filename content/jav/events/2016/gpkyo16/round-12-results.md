@@ -2,7 +2,6 @@
 id: 8ft7mkgj
 kind: event
 lang: jav
-path: /jav/events/2016/gpkyo16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-09-11'
 column_slug: null

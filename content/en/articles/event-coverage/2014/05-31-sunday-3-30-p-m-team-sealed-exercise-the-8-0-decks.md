@@ -2,7 +2,6 @@
 id: neenv74t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-sunday-3-30-p-m-team-sealed-exercise-the-8-0-decks
 title: 'Sunday, 3:30 p.m. – Team Sealed Exercise: The 8-0 Decks'
 published: '2014-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f5thykhj
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/04-09-decks-of-the-week-4-9-2009
 title: 'Decks of the Week: 4/9/2009'
 published: '2009-04-09'
 column_slug: decks-of-the-week

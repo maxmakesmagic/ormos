@@ -2,7 +2,6 @@
 id: 0q720y9c
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-10-standings
 title: Grand Prix Singapore 05 - Round 10 Standings
 published: '2005-03-19'
 column_slug: event-coverage

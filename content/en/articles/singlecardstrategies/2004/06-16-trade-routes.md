@@ -2,7 +2,6 @@
 id: j7hn1nsn
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/06-16-trade-routes
 title: Trade Routes
 published: '2004-06-16'
 column_slug: singlecardstrategies

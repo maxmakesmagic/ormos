@@ -2,7 +2,6 @@
 id: g2sa07b6
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-6-standings
 title: Round 6 Standings
 published: '2010-09-03'
 column_slug: null

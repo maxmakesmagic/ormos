@@ -2,7 +2,6 @@
 id: p4ee0j9w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/10-11-the-tricks-of-the-trade-innistrad-edition
 title: 'The Tricks of the Trade: Innistrad Edition'
 published: '2011-10-11'
 column_slug: limitedinformation

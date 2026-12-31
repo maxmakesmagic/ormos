@@ -2,7 +2,6 @@
 id: gerd0ee8
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

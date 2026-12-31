@@ -2,7 +2,6 @@
 id: cydmva35
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-09-30'
 column_slug: null

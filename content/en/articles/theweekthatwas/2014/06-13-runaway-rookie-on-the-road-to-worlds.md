@@ -2,7 +2,6 @@
 id: 7rzqbzgj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/06-13-runaway-rookie-on-the-road-to-worlds
 title: Runaway Rookie on the Road to Worlds
 published: '2014-06-13'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 5ddynhst
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-19-modern-grixis-control
 title: Modern Grixis Control
 published: '2015-06-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: j58z1vqn
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-29-video-walkthroughs
 title: Video Walkthroughs
 published: '2009-10-29'
 column_slug: feature

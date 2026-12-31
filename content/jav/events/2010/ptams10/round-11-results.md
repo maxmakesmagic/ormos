@@ -2,7 +2,6 @@
 id: 146nv501
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-11-results
 title: Round 11 Results
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 572gb3wc
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

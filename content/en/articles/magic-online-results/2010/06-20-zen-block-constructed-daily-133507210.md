@@ -2,7 +2,6 @@
 id: yabpxvtp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-20-zen-block-constructed-daily-133507210
 title: 'ZEN Block Constructed Daily #133507210'
 published: '2010-06-20'
 column_slug: magic-online-results

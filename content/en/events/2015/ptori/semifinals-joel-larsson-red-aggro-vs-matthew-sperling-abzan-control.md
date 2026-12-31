@@ -2,7 +2,6 @@
 id: sqj6e64y
 kind: event
 lang: en
-path: /en/events/2015/ptori/semifinals-joel-larsson-red-aggro-vs-matthew-sperling-abzan-control
 title: 'Semifinals: Joel Larsson (Red Aggro) vs. Matthew Sperling (Abzan Control)'
 published: '2015-08-02'
 column_slug: null

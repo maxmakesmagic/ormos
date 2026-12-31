@@ -2,7 +2,6 @@
 id: ht3fwzsw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-14-josh-rider-vs-jelger-wiegersma
 title: 'Feature Match Round 14: Josh Rider vs. Jelger Wiegersma'
 published: '2003-08-24'
 column_slug: event-coverage

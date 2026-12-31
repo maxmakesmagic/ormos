@@ -2,7 +2,6 @@
 id: 91nf29ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-28-grand-prix-pittsburgh-2011-round-16-pairings
 title: Grand Prix Pittsburgh 2011 - Round 16 Pairings
 published: '2011-08-28'
 column_slug: event-coverage

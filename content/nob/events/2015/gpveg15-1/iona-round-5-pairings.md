@@ -2,7 +2,6 @@
 id: ag80106v
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-1/iona-round-5-pairings
 title: IONA ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

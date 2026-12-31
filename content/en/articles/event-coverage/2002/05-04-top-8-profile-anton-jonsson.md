@@ -2,7 +2,6 @@
 id: ggktz0v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-anton-jonsson
 title: 'Top 8 Profile: Anton Jonsson'
 published: '2002-05-04'
 column_slug: event-coverage

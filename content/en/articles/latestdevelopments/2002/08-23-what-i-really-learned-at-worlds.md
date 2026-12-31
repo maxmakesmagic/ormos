@@ -2,7 +2,6 @@
 id: cx634fv1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/08-23-what-i-really-learned-at-worlds
 title: What I Really Learned at Worlds
 published: '2002-08-23'
 column_slug: latestdevelopments

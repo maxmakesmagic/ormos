@@ -2,7 +2,6 @@
 id: 0pd0c7zg
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-13-results
 title: Round 13 Results
 published: '2018-03-15'
 column_slug: null

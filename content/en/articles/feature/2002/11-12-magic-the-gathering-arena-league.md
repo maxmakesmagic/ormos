@@ -2,7 +2,6 @@
 id: 6790h6qw
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-12-magic-the-gathering-arena-league
 title: 'Magic: The Gathering Arena League'
 published: '2002-11-12'
 column_slug: feature

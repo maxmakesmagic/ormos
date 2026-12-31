@@ -2,7 +2,6 @@
 id: zcpfr9jq
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-11-30'
 column_slug: null

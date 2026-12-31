@@ -2,7 +2,6 @@
 id: jt7qjh0v
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-12-rise-of-the-eldrazi-intro-packs
 title: Rise of the Eldrazi Intro Packs
 published: '2010-04-12'
 column_slug: feature

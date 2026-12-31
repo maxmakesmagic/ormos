@@ -2,7 +2,6 @@
 id: 609e8e7p
 kind: event
 lang: en
-path: /en/events/2010/gernat10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-08-20'
 column_slug: null

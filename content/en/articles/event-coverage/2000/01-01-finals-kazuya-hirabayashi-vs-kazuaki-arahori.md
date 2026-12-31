@@ -2,7 +2,6 @@
 id: bmz2zhb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-kazuya-hirabayashi-vs-kazuaki-arahori
 title: 'Finals: Kazuya Hirabayashi vs. Kazuaki Arahori'
 published: '2000-01-01'
 column_slug: event-coverage

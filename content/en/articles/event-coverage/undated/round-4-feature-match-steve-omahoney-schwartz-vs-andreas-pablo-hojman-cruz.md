@@ -2,7 +2,6 @@
 id: 9y1w1r58
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-steve-omahoney-schwartz-vs-andreas-pablo-hojman-cruz
 title: 'Round 4 Feature Match: Steve O''Mahoney-Schwartz vs. Andreas Pablo Hojman
   Cruz'
 published: null

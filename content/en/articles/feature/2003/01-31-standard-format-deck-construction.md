@@ -2,7 +2,6 @@
 id: xsdmbw0n
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-31-standard-format-deck-construction
 title: Standard Format Deck Construction
 published: '2003-01-31'
 column_slug: feature

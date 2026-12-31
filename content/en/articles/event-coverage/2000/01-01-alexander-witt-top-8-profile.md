@@ -2,7 +2,6 @@
 id: grfr4dq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-alexander-witt-top-8-profile
 title: Alexander Witt Top 8 Profile
 published: '2000-01-01'
 column_slug: event-coverage

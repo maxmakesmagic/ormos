@@ -2,7 +2,6 @@
 id: 058qv2mw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-30-day-1-grand-prix-vienna-coverage
 title: Day 1 Grand Prix Vienna Coverage
 published: '2013-11-30'
 column_slug: daily-deck

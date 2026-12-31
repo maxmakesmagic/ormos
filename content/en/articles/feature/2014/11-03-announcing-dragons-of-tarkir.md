@@ -2,7 +2,6 @@
 id: mmepxqda
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-03-announcing-dragons-of-tarkir
 title: Announcing Dragons of Tarkir
 published: '2014-11-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w36gq6c3
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-6-standings-green
 title: Round 6 Standings (Green)
 published: null
 column_slug: null

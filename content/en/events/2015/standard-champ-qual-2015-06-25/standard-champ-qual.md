@@ -2,7 +2,6 @@
 id: q971n81a
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-06-25/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-25'
 column_slug: null

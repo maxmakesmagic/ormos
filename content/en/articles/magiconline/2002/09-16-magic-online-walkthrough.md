@@ -2,7 +2,6 @@
 id: 3czrgme7
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-16-magic-online-walkthrough
 title: Magic Online Walkthrough
 published: '2002-09-16'
 column_slug: magiconline

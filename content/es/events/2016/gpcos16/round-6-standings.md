@@ -2,7 +2,6 @@
 id: 1bg51ms5
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-06-04'
 column_slug: null

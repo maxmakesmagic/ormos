@@ -2,7 +2,6 @@
 id: 1pdnjn4r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/07-13-making-sealed-work
 title: Making Sealed Work
 published: '2007-07-13'
 column_slug: latestdevelopments

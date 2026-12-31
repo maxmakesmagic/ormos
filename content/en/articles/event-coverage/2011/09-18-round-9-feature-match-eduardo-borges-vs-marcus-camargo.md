@@ -2,7 +2,6 @@
 id: zrs3tznz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-round-9-feature-match-eduardo-borges-vs-marcus-camargo
 title: 'Round 9: Feature Match - Eduardo Borges vs. Marcus Camargo'
 published: '2011-09-18'
 column_slug: event-coverage

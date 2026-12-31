@@ -2,7 +2,6 @@
 id: n5xqc6hq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/11-08-the-faces-of-green
 title: The Faces of Green
 published: '2004-11-08'
 column_slug: limitedinformation

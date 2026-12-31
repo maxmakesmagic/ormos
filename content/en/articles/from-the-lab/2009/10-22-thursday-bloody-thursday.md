@@ -2,7 +2,6 @@
 id: fz50w05e
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/10-22-thursday-bloody-thursday
 title: Thursday Bloody Thursday
 published: '2009-10-22'
 column_slug: from-the-lab

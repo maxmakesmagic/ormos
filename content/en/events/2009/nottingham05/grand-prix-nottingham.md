@@ -2,7 +2,6 @@
 id: m91h9mrc
 kind: event
 lang: en
-path: /en/events/2009/nottingham05/grand-prix-nottingham
 title: Grand Prix - Nottingham
 published: null
 column_slug: null

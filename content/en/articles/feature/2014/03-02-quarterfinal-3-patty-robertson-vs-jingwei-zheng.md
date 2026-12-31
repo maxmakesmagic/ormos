@@ -2,7 +2,6 @@
 id: 9g5wwev6
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-quarterfinal-3-patty-robertson-vs-jingwei-zheng
 title: QUARTERFINAL 3 - PATTY ROBERTSON VS. JINGWEI ZHENG
 published: '2014-03-02'
 column_slug: feature

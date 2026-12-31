@@ -2,7 +2,6 @@
 id: n5bmr367
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-23-round-1-results
 title: Round 1 Results
 published: '2004-07-23'
 column_slug: event-coverage

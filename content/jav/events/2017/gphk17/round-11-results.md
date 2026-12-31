@@ -2,7 +2,6 @@
 id: 3xpds44r
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qev31gxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-4-standings
 title: Round 4 Standings
 published: '2013-08-02'
 column_slug: event-coverage

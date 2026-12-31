@@ -2,7 +2,6 @@
 id: 0zdgat6h
 kind: event
 lang: en
-path: /en/events/2002/gputs02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

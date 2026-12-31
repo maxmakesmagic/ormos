@@ -2,7 +2,6 @@
 id: ea048bz8
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-rise-of-the-eldrazi-sealed-deck-lists
 title: 'Magic Online Community Cup: Rise of the Eldrazi Sealed Deck Lists'
 published: '2010-06-10'
 column_slug: null

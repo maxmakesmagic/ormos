@@ -2,7 +2,6 @@
 id: wr6q98sa
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-18-grand-prix-madison
 title: Grand Prix - Madison
 published: '2006-01-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3gecnfxn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/06-26-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-06-26'
 column_slug: uncategorised

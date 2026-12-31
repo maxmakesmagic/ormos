@@ -2,7 +2,6 @@
 id: dmapwe6t
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/10-jay-elarar-vs-gabriel-nassif
 title: 'ラウンド 10: Jay Elarar vs. Gabriel Nassif'
 published: null
 column_slug: null

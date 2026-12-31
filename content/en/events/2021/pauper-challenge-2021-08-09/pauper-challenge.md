@@ -2,7 +2,6 @@
 id: mnyq6vph
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-08-09/pauper-challenge
 title: Pauper Challenge
 published: '2021-08-09'
 column_slug: null

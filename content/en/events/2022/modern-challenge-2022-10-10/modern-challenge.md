@@ -2,7 +2,6 @@
 id: e3ttzfjz
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-10-10/modern-challenge
 title: Modern Challenge
 published: '2022-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4f9w1pmj
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/decklists-the-finals-qualifier-in-pt-kobe-top-8
 title: 'Decklists: "The Finals" Qualifier in PT Kobe Top 8'
 published: null
 column_slug: null

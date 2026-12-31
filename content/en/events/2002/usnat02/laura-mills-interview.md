@@ -2,7 +2,6 @@
 id: jqyvvfag
 kind: event
 lang: en
-path: /en/events/2002/usnat02/laura-mills-interview
 title: Laura Mills Interview
 published: null
 column_slug: null

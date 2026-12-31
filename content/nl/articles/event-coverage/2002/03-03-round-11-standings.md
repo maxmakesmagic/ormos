@@ -2,7 +2,6 @@
 id: 2g10vp1a
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-03-round-11-standings
 title: Round 11 Standings
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hj0y6gjn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-03-wrath-of-the-titans
 title: Wrath of the Titans
 published: '2012-04-03'
 column_slug: daily-deck

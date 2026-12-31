@@ -2,7 +2,6 @@
 id: kxmsn931
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-round-3-hisaya-tanaka-vs-kiyoshi-sasanuma
 title: 'Round 3: Hisaya Tanaka vs. Kiyoshi Sasanuma'
 published: '2003-01-24'
 column_slug: event-coverage

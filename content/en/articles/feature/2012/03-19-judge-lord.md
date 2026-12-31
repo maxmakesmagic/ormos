@@ -2,7 +2,6 @@
 id: 73qyhrch
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-19-judge-lord
 title: Judge Lord
 published: '2012-03-19'
 column_slug: feature

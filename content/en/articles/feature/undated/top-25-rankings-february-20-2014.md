@@ -2,7 +2,6 @@
 id: hhgjxjzk
 kind: article
 lang: en
-path: /en/articles/feature/undated/top-25-rankings-february-20-2014
 title: 'Top 25 Rankings: February 20, 2014'
 published: null
 column_slug: feature

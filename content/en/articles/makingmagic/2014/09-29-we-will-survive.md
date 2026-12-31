@@ -2,7 +2,6 @@
 id: tn0tmw71
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/09-29-we-will-survive
 title: We Will Survive
 published: '2014-09-29'
 column_slug: makingmagic

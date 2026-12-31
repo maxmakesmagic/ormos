@@ -2,7 +2,6 @@
 id: ktjbfnvn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-19-a-video-conspiracy
 title: A Video Conspiracy
 published: '2014-05-19'
 column_slug: makingmagic

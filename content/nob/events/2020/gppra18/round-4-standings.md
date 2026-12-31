@@ -2,7 +2,6 @@
 id: 247pafrt
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-4-standings
 title: Round 4 Standings
 published: '2018-08-24'
 column_slug: null

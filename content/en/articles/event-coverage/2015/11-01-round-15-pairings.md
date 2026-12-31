@@ -2,7 +2,6 @@
 id: p96s597e
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-15-pairings
 title: Round 15 Pairings
 published: '2015-11-01'
 column_slug: event-coverage

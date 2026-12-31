@@ -2,7 +2,6 @@
 id: 7hdvvfgr
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/02-05-decks-of-the-week-2-5-2009
 title: 'Decks of the Week: 2/5/2009'
 published: '2009-02-05'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: cf950tn2
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-9-pairings-blue-bracket
 title: Round 9 Pairings (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5yrkvac6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-14-results
 title: Round 14 Results
 published: '2003-08-31'
 column_slug: event-coverage

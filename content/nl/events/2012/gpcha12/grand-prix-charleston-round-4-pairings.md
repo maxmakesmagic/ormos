@@ -2,7 +2,6 @@
 id: sy3y7hg6
 kind: event
 lang: nl
-path: /nl/events/2012/gpcha12/grand-prix-charleston-round-4-pairings
 title: Grand Prix Charleston Round 4 Pairings
 published: '2012-11-17'
 column_slug: null

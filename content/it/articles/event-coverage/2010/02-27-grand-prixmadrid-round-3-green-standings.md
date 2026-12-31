@@ -2,7 +2,6 @@
 id: y3n5026q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-3-green-standings
 title: 'Grand Prix–Madrid: Round 3 Green Standings'
 published: '2010-02-27'
 column_slug: event-coverage

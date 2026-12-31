@@ -2,7 +2,6 @@
 id: wvyfenfd
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-8-kazumasa-shiki-vs-shuuhei-nakamura
 title: 'Round 8: Kazumasa Shiki vs. Shuuhei Nakamura'
 published: null
 column_slug: null

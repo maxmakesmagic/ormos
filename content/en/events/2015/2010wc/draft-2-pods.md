@@ -2,7 +2,6 @@
 id: gwrhjaye
 kind: event
 lang: en
-path: /en/events/2015/2010wc/draft-2-pods
 title: Draft 2 Pods
 published: '2010-12-11'
 column_slug: null

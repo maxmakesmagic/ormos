@@ -2,7 +2,6 @@
 id: vq2f7xpj
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-round-13-feng-qianxin-vs-ken-sawada
 title: 'ROUND 13: FENG QIANXIN VS. KEN SAWADA'
 published: '2014-03-30'
 column_slug: feature

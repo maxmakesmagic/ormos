@@ -2,7 +2,6 @@
 id: kvsyh254
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-05-06'
 column_slug: null

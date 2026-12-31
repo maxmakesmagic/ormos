@@ -2,7 +2,6 @@
 id: exfefcvz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/09-30-eldraine-check-part-2
 title: Eldraine Check, Part 2
 published: '2019-09-30'
 column_slug: makingmagic

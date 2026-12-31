@@ -2,7 +2,6 @@
 id: 67tv0tbz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/03-09-day-2-blog
 title: Day 2 Blog
 published: '2008-03-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xfhrt2r7
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/day-one-disqualifications
 title: Day One Disqualifications
 published: '2015-03-14'
 column_slug: null

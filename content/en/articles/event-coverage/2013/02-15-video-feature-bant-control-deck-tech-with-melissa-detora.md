@@ -2,7 +2,6 @@
 id: hg8ds0zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-video-feature-bant-control-deck-tech-with-melissa-detora
 title: 'Video Feature: ''Bant Control'' Deck Tech with Melissa DeTora'
 published: '2013-02-15'
 column_slug: event-coverage

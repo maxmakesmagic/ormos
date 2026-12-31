@@ -2,7 +2,6 @@
 id: jzcbemf4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/september-11-2014-top-25-rankings-top-players
 title: SEPTEMBER 11, 2014 - TOP 25 RANKINGS - TOP PLAYERS
 published: null
 column_slug: event-coverage

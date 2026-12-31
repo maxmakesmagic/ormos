@@ -2,7 +2,6 @@
 id: b4yzr912
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/draft-1s-3-0s
 title: Draft 1’s 3-0’s
 published: null
 column_slug: null

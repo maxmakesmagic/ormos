@@ -2,7 +2,6 @@
 id: prfjvtxh
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/quick-questions-from-kaladesh
 title: Quick Questions from Kaladesh
 published: '2016-10-09'
 column_slug: null

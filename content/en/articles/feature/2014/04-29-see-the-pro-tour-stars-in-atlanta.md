@@ -2,7 +2,6 @@
 id: whemcp1r
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-29-see-the-pro-tour-stars-in-atlanta
 title: See the Pro Tour Stars in Atlanta
 published: '2014-04-29'
 column_slug: feature

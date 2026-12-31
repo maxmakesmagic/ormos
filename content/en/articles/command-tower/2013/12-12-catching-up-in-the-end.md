@@ -2,7 +2,6 @@
 id: vr240xnf
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/12-12-catching-up-in-the-end
 title: Catching Up in the End
 published: '2013-12-12'
 column_slug: command-tower

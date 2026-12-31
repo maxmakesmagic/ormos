@@ -2,7 +2,6 @@
 id: w56qvd4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-5-feature-match-dragons-beat-tokens
 title: 'Round 5 Feature Match: Dragons Beat Tokens'
 published: '2006-07-29'
 column_slug: event-coverage

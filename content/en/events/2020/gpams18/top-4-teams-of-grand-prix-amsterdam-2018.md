@@ -2,7 +2,6 @@
 id: vven8gyv
 kind: event
 lang: en
-path: /en/events/2020/gpams18/top-4-teams-of-grand-prix-amsterdam-2018
 title: Top 4 Teams of Grand Prix Amsterdam 2018
 published: '2018-04-01'
 column_slug: null

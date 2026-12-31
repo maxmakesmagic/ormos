@@ -2,7 +2,6 @@
 id: jq64jekj
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/final-standings
 title: Final Standings
 published: '2018-09-10'
 column_slug: null

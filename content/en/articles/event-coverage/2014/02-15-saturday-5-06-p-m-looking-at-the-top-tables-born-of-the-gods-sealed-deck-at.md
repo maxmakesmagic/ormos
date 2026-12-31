@@ -2,7 +2,6 @@
 id: ebktwvz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-5-06-p-m-looking-at-the-top-tables-born-of-the-gods-sealed-deck-at
 title: 'Saturday, 5:06 p.m. – Looking at the Top Tables: Born of the Gods Sealed Deck
   at Grand Prix Mexico City'
 published: '2014-02-15'

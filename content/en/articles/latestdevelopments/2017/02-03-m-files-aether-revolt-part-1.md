@@ -2,7 +2,6 @@
 id: twgzv6q8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/02-03-m-files-aether-revolt-part-1
 title: 'M-Files: Aether Revolt, Part 1'
 published: '2017-02-03'
 column_slug: latestdevelopments

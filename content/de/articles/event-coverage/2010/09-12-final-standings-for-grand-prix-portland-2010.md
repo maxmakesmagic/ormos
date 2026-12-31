@@ -2,7 +2,6 @@
 id: fky75pd2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/09-12-final-standings-for-grand-prix-portland-2010
 title: Final Standings for Grand Prix Portland 2010
 published: '2010-09-12'
 column_slug: event-coverage

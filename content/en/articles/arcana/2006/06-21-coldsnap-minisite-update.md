@@ -2,7 +2,6 @@
 id: 7k8h08v8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-21-coldsnap-minisite-update
 title: Coldsnap Minisite Update
 published: '2006-06-21'
 column_slug: arcana

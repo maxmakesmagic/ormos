@@ -2,7 +2,6 @@
 id: 67tvg29a
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-04-19'
 column_slug: null

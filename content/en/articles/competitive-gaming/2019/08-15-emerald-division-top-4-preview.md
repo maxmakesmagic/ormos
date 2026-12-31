@@ -2,7 +2,6 @@
 id: wyvstfd8
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/08-15-emerald-division-top-4-preview
 title: Emerald Division Top 4 Preview
 published: '2019-08-15'
 column_slug: competitive-gaming

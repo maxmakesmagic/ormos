@@ -2,7 +2,6 @@
 id: nr0a7pm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-matt-vienneau-vs-kurt-hahn
 title: 'Quarterfinals: Matt Vienneau vs. Kurt Hahn'
 published: '2000-01-01'
 column_slug: event-coverage

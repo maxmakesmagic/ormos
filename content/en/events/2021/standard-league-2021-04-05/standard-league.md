@@ -2,7 +2,6 @@
 id: qctd7hdz
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-04-05/standard-league
 title: Standard League
 published: '2021-04-05'
 column_slug: null

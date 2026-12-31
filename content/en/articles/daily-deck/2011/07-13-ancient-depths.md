@@ -2,7 +2,6 @@
 id: jmjg4s7t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-13-ancient-depths
 title: Ancient Depths
 published: '2011-07-13'
 column_slug: daily-deck

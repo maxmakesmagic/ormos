@@ -2,7 +2,6 @@
 id: 5qcz3j5d
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/auction-of-the-people-deck-submission
 title: Auction of the People Deck Submission
 published: null
 column_slug: null

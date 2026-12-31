@@ -2,7 +2,6 @@
 id: 9yey2hkx
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-01-lorwyn-sortable-spoiler
 title: Lorwyn Sortable Spoiler
 published: '2007-10-01'
 column_slug: feature

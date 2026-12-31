@@ -2,7 +2,6 @@
 id: jchh76v8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-quarterfinal-turning-the-tables-on-a-bad-matchup
 title: 'Quarterfinal: Turning the Tables on a Bad Matchup'
 published: '2005-12-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pbwwewns
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/07-06-deck-challenge-iii-final-4
 title: Deck Challenge III Final 4
 published: '2006-07-06'
 column_slug: intotheaether

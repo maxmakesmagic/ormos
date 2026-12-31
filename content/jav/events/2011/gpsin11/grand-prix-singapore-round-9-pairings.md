@@ -2,7 +2,6 @@
 id: h7sarssv
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-9-pairings
 title: Grand Prix Singapore Round 9 Pairings
 published: '2011-06-04'
 column_slug: null

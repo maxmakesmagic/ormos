@@ -2,7 +2,6 @@
 id: q6sss1pe
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-12-pairings
 title: Round 12 Pairings
 published: '2010-12-10'
 column_slug: null

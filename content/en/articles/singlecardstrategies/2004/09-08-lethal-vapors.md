@@ -2,7 +2,6 @@
 id: c5vfqbbx
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/09-08-lethal-vapors
 title: Lethal Vapors
 published: '2004-09-08'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: hrwm3ypn
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/the-pros-speak-on-feature-matches
 title: The Pros Speak on Feature Matches
 published: null
 column_slug: null

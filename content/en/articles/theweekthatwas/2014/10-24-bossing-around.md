@@ -2,7 +2,6 @@
 id: f4wtqz14
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/10-24-bossing-around
 title: Bossing Around
 published: '2014-10-24'
 column_slug: theweekthatwas

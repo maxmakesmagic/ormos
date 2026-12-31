@@ -2,7 +2,6 @@
 id: zbwqr7tc
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-2-pods-5
 title: Draft 2 Pods
 published: null
 column_slug: null

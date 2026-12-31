@@ -2,7 +2,6 @@
 id: p758npj8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-24-standard-premier-162427510
 title: 'Standard Premier #162427510'
 published: '2010-09-24'
 column_slug: magic-online-results

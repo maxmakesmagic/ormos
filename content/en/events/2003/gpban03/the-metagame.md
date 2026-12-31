@@ -2,7 +2,6 @@
 id: x2m2re39
 kind: event
 lang: en
-path: /en/events/2003/gpban03/the-metagame
 title: The Metagame
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xjmr0w94
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-09-11'
 column_slug: null

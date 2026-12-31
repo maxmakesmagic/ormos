@@ -2,7 +2,6 @@
 id: xe3dc4wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-25-2010-national-qualifiers-new-jersey-standard
 title: '2010 National Qualifiers: New Jersey, Standard'
 published: '2010-05-25'
 column_slug: event-coverage

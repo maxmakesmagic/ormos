@@ -2,7 +2,6 @@
 id: 8fqhrj5c
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-11-pairings
 title: Round 11 Pairings
 published: '2002-04-07'
 column_slug: event-coverage

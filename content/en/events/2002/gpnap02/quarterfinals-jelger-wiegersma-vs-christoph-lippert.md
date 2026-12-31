@@ -2,7 +2,6 @@
 id: h3bjsdy3
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/quarterfinals-jelger-wiegersma-vs-christoph-lippert
 title: 'Quarterfinals: Jelger Wiegersma vs. Christoph Lippert'
 published: null
 column_slug: null

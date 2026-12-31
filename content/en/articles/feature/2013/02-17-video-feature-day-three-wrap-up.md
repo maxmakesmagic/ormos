@@ -2,7 +2,6 @@
 id: hdkr6sbe
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2013-02-17'
 column_slug: feature

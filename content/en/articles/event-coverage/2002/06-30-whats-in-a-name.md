@@ -2,7 +2,6 @@
 id: vq3c51pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-whats-in-a-name
 title: What's In A Name?
 published: '2002-06-30'
 column_slug: event-coverage

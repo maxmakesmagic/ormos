@@ -2,7 +2,6 @@
 id: f18pcjc9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: '2009-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r7st82h3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-03-pro-toursan-diego-standard-deck-lists-g-l
 title: 'Pro Tour–San Diego Standard Deck Lists: G-L'
 published: '2010-03-03'
 column_slug: event-coverage

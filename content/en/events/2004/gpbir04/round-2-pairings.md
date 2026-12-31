@@ -2,7 +2,6 @@
 id: 8ngedaez
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3mdp4th8
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-24-gen-con-the-days-are-too-short
 title: 'Gen Con: The Days Are Too Short'
 published: '2009-08-24'
 column_slug: feature

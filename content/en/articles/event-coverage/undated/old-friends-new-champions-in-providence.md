@@ -2,7 +2,6 @@
 id: z9gq9rag
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/old-friends-new-champions-in-providence
 title: Old Friends, New Champions in Providence!
 published: null
 column_slug: event-coverage

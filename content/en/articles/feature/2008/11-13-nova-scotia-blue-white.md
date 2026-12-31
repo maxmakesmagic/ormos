@@ -2,7 +2,6 @@
 id: kd8actwr
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-13-nova-scotia-blue-white
 title: Nova Scotia Blue-White
 published: '2008-11-13'
 column_slug: feature

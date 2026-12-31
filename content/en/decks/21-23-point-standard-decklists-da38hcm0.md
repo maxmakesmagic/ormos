@@ -2,7 +2,6 @@
 id: da38hcm0
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-da38hcm0
 title: 21-23 Point Standard Decklists
 published: 2015-10-18
 event_code: null

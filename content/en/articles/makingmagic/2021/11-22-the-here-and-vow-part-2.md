@@ -2,7 +2,6 @@
 id: 4rhve23k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/11-22-the-here-and-vow-part-2
 title: The Here and Vow, Part 2
 published: '2021-11-22'
 column_slug: makingmagic

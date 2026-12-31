@@ -2,7 +2,6 @@
 id: hxrksknv
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/11-03-two-tournaments-one-deck-one-card-in-particular
 title: Two Tournaments, One Deck, One Card in Particular
 published: '2004-11-03'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: maqp3k6h
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-21-secret-lair-summer-superdrop-2024
 title: Secret Lair Summer Superdrop 2024
 published: '2024-06-21'
 column_slug: announcements

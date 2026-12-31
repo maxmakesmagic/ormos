@@ -2,7 +2,6 @@
 id: fs6tp2ye
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-18-arena
 title: Arena
 published: '2013-06-18'
 column_slug: arcana

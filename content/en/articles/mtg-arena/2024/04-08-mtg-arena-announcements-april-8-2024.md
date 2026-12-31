@@ -2,7 +2,6 @@
 id: b1tc1dzb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/04-08-mtg-arena-announcements-april-8-2024
 title: MTG Arena Announcements – April 8, 2024
 published: '2024-04-08'
 column_slug: mtg-arena

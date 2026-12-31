@@ -2,7 +2,6 @@
 id: e8qgsb9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-quarterfinals-alls-faer-in-love-and-war
 title: '2008 Worlds Quarterfinals: All’s Faer in Love and War'
 published: '2008-12-14'
 column_slug: event-coverage

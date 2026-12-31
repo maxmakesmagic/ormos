@@ -2,7 +2,6 @@
 id: 16sfz7g3
 kind: event
 lang: nl
-path: /nl/events/2014/gpsyd14/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m0jdnfxe
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-6-results
 title: BLACK ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

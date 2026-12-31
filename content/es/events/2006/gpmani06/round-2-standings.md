@@ -2,7 +2,6 @@
 id: avh3ydkj
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

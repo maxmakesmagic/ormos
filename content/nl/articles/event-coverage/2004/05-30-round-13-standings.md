@@ -2,7 +2,6 @@
 id: qcqpet36
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-30-round-13-standings
 title: Round 13 Standings
 published: '2004-05-30'
 column_slug: event-coverage

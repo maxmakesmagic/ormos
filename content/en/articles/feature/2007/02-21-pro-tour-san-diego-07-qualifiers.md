@@ -2,7 +2,6 @@
 id: pwqtkd95
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-21-pro-tour-san-diego-07-qualifiers
 title: Pro Tour-San Diego 07 Qualifiers
 published: '2007-02-21'
 column_slug: feature

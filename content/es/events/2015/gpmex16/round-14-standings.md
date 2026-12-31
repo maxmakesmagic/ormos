@@ -2,7 +2,6 @@
 id: zdpn2rnr
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-01-31'
 column_slug: null

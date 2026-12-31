@@ -2,7 +2,6 @@
 id: vza4aq03
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/07-15-gideons-traps-tryouts-and-trumps
 title: Gideon's Traps, Tryouts, and Trumps
 published: '2015-07-15'
 column_slug: limitedinformation

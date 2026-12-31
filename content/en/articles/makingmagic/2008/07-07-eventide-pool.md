@@ -2,7 +2,6 @@
 id: 6w2h5bhd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/07-07-eventide-pool
 title: Eventide Pool
 published: '2008-07-07'
 column_slug: makingmagic

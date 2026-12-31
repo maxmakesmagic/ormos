@@ -2,7 +2,6 @@
 id: 5w61j8rz
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-11-unhinged-logo-concepts
 title: Unhinged Logo Concepts
 published: '2004-11-11'
 column_slug: arcana

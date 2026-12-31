@@ -2,7 +2,6 @@
 id: fmqxes4c
 kind: event
 lang: de
-path: /de/events/2009/gpmel09/grand-prix-melbourne-2009-round-4-results
 title: 'Grand Prix Melbourne 2009: Round 4 Results'
 published: '2009-10-10'
 column_slug: null

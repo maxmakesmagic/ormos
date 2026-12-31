@@ -2,7 +2,6 @@
 id: pbecr2aw
 kind: article
 lang: en
-path: /en/articles/decks/2013/12-14-mind-seize
 title: MIND SEIZE
 published: '2013-12-14'
 column_slug: decks

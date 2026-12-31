@@ -2,7 +2,6 @@
 id: g645afs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-draft-5-report-ben-rubin
 title: 'Draft 5 Report: Ben Rubin'
 published: '2004-05-15'
 column_slug: event-coverage

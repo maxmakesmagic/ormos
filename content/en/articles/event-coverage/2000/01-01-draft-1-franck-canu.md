@@ -2,7 +2,6 @@
 id: hngvr8hd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-franck-canu
 title: 'Draft 1: Franck Canu'
 published: '2000-01-01'
 column_slug: event-coverage

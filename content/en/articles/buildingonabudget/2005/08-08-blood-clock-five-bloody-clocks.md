@@ -2,7 +2,6 @@
 id: s5zcpnkk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/08-08-blood-clock-five-bloody-clocks
 title: 'Blood Clock: Five Bloody Clocks'
 published: '2005-08-08'
 column_slug: buildingonabudget

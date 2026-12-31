@@ -2,7 +2,6 @@
 id: mzpza4xc
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

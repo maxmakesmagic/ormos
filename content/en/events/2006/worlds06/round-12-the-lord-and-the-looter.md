@@ -2,7 +2,6 @@
 id: pf8asvxc
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-12-the-lord-and-the-looter
 title: 'Round 12: The Lord and the Looter'
 published: null
 column_slug: null

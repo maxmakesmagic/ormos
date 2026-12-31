@@ -2,7 +2,6 @@
 id: 9qa95be8
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-8-standings
 title: BLACK ROUND 8 STANDINGS
 published: '2015-05-30'
 column_slug: null

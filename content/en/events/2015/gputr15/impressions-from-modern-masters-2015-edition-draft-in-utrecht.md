@@ -2,7 +2,6 @@
 id: 3zz21vjc
 kind: event
 lang: en
-path: /en/events/2015/gputr15/impressions-from-modern-masters-2015-edition-draft-in-utrecht
 title: Impressions from Modern Masters 2015 edition draft in Utrecht
 published: '2015-05-31'
 column_slug: null

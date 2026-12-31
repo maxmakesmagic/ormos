@@ -2,7 +2,6 @@
 id: 6r6m69je
 kind: event
 lang: nl
-path: /nl/events/2009/gpbos09/round-4-results-green-bracket-grand-prixboston-2009
 title: Round 4 Results - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

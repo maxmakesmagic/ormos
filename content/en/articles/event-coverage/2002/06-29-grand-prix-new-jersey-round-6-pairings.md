@@ -2,7 +2,6 @@
 id: 7j8gf8c7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-6-pairings
 title: Grand Prix New Jersey Round 6 Pairings
 published: '2002-06-29'
 column_slug: event-coverage

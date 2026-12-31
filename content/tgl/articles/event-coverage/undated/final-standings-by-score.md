@@ -2,7 +2,6 @@
 id: 00kgbgmh
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/final-standings-by-score
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

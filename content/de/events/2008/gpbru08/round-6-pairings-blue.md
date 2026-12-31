@@ -2,7 +2,6 @@
 id: d56ts4ah
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pmgkyyva
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-09-03'
 column_slug: null

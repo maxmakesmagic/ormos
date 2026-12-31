@@ -2,7 +2,6 @@
 id: 0h4ttd77
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-deck-tech-uwr-delver-with-shahar-shenhar
 title: 'Video Deck Tech: UWR Delver with Shahar Shenhar'
 published: '2012-10-19'
 column_slug: feature

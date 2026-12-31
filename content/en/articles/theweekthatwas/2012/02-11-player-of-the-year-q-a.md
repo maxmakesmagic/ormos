@@ -2,7 +2,6 @@
 id: 5pv6sa49
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/02-11-player-of-the-year-q-a
 title: 'Player of the Year: Q&A'
 published: '2012-02-11'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: wytgxrps
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-17-grand-prix-buenos-aires-2014-winning-decklist-2
 title: Grand Prix Buenos Aires 2014 - Winning Decklist
 published: '2014-03-17'
 column_slug: daily-deck

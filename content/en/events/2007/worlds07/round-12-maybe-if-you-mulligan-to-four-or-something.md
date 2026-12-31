@@ -2,7 +2,6 @@
 id: 60eb0gkz
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-12-maybe-if-you-mulligan-to-four-or-something
 title: 'Round 12: "Maybe if You Mulligan to Four or Something..."'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tg0f6165
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-25-goblins
 title: Goblins
 published: '2010-03-25'
 column_slug: daily-deck

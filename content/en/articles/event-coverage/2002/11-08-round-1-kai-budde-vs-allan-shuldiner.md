@@ -2,7 +2,6 @@
 id: sjz6mtbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-1-kai-budde-vs-allan-shuldiner
 title: 'Round 1: Kai Budde vs. Allan Shuldiner'
 published: '2002-11-08'
 column_slug: event-coverage

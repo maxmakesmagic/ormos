@@ -2,7 +2,6 @@
 id: jjayj5at
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-round-10-pairings
 title: Round 10 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

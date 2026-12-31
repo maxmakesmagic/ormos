@@ -2,7 +2,6 @@
 id: 9w9z1dgw
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/sealed-deck-1-courtneys-boys
 title: 'Sealed Deck 1: Courtney''s Boys'
 published: null
 column_slug: null

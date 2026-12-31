@@ -2,7 +2,6 @@
 id: 9tm5qb2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-standings-by-team
 title: Round 2 Standings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

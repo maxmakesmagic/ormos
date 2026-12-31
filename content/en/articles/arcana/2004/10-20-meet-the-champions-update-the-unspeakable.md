@@ -2,7 +2,6 @@
 id: 76pm0k41
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-20-meet-the-champions-update-the-unspeakable
 title: 'Meet the Champions Update: The Unspeakable'
 published: '2004-10-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: p81v7e1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-semifinals-2
 title: 'Semifinals:'
 published: '2003-12-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sv2m2dg4
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

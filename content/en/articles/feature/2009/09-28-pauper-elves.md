@@ -2,7 +2,6 @@
 id: kf2xm79b
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-28-pauper-elves
 title: Pauper Elves
 published: '2009-09-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xshv3hz7
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/06-21-selecting-tenth-edition-week-2
 title: Selecting Tenth Edition Week 2
 published: '2006-06-21'
 column_slug: selecting10e

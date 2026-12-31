@@ -2,7 +2,6 @@
 id: k67451hg
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-14-phyrexia-all-will-be-one-hard-as-anger-bright-as-joy
 title: 'Phyrexia: All Will Be One | Hard as Anger, Bright as Joy'
 published: '2023-01-14'
 column_slug: magic-story

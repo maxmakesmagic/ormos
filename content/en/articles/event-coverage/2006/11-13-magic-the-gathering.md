@@ -2,7 +2,6 @@
 id: hr007h0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-13-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2006-11-13'
 column_slug: event-coverage

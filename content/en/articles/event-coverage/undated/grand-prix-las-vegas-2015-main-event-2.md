@@ -2,7 +2,6 @@
 id: n1zyg4v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-las-vegas-2015-main-event-2
 title: 'GRAND PRIX LAS VEGAS 2015 (MAIN EVENT #2)'
 published: null
 column_slug: event-coverage

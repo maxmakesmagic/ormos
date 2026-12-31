@@ -2,7 +2,6 @@
 id: 5kffcra1
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-09-06/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-09-06'
 column_slug: null

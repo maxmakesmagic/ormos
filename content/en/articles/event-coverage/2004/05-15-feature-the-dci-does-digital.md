@@ -2,7 +2,6 @@
 id: fcv1yvcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-feature-the-dci-does-digital
 title: 'Feature: The DCI Does Digital'
 published: '2004-05-15'
 column_slug: event-coverage

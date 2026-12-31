@@ -2,7 +2,6 @@
 id: 722ttas1
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-10-pairings
 title: Grand Prix Boston Round 10 Pairings
 published: '2012-08-25'
 column_slug: null

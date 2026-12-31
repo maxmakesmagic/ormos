@@ -2,7 +2,6 @@
 id: 4q41y55n
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

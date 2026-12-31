@@ -2,7 +2,6 @@
 id: t06hbd42
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-6-results
 title: Round 6 Results
 published: '2010-08-07'
 column_slug: null

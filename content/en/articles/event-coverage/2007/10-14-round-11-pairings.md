@@ -2,7 +2,6 @@
 id: 0r64byew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-round-11-pairings
 title: Round 11 Pairings
 published: '2007-10-14'
 column_slug: event-coverage

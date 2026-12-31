@@ -2,7 +2,6 @@
 id: 4k7vj81q
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-25-dr-greens-goodness
 title: Dr. Green's Goodness
 published: '2009-03-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0q38swj8
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-09-07'
 column_slug: null

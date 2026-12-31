@@ -2,7 +2,6 @@
 id: snf60yqn
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

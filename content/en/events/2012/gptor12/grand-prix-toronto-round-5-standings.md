@@ -2,7 +2,6 @@
 id: s95w1wv0
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-5-standings
 title: Grand Prix Toronto Round 5 Standings
 published: '2012-12-08'
 column_slug: null

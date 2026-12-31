@@ -2,7 +2,6 @@
 id: 8y22zfe3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kyoto-2017
 title: Grand Prix Kyoto 2017
 published: null
 column_slug: event-coverage

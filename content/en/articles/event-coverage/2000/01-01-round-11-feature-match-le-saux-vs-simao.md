@@ -2,7 +2,6 @@
 id: 89jp5eqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-le-saux-vs-simao
 title: Round 11 Feature Match - Le Saux vs. Simao
 published: '2000-01-01'
 column_slug: event-coverage

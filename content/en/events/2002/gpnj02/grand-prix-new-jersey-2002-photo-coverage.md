@@ -2,7 +2,6 @@
 id: v34ktwtv
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-2002-photo-coverage
 title: Grand Prix New Jersey 2002 Photo Coverage
 published: null
 column_slug: null

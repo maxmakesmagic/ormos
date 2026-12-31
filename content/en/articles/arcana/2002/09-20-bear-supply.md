@@ -2,7 +2,6 @@
 id: 6dybgnxd
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-20-bear-supply
 title: Bear Supply
 published: '2002-09-20'
 column_slug: arcana

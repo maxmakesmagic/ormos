@@ -2,7 +2,6 @@
 id: g365js4d
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-drafting-with-tzu-ching-kuo
 title: DRAFTING WITH TZU-CHING KUO
 published: '2014-04-13'
 column_slug: feature

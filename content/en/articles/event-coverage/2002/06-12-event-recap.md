@@ -2,7 +2,6 @@
 id: rkw7wppc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-event-recap
 title: Event Recap
 published: '2002-06-12'
 column_slug: event-coverage

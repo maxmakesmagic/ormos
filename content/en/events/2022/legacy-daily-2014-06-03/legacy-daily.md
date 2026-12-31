@@ -2,7 +2,6 @@
 id: bt380cs9
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-06-03/legacy-daily
 title: Legacy Daily
 published: '2014-06-03'
 column_slug: null

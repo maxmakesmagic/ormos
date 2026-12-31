@@ -2,7 +2,6 @@
 id: 81bcf65m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-day-1-color-breakdown
 title: Day 1 Color Breakdown
 published: '2002-02-23'
 column_slug: event-coverage

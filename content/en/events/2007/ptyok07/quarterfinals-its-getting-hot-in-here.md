@@ -2,7 +2,6 @@
 id: y8ek4aa7
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/quarterfinals-its-getting-hot-in-here
 title: 'Quarterfinals: It''s Getting Hot in Here'
 published: null
 column_slug: null

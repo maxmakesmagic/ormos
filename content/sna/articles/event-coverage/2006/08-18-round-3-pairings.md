@@ -2,7 +2,6 @@
 id: xw53kk2a
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-18-round-3-pairings
 title: Round 3 Pairings
 published: '2006-08-18'
 column_slug: event-coverage

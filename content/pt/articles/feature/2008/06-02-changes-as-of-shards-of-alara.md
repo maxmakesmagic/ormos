@@ -2,7 +2,6 @@
 id: yv1vvfdx
 kind: article
 lang: pt
-path: /pt/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: Mudanças introduzidas em Fragmentos de Alara
 published: '2008-06-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3ehee14q
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-final-standings-by-score
 title: Final Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

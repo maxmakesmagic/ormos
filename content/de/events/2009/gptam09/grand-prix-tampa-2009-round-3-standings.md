@@ -2,7 +2,6 @@
 id: zzjpbv3d
 kind: event
 lang: de
-path: /de/events/2009/gptam09/grand-prix-tampa-2009-round-3-standings
 title: 'Grand Prix Tampa 2009: Round 3 Standings'
 published: '2009-10-24'
 column_slug: null

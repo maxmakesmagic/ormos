@@ -2,7 +2,6 @@
 id: anteq7m5
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-20-team-pairings
 title: Round 20 Team Pairings
 published: null
 column_slug: null

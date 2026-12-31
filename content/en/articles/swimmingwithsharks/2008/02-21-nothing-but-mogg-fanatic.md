@@ -2,7 +2,6 @@
 id: 4g52srdc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/02-21-nothing-but-mogg-fanatic
 title: Nothing but Mogg Fanatic
 published: '2008-02-21'
 column_slug: swimmingwithsharks

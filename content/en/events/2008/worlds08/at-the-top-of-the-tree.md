@@ -2,7 +2,6 @@
 id: 1p6pn1q0
 kind: event
 lang: en
-path: /en/events/2008/worlds08/at-the-top-of-the-tree
 title: At the Top of the Tree
 published: null
 column_slug: null

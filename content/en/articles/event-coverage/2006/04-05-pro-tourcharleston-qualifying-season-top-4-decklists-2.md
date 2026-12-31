@@ -2,7 +2,6 @@
 id: zvxer5v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-05-pro-tourcharleston-qualifying-season-top-4-decklists-2
 title: 'Pro Tour–Charleston Qualifying Season: Top 4 Decklists'
 published: '2006-04-05'
 column_slug: event-coverage

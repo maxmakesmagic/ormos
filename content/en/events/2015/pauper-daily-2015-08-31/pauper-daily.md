@@ -2,7 +2,6 @@
 id: t9zwfsdb
 kind: event
 lang: en
-path: /en/events/2015/pauper-daily-2015-08-31/pauper-daily
 title: Pauper Daily
 published: '2015-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yr24d7r9
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-08-09'
 column_slug: null

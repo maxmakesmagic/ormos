@@ -2,7 +2,6 @@
 id: n8vevgav
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-round-17-vs-leong-ding
 title: 'Round 17: 森 勝洋(東京) vs. Leong Ding(シンガポール)'
 published: '2005-12-02'
 column_slug: event-coverage

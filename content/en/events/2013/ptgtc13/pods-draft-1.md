@@ -2,7 +2,6 @@
 id: 5ax1r39m
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2013-02-15'
 column_slug: null

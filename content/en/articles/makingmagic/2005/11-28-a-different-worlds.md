@@ -2,7 +2,6 @@
 id: 2w367mct
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/11-28-a-different-worlds
 title: A Different Worlds
 published: '2005-11-28'
 column_slug: makingmagic

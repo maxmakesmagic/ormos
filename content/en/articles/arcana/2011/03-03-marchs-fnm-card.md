@@ -2,7 +2,6 @@
 id: 4hb2fxcj
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-03-marchs-fnm-card
 title: March's FNM Card
 published: '2011-03-03'
 column_slug: arcana

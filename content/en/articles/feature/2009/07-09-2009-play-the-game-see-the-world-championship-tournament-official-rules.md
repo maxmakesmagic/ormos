@@ -2,7 +2,6 @@
 id: g47z0s2a
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-09-2009-play-the-game-see-the-world-championship-tournament-official-rules
 title: 2009 PLAY THE GAME, SEE THE WORLD Championship Tournament Official Rules
 published: '2009-07-09'
 column_slug: feature

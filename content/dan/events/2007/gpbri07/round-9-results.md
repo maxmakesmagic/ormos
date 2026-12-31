@@ -2,7 +2,6 @@
 id: gb3e3913
 kind: event
 lang: dan
-path: /dan/events/2007/gpbri07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

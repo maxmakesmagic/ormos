@@ -2,7 +2,6 @@
 id: 7x8x44mw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/04-22-grindin
 title: Grindin'!
 published: '2009-04-22'
 column_slug: buildingonabudget

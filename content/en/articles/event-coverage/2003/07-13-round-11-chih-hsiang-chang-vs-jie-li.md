@@ -2,7 +2,6 @@
 id: ekrhtpcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-11-chih-hsiang-chang-vs-jie-li
 title: 'Round 11: Chih-Hsiang Chang vs. Jie Li'
 published: '2003-07-13'
 column_slug: event-coverage

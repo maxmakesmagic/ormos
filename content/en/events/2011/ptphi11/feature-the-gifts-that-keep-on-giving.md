@@ -2,7 +2,6 @@
 id: h9ppgx0g
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-the-gifts-that-keep-on-giving
 title: 'Feature: The Gifts that Keep on Giving'
 published: '2011-09-02'
 column_slug: null

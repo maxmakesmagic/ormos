@@ -2,7 +2,6 @@
 id: sydb4v2a
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-25-into-the-core-2
 title: Into the Core
 published: '2011-01-25'
 column_slug: arcana

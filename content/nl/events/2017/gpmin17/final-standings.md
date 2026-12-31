@@ -2,7 +2,6 @@
 id: 9fnnp57b
 kind: event
 lang: nl
-path: /nl/events/2017/gpmin17/final-standings
 title: Final Standings
 published: '2017-08-07'
 column_slug: null

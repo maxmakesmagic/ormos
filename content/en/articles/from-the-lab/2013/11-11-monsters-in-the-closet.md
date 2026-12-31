@@ -2,7 +2,6 @@
 id: 0y6vyrv1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/11-11-monsters-in-the-closet
 title: Monsters in the Closet
 published: '2013-11-11'
 column_slug: from-the-lab

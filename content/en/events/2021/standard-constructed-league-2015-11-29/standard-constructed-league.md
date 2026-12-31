@@ -2,7 +2,6 @@
 id: tepfmcdb
 kind: event
 lang: en
-path: /en/events/2021/standard-constructed-league-2015-11-29/standard-constructed-league
 title: Standard Constructed League
 published: '2015-11-29'
 column_slug: null

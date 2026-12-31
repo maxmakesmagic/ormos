@@ -2,7 +2,6 @@
 id: qy0hb5q0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-round-4-shinichi-kumagai-vs-jin-okamoto
 title: 'Round 4: Shinichi Kumagai vs. Jin Okamoto'
 published: '2003-01-24'
 column_slug: event-coverage

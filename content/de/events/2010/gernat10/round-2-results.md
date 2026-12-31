@@ -2,7 +2,6 @@
 id: j41r9m6v
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-2-results
 title: Round 2 Results
 published: '2010-08-20'
 column_slug: null

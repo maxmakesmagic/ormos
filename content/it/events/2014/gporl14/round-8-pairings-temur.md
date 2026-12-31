@@ -2,7 +2,6 @@
 id: h2te6s07
 kind: event
 lang: it
-path: /it/events/2014/gporl14/round-8-pairings-temur
 title: ROUND 8 PAIRINGS - TEMUR
 published: '2014-10-05'
 column_slug: null

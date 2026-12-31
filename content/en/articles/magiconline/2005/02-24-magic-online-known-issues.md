@@ -2,7 +2,6 @@
 id: wa66bmhf
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/02-24-magic-online-known-issues
 title: Magic Online Known Issues
 published: '2005-02-24'
 column_slug: magiconline

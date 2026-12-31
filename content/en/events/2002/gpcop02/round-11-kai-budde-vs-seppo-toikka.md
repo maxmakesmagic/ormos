@@ -2,7 +2,6 @@
 id: 3nntfdcj
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-11-kai-budde-vs-seppo-toikka
 title: 'Round 11: Kai Budde vs. Seppo Toikka'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 477x1jzb
 kind: article
 lang: en
-path: /en/articles/decks/2015/02-10-taufik-indrakesuma
 title: Taufik Indrakesuma
 published: '2015-02-10'
 column_slug: decks

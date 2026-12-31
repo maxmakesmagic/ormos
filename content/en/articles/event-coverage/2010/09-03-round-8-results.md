@@ -2,7 +2,6 @@
 id: h4g36jdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-round-8-results
 title: Round 8 Results
 published: '2010-09-03'
 column_slug: event-coverage

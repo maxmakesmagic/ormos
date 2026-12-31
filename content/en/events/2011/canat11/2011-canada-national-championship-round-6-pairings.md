@@ -2,7 +2,6 @@
 id: 0xv0fv2m
 kind: event
 lang: en
-path: /en/events/2011/canat11/2011-canada-national-championship-round-6-pairings
 title: 2011 Canada National Championship - Round 6 Pairings
 published: '2011-08-19'
 column_slug: null

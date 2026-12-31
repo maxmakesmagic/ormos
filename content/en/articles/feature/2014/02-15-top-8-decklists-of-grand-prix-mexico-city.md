@@ -2,7 +2,6 @@
 id: 6qar85tc
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-15-top-8-decklists-of-grand-prix-mexico-city
 title: Top 8 Decklists of Grand Prix Mexico City
 published: '2014-02-15'
 column_slug: feature

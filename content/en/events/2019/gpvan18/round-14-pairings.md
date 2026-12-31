@@ -2,7 +2,6 @@
 id: agg86ms5
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-12-28'
 column_slug: null

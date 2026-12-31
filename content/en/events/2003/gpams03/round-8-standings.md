@@ -2,7 +2,6 @@
 id: qne93k8d
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

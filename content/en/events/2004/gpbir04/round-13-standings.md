@@ -2,7 +2,6 @@
 id: ekb6ym4k
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

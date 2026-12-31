@@ -2,7 +2,6 @@
 id: td4m9rk9
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-27-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2019-09-27'
 column_slug: feature

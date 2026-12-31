@@ -2,7 +2,6 @@
 id: 58a2z4cy
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-ontario-standard
 title: '2010 National Qualifiers: Ontario, Standard'
 published: null
 column_slug: null

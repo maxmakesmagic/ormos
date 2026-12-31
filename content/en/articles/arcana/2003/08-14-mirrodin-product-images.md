@@ -2,7 +2,6 @@
 id: 68zt75w1
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-14-mirrodin-product-images
 title: Mirrodin product images
 published: '2003-08-14'
 column_slug: arcana

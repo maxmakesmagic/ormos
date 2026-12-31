@@ -2,7 +2,6 @@
 id: qhcka5yx
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

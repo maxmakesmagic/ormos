@@ -2,7 +2,6 @@
 id: 6ay8sktd
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-03-grand-prix-lisbon-2012-trials
 title: Grand Prix Lisbon 2012 Trials
 published: '2012-10-03'
 column_slug: feature

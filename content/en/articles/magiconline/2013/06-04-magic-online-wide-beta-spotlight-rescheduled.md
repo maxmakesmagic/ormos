@@ -2,7 +2,6 @@
 id: dn0yaqfz
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/06-04-magic-online-wide-beta-spotlight-rescheduled
 title: Magic Online Wide Beta Spotlight Rescheduled
 published: '2013-06-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 9xa423t8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-04-round-11-standings
 title: Round 11 Standings
 published: '2008-05-04'
 column_slug: event-coverage

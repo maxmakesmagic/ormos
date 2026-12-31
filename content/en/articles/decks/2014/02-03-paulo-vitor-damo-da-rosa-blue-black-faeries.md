@@ -2,7 +2,6 @@
 id: n8mbypce
 kind: article
 lang: en
-path: /en/articles/decks/2014/02-03-paulo-vitor-damo-da-rosa-blue-black-faeries
 title: Paulo Vitor Damo da Rosa - Blue-black Faeries
 published: '2014-02-03'
 column_slug: decks

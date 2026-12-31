@@ -2,7 +2,6 @@
 id: zbwb995r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/01-23-now-i-know-my-abcs
 title: Now I Know My ABC’s
 published: '2006-01-23'
 column_slug: makingmagic

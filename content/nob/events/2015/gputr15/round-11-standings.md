@@ -2,7 +2,6 @@
 id: 915fnb79
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-06-01'
 column_slug: null

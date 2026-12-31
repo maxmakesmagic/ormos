@@ -2,7 +2,6 @@
 id: et3pxs33
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/02-06-an-interesting-gate
 title: An Interesting Gate
 published: '2003-02-06'
 column_slug: houseofcards

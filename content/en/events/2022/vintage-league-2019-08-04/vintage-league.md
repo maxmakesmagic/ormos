@@ -2,7 +2,6 @@
 id: tbcd97yd
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2019-08-04/vintage-league
 title: Vintage League
 published: '2019-08-04'
 column_slug: null

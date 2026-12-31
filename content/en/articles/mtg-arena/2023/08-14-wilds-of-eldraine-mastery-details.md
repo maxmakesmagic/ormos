@@ -2,7 +2,6 @@
 id: 2v999hgr
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-14-wilds-of-eldraine-mastery-details
 title: Wilds of Eldraine Mastery Details
 published: '2023-08-14'
 column_slug: mtg-arena

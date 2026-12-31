@@ -2,7 +2,6 @@
 id: dyjvm6a2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-02-eventide-video-3-retrace
 title: 'Eventide Video #3: Retrace'
 published: '2008-07-02'
 column_slug: arcana

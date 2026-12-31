@@ -2,7 +2,6 @@
 id: zrj9c9gz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/float-like-a-sphinx-sting-like-ali
 title: Float Like a Sphinx, Sting Like Ali
 published: null
 column_slug: event-coverage

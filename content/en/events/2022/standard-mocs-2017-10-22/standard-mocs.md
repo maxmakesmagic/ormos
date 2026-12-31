@@ -2,7 +2,6 @@
 id: c4zs4zb4
 kind: event
 lang: en
-path: /en/events/2022/standard-mocs-2017-10-22/standard-mocs
 title: Standard MOCS
 published: '2017-10-22'
 column_slug: null

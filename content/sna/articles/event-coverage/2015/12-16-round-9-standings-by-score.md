@@ -2,7 +2,6 @@
 id: jt6a9n30
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-9-standings-by-score
 title: Round 9 Standings by Score
 published: '2015-12-16'
 column_slug: event-coverage

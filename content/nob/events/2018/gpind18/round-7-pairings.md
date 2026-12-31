@@ -2,7 +2,6 @@
 id: ytbvhyta
 kind: event
 lang: nob
-path: /nob/events/2018/gpind18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-01-17'
 column_slug: null

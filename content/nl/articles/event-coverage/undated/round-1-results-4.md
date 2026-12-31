@@ -2,7 +2,6 @@
 id: p8q7met4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-results-4
 title: Round 1 Results
 published: null
 column_slug: event-coverage

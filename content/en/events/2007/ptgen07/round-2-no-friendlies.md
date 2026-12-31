@@ -2,7 +2,6 @@
 id: wvh38axd
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-2-no-friendlies
 title: 'Round 2: No Friendlies'
 published: null
 column_slug: null

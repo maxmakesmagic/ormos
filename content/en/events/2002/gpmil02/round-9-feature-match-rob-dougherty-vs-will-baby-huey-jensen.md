@@ -2,7 +2,6 @@
 id: wyaevm3m
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-9-feature-match-rob-dougherty-vs-will-baby-huey-jensen
 title: Round 9 Feature Match - Rob Dougherty vs. Will "Baby Huey" Jensen
 published: null
 column_slug: null

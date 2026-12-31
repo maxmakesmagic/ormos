@@ -2,7 +2,6 @@
 id: kgbhqxzy
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-deck-tech-raisin-brand-with-pat-cox
 title: 'Video Deck Tech: Raisin'' Brand with Pat Cox'
 published: '2012-05-11'
 column_slug: null

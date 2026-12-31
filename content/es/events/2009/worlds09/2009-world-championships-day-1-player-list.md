@@ -2,7 +2,6 @@
 id: rjg0neq4
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-day-1-player-list
 title: '2009 World Championships: Day 1 Player List'
 published: '2009-11-19'
 column_slug: null

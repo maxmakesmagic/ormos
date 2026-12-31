@@ -2,7 +2,6 @@
 id: ww7aevwc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-drafting-with-jeremy-dezani
 title: DRAFTING WITH JEREMY DEZANI
 published: '2014-03-23'
 column_slug: feature

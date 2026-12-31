@@ -2,7 +2,6 @@
 id: 4bnm0v28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-mirage-visions-booster-draft-decklists
 title: Mirage-Visions Booster Draft Decklists
 published: '2006-05-11'
 column_slug: event-coverage

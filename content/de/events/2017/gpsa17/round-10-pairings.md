@@ -2,7 +2,6 @@
 id: pjceg8f8
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-04-02'
 column_slug: null

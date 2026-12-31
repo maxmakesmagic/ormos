@@ -2,7 +2,6 @@
 id: 7v6xcjw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-13-results-2
 title: Round 13 Results
 published: '2018-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wcdjanrf
 kind: article
 lang: en
-path: /en/articles/announcements/2022/08-09-lil-giri-saves-the-day-at-magic-30
 title: Li'l Giri Saves the Day at Magic 30
 published: '2022-08-09'
 column_slug: announcements

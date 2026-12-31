@@ -2,7 +2,6 @@
 id: zag62b89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-funtainment-berlin
 title: 'Zendikar Game Day: FUNtainment, Berlin'
 published: '2009-11-03'
 column_slug: event-coverage

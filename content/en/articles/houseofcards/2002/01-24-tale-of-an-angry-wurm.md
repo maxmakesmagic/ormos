@@ -2,7 +2,6 @@
 id: bt5x68cd
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/01-24-tale-of-an-angry-wurm
 title: Tale of an Angry Wurm
 published: '2002-01-24'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 6xsj3pyd
 kind: event
 lang: en
-path: /en/events/2002/euro02/top-8-profile-victor-van-den-broek
 title: 'Top 8 Profile: Victor van den Broek'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nzyq0ncq
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-14-standings
 title: 'Grand Prix–Houston: Round 14 Standings'
 published: '2010-04-03'
 column_slug: null

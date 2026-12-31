@@ -2,7 +2,6 @@
 id: fe3mc1ye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-21-pro-toursan-diego-standard-deck-lists-s-z
 title: 'Pro Tour–San Diego Standard Deck Lists: S-Z'
 published: '2010-02-21'
 column_slug: event-coverage

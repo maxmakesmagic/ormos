@@ -2,7 +2,6 @@
 id: y6v60kz1
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/top-5-moments-of-grand-prix-sao-paulo-2016
 title: Top 5 Moments of Grand Prix São Paulo 2016
 published: '2016-07-04'
 column_slug: null

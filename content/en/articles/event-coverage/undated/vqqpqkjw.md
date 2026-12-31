@@ -2,7 +2,6 @@
 id: vqqpqkjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/vqqpqkjw
 title: Untitled document
 published: null
 column_slug: event-coverage

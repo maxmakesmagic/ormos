@@ -2,7 +2,6 @@
 id: qxgxtemy
 kind: event
 lang: en
-path: /en/events/2004/gporl04/deck-tech-the-many-flavors-of-affinity
 title: 'Deck Tech: The Many Flavors of Affinity'
 published: null
 column_slug: null

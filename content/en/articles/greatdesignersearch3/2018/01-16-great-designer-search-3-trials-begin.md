@@ -2,7 +2,6 @@
 id: vqmsv0h4
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/01-16-great-designer-search-3-trials-begin
 title: Great Designer Search 3 Trials Begin
 published: '2018-01-16'
 column_slug: greatdesignersearch3

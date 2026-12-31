@@ -2,7 +2,6 @@
 id: rzb3wy9v
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2008/02-17-final-standings
 title: Final Standings
 published: '2008-02-17'
 column_slug: event-coverage

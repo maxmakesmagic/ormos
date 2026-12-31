@@ -2,7 +2,6 @@
 id: c2ptj2jh
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-finals-fabrizio-anteri-vs-tamas-glied
 title: 'FINALS: FABRIZIO ANTERI VS. TAMAS GLIED'
 published: '2014-06-01'
 column_slug: feature

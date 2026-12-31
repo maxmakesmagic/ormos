@@ -2,7 +2,6 @@
 id: bpw2wq5j
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-02-comprehensive-rules-changes
 title: Comprehensive Rules changes
 published: '2021-02-02'
 column_slug: feature

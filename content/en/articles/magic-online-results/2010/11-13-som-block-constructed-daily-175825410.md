@@ -2,7 +2,6 @@
 id: c32s41vm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-13-som-block-constructed-daily-175825410
 title: 'SOM Block Constructed Daily #175825410'
 published: '2010-11-13'
 column_slug: magic-online-results

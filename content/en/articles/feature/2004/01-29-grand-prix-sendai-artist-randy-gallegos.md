@@ -2,7 +2,6 @@
 id: fnkyvsv3
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-29-grand-prix-sendai-artist-randy-gallegos
 title: 'Grand Prix Sendai Artist: Randy Gallegos'
 published: '2004-01-29'
 column_slug: feature

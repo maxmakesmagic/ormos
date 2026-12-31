@@ -2,7 +2,6 @@
 id: hfyrjf8z
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ktvs6e7w
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-20-card-face-redesign-faq
 title: Card Face Redesign FAQ
 published: '2003-01-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zy54h2h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-14-results
 title: Round 14 Results
 published: '2002-12-01'
 column_slug: event-coverage

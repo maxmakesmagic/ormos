@@ -2,7 +2,6 @@
 id: vcshqtrv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-5-andy-stokinger-versus-ed-fear
 title: 'Round 5: Andy Stokinger Versus Ed Fear'
 published: '2003-02-22'
 column_slug: event-coverage

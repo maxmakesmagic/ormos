@@ -2,7 +2,6 @@
 id: k56ajzkr
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-some-draft-quick-questions
 title: 'Feature: Some Draft Quick Questions'
 published: '2011-06-11'
 column_slug: null

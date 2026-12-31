@@ -2,7 +2,6 @@
 id: 19v6nnhh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-by-player-2
 title: Round 11 Results (by Player)
 published: null
 column_slug: event-coverage

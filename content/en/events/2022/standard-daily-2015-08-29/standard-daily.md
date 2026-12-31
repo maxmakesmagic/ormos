@@ -2,7 +2,6 @@
 id: bhy9210a
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-08-29/standard-daily
 title: Standard Daily
 published: '2015-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vadxjajw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-4-standings
 title: Grand Prix Pittsburgh Round 4 Standings
 published: '2013-03-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eca72am4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/05-08-hometown-heroes
 title: Hometown Heroes
 published: '2015-05-08'
 column_slug: theweekthatwas

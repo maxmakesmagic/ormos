@@ -2,7 +2,6 @@
 id: 9h1zxw1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-info-cube-draft-card-pool
 title: 'Info: Cube Draft Card Pool'
 published: '2012-08-29'
 column_slug: event-coverage

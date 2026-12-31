@@ -2,7 +2,6 @@
 id: kvxqxq13
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-10-results-2
 title: Round 10 Results
 published: null
 column_slug: null

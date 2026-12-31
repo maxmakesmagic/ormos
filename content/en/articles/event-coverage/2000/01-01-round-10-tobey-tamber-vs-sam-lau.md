@@ -2,7 +2,6 @@
 id: g513jgds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-tobey-tamber-vs-sam-lau
 title: 'Round 10: Tobey Tamber vs. Sam Lau'
 published: '2000-01-01'
 column_slug: event-coverage

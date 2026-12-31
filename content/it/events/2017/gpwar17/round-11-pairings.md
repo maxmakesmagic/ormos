@@ -2,7 +2,6 @@
 id: x0555wx4
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3xepejmj
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/quarterfinals-eric-james-v-aaron-breider
 title: 'Quarterfinals: Eric James v. Aaron Breider'
 published: null
 column_slug: null

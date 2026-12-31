@@ -2,7 +2,6 @@
 id: 8ayw2fsv
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-09-12/pioneer-league
 title: Pioneer League
 published: '2022-09-12'
 column_slug: null

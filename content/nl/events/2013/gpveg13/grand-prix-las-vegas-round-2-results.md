@@ -2,7 +2,6 @@
 id: hc2ma9br
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-2-results
 title: Grand Prix Las Vegas Round 2 Results
 published: '2013-06-22'
 column_slug: null

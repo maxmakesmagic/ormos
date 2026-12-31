@@ -2,7 +2,6 @@
 id: 7px8cgw5
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-josh-utter-leyton
 title: 'Player Profile: Josh Utter-Leyton'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mh5hg181
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-cosmic-oasis-richmond-kentucky
 title: 'Zendikar Game Day: Cosmic Oasis, Richmond, Kentucky'
 published: null
 column_slug: null

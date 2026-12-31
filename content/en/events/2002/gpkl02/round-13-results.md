@@ -2,7 +2,6 @@
 id: 5rbqkwrb
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

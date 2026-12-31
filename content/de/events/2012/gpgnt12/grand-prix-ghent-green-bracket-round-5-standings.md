@@ -2,7 +2,6 @@
 id: 4s7tga4s
 kind: event
 lang: de
-path: /de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-5-standings
 title: Grand Prix Ghent Green Bracket Round 5 Standings
 published: '2012-07-21'
 column_slug: null

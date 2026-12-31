@@ -2,7 +2,6 @@
 id: 19md380b
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-14-bob-maher-jr-vs-sigurd-eskeland-b-g-fatties-vs-rising-waters
 title: 'Round 14: Bob Maher, Jr. vs. Sigurd Eskeland B/G Fatties vs. Rising Waters'
 published: null
 column_slug: feature

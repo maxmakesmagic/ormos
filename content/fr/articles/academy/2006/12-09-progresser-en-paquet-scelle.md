@@ -2,7 +2,6 @@
 id: krasd0sd
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/12-09-progresser-en-paquet-scelle
 title: Progresser en Paquet scellé
 published: '2006-12-09'
 column_slug: academy

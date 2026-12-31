@@ -2,7 +2,6 @@
 id: xcdy54d1
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-11-mike-turian-vs-paul-rietzl
 title: 'Round 11: Mike Turian vs. Paul Rietzl'
 published: null
 column_slug: null

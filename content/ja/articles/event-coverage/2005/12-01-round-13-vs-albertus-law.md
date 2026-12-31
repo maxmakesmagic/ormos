@@ -2,7 +2,6 @@
 id: 5x2ze0nr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-13-vs-albertus-law
 title: 'Round 13: 大礒 正嗣(広島) vs. Albertus Law(マレーシア)'
 published: '2005-12-01'
 column_slug: event-coverage

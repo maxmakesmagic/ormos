@@ -2,7 +2,6 @@
 id: 6txb3053
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-12-what-is-magic-league
 title: What is Magic League?
 published: '2017-05-12'
 column_slug: feature

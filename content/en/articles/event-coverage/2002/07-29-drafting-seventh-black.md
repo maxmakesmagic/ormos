@@ -2,7 +2,6 @@
 id: ppjj01b2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-29-drafting-seventh-black
 title: 'Drafting Seventh: Black'
 published: '2002-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2s4da5nx
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-12-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 12 Pairings'
 published: '2010-03-14'
 column_slug: null

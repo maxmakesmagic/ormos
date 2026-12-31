@@ -2,7 +2,6 @@
 id: wbd8pj3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/1996/01-01-pro-tour-los-angeles-1996
 title: Pro Tour-Los Angeles 1996
 published: '1996-01-01'
 column_slug: event-coverage

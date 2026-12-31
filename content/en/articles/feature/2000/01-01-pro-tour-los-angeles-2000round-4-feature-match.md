@@ -2,7 +2,6 @@
 id: mrbm7750
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000round-4-feature-match
 title: Pro Tour-Los Angeles 2000Round 4 Feature Match
 published: '2000-01-01'
 column_slug: feature

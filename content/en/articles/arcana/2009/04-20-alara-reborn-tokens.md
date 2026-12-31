@@ -2,7 +2,6 @@
 id: 48bzjsp2
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-20-alara-reborn-tokens
 title: Alara Reborn Tokens
 published: '2009-04-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c9nwm13b
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-blue-round-2-pairings
 title: Grand Prix Shizuoka 2013 Blue Round 2 Pairings
 published: '2013-12-21'
 column_slug: event-coverage

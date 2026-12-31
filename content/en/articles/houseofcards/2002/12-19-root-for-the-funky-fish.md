@@ -2,7 +2,6 @@
 id: rvhm413v
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/12-19-root-for-the-funky-fish
 title: Root for the Funky Fish
 published: '2002-12-19'
 column_slug: houseofcards

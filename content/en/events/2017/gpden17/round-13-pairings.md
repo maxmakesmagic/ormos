@@ -2,7 +2,6 @@
 id: 1ctcbq4m
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-08-20'
 column_slug: null

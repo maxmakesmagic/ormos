@@ -2,7 +2,6 @@
 id: gay2ajer
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-30-draft-simulator-07-30-2012
 title: 'Draft Simulator: 07/30/2012'
 published: '2012-07-30'
 column_slug: feature

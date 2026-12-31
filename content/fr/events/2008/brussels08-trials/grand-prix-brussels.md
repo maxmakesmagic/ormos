@@ -2,7 +2,6 @@
 id: v740jvar
 kind: event
 lang: fr
-path: /fr/events/2008/brussels08-trials/grand-prix-brussels
 title: Grand Prix – Brussels
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vgf3h0y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-9-feature-match-wolfgang-eder-vs-peer-kroger
 title: 'Round 9 Feature Match: Wolfgang Eder vs Peer Kröger'
 published: '2002-09-29'
 column_slug: event-coverage

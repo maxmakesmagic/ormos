@@ -2,7 +2,6 @@
 id: y2xcyf98
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-09-02/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-09-02'
 column_slug: null

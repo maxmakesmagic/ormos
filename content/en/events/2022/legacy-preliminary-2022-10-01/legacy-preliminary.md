@@ -2,7 +2,6 @@
 id: az35yh3a
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-10-01/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-10-01'
 column_slug: null

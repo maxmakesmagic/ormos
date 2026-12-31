@@ -2,7 +2,6 @@
 id: 6eypzf52
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/2003-pro-tour-chicago-photo-coverage-2
 title: 2003 Pro Tour Chicago Photo Coverage
 published: null
 column_slug: null

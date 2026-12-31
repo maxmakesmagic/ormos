@@ -2,7 +2,6 @@
 id: zeqy24ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-kai-budde-vs-alan-comer
 title: 'Round 10: Kai Budde vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ttfp375s
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-28-legends-playtest-cards-2
 title: Legends playtest cards
 published: '2002-03-28'
 column_slug: arcana

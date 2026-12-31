@@ -2,7 +2,6 @@
 id: qpb6rgw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-02-grand-prix-auckland-2012-round-5-pairings
 title: Grand Prix Auckland 2012 Round 5 Pairings
 published: '2012-11-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r8r4gy82
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-7-3
 title: MTGO奮闘記 第７回
 published: null
 column_slug: event-coverage

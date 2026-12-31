@@ -2,7 +2,6 @@
 id: 8dv0102z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-2-pairings-blue-bracket
 title: Round 2 Pairings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

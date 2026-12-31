@@ -2,7 +2,6 @@
 id: 9ngmqr1m
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/03-04-audio-magic
 title: Audio Magic
 published: '2014-03-04'
 column_slug: seriousfun

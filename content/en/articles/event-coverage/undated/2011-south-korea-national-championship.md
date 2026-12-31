@@ -2,7 +2,6 @@
 id: b09ktc60
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-south-korea-national-championship
 title: 2011 South Korea National Championship
 published: null
 column_slug: event-coverage

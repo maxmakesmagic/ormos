@@ -2,7 +2,6 @@
 id: cv2w0b51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinals-mike-pustilnik-usa-vs-antoine-ruel-france
 title: 'Semifinals: Mike Pustilnik (USA) vs. Antoine Ruel (France)'
 published: '2015-12-16'
 column_slug: event-coverage

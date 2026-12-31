@@ -2,7 +2,6 @@
 id: 6hq80rqm
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/top-5-cards
 title: TOP 5 CARDS
 published: '2016-01-10'
 column_slug: null

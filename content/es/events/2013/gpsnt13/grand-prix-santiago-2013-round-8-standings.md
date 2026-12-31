@@ -2,7 +2,6 @@
 id: 584jexq3
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-8-standings
 title: Grand Prix Santiago 2013 Round 8 Standings
 published: '2013-11-02'
 column_slug: null

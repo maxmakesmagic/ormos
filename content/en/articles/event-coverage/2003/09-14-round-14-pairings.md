@@ -2,7 +2,6 @@
 id: e8v2t1v5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-round-14-pairings
 title: Round 14 Pairings
 published: '2003-09-14'
 column_slug: event-coverage

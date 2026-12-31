@@ -2,7 +2,6 @@
 id: y5cp0gnh
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-02-15'
 column_slug: null

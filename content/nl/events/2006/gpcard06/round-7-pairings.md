@@ -2,7 +2,6 @@
 id: 4m28shnt
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

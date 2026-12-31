@@ -2,7 +2,6 @@
 id: 91ea3ffx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-draft-blackwell-clegg-leiher
 title: 'Top 8 Draft: Blackwell - Clegg - Leiher'
 published: '2015-09-02'
 column_slug: event-coverage

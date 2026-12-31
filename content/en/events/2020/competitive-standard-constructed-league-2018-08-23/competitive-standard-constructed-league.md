@@ -2,7 +2,6 @@
 id: 2tbmnkyq
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2018-08-23/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-08-23'
 column_slug: null

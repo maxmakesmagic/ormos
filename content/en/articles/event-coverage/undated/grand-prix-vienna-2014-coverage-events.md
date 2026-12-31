@@ -2,7 +2,6 @@
 id: eyvdc4s6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vienna-2014-coverage-events
 title: GRAND PRIX VIENNA 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

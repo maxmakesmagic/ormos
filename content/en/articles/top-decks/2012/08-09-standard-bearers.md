@@ -2,7 +2,6 @@
 id: d7mb4ckq
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/08-09-standard-bearers
 title: Standard Bearers
 published: '2012-08-09'
 column_slug: top-decks

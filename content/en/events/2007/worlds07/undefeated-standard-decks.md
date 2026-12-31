@@ -2,7 +2,6 @@
 id: 7cbs8ghv
 kind: event
 lang: en
-path: /en/events/2007/worlds07/undefeated-standard-decks
 title: Undefeated Standard Decks
 published: null
 column_slug: null

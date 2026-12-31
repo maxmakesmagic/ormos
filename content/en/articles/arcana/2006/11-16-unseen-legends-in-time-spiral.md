@@ -2,7 +2,6 @@
 id: 9nab3xa3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-16-unseen-legends-in-time-spiral
 title: Unseen Legends in Time Spiral
 published: '2006-11-16'
 column_slug: arcana

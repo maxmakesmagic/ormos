@@ -2,7 +2,6 @@
 id: 1v5wxh2w
 kind: event
 lang: nob
-path: /nob/events/2021/pauper-event-2014-07-05/pauper-event
 title: Pauper Event
 published: '2014-07-05'
 column_slug: null

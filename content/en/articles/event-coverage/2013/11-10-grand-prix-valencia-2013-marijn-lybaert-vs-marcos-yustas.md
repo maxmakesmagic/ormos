@@ -2,7 +2,6 @@
 id: pxjrgkc8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-10-grand-prix-valencia-2013-marijn-lybaert-vs-marcos-yustas
 title: Grand Prix Valencia 2013 - Marijn Lybaert vs. Marcos Yustas
 published: '2013-11-10'
 column_slug: event-coverage

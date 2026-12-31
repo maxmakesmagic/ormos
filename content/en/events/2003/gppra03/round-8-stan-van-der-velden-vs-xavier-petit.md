@@ -2,7 +2,6 @@
 id: chdgaajw
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-8-stan-van-der-velden-vs-xavier-petit
 title: 'Round 8: Stan van der Velden vs. Xavier Petit'
 published: null
 column_slug: null

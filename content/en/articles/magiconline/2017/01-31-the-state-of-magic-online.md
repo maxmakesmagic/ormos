@@ -2,7 +2,6 @@
 id: fys3feps
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-31-the-state-of-magic-online
 title: The State of Magic Online
 published: '2017-01-31'
 column_slug: magiconline

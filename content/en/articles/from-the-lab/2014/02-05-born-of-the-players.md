@@ -2,7 +2,6 @@
 id: 433ycn0h
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/02-05-born-of-the-players
 title: Born of the Players
 published: '2014-02-05'
 column_slug: from-the-lab

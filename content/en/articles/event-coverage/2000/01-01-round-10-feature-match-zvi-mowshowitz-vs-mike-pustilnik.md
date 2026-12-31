@@ -2,7 +2,6 @@
 id: qp70ja95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-zvi-mowshowitz-vs-mike-pustilnik
 title: 'Round 10 Feature Match: Zvi Mowshowitz vs. Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

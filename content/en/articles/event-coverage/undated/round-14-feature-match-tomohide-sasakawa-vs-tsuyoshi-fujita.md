@@ -2,7 +2,6 @@
 id: 8q7wxx64
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-feature-match-tomohide-sasakawa-vs-tsuyoshi-fujita
 title: 'Round 14 Feature Match: Tomohide Sasakawa vs. Tsuyoshi Fujita'
 published: null
 column_slug: event-coverage

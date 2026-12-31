@@ -2,7 +2,6 @@
 id: kdnzw85c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-tom-swan-vs-alan-comer
 title: 'Semifinals: Tom Swan vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4mq4dkp1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/martinez-salvages-victory-in-guadalajara
 title: Martinez Salvages Victory in Guadalajara
 published: null
 column_slug: event-coverage

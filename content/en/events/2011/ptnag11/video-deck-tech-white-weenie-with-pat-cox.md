@@ -2,7 +2,6 @@
 id: 50xxg3pt
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-deck-tech-white-weenie-with-pat-cox
 title: 'Video Deck Tech: White Weenie with Pat Cox'
 published: '2011-06-11'
 column_slug: null

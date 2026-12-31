@@ -2,7 +2,6 @@
 id: 5ncnpwtw
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/grand-prix-nagoya-live-coverage
 title: Grand Prix Nagoya Live Coverage
 published: null
 column_slug: null

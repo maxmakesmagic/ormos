@@ -2,7 +2,6 @@
 id: vn15mqt7
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-8-results-by-player-2
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

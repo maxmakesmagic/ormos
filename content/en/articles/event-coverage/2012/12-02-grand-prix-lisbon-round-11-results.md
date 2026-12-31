@@ -2,7 +2,6 @@
 id: zamrrq15
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-02-grand-prix-lisbon-round-11-results
 title: Grand Prix Lisbon Round 11 Results
 published: '2012-12-02'
 column_slug: event-coverage

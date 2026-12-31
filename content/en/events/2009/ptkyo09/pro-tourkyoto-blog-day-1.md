@@ -2,7 +2,6 @@
 id: pa240nwc
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/pro-tourkyoto-blog-day-1
 title: 'Pro Tour–Kyoto Blog: Day 1'
 published: null
 column_slug: null

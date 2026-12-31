@@ -2,7 +2,6 @@
 id: zp2mspvm
 kind: event
 lang: en
-path: /en/events/2015/gppra15/semifinals-eliott-boussaud-vs-hannes-kerem
 title: 'Semifinals: Eliott Boussaud vs. Hannes Kerem'
 published: '2015-08-30'
 column_slug: null

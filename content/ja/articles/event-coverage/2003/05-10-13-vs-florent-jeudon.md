@@ -2,7 +2,6 @@
 id: t0z3488r
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-13-vs-florent-jeudon
 title: 'ラウンド 13: 大礒正嗣 vs Florent Jeudon'
 published: '2003-05-10'
 column_slug: event-coverage

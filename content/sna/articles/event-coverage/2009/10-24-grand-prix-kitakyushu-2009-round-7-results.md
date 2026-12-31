@@ -2,7 +2,6 @@
 id: a1rr0vfd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/10-24-grand-prix-kitakyushu-2009-round-7-results
 title: 'Grand Prix Kitakyushu 2009: Round 7 Results'
 published: '2009-10-24'
 column_slug: event-coverage

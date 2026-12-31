@@ -2,7 +2,6 @@
 id: mbehnwcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-kaissa-kalamarias-kalamaria-greece
 title: 'Scars of Mirrodin Game Day: Kaissa Kalamarias, Kalamaria, Greece'
 published: '2010-11-01'
 column_slug: event-coverage

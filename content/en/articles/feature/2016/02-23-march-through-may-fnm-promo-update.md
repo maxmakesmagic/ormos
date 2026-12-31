@@ -2,7 +2,6 @@
 id: sjckbz4d
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-23-march-through-may-fnm-promo-update
 title: March through May FNM Promo Update
 published: '2016-02-23'
 column_slug: feature

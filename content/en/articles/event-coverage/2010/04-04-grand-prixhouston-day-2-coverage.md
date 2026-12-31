@@ -2,7 +2,6 @@
 id: 62x6qmzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-04-grand-prixhouston-day-2-coverage
 title: 'Grand Prix–Houston: Day 2 Coverage'
 published: '2010-04-04'
 column_slug: event-coverage

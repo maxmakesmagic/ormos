@@ -2,7 +2,6 @@
 id: rj6f7td3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-8-standings-by-player-3
 title: Round 8 Standings (by Player)
 published: null
 column_slug: event-coverage

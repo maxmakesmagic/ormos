@@ -2,7 +2,6 @@
 id: 3mda30xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shiels-stands-alone-in-dallas
 title: Shiels Stands Alone in Dallas
 published: null
 column_slug: event-coverage

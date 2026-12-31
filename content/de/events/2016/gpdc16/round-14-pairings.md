@@ -2,7 +2,6 @@
 id: 6zb094x0
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-03-14'
 column_slug: null

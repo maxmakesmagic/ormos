@@ -2,7 +2,6 @@
 id: cdprx0na
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-19-so-much-love
 title: 'Round 19: So Much Love'
 published: null
 column_slug: null

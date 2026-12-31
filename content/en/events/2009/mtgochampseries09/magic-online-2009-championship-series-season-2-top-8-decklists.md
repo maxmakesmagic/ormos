@@ -2,7 +2,6 @@
 id: an4a8mg6
 kind: event
 lang: en
-path: /en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-top-8-decklists
 title: 'Magic Online 2009 Championship Series: Season 2 Top 8 Decklists'
 published: null
 column_slug: null

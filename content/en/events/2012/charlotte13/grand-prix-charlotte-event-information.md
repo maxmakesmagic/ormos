@@ -2,7 +2,6 @@
 id: f186ybj4
 kind: event
 lang: en
-path: /en/events/2012/charlotte13/grand-prix-charlotte-event-information
 title: Grand Prix Charlotte Event Information
 published: null
 column_slug: null

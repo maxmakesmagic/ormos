@@ -2,7 +2,6 @@
 id: 3ncc8v57
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-10
 title: Pairings Round 10
 published: '2008-11-27'
 column_slug: null

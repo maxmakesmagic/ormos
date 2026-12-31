@@ -2,7 +2,6 @@
 id: fyywenzk
 kind: event
 lang: en
-path: /en/events/2007/kualalumpur08-qualifiers/fyywenzk
 title: '-'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6m81t1f7
 kind: event
 lang: en
-path: /en/events/2004/nagoya04/grand-prix-nagoya-artist-heather-hudson
 title: Grand Prix Nagoya Artist - Heather Hudson
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: thwmnwq8
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-08-eldritch-moon-artweek-2
 title: Eldritch Moon Art—Week 2
 published: '2016-07-08'
 column_slug: feature

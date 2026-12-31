@@ -2,7 +2,6 @@
 id: td6abynr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/03-30-nuts-bolts-the-three-stages-of-design
 title: 'Nuts & Bolts: The Three Stages of Design'
 published: '2015-03-30'
 column_slug: makingmagic

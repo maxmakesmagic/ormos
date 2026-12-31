@@ -2,7 +2,6 @@
 id: g3ta6238
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/01-28-bringing-kamigawa-neon-dynasty-designs-to-life
 title: 'Bringing Kamigawa: Neon Dynasty Designs to Life'
 published: '2022-01-28'
 column_slug: card-preview

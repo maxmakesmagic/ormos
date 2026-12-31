@@ -2,7 +2,6 @@
 id: 485xcxp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-31-round-8-pairings
 title: Round 8 Pairings
 published: '2005-07-31'
 column_slug: event-coverage

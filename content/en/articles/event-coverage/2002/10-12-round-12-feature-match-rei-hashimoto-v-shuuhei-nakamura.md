@@ -2,7 +2,6 @@
 id: bxzk3w2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-12-feature-match-rei-hashimoto-v-shuuhei-nakamura
 title: 'Round 12 Feature Match: Rei Hashimoto v. Shuuhei Nakamura'
 published: '2002-10-12'
 column_slug: event-coverage

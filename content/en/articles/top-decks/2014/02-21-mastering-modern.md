@@ -2,7 +2,6 @@
 id: kz72t14s
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-21-mastering-modern
 title: Mastering Modern
 published: '2014-02-21'
 column_slug: top-decks

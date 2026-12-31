@@ -2,7 +2,6 @@
 id: e1fjtswp
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-05-07'
 column_slug: null

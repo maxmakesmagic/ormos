@@ -2,7 +2,6 @@
 id: x7w9e2xk
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-10-29'
 column_slug: null

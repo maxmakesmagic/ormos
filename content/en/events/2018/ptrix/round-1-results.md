@@ -2,7 +2,6 @@
 id: h2095aj8
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-1-results
 title: Round 1 Results
 published: '2018-02-02'
 column_slug: null

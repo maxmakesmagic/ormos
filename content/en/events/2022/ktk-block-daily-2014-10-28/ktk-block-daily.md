@@ -2,7 +2,6 @@
 id: pckzjh1g
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2014-10-28/ktk-block-daily
 title: KTK Block Daily
 published: '2014-10-28'
 column_slug: null

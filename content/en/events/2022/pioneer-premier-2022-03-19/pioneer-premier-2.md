@@ -2,7 +2,6 @@
 id: tm84x97x
 kind: event
 lang: en
-path: /en/events/2022/pioneer-premier-2022-03-19/pioneer-premier-2
 title: Pioneer Premier
 published: '2022-03-19'
 column_slug: null

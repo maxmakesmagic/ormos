@@ -2,7 +2,6 @@
 id: r0dw2125
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-03-18'
 column_slug: null

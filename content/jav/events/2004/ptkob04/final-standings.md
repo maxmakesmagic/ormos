@@ -2,7 +2,6 @@
 id: sq8kyr4z
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/final-standings
 title: Final Standings
 published: null
 column_slug: null

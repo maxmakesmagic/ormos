@@ -2,7 +2,6 @@
 id: hqgq58e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-semifinals-drip-drip-droplet-antonino-de-rosa-vs-michael-patnik
 title: 'Semifinals: Drip, Drip, Droplet:Antonino De Rosa vs. Michael Patnik'
 published: '2005-08-14'
 column_slug: event-coverage

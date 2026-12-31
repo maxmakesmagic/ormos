@@ -2,7 +2,6 @@
 id: trwj17rw
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/07-31-once-a-spawn-a-time
 title: Once a Spawn a Time
 published: '2008-07-31'
 column_slug: houseofcards

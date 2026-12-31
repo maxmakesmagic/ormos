@@ -2,7 +2,6 @@
 id: 00g0wmp3
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/day-one-wrap-up
 title: 'Day One: Wrap-Up'
 published: null
 column_slug: null

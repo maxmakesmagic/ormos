@@ -2,7 +2,6 @@
 id: 6bc1tnn3
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-standings-round-1
 title: 'Green Bracket: Standings Round 1'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fa10fy8d
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/final-standings
 title: Final Standings
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5tqpeefq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-final-standings
 title: Grand Prix Melbourne Final Standings
 published: '2012-03-30'
 column_slug: event-coverage

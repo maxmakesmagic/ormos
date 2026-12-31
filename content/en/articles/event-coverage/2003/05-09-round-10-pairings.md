@@ -2,7 +2,6 @@
 id: rb8x1gtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-10-pairings
 title: Round 10 Pairings
 published: '2003-05-09'
 column_slug: event-coverage

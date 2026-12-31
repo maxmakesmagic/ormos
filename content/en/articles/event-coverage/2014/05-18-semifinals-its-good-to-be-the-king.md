@@ -2,7 +2,6 @@
 id: h2mvtfsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-semifinals-its-good-to-be-the-king
 title: 'Semifinals: It''s Good to Be the King'
 published: '2014-05-18'
 column_slug: event-coverage

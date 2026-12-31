@@ -2,7 +2,6 @@
 id: d48znda6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-deck-tech-hsias-monstrosity
 title: 'Deck Tech: Hsia''s Monstrosity'
 published: '2002-07-14'
 column_slug: event-coverage

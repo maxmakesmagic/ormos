@@ -2,7 +2,6 @@
 id: kp4ep7wc
 kind: article
 lang: en
-path: /en/articles/academy/2007/07-28-introduction-to-innovation
 title: Introduction to Innovation
 published: '2007-07-28'
 column_slug: academy

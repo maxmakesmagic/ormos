@@ -2,7 +2,6 @@
 id: hg3ppcq4
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-04-prerelease-done-right
 title: Prerelease Done Right
 published: '2015-08-04'
 column_slug: feature

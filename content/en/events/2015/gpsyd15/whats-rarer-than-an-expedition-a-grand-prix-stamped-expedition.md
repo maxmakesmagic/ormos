@@ -2,7 +2,6 @@
 id: grj42yz7
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/whats-rarer-than-an-expedition-a-grand-prix-stamped-expedition
 title: What’s rarer than an Expedition? A Grand Prix STAMPED Expedition!
 published: '2015-10-11'
 column_slug: null

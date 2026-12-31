@@ -2,7 +2,6 @@
 id: 88cv7yjt
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/09-24-a-mana-saved-is-a-mana-earned
 title: A Mana Saved is a Mana Earned
 published: '2009-09-24'
 column_slug: top-decks

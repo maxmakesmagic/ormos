@@ -2,7 +2,6 @@
 id: ymrv6z54
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

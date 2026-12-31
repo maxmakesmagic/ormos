@@ -2,7 +2,6 @@
 id: 7nmyax0j
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-09-pro-touramsterdam-event-information
 title: Pro Tour–Amsterdam Event Information
 published: '2010-07-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7qh3x1fb
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-06-marwyn-the-nurturer
 title: Marwyn, the Nurturer
 published: '2018-04-06'
 column_slug: card-preview

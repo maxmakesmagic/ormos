@@ -2,7 +2,6 @@
 id: wjxsmwty
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-fresh-faces
 title: Feature Fresh Faces
 published: '2011-09-03'
 column_slug: feature

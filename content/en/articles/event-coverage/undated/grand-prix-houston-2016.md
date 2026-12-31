@@ -2,7 +2,6 @@
 id: sd5srnxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-houston-2016
 title: GRAND PRIX HOUSTON 2016
 published: null
 column_slug: event-coverage

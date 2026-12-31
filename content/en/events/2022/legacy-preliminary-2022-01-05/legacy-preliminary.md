@@ -2,7 +2,6 @@
 id: 5x9pcaqr
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-01-05/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-01-05'
 column_slug: null

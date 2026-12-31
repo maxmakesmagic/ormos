@@ -2,7 +2,6 @@
 id: ehf0sy1n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-7-vs
 title: 'Round 7: 堂山剛志 vs. 森勝洋'
 published: '2000-01-01'
 column_slug: event-coverage

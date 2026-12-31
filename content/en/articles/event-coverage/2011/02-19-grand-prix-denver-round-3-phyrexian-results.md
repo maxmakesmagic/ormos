@@ -2,7 +2,6 @@
 id: eggvcqxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-3-phyrexian-results
 title: Grand Prix Denver Round 3 Phyrexian Results
 published: '2011-02-19'
 column_slug: event-coverage

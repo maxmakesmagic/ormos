@@ -2,7 +2,6 @@
 id: m4adapbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2006-05-05'
 column_slug: event-coverage

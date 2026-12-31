@@ -2,7 +2,6 @@
 id: 86h1hq5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-feature-top-8-decklists
 title: 'Pro Tour–Berlin Feature: Top 8 Decklists'
 published: '2008-11-01'
 column_slug: event-coverage

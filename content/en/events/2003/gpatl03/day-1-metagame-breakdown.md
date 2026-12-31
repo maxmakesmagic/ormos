@@ -2,7 +2,6 @@
 id: qeb87t63
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/day-1-metagame-breakdown
 title: Day 1 Metagame Breakdown
 published: null
 column_slug: null

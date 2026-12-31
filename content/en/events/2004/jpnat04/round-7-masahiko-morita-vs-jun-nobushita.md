@@ -2,7 +2,6 @@
 id: 8pqxk281
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-7-masahiko-morita-vs-jun-nobushita
 title: 'Round 7: Masahiko Morita vs. Jun Nobushita'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s5z3wg5x
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-08-28'
 column_slug: null

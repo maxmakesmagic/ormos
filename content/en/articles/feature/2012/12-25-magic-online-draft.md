@@ -2,7 +2,6 @@
 id: 1q35ntkb
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-25-magic-online-draft
 title: Magic Online Draft
 published: '2012-12-25'
 column_slug: feature

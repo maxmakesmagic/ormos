@@ -2,7 +2,6 @@
 id: bcrkspqz
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-14-standings
 title: Round 14 Standings
 published: '2008-08-02'
 column_slug: event-coverage

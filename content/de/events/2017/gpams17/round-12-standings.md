@@ -2,7 +2,6 @@
 id: a3f3kk7t
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-06-04'
 column_slug: null

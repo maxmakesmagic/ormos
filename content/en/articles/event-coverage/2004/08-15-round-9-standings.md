@@ -2,7 +2,6 @@
 id: b3km3ej7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-9-standings
 title: Round 9 Standings
 published: '2004-08-15'
 column_slug: event-coverage

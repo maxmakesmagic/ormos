@@ -2,7 +2,6 @@
 id: zb8kzc0h
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

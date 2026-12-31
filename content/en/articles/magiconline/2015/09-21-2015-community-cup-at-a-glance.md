@@ -2,7 +2,6 @@
 id: 7y57jvv9
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-21-2015-community-cup-at-a-glance
 title: 2015 Community Cup At-A-Glance
 published: '2015-09-21'
 column_slug: magiconline

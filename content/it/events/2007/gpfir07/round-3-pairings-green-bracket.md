@@ -2,7 +2,6 @@
 id: ekz6nnf8
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-3-pairings-green-bracket
 title: Round 3 Pairings (Green Bracket)
 published: null
 column_slug: null

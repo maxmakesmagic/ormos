@@ -2,7 +2,6 @@
 id: nxds3gkf
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-13-standings
 title: Grand Prix Bangkok Round 13 Standings
 published: '2013-06-23'
 column_slug: null

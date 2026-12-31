@@ -2,7 +2,6 @@
 id: vhxjtxc1
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-01-03/pauper-challenge
 title: Pauper Challenge
 published: '2021-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7n1pmza0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-01-final-standings
 title: Final Standings
 published: '2007-07-01'
 column_slug: event-coverage

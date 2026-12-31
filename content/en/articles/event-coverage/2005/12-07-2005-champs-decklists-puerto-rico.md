@@ -2,7 +2,6 @@
 id: ykjt9yc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-07-2005-champs-decklists-puerto-rico
 title: '2005 Champs Decklists: Puerto Rico'
 published: '2005-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z54prp9j
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-11-11/legacy-challenge
 title: Legacy Challenge
 published: '2019-11-11'
 column_slug: null

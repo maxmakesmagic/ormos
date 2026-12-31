@@ -2,7 +2,6 @@
 id: fqp4hwf2
 kind: article
 lang: en
-path: /en/articles/play-design/2018/08-03-first-look-core-set-2019-future-future-league
 title: 'First Look: Core Set 2019 Future Future League'
 published: '2018-08-03'
 column_slug: play-design

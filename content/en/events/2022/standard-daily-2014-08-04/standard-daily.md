@@ -2,7 +2,6 @@
 id: cgc3sr9p
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-08-04/standard-daily
 title: Standard Daily
 published: '2014-08-04'
 column_slug: null

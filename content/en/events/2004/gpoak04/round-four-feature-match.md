@@ -2,7 +2,6 @@
 id: pbmkbr14
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-four-feature-match
 title: 'Round Four Feature Match:'
 published: null
 column_slug: null

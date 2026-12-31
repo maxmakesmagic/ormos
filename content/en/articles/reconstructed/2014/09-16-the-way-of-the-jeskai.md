@@ -2,7 +2,6 @@
 id: zec1feee
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/09-16-the-way-of-the-jeskai
 title: The Way of the Jeskai
 published: '2014-09-16'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 4cnpvy4z
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-05-31'
 column_slug: null

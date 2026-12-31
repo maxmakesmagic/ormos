@@ -2,7 +2,6 @@
 id: x890p73c
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2020-11-29/standard-challenge
 title: Standard Challenge
 published: '2020-11-29'
 column_slug: null

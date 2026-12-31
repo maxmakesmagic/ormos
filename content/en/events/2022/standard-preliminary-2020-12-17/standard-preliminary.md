@@ -2,7 +2,6 @@
 id: yqv2qc7c
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-12-17/standard-preliminary
 title: Standard Preliminary
 published: '2020-12-17'
 column_slug: null

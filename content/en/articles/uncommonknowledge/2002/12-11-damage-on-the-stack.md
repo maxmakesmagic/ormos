@@ -2,7 +2,6 @@
 id: wbbscevg
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/12-11-damage-on-the-stack
 title: Damage on the Stack
 published: '2002-12-11'
 column_slug: uncommonknowledge

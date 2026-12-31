@@ -2,7 +2,6 @@
 id: kpvy9b6p
 kind: event
 lang: en
-path: /en/events/2011/philadelphia11ptq/pro-tour-philadelphia-qualifier-season-top-8-standard-deck-lists-33
 title: 'Pro Tour Philadelphia Qualifier Season: Top 8 Standard Deck Lists'
 published: null
 column_slug: null

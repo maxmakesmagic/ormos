@@ -2,7 +2,6 @@
 id: fhtg1smm
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-22-fantasy-pro-tour-gatecrash-results
 title: Fantasy Pro Tour Gatecrash Results
 published: '2013-02-22'
 column_slug: arcana

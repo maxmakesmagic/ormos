@@ -2,7 +2,6 @@
 id: qeeneeh6
 kind: event
 lang: en
-path: /en/events/2005/mi05/maher-stands-tall-in-auction-action
 title: Maher Stands Tall in Auction Action
 published: null
 column_slug: null

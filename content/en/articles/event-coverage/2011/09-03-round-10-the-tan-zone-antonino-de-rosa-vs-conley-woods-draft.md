@@ -2,7 +2,6 @@
 id: ppm7n55c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-10-the-tan-zone-antonino-de-rosa-vs-conley-woods-draft
 title: 'Round 10: The Tan Zone Antonino De Rosa vs. Conley Woods (Draft)'
 published: '2011-09-03'
 column_slug: event-coverage

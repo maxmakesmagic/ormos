@@ -2,7 +2,6 @@
 id: qhk4z9z9
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-28-quick-question-favorite-eternal-masters-cards
 title: 'Quick Question: Favorite Eternal Masters Cards'
 published: '2016-05-28'
 column_slug: event-coverage

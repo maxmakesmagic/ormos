@@ -2,7 +2,6 @@
 id: qy67xhcd
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-25-the-march-25-2016-update
 title: The March 25, 2016 Update
 published: '2016-03-25'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: w5s923xa
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-09-wallpaper-of-the-week-leviathan
 title: 'Wallpaper of the Week: Leviathan'
 published: '2004-07-09'
 column_slug: arcana

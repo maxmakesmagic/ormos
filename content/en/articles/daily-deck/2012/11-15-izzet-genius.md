@@ -2,7 +2,6 @@
 id: wx735gah
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-15-izzet-genius
 title: Izzet? Genius!
 published: '2012-11-15'
 column_slug: daily-deck

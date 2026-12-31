@@ -2,7 +2,6 @@
 id: s04h0dvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-12-results
 title: Round 12 Results
 published: '2007-03-03'
 column_slug: event-coverage

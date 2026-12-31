@@ -2,7 +2,6 @@
 id: 2wp5386n
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-11-rise-of-the-eldrazi-fat-pack-2
 title: Rise of the Eldrazi Fat Pack
 published: '2010-03-11'
 column_slug: arcana

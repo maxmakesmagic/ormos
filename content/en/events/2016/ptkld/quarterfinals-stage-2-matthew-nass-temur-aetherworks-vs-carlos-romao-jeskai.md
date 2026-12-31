@@ -2,7 +2,6 @@
 id: gtv61m8w
 kind: event
 lang: en
-path: /en/events/2016/ptkld/quarterfinals-stage-2-matthew-nass-temur-aetherworks-vs-carlos-romao-jeskai
 title: 'Quarterfinals Stage 2: Matthew Nass (Temur Aetherworks) vs. Carlos Romao (Jeskai
   Control)'
 published: '2016-10-16'

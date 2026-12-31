@@ -2,7 +2,6 @@
 id: n7a8sk3h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-18-now-thats-what-i-call-grixis
 title: Now That's What I Call Grixis!
 published: '2012-07-18'
 column_slug: daily-deck

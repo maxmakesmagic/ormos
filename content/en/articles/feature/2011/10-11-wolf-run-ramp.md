@@ -2,7 +2,6 @@
 id: qefryd4h
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-11-wolf-run-ramp
 title: Wolf Run Ramp
 published: '2011-10-11'
 column_slug: feature

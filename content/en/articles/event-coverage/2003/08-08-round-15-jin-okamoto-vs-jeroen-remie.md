@@ -2,7 +2,6 @@
 id: mtr5khbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-15-jin-okamoto-vs-jeroen-remie
 title: 'Round 15: Jin Okamoto vs. Jeroen Remie'
 published: '2003-08-08'
 column_slug: event-coverage

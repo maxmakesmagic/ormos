@@ -2,7 +2,6 @@
 id: 84019d1h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-10-results
 title: Grand Prix San Jose Round 10 Results
 published: '2012-10-13'
 column_slug: event-coverage

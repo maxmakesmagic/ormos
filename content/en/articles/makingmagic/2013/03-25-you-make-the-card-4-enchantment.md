@@ -2,7 +2,6 @@
 id: bawmg2w8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-25-you-make-the-card-4-enchantment
 title: You Make the Card 4 - Enchantment
 published: '2013-03-25'
 column_slug: makingmagic

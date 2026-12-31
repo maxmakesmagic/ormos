@@ -2,7 +2,6 @@
 id: 16bprjcq
 kind: deck
 lang: en
-path: /en/decks/24-27-point-standard-decklists-16bprjcq
 title: 24-27 Point Standard Decklists
 published: 2015-10-18
 event_code: null

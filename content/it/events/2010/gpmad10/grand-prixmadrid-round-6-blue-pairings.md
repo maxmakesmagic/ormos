@@ -2,7 +2,6 @@
 id: jre8dbbb
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-6-blue-pairings
 title: 'Grand Prix–Madrid: Round 6 Blue Pairings'
 published: '2010-02-27'
 column_slug: null

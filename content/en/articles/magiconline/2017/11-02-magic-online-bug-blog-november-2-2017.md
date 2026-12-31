@@ -2,7 +2,6 @@
 id: rgwp77n3
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/11-02-magic-online-bug-blog-november-2-2017
 title: Magic Online Bug Blog November 2, 2017
 published: '2017-11-02'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: gz5mqhk0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-13-results
 title: Grand Prix Taipei Round 13 Results
 published: '2012-11-25'
 column_slug: event-coverage

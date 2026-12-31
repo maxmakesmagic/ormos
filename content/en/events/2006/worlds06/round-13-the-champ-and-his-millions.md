@@ -2,7 +2,6 @@
 id: 34j5mb22
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-13-the-champ-and-his-millions
 title: 'Round 13: The Champ and His Millions'
 published: null
 column_slug: null

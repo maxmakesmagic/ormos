@@ -2,7 +2,6 @@
 id: 3sjty649
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/08-31-the-eternals
 title: The Eternals
 published: '2007-08-31'
 column_slug: theweekthatwas

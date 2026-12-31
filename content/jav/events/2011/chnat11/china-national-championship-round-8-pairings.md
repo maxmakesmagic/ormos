@@ -2,7 +2,6 @@
 id: bt5pypr8
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-8-pairings
 title: China National Championship Round 8 Pairings
 published: '2011-07-01'
 column_slug: null

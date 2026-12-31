@@ -2,7 +2,6 @@
 id: xatk07wz
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-25-round-14-results
 title: Round 14 Results
 published: '2002-08-25'
 column_slug: event-coverage

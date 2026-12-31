@@ -2,7 +2,6 @@
 id: 2xs6qf1n
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/02-02-how-to-build-like-a-pro
 title: How to Build Like a Pro
 published: '2016-02-02'
 column_slug: how-to-build

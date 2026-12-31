@@ -2,7 +2,6 @@
 id: bhb18v4d
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-20-throne-of-eldraine-release-notes
 title: Throne of Eldraine Release Notes
 published: '2019-09-20'
 column_slug: feature

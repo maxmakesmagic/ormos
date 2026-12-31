@@ -2,7 +2,6 @@
 id: st6ax2bd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-8-results
 title: Grand Prix Valencia 2013 Round 8 Results
 published: '2013-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6ee8n509
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/semifinals-fabio-ancelmo-vs-marcos-paulo-de-jesus-freitas
 title: 'Semifinals: Fabio Ancelmo vs Marcos Paulo De Jesus Freitas'
 published: '2015-06-28'
 column_slug: null

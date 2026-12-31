@@ -2,7 +2,6 @@
 id: g33m5e2s
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-06-26'
 column_slug: null

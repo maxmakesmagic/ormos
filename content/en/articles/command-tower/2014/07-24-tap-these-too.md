@@ -2,7 +2,6 @@
 id: 70g8e8z4
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/07-24-tap-these-too
 title: Tap These Too
 published: '2014-07-24'
 column_slug: command-tower

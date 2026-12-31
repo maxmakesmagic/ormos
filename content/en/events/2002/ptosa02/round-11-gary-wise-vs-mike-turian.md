@@ -2,7 +2,6 @@
 id: 5nx8hxka
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-11-gary-wise-vs-mike-turian
 title: 'Round 11: Gary Wise vs. Mike Turian'
 published: null
 column_slug: null

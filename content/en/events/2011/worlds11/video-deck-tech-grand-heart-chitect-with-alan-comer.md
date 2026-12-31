@@ -2,7 +2,6 @@
 id: s5bvkm9g
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-grand-heart-chitect-with-alan-comer
 title: 'Video Deck Tech: Grand Heart-chitect with Alan Comer'
 published: '2011-11-17'
 column_slug: null

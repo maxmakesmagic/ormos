@@ -2,7 +2,6 @@
 id: ar8zed8f
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/04-15-looking-ahead
 title: Looking Ahead
 published: '2004-04-15'
 column_slug: weekinreview

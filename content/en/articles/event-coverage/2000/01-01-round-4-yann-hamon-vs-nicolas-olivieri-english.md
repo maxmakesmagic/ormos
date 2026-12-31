@@ -2,7 +2,6 @@
 id: 4x46b0gz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-yann-hamon-vs-nicolas-olivieri-english
 title: Round 4 - Yann Hamon vs. Nicolas Olivieri (English)
 published: '2000-01-01'
 column_slug: event-coverage

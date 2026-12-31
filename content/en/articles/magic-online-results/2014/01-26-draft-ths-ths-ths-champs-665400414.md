@@ -2,7 +2,6 @@
 id: jma1dwq9
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-26-draft-ths-ths-ths-champs-665400414
 title: 'Draft THS THS THS Champs #665400414'
 published: '2014-01-26'
 column_slug: magic-online-results

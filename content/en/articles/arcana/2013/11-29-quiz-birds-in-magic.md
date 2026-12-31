@@ -2,7 +2,6 @@
 id: xh3kn9p4
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-29-quiz-birds-in-magic
 title: 'Quiz: Birds in Magic'
 published: '2013-11-29'
 column_slug: arcana

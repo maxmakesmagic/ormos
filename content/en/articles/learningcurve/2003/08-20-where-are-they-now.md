@@ -2,7 +2,6 @@
 id: 1crz4t4c
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/08-20-where-are-they-now
 title: Where Are They Now?
 published: '2003-08-20'
 column_slug: learningcurve

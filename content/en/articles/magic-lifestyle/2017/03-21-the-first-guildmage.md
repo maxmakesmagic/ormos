@@ -2,7 +2,6 @@
 id: nb154qd8
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2017/03-21-the-first-guildmage
 title: The First Guildmage
 published: '2017-03-21'
 column_slug: magic-lifestyle

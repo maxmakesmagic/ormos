@@ -2,7 +2,6 @@
 id: eaq42vj2
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-3-green-results
 title: Grand Prix-Florence Round 3 Green Results
 published: '2010-11-27'
 column_slug: null

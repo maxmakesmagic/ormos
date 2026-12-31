@@ -2,7 +2,6 @@
 id: w6mdaq0w
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-14-wallpaper-of-the-week-elspeth-knight-errant
 title: 'Wallpaper of the Week: Elspeth, Knight-Errant'
 published: '2008-11-14'
 column_slug: feature

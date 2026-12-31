@@ -2,7 +2,6 @@
 id: 6s9kayxz
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-1-results
 title: Round 1 Results
 published: '2018-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wcr239xj
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/jace-round-9-results
 title: JACE ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

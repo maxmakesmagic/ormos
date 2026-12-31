@@ -2,7 +2,6 @@
 id: zv01g4q8
 kind: event
 lang: en
-path: /en/events/2012/boston12/grand-prix-boston-worcester-2012-trials
 title: Grand Prix Boston-Worcester 2012 Trials
 published: null
 column_slug: null

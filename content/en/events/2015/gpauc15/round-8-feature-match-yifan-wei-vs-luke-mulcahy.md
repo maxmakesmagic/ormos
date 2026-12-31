@@ -2,7 +2,6 @@
 id: wd86hw2r
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-8-feature-match-yifan-wei-vs-luke-mulcahy
 title: 'Round 8 Feature Match: Yifan Wei vs. Luke Mulcahy'
 published: '2015-03-14'
 column_slug: null

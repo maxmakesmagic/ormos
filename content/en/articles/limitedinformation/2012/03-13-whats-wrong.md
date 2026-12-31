@@ -2,7 +2,6 @@
 id: e7zfsvva
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/03-13-whats-wrong
 title: What's Wrong?
 published: '2012-03-13'
 column_slug: limitedinformation

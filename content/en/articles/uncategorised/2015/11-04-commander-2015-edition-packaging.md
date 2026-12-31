@@ -2,7 +2,6 @@
 id: pv9r1gew
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/11-04-commander-2015-edition-packaging
 title: Commander (2015 Edition) Packaging
 published: '2015-11-04'
 column_slug: uncategorised

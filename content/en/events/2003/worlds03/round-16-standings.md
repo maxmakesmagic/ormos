@@ -2,7 +2,6 @@
 id: 02ajwqhj
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

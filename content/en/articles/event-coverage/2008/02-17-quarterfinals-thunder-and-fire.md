@@ -2,7 +2,6 @@
 id: m3246qtt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-17-quarterfinals-thunder-and-fire
 title: 'Quarterfinals: Thunder and Fire'
 published: '2008-02-17'
 column_slug: event-coverage

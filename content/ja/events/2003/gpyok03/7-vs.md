@@ -2,7 +2,6 @@
 id: p3znwp7n
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/7-vs
 title: 'ラウンド 7: 長岡 崇之 vs. 林 眞右'
 published: null
 column_slug: null

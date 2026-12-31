@@ -2,7 +2,6 @@
 id: 5d25bwyh
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/07-08-nissa-vastwood-seer
 title: Nissa, Vastwood Seer
 published: '2015-07-08'
 column_slug: wallpapers

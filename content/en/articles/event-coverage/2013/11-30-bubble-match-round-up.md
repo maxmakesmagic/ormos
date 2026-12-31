@@ -2,7 +2,6 @@
 id: v5ests57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-bubble-match-round-up
 title: Bubble Match Round-Up
 published: '2013-11-30'
 column_slug: event-coverage

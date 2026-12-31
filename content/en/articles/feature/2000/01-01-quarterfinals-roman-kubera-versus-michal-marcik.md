@@ -2,7 +2,6 @@
 id: dzmjtx2m
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-roman-kubera-versus-michal-marcik
 title: Quarterfinals - Roman Kubera versus Michal Marcik
 published: '2000-01-01'
 column_slug: feature

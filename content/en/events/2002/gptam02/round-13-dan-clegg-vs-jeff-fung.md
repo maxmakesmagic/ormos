@@ -2,7 +2,6 @@
 id: q25gng1d
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-13-dan-clegg-vs-jeff-fung
 title: 'Round 13: Dan Clegg vs. Jeff Fung'
 published: null
 column_slug: null

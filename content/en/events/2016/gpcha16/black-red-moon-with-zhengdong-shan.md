@@ -2,7 +2,6 @@
 id: prwf5vhn
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/black-red-moon-with-zhengdong-shan
 title: Black Red Moon with Zhengdong Shan
 published: '2016-05-22'
 column_slug: null

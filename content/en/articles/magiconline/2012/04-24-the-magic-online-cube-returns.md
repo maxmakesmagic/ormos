@@ -2,7 +2,6 @@
 id: 2smf335x
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/04-24-the-magic-online-cube-returns
 title: The Magic Online Cube Returns!
 published: '2012-04-24'
 column_slug: magiconline

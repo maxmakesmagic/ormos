@@ -2,7 +2,6 @@
 id: hc492njy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-11-standings
 title: Round 11 Standings
 published: '2008-08-16'
 column_slug: event-coverage

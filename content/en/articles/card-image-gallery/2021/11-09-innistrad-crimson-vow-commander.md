@@ -2,7 +2,6 @@
 id: 9j1gx3af
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/11-09-innistrad-crimson-vow-commander
 title: 'Innistrad: Crimson Vow Commander'
 published: '2021-11-09'
 column_slug: card-image-gallery

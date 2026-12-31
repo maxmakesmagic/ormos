@@ -2,7 +2,6 @@
 id: a88vm0fg
 kind: event
 lang: en
-path: /en/events/2006/lille05/grand-prix-lille
 title: Grand Prix - Lille
 published: null
 column_slug: null

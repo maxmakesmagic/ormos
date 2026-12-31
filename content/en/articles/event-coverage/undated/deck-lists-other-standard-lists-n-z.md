@@ -2,7 +2,6 @@
 id: nf2vd0ew
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/deck-lists-other-standard-lists-n-z
 title: 'Deck Lists: Other Standard Lists N-Z'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tjfnecez
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: null
 column_slug: null

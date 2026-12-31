@@ -2,7 +2,6 @@
 id: cbt2y6dv
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-03-09/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-03-09'
 column_slug: null

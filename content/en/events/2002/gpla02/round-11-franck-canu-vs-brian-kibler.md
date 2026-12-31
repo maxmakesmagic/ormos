@@ -2,7 +2,6 @@
 id: ygz0evc7
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-11-franck-canu-vs-brian-kibler
 title: 'Round 11: Franck Canu vs. Brian Kibler'
 published: null
 column_slug: null

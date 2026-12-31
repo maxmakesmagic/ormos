@@ -2,7 +2,6 @@
 id: dmx58gex
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-16-the-june-16-2016-update
 title: The June 16, 2016 update
 published: '2016-06-16'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: tf5592x9
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

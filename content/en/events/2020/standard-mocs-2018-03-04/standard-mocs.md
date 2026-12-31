@@ -2,7 +2,6 @@
 id: kz77kh5a
 kind: event
 lang: en
-path: /en/events/2020/standard-mocs-2018-03-04/standard-mocs
 title: Standard MOCS
 published: '2018-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bavday5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-jon-finkel-vs-antoine-ruel
 title: 'Round 14: Jon Finkel vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 05cyxga6
 kind: event
 lang: de
-path: /de/events/2013/gpsd13/grand-prix-san-diego-round-11-results
 title: Grand Prix San Diego Round 11 Results
 published: '2013-03-17'
 column_slug: null

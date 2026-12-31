@@ -2,7 +2,6 @@
 id: mtz5hz32
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/05-13-isd-block-constructed-daily-384511912
 title: 'ISD Block Constructed Daily #384511912'
 published: '2012-05-13'
 column_slug: magic-online-results

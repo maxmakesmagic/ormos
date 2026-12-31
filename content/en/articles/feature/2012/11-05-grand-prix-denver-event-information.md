@@ -2,7 +2,6 @@
 id: ekfd8000
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-05-grand-prix-denver-event-information
 title: Grand Prix Denver Event Information
 published: '2012-11-05'
 column_slug: feature

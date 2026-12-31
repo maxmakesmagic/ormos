@@ -2,7 +2,6 @@
 id: s4e5w58s
 kind: event
 lang: tgl
-path: /tgl/events/2009/honolulu09-japan/pro-tour-honolulu-2009-qualifiers
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: null
 column_slug: null

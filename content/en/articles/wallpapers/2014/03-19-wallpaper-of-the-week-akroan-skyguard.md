@@ -2,7 +2,6 @@
 id: 87snqa4z
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-19-wallpaper-of-the-week-akroan-skyguard
 title: 'Wallpaper of the Week: Akroan Skyguard'
 published: '2014-03-19'
 column_slug: wallpapers

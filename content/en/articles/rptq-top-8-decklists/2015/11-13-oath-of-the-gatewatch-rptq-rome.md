@@ -2,7 +2,6 @@
 id: ac3z9nxe
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-13-oath-of-the-gatewatch-rptq-rome
 title: Oath of the Gatewatch RPTQ Rome
 published: '2015-11-13'
 column_slug: rptq-top-8-decklists

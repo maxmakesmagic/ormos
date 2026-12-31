@@ -2,7 +2,6 @@
 id: m8yn1w9n
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/quarterfinals-germany-vs-slovakia
 title: 'Quarterfinals: Germany vs. Slovakia'
 published: '2017-12-03'
 column_slug: null

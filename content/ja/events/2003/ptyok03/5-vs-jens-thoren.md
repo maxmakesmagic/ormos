@@ -2,7 +2,6 @@
 id: 7dzk3bg4
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/5-vs-jens-thoren
 title: 'ラウンド 5: 岡本 尋 vs. Jens Thoren'
 published: null
 column_slug: null

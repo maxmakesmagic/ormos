@@ -2,7 +2,6 @@
 id: w0zj6hvq
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-10-04'
 column_slug: null

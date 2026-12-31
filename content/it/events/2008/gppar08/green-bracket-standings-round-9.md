@@ -2,7 +2,6 @@
 id: 5fpmcphh
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-standings-round-9
 title: 'Green Bracket: Standings Round 9'
 published: '2008-10-18'
 column_slug: null

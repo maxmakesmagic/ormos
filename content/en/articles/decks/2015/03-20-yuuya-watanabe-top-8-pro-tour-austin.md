@@ -2,7 +2,6 @@
 id: y215srxf
 kind: article
 lang: en
-path: /en/articles/decks/2015/03-20-yuuya-watanabe-top-8-pro-tour-austin
 title: Yuuya Watanabe, Top 8 - Pro Tour Austin
 published: '2015-03-20'
 column_slug: decks

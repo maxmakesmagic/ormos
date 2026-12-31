@@ -2,7 +2,6 @@
 id: 45mbey9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-7-noah-boeken-vs-jos-schreurs
 title: 'Round 7: Noah Boeken vs Jos Schreurs'
 published: '2003-04-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 76sgjctx
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/05-01-not-quite-down-the-middle
 title: Not Quite Down the Middle
 published: '2008-05-01'
 column_slug: swimmingwithsharks

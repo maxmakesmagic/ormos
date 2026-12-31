@@ -2,7 +2,6 @@
 id: nz6h6hxe
 kind: event
 lang: en
-path: /en/events/2015/gpind15/cards-on-the-cusp
 title: Cards on the Cusp
 published: '2015-10-31'
 column_slug: null

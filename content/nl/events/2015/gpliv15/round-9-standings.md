@@ -2,7 +2,6 @@
 id: xdf4n1v9
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-03-07'
 column_slug: null

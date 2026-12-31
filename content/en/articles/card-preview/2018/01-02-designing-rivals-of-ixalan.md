@@ -2,7 +2,6 @@
 id: jj72ensr
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/01-02-designing-rivals-of-ixalan
 title: Designing Rivals of Ixalan
 published: '2018-01-02'
 column_slug: card-preview

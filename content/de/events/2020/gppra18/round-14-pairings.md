@@ -2,7 +2,6 @@
 id: e8e15hxb
 kind: event
 lang: de
-path: /de/events/2020/gppra18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-08-24'
 column_slug: null

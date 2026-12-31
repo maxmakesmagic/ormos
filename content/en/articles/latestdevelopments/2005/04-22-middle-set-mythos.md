@@ -2,7 +2,6 @@
 id: bycqsr7d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/04-22-middle-set-mythos
 title: Middle-Set Mythos
 published: '2005-04-22'
 column_slug: latestdevelopments

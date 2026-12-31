@@ -2,7 +2,6 @@
 id: 2bzbkz44
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-1-johan-sadeghpour-sweden-and-dominik-hothow-germany
 title: 'Draft 1: Johan Sadeghpour (Sweden) and Dominik Hothow (Germany)'
 published: '2015-09-02'
 column_slug: event-coverage

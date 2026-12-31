@@ -2,7 +2,6 @@
 id: 7qygmtx5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000semifinals-feature-match
 title: Pro Tour-Los Angeles 2000Semifinals Feature Match
 published: '2000-01-01'
 column_slug: feature

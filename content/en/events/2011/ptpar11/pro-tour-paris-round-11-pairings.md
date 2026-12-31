@@ -2,7 +2,6 @@
 id: w09740h6
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-11-pairings
 title: Pro Tour Paris Round 11 Pairings
 published: '2011-02-11'
 column_slug: null

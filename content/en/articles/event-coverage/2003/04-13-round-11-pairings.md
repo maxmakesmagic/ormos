@@ -2,7 +2,6 @@
 id: 88s0k5kt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-11-pairings
 title: Round 11 Pairings
 published: '2003-04-13'
 column_slug: event-coverage

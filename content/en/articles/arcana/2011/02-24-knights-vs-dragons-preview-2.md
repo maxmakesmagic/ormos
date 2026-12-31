@@ -2,7 +2,6 @@
 id: wg4e86ck
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-24-knights-vs-dragons-preview-2
 title: Knights vs. Dragons Preview!
 published: '2011-02-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c5kqhwcg
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-08-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2022-11-08'
 column_slug: feature

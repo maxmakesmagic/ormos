@@ -2,7 +2,6 @@
 id: 7yzewk40
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-03-11'
 column_slug: null

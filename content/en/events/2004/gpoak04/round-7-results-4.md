@@ -2,7 +2,6 @@
 id: secam3sf
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-7-results-4
 title: Round 7 Results
 published: null
 column_slug: null

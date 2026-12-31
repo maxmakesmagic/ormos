@@ -2,7 +2,6 @@
 id: 9qa71gtv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-03-magic-2014-sample-decks
 title: Magic 2014 Sample Decks
 published: '2013-06-03'
 column_slug: arcana

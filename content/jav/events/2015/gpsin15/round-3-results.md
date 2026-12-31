@@ -2,7 +2,6 @@
 id: pc46cdg6
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-06-27'
 column_slug: null

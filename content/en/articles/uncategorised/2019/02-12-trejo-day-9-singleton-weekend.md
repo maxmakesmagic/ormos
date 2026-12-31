@@ -2,7 +2,6 @@
 id: rnvtk50m
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/02-12-trejo-day-9-singleton-weekend
 title: Trejo & Day[9] Singleton Weekend
 published: '2019-02-12'
 column_slug: uncategorised

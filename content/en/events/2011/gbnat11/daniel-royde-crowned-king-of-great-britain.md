@@ -2,7 +2,6 @@
 id: 5ahwp6h0
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/daniel-royde-crowned-king-of-great-britain
 title: Daniel Royde Crowned King of Great Britain
 published: '2011-08-21'
 column_slug: null

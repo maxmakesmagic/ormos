@@ -2,7 +2,6 @@
 id: c20nv90y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-21-four-turn-fire
 title: Four-Turn Fire
 published: '2012-09-21'
 column_slug: daily-deck

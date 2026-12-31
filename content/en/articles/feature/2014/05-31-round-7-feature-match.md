@@ -2,7 +2,6 @@
 id: a907pxm9
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-round-7-feature-match
 title: ROUND 7 FEATURE MATCH
 published: '2014-05-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gdqdxbw2
 kind: event
 lang: en
-path: /en/events/2021/gpcolumbus19/grand-prix-columbus-2019-final-standings
 title: Grand Prix Columbus 2019 Final Standings
 published: '2019-11-25'
 column_slug: null

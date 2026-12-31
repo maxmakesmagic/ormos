@@ -2,7 +2,6 @@
 id: s71f4kpk
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-16-vs-amiel-tenenbaum
 title: 'Round 16 : 森田 雅彦（大阪） vs. Amiel Tenenbaum（ドイツ）'
 published: null
 column_slug: null

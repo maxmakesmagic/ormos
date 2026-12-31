@@ -2,7 +2,6 @@
 id: 3fh3bmxc
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-08-19/vintage-challenge
 title: Vintage Challenge
 published: '2018-08-19'
 column_slug: null

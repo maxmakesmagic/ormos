@@ -2,7 +2,6 @@
 id: fyb81kja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-15-fresh-faces-eyeing-sunday-slots
 title: 'Round 15: Fresh Faces Eyeing Sunday Slots'
 published: '2005-10-29'
 column_slug: event-coverage

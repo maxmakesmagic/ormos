@@ -2,7 +2,6 @@
 id: wavqwb9t
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2017-12-25/pauper-challenge
 title: Pauper Challenge
 published: '2017-12-25'
 column_slug: null

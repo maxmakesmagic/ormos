@@ -2,7 +2,6 @@
 id: t9jm75d4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-drafting-with-paul-cheon
 title: 'Feature: Drafting with Paul Cheon'
 published: null
 column_slug: event-coverage

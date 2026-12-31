@@ -2,7 +2,6 @@
 id: v0annd74
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-15-grand-prix-brisbane-2011-day-1-blog
 title: Grand Prix Brisbane 2011 Day 1 Blog
 published: '2011-10-15'
 column_slug: event-coverage

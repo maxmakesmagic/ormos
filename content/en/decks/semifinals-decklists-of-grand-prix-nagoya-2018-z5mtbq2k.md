@@ -2,7 +2,6 @@
 id: z5mtbq2k
 kind: deck
 lang: en
-path: /en/decks/semifinals-decklists-of-grand-prix-nagoya-2018-z5mtbq2k
 title: Semifinals Decklists of Grand Prix Nagoya 2018
 published: 2018-10-14
 event_code: null

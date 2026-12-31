@@ -2,7 +2,6 @@
 id: 4wq8y8b8
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-2-results
 title: Grand Prix Mexico City Round 2 Results
 published: '2012-03-24'
 column_slug: null

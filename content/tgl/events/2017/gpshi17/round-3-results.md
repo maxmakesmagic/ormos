@@ -2,7 +2,6 @@
 id: sretys4v
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-03-18'
 column_slug: null

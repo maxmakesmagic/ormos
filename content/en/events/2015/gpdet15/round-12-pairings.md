@@ -2,7 +2,6 @@
 id: 5ptvwrnm
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ewxjh7ja
 kind: event
 lang: en
-path: /en/events/2020/gpcol18/round-4-results
 title: Round 4 Results
 published: '2018-04-24'
 column_slug: null

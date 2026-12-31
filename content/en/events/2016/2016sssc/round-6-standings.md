@@ -2,7 +2,6 @@
 id: xc9asxcn
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-01-23'
 column_slug: null

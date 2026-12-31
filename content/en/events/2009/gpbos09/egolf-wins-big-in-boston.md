@@ -2,7 +2,6 @@
 id: h40tdaf9
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/egolf-wins-big-in-boston
 title: Egolf Wins Big in Boston!
 published: '2009-08-01'
 column_slug: null

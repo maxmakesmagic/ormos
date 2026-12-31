@@ -2,7 +2,6 @@
 id: 1crytaaa
 kind: event
 lang: fr
-path: /fr/events/2002/gpnap02/petit-mot-pour-les-francais
 title: Petit mot pour les Français
 published: null
 column_slug: null

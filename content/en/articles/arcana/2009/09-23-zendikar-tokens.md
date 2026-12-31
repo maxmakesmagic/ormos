@@ -2,7 +2,6 @@
 id: dvk0btsk
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-23-zendikar-tokens
 title: Zendikar Tokens
 published: '2009-09-23'
 column_slug: arcana

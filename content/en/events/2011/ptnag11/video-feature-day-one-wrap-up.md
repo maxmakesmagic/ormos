@@ -2,7 +2,6 @@
 id: f9cvsr4e
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2011-06-10'
 column_slug: null

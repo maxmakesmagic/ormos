@@ -2,7 +2,6 @@
 id: a1kbeeg3
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-12-results
 title: Grand Prix Beijing Round 12 Results
 published: '2013-05-12'
 column_slug: null

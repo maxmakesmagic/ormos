@@ -2,7 +2,6 @@
 id: 3tqfm7r0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/03-09-worldwake-game-day-amazing-discoveries-tucson-arizona
 title: 'Worldwake Game Day: Amazing Discoveries, Tucson, Arizona'
 published: '2010-03-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c4q0av6f
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-23-seeing-double
 title: Seeing Double
 published: '2002-05-23'
 column_slug: arcana

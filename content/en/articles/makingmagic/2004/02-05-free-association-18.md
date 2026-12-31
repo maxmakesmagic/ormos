@@ -2,7 +2,6 @@
 id: 7kfj3k61
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-18
 title: "Free Association: R&D"
 published: '2004-02-05'
 column_slug: makingmagic

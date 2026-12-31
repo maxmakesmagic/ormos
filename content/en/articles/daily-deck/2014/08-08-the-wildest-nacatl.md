@@ -2,7 +2,6 @@
 id: dpwfhv5p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-08-the-wildest-nacatl
 title: The Wildest Nacatl
 published: '2014-08-08'
 column_slug: daily-deck

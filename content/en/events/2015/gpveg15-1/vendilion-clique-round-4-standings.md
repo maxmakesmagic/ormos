@@ -2,7 +2,6 @@
 id: weda0n6f
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-4-standings
 title: VENDILION CLIQUE ROUND 4 STANDINGS
 published: '2015-05-30'
 column_slug: null

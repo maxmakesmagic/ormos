@@ -2,7 +2,6 @@
 id: pwv5r0ng
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17-2/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-10-01'
 column_slug: null

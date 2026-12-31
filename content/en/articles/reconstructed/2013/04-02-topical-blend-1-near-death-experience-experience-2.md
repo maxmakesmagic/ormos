@@ -2,7 +2,6 @@
 id: nzt1whmf
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/04-02-topical-blend-1-near-death-experience-experience-2
 title: 'Topical Blend #1: Near-Death Experience Experience'
 published: '2013-04-02'
 column_slug: reconstructed

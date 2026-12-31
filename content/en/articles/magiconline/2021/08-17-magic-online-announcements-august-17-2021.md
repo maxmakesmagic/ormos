@@ -2,7 +2,6 @@
 id: xwvyrnvw
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/08-17-magic-online-announcements-august-17-2021
 title: Magic Online Announcements, August 17, 2021
 published: '2021-08-17'
 column_slug: magiconline

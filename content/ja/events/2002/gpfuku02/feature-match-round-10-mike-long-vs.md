@@ -2,7 +2,6 @@
 id: 87s8bstd
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-10-mike-long-vs
 title: 'Feature Match Round 10: Mike Long vs. 森田雅彦'
 published: null
 column_slug: null

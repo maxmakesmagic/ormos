@@ -2,7 +2,6 @@
 id: 3nmy910b
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-01-pro-touramsterdam-2010-format-schedule-and-prizes
 title: Pro Tour–Amsterdam 2010 Format, Schedule, and Prizes
 published: '2010-07-01'
 column_slug: feature

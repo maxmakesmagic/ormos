@@ -2,7 +2,6 @@
 id: zz914g1z
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-06-aether-revolt-release-notes
 title: Aether Revolt Release Notes
 published: '2017-01-06'
 column_slug: feature

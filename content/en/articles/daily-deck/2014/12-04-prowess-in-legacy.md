@@ -2,7 +2,6 @@
 id: 8h9sj0dh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-04-prowess-in-legacy
 title: Prowess in Legacy
 published: '2014-12-04'
 column_slug: daily-deck

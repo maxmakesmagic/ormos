@@ -2,7 +2,6 @@
 id: gxzz3ca4
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-2-nagoya-rematch-on-constructed-soil
 title: 'Round 2: Nagoya Rematch on Constructed Soil'
 published: null
 column_slug: null

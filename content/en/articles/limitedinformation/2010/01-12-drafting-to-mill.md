@@ -2,7 +2,6 @@
 id: 0mnez3s8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/01-12-drafting-to-mill
 title: Drafting to Mill
 published: '2010-01-12'
 column_slug: limitedinformation

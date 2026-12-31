@@ -2,7 +2,6 @@
 id: 4g803fdy
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-2-mike-long-and-steve-omahoney-schwartz
 title: 'Draft 2: Mike Long and Steve O''Mahoney-Schwartz'
 published: null
 column_slug: null

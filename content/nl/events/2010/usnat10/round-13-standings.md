@@ -2,7 +2,6 @@
 id: 3g0r71nc
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-13-standings
 title: Round 13 Standings
 published: '2010-08-20'
 column_slug: null

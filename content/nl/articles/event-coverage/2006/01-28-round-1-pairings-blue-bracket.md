@@ -2,7 +2,6 @@
 id: y2r43edg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-1-pairings-blue-bracket
 title: 'Round 1: Pairings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

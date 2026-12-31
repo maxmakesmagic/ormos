@@ -2,7 +2,6 @@
 id: vbkqdpgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-orlando-2017
 title: GRAND PRIX ORLANDO 2017
 published: null
 column_slug: event-coverage

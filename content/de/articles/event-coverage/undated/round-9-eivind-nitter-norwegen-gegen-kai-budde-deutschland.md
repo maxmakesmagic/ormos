@@ -2,7 +2,6 @@
 id: gjrjpwd1
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-9-eivind-nitter-norwegen-gegen-kai-budde-deutschland
 title: 'Round 9: Eivind Nitter (Norwegen) gegen Kai Budde (Deutschland)'
 published: null
 column_slug: event-coverage

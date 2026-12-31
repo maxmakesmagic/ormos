@@ -2,7 +2,6 @@
 id: gmc2an3a
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-5-pairings-green-bracket
 title: Round 5 Pairings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

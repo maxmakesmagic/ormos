@@ -2,7 +2,6 @@
 id: w2cey4hc
 kind: event
 lang: en
-path: /en/events/2015/gptor15/team-ultra-pro-continues-to-crush-it
 title: Team Ultra Pro Continues to Crush It
 published: '2015-05-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dmh7ka71
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-08-announcing-modern-masters-2015-edition
 title: Announcing Modern Masters 2015 Edition
 published: '2014-12-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pds22h8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-draft-2-pods
 title: Draft 2 Pods
 published: '2003-10-26'
 column_slug: event-coverage

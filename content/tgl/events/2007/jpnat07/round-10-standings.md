@@ -2,7 +2,6 @@
 id: artd9k7c
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

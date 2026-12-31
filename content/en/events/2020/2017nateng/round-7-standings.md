@@ -2,7 +2,6 @@
 id: k6cj56nr
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-09-16'
 column_slug: null

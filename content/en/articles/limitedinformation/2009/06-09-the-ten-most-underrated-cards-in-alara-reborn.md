@@ -2,7 +2,6 @@
 id: 33ftmrgg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/06-09-the-ten-most-underrated-cards-in-alara-reborn
 title: The Ten Most Underrated Cards in Alara Reborn
 published: '2009-06-09'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 0a2at66w
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-13'
 column_slug: null

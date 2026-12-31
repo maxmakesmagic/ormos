@@ -2,7 +2,6 @@
 id: 9jas1fbp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/04-01-tweak-in-review
 title: Tweak in Review
 published: '2002-04-01'
 column_slug: makingmagic

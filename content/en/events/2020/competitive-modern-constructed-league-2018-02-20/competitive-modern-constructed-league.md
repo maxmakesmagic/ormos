@@ -2,7 +2,6 @@
 id: npnc180m
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2018-02-20/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-02-20'
 column_slug: null

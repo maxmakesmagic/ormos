@@ -2,7 +2,6 @@
 id: 47w3nbsn
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format
 title: Austria 2009 National Qualifier – Standard Format
 published: null
 column_slug: event-coverage

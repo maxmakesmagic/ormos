@@ -2,7 +2,6 @@
 id: tpmjpnzw
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-01-the-vitellines-strike-2
 title: The Vitellines Strike!
 published: '2002-04-01'
 column_slug: feature

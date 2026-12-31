@@ -2,7 +2,6 @@
 id: wtdqpp5v
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-9-results-3
 title: Round 9 Results
 published: null
 column_slug: null

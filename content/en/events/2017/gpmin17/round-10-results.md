@@ -2,7 +2,6 @@
 id: pxb2z6vq
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-08-06'
 column_slug: null

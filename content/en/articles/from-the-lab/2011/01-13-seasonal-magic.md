@@ -2,7 +2,6 @@
 id: 0btqw5d0
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/01-13-seasonal-magic
 title: Seasonal Magic
 published: '2011-01-13'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 6jcqqnv5
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-ninth-edition-theme-decks
 title: Ninth Edition Theme Decks
 published: '2008-08-18'
 column_slug: feature

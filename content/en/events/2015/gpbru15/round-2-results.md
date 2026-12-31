@@ -2,7 +2,6 @@
 id: 6c1k3swk
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-11-14'
 column_slug: null

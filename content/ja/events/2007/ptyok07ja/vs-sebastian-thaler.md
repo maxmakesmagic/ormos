@@ -2,7 +2,6 @@
 id: 0t9gfbmg
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/vs-sebastian-thaler
 title: '準々決勝 : 三田村 和弥（千葉） vs. Sebastian Thaler（ドイツ）'
 published: null
 column_slug: null

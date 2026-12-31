@@ -2,7 +2,6 @@
 id: sznnew53
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-09-06'
 column_slug: null

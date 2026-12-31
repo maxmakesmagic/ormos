@@ -2,7 +2,6 @@
 id: pxhvwbar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-11-zvi-mowshowitz-vs-raphael-levy
 title: 'Round 11: Zvi Mowshowitz vs. Raphael Levy'
 published: '2002-08-15'
 column_slug: event-coverage

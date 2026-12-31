@@ -2,7 +2,6 @@
 id: 0a4a58w1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-fantasiapelit-jyvaskyla-jyvaskyla-finland
 title: 'Rise of the Eldrazi Game Day: Fantasiapelit Jyvaskyla, Jyvaskyla, Finland'
 published: '2010-05-26'
 column_slug: event-coverage

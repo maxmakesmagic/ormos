@@ -2,7 +2,6 @@
 id: wnvkj7h6
 kind: event
 lang: en
-path: /en/events/2017/standard-mocs-2017-08-06/standard-mocs
 title: Standard MOCS
 published: '2017-08-06'
 column_slug: null

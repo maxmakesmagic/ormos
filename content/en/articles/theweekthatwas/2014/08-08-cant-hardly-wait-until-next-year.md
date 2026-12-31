@@ -2,7 +2,6 @@
 id: e6gq9adt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/08-08-cant-hardly-wait-until-next-year
 title: (Can't Hardly) Wait Until Next Year!
 published: '2014-08-08'
 column_slug: theweekthatwas

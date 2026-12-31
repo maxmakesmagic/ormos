@@ -2,7 +2,6 @@
 id: w2atdcfj
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-12-results
 title: 'Grand Prix–Madrid: Round 12 Results'
 published: '2010-02-28'
 column_slug: null

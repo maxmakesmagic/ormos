@@ -2,7 +2,6 @@
 id: 19kag7y0
 kind: event
 lang: en
-path: /en/events/2008/pthol08/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

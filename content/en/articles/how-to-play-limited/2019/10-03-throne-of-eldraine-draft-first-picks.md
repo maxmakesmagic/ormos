@@ -2,7 +2,6 @@
 id: 88vycj7w
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/10-03-throne-of-eldraine-draft-first-picks
 title: Throne of Eldraine Draft First Picks
 published: '2019-10-03'
 column_slug: how-to-play-limited

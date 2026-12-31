@@ -2,7 +2,6 @@
 id: 6e0m16zr
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-6-feature-match-a-slow-death
 title: 'Round 6 Feature Match: A Slow Death'
 published: '2012-02-10'
 column_slug: null

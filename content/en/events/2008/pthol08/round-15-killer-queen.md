@@ -2,7 +2,6 @@
 id: k90ne7tt
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-15-killer-queen
 title: 'Round 15: Killer Queen'
 published: null
 column_slug: null

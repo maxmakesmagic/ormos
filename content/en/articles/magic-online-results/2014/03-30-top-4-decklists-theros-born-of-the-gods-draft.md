@@ -2,7 +2,6 @@
 id: 7cprp3dm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/03-30-top-4-decklists-theros-born-of-the-gods-draft
 title: TOP 4 DECKLISTS (THEROS/BORN OF THE GODS DRAFT)
 published: '2014-03-30'
 column_slug: magic-online-results

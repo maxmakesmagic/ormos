@@ -2,7 +2,6 @@
 id: pnbjhb8n
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-4-results
 title: Grand Prix Columbus Round 4 Results
 published: '2012-07-21'
 column_slug: null

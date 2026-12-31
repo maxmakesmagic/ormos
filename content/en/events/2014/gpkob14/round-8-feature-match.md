@@ -2,7 +2,6 @@
 id: 5ybc2ywm
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/round-8-feature-match
 title: ROUND 8 FEATURE MATCH
 published: '2014-08-23'
 column_slug: null

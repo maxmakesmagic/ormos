@@ -2,7 +2,6 @@
 id: 9rx1kdzg
 kind: event
 lang: en
-path: /en/events/2006/charleston06/2006-pro-tourcharleston-2
 title: 2006 Pro Tour–Charleston
 published: null
 column_slug: null

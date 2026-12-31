@@ -2,7 +2,6 @@
 id: 0k7354rv
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-03-14'
 column_slug: null

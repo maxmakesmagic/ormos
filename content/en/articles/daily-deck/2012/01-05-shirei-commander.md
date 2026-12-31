@@ -2,7 +2,6 @@
 id: h303w68g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-05-shirei-commander
 title: Shirei Commander
 published: '2012-01-05'
 column_slug: daily-deck

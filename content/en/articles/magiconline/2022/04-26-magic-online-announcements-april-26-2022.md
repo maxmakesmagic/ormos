@@ -2,7 +2,6 @@
 id: 092z27p9
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/04-26-magic-online-announcements-april-26-2022
 title: Magic Online Announcements, April 26, 2022
 published: '2022-04-26'
 column_slug: magiconline

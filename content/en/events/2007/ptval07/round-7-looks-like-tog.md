@@ -2,7 +2,6 @@
 id: 82dte1qh
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-7-looks-like-tog
 title: 'Round 7: "Looks like Tog"'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tf22h6m7
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-19-zendikar-intro-packs-2
 title: Zendikar Intro Packs
 published: '2009-08-19'
 column_slug: arcana

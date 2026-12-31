@@ -2,7 +2,6 @@
 id: 8fs1anqe
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/01-30-magic-online-announcements-january-30-2018
 title: Magic Online Announcements, January 30, 2018
 published: '2018-01-30'
 column_slug: magiconline

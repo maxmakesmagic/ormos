@@ -2,7 +2,6 @@
 id: deqnx4k1
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-8-pairings-4
 title: Round 8 Pairings
 published: null
 column_slug: null

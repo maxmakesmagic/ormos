@@ -2,7 +2,6 @@
 id: jzx52wzx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-2-brian-kibler-vs-rob-dougherty
 title: 'Round 2: Brian Kibler vs. Rob Dougherty'
 published: '2003-05-08'
 column_slug: event-coverage

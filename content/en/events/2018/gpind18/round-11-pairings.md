@@ -2,7 +2,6 @@
 id: 0dw7vs4x
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-01-17'
 column_slug: null

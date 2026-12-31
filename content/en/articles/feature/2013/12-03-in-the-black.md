@@ -2,7 +2,6 @@
 id: jb4ngrgg
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-in-the-black
 title: In the Black
 published: '2013-12-03'
 column_slug: feature

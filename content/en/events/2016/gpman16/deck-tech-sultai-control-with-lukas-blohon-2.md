@@ -2,7 +2,6 @@
 id: 3qbvrjs5
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-sultai-control-with-lukas-blohon-2
 title: 'Deck Tech: Sultai Control with Lukas Blohon'
 published: '2016-05-29'
 column_slug: null

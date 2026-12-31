@@ -2,7 +2,6 @@
 id: 0em8vz06
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-18-8-vs-alex-werner
 title: 'ラウンド 8: 石田格 vs. Alex Werner'
 published: '2003-01-18'
 column_slug: event-coverage

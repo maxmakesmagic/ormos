@@ -2,7 +2,6 @@
 id: 1fr1z3dv
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/quarterfinals-matthijs-van-wageningen-vs-frank-van-den-hanenberg
 title: 'Quarterfinals: Matthijs van Wageningen vs Frank van den Hanenberg'
 published: null
 column_slug: null

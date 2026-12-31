@@ -2,7 +2,6 @@
 id: frhgb0k6
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-05-08'
 column_slug: null

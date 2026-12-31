@@ -2,7 +2,6 @@
 id: vn6va09r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-june-banned-and-restricted-list-announcement
 title: June Banned and Restricted List Announcement
 published: '2003-05-29'
 column_slug: event-coverage

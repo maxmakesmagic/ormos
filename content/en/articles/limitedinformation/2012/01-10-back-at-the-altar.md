@@ -2,7 +2,6 @@
 id: 9vvbry7n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/01-10-back-at-the-altar
 title: Back at the Altar
 published: '2012-01-10'
 column_slug: limitedinformation

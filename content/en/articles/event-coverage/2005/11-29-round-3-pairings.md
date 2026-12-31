@@ -2,7 +2,6 @@
 id: mn09acxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-round-3-pairings
 title: Round 3 Pairings
 published: '2005-11-29'
 column_slug: event-coverage

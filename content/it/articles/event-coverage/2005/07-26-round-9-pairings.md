@@ -2,7 +2,6 @@
 id: s0dynme4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-26-round-9-pairings
 title: Round 9 Pairings
 published: '2005-07-26'
 column_slug: event-coverage

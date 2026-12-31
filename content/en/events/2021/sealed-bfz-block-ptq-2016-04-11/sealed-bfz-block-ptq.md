@@ -2,7 +2,6 @@
 id: e6ktzn08
 kind: event
 lang: en
-path: /en/events/2021/sealed-bfz-block-ptq-2016-04-11/sealed-bfz-block-ptq
 title: Sealed BFZ Block PTQ
 published: '2016-04-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wh5dqsz9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-round-1-pairings
 title: US Nationals 2000 Round 1 Pairings
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yhhm5c1g
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-19-remembering-wood
 title: Remembering Wood
 published: '2007-03-19'
 column_slug: feature

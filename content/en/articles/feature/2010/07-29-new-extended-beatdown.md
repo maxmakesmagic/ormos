@@ -2,7 +2,6 @@
 id: 8dag8x2p
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-29-new-extended-beatdown
 title: New Extended Beatdown
 published: '2010-07-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xgrd8ypy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-two-raphael-levy
 title: 'Draft Two: Raphael Levy'
 published: '2015-12-16'
 column_slug: event-coverage

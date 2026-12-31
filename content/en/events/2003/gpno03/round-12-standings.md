@@ -2,7 +2,6 @@
 id: 0g7tfa90
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5dmpgm3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-2009-pro-tourhonolulu-round-12-pairings
 title: '2009 Pro Tour–Honolulu: Round 12 Pairings'
 published: '2009-06-06'
 column_slug: event-coverage

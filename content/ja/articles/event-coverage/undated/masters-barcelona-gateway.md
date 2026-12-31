@@ -2,7 +2,6 @@
 id: z46exwx9
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/masters-barcelona-gateway
 title: Masters Barcelona Gateway 日本勢デッキリスト
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8chwx9f0
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-21-magic-online-championship-series-news
 title: Magic Online Championship Series News
 published: '2010-09-21'
 column_slug: feature

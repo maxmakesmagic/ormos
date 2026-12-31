@@ -2,7 +2,6 @@
 id: fsmnsfw2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/02-10-drafting-emperor-style
 title: Drafting Emperor-Style
 published: '2004-02-10'
 column_slug: seriousfun

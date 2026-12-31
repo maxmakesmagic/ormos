@@ -2,7 +2,6 @@
 id: skcs57rx
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-05-13'
 column_slug: null

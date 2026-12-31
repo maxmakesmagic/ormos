@@ -2,7 +2,6 @@
 id: dek9fpjc
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-02-21'
 column_slug: null

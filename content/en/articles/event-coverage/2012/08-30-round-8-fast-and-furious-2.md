@@ -2,7 +2,6 @@
 id: 34d5gj4j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-round-8-fast-and-furious-2
 title: Round 8:Fast and Furious
 published: '2012-08-30'
 column_slug: event-coverage

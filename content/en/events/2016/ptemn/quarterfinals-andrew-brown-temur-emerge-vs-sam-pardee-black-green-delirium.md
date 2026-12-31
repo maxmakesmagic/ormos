@@ -2,7 +2,6 @@
 id: gck9dkkv
 kind: event
 lang: en
-path: /en/events/2016/ptemn/quarterfinals-andrew-brown-temur-emerge-vs-sam-pardee-black-green-delirium
 title: 'Quarterfinals: Andrew Brown (Temur Emerge) vs. Sam Pardee (Black-Green Delirium)'
 published: '2016-08-07'
 column_slug: null

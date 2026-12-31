@@ -2,7 +2,6 @@
 id: hvmb9k7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-12-results
 title: Grand Prix Providence Round 12 Results
 published: '2013-06-09'
 column_slug: event-coverage

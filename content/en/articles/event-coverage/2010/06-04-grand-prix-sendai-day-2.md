@@ -2,7 +2,6 @@
 id: 39p38hdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-grand-prix-sendai-day-2
 title: Grand Prix-Sendai Day 2
 published: '2010-06-04'
 column_slug: event-coverage

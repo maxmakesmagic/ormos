@@ -2,7 +2,6 @@
 id: 6x562c7a
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-10-hands-on-history
 title: Hands-On History
 published: '2018-04-10'
 column_slug: card-preview

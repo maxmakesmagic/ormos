@@ -2,7 +2,6 @@
 id: pb3bg8sd
 kind: event
 lang: en
-path: /en/events/2003/gpana03/quarterfinals
 title: 'Quarterfinals:'
 published: null
 column_slug: null

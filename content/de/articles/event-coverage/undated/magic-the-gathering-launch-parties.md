@@ -2,7 +2,6 @@
 id: nvx06jts
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/magic-the-gathering-launch-parties
 title: 'Magic: The Gathering Release Turniere'
 published: null
 column_slug: event-coverage

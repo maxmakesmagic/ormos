@@ -2,7 +2,6 @@
 id: 62mjfy47
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-28-puresteel
 title: Puresteel
 published: '2011-07-28'
 column_slug: feature

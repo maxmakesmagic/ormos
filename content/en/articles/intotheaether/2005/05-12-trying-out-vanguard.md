@@ -2,7 +2,6 @@
 id: f3jpsk3a
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/05-12-trying-out-vanguard
 title: Trying Out Vanguard
 published: '2005-05-12'
 column_slug: intotheaether

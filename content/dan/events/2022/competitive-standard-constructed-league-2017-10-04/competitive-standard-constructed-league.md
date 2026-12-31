@@ -2,7 +2,6 @@
 id: grba99fh
 kind: event
 lang: dan
-path: /dan/events/2022/competitive-standard-constructed-league-2017-10-04/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-10-04'
 column_slug: null

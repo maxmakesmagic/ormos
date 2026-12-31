@@ -2,7 +2,6 @@
 id: cx5pfnrc
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-03-magic-online-weekly-announcements-november-3-2015
 title: Magic Online Weekly Announcements November 3, 2015
 published: '2015-11-03'
 column_slug: magiconline

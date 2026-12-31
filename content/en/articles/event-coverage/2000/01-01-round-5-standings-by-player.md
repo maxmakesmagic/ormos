@@ -2,7 +2,6 @@
 id: ne13gy5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-standings-by-player
 title: Round 5 Standings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

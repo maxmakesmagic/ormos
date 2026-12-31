@@ -2,7 +2,6 @@
 id: ttay3aqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/constructed-master-standings-2017-18
 title: 'CONSTRUCTED MASTER STANDINGS: 2017-18'
 published: null
 column_slug: event-coverage

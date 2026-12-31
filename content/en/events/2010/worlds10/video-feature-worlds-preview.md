@@ -2,7 +2,6 @@
 id: at84197q
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-worlds-preview
 title: 'Video Feature: Worlds Preview'
 published: '2010-12-08'
 column_slug: null

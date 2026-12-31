@@ -2,7 +2,6 @@
 id: rg9345cg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-8-pairings
 title: Round 8 Pairings
 published: '2003-01-25'
 column_slug: event-coverage

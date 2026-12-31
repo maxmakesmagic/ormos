@@ -2,7 +2,6 @@
 id: mn6fqzft
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-07-animal-farm
 title: Animal Farm
 published: '2009-05-07'
 column_slug: daily-deck

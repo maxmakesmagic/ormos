@@ -2,7 +2,6 @@
 id: 0edybg9v
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/09-27-the-supremacy-of-the-estonian-colors
 title: The Supremacy of the Estonian Colors
 published: '2006-09-27'
 column_slug: onlinetech

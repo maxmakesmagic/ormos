@@ -2,7 +2,6 @@
 id: b12vt0yh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-02-drafting-seventh-red
 title: 'Drafting Seventh: Red'
 published: '2002-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 49yddr65
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/02-27-charge-of-the-boros-swift-and-tender
 title: 'Charge of the Boros: Swift And Tender'
 published: '2006-02-27'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: smnwp0nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-05-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-3
 title: 'Pro Tour Return to Ravnica Qualifier Season: Top 8 Standard Decklists'
 published: '2012-07-05'
 column_slug: event-coverage

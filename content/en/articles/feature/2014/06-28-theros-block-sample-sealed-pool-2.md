@@ -2,7 +2,6 @@
 id: tgp5kayn
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-theros-block-sample-sealed-pool-2
 title: 'THEROS BLOCK SAMPLE SEALED POOL #2'
 published: '2014-06-28'
 column_slug: feature

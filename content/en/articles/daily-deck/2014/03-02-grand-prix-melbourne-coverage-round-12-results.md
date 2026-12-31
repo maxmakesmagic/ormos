@@ -2,7 +2,6 @@
 id: fr2z3bse
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-grand-prix-melbourne-coverage-round-12-results
 title: Grand Prix Melbourne Coverage Round 12 Results
 published: '2014-03-02'
 column_slug: daily-deck

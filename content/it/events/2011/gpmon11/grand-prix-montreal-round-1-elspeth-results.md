@@ -2,7 +2,6 @@
 id: 4g2eykbh
 kind: event
 lang: it
-path: /it/events/2011/gpmon11/grand-prix-montreal-round-1-elspeth-results
 title: Grand Prix Montreal Round 1 "Elspeth" Results
 published: '2011-09-17'
 column_slug: null

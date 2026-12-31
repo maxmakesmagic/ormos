@@ -2,7 +2,6 @@
 id: rrn05h4d
 kind: event
 lang: en
-path: /en/events/2015/2015wc/a-good-start
 title: A Good Start
 published: '2015-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eadaqmtk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-16-mycosynth-golem
 title: Mycosynth Golem
 published: '2004-06-16'
 column_slug: arcana

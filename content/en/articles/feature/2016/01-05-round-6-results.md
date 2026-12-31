@@ -2,7 +2,6 @@
 id: 7c3vmef5
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-round-6-results
 title: Round 6 Results
 published: '2016-01-05'
 column_slug: feature

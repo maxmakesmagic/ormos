@@ -2,7 +2,6 @@
 id: q7nrazsh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/03-10-determined-dude
 title: Determined Dude
 published: '2015-03-10'
 column_slug: seriousfun

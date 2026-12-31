@@ -2,7 +2,6 @@
 id: yy0dd69s
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-6-louis-boileau-vs-boyd-hardie
 title: 'Round 6: Louis Boileau vs. Boyd Hardie'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d3g7mfw7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-team-standings
 title: Round 12 Team Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hp4r5wk0
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-5-joseph-crosby-vs-patrick-sullivan
 title: 'Round 5: Joseph Crosby vs. Patrick Sullivan'
 published: null
 column_slug: null

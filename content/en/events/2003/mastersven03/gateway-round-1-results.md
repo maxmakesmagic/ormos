@@ -2,7 +2,6 @@
 id: 4jaj8svy
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/gateway-round-1-results
 title: Gateway Round 1 Results
 published: null
 column_slug: null

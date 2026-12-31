@@ -2,7 +2,6 @@
 id: zn1pmt2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-saitama-ken
 title: '2004 Champs: Saitama-ken'
 published: '2004-11-04'
 column_slug: event-coverage

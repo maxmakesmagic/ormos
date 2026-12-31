@@ -2,7 +2,6 @@
 id: t2wxfpb8
 kind: deck
 lang: en
-path: /en/decks/mol392167-t2wxfpb8
 title: Magic Online Premier Event Top 8 Decklists (mol392167)
 published: null
 event_code: null

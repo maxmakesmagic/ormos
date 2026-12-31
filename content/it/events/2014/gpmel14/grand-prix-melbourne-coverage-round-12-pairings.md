@@ -2,7 +2,6 @@
 id: 2qr924rn
 kind: event
 lang: it
-path: /it/events/2014/gpmel14/grand-prix-melbourne-coverage-round-12-pairings
 title: Grand Prix Melbourne Coverage Round 12 Pairings
 published: '2014-03-02'
 column_slug: null

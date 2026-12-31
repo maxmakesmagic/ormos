@@ -2,7 +2,6 @@
 id: 2m6pc8zz
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-29-magicthegathering-comboslorwyn-edition
 title: Magicthegathering.combos—Lorwyn edition
 published: '2007-10-29'
 column_slug: feature

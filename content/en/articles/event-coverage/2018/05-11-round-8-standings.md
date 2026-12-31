@@ -2,7 +2,6 @@
 id: gdm2d1mk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-8-standings
 title: Round 8 Standings
 published: '2018-05-11'
 column_slug: event-coverage

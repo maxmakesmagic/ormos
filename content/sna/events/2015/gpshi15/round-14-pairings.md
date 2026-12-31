@@ -2,7 +2,6 @@
 id: 1z4zjwrg
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-01-11'
 column_slug: null

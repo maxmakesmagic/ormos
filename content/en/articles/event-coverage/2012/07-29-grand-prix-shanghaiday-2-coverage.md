@@ -2,7 +2,6 @@
 id: m90k08xx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-29-grand-prix-shanghaiday-2-coverage
 title: Grand Prix ShanghaiDay 2 Coverage
 published: '2012-07-29'
 column_slug: event-coverage

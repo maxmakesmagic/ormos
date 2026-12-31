@@ -2,7 +2,6 @@
 id: 3xp1gr1k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-23-legendary-rule-change
 title: Legendary Rule Change
 published: '2013-05-23'
 column_slug: makingmagic

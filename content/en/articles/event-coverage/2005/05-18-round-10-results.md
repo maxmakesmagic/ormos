@@ -2,7 +2,6 @@
 id: tg0b899a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-18-round-10-results
 title: Round 10 Results
 published: '2005-05-18'
 column_slug: event-coverage

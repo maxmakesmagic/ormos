@@ -2,7 +2,6 @@
 id: 17dr6000
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/photo-essay-craig-in-kyoto
 title: 'Photo Essay : 天才Craig写真館 in Kyoto観光編'
 published: '2009-02-27'
 column_slug: null

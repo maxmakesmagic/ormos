@@ -2,7 +2,6 @@
 id: acs1e5q4
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/12-22-sunday-night-ffa-and-checking-in-with-rainbow-stairwell
 title: Sunday Night FFA and Checking in with Rainbow Stairwell
 published: '2005-12-22'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: rg99r0hn
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-round-11-pairings
 title: Grand Prix Austin Round 11 Pairings
 published: '2012-01-07'
 column_slug: null

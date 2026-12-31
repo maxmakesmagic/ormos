@@ -2,7 +2,6 @@
 id: m15awntk
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/12-18-almost-got-there-2
 title: '... Almost Got There'
 published: '2008-12-18'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: tz9gsa97
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-devon
 title: '2004 Champs: Devon'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fsv0gs8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-duncan-mcgregor-vs-jason-simard
 title: 'Round 12: Duncan McGregor vs. Jason Simard'
 published: '2000-01-01'
 column_slug: event-coverage

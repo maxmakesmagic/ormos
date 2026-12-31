@@ -2,7 +2,6 @@
 id: h06h9ey2
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-08-players-get-a-taste-of-urzas-destiny
 title: Players Get a Taste of Urza's Destiny
 published: '1999-06-08'
 column_slug: feature

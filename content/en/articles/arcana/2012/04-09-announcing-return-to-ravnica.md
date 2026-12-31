@@ -2,7 +2,6 @@
 id: 1zs0znsm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-09-announcing-return-to-ravnica
 title: Announcing Return to Ravnica
 published: '2012-04-09'
 column_slug: arcana

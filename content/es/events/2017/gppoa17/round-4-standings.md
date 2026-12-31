@@ -2,7 +2,6 @@
 id: 30fnjpkj
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-03-18'
 column_slug: null

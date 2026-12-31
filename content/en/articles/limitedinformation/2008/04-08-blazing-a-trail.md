@@ -2,7 +2,6 @@
 id: x1hf673z
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/04-08-blazing-a-trail
 title: Blazing a Trail
 published: '2008-04-08'
 column_slug: limitedinformation

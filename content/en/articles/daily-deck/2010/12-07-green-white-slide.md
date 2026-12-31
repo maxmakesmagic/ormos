@@ -2,7 +2,6 @@
 id: 4y116dfp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-07-green-white-slide
 title: Green-White Slide
 published: '2010-12-07'
 column_slug: daily-deck

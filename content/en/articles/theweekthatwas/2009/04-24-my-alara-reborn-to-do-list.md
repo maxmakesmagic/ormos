@@ -2,7 +2,6 @@
 id: yrst2x4z
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/04-24-my-alara-reborn-to-do-list
 title: My Alara Reborn To Do List
 published: '2009-04-24'
 column_slug: theweekthatwas

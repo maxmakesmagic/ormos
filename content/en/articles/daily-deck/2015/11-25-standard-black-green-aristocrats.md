@@ -2,7 +2,6 @@
 id: pa2jcksr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-25-standard-black-green-aristocrats
 title: Standard Black-Green Aristocrats
 published: '2015-11-25'
 column_slug: daily-deck

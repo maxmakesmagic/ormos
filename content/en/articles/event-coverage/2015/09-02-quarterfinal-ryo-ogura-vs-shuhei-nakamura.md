@@ -2,7 +2,6 @@
 id: 2wt77m8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-ryo-ogura-vs-shuhei-nakamura
 title: 'Quarterfinal: Ryo Ogura vs. Shuhei Nakamura'
 published: '2015-09-02'
 column_slug: event-coverage

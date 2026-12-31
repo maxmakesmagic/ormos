@@ -2,7 +2,6 @@
 id: dt6t1cvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-player-5
 title: Round 13 Results (by Player)
 published: null
 column_slug: event-coverage

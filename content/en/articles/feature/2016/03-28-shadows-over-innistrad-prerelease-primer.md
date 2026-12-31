@@ -2,7 +2,6 @@
 id: sdtc6ye1
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-28-shadows-over-innistrad-prerelease-primer
 title: Shadows over Innistrad Prerelease Primer
 published: '2016-03-28'
 column_slug: feature

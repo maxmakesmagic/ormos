@@ -2,7 +2,6 @@
 id: b82f3cb7
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-9-standings
 title: Grand Prix Atlanta Round 9 Standings
 published: '2012-06-30'
 column_slug: null

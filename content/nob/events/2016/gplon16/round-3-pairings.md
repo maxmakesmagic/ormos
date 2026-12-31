@@ -2,7 +2,6 @@
 id: z98ym3g9
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-10-08'
 column_slug: null

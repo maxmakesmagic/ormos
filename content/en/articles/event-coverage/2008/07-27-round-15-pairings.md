@@ -2,7 +2,6 @@
 id: 6r545ct8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-27-round-15-pairings
 title: Round 15 Pairings
 published: '2008-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7kwfdkmp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-27-meet-the-weatherlight-crew
 title: Meet the Weatherlight Crew
 published: '2015-04-27'
 column_slug: arcana

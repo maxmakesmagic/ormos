@@ -2,7 +2,6 @@
 id: 2y1cs5y1
 kind: event
 lang: en
-path: /en/events/2004/gporl04/semifinals-taylor-parnell-vs-mike-kuhman
 title: 'Semifinals: Taylor Parnell vs. Mike Kuhman'
 published: null
 column_slug: null

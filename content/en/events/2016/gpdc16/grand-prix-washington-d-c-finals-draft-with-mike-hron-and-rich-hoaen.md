@@ -2,7 +2,6 @@
 id: pzfn6jk4
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/grand-prix-washington-d-c-finals-draft-with-mike-hron-and-rich-hoaen
 title: Grand Prix Washington, D.C. Finals Draft with Mike Hron and Rich Hoaen
 published: '2016-03-16'
 column_slug: null

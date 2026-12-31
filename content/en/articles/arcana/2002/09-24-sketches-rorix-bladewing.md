@@ -2,7 +2,6 @@
 id: 868kq96h
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-24-sketches-rorix-bladewing
 title: 'Sketches: Rorix Bladewing'
 published: '2002-09-24'
 column_slug: arcana

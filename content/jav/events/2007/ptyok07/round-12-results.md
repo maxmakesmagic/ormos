@@ -2,7 +2,6 @@
 id: ve4y39v5
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

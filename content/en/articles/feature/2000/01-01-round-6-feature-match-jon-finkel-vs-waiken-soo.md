@@ -2,7 +2,6 @@
 id: 6y5vc9ce
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-feature-match-jon-finkel-vs-waiken-soo
 title: Round 6 Feature Match - Jon Finkel vs. Waiken Soo
 published: '2000-01-01'
 column_slug: feature

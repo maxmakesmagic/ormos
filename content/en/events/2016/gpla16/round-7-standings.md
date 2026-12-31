@@ -2,7 +2,6 @@
 id: 5dxhxcnj
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t2ej507d
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/09-30-introduction-au-tempo
 title: Introduction au tempo
 published: '2006-09-30'
 column_slug: academy

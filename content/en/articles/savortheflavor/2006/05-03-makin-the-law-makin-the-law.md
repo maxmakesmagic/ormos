@@ -2,7 +2,6 @@
 id: rj7rseev
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/05-03-makin-the-law-makin-the-law
 title: Makin’ the Law, Makin’ the Law
 published: '2006-05-03'
 column_slug: savortheflavor

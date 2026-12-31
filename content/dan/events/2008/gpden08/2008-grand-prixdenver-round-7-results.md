@@ -2,7 +2,6 @@
 id: bsjx3pmk
 kind: event
 lang: dan
-path: /dan/events/2008/gpden08/2008-grand-prixdenver-round-7-results
 title: 2008 Grand Prix–Denver Round 7 Results
 published: null
 column_slug: null

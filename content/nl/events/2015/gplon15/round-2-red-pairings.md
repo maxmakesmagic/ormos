@@ -2,7 +2,6 @@
 id: 99t21rcf
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-2-red-pairings
 title: ROUND 2 RED PAIRINGS
 published: '2015-08-15'
 column_slug: null

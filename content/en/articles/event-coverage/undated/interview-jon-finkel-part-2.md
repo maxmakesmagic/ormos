@@ -2,7 +2,6 @@
 id: 4whksk2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/interview-jon-finkel-part-2
 title: 'Interview: Jon Finkel Part 2'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7hkmjp6z
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

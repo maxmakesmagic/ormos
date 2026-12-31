@@ -2,7 +2,6 @@
 id: x9gtnwxw
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/draft-1-tsuyoshi-fujita
 title: 'Draft 1: Tsuyoshi Fujita'
 published: null
 column_slug: null

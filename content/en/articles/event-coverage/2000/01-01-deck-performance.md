@@ -2,7 +2,6 @@
 id: 7ajh899x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-deck-performance
 title: Deck Performance
 published: '2000-01-01'
 column_slug: event-coverage

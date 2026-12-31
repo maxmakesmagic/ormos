@@ -2,7 +2,6 @@
 id: 9nqvkzqv
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-29-tezzeret-control
 title: Tezzeret Control
 published: '2011-06-29'
 column_slug: feature

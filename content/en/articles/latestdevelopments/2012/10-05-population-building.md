@@ -2,7 +2,6 @@
 id: wrhtrah4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/10-05-population-building
 title: Population Building
 published: '2012-10-05'
 column_slug: latestdevelopments

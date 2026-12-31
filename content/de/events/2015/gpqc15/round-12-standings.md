@@ -2,7 +2,6 @@
 id: fpaedxax
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-12-standings
 title: Round 12 Standings
 published: '2015-10-25'
 column_slug: null

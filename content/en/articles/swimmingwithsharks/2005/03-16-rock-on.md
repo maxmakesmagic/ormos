@@ -2,7 +2,6 @@
 id: 79wezrp4
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/03-16-rock-on
 title: Rock On!
 published: '2005-03-16'
 column_slug: swimmingwithsharks

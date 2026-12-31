@@ -2,7 +2,6 @@
 id: x31e0f5g
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-17-wallpaper-of-the-week-time-sieve
 title: 'Wallpaper of the Week: Time Sieve'
 published: '2009-04-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0rdgnyrh
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-30-2014-world-magic-cup-qualifiers
 title: 2014 World Magic Cup Qualifiers
 published: '2012-01-30'
 column_slug: feature

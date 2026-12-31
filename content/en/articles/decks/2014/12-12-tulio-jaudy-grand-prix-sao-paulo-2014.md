@@ -2,7 +2,6 @@
 id: 5y1nwe56
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-12-tulio-jaudy-grand-prix-sao-paulo-2014
 title: Tulio Jaudy, Grand Prix São Paulo 2014
 published: '2014-12-12'
 column_slug: decks

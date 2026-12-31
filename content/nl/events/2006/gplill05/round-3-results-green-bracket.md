@@ -2,7 +2,6 @@
 id: 9x2f43x4
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-3-results-green-bracket
 title: Round 3 Results (Green Bracket)
 published: null
 column_slug: null

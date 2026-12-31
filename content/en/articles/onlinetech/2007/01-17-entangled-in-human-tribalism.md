@@ -2,7 +2,6 @@
 id: 1w6vgh3r
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/01-17-entangled-in-human-tribalism
 title: Entangled in Human Tribalism
 published: '2007-01-17'
 column_slug: onlinetech

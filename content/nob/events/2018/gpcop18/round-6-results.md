@@ -2,7 +2,6 @@
 id: 2j6tm5d6
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-6-results
 title: Round 6 Results
 published: '2018-06-07'
 column_slug: null

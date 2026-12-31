@@ -2,7 +2,6 @@
 id: 06hep1kd
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-05-intro-packs-d14-boosters
 title: Intro Packs & D14 Boosters
 published: '2013-06-05'
 column_slug: feature

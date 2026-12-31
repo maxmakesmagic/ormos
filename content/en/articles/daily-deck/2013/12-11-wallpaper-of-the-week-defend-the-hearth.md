@@ -2,7 +2,6 @@
 id: c68n2y9k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-11-wallpaper-of-the-week-defend-the-hearth
 title: 'Wallpaper of the Week: Defend the Hearth'
 published: '2013-12-11'
 column_slug: daily-deck

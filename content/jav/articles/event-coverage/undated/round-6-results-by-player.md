@@ -2,7 +2,6 @@
 id: bbkhbpa9
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-6-results-by-player
 title: Round 6 Results (by Player)
 published: null
 column_slug: event-coverage

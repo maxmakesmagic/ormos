@@ -2,7 +2,6 @@
 id: g04s6ky0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-arc-slogger
 title: ミラディンカードプレヴュー：《弧炎撒き/Arc-Slogger》
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hvfh5vq1
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/05-19-dance-dance-dance
 title: Dance Dance Dance
 published: '2010-05-19'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 6r0sz84c
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/10-12-2009-magic-online-community-challenge-cup
 title: 2009 Magic Online Community Challenge Cup
 published: '2009-10-12'
 column_slug: magiconline

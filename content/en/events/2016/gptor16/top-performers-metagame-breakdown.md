@@ -2,7 +2,6 @@
 id: 2rm4emg2
 kind: event
 lang: en
-path: /en/events/2016/gptor16/top-performers-metagame-breakdown
 title: Top Performers Metagame Breakdown
 published: '2016-05-01'
 column_slug: null

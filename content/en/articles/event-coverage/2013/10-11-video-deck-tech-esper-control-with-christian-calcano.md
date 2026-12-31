@@ -2,7 +2,6 @@
 id: y98m0qex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-11-video-deck-tech-esper-control-with-christian-calcano
 title: 'Video Deck Tech: Esper Control with Christian Calcano'
 published: '2013-10-11'
 column_slug: event-coverage

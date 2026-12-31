@@ -2,7 +2,6 @@
 id: g1nkfcdm
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-1-standings-3
 title: Round 1 Standings
 published: null
 column_slug: null

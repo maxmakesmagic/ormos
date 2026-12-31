@@ -2,7 +2,6 @@
 id: mwxsrm9b
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-15-the-lexicon-archive
 title: The Lexicon Archive
 published: '2002-01-15'
 column_slug: feature

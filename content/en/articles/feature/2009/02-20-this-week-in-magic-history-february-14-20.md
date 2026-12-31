@@ -2,7 +2,6 @@
 id: 78k9gm1y
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-20-this-week-in-magic-history-february-14-20
 title: 'This Week in Magic History: February 14-20'
 published: '2009-02-20'
 column_slug: feature

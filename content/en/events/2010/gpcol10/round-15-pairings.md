@@ -2,7 +2,6 @@
 id: pps3eb93
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-15-pairings
 title: Round 15 Pairings
 published: '2010-08-01'
 column_slug: null

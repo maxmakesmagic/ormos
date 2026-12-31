@@ -2,7 +2,6 @@
 id: nvna0413
 kind: article
 lang: en
-path: /en/articles/arcana/undated/wallpaper-of-the-week-dralnu-lich-lord
 title: 'Wallpaper of the Week: Dralnu, Lich Lord'
 published: null
 column_slug: arcana

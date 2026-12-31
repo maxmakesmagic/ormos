@@ -2,7 +2,6 @@
 id: ybqs3yxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-10-pairings
 title: Round 10 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

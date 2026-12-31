@@ -2,7 +2,6 @@
 id: msndhbbn
 kind: event
 lang: nob
-path: /nob/events/2012/gpbos12/grand-prix-boston-round-7-pairings
 title: Grand Prix Boston Round 7 Pairings
 published: '2012-08-25'
 column_slug: null

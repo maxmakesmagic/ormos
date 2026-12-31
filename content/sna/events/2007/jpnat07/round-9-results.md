@@ -2,7 +2,6 @@
 id: 7484hb16
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

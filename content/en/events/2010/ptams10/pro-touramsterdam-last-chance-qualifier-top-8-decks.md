@@ -2,7 +2,6 @@
 id: abjckrk3
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-touramsterdam-last-chance-qualifier-top-8-decks
 title: Pro Tour–Amsterdam Last Chance Qualifier Top 8 Decks
 published: '2010-09-03'
 column_slug: null

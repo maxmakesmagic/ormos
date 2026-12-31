@@ -2,7 +2,6 @@
 id: 06966v10
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/7-vs
 title: 'ラウンド 7: 平林 和哉 vs. 高桑 祥広'
 published: null
 column_slug: null

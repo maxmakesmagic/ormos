@@ -2,7 +2,6 @@
 id: njee434d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-white-cap-comics-grand-rapids-michigan
 title: 'Zendikar Game Day: White Cap Comics, Grand Rapids, Michigan'
 published: '2009-11-03'
 column_slug: event-coverage

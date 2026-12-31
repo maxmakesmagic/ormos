@@ -2,7 +2,6 @@
 id: evnrg8ne
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2008/02-14-round-1-results
 title: Round 1 Results
 published: '2008-02-14'
 column_slug: event-coverage

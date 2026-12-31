@@ -2,7 +2,6 @@
 id: b627300e
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-17-magic-invitational-2002
 title: Magic Invitational 2002
 published: '2002-10-17'
 column_slug: arcana

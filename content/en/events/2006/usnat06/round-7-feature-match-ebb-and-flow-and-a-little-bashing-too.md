@@ -2,7 +2,6 @@
 id: wqr1fxa7
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-7-feature-match-ebb-and-flow-and-a-little-bashing-too
 title: 'Round 7 Feature Match: Ebb and Flow (and a Little Bashing too)'
 published: null
 column_slug: null

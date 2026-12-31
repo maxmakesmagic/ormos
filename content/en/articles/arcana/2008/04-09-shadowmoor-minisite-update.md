@@ -2,7 +2,6 @@
 id: q65z3jdm
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-09-shadowmoor-minisite-update
 title: Shadowmoor Minisite Update
 published: '2008-04-09'
 column_slug: arcana

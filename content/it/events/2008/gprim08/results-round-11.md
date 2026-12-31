@@ -2,7 +2,6 @@
 id: nsdmemp0
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-11
 title: Results Round 11
 published: '2008-09-13'
 column_slug: null

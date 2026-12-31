@@ -2,7 +2,6 @@
 id: 2pew6e0v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-23-dragon-stompy
 title: Dragon Stompy
 published: '2009-07-23'
 column_slug: daily-deck

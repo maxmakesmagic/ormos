@@ -2,7 +2,6 @@
 id: 0s7yr7fe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-6-results
 title: Round 6 Results
 published: '2002-10-26'
 column_slug: event-coverage

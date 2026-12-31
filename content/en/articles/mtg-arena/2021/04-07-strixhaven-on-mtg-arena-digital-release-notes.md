@@ -2,7 +2,6 @@
 id: bf80nh58
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/04-07-strixhaven-on-mtg-arena-digital-release-notes
 title: Strixhaven on MTG Arena Digital Release Notes
 published: '2021-04-07'
 column_slug: mtg-arena

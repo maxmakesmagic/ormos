@@ -2,7 +2,6 @@
 id: p3wkc7w7
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-04-blastminer-red
 title: Blastminer Red
 published: '2009-02-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g9vbj6bn
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-04-30/pioneer-league
 title: Pioneer League
 published: '2020-04-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2zrb4adb
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-06-11/modern-preliminary
 title: Modern Preliminary
 published: '2021-06-11'
 column_slug: null

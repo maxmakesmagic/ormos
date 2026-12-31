@@ -2,7 +2,6 @@
 id: ntxyvwt8
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

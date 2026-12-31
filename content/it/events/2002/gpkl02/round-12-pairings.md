@@ -2,7 +2,6 @@
 id: t2cww400
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

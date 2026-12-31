@@ -2,7 +2,6 @@
 id: e5r4ymhg
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/10-01-card-of-the-day-october-2007
 title: Card of the Day - October, 2007
 published: '2007-10-01'
 column_slug: cardoftheday

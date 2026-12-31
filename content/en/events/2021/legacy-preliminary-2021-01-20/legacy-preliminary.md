@@ -2,7 +2,6 @@
 id: yttk92kq
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-01-20/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-01-20'
 column_slug: null

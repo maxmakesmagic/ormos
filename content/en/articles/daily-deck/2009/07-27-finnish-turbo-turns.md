@@ -2,7 +2,6 @@
 id: wtgtyn9b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-27-finnish-turbo-turns
 title: Finnish Turbo Turns
 published: '2009-07-27'
 column_slug: daily-deck

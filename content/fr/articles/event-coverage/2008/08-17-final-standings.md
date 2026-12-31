@@ -2,7 +2,6 @@
 id: wgej6pq0
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-17-final-standings
 title: Final Standings
 published: '2008-08-17'
 column_slug: event-coverage

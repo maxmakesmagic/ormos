@@ -2,7 +2,6 @@
 id: x2d1te4r
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/quick-hits-the-magic-in-magic-origins
 title: 'Quick Hits: The Magic in Magic Origins'
 published: '2015-07-05'
 column_slug: null

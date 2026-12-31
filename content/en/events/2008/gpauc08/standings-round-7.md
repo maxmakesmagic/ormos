@@ -2,7 +2,6 @@
 id: wphecfqr
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-7
 title: Standings Round 7
 published: '2008-11-21'
 column_slug: null

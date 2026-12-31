@@ -2,7 +2,6 @@
 id: 49d0147q
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-23-the-reconstruction-of-consecrate-land
 title: The Reconstruction of Consecrate Land
 published: '2006-10-23'
 column_slug: arcana

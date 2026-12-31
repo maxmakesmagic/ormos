@@ -2,7 +2,6 @@
 id: hbe1thex
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-26-zendikar-fat-pack-2
 title: Zendikar Fat Pack
 published: '2009-08-26'
 column_slug: arcana

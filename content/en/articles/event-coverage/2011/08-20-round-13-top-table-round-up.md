@@ -2,7 +2,6 @@
 id: vznkh45m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-13-top-table-round-up
 title: Round 13 - Top Table Round-Up
 published: '2011-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dx7x8mmc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/03-03-grand-prix-yokohama-round-17-pairings
 title: Grand Prix Yokohama Round 17 Pairings
 published: '2013-03-03'
 column_slug: event-coverage

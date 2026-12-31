@@ -2,7 +2,6 @@
 id: 68fernks
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-2001-pro-tour-new-york-coverage
 title: 2000-2001 PRO TOUR-NEW YORK COVERAGE
 published: null
 column_slug: event-coverage

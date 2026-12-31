@@ -2,7 +2,6 @@
 id: 5bspkj0b
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

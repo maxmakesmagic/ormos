@@ -2,7 +2,6 @@
 id: 5sazqtem
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/5sazqtem
 title: Untitled document
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jjywbctf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-round-1-feature-match-michihisa-onoda-vs-jin-okamoto
 title: 'Round 1 Feature Match: Michihisa Onoda vs. Jin Okamoto'
 published: '2002-05-30'
 column_slug: event-coverage

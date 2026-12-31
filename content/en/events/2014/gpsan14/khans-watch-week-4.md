@@ -2,7 +2,6 @@
 id: 2afaj5ya
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/khans-watch-week-4
 title: KHANS WATCH, WEEK 4
 published: '2014-11-02'
 column_slug: null

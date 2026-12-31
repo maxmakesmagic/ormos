@@ -2,7 +2,6 @@
 id: ppd66pk5
 kind: event
 lang: en
-path: /en/events/2017/gplv17/fact-sheet-grand-prix-las-vegas
 title: FACT SHEET GRAND PRIX LAS VEGAS
 published: null
 column_slug: null

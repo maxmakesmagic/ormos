@@ -2,7 +2,6 @@
 id: q5aq4j1g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/11-15-pie-fights
 title: Pie Fights
 published: '2016-11-15'
 column_slug: makingmagic

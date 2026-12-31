@@ -2,7 +2,6 @@
 id: bnd99v1e
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-14-vs-aniol-alcaraz
 title: ラウンド 14：平林 和哉 vs. Aniol Alcaraz
 published: '2004-05-15'
 column_slug: event-coverage

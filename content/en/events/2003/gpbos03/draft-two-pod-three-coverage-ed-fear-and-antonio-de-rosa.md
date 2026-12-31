@@ -2,7 +2,6 @@
 id: 420n8p45
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/draft-two-pod-three-coverage-ed-fear-and-antonio-de-rosa
 title: Draft Two, Pod Three Coverage - Ed Fear and Antonio De Rosa
 published: null
 column_slug: null

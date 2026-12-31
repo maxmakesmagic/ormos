@@ -2,7 +2,6 @@
 id: 6yphxx0h
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/vs-david-rood
 title: '決勝: 黒田正城 vs. David Rood'
 published: null
 column_slug: null

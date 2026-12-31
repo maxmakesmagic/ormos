@@ -2,7 +2,6 @@
 id: 17a9depe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-24-magic-online-standard
 title: Magic Online Standard
 published: '2012-12-24'
 column_slug: daily-deck

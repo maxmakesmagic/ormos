@@ -2,7 +2,6 @@
 id: d3dfw3zm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-5-eivind-nitter-vs-jelger-wiegersma
 title: 'Round 5: Eivind Nitter vs. Jelger Wiegersma'
 published: '2002-10-12'
 column_slug: event-coverage

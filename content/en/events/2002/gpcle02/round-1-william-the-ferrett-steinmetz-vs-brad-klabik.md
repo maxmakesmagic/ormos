@@ -2,7 +2,6 @@
 id: yz9kmm1h
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-1-william-the-ferrett-steinmetz-vs-brad-klabik
 title: 'Round 1: William "The Ferrett" Steinmetz vs. Brad Klabik'
 published: null
 column_slug: null

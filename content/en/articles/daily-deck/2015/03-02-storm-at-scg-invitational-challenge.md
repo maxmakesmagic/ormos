@@ -2,7 +2,6 @@
 id: v8b21bgd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-02-storm-at-scg-invitational-challenge
 title: Storm at SCG Invitational Challenge
 published: '2015-03-02'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: zkp2v5ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-pairings-by-table-4
 title: Round 12 Pairings (By Table)
 published: '2015-09-02'
 column_slug: event-coverage

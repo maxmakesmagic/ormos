@@ -2,7 +2,6 @@
 id: 7egr77bz
 kind: event
 lang: nl
-path: /nl/events/2008/gppar08/green-bracket-results-round-4
 title: 'Green Bracket: Results Round 4'
 published: '2008-10-18'
 column_slug: null

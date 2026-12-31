@@ -2,7 +2,6 @@
 id: qme2hd3h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-6-blue-results
 title: Grand Prix Utrecht Round 6 Blue Results
 published: '2013-03-16'
 column_slug: event-coverage

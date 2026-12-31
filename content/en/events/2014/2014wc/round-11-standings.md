@@ -2,7 +2,6 @@
 id: 2zczaydt
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-12-03'
 column_slug: null

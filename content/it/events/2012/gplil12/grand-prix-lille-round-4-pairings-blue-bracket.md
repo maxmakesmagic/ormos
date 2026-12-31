@@ -2,7 +2,6 @@
 id: v4ayhs85
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-4-pairings-blue-bracket
 title: Grand Prix Lille Round 4 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: null

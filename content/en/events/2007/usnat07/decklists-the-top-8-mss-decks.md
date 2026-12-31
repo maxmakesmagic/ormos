@@ -2,7 +2,6 @@
 id: 79k7mqvr
 kind: event
 lang: en
-path: /en/events/2007/usnat07/decklists-the-top-8-mss-decks
 title: 'Decklists: The Top 8 MSS Decks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yr14scjq
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-5-standings
 title: Pro Tour–San Juan Round 5 Standings
 published: '2010-05-28'
 column_slug: null

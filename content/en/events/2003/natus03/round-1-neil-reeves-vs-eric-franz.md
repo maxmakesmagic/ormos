@@ -2,7 +2,6 @@
 id: 3vd7cmwp
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-1-neil-reeves-vs-eric-franz
 title: 'Round 1: Neil Reeves vs. Eric Franz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1cg5r6th
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-11-06'
 column_slug: null

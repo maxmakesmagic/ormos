@@ -2,7 +2,6 @@
 id: 6t7zfxw3
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-2-pairings-green-bracket
 title: Round 2 Pairings (Green Bracket)
 published: null
 column_slug: null

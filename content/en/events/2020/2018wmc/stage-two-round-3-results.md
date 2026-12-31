@@ -2,7 +2,6 @@
 id: w3q7eaty
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/stage-two-round-3-results
 title: Stage Two Round 3 Results
 published: '2018-12-12'
 column_slug: null

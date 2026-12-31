@@ -2,7 +2,6 @@
 id: 1960ckb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-15-2003-grand-prix-anaheim-final-standings
 title: 2003 Grand Prix Anaheim Final Standings
 published: '2003-12-15'
 column_slug: event-coverage

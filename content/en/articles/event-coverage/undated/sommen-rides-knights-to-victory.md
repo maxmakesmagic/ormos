@@ -2,7 +2,6 @@
 id: mbqn80we
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sommen-rides-knights-to-victory
 title: Sommen Rides Knights to Victory
 published: null
 column_slug: event-coverage

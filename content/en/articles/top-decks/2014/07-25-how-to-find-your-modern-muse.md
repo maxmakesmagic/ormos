@@ -2,7 +2,6 @@
 id: 2q941hh8
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/07-25-how-to-find-your-modern-muse
 title: How to Find Your (Modern) Muse
 published: '2014-07-25'
 column_slug: top-decks

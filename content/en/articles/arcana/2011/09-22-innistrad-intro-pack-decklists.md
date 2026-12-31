@@ -2,7 +2,6 @@
 id: japagpjv
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-22-innistrad-intro-pack-decklists
 title: Innistrad Intro Pack Decklists
 published: '2011-09-22'
 column_slug: arcana

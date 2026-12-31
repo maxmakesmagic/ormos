@@ -2,7 +2,6 @@
 id: jvezye0e
 kind: event
 lang: en
-path: /en/events/2014/gprich14/liu-shatters-the-richmond-record
 title: Liu Shatters the Richmond Record
 published: '2014-03-08'
 column_slug: null

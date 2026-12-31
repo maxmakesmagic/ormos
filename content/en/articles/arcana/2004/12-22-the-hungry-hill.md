@@ -2,7 +2,6 @@
 id: 3vypyg2k
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-22-the-hungry-hill
 title: The hungry hill
 published: '2004-12-22'
 column_slug: arcana

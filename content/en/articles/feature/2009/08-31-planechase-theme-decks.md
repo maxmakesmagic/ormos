@@ -2,7 +2,6 @@
 id: 3z4g110f
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-31-planechase-theme-decks
 title: Planechase Theme Decks
 published: '2009-08-31'
 column_slug: feature

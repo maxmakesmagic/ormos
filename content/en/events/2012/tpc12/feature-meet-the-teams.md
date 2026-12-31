@@ -2,7 +2,6 @@
 id: sway57y6
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-meet-the-teams
 title: 'Feature: Meet the Teams'
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tc026k5n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/01-22-the-great-mix-up-part-i
 title: The Great Mix-Up, Part I
 published: '2007-01-22'
 column_slug: makingmagic

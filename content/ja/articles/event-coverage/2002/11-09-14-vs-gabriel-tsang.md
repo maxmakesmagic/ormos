@@ -2,7 +2,6 @@
 id: yg047vh3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-09-14-vs-gabriel-tsang
 title: 'ラウンド 14: 浅原晃 vs. Gabriel Tsang'
 published: '2002-11-09'
 column_slug: event-coverage

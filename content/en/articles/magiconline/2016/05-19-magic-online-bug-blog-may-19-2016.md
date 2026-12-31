@@ -2,7 +2,6 @@
 id: q9ybmg52
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-19-magic-online-bug-blog-may-19-2016
 title: Magic Online Bug Blog May 19, 2016
 published: '2016-05-19'
 column_slug: magiconline

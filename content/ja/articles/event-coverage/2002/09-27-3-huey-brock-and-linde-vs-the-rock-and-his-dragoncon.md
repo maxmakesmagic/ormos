@@ -2,7 +2,6 @@
 id: kbm76fhq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-27-3-huey-brock-and-linde-vs-the-rock-and-his-dragoncon
 title: 'ラウンド 3: Huey, Brock and Linde vs. The Rock and his DragonCon'
 published: '2002-09-27'
 column_slug: event-coverage

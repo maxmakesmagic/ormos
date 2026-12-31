@@ -2,7 +2,6 @@
 id: cq4qcv5g
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-10-welcome-to-the-barony
 title: Welcome to the Barony
 published: '2010-08-10'
 column_slug: arcana

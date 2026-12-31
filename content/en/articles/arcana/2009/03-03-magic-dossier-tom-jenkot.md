@@ -2,7 +2,6 @@
 id: vhtsqkv7
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-03-magic-dossier-tom-jenkot
 title: 'Magic Dossier: Tom Jenkot'
 published: '2009-03-03'
 column_slug: arcana

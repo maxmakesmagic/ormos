@@ -2,7 +2,6 @@
 id: v851kx87
 kind: article
 lang: es
-path: /es/articles/feature/2002/04-09-los-personajes
 title: Los personajes
 published: '2002-04-09'
 column_slug: feature

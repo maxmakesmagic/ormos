@@ -2,7 +2,6 @@
 id: wg9zakfm
 kind: event
 lang: en
-path: /en/events/2017/vintage-challenge-2017-08-20/vintage-challenge
 title: Vintage Challenge
 published: '2017-08-20'
 column_slug: null

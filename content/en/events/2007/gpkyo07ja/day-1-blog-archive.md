@@ -2,7 +2,6 @@
 id: 8g1k9msb
 kind: event
 lang: en
-path: /en/events/2007/gpkyo07ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

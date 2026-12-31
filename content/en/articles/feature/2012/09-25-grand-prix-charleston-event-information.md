@@ -2,7 +2,6 @@
 id: f4tz41de
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-25-grand-prix-charleston-event-information
 title: Grand Prix Charleston Event Information
 published: '2012-09-25'
 column_slug: feature

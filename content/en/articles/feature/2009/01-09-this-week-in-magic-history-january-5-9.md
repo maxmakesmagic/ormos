@@ -2,7 +2,6 @@
 id: mr00rtkp
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-09-this-week-in-magic-history-january-5-9
 title: 'This Week in Magic History: January 5-9'
 published: '2009-01-09'
 column_slug: feature

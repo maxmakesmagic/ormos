@@ -2,7 +2,6 @@
 id: atbdep3e
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-7-pairings
 title: BLACK ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f1qe3mv0
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

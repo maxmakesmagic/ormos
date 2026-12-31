@@ -2,7 +2,6 @@
 id: mpy9x55m
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-6-the-jokas-vs-ubermenschen
 title: 'Round 6: The Jokas vs. Ubermenschen'
 published: null
 column_slug: null

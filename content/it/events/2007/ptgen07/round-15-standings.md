@@ -2,7 +2,6 @@
 id: xmabvg92
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

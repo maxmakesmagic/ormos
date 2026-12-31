@@ -2,7 +2,6 @@
 id: 8pezc06x
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-modern-warfare-and-playing-it-safe
 title: 'Feature: Modern Warfare, and Playing it Safe'
 published: '2012-08-29'
 column_slug: null

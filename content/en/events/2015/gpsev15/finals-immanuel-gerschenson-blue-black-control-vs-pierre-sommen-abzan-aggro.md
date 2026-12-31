@@ -2,7 +2,6 @@
 id: wnpxe112
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/finals-immanuel-gerschenson-blue-black-control-vs-pierre-sommen-abzan-aggro
 title: 'Finals: Immanuel Gerschenson (Blue/Black Control) vs. Pierre Sommen (Abzan
   Aggro)'
 published: '2015-02-15'

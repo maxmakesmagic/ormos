@@ -2,7 +2,6 @@
 id: 87ap407e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-interview-raphael-levy
 title: Top 8 Interview - Raphael Levy
 published: '2015-12-18'
 column_slug: event-coverage

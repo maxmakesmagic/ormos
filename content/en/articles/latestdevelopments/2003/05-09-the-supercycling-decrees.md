@@ -2,7 +2,6 @@
 id: 1h111rqq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/05-09-the-supercycling-decrees
 title: The Supercycling Decrees
 published: '2003-05-09'
 column_slug: latestdevelopments

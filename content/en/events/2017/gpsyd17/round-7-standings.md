@@ -2,7 +2,6 @@
 id: fg5101es
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-06-24'
 column_slug: null

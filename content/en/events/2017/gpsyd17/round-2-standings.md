@@ -2,7 +2,6 @@
 id: nbhy6txh
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-06-24'
 column_slug: null

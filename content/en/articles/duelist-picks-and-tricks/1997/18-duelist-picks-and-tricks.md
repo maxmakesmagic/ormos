@@ -2,7 +2,6 @@
 id: 056fab4b
 kind: article
 lang: en
-path: /en/articles/duelist-picks-and-tricks/1997/18-duelist-picks-and-tricks
 title: Duelist Picks and Tricks
 published: '1997'
 column_slug: duelist-picks-and-tricks

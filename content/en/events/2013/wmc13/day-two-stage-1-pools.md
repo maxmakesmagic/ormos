@@ -2,7 +2,6 @@
 id: y9g0dp8h
 kind: event
 lang: en
-path: /en/events/2013/wmc13/day-two-stage-1-pools
 title: Day Two Stage 1 Pools
 published: '2013-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jcp3qe9y
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-10-pods
 title: Round 10 Pods
 published: null
 column_slug: null

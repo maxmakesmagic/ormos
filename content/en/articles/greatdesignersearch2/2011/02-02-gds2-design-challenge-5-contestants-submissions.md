@@ -2,7 +2,6 @@
 id: ec2qrtdx
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/02-02-gds2-design-challenge-5-contestants-submissions
 title: 'GDS2 Design Challenge #5: Contestants'' Submissions'
 published: '2011-02-02'
 column_slug: greatdesignersearch2

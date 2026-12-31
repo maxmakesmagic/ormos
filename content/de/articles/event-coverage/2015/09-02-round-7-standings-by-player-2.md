@@ -2,7 +2,6 @@
 id: sj1v2jk5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-7-standings-by-player-2
 title: Round 7 Standings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

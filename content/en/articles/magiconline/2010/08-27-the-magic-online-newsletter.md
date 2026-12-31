@@ -2,7 +2,6 @@
 id: kb55f5we
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/08-27-the-magic-online-newsletter
 title: The Magic Online Newsletter
 published: '2010-08-27'
 column_slug: magiconline

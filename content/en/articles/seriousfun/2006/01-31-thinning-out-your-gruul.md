@@ -2,7 +2,6 @@
 id: s8shatz8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/01-31-thinning-out-your-gruul
 title: Thinning Out Your Gruul
 published: '2006-01-31'
 column_slug: seriousfun

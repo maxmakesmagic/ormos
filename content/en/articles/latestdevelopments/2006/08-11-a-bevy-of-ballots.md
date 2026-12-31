@@ -2,7 +2,6 @@
 id: b8ttgzp5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/08-11-a-bevy-of-ballots
 title: A Bevy of Ballots
 published: '2006-08-11'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: vrrzb3f0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-round-16-wiggle-wiggle-wiggle
 title: '2008 Worlds Round 16: Wiggle, Wiggle, Wiggle!'
 published: '2008-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y4k9fkb5
 kind: event
 lang: en
-path: /en/events/2007/ptval07/flooding-postpones-start-of-pro-tour
 title: Flooding Postpones Start of Pro Tour
 published: null
 column_slug: null

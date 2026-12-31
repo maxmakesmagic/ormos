@@ -2,7 +2,6 @@
 id: 2s68hpqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-2-pairings
 title: 'Australia Nationals: Round 2 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

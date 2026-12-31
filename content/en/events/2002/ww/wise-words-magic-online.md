@@ -2,7 +2,6 @@
 id: k20cmawf
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-magic-online
 title: Wise Words - Magic Online
 published: '2002-07-23'
 column_slug: null

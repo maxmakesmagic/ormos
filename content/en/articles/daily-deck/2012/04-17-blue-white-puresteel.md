@@ -2,7 +2,6 @@
 id: rjegrtdk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-17-blue-white-puresteel
 title: Blue-White Puresteel
 published: '2012-04-17'
 column_slug: daily-deck

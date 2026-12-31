@@ -2,7 +2,6 @@
 id: 13e5pt3v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/11-30-throwing-back-ferally
 title: Throwing Back, Ferally
 published: '2004-11-30'
 column_slug: seriousfun

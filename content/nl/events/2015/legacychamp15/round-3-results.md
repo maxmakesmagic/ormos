@@ -2,7 +2,6 @@
 id: h2zzgpkv
 kind: event
 lang: nl
-path: /nl/events/2015/legacychamp15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-08-22'
 column_slug: null

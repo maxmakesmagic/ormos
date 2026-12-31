@@ -2,7 +2,6 @@
 id: mfew26he
 kind: event
 lang: en
-path: /en/events/2003/ptven03/quarterfinals-tomi-walamies-vs-mattias-jorstedt
 title: 'Quarterfinals: Tomi Walamies vs. Mattias Jorstedt'
 published: null
 column_slug: null

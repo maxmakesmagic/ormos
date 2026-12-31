@@ -2,7 +2,6 @@
 id: ez41x5fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-pro-tour-new-york
 title: 2001 Pro Tour New York
 published: null
 column_slug: event-coverage

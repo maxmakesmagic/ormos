@@ -2,7 +2,6 @@
 id: 07285vrz
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/delving-through-vintage
 title: DELVING THROUGH VINTAGE
 published: '2014-10-26'
 column_slug: null

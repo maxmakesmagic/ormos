@@ -2,7 +2,6 @@
 id: pe19fe9x
 kind: event
 lang: en
-path: /en/events/2006/gpsyd06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mgcfpy4c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-standings-round-3
 title: Standings Round 3
 published: '2012-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: teqab8xe
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-10-09'
 column_slug: null

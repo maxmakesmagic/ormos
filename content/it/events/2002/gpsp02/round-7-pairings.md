@@ -2,7 +2,6 @@
 id: qmz4zn82
 kind: event
 lang: it
-path: /it/events/2002/gpsp02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

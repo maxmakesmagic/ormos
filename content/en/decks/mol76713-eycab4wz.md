@@ -2,7 +2,6 @@
 id: eycab4wz
 kind: deck
 lang: en
-path: /en/decks/mol76713-eycab4wz
 title: Magic Online Premiere Event Top 8 Decklists (mol76713)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: rdkm7pb2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/11-29-grand-prix-san-antonio-2014-round-9-pairings
 title: Grand Prix San Antonio 2014 Round 9 Pairings
 published: '2014-11-29'
 column_slug: event-coverage

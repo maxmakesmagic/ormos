@@ -2,7 +2,6 @@
 id: zvg44jpz
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-13-results-6
 title: Round 13 Results
 published: null
 column_slug: null

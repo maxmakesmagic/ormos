@@ -2,7 +2,6 @@
 id: n363jfkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2010-02-19'
 column_slug: event-coverage

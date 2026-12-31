@@ -2,7 +2,6 @@
 id: tfdt7ft9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-10-mark-zajdner-vs-jason-simard
 title: 'Round 10: Mark Zajdner vs. Jason Simard'
 published: '2002-06-15'
 column_slug: event-coverage

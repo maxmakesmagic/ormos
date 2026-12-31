@@ -2,7 +2,6 @@
 id: e4a0exs9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-06-magic-dossier-monty-ashley
 title: 'Magic Dossier: Monty Ashley'
 published: '2005-01-06'
 column_slug: arcana

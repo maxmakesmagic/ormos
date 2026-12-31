@@ -2,7 +2,6 @@
 id: 3grckpt0
 kind: event
 lang: en
-path: /en/events/2022/pioneer-showcase-challenge-2020-06-08/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2020-06-08'
 column_slug: null

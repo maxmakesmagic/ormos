@@ -2,7 +2,6 @@
 id: ap9zfeyk
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-08-09'
 column_slug: null

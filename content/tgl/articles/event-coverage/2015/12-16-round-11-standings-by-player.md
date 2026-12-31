@@ -2,7 +2,6 @@
 id: eb1ka74a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-11-standings-by-player
 title: Round 11 Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

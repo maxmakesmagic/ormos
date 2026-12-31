@@ -2,7 +2,6 @@
 id: 7xhkcab5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/07-17-national-treasures
 title: National Treasures
 published: '2009-07-17'
 column_slug: theweekthatwas

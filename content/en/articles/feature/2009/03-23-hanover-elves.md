@@ -2,7 +2,6 @@
 id: a6yz3yaq
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-23-hanover-elves
 title: Hanover Elves
 published: '2009-03-23'
 column_slug: feature

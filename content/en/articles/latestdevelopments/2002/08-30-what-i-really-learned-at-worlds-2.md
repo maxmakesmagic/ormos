@@ -2,7 +2,6 @@
 id: bnzp2eeg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/08-30-what-i-really-learned-at-worlds-2
 title: What I Really Learned at Worlds 2
 published: '2002-08-30'
 column_slug: latestdevelopments

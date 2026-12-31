@@ -2,7 +2,6 @@
 id: p221sgs5
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-results-stage-1-round-1
 title: Results Stage 1 Round 1
 published: '2012-08-18'
 column_slug: organized-play

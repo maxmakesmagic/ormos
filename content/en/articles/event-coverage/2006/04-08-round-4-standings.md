@@ -2,7 +2,6 @@
 id: 2xteyvb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-4-standings
 title: Round 4 Standings
 published: '2006-04-08'
 column_slug: event-coverage

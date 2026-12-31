@@ -2,7 +2,6 @@
 id: yn62vn60
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

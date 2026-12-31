@@ -2,7 +2,6 @@
 id: 0npxax5x
 kind: event
 lang: nl
-path: /nl/events/2013/gpabq13/grand-prix-albuquerque-2013-round-12-pairings
 title: Grand Prix Albuquerque 2013 Round 12 Pairings
 published: '2013-11-24'
 column_slug: null

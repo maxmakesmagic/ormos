@@ -2,7 +2,6 @@
 id: 5esd5q1s
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

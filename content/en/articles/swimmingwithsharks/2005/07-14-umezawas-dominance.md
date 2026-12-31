@@ -2,7 +2,6 @@
 id: 1098q1rn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/07-14-umezawas-dominance
 title: Umezawa’s Dominance
 published: '2005-07-14'
 column_slug: swimmingwithsharks

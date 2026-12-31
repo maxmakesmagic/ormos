@@ -2,7 +2,6 @@
 id: n346ge5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-results-by-player-8
 title: Round 2 Results (by Player)
 published: null
 column_slug: event-coverage

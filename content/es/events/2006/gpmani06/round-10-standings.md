@@ -2,7 +2,6 @@
 id: b2272v9e
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

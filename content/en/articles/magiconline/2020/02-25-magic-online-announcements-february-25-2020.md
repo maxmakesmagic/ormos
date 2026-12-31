@@ -2,7 +2,6 @@
 id: 36a37h87
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/02-25-magic-online-announcements-february-25-2020
 title: Magic Online Announcements, February 25, 2020
 published: '2020-02-25'
 column_slug: magiconline

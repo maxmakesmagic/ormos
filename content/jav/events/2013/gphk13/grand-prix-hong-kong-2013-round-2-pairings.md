@@ -2,7 +2,6 @@
 id: 34tt53ks
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-round-2-pairings
 title: Grand Prix Hong Kong 2013 Round 2 Pairings
 published: '2013-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8damj09a
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-photo-essay
 title: PHOTO ESSAY
 published: '2014-02-23'
 column_slug: feature

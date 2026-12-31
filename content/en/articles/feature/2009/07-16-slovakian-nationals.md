@@ -2,7 +2,6 @@
 id: 20gz7pc7
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-16-slovakian-nationals
 title: Slovakian Nationals
 published: '2009-07-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t7x3jjfb
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-16-angelic-quiz-time
 title: Angelic Quiz Time
 published: '2013-08-16'
 column_slug: arcana

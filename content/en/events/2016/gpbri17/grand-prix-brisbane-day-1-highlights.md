@@ -2,7 +2,6 @@
 id: avyjqf68
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/grand-prix-brisbane-day-1-highlights
 title: Grand Prix Brisbane Day 1 Highlights
 published: '2017-02-18'
 column_slug: null

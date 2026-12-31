@@ -2,7 +2,6 @@
 id: 3ee9szcd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-quarterfinals-bad-beats
 title: 'Quarterfinals: Bad Beats'
 published: '2006-12-03'
 column_slug: event-coverage

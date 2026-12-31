@@ -2,7 +2,6 @@
 id: 925mh03z
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-22-wallpaper-1
 title: Wallpaper 1
 published: '2009-12-22'
 column_slug: feature

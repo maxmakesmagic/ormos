@@ -2,7 +2,6 @@
 id: 4j948apd
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-8-results
 title: Grand Prix Bangkok Round 8 Results
 published: '2013-06-22'
 column_slug: null

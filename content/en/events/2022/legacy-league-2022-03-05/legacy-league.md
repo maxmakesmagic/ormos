@@ -2,7 +2,6 @@
 id: 5xxzny6j
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-03-05/legacy-league
 title: Legacy League
 published: '2022-03-05'
 column_slug: null

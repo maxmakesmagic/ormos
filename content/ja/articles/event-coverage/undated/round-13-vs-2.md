@@ -2,7 +2,6 @@
 id: jey8wge0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-13-vs-2
 title: 'Round 13: 安藤玲二 vs. 森勝洋'
 published: null
 column_slug: event-coverage

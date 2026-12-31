@@ -2,7 +2,6 @@
 id: tqxqp3dg
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

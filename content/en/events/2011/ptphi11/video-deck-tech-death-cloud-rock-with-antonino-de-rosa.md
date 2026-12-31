@@ -2,7 +2,6 @@
 id: s2gxymk8
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-death-cloud-rock-with-antonino-de-rosa
 title: 'Video Deck Tech: Death Cloud Rock with Antonino De Rosa'
 published: '2011-09-02'
 column_slug: null

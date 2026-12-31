@@ -2,7 +2,6 @@
 id: m1v2hdz5
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-25-grand-prix-new-jersey-byes
 title: Grand Prix New Jersey Byes
 published: '2004-05-25'
 column_slug: feature

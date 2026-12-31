@@ -2,7 +2,6 @@
 id: 2mfdggr2
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/vs-2
 title: '決勝: 岸 辰典 vs. 橋本 恵介'
 published: null
 column_slug: null

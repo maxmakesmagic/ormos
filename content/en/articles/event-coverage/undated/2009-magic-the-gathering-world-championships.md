@@ -2,7 +2,6 @@
 id: phekht14
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-magic-the-gathering-world-championships
 title: '2009 Magic: The Gathering World Championships'
 published: null
 column_slug: event-coverage

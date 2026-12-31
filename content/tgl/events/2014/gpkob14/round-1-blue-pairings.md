@@ -2,7 +2,6 @@
 id: hky5bej6
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-1-blue-pairings
 title: ROUND 1 BLUE PAIRINGS
 published: '2014-08-22'
 column_slug: null

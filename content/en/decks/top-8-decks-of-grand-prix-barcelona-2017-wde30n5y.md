@@ -2,7 +2,6 @@
 id: wde30n5y
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-of-grand-prix-barcelona-2017-wde30n5y
 title: Top 8 Decks of Grand Prix Barcelona 2017
 published: 2017-03-12
 event_code: null

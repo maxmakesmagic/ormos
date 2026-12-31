@@ -2,7 +2,6 @@
 id: 3wjhzx0a
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-grand-prixbangkok-event-information
 title: Grand Prix–Bangkok Event Information
 published: '2009-05-13'
 column_slug: feature

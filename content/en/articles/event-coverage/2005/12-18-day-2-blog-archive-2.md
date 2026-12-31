@@ -2,7 +2,6 @@
 id: 5t1htp84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-day-2-blog-archive-2
 title: Day 2 Blog Archive
 published: '2005-12-18'
 column_slug: event-coverage

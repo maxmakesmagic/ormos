@@ -2,7 +2,6 @@
 id: g03hc64g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-judgment-card-preview-cunning-wish
 title: 'Judgment Card Preview: Cunning Wish'
 published: '2002-05-03'
 column_slug: event-coverage

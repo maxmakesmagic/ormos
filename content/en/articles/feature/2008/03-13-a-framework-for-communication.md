@@ -2,7 +2,6 @@
 id: 9gr8p88s
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-13-a-framework-for-communication
 title: A Framework for Communication
 published: '2008-03-13'
 column_slug: feature

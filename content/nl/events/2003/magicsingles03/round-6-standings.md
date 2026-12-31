@@ -2,7 +2,6 @@
 id: j2d0438q
 kind: event
 lang: nl
-path: /nl/events/2003/magicsingles03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

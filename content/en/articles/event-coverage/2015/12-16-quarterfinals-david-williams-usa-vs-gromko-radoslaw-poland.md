@@ -2,7 +2,6 @@
 id: 6m1jfhwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinals-david-williams-usa-vs-gromko-radoslaw-poland
 title: 'Quarterfinals: David Williams (USA) vs. Gromko Radoslaw (Poland)'
 published: '2015-12-16'
 column_slug: event-coverage

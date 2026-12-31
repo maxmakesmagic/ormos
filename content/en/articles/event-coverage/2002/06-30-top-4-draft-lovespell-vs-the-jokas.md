@@ -2,7 +2,6 @@
 id: q9zgvycg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-top-4-draft-lovespell-vs-the-jokas
 title: 'Top 4 Draft: Lovespell vs. The Jokas'
 published: '2002-06-30'
 column_slug: event-coverage

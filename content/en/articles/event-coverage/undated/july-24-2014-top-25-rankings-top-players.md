@@ -2,7 +2,6 @@
 id: m1rcwh8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/july-24-2014-top-25-rankings-top-players
 title: JULY 24, 2014 - TOP 25 RANKINGS - TOP PLAYERS
 published: null
 column_slug: event-coverage

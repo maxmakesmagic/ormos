@@ -2,7 +2,6 @@
 id: q6tbvg6r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-selectionsmike-long-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsMike Long
   vs. David Price'
 published: '2015-12-18'

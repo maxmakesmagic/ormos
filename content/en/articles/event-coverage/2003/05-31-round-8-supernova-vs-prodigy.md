@@ -2,7 +2,6 @@
 id: m2t8yt3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-8-supernova-vs-prodigy
 title: 'Round 8: Supernova vs. Prodigy'
 published: '2003-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yn053297
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-6-standings-4
 title: Round 6 Standings
 published: null
 column_slug: null

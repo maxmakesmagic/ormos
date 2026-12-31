@@ -2,7 +2,6 @@
 id: 75kn1wj7
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-4-pairings
 title: VINTAGE ROUND 4 PAIRINGS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8tw2cs7t
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-29-magic-2011-art-quiz
 title: Magic 2011 Art Quiz
 published: '2010-07-29'
 column_slug: arcana

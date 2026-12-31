@@ -2,7 +2,6 @@
 id: vwvgj8k3
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-vwvgj8k3
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-09-07
 event_code: null

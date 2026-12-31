@@ -2,7 +2,6 @@
 id: g6eake30
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: event-coverage

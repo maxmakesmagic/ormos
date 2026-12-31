@@ -2,7 +2,6 @@
 id: cjexpxdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/deck-tech-dragonstorm-redux
 title: Deck Tech – Dragonstorm Redux
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6mesjs84
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-8-standings-green
 title: Round 8 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

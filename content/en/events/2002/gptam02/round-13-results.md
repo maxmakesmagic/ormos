@@ -2,7 +2,6 @@
 id: 6zg6cm40
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

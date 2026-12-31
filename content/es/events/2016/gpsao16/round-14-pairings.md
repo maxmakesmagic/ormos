@@ -2,7 +2,6 @@
 id: 96g1dttx
 kind: event
 lang: es
-path: /es/events/2016/gpsao16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-07-03'
 column_slug: null

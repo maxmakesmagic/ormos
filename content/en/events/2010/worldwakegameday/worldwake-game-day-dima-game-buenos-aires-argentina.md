@@ -2,7 +2,6 @@
 id: q01hx4gv
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-dima-game-buenos-aires-argentina
 title: 'Worldwake Game Day: Dima Game, Buenos Aires, Argentina'
 published: null
 column_slug: null

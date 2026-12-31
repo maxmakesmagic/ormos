@@ -2,7 +2,6 @@
 id: 8hev18ze
 kind: event
 lang: en
-path: /en/events/2017/gpsao17/grand-prix-sao-paulo-2017-day-one-highlights
 title: Grand Prix São Paulo 2017 Day One Highlights
 published: '2017-08-12'
 column_slug: null

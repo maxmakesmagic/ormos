@@ -2,7 +2,6 @@
 id: v661b2z8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-19-trevor-blackwell-vs-tom-van-de-logt
 title: 'Round 19: Trevor Blackwell vs. Tom Van de Logt'
 published: '2000-01-01'
 column_slug: event-coverage

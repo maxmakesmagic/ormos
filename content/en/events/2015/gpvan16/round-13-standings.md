@@ -2,7 +2,6 @@
 id: bm2r4wqy
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-01-31'
 column_slug: null

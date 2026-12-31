@@ -2,7 +2,6 @@
 id: smx7169f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-standings-by-player-6
 title: Round 11 Standings (by Player)
 published: null
 column_slug: event-coverage

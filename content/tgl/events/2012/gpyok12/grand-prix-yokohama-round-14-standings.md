@@ -2,7 +2,6 @@
 id: wskky6s0
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-14-standings
 title: Grand Prix Yokohama Round 14 Standings
 published: '2012-06-24'
 column_slug: null

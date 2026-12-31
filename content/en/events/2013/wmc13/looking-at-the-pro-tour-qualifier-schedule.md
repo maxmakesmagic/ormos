@@ -2,7 +2,6 @@
 id: 58r9ga58
 kind: event
 lang: en
-path: /en/events/2013/wmc13/looking-at-the-pro-tour-qualifier-schedule
 title: Looking at the Pro Tour Qualifier Schedule
 published: '2013-08-02'
 column_slug: null

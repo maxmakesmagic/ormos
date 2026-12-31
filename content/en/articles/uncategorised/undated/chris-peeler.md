@@ -2,7 +2,6 @@
 id: txdd9ymn
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/chris-peeler
 title: Chris Peeler
 published: null
 column_slug: uncategorised

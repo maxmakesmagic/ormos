@@ -2,7 +2,6 @@
 id: k4m2rbmk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-what-theyre-playing
 title: What They're Playing
 published: '2015-12-16'
 column_slug: event-coverage

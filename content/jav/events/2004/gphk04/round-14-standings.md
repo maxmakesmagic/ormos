@@ -2,7 +2,6 @@
 id: dfpymhf9
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

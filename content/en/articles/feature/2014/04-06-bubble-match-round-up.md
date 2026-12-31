@@ -2,7 +2,6 @@
 id: gpd795kx
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-bubble-match-round-up
 title: BUBBLE MATCH ROUND-UP
 published: '2014-04-06'
 column_slug: feature

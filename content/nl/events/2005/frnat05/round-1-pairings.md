@@ -2,7 +2,6 @@
 id: qr6gcmdq
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

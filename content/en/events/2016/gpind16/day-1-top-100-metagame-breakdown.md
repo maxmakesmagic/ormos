@@ -2,7 +2,6 @@
 id: 6x0d2n3y
 kind: event
 lang: en
-path: /en/events/2016/gpind16/day-1-top-100-metagame-breakdown
 title: Day 1 Top 100 Metagame Breakdown
 published: '2016-08-28'
 column_slug: null

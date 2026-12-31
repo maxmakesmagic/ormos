@@ -2,7 +2,6 @@
 id: mb9s2rcf
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-14-standings
 title: 'Grand Prix Paris 2009: Round 14 Standings'
 published: '2009-11-07'
 column_slug: null

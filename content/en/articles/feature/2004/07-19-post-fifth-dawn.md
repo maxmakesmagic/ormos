@@ -2,7 +2,6 @@
 id: zd6dcez6
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-19-post-fifth-dawn
 title: Post Fifth Dawn
 published: '2004-07-19'
 column_slug: feature

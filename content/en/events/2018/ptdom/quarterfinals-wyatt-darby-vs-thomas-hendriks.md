@@ -2,7 +2,6 @@
 id: py3p5s6k
 kind: event
 lang: en
-path: /en/events/2018/ptdom/quarterfinals-wyatt-darby-vs-thomas-hendriks
 title: 'Quarterfinals: Wyatt Darby vs. Thomas Hendriks'
 published: '2018-06-03'
 column_slug: null

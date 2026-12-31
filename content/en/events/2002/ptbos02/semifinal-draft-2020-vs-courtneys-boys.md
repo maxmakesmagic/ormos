@@ -2,7 +2,6 @@
 id: c7r3z6c8
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/semifinal-draft-2020-vs-courtneys-boys
 title: 'Semifinal Draft: 2020 vs. Courtney''s Boys'
 published: null
 column_slug: null

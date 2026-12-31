@@ -2,7 +2,6 @@
 id: cpd961z8
 kind: event
 lang: en
-path: /en/events/2022/competitive-modern-constructed-league-2018-01-04/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-01-04'
 column_slug: null

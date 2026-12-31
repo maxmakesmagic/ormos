@@ -2,7 +2,6 @@
 id: wzqtq4yx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-2-francis-cormier-vs-sam-lau
 title: 'Round 2: Francis Cormier vs. Sam Lau'
 published: '2002-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3q2h1k1f
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/final-standings
 title: Final Standings
 published: '2019-01-07'
 column_slug: null

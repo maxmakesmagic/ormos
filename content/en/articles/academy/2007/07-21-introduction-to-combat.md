@@ -2,7 +2,6 @@
 id: emhcdb47
 kind: article
 lang: en
-path: /en/articles/academy/2007/07-21-introduction-to-combat
 title: Introduction to Combat
 published: '2007-07-21'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: ft02b1ej
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-97
 title: 'Drive to Work: Episode 97'
 published: null
 column_slug: podcasts

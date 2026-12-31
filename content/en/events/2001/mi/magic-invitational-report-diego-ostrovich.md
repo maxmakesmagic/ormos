@@ -2,7 +2,6 @@
 id: kqf1kxy1
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-diego-ostrovich
 title: 'Magic Invitational Report: Diego Ostrovich'
 published: '2002-12-03'
 column_slug: null

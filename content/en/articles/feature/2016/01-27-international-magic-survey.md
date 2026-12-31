@@ -2,7 +2,6 @@
 id: 5bxxhxck
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-27-international-magic-survey
 title: International Magic Survey
 published: '2016-01-27'
 column_slug: feature

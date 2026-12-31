@@ -2,7 +2,6 @@
 id: ghpyj6nc
 kind: event
 lang: en
-path: /en/events/2015/gpldet15/round-5-feature-match-1-mike-sigrist-23-paulo-vitor-damo-da-rosa-jesse-hampton
 title: 'Round 5 Feature Match: (1)Mike Sigrist/(23)Paulo Vitor Damo da Rosa/Jesse
   Hampton vs. David Williams/Tomoharu Saito/Chris Benafel'
 published: '2015-08-15'

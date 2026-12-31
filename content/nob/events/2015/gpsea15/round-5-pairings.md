@@ -2,7 +2,6 @@
 id: 28az6qx5
 kind: event
 lang: nob
-path: /nob/events/2015/gpsea15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-11-07'
 column_slug: null

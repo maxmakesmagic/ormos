@@ -2,7 +2,6 @@
 id: r9a4hsaq
 kind: event
 lang: en
-path: /en/events/2016/gptok16/transforming-into-platinum-pros
 title: Transforming into Platinum Pros
 published: '2016-05-07'
 column_slug: null

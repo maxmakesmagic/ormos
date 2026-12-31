@@ -2,7 +2,6 @@
 id: wv266h2m
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-23-dailymtg-com-podcast-14
 title: 'DailyMTG.com Podcast #14'
 published: '2013-04-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 69yw2r31
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-22-manaless-dredge
 title: Manaless Dredge
 published: '2011-07-22'
 column_slug: feature

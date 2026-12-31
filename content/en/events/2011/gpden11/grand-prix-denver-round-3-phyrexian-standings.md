@@ -2,7 +2,6 @@
 id: mqrvn6ae
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-3-phyrexian-standings
 title: Grand Prix Denver Round 3 Phyrexian Standings
 published: '2011-02-19'
 column_slug: null

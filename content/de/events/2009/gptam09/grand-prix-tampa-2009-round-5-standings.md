@@ -2,7 +2,6 @@
 id: x3v85hnr
 kind: event
 lang: de
-path: /de/events/2009/gptam09/grand-prix-tampa-2009-round-5-standings
 title: 'Grand Prix Tampa 2009: Round 5 Standings'
 published: '2009-10-24'
 column_slug: null

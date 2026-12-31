@@ -2,7 +2,6 @@
 id: bm9n0njx
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-5-blue-pairings
 title: Grand Prix Lyon Round 5 Blue Pairings
 published: '2012-11-03'
 column_slug: null

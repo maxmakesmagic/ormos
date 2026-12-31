@@ -2,7 +2,6 @@
 id: 1trhkd36
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-day-1-metagame-breakdown
 title: 'Feature: Day 1 Metagame Breakdown'
 published: null
 column_slug: null

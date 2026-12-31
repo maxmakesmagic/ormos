@@ -2,7 +2,6 @@
 id: b0dfejp6
 kind: event
 lang: en
-path: /en/events/2003/gplon03/player-list
 title: Player List
 published: null
 column_slug: null

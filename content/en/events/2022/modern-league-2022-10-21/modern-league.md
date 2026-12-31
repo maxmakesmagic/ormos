@@ -2,7 +2,6 @@
 id: gf2xer14
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-10-21/modern-league
 title: Modern League
 published: '2022-10-21'
 column_slug: null

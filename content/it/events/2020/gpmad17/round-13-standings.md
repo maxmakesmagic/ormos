@@ -2,7 +2,6 @@
 id: 4fbgsq5p
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yaz6v8m6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/06-14-pointing-judgment-white-commons
 title: Pointing Judgment White Commons
 published: '2002-06-14'
 column_slug: latestdevelopments

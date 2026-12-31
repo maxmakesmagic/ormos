@@ -2,7 +2,6 @@
 id: a8zf0y03
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-13-dont-call-it-a-comeback
 title: Don't Call it a Comeback
 published: '2013-06-13'
 column_slug: top-decks

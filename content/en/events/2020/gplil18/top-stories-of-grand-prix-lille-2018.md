@@ -2,7 +2,6 @@
 id: 7hw39cjh
 kind: event
 lang: en
-path: /en/events/2020/gplil18/top-stories-of-grand-prix-lille-2018
 title: Top Stories of Grand Prix Lille 2018
 published: '2018-10-28'
 column_slug: null

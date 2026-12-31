@@ -2,7 +2,6 @@
 id: 9jvxkn0y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-green-bracket-pairings-round-2
 title: 'Green Bracket: Pairings Round 2'
 published: '2008-10-18'
 column_slug: event-coverage

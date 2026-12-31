@@ -2,7 +2,6 @@
 id: 4w7fa5jf
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-15-bounce-delver
 title: Bounce-Delver
 published: '2011-11-15'
 column_slug: feature

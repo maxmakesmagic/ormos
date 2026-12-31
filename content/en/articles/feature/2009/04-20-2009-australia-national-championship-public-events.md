@@ -2,7 +2,6 @@
 id: pgt2cp8x
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-20-2009-australia-national-championship-public-events
 title: 2009 Australia National Championship Public Events
 published: '2009-04-20'
 column_slug: feature

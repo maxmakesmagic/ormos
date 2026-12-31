@@ -2,7 +2,6 @@
 id: 5hcetcrv
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-18-gatecrash-credits
 title: Gatecrash Credits
 published: '2012-10-18'
 column_slug: feature

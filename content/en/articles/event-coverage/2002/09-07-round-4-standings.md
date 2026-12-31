@@ -2,7 +2,6 @@
 id: hw8pznsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-4-standings
 title: Round 4 Standings
 published: '2002-09-07'
 column_slug: event-coverage

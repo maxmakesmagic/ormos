@@ -2,7 +2,6 @@
 id: w4sh6v7h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-09-magic-2014-intro-pack-decklists-2
 title: Magic 2014 Intro Pack Decklists
 published: '2013-07-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 55k0y5qv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-video-feature-draft-tech-with-denniz-rachid
 title: 'Video Feature: Draft Tech with Denniz Rachid'
 published: '2013-05-17'
 column_slug: event-coverage

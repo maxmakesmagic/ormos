@@ -2,7 +2,6 @@
 id: 2q64sk2s
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-round-7-results
 title: Round 7 Results
 published: '2007-07-29'
 column_slug: event-coverage

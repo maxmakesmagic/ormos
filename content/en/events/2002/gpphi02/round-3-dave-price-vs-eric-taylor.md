@@ -2,7 +2,6 @@
 id: h7ha33kb
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-3-dave-price-vs-eric-taylor
 title: 'Round 3: Dave Price vs. Eric Taylor'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: smna7056
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-5-results-8
 title: Round 5 Results
 published: null
 column_slug: null

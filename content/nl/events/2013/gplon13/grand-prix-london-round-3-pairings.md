@@ -2,7 +2,6 @@
 id: 28f63wdk
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-3-pairings
 title: Grand Prix London Round 3 Pairings
 published: '2013-02-09'
 column_slug: null

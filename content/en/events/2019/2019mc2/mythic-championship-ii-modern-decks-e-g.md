@@ -2,7 +2,6 @@
 id: 9121rqta
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-modern-decks-e-g
 title: 'Mythic Championship II Modern Decks: E-G'
 published: '2019-04-26'
 column_slug: null

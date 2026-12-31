@@ -2,7 +2,6 @@
 id: ddsxvxny
 kind: event
 lang: en
-path: /en/events/2012/baltimore12/grand-prix-baltimore-2012-trials
 title: Grand Prix Baltimore 2012 Trials
 published: null
 column_slug: null

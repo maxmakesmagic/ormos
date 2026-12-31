@@ -2,7 +2,6 @@
 id: w9q4hdrn
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-14-pairings
 title: Round 14 Pairings
 published: '2010-12-11'
 column_slug: null

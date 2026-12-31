@@ -2,7 +2,6 @@
 id: 3xw2xw8t
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-08-14'
 column_slug: null

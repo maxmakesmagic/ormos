@@ -2,7 +2,6 @@
 id: mrhd5zq4
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-11-team-standings
 title: '2009 World Championships: Round 11 Team Standings'
 published: null
 column_slug: null

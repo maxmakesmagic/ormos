@@ -2,7 +2,6 @@
 id: 5qdzaq8f
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-magic-2012-card-previews
 title: 'Video Feature: Magic 2012 Card Previews'
 published: '2011-06-10'
 column_slug: null

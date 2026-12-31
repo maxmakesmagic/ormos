@@ -2,7 +2,6 @@
 id: esz3c918
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/12-05-disorderly-conduct
 title: Disorderly Conduct
 published: '2005-12-05'
 column_slug: makingmagic

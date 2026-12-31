@@ -2,7 +2,6 @@
 id: 2my5a7b0
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

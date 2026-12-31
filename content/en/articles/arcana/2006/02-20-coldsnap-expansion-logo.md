@@ -2,7 +2,6 @@
 id: 4qjd9vag
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-20-coldsnap-expansion-logo
 title: Coldsnap Expansion Logo
 published: '2006-02-20'
 column_slug: arcana

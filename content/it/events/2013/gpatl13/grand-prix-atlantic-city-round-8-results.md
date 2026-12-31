@@ -2,7 +2,6 @@
 id: w0gbsyf3
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-8-results
 title: Grand Prix Atlantic City Round 8 Results
 published: '2013-01-12'
 column_slug: null

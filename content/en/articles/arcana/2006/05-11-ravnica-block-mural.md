@@ -2,7 +2,6 @@
 id: 4nvwhv37
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-11-ravnica-block-mural
 title: Ravnica Block Mural
 published: '2006-05-11'
 column_slug: arcana

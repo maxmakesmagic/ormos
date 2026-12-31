@@ -2,7 +2,6 @@
 id: 13pqk89s
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-14-standings
 title: Round 14 Standings
 published: '2018-07-18'
 column_slug: null

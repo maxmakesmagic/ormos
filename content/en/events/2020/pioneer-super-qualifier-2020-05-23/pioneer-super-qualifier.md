@@ -2,7 +2,6 @@
 id: 2zmefrkj
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-05-23/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-05-23'
 column_slug: null

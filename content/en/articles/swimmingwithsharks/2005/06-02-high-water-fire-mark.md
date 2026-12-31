@@ -2,7 +2,6 @@
 id: 644eby8g
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/06-02-high-water-fire-mark
 title: High- Water Fire Mark
 published: '2005-06-02'
 column_slug: swimmingwithsharks

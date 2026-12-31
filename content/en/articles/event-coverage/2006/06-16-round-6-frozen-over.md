@@ -2,7 +2,6 @@
 id: tkjz44fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-6-frozen-over
 title: 'Round 6: Frozen Over'
 published: '2006-06-16'
 column_slug: event-coverage

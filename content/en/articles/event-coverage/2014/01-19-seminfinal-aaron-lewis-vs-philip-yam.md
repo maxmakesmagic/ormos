@@ -2,7 +2,6 @@
 id: zc1cdgxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-seminfinal-aaron-lewis-vs-philip-yam
 title: Seminfinal – Aaron Lewis vs. Philip Yam
 published: '2014-01-19'
 column_slug: event-coverage

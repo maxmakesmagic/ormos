@@ -2,7 +2,6 @@
 id: 76afbt2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-decklists
 title: Finals Decklists
 published: null
 column_slug: event-coverage

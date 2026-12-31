@@ -2,7 +2,6 @@
 id: jm6n2p7d
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-02-the-tokens-of-masters-25
 title: The Tokens of Masters 25
 published: '2018-03-02'
 column_slug: feature

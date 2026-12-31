@@ -2,7 +2,6 @@
 id: 8ba00fqc
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ap6ysk2j
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/01-22-better-than-the-best-sometimes-at-least
 title: Better than the Best ... Sometimes at Least!
 published: '2009-01-22'
 column_slug: top-decks

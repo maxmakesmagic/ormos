@@ -2,7 +2,6 @@
 id: znxxgd39
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/deck-tech-fabrizio-anteris-suicide-zoo
 title: 'Deck Tech: Fabrizio Anteri''s Suicide Zoo'
 published: '2015-06-21'
 column_slug: null

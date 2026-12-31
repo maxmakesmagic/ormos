@@ -2,7 +2,6 @@
 id: t8xp1x8q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-26-mayael-commander
 title: Mayael Commander
 published: '2012-04-26'
 column_slug: daily-deck

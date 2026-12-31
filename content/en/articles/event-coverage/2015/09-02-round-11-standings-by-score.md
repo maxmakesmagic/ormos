@@ -2,7 +2,6 @@
 id: 314qdz9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-standings-by-score
 title: Round 11 Standings (By Score)
 published: '2015-09-02'
 column_slug: event-coverage

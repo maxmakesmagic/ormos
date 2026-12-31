@@ -2,7 +2,6 @@
 id: 44tykcgk
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-05-from-the-directors-chair-2009
 title: 'From the Director''s Chair: 2009'
 published: '2009-01-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3at9f2cn
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-deck-tech-rakdos-aggro-with-luis-navas
 title: 'DECK TECH: RAKDOS AGGRO WITH LUIS NAVAS'
 published: '2013-12-09'
 column_slug: feature

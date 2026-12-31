@@ -2,7 +2,6 @@
 id: ed3wprpt
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-09-the-chains-that-bind
 title: The Chains That Bind
 published: '2021-04-09'
 column_slug: magic-story

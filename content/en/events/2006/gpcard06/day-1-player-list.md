@@ -2,7 +2,6 @@
 id: 02jbdswg
 kind: event
 lang: en
-path: /en/events/2006/gpcard06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

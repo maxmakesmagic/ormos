@@ -2,7 +2,6 @@
 id: kcp2nfd7
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-29-pro-players-clublast-updated-3-7-2014
 title: 'Pro Players ClubLast Updated: 3/7/2014'
 published: '2013-05-29'
 column_slug: feature

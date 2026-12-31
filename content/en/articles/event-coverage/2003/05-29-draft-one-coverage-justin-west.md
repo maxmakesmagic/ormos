@@ -2,7 +2,6 @@
 id: stz0j4by
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-draft-one-coverage-justin-west
 title: 'Draft One Coverage: Justin West'
 published: '2003-05-29'
 column_slug: event-coverage

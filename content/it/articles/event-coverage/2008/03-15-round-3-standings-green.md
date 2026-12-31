@@ -2,7 +2,6 @@
 id: rbrx8wtm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-3-standings-green
 title: Round 3 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

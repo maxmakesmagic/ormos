@@ -2,7 +2,6 @@
 id: 1gv5qr26
 kind: event
 lang: nob
-path: /nob/events/2021/standard-constructed-league-2015-11-15/standard-constructed-league
 title: Standard Constructed League
 published: '2015-11-15'
 column_slug: null

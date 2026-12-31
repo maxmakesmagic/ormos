@@ -2,7 +2,6 @@
 id: rmv6me3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-andrew-corney-vs-andrew-varga
 title: 'Round 3: Andrew Corney vs. Andrew Varga'
 published: null
 column_slug: event-coverage

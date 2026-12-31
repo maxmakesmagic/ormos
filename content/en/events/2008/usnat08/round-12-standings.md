@@ -2,7 +2,6 @@
 id: 2n0xmjww
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

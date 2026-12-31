@@ -2,7 +2,6 @@
 id: jqm72me1
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-a-quick-chat-with-huang-hao-shan
 title: A QUICK CHAT WITH HUANG HAO-SHAN
 published: '2014-03-01'
 column_slug: feature

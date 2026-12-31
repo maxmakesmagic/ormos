@@ -2,7 +2,6 @@
 id: gbf8wtxm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/10-17-the-suspend-is-killing-me
 title: The Suspend is Killing Me
 published: '2006-10-17'
 column_slug: seriousfun

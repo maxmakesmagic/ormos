@@ -2,7 +2,6 @@
 id: qaqz0vhj
 kind: article
 lang: en
-path: /en/articles/announcements/2020/03-12-event-guidelines-and-accommodations
 title: Event Guidelines and Accommodations
 published: '2020-03-12'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 3nq2365g
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/10-09-magic-online-wide-beta-update
 title: Magic Online Wide Beta Update
 published: '2013-10-09'
 column_slug: magiconline

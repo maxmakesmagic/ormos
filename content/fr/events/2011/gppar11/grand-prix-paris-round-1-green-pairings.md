@@ -2,7 +2,6 @@
 id: fnb8wn4t
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-1-green-pairings
 title: Grand Prix Paris Round 1 Green Pairings
 published: '2011-02-12'
 column_slug: null

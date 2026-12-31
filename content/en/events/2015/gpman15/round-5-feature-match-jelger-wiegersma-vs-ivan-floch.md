@@ -2,7 +2,6 @@
 id: r0rjn9s2
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-5-feature-match-jelger-wiegersma-vs-ivan-floch
 title: 'ROUND 5 FEATURE MATCH: JELGER WIEGERSMA VS. IVAN FLOCH'
 published: '2015-01-03'
 column_slug: null

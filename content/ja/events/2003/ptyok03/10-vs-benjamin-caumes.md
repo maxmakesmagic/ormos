@@ -2,7 +2,6 @@
 id: bk2vkybe
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/10-vs-benjamin-caumes
 title: 'ラウンド 10: 大礒 vs Benjamin Caumes'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aqkjspg0
 kind: event
 lang: en
-path: /en/events/2016/gplou16/setting-the-scene-at-grand-prix-louisville
 title: Setting the Scene at Grand Prix Louisville
 published: '2016-09-10'
 column_slug: null

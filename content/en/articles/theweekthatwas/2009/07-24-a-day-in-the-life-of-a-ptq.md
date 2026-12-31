@@ -2,7 +2,6 @@
 id: 5t95n9ah
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/07-24-a-day-in-the-life-of-a-ptq
 title: A Day in the Life of a PTQ
 published: '2009-07-24'
 column_slug: theweekthatwas

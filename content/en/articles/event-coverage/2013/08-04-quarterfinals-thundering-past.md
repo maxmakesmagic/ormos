@@ -2,7 +2,6 @@
 id: 7sappk45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-04-quarterfinals-thundering-past
 title: 'Quarterfinals: Thundering Past'
 published: '2013-08-04'
 column_slug: event-coverage

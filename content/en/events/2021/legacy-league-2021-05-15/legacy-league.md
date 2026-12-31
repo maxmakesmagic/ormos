@@ -2,7 +2,6 @@
 id: x6dkfpbw
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-05-15/legacy-league
 title: Legacy League
 published: '2021-05-15'
 column_slug: null

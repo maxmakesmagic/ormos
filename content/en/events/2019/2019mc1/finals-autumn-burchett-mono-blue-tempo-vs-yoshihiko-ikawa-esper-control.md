@@ -2,7 +2,6 @@
 id: 9jtq29q7
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/finals-autumn-burchett-mono-blue-tempo-vs-yoshihiko-ikawa-esper-control
 title: 'Finals: Autumn Burchett (Mono-Blue Tempo) vs. Yoshihiko Ikawa (Esper Control)'
 published: '2019-02-25'
 column_slug: null

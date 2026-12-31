@@ -2,7 +2,6 @@
 id: cqabyntv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/03-12-elf-clamp
 title: Elf-Clamp
 published: '2004-03-12'
 column_slug: buildingonabudget

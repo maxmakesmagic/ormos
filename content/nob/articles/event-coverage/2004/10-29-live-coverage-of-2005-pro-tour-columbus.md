@@ -2,7 +2,6 @@
 id: nq1n7g02
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/10-29-live-coverage-of-2005-pro-tour-columbus
 title: Live Coverage of 2005 Pro Tour Columbus
 published: '2004-10-29'
 column_slug: event-coverage

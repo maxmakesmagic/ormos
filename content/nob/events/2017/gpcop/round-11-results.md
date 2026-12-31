@@ -2,7 +2,6 @@
 id: ysqmazqq
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-05-28'
 column_slug: null

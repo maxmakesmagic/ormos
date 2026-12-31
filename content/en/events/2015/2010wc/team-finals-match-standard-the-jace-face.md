@@ -2,7 +2,6 @@
 id: g2ka9kz0
 kind: event
 lang: en
-path: /en/events/2015/2010wc/team-finals-match-standard-the-jace-face
 title: 'Team Finals Match (Standard): The Jace Face'
 published: '2010-12-12'
 column_slug: null

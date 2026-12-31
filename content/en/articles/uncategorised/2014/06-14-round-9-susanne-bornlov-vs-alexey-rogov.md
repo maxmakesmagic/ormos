@@ -2,7 +2,6 @@
 id: 9xg4f1zt
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-14-round-9-susanne-bornlov-vs-alexey-rogov
 title: 'ROUND 9: SUSANNE BORNLOV VS. ALEXEY ROGOV'
 published: '2014-06-14'
 column_slug: uncategorised

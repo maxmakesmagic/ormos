@@ -2,7 +2,6 @@
 id: g9x72jym
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-top-5-cards-of-pro-tour-return-to-ravnica
 title: Top 5 Cards of Pro Tour Return to Ravnica
 published: '2012-10-21'
 column_slug: feature

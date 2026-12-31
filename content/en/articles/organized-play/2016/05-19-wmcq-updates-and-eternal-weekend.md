@@ -2,7 +2,6 @@
 id: k6m6s3dt
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/05-19-wmcq-updates-and-eternal-weekend
 title: WMCQ Updates and Eternal Weekend
 published: '2016-05-19'
 column_slug: organized-play

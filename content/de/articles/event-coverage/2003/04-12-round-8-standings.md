@@ -2,7 +2,6 @@
 id: xzr2sqzp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-8-standings
 title: Round 8 Standings
 published: '2003-04-12'
 column_slug: event-coverage

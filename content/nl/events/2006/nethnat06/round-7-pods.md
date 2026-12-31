@@ -2,7 +2,6 @@
 id: p5g34tc0
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3cz2s7tk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/09-02-ulamog-the-ceaseless-hunger
 title: Ulamog, the Ceaseless Hunger
 published: '2015-09-02'
 column_slug: wallpapers

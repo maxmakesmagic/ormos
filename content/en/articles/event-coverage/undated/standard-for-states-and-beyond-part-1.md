@@ -2,7 +2,6 @@
 id: f323ty9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/standard-for-states-and-beyond-part-1
 title: Standard for States and Beyond Part 1
 published: null
 column_slug: event-coverage

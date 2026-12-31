@@ -2,7 +2,6 @@
 id: j4s2xq23
 kind: article
 lang: en
-path: /en/articles/selecting8e/2002/06-27-selecting-eighth-edition
 title: Selecting Eighth Edition
 published: '2002-06-27'
 column_slug: selecting8e

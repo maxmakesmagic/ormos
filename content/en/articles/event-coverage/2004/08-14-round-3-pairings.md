@@ -2,7 +2,6 @@
 id: tp887ee1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-round-3-pairings
 title: Round 3 Pairings
 published: '2004-08-14'
 column_slug: event-coverage

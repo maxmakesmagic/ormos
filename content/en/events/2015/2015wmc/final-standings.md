@@ -2,7 +2,6 @@
 id: ymt4x6nq
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/final-standings
 title: FINAL STANDINGS
 published: '2015-12-16'
 column_slug: null

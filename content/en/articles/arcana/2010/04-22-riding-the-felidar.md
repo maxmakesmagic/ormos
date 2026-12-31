@@ -2,7 +2,6 @@
 id: gw8rr0h3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-22-riding-the-felidar
 title: Riding the Felidar
 published: '2010-04-22'
 column_slug: arcana

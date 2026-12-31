@@ -2,7 +2,6 @@
 id: 5x1p7xkv
 kind: event
 lang: en
-path: /en/events/2006/gphama06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

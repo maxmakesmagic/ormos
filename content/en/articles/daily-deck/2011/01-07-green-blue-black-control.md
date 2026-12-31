@@ -2,7 +2,6 @@
 id: bkd96xbs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-07-green-blue-black-control
 title: Green-Blue-Black Control
 published: '2011-01-07'
 column_slug: daily-deck

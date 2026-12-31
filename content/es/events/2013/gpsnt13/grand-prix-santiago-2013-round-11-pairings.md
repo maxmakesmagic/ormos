@@ -2,7 +2,6 @@
 id: q26j6v4e
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-11-pairings
 title: Grand Prix Santiago 2013 Round 11 Pairings
 published: '2013-11-03'
 column_slug: null

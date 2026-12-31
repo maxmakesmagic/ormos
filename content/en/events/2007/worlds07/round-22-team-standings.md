@@ -2,7 +2,6 @@
 id: zkwta35d
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-22-team-standings
 title: Round 22 Team Standings
 published: null
 column_slug: null

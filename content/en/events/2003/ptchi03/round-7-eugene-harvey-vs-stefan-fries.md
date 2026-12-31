@@ -2,7 +2,6 @@
 id: zzrd03wc
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-7-eugene-harvey-vs-stefan-fries
 title: 'Round 7: Eugene Harvey vs. Stefan Fries'
 published: null
 column_slug: null

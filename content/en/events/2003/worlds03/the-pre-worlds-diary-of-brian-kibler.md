@@ -2,7 +2,6 @@
 id: m7gmhxfk
 kind: event
 lang: en
-path: /en/events/2003/worlds03/the-pre-worlds-diary-of-brian-kibler
 title: The Pre-Worlds Diary of Brian Kibler
 published: null
 column_slug: null

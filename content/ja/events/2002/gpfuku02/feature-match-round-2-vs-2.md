@@ -2,7 +2,6 @@
 id: 5f5xnbjf
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-2-vs-2
 title: 'Feature Match Round 2: 日高歩 vs. 和栗朗'
 published: null
 column_slug: null

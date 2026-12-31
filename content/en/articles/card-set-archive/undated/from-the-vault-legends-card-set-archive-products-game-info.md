@@ -2,7 +2,6 @@
 id: k5z6z11t
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/from-the-vault-legends-card-set-archive-products-game-info
 title: 'FROM THE VAULT: LEGENDS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

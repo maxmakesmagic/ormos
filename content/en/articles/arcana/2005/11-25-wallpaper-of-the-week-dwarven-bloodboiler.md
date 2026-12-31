@@ -2,7 +2,6 @@
 id: 9tcnyznw
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-25-wallpaper-of-the-week-dwarven-bloodboiler
 title: 'Wallpaper of the Week: Dwarven Bloodboiler'
 published: '2005-11-25'
 column_slug: arcana

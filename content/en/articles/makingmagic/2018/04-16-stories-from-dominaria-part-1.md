@@ -2,7 +2,6 @@
 id: f624ytfx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/04-16-stories-from-dominaria-part-1
 title: Stories from Dominaria, Part 1
 published: '2018-04-16'
 column_slug: makingmagic

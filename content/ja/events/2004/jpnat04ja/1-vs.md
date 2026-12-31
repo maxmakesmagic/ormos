@@ -2,7 +2,6 @@
 id: 8wns9k9d
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/1-vs
 title: 'ラウンド 1: 浅原 晃 vs. 高桑 祥広'
 published: null
 column_slug: null

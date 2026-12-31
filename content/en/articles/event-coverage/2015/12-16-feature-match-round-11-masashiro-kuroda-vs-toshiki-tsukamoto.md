@@ -2,7 +2,6 @@
 id: 7qmk1vw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-11-masashiro-kuroda-vs-toshiki-tsukamoto
 title: 'Feature Match Round 11: Masashiro Kuroda vs. Toshiki Tsukamoto'
 published: '2015-12-16'
 column_slug: event-coverage

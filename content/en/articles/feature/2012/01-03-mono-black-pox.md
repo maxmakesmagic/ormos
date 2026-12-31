@@ -2,7 +2,6 @@
 id: sybsjsz7
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-03-mono-black-pox
 title: Mono-Black Pox
 published: '2012-01-03'
 column_slug: feature

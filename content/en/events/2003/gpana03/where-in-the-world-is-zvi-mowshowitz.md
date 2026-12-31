@@ -2,7 +2,6 @@
 id: ys5rwdtd
 kind: event
 lang: en
-path: /en/events/2003/gpana03/where-in-the-world-is-zvi-mowshowitz
 title: Where in the World is Zvi Mowshowitz?
 published: null
 column_slug: null

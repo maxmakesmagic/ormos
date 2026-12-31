@@ -2,7 +2,6 @@
 id: v45xkr0d
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-28-odyssey-artifacts
 title: Odyssey Artifacts
 published: '2002-01-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qd34wx07
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/06-26-magic-online-announcements-june-26-2018
 title: Magic Online Announcements, June 26, 2018
 published: '2018-06-26'
 column_slug: magiconline

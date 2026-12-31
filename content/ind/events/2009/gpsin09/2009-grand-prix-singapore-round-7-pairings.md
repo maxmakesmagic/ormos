@@ -2,7 +2,6 @@
 id: e64jzhb2
 kind: event
 lang: ind
-path: /ind/events/2009/gpsin09/2009-grand-prix-singapore-round-7-pairings
 title: '2009 Grand Prix Singapore: Round 7 Pairings'
 published: '2009-03-21'
 column_slug: null

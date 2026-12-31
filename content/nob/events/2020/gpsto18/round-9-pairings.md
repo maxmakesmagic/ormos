@@ -2,7 +2,6 @@
 id: kjwcykax
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-09-11'
 column_slug: null

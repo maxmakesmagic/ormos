@@ -2,7 +2,6 @@
 id: qvhy3tfe
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-5-standings-2
 title: Round 5 Standings
 published: null
 column_slug: null

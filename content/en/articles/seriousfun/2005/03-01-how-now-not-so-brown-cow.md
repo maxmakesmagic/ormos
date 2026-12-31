@@ -2,7 +2,6 @@
 id: dmqexpdp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/03-01-how-now-not-so-brown-cow
 title: How Now, Not-So-Brown Cow?
 published: '2005-03-01'
 column_slug: seriousfun

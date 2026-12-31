@@ -2,7 +2,6 @@
 id: 0bg6h31y
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-pro-tour-avacyn-restored-photo-essay
 title: 'Feature: Pro Tour Avacyn Restored Photo Essay'
 published: '2012-05-12'
 column_slug: null

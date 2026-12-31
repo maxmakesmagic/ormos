@@ -2,7 +2,6 @@
 id: exw82jkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-day-2-coverage
 title: Day 2 Coverage
 published: '2010-10-30'
 column_slug: event-coverage

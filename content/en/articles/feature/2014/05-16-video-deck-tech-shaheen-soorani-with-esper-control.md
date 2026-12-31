@@ -2,7 +2,6 @@
 id: vjrx2ze2
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-video-deck-tech-shaheen-soorani-with-esper-control
 title: 'VIDEO DECK TECH: SHAHEEN SOORANI WITH ESPER CONTROl'
 published: '2014-05-16'
 column_slug: feature

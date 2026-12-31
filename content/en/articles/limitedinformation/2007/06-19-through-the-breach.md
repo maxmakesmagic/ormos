@@ -2,7 +2,6 @@
 id: 4e0vaajb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/06-19-through-the-breach
 title: Through the Breach
 published: '2007-06-19'
 column_slug: limitedinformation

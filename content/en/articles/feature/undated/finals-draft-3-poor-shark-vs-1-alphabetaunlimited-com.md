@@ -2,7 +2,6 @@
 id: ah1m4086
 kind: article
 lang: en
-path: /en/articles/feature/undated/finals-draft-3-poor-shark-vs-1-alphabetaunlimited-com
 title: 'Finals Draft: (3) Poor Shark vs. (1) AlphaBetaUnlimited.com'
 published: null
 column_slug: feature

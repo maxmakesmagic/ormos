@@ -2,7 +2,6 @@
 id: 9d40yjgk
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/la-troisieme-ronde-est-bien-entamee
 title: La troisième ronde est bien entamée
 published: null
 column_slug: null

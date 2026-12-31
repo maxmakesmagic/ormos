@@ -2,7 +2,6 @@
 id: 34qmrj34
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/06-09-top-down-and-goal
 title: Top Down and Goal
 published: '2003-06-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: w8yz0wwb
 kind: event
 lang: en
-path: /en/events/2003/gppit03/sealed-deck-breakdown-rounds-1-4
 title: 'Sealed Deck Breakdown: Rounds 1-4'
 published: null
 column_slug: null

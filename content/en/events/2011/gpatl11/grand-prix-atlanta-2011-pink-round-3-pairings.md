@@ -2,7 +2,6 @@
 id: cx1w7q56
 kind: event
 lang: en
-path: /en/events/2011/gpatl11/grand-prix-atlanta-2011-pink-round-3-pairings
 title: Grand Prix Atlanta 2011 Pink Round 3 Pairings
 published: '2010-12-09'
 column_slug: null

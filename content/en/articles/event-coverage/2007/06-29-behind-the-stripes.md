@@ -2,7 +2,6 @@
 id: 7xvfgzxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-behind-the-stripes
 title: Behind the Stripes
 published: '2007-06-29'
 column_slug: event-coverage

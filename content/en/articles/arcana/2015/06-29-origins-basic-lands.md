@@ -2,7 +2,6 @@
 id: 43z26d9h
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-29-origins-basic-lands
 title: Origins Basic Lands
 published: '2015-06-29'
 column_slug: arcana

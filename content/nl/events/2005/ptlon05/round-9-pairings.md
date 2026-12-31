@@ -2,7 +2,6 @@
 id: qyj2cbxp
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

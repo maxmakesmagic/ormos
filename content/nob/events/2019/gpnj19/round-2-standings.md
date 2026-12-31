@@ -2,7 +2,6 @@
 id: 8qr3vf25
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-2-standings
 title: Round 2 Standings
 published: '2019-01-24'
 column_slug: null

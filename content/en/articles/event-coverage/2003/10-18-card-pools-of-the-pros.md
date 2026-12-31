@@ -2,7 +2,6 @@
 id: g0fgfsgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-card-pools-of-the-pros
 title: Card Pools of the Pros...
 published: '2003-10-18'
 column_slug: event-coverage

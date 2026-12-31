@@ -2,7 +2,6 @@
 id: 4xkc7p2q
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-22-top-25-rankings-may-22-2014
 title: 'Top 25 Rankings: May 22, 2014'
 published: '2014-05-22'
 column_slug: feature

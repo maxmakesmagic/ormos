@@ -2,7 +2,6 @@
 id: 3t7jzdp1
 kind: event
 lang: en
-path: /en/events/2013/ptths13/top-8-decks-of-pro-tour-theros
 title: Top 8 Decks of Pro Tour Theros
 published: '2013-10-12'
 column_slug: null

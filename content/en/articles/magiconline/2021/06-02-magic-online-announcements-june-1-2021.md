@@ -2,7 +2,6 @@
 id: d6ga5eft
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/06-02-magic-online-announcements-june-1-2021
 title: Magic Online Announcements, June 1, 2021
 published: '2021-06-02'
 column_slug: magiconline

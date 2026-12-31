@@ -2,7 +2,6 @@
 id: 5qr7yrcj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-13-results
 title: Round 13 Results
 published: '2006-08-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zvfr5daj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999day-2-round-13-pairings
 title: Pro Tour-New York 1999Day 2 Round 13 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

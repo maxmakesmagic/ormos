@@ -2,7 +2,6 @@
 id: g9bbksgw
 kind: event
 lang: en
-path: /en/events/2015/gptor15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-05-03'
 column_slug: null

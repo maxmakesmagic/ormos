@@ -2,7 +2,6 @@
 id: 86gpwtk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-two-rob-lawing-vs-bryon-lyons
 title: 'Round two: Rob Lawing vs. Bryon Lyons'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jqthajts
 kind: event
 lang: de
-path: /de/events/2009/gernat09/round-3-standings-2009-germany-national-championship
 title: Round 3 Standings -- 2009 Germany National Championship
 published: '2009-08-14'
 column_slug: null

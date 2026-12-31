@@ -2,7 +2,6 @@
 id: c3vrc9mv
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-12-context-is-everything
 title: Context is Everything
 published: '2005-04-12'
 column_slug: arcana

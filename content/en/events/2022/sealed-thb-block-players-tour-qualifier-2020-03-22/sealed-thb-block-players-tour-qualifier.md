@@ -2,7 +2,6 @@
 id: jad6h6ge
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-players-tour-qualifier-2020-03-22/sealed-thb-block-players-tour-qualifier
 title: Sealed THB Block Players Tour Qualifier
 published: '2020-03-22'
 column_slug: null

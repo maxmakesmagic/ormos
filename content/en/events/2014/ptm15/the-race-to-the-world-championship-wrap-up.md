@@ -2,7 +2,6 @@
 id: fm5z58wd
 kind: event
 lang: en
-path: /en/events/2014/ptm15/the-race-to-the-world-championship-wrap-up
 title: THE RACE TO THE WORLD CHAMPIONSHIP WRAP-UP
 published: '2014-08-03'
 column_slug: null

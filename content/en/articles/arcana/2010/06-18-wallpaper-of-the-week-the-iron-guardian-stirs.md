@@ -2,7 +2,6 @@
 id: 6yvc6x3d
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-18-wallpaper-of-the-week-the-iron-guardian-stirs
 title: 'Wallpaper of the Week: The Iron Guardian Stirs'
 published: '2010-06-18'
 column_slug: arcana

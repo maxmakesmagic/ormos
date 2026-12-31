@@ -2,7 +2,6 @@
 id: 3jg8p5g4
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

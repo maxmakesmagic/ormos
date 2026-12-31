@@ -2,7 +2,6 @@
 id: pv4qzc82
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2015-06-23-0/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-23'
 column_slug: null

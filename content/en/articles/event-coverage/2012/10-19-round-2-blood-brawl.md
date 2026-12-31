@@ -2,7 +2,6 @@
 id: qpms0r3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-round-2-blood-brawl
 title: 'Round 2: Blood Brawl'
 published: '2012-10-19'
 column_slug: event-coverage

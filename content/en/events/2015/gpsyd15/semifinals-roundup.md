@@ -2,7 +2,6 @@
 id: fefvgth6
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/semifinals-roundup
 title: Semifinals Roundup
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: htc8k8n0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/08-27-creating-your-gathering
 title: Creating Your Gathering
 published: '2013-08-27'
 column_slug: seriousfun

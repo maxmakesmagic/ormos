@@ -2,7 +2,6 @@
 id: 750md6k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-29-dci-match-history-appeals
 title: DCI Match History Appeals
 published: '2002-12-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7aww96hj
 kind: event
 lang: de
-path: /de/events/2007/usnat07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

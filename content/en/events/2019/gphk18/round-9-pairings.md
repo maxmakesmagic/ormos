@@ -2,7 +2,6 @@
 id: r4756gr3
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-09-11'
 column_slug: null

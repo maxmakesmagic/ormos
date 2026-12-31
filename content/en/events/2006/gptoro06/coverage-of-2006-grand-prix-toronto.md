@@ -2,7 +2,6 @@
 id: eqq2xnem
 kind: event
 lang: en
-path: /en/events/2006/gptoro06/coverage-of-2006-grand-prix-toronto
 title: Coverage of 2006 Grand Prix-Toronto
 published: null
 column_slug: null

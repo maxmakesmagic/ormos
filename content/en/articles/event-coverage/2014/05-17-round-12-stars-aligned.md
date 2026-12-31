@@ -2,7 +2,6 @@
 id: 2ahaaqvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-12-stars-aligned
 title: 'Round 12: Stars Aligned'
 published: '2014-05-17'
 column_slug: event-coverage

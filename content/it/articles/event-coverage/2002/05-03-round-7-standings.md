@@ -2,7 +2,6 @@
 id: 6m20gegp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-7-standings
 title: Round 7 Standings
 published: '2002-05-03'
 column_slug: event-coverage

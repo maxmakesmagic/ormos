@@ -2,7 +2,6 @@
 id: 3asxp19r
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-08-designing-for-alchemy
 title: Designing for Alchemy
 published: '2021-12-08'
 column_slug: mtg-arena

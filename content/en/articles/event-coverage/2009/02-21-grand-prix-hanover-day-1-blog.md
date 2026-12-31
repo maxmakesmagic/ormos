@@ -2,7 +2,6 @@
 id: yzwz9yej
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-day-1-blog
 title: 'Grand-Prix Hanover: Day 1 Blog'
 published: '2009-02-21'
 column_slug: event-coverage

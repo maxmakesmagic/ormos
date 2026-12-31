@@ -2,7 +2,6 @@
 id: 7tjg45jk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-12-the-twinning-end
 title: The Twinning End
 published: '2015-05-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: v3axxnc9
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-16-secret-lair-sheldons-spellbook-to-benefit-the-american-cancer-society
 title: 'Secret Lair: Sheldon''s Spellbook to Benefit the American Cancer Society®'
 published: '2024-02-16'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: ry4cj0rz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-quarterfinals-jeroen-remie-vs-alesandre-peset
 title: 'Quarterfinals: Jeroen Remie vs. Alesandre Peset'
 published: '2004-08-15'
 column_slug: event-coverage

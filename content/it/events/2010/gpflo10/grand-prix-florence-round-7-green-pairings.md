@@ -2,7 +2,6 @@
 id: kp4va22f
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-7-green-pairings
 title: Grand Prix-Florence Round 7 Green Pairings
 published: '2010-11-27'
 column_slug: null

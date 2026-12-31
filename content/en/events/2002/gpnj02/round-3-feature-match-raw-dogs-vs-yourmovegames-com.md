@@ -2,7 +2,6 @@
 id: zqe858m0
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-3-feature-match-raw-dogs-vs-yourmovegames-com
 title: 'Round 3 Feature Match: Raw Dogs vs. yourmovegames.com'
 published: null
 column_slug: null

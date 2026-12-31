@@ -2,7 +2,6 @@
 id: qddsgfwk
 kind: event
 lang: en
-path: /en/events/2020/standard-showcase-challenge-2020-06-07/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-06-07'
 column_slug: null

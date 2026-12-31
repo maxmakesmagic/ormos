@@ -2,7 +2,6 @@
 id: 0zwms44z
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-deck-tech-reckoner-control-deck-tech-with-gerry-thompson
 title: 'Video Deck Tech: ''Reckoner Control'' Deck Tech with Gerry Thompson'
 published: '2013-02-16'
 column_slug: null

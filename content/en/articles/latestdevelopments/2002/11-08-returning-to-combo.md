@@ -2,7 +2,6 @@
 id: jwmtdtkj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/11-08-returning-to-combo
 title: Returning to Combo
 published: '2002-11-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 7v7a6jyq
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-1-olivier-ruel-vs
 title: 'Round 1: Olivier Ruel（フランス） vs. 志村 一郎（茨城）'
 published: null
 column_slug: null

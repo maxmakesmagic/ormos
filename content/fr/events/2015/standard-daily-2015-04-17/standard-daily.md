@@ -2,7 +2,6 @@
 id: 5kh1rf1f
 kind: event
 lang: fr
-path: /fr/events/2015/standard-daily-2015-04-17/standard-daily
 title: Standard Daily
 published: '2015-04-17'
 column_slug: null

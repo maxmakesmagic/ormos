@@ -2,7 +2,6 @@
 id: 7nc73wdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-3-results-2009-grand-prixbrighton
 title: 'Round 3 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

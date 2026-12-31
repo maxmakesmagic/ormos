@@ -2,7 +2,6 @@
 id: 5xf888km
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/12-22-no-contest
 title: No Contest
 published: '2011-12-22'
 column_slug: from-the-lab

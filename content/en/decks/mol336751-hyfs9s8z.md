@@ -2,7 +2,6 @@
 id: hyfs9s8z
 kind: deck
 lang: en
-path: /en/decks/mol336751-hyfs9s8z
 title: Magic Online Premier Event Top 8 Decklists (mol336751)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: v540c5v6
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-8-phyrexian-results
 title: Grand Prix Denver Round 8 Phyrexian Results
 published: '2011-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e9a0zmtb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/12-25-wild-cards
 title: Wild Cards
 published: '2009-12-25'
 column_slug: theweekthatwas

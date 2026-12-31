@@ -2,7 +2,6 @@
 id: 1vrx2wys
 kind: article
 lang: en
-path: /en/articles/play-design/2017/10-06-philosophy-of-control
 title: Philosophy of Control
 published: '2017-10-06'
 column_slug: play-design

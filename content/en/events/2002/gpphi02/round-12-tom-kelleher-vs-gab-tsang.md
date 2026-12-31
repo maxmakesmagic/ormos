@@ -2,7 +2,6 @@
 id: a9wppwwh
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-12-tom-kelleher-vs-gab-tsang
 title: 'Round 12: Tom Kelleher vs. Gab Tsang'
 published: null
 column_slug: null

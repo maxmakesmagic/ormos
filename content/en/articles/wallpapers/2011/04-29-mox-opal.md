@@ -2,7 +2,6 @@
 id: 1a1w3ws2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2011/04-29-mox-opal
 title: Mox Opal
 published: '2011-04-29'
 column_slug: wallpapers

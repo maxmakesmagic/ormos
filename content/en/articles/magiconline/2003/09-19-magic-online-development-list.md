@@ -2,7 +2,6 @@
 id: ybt0g4x5
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/09-19-magic-online-development-list
 title: Magic Online Development List
 published: '2003-09-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: bnxamqpn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/12-19-all-about-the-b-r-announcements
 title: All About the B&R Announcements
 published: '2008-12-19'
 column_slug: latestdevelopments

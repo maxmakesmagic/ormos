@@ -2,7 +2,6 @@
 id: 55dgmd93
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/10-30-triple-weekend-commence
 title: Triple Weekend, Commence!
 published: '2015-10-30'
 column_slug: organized-play

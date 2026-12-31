@@ -2,7 +2,6 @@
 id: 1xxk8j2a
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-1-pairings
 title: Round 1 Pairings
 published: '2007-11-17'
 column_slug: event-coverage

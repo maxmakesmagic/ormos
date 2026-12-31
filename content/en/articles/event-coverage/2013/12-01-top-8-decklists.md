@@ -2,7 +2,6 @@
 id: 9s0mqgf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-top-8-decklists
 title: Top 8 Decklists
 published: '2013-12-01'
 column_slug: event-coverage

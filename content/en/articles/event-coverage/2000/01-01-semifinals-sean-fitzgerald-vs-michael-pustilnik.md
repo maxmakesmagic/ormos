@@ -2,7 +2,6 @@
 id: 0gf6mwvv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-sean-fitzgerald-vs-michael-pustilnik
 title: Semifinals - Sean Fitzgerald vs. Michael Pustilnik
 published: '2000-01-01'
 column_slug: event-coverage

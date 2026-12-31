@@ -2,7 +2,6 @@
 id: 5tq8mnq3
 kind: event
 lang: en
-path: /en/events/2019/modern-mocs-2019-07-17-0/modern-mocs
 title: Modern MOCS
 published: '2019-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qxv9tzrr
 kind: event
 lang: fr
-path: /fr/events/2007/worlds06fr/day-3-blog-archive
 title: Day 3 Blog Archive
 published: null
 column_slug: null

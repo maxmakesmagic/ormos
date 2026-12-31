@@ -2,7 +2,6 @@
 id: jh1spvne
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2019-06-15/legacy-league
 title: Legacy League
 published: '2019-06-15'
 column_slug: null

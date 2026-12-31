@@ -2,7 +2,6 @@
 id: 7w7fq1rc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-12-sven-dijt-vs-alexander-witt
 title: 'Round 12: Sven Dijt vs Alexander Witt'
 published: '2003-04-27'
 column_slug: event-coverage

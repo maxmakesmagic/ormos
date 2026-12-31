@@ -2,7 +2,6 @@
 id: awccwjyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-eleven-dave-williams-vs-sceadeau-dtela
 title: 'Round eleven: Dave Williams vs. Sceadeau D’Tela'
 published: '2003-06-07'
 column_slug: event-coverage

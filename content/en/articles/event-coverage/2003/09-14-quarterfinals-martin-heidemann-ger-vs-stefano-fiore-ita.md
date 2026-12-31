@@ -2,7 +2,6 @@
 id: t21wxpv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-quarterfinals-martin-heidemann-ger-vs-stefano-fiore-ita
 title: 'Quarterfinals: Martin Heidemann (GER) vs. Stefano Fiore (ITA)'
 published: '2003-09-14'
 column_slug: event-coverage

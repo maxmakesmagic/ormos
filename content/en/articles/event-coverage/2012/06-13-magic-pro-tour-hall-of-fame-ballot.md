@@ -2,7 +2,6 @@
 id: 4ffv6qcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-13-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2012-06-13'
 column_slug: event-coverage

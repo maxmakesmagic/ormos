@@ -2,7 +2,6 @@
 id: kfeb14e6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/04-18-gibber-jabber
 title: Gibber Jabber
 published: '2007-04-18'
 column_slug: houseofcards

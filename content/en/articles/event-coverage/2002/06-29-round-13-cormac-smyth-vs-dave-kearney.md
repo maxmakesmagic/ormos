@@ -2,7 +2,6 @@
 id: n5s7ataj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-13-cormac-smyth-vs-dave-kearney
 title: 'Round 13: Cormac Smyth vs. Dave Kearney'
 published: '2002-06-29'
 column_slug: event-coverage

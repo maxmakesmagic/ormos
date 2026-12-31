@@ -2,7 +2,6 @@
 id: ryzy3jvw
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-6-standings
 title: Pro Tour–Berlin Round 6 Standings
 published: null
 column_slug: null

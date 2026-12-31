@@ -2,7 +2,6 @@
 id: qvhsynmy
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-13-two-times-tings
 title: 'Round 13: Two Times ''Tings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xwvzwjm0
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-1-pairings-3
 title: Round 1 Pairings
 published: null
 column_slug: null

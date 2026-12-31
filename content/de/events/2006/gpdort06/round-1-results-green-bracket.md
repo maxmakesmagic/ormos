@@ -2,7 +2,6 @@
 id: h24w3nss
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-1-results-green-bracket
 title: 'Round 1: Results (Green Bracket)'
 published: null
 column_slug: null

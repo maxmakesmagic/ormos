@@ -2,7 +2,6 @@
 id: e003xp4d
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-18-grand-prix-sacramento-2014-card-advantage-in-theros-limited
 title: Grand Prix Sacramento 2014 - Card Advantage in Theros Limited
 published: '2014-01-18'
 column_slug: feature

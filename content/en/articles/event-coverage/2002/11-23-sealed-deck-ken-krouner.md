@@ -2,7 +2,6 @@
 id: 9jb2kk48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-sealed-deck-ken-krouner
 title: 'Sealed Deck: Ken Krouner'
 published: '2002-11-23'
 column_slug: event-coverage

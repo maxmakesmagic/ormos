@@ -2,7 +2,6 @@
 id: 4hr96hf2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-12-ths-block-constructed-daily-697521914
 title: 'THS Block Constructed Daily #697521914'
 published: '2014-04-12'
 column_slug: magic-online-results

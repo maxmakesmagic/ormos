@@ -2,7 +2,6 @@
 id: ey22a225
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/03-18-planeswalking-into-conflict
 title: Planeswalking into Conflict
 published: '2009-03-18'
 column_slug: savortheflavor

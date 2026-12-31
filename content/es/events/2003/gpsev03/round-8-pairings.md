@@ -2,7 +2,6 @@
 id: pn081vf6
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

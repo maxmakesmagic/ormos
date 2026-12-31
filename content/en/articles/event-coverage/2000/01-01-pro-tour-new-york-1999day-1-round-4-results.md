@@ -2,7 +2,6 @@
 id: fhg6zghz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999day-1-round-4-results
 title: Pro Tour-New York 1999Day 1 Round 4 Results
 published: '2000-01-01'
 column_slug: event-coverage

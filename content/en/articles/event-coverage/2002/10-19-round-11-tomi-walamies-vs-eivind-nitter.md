@@ -2,7 +2,6 @@
 id: wmz10czp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-11-tomi-walamies-vs-eivind-nitter
 title: 'Round 11: Tomi Walamies vs. Eivind Nitter'
 published: '2002-10-19'
 column_slug: event-coverage

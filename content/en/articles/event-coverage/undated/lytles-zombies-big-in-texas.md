@@ -2,7 +2,6 @@
 id: 2ybq8hsp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lytles-zombies-big-in-texas
 title: Lytle's Zombies Big in Texas
 published: null
 column_slug: event-coverage

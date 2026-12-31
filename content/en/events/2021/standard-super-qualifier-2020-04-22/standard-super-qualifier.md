@@ -2,7 +2,6 @@
 id: 3j85qygr
 kind: event
 lang: en
-path: /en/events/2021/standard-super-qualifier-2020-04-22/standard-super-qualifier
 title: Standard Super Qualifier
 published: '2020-04-22'
 column_slug: null

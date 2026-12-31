@@ -2,7 +2,6 @@
 id: z3ndx8ww
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/10-14-the-m-files-kaladesh-part-1
 title: 'The M-Files: Kaladesh, Part 1'
 published: '2016-10-14'
 column_slug: latestdevelopments

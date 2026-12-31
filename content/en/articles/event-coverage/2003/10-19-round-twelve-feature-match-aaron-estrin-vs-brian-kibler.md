@@ -2,7 +2,6 @@
 id: 1v8g4by0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-twelve-feature-match-aaron-estrin-vs-brian-kibler
 title: 'Round Twelve Feature Match: Aaron Estrin vs. Brian Kibler'
 published: '2003-10-19'
 column_slug: event-coverage

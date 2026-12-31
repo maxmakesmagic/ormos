@@ -2,7 +2,6 @@
 id: c0nw3f8x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-20-where-have-all-the-creatures-gone
 title: Where Have All the Creatures Gone?
 published: '2013-12-20'
 column_slug: daily-deck

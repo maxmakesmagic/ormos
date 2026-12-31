@@ -2,7 +2,6 @@
 id: 1nsn6mxw
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/finals
 title: FINALS
 published: '2014-11-03'
 column_slug: null

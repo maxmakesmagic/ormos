@@ -2,7 +2,6 @@
 id: wrtqqj9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-day-2-country-breakdown
 title: Grand Prix Lisbon 05 - Day 2 Country Breakdown
 published: '2005-04-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dz7w058z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-ask-the-pros
 title: 'Ask The Pros:'
 published: '2004-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2n4dcrmh
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-10-15'
 column_slug: null

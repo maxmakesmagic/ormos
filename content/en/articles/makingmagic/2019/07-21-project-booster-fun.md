@@ -2,7 +2,6 @@
 id: rybnea9n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/07-21-project-booster-fun
 title: Project Booster Fun
 published: '2019-07-21'
 column_slug: makingmagic

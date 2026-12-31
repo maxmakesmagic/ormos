@@ -2,7 +2,6 @@
 id: 6bn67wn1
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/12-15-magic-the-gathering-online
 title: 'Magic: The Gathering Online'
 published: '2003-12-15'
 column_slug: magiconline

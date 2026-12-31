@@ -2,7 +2,6 @@
 id: 8yt3n5z6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-18-final-draft-top-8-packlist
 title: 'Final Draft: Top 8 Packlist'
 published: '2004-01-18'
 column_slug: event-coverage

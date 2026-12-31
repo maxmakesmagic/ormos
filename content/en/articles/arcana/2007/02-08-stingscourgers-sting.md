@@ -2,7 +2,6 @@
 id: 0q90d2na
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-08-stingscourgers-sting
 title: Stingscourger's Sting
 published: '2007-02-08'
 column_slug: arcana

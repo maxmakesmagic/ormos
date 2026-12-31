@@ -2,7 +2,6 @@
 id: d7rr82xa
 kind: event
 lang: en
-path: /en/events/2022/vintage-super-qualifier-2022-02-07/vintage-super-qualifier
 title: Vintage Super Qualifier
 published: '2022-02-07'
 column_slug: null

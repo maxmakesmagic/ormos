@@ -2,7 +2,6 @@
 id: xacygkgk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-top-4-introduction
 title: Top 4 Introduction
 published: '2004-04-18'
 column_slug: event-coverage

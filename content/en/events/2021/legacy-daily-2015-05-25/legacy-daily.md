@@ -2,7 +2,6 @@
 id: 5xxz7nxe
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-05-25/legacy-daily
 title: Legacy Daily
 published: '2015-05-25'
 column_slug: null

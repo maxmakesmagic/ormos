@@ -2,7 +2,6 @@
 id: gja0k4da
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-3-standings
 title: Round 3 Standings
 published: '2019-05-17'
 column_slug: null

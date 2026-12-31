@@ -2,7 +2,6 @@
 id: 8h911kx3
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-16-commander-party-of-four
 title: Commander, Party of Four?
 published: '2021-07-16'
 column_slug: feature

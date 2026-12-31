@@ -2,7 +2,6 @@
 id: tzfpzrbq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-round-7-top-tables-round-up
 title: 'Round 7: Top Tables Round-up'
 published: '2011-08-19'
 column_slug: event-coverage

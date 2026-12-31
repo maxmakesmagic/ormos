@@ -2,7 +2,6 @@
 id: ehfcrc7m
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-04-rancidity
 title: Rancidity
 published: '2002-04-04'
 column_slug: arcana

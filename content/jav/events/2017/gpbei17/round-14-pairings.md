@@ -2,7 +2,6 @@
 id: smfef251
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-05-07'
 column_slug: null

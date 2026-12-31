@@ -2,7 +2,6 @@
 id: bcw6dagz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/05-12-griefer-madness
 title: Griefer Madness
 published: '2011-05-12'
 column_slug: from-the-lab

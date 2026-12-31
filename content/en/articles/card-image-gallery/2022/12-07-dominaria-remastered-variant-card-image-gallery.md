@@ -2,7 +2,6 @@
 id: 43afknn6
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/12-07-dominaria-remastered-variant-card-image-gallery
 title: Dominaria Remastered Variant Card Image Gallery
 published: '2022-12-07'
 column_slug: card-image-gallery

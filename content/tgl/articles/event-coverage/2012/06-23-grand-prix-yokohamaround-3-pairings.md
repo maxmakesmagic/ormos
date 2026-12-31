@@ -2,7 +2,6 @@
 id: vt2j62g1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-3-pairings
 title: Grand Prix YokohamaRound 3 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e1hhx3g9
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: null
 column_slug: null

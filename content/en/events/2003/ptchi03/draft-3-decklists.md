@@ -2,7 +2,6 @@
 id: 416ej8xn
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-3-decklists
 title: Draft 3 Decklists
 published: null
 column_slug: null

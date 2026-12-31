@@ -2,7 +2,6 @@
 id: bsrc93hn
 kind: event
 lang: en
-path: /en/events/2007/amsterdam07-trials/grand-prixamsterdam
 title: Grand Prix–Amsterdam
 published: null
 column_slug: null

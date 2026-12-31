@@ -2,7 +2,6 @@
 id: djpbbwy3
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-06-24'
 column_slug: null

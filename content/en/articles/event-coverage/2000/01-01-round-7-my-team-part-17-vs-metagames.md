@@ -2,7 +2,6 @@
 id: gqtsgb2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-my-team-part-17-vs-metagames
 title: 'Round 7: My Team Part 17 vs. Metagames'
 published: '2000-01-01'
 column_slug: event-coverage

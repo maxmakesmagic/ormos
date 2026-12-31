@@ -2,7 +2,6 @@
 id: 9jx30kj2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/06-30-demons-delight
 title: Demon's Delight
 published: '2009-06-30'
 column_slug: seriousfun

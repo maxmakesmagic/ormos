@@ -2,7 +2,6 @@
 id: sftn4xxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-13-results
 title: ROUND 13 RESULTS
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kxd1sp88
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/08-05-crushing-a-gp
 title: Crushing a GP
 published: '2014-08-05'
 column_slug: seriousfun

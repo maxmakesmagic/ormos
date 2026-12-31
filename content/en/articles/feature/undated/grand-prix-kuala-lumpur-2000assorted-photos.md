@@ -2,7 +2,6 @@
 id: 7f4j6get
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-kuala-lumpur-2000assorted-photos
 title: Grand Prix Kuala Lumpur 2000Assorted Photos
 published: null
 column_slug: feature

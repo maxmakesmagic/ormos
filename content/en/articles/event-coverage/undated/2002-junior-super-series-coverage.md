@@ -2,7 +2,6 @@
 id: d2h78ffs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-junior-super-series-coverage
 title: 2002 Junior Super Series Coverage
 published: null
 column_slug: event-coverage

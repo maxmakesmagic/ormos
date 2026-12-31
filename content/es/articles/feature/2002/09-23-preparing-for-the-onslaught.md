@@ -2,7 +2,6 @@
 id: 0a4pprem
 kind: article
 lang: es
-path: /es/articles/feature/2002/09-23-preparing-for-the-onslaught
 title: Preparándose para la Embestida
 published: '2002-10-01'
 column_slug: feature

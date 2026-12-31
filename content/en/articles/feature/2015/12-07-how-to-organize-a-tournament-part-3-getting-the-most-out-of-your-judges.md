@@ -2,7 +2,6 @@
 id: ewf2tckp
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-how-to-organize-a-tournament-part-3-getting-the-most-out-of-your-judges
 title: How to organize a tournament, Part 3 - Getting the most out of your Judges
 published: '2015-12-07'
 column_slug: feature

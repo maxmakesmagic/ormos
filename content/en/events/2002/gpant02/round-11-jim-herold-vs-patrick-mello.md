@@ -2,7 +2,6 @@
 id: 5jm7ja7e
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-11-jim-herold-vs-patrick-mello
 title: 'Round 11: Jim Herold vs. Patrick Mello'
 published: null
 column_slug: null

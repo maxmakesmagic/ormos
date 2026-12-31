@@ -2,7 +2,6 @@
 id: aznwzjmc
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-11-guildpact-minisite-update-izzet
 title: 'Guildpact Minisite Update: Izzet'
 published: '2006-01-11'
 column_slug: arcana

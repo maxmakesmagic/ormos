@@ -2,7 +2,6 @@
 id: 4f594vkq
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-07-05'
 column_slug: null

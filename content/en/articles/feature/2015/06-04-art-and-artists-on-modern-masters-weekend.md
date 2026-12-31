@@ -2,7 +2,6 @@
 id: bwxgftx4
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-04-art-and-artists-on-modern-masters-weekend
 title: Art and Artists on Modern Masters Weekend
 published: '2015-06-04'
 column_slug: feature

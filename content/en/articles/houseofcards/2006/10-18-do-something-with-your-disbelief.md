@@ -2,7 +2,6 @@
 id: kgeaw859
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/10-18-do-something-with-your-disbelief
 title: Do Something with Your Disbelief
 published: '2006-10-18'
 column_slug: houseofcards

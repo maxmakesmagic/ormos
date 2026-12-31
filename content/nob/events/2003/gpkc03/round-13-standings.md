@@ -2,7 +2,6 @@
 id: 4mwc2hrx
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

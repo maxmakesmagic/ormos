@@ -2,7 +2,6 @@
 id: tv9tvgp2
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/12-olivier-ruel-vs-wielfried-ranque
 title: 'ラウンド 12: Olivier Ruel vs. Wielfried Ranque'
 published: null
 column_slug: null

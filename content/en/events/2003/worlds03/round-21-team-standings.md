@@ -2,7 +2,6 @@
 id: d98ejvp6
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-21-team-standings
 title: Round 21 Team Standings
 published: null
 column_slug: null

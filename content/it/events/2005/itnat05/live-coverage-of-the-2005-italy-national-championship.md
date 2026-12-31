@@ -2,7 +2,6 @@
 id: hz75btmf
 kind: event
 lang: it
-path: /it/events/2005/itnat05/live-coverage-of-the-2005-italy-national-championship
 title: Live Coverage of the 2005 Italy National Championship
 published: null
 column_slug: null

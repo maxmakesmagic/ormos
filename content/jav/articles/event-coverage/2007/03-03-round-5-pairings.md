@@ -2,7 +2,6 @@
 id: 4yzj6a39
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-03-round-5-pairings
 title: Round 5 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

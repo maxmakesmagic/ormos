@@ -2,7 +2,6 @@
 id: 5s9r67xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-16-team-standings
 title: Round 16 Team Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 21y8dpyr
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-08-23'
 column_slug: null

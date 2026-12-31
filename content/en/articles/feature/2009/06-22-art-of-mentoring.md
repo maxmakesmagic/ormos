@@ -2,7 +2,6 @@
 id: b6hx7466
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-art-of-mentoring
 title: Art of Mentoring
 published: '2009-06-22'
 column_slug: feature

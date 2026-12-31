@@ -2,7 +2,6 @@
 id: dz6btmba
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-9-feature-match-2017-vs-bergerons
 title: 'Round 9 Feature Match: 2017 vs. Bergerons'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zj8c543n
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/05-11-getting-to-know-the-praetors
 title: Getting to Know the Praetors
 published: '2011-05-11'
 column_slug: savortheflavor

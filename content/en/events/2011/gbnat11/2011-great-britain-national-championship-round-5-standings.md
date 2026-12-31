@@ -2,7 +2,6 @@
 id: g7j4g4qf
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-5-standings
 title: 2011 Great Britain National Championship - Round 5 Standings
 published: '2011-08-19'
 column_slug: null

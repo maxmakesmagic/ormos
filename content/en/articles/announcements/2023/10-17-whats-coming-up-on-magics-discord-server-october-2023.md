@@ -2,7 +2,6 @@
 id: hfgcj98s
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-17-whats-coming-up-on-magics-discord-server-october-2023
 title: What's Coming Up on Magic's Discord Server – October 2023
 published: '2023-10-17'
 column_slug: announcements

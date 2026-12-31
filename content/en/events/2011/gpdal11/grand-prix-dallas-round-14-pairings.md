@@ -2,7 +2,6 @@
 id: 2mkx378n
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-14-pairings
 title: Grand Prix Dallas Round 14 Pairings
 published: '2011-04-10'
 column_slug: null

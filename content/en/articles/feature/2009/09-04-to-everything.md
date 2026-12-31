@@ -2,7 +2,6 @@
 id: p1t2xk6b
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-04-to-everything
 title: To Everything…
 published: '2009-09-04'
 column_slug: feature

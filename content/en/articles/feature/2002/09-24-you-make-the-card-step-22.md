@@ -2,7 +2,6 @@
 id: 48fkderz
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-24-you-make-the-card-step-22
 title: You Make The Card - Step 22
 published: '2002-09-24'
 column_slug: feature

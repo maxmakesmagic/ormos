@@ -2,7 +2,6 @@
 id: c9t61cxp
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-06-05'
 column_slug: null

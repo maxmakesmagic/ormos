@@ -2,7 +2,6 @@
 id: 1mtjzxm7
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-27-on-the-mirrodin-site-unctus-of-the-synod
 title: 'On the Mirrodin Site: Unctus of the Synod'
 published: '2011-05-27'
 column_slug: feature

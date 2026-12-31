@@ -2,7 +2,6 @@
 id: 4npky7pm
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-5-standings
 title: Round 5 Standings
 published: '2009-07-18'
 column_slug: null

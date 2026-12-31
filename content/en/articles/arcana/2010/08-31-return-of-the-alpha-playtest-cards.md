@@ -2,7 +2,6 @@
 id: c9vz1rkx
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-31-return-of-the-alpha-playtest-cards
 title: Return of the Alpha Playtest Cards
 published: '2010-08-31'
 column_slug: arcana

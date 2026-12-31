@@ -2,7 +2,6 @@
 id: bneymg29
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-07-magicthegathering-combos-betrayers-of-kamigawa-edition
 title: Magicthegathering. combos - Betrayers of Kamigawa Edition
 published: '2005-02-07'
 column_slug: feature

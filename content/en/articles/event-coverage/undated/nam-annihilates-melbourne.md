@@ -2,7 +2,6 @@
 id: 7e9ddhbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nam-annihilates-melbourne
 title: Nam Annihilates Melbourne!
 published: null
 column_slug: event-coverage

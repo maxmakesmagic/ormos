@@ -2,7 +2,6 @@
 id: nw7mpebr
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-31-grand-prix-charlotte-event-information
 title: Grand Prix Charlotte Event Information
 published: '2013-01-31'
 column_slug: feature

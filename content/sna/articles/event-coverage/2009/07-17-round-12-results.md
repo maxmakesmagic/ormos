@@ -2,7 +2,6 @@
 id: fghshpht
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-17-round-12-results
 title: Round 12 Results
 published: '2009-07-17'
 column_slug: event-coverage

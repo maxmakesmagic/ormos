@@ -2,7 +2,6 @@
 id: 3pza6bcf
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-02-22/modern-challenge
 title: Modern Challenge
 published: '2021-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z5mtagk6
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-10-kamiel-cornelissen-counter-rebel
 title: Kamiel Cornelissen - Counter Rebel
 published: '2014-06-10'
 column_slug: decks

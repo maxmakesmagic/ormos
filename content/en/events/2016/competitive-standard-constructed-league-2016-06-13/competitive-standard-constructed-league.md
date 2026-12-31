@@ -2,7 +2,6 @@
 id: pd59ayd6
 kind: event
 lang: en
-path: /en/events/2016/competitive-standard-constructed-league-2016-06-13/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-06-13'
 column_slug: null

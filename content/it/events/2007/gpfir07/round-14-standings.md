@@ -2,7 +2,6 @@
 id: cx8267yd
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

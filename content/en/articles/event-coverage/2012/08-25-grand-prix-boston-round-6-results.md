@@ -2,7 +2,6 @@
 id: yy8s7nak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-25-grand-prix-boston-round-6-results
 title: Grand Prix Boston Round 6 Results
 published: '2012-08-25'
 column_slug: event-coverage

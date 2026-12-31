@@ -2,7 +2,6 @@
 id: 8ky9n828
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/10-06-landing-party
 title: Landing Party
 published: '2015-10-06'
 column_slug: my-favorite-flavor

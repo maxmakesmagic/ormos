@@ -2,7 +2,6 @@
 id: h1f7q6d9
 kind: article
 lang: en
-path: /en/articles/arcana/undated/wallpaper-of-the-week-thelonite-hermit
 title: 'Wallpaper of the Week: Thelonite Hermit'
 published: null
 column_slug: arcana

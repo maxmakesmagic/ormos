@@ -2,7 +2,6 @@
 id: 67qtfctj
 kind: article
 lang: es
-path: /es/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: Cambios desde Fragmentos de Alara
 published: '2008-06-02'
 column_slug: feature

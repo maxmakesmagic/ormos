@@ -2,7 +2,6 @@
 id: 6fafmxrn
 kind: event
 lang: en
-path: /en/events/2014/ptm15/the-garruk-live-art-project
 title: THE GARRUK LIVE ART PROJECT
 published: '2014-08-03'
 column_slug: null

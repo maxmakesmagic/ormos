@@ -2,7 +2,6 @@
 id: z41038cm
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-11-25'
 column_slug: null

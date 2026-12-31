@@ -2,7 +2,6 @@
 id: fme77qgp
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/07-29-tooth-and-claw-and-tentacle
 title: Tooth and Claw and Tentacle
 published: '2014-07-29'
 column_slug: reconstructed

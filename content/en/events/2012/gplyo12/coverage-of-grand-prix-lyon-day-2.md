@@ -2,7 +2,6 @@
 id: ch6a0a56
 kind: event
 lang: en
-path: /en/events/2012/gplyo12/coverage-of-grand-prix-lyon-day-2
 title: Coverage of Grand Prix Lyon Day 2
 published: '2012-11-04'
 column_slug: null

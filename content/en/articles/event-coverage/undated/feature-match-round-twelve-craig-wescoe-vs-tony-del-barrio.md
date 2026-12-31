@@ -2,7 +2,6 @@
 id: 60zbtee0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio
 title: Feature Match Round Twelve - Craig Wescoe vs Tony Del Barrio
 published: null
 column_slug: event-coverage

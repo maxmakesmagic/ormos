@@ -2,7 +2,6 @@
 id: 8w7qz2hz
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-2013-holiday-cube-and-commander-2013
 title: 2013 Holiday Cube and Commander 2013
 published: '2013-12-08'
 column_slug: feature

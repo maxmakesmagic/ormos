@@ -2,7 +2,6 @@
 id: z5fn4gev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-12-pairings
 title: Grand Prix Miami Round 12 Pairings
 published: '2013-06-30'
 column_slug: event-coverage

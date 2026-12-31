@@ -2,7 +2,6 @@
 id: eyh05xv1
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/01-12-decisions-decisions-no-decision-required
 title: Decisions, Decisions... No Decision Required
 published: '2012-01-12'
 column_slug: top-decks

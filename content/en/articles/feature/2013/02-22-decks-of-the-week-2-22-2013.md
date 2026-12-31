@@ -2,7 +2,6 @@
 id: 0fhc06h5
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-22-decks-of-the-week-2-22-2013
 title: 'Decks of the Week: 2/22/2013'
 published: '2013-02-22'
 column_slug: feature

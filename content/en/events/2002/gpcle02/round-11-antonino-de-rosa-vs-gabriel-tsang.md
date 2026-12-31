@@ -2,7 +2,6 @@
 id: dvjvzej4
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-11-antonino-de-rosa-vs-gabriel-tsang
 title: 'Round 11: Antonino De Rosa vs. Gabriel Tsang'
 published: null
 column_slug: null

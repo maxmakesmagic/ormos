@@ -2,7 +2,6 @@
 id: hh1j2g26
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/top-stories-of-grand-prix-oakland-2019
 title: Top Stories of Grand Prix Oakland 2019
 published: '2019-01-07'
 column_slug: null

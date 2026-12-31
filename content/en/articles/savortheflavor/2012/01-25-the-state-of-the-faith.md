@@ -2,7 +2,6 @@
 id: 9ecw60f5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/01-25-the-state-of-the-faith
 title: The State of the Faith
 published: '2012-01-25'
 column_slug: savortheflavor

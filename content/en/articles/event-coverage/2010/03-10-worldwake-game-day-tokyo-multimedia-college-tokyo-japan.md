@@ -2,7 +2,6 @@
 id: 7vt3dv97
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-10-worldwake-game-day-tokyo-multimedia-college-tokyo-japan
 title: 'Worldwake Game Day: Tokyo Multimedia College, Tokyo, Japan'
 published: '2010-03-10'
 column_slug: event-coverage

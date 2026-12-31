@@ -2,7 +2,6 @@
 id: 5f87323y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-28-grand-prix-boston-worcester-2014-winning-decklist
 title: GRAND PRIX BOSTON-WORCESTER 2014 WINNING DECKLIST
 published: '2014-07-28'
 column_slug: daily-deck

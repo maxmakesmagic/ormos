@@ -2,7 +2,6 @@
 id: p2mxfhg3
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/02-28-the-ascension-of-reza
 title: The Ascension of Reza
 published: '2019-02-28'
 column_slug: magic-story

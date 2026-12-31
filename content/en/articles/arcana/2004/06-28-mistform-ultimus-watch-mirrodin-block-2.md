@@ -2,7 +2,6 @@
 id: gdy84h16
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-28-mistform-ultimus-watch-mirrodin-block-2
 title: 'Mistform Ultimus Watch: Mirrodin Block'
 published: '2004-06-28'
 column_slug: arcana

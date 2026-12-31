@@ -2,7 +2,6 @@
 id: fpfhqxkg
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-10-helping-lands
 title: 'Pro Tour–San Diego Round 10: Helping Lands'
 published: '2010-02-20'
 column_slug: null

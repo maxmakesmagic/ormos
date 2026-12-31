@@ -2,7 +2,6 @@
 id: v6gman8v
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/2002-grand-prix-sapporo-photo-coverage
 title: 2002 Grand Prix Sapporo Photo Coverage
 published: null
 column_slug: null

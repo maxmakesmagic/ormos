@@ -2,7 +2,6 @@
 id: yg3jgy2s
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/final-standings
 title: Final Standings
 published: '2018-10-29'
 column_slug: null

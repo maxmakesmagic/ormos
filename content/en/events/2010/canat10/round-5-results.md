@@ -2,7 +2,6 @@
 id: 76j09004
 kind: event
 lang: en
-path: /en/events/2010/canat10/round-5-results
 title: Round 5 Results
 published: '2010-07-24'
 column_slug: null

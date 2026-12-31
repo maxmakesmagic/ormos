@@ -2,7 +2,6 @@
 id: m3rzbt29
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/results-round-14
 title: Results Round 14
 published: '2008-09-13'
 column_slug: null

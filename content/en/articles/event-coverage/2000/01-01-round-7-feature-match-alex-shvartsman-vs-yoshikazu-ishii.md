@@ -2,7 +2,6 @@
 id: d0qt0qst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-alex-shvartsman-vs-yoshikazu-ishii
 title: 'Round 7 Feature Match: Alex Shvartsman vs. Yoshikazu Ishii'
 published: '2000-01-01'
 column_slug: event-coverage

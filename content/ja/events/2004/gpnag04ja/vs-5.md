@@ -2,7 +2,6 @@
 id: xw0rxmc4
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/vs-5
 title: '準決勝: 岸 辰典 vs. 飯塚 俊'
 published: null
 column_slug: null

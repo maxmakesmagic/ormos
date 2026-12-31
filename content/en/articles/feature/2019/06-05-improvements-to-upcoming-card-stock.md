@@ -2,7 +2,6 @@
 id: wd61d2np
 kind: article
 lang: en
-path: /en/articles/feature/2019/06-05-improvements-to-upcoming-card-stock
 title: Improvements to Upcoming Card Stock
 published: '2019-06-05'
 column_slug: feature

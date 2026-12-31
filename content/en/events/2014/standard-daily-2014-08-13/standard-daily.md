@@ -2,7 +2,6 @@
 id: 8gk3ncnw
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-08-13/standard-daily
 title: Standard Daily
 published: '2014-08-13'
 column_slug: null

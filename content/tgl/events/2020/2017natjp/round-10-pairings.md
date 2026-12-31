@@ -2,7 +2,6 @@
 id: 5qc1ptrk
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-09-10'
 column_slug: null

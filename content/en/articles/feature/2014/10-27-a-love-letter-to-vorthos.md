@@ -2,7 +2,6 @@
 id: vyqskw0p
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-27-a-love-letter-to-vorthos
 title: A Love Letter to Vorthos
 published: '2014-10-27'
 column_slug: feature

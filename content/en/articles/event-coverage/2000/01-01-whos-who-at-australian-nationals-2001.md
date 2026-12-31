@@ -2,7 +2,6 @@
 id: c2r07w0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-whos-who-at-australian-nationals-2001
 title: Who's Who at Australian Nationals 2001
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y330q7kw
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-pairings-round-6
 title: 'Blue Bracket: Pairings Round 6'
 published: '2008-10-18'
 column_slug: null

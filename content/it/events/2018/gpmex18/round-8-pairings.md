@@ -2,7 +2,6 @@
 id: t8prtaj6
 kind: event
 lang: it
-path: /it/events/2018/gpmex18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-10-04'
 column_slug: null

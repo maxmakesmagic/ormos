@@ -2,7 +2,6 @@
 id: snpjfe7m
 kind: event
 lang: es
-path: /es/events/2017/gpman17/final-standings
 title: Final Standings
 published: '2017-06-04'
 column_slug: null

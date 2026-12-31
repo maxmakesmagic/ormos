@@ -2,7 +2,6 @@
 id: cwx71aye
 kind: event
 lang: de
-path: /de/events/2003/mastersven03/cwx71aye
 title: Untitled document
 published: null
 column_slug: null

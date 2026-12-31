@@ -2,7 +2,6 @@
 id: 62xhktxp
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2019-11-21/pioneer-league
 title: Pioneer League
 published: '2019-11-21'
 column_slug: null

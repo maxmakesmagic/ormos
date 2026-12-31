@@ -2,7 +2,6 @@
 id: 73gdn7hj
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-10-green-standings
 title: Grand Prix Paris Round 10 Green Standings
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 59y6v0th
 kind: event
 lang: nl
-path: /nl/events/2007/usnat07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

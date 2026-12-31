@@ -2,7 +2,6 @@
 id: n0rqb1sg
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/day-one-wrap-up
 title: Day One Wrap-Up
 published: null
 column_slug: null

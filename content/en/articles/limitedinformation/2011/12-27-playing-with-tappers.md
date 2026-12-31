@@ -2,7 +2,6 @@
 id: m2521ndk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/12-27-playing-with-tappers
 title: Playing with Tappers
 published: '2011-12-27'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ax6kxp5r
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-12-11'
 column_slug: null

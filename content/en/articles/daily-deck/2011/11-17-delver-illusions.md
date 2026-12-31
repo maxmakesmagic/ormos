@@ -2,7 +2,6 @@
 id: h011zcfz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-17-delver-illusions
 title: Delver Illusions
 published: '2011-11-17'
 column_slug: daily-deck

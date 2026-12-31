@@ -2,7 +2,6 @@
 id: txsz3xen
 kind: event
 lang: pt
-path: /pt/events/2017/gpsan17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-21'
 column_slug: null

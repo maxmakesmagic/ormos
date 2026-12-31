@@ -2,7 +2,6 @@
 id: xbscsg5j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-04-scapeshift-at-gp-madrid
 title: Scapeshift at GP Madrid
 published: '2014-12-04'
 column_slug: daily-deck

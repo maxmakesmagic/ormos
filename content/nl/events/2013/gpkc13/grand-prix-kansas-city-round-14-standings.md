@@ -2,7 +2,6 @@
 id: j4xn5k55
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-14-standings
 title: Grand Prix Kansas City Round 14 Standings
 published: '2013-07-07'
 column_slug: null

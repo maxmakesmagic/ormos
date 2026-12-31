@@ -2,7 +2,6 @@
 id: 490ms6xf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-results-3
 title: Round 9 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zxghjjcx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/02-20-share-the-spark
 title: Share the Spark
 published: '2008-02-20'
 column_slug: savortheflavor

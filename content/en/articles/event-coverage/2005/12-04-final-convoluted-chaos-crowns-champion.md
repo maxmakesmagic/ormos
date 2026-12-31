@@ -2,7 +2,6 @@
 id: 8eak65j1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-final-convoluted-chaos-crowns-champion
 title: 'Final: Convoluted Chaos Crowns Champion'
 published: '2005-12-04'
 column_slug: event-coverage

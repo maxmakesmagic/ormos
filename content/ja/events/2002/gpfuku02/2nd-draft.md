@@ -2,7 +2,6 @@
 id: 1kt2h5fb
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/2nd-draft
 title: 2nd Draft:岡本尋 -
 published: null
 column_slug: null

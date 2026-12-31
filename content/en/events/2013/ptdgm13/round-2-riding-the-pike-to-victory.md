@@ -2,7 +2,6 @@
 id: rc8gqr0t
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-2-riding-the-pike-to-victory
 title: 'Round 2: Riding the Pike to Victory'
 published: '2013-05-17'
 column_slug: null

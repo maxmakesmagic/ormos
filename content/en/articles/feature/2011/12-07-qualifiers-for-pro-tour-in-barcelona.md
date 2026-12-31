@@ -2,7 +2,6 @@
 id: frh46tws
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-07-qualifiers-for-pro-tour-in-barcelona
 title: Qualifiers for Pro Tour in Barcelona
 published: '2011-12-07'
 column_slug: feature

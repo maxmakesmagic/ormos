@@ -2,7 +2,6 @@
 id: 0dae6386
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-21-2011-world-champion-wolf-run-ramp
 title: '2011 World Champion: Wolf Run Ramp'
 published: '2011-11-21'
 column_slug: feature

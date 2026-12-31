@@ -2,7 +2,6 @@
 id: 2ms0zt6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-draft-jimmy-oman
 title: 'Top 8 Draft: Jimmy Öman'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2jesnzc5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/04-16-the-blood-baron-cometh
 title: The Blood Baron Cometh
 published: '2013-04-16'
 column_slug: reconstructed

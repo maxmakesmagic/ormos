@@ -2,7 +2,6 @@
 id: psefne5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-joe-weber-vs-ed-fear
 title: 'Round 8 Feature Match: Joe Weber vs. Ed Fear'
 published: '2015-12-16'
 column_slug: event-coverage

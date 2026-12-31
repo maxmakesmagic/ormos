@@ -2,7 +2,6 @@
 id: v3g0j97r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-18-grand-prix-kansas-city-round-7-results
 title: Grand Prix Kansas City Round 7 Results
 published: '2011-06-18'
 column_slug: event-coverage

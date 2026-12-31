@@ -2,7 +2,6 @@
 id: 1sr5wfnz
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

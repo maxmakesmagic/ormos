@@ -2,7 +2,6 @@
 id: jqc0aan2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-launch-parties-2
 title: 'Magic: The Gathering Launch Parties'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ef628pqg
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-12-pairings
 title: 'Grand-Prix Barcelona: Round 12 Pairings'
 published: '2009-05-23'
 column_slug: null

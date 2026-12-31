@@ -2,7 +2,6 @@
 id: p998k3z3
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-3-standings
 title: WHITE ROUND 3 STANDINGS
 published: '2015-05-30'
 column_slug: null

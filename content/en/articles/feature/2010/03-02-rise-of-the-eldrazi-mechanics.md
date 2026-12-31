@@ -2,7 +2,6 @@
 id: pst8h8t1
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-02-rise-of-the-eldrazi-mechanics
 title: Rise of the Eldrazi Mechanics
 published: '2010-03-02'
 column_slug: feature

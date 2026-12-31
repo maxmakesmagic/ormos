@@ -2,7 +2,6 @@
 id: ywv1sr4d
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-9-standings-9
 title: Round 9 Standings
 published: null
 column_slug: null

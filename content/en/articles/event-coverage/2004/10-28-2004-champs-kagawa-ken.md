@@ -2,7 +2,6 @@
 id: 47cxaz50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-kagawa-ken
 title: '2004 Champs: Kagawa-ken'
 published: '2004-10-28'
 column_slug: event-coverage

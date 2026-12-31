@@ -2,7 +2,6 @@
 id: ad193mqj
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-16-pairings
 title: Round 16 Pairings
 published: '2018-11-07'
 column_slug: null

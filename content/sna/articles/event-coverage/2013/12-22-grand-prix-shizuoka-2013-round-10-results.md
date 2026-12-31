@@ -2,7 +2,6 @@
 id: jq0yr352
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/12-22-grand-prix-shizuoka-2013-round-10-results
 title: Grand Prix Shizuoka 2013 Round 10 Results
 published: '2013-12-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ts65f7ry
 kind: event
 lang: en
-path: /en/events/2016/gpind16/mono-blue-delver-snapdelverthing-with-arthur-fusco
 title: Mono-Blue Delver, “SnapDelverThing” with Arthur Fusco
 published: '2016-08-28'
 column_slug: null

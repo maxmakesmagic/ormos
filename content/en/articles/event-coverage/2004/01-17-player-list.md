@@ -2,7 +2,6 @@
 id: aer6yhyd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-player-list
 title: Player List
 published: '2004-01-17'
 column_slug: event-coverage

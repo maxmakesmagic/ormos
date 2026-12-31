@@ -2,7 +2,6 @@
 id: dhvda4nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-world-magic-cup-2012stage-2-format-by-players
 title: 'World Magic Cup 2012Stage 2: Format by Players'
 published: '2012-08-18'
 column_slug: event-coverage

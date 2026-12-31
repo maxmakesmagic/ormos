@@ -2,7 +2,6 @@
 id: zes83mrz
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-12-12'
 column_slug: null

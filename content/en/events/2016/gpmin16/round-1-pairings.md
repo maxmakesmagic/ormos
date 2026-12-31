@@ -2,7 +2,6 @@
 id: 8n58afqm
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-05-28'
 column_slug: null

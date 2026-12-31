@@ -2,7 +2,6 @@
 id: xdc5e1mj
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-round-13-standings
 title: '2009 Pro Tour–Honolulu: Round 13 Standings'
 published: '2009-06-06'
 column_slug: null

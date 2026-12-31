@@ -2,7 +2,6 @@
 id: f61javm9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-mexico-city-2018-f61javm9
 title: Top 8 Decklists of Grand Prix Mexico City 2018
 published: 2018-10-08
 event_code: null

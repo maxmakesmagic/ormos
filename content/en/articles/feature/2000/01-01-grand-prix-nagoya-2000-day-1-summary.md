@@ -2,7 +2,6 @@
 id: 9ej89xn1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-day-1-summary
 title: Grand Prix-Nagoya 2000 Day 1 Summary
 published: '2000-01-01'
 column_slug: feature

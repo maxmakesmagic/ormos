@@ -2,7 +2,6 @@
 id: wnvhmwve
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-08-20/legacy-league
 title: Legacy League
 published: '2022-08-20'
 column_slug: null

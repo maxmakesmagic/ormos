@@ -2,7 +2,6 @@
 id: 7tv65yjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-10-kai-budde-vs-petr-nahodil
 title: 'Round 10: Kai Budde vs. Petr Nahodil'
 published: '2002-04-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fh7ce61v
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-06-white-mana-symbol
 title: White mana symbol
 published: '2003-02-06'
 column_slug: arcana

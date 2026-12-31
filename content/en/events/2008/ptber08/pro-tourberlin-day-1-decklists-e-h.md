@@ -2,7 +2,6 @@
 id: scw1zwr6
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-1-decklists-e-h
 title: 'Pro Tour–Berlin Day 1 Decklists: E-H'
 published: null
 column_slug: null

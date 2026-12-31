@@ -2,7 +2,6 @@
 id: 6qjekhbg
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-24-2009-ireland-national-championship
 title: 2009 Ireland National Championship
 published: '2009-06-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ya62kfx0
 kind: event
 lang: nob
-path: /nob/events/2007/gbnat07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

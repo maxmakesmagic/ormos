@@ -2,7 +2,6 @@
 id: kn5ba585
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-13-svend-geertsen-vs-mikko-punakallio
 title: 'Round 13: Svend Geertsen vs. Mikko Punakallio'
 published: null
 column_slug: null

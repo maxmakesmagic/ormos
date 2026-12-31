@@ -2,7 +2,6 @@
 id: 9hzw1xnp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/07-11-magic-design-from-a-to-z-part-1
 title: Magic Design from A to Z, Part 1
 published: '2022-07-11'
 column_slug: makingmagic

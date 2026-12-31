@@ -2,7 +2,6 @@
 id: re27vpz2
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-11-12'
 column_slug: null

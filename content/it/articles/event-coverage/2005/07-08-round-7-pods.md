@@ -2,7 +2,6 @@
 id: b938ssnv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-08-round-7-pods
 title: Round 7 Pods
 published: '2005-07-08'
 column_slug: event-coverage

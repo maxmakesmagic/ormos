@@ -2,7 +2,6 @@
 id: rhvcbgj3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-07-vintage-super-league-decklists
 title: Vintage Super League Decklists
 published: '2015-07-07'
 column_slug: magiconline

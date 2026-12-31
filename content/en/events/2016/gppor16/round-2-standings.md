@@ -2,7 +2,6 @@
 id: tjmb4p75
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-08-09'
 column_slug: null

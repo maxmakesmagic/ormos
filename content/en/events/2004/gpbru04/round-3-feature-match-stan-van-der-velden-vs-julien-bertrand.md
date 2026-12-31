@@ -2,7 +2,6 @@
 id: c48dn3ze
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-3-feature-match-stan-van-der-velden-vs-julien-bertrand
 title: 'Round 3 Feature Match: Stan van der Velden vs Julien Bertrand'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rhv707yp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-10-standings
 title: Round 10 Standings
 published: '2008-08-02'
 column_slug: event-coverage

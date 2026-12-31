@@ -2,7 +2,6 @@
 id: jrek9tm2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-portland-round-2-pairings
 title: Grand Prix Portland Round 2 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

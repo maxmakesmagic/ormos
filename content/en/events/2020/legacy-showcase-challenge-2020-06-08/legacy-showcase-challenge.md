@@ -2,7 +2,6 @@
 id: tkabz2xr
 kind: event
 lang: en
-path: /en/events/2020/legacy-showcase-challenge-2020-06-08/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2020-06-08'
 column_slug: null

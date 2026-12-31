@@ -2,7 +2,6 @@
 id: 0dvj076b
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-7-pairings
 title: IONA ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

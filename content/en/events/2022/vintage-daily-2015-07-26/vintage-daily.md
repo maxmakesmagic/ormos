@@ -2,7 +2,6 @@
 id: fve51kqp
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-07-26/vintage-daily
 title: Vintage Daily
 published: '2015-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ygqy0pgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-13-results-round-15
 title: Results Round 15
 published: '2008-09-13'
 column_slug: event-coverage

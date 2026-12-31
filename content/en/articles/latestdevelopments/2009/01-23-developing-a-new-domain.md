@@ -2,7 +2,6 @@
 id: q2jfx3k5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/01-23-developing-a-new-domain
 title: Developing a New Domain
 published: '2009-01-23'
 column_slug: latestdevelopments

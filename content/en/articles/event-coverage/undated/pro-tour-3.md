@@ -2,7 +2,6 @@
 id: v6cnse01
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-3
 title: Pro Tour
 published: null
 column_slug: event-coverage

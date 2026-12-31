@@ -2,7 +2,6 @@
 id: nf54q7h9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-14-zvi-mowshwowitz-vs-sim-han-how
 title: 'ラウンド 14: Zvi Mowshwowitz vs Sim Han How'
 published: '2002-08-15'
 column_slug: event-coverage

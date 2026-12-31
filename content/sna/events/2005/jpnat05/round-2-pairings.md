@@ -2,7 +2,6 @@
 id: hmtwsp0h
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

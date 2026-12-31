@@ -2,7 +2,6 @@
 id: 3jfh1zpw
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-24-wallpaper-of-the-week-hail-of-arrows
 title: 'Wallpaper of the Week: Hail of Arrows'
 published: '2005-06-24'
 column_slug: arcana

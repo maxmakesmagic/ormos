@@ -2,7 +2,6 @@
 id: q552hb0s
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/02-03-votre-premier-tournoi
 title: Votre premier tournoi
 published: '2007-02-03'
 column_slug: academy

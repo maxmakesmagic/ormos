@@ -2,7 +2,6 @@
 id: 9cx9zva8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-14-standings-by-score
 title: Round 14 Standings (By Score)
 published: '2015-12-16'
 column_slug: event-coverage

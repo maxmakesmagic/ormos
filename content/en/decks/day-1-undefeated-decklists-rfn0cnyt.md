@@ -2,7 +2,6 @@
 id: rfn0cnyt
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-rfn0cnyt
 title: Day 1 Undefeated Decklists
 published: 2016-08-28
 event_code: null

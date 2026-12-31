@@ -2,7 +2,6 @@
 id: xr9b8pra
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/crouching-tigers-hidden-dragons
 title: Crouching Tigers, Hidden Dragons
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h7b5jqn7
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-12-naming-the-nameless-with-brandon-sanderson
 title: Naming the Nameless with Brandon Sanderson
 published: '2018-12-12'
 column_slug: feature

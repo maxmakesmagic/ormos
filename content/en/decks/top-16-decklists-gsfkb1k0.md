@@ -2,7 +2,6 @@
 id: gsfkb1k0
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-gsfkb1k0
 title: TOP 16 DECKLISTS
 published: 2014-10-26
 event_code: null

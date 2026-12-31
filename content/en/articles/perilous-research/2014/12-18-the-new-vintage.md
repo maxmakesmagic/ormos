@@ -2,7 +2,6 @@
 id: teee2zrm
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/12-18-the-new-vintage
 title: The New Vintage
 published: '2014-12-18'
 column_slug: perilous-research

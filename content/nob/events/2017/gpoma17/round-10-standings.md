@@ -2,7 +2,6 @@
 id: 5s9vdcjw
 kind: event
 lang: nob
-path: /nob/events/2017/gpoma17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-06-04'
 column_slug: null

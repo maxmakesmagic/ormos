@@ -2,7 +2,6 @@
 id: yh8z45z8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-18-the-final-tomoya-fujimoto-green-white-vs-ryuuichirou-ishida-tempered-steel
 title: The Final - Tomoya Fujimoto (Green-White) vs. Ryuuichirou Ishida (Tempered
   Steel)
 published: '2011-07-18'

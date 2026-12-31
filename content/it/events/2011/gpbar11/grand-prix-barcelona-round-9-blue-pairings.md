@@ -2,7 +2,6 @@
 id: a4we7y0q
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-9-blue-pairings
 title: Grand Prix Barcelona Round 9 Blue Pairings
 published: '2011-03-26'
 column_slug: null

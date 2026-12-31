@@ -2,7 +2,6 @@
 id: a88p6vpy
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/a-uniting-force
 title: A Uniting Force
 published: '2015-05-30'
 column_slug: null

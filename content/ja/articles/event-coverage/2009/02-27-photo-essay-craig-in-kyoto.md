@@ -2,7 +2,6 @@
 id: b0d6sc9t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/02-27-photo-essay-craig-in-kyoto
 title: 'Photo Essay : 天才Craig写真館 in Kyoto日曜日編'
 published: '2009-02-27'
 column_slug: event-coverage

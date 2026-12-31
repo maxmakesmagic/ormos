@@ -2,7 +2,6 @@
 id: 5n96a82f
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-15-dragons-of-tarkir-ptq-las-vegas
 title: Dragons of Tarkir PTQ Las Vegas
 published: '2015-01-15'
 column_slug: ptq-top-8-decklists

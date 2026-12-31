@@ -2,7 +2,6 @@
 id: z7x112k7
 kind: event
 lang: en
-path: /en/events/2014/gputr14/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-08-10'
 column_slug: null

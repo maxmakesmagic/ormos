@@ -2,7 +2,6 @@
 id: 6sf72dwh
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-20-masters-edition-ii
 title: Masters Edition II
 published: '2008-08-20'
 column_slug: feature

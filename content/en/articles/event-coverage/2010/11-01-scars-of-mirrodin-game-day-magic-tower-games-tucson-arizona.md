@@ -2,7 +2,6 @@
 id: kb2bnbgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-magic-tower-games-tucson-arizona
 title: 'Scars of Mirrodin Game Day: Magic Tower Games, Tucson, Arizona'
 published: '2010-11-01'
 column_slug: event-coverage

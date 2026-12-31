@@ -2,7 +2,6 @@
 id: 1nvv1krp
 kind: event
 lang: en
-path: /en/events/2017/standard-ptq-2017-04-30/standard-ptq
 title: Standard PTQ
 published: '2017-04-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bew1j3mw
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-14-pairings
 title: Grand Prix Lisbon Round 14 Pairings
 published: '2012-12-02'
 column_slug: null

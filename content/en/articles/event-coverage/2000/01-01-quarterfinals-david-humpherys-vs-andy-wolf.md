@@ -2,7 +2,6 @@
 id: eypg951e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-david-humpherys-vs-andy-wolf
 title: Quarterfinals - David Humpherys vs Andy Wolf
 published: '2000-01-01'
 column_slug: event-coverage

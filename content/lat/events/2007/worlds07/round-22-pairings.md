@@ -2,7 +2,6 @@
 id: xy3dt0e3
 kind: event
 lang: lat
-path: /lat/events/2007/worlds07/round-22-pairings
 title: Round 22 Pairings
 published: null
 column_slug: null

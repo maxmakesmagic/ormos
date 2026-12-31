@@ -2,7 +2,6 @@
 id: vnhk0pbn
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-22-australian-national-championship-faq
 title: Australian National Championship FAQ
 published: '2003-01-22'
 column_slug: feature

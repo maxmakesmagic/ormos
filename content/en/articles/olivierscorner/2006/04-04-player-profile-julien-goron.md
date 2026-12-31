@@ -2,7 +2,6 @@
 id: gnnbz4s0
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-04-player-profile-julien-goron
 title: 'Player Profile: Julien Goron'
 published: '2006-04-04'
 column_slug: olivierscorner

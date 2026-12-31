@@ -2,7 +2,6 @@
 id: b9bcjptv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/08-09-attending-your-first-grand-prix
 title: Attending Your First Grand Prix
 published: '2016-08-09'
 column_slug: uncategorised

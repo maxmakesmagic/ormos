@@ -2,7 +2,6 @@
 id: jfakg5aq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-finals-choji-brandt-vieira-vs-esteves-merjan-jaudy
 title: Finals – Choji/Brandt/Vieira vs. Esteves/Merjan/Jaudy
 published: '2014-06-01'
 column_slug: event-coverage

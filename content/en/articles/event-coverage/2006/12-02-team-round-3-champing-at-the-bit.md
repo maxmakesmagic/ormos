@@ -2,7 +2,6 @@
 id: mqwb0way
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-team-round-3-champing-at-the-bit
 title: 'Team Round 3: Champing at the Bit'
 published: '2006-12-02'
 column_slug: event-coverage

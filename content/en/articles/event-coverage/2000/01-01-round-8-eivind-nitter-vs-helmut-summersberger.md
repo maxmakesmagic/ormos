@@ -2,7 +2,6 @@
 id: 322zmvfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-eivind-nitter-vs-helmut-summersberger
 title: 'Round 8: Eivind Nitter vs. Helmut Summersberger'
 published: '2000-01-01'
 column_slug: event-coverage

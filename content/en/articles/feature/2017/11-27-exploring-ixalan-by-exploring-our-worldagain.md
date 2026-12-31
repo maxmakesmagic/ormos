@@ -2,7 +2,6 @@
 id: p37xtztv
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-27-exploring-ixalan-by-exploring-our-worldagain
 title: Exploring Ixalan by Exploring Our World—Again
 published: '2017-11-27'
 column_slug: feature

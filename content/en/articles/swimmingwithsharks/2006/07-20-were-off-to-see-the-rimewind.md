@@ -2,7 +2,6 @@
 id: 185r067n
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/07-20-were-off-to-see-the-rimewind
 title: We’re Off to See the Rimewind
 published: '2006-07-20'
 column_slug: swimmingwithsharks

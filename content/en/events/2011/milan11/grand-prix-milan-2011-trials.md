@@ -2,7 +2,6 @@
 id: y3e9tkhn
 kind: event
 lang: en
-path: /en/events/2011/milan11/grand-prix-milan-2011-trials
 title: Grand Prix Milan 2011 Trials
 published: null
 column_slug: null

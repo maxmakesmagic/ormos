@@ -2,7 +2,6 @@
 id: xbwks5ba
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-02-theros-trailer-2
 title: Theros Trailer
 published: '2013-09-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ta4gk5fh
 kind: event
 lang: dan
-path: /dan/events/2016/modern-daily-2016-01-18/modern-daily
 title: Modern Daily
 published: '2016-01-18'
 column_slug: null

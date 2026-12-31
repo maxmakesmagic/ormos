@@ -2,7 +2,6 @@
 id: ywbwe6j5
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-7-pairings
 title: Grand Prix Valencia 2013 Round 7 Pairings
 published: '2013-11-09'
 column_slug: event-coverage

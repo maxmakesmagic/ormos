@@ -2,7 +2,6 @@
 id: vq47r9cp
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-9-standings
 title: Grand Prix New Jersey Round 9 Standings
 published: null
 column_slug: null

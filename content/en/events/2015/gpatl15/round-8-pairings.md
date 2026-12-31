@@ -2,7 +2,6 @@
 id: 0t09hmek
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-11-14'
 column_slug: null

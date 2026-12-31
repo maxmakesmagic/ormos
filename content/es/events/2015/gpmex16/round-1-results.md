@@ -2,7 +2,6 @@
 id: p9pzrz7t
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-01-31'
 column_slug: null

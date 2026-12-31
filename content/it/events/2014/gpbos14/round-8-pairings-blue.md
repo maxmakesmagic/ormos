@@ -2,7 +2,6 @@
 id: k9kxtjjn
 kind: event
 lang: it
-path: /it/events/2014/gpbos14/round-8-pairings-blue
 title: ROUND 8 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: null

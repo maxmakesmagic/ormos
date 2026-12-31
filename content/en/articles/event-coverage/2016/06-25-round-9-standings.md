@@ -2,7 +2,6 @@
 id: h1tvmyqj
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-25-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-06-25'
 column_slug: event-coverage

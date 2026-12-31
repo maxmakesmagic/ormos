@@ -2,7 +2,6 @@
 id: 4px16wz2
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-3-standings
 title: Pro Tour Paris Round 3 Standings
 published: '2011-02-10'
 column_slug: null

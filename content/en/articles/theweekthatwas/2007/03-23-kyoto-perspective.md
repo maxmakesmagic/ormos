@@ -2,7 +2,6 @@
 id: 6g3zpxzt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/03-23-kyoto-perspective
 title: Kyoto Perspective
 published: '2007-03-23'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: qt28aqhv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/05-03-round-6-standings
 title: Round 6 Standings
 published: '2003-05-03'
 column_slug: event-coverage

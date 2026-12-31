@@ -2,7 +2,6 @@
 id: 3c8kg3s1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-jason-simard
 title: Jason Simard
 published: '2000-01-01'
 column_slug: event-coverage

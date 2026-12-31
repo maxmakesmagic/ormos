@@ -2,7 +2,6 @@
 id: jxj7r3pa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-1-results
 title: ROUND 1 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

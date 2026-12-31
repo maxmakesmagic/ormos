@@ -2,7 +2,6 @@
 id: yfhkc59m
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-14-magic-novels-quicklinks
 title: Magic Novels Quicklinks
 published: '2009-01-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nfgky839
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/08-03-day-2-metagame-breakdown-2
 title: Day 2 Metagame Breakdown
 published: '2008-08-03'
 column_slug: event-coverage

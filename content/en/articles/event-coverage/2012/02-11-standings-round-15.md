@@ -2,7 +2,6 @@
 id: pxqb6n7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-standings-round-15
 title: Standings Round 15
 published: '2012-02-11'
 column_slug: event-coverage

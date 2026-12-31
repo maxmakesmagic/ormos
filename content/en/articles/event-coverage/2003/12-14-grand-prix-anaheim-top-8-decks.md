@@ -2,7 +2,6 @@
 id: v0td6z1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-grand-prix-anaheim-top-8-decks
 title: Grand Prix Anaheim Top 8 Decks
 published: '2003-12-14'
 column_slug: event-coverage

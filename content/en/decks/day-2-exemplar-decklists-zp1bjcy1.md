@@ -2,7 +2,6 @@
 id: zp1bjcy1
 kind: deck
 lang: en
-path: /en/decks/day-2-exemplar-decklists-zp1bjcy1
 title: Day 2 Exemplar Decklists
 published: 2015-07-05
 event_code: null

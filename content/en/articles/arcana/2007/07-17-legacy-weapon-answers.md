@@ -2,7 +2,6 @@
 id: xc4zn9pa
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-17-legacy-weapon-answers
 title: Legacy Weapon Answers
 published: '2007-07-17'
 column_slug: arcana

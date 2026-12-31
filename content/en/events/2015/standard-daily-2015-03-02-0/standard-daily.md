@@ -2,7 +2,6 @@
 id: k2zbpvpm
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-03-02-0/standard-daily
 title: Standard Daily
 published: '2015-03-02'
 column_slug: null

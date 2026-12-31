@@ -2,7 +2,6 @@
 id: egedgksp
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-21-the-big-deal-about-little-pictures
 title: The Big Deal About Little Pictures
 published: '2005-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6g444a6x
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-kentucky
 title: '2005 Champs Decklists: Kentucky'
 published: null
 column_slug: null

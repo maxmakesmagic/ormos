@@ -2,7 +2,6 @@
 id: etywnzr4
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-06-important-changes-to-rules-and-penalties
 title: Important Changes to Rules and Penalties
 published: '2007-03-06'
 column_slug: feature

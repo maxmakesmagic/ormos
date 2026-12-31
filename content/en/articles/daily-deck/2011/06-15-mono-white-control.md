@@ -2,7 +2,6 @@
 id: fqtz7paq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-15-mono-white-control
 title: Mono-White Control
 published: '2011-06-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: p1y6p0f3
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/quick-questions-1-whats-your-teams-third-deck
 title: 'Quick Questions #1 - What’s Your Team’s “Third” Deck?'
 published: '2016-03-12'
 column_slug: null

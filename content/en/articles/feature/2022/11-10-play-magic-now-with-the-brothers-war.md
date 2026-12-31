@@ -2,7 +2,6 @@
 id: pb672p7b
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-10-play-magic-now-with-the-brothers-war
 title: Play Magic Now with The Brothers' War
 published: '2022-11-10'
 column_slug: feature

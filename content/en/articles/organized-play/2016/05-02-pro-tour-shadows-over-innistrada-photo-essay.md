@@ -2,7 +2,6 @@
 id: 9rxzmt8x
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/05-02-pro-tour-shadows-over-innistrada-photo-essay
 title: Pro Tour Shadows over Innistrad—A Photo Essay
 published: '2016-05-02'
 column_slug: organized-play

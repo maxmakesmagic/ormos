@@ -2,7 +2,6 @@
 id: sjb67mh4
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-sao-paulo-kithkin
 title: Sao Paulo Kithkin
 published: '2009-06-22'
 column_slug: feature

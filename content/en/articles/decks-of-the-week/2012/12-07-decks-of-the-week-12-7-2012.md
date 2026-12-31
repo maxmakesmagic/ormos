@@ -2,7 +2,6 @@
 id: vvgy1vbx
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2012/12-07-decks-of-the-week-12-7-2012
 title: 'Decks of the Week: 12/7/2012'
 published: '2012-12-07'
 column_slug: decks-of-the-week

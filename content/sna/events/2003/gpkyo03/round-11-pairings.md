@@ -2,7 +2,6 @@
 id: r7s9wew8
 kind: event
 lang: sna
-path: /sna/events/2003/gpkyo03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

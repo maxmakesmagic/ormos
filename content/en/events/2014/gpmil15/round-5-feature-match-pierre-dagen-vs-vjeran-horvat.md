@@ -2,7 +2,6 @@
 id: gtckfsna
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-5-feature-match-pierre-dagen-vs-vjeran-horvat
 title: 'ROUND 5 FEATURE MATCH: PIERRE DAGEN VS. VJERAN HORVAT'
 published: '2014-12-13'
 column_slug: null

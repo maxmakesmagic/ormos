@@ -2,7 +2,6 @@
 id: r6250sk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-pairings-9
 title: Round 13 Pairings
 published: null
 column_slug: event-coverage

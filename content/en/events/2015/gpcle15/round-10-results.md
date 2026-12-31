@@ -2,7 +2,6 @@
 id: nb67j3cd
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-03-16'
 column_slug: null

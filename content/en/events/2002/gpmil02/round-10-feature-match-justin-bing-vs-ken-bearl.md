@@ -2,7 +2,6 @@
 id: zjn7vkz0
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-10-feature-match-justin-bing-vs-ken-bearl
 title: Round 10 Feature Match - Justin Bing vs. Ken Bearl
 published: null
 column_slug: null

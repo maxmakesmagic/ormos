@@ -2,7 +2,6 @@
 id: tz2s1y1t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/02-04-you-should-have-blocked
 title: You Should Have Blocked
 published: '2005-02-04'
 column_slug: latestdevelopments

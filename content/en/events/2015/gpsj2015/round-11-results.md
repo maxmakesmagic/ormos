@@ -2,7 +2,6 @@
 id: qn26493d
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-02-01'
 column_slug: null

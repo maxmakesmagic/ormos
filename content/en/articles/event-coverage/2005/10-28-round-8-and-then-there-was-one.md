@@ -2,7 +2,6 @@
 id: 429br25q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-8-and-then-there-was-one
 title: 'Round 8: And Then There Was One'
 published: '2005-10-28'
 column_slug: event-coverage

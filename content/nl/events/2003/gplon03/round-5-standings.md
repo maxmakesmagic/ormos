@@ -2,7 +2,6 @@
 id: yva39116
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

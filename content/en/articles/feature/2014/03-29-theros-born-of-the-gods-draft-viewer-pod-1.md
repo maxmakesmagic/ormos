@@ -2,7 +2,6 @@
 id: hx0mbr8f
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-theros-born-of-the-gods-draft-viewer-pod-1
 title: 'THEROS/BORN OF THE GODS DRAFT VIEWER: POD 1'
 published: '2014-03-29'
 column_slug: feature

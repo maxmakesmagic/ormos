@@ -2,7 +2,6 @@
 id: 50q5wr40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-13-pro-tour-avacyn-restored-top-block-constructed-decks
 title: Pro Tour Avacyn Restored Top Block Constructed Decks
 published: '2012-05-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xtvymk9v
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-1-argentina-vs-germany
 title: 'Team Round 1: Argentina vs. Germany'
 published: null
 column_slug: null

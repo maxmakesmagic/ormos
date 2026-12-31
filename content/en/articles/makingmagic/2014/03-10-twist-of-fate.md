@@ -2,7 +2,6 @@
 id: ttxp0ns9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-10-twist-of-fate
 title: Twist of Fate
 published: '2014-03-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0p6jt12e
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-23-final-standings
 title: Final Standings
 published: '2006-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h813rj1e
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-18-this-week-in-magic-history-sep-12-18
 title: 'This Week in Magic History: Sep 12-18'
 published: '2009-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kttaqg6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-9-pairings
 title: Grand Prix Providence Blue Round 9 Pairings
 published: '2011-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p0myfk3k
 kind: event
 lang: it
-path: /it/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-11-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 11 Pairings
 published: '2014-04-06'
 column_slug: null

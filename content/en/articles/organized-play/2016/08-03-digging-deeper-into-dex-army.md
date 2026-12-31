@@ -2,7 +2,6 @@
 id: c33b6x5h
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/08-03-digging-deeper-into-dex-army
 title: Digging Deeper into DEX Army
 published: '2016-08-03'
 column_slug: organized-play

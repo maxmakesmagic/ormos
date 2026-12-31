@@ -2,7 +2,6 @@
 id: c4mqa3tt
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-10-30/vintage-daily
 title: Vintage Daily
 published: '2015-10-30'
 column_slug: null

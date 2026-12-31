@@ -2,7 +2,6 @@
 id: xk2142y3
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/pairings-round-15
 title: Pairings Round 15
 published: '2008-10-18'
 column_slug: null

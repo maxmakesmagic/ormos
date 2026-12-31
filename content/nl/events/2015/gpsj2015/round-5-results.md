@@ -2,7 +2,6 @@
 id: 7gy8sjhn
 kind: event
 lang: nl
-path: /nl/events/2015/gpsj2015/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: egngsm75
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/quarterfinals-battle-of-the-biggies
 title: 'Quarterfinals: Battle of the Biggies'
 published: '2010-05-30'
 column_slug: null

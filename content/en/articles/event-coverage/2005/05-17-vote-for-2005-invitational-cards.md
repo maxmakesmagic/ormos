@@ -2,7 +2,6 @@
 id: hwg1d0gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-vote-for-2005-invitational-cards
 title: Vote for 2005 Invitational Cards
 published: '2005-05-17'
 column_slug: event-coverage

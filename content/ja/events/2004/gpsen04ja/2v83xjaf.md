@@ -2,7 +2,6 @@
 id: 2v83xjaf
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/2v83xjaf
 title: シールドデッキ構築：
 published: null
 column_slug: null

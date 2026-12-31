@@ -2,7 +2,6 @@
 id: pnyqb8ry
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-magic-world-championships-photo-essay-national-teams
 title: '2008 Magic World Championships Photo Essay: National Teams'
 published: null
 column_slug: null

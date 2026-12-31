@@ -2,7 +2,6 @@
 id: 08dgj8ej
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-11-planeshift-s-legends
 title: Planeshift 's Legends
 published: '2003-02-11'
 column_slug: arcana

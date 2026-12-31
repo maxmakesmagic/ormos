@@ -2,7 +2,6 @@
 id: gek5sfsf
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/140-character-recap-cube-draft-rounds-10-12
 title: '140 Character Recap: Cube Draft Rounds 10-12'
 published: '2012-08-31'
 column_slug: null

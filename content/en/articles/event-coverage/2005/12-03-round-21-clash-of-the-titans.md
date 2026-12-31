@@ -2,7 +2,6 @@
 id: pkwzqsez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-21-clash-of-the-titans
 title: 'Round 21: Clash of the Titans'
 published: '2005-12-03'
 column_slug: event-coverage

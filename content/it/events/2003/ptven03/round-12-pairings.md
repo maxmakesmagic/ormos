@@ -2,7 +2,6 @@
 id: hpp2sbre
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

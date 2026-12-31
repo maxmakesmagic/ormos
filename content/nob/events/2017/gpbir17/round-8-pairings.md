@@ -2,7 +2,6 @@
 id: 10rbc700
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-08-12'
 column_slug: null

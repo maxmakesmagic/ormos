@@ -2,7 +2,6 @@
 id: 97t31brj
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-09-03'
 column_slug: null

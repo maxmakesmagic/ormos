@@ -2,7 +2,6 @@
 id: cxewqq1a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/10-19-playtesting-planeswalkers
 title: Playtesting Planeswalkers
 published: '2007-10-19'
 column_slug: latestdevelopments

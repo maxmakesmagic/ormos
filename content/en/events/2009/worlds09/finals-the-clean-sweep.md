@@ -2,7 +2,6 @@
 id: bhrkj3qr
 kind: event
 lang: en
-path: /en/events/2009/worlds09/finals-the-clean-sweep
 title: 'Finals: The Clean Sweep'
 published: '2009-11-22'
 column_slug: null

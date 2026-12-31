@@ -2,7 +2,6 @@
 id: qczkvprr
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-12-magic-online-bug-blog-december-12-2014
 title: Magic Online Bug Blog December 12, 2014
 published: '2014-12-12'
 column_slug: magiconline

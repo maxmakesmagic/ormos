@@ -2,7 +2,6 @@
 id: rp5axtcp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-20
 title: Live Coverage of the 2004 Grand Prix Vienna
 published: '2004-10-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cq4742f5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-20-grand-prix-singapore-05-round-14-results
 title: Grand Prix Singapore 05 - Round 14 Results
 published: '2005-03-20'
 column_slug: event-coverage

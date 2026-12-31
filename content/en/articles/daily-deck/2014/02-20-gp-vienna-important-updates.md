@@ -2,7 +2,6 @@
 id: 4yym1bny
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-20-gp-vienna-important-updates
 title: GP Vienna – Important Updates
 published: '2014-02-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 53msegmq
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-16-wallpaper-of-the-week-dakmor-sorceress
 title: 'Wallpaper of the Week: Dakmor Sorceress'
 published: '2004-07-16'
 column_slug: arcana

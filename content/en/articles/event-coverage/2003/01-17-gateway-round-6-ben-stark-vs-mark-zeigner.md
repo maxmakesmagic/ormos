@@ -2,7 +2,6 @@
 id: d50wf0nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-6-ben-stark-vs-mark-zeigner
 title: 'Gateway Round 6: Ben Stark vs. Mark Zeigner'
 published: '2003-01-17'
 column_slug: event-coverage

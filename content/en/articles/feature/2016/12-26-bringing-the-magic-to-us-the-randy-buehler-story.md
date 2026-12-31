@@ -2,7 +2,6 @@
 id: y5fftq6f
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-26-bringing-the-magic-to-us-the-randy-buehler-story
 title: 'Bringing the Magic to Us: The Randy Buehler Story'
 published: '2016-12-26'
 column_slug: feature

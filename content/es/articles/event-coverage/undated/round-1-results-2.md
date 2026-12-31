@@ -2,7 +2,6 @@
 id: trjnwsyq
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-1-results-2
 title: Round 1 Results
 published: null
 column_slug: event-coverage

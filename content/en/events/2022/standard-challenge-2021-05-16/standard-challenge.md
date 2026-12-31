@@ -2,7 +2,6 @@
 id: s6t8ph8b
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-05-16/standard-challenge
 title: Standard Challenge
 published: '2021-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w6v0w8yj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-06-grand-prix-lille-winning-decklist
 title: Grand Prix Lille Winning Decklist
 published: '2015-07-06'
 column_slug: daily-deck

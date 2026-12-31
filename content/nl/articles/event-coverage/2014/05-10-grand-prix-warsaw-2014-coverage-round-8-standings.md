@@ -2,7 +2,6 @@
 id: 0r1v1w6f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/05-10-grand-prix-warsaw-2014-coverage-round-8-standings
 title: Grand Prix Warsaw 2014 Coverage Round 8 Standings
 published: '2014-05-10'
 column_slug: event-coverage

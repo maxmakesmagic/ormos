@@ -2,7 +2,6 @@
 id: 2t0az2rg
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-8
 title: Standings Round 8
 published: '2008-11-21'
 column_slug: null

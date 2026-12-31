@@ -2,7 +2,6 @@
 id: yxxs20dx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-results-by-table-8
 title: Round 9 Results (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

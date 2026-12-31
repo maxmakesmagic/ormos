@@ -2,7 +2,6 @@
 id: n4f4141c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/08-02-tending-the-land
 title: Tending the Land
 published: '2002-08-02'
 column_slug: latestdevelopments

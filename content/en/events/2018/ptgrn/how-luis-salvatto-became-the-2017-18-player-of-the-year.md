@@ -2,7 +2,6 @@
 id: 83f6f781
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/how-luis-salvatto-became-the-2017-18-player-of-the-year
 title: How Luis Salvatto Became the 2017-18 Player of the Year
 published: '2018-11-09'
 column_slug: null

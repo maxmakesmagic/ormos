@@ -2,7 +2,6 @@
 id: j4xmabvb
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2003/02-07-the-top-50-white-cards
 title: The Top 50 White Cards
 published: '2003-02-07'
 column_slug: uncommonknowledge

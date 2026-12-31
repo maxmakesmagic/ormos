@@ -2,7 +2,6 @@
 id: c17245ae
 kind: article
 lang: en
-path: /en/articles/vanguard/undated/2009-10-30-magic-online-vanguard
 title: Magic Online Vanguard (first seen October 30, 2009)
 column_slug: vanguard
 column: Vanguard

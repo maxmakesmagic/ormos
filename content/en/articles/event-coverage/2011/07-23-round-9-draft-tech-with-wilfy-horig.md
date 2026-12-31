@@ -2,7 +2,6 @@
 id: yvkr3bgb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-round-9-draft-tech-with-wilfy-horig
 title: 'Round 9: Draft Tech with Wilfy Horig'
 published: '2011-07-23'
 column_slug: event-coverage

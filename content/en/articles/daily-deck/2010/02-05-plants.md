@@ -2,7 +2,6 @@
 id: btwb3da0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-05-plants
 title: Plants!
 published: '2010-02-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: v21bghw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-top-8-profile-sim-han-how
 title: 'Top 8 Profile: Sim Han How'
 published: '2002-08-17'
 column_slug: event-coverage

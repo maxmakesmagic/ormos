@@ -2,7 +2,6 @@
 id: ec0znb7s
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/regional-championship-6
 title: Regional Championship:近畿
 published: null
 column_slug: null

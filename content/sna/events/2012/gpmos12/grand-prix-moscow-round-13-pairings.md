@@ -2,7 +2,6 @@
 id: wnse1gdm
 kind: event
 lang: sna
-path: /sna/events/2012/gpmos12/grand-prix-moscow-round-13-pairings
 title: Grand Prix Moscow Round 13 Pairings
 published: '2012-09-16'
 column_slug: null

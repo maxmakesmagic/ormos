@@ -2,7 +2,6 @@
 id: ntvsft99
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

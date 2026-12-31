@@ -2,7 +2,6 @@
 id: qqjfyy57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-sealed-deck-sigurd-eskeland
 title: 'Sealed Deck: Sigurd Eskeland'
 published: '2015-12-16'
 column_slug: event-coverage

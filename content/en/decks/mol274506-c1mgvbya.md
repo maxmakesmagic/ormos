@@ -2,7 +2,6 @@
 id: c1mgvbya
 kind: deck
 lang: en
-path: /en/decks/mol274506-c1mgvbya
 title: Magic Online Premier Event Top 8 Decklists (mol274506)
 published: null
 event_code: null

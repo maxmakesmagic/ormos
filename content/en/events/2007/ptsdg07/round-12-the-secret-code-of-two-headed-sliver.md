@@ -2,7 +2,6 @@
 id: fz1q43hn
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-12-the-secret-code-of-two-headed-sliver
 title: 'Round 12: The Secret Code of Two-Headed Sliver'
 published: null
 column_slug: null

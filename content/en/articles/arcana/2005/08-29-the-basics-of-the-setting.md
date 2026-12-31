@@ -2,7 +2,6 @@
 id: 5cweq66n
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-29-the-basics-of-the-setting
 title: The Basics of the Setting
 published: '2005-08-29'
 column_slug: arcana

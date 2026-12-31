@@ -2,7 +2,6 @@
 id: zrgk3bpe
 kind: event
 lang: en
-path: /en/events/2013/gpatl13/grand-prix-atlantic-city-day-1-coverage-2
 title: Grand Prix Atlantic City Day 1 Coverage
 published: '2013-01-12'
 column_slug: null

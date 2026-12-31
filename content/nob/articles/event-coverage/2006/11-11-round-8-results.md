@@ -2,7 +2,6 @@
 id: 34gtb2zp
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-11-round-8-results
 title: Round 8 Results
 published: '2006-11-11'
 column_slug: event-coverage

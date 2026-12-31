@@ -2,7 +2,6 @@
 id: 9q0d0jsw
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-27-the-original-prophecy
 title: The original Prophecy
 published: '2002-06-27'
 column_slug: arcana

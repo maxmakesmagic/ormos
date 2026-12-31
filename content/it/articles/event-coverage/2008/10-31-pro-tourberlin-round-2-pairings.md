@@ -2,7 +2,6 @@
 id: h746envk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-2-pairings
 title: Pro Tour–Berlin Round 2 Pairings
 published: '2008-10-31'
 column_slug: event-coverage

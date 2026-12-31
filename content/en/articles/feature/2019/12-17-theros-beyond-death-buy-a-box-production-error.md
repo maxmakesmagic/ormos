@@ -2,7 +2,6 @@
 id: pw5h7hgk
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-17-theros-beyond-death-buy-a-box-production-error
 title: Theros Beyond Death Buy-a-Box Production Error
 published: '2019-12-17'
 column_slug: feature

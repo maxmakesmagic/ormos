@@ -2,7 +2,6 @@
 id: yebjndjh
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/top-storylines-this-weekend
 title: Top Storylines This Weekend
 published: '2016-07-02'
 column_slug: null

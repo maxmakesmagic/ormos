@@ -2,7 +2,6 @@
 id: mfr9t2r8
 kind: event
 lang: nl
-path: /nl/events/2007/gpphx06/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

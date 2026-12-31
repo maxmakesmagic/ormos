@@ -2,7 +2,6 @@
 id: jchzf4vq
 kind: event
 lang: en
-path: /en/events/2014/ptm15/the-final-leg-in-the-race-for-the-world-magic-cup
 title: THE FINAL LEG IN THE RACE FOR THE WORLD MAGIC CUP
 published: '2014-08-01'
 column_slug: null

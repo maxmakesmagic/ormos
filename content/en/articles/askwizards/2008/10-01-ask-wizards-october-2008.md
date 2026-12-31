@@ -2,7 +2,6 @@
 id: s412pcp6
 kind: article
 lang: en
-path: /en/articles/askwizards/2008/10-01-ask-wizards-october-2008
 title: Ask Wizards - October, 2008
 published: '2008-10-01'
 column_slug: askwizards

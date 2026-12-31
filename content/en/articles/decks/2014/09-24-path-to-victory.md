@@ -2,7 +2,6 @@
 id: g5vsqw1s
 kind: article
 lang: en
-path: /en/articles/decks/2014/09-24-path-to-victory
 title: PATH TO VICTORY
 published: '2014-09-24'
 column_slug: decks

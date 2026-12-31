@@ -2,7 +2,6 @@
 id: fcmzpb0y
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-14-standings
 title: Round 14 Standings
 published: '2015-10-25'
 column_slug: null

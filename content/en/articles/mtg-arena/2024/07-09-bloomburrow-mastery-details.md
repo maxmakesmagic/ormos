@@ -2,7 +2,6 @@
 id: 36bsw8ws
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/07-09-bloomburrow-mastery-details
 title: Bloomburrow Mastery Details
 published: '2024-07-09'
 column_slug: mtg-arena

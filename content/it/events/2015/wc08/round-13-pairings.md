@@ -2,7 +2,6 @@
 id: m5gd3496
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2008-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0abe9y27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-feature-match-dan-clegg-vs-scott-johns
 title: 'Round 13 Feature Match: Dan Clegg vs. Scott Johns'
 published: '2015-09-02'
 column_slug: event-coverage

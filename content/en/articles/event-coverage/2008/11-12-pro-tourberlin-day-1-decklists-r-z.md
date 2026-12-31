@@ -2,7 +2,6 @@
 id: 8jy252np
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-pro-tourberlin-day-1-decklists-r-z
 title: 'Pro Tour–Berlin Day 1 Decklists: R-Z'
 published: '2008-11-12'
 column_slug: event-coverage

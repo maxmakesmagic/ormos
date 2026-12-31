@@ -2,7 +2,6 @@
 id: 8s9vc1yy
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/teams-toiling-and-troubling
 title: Teams Toiling and Troubling
 published: '2013-05-17'
 column_slug: null

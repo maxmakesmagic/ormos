@@ -2,7 +2,6 @@
 id: 45sqn3vm
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-10-alex-shvartsman-vs-david-price
 title: 'Round 10: Alex Shvartsman vs. David Price'
 published: null
 column_slug: null

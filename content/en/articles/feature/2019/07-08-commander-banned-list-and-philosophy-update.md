@@ -2,7 +2,6 @@
 id: xa70gxe6
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-08-commander-banned-list-and-philosophy-update
 title: Commander Banned List and Philosophy Update
 published: '2019-07-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2jzt801q
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/06-16-mtgdad
 title: '#MTGDad'
 published: '2015-06-16'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: aswzcda7
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/05-04-the-tokens-of-march-of-the-machine-the-aftermath
 title: 'The Tokens of March of the Machine: The Aftermath'
 published: '2023-05-04'
 column_slug: card-preview

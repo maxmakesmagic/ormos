@@ -2,7 +2,6 @@
 id: k2gx0bf7
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/championnat-de-france-2005
 title: Championnat de France 2005
 published: null
 column_slug: event-coverage

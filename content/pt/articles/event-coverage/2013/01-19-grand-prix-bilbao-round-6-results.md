@@ -2,7 +2,6 @@
 id: prh8qvme
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2013/01-19-grand-prix-bilbao-round-6-results
 title: Grand Prix Bilbao Round 6 Results
 published: '2013-01-19'
 column_slug: event-coverage

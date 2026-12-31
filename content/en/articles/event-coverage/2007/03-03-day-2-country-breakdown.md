@@ -2,7 +2,6 @@
 id: bgzpayhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2007-03-03'
 column_slug: event-coverage

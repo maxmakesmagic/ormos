@@ -2,7 +2,6 @@
 id: 8dwwccny
 kind: event
 lang: pl
-path: /pl/articles/event-coverage/2007/11-03-round-4-pairings-blue
 title: Round 4 Pairings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

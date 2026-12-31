@@ -2,7 +2,6 @@
 id: bztsd5p3
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-03-grand-prix-utrecht-2014-event-information
 title: Grand Prix Utrecht 2014 Event Information
 published: '2014-06-03'
 column_slug: feature

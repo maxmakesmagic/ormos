@@ -2,7 +2,6 @@
 id: ev73t5je
 kind: event
 lang: en
-path: /en/events/2003/ehi03/your-own-set-of-rules-deck-lists
 title: Your Own Set of Rules Deck Lists
 published: null
 column_slug: null

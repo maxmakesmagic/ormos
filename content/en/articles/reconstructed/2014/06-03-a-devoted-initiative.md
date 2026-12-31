@@ -2,7 +2,6 @@
 id: g5mrfvp2
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/06-03-a-devoted-initiative
 title: A Devoted Initiative
 published: '2014-06-03'
 column_slug: reconstructed

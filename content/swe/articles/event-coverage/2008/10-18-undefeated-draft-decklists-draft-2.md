@@ -2,7 +2,6 @@
 id: g25t77qa
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2008/10-18-undefeated-draft-decklists-draft-2
 title: Undefeated Draft Decklists Draft 2
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bh37r2qx
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/finals-marcos-paulo-de-jesus-freitas-vs-pascal-maynard
 title: 'Finals: Marcos Paulo De Jesus Freitas vs. Pascal Maynard'
 published: '2015-06-28'
 column_slug: null

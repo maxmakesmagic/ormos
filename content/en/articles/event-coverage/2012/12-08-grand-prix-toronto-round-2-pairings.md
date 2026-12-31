@@ -2,7 +2,6 @@
 id: fa93vqt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-2-pairings
 title: Grand Prix Toronto Round 2 Pairings
 published: '2012-12-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1kb9f7y2
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/02-09-spotlight-cube-series-live-the-dream-cube-returns
 title: Spotlight Cube Series – Live the Dream Cube Returns
 published: '2021-02-09'
 column_slug: magiconline

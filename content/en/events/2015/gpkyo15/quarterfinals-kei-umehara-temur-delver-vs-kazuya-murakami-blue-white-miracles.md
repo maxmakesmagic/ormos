@@ -2,7 +2,6 @@
 id: rkjnybtv
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quarterfinals-kei-umehara-temur-delver-vs-kazuya-murakami-blue-white-miracles
 title: 'Quarterfinals: Kei Umehara (Temur Delver) vs. Kazuya Murakami (Blue White
   Miracles)'
 published: '2015-04-19'

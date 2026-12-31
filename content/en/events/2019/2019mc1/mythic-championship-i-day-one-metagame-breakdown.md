@@ -2,7 +2,6 @@
 id: zsrp1khw
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/mythic-championship-i-day-one-metagame-breakdown
 title: Mythic Championship I Day One Metagame Breakdown
 published: '2019-02-22'
 column_slug: null

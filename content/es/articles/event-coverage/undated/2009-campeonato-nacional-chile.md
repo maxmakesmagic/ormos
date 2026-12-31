@@ -2,7 +2,6 @@
 id: 3ycj825e
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2009-campeonato-nacional-chile
 title: 2009 Campeonato Nacional Chile
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5waex3xy
 kind: article
 lang: en
-path: /en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks
 title: 'Feeling a Draft: An Introduction to 40-Card Decks'
 published: '2006-10-07'
 column_slug: academy

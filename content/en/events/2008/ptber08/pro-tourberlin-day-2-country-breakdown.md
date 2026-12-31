@@ -2,7 +2,6 @@
 id: 4ydkg2hm
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-2-country-breakdown
 title: Pro Tour–Berlin Day 2 Country Breakdown
 published: null
 column_slug: null

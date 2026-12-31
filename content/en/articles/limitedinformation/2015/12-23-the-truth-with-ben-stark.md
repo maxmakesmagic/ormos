@@ -2,7 +2,6 @@
 id: tw2svbap
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/12-23-the-truth-with-ben-stark
 title: The Truth With Ben Stark
 published: '2015-12-23'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 2qe3kx8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-drafting-heroes
 title: Drafting Heroes
 published: '2014-03-29'
 column_slug: event-coverage

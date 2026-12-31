@@ -2,7 +2,6 @@
 id: 3vj3290a
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-8-adam-horvath-vs-shawn-regnier
 title: 'Round 8: Adam Horvath vs. Shawn Regnier'
 published: null
 column_slug: null

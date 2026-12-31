@@ -2,7 +2,6 @@
 id: a28rvchw
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-12-grand-prixkobe-2011-trials
 title: Grand Prix–Kobe 2011 Trials
 published: '2011-01-12'
 column_slug: feature

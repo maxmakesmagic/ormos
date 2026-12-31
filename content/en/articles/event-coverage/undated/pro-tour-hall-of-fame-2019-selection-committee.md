@@ -2,7 +2,6 @@
 id: kzg00q1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2019-selection-committee
 title: Pro Tour Hall of Fame 2019 Selection Committee
 published: null
 column_slug: event-coverage

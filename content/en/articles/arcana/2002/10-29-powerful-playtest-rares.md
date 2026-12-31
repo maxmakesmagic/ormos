@@ -2,7 +2,6 @@
 id: 6hkeqgyd
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-29-powerful-playtest-rares
 title: Powerful playtest rares
 published: '2002-10-29'
 column_slug: arcana

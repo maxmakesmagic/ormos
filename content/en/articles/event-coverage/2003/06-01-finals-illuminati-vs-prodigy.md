@@ -2,7 +2,6 @@
 id: ftfgd4yv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-finals-illuminati-vs-prodigy
 title: 'Finals: Illuminati vs. Prodigy'
 published: '2003-06-01'
 column_slug: event-coverage

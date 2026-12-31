@@ -2,7 +2,6 @@
 id: wjyg4bc0
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/second-draft-katsuhiro-mori
 title: 'Second Draft: Katsuhiro Mori'
 published: '2002-06-01'
 column_slug: null

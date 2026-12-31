@@ -2,7 +2,6 @@
 id: 6hd50c1q
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-round-7-pairings
 title: Round 7 Pairings
 published: '2012-05-11'
 column_slug: feature

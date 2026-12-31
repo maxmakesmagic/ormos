@@ -2,7 +2,6 @@
 id: 5sepn9pt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/07-08-mmmmmmmm-twelve
 title: Mmmmmmmm Twelve!
 published: '2011-07-08'
 column_slug: theweekthatwas

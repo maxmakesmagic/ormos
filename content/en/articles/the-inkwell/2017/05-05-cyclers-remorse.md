@@ -2,7 +2,6 @@
 id: dmvzqbtm
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/05-05-cyclers-remorse
 title: Cycler's Remorse
 published: '2017-05-05'
 column_slug: the-inkwell

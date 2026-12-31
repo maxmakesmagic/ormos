@@ -2,7 +2,6 @@
 id: gda9ftgy
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

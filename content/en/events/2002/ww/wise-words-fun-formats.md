@@ -2,7 +2,6 @@
 id: naj7mzf9
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-fun-formats
 title: Wise Words - Fun Formats
 published: '2001-10-17'
 column_slug: null

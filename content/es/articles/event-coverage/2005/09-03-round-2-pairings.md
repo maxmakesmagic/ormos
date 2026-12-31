@@ -2,7 +2,6 @@
 id: ne7xrc9r
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-2-pairings
 title: Round 2 Pairings
 published: '2005-09-03'
 column_slug: event-coverage

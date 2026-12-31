@@ -2,7 +2,6 @@
 id: 6gkwx7w5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-01-come-together
 title: Come Together
 published: '2012-03-01'
 column_slug: makingmagic

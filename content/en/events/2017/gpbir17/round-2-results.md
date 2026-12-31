@@ -2,7 +2,6 @@
 id: h64e8r5j
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-08-12'
 column_slug: null

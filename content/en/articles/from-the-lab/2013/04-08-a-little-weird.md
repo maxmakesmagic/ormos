@@ -2,7 +2,6 @@
 id: vj0x6r0z
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/04-08-a-little-weird
 title: A Little Weird
 published: '2013-04-08'
 column_slug: from-the-lab

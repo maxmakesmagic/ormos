@@ -2,7 +2,6 @@
 id: h3d5dgxc
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-a-modern-primer
 title: 'Feature: A Modern Primer'
 published: '2011-09-02'
 column_slug: null

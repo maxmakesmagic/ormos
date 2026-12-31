@@ -2,7 +2,6 @@
 id: j2yxxj8r
 kind: event
 lang: en
-path: /en/events/2016/gpnas16/blue-bracket-round-3-pairings
 title: BLUE BRACKET ROUND 3 PAIRINGS
 published: '2010-11-20'
 column_slug: null

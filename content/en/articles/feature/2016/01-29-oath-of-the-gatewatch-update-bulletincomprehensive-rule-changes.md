@@ -2,7 +2,6 @@
 id: 1q5e550c
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-29-oath-of-the-gatewatch-update-bulletincomprehensive-rule-changes
 title: Oath of the Gatewatch Update Bulletin—Comprehensive Rule Changes
 published: '2016-01-29'
 column_slug: feature

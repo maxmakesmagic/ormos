@@ -2,7 +2,6 @@
 id: ascpdcxn
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-2-results
 title: Round 2 Results
 published: '2018-10-25'
 column_slug: null

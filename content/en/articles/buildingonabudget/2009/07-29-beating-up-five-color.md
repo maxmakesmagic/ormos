@@ -2,7 +2,6 @@
 id: 2s1wnff8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/07-29-beating-up-five-color
 title: Beating Up Five-Color
 published: '2009-07-29'
 column_slug: buildingonabudget

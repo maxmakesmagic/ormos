@@ -2,7 +2,6 @@
 id: r8ys9jfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-3-standings
 title: Round 3 Standings
 published: '2002-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8f1242jt
 kind: event
 lang: it
-path: /it/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-9-pairings
 title: Pro Tour Avacyn Restored Barcelona Round 9 Pairings
 published: '2012-05-12'
 column_slug: null

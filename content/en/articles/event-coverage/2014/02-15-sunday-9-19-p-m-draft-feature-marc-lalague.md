@@ -2,7 +2,6 @@
 id: f4g8whbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-sunday-9-19-p-m-draft-feature-marc-lalague
 title: Sunday, 9:19 p.m. – Draft Feature – Marc Lalague
 published: '2014-02-15'
 column_slug: event-coverage

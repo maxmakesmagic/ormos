@@ -2,7 +2,6 @@
 id: 9ef2gm0r
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ws44f4nd
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-01-22/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-01-22'
 column_slug: null

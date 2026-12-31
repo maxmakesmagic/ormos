@@ -2,7 +2,6 @@
 id: xhz8f4k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-8-tomoya-yamano-vs-kunisato-ebie
 title: 'Round 8: Tomoya Yamano vs. Kunisato Ebie'
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cs90g2m3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-08-round-4-pods
 title: Round 4 Pods
 published: '2005-07-08'
 column_slug: event-coverage

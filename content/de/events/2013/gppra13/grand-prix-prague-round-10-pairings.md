@@ -2,7 +2,6 @@
 id: fvt65yj3
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-10-pairings
 title: Grand Prix Prague Round 10 Pairings
 published: '2013-09-01'
 column_slug: null

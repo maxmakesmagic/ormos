@@ -2,7 +2,6 @@
 id: cfk2gm87
 kind: event
 lang: en
-path: /en/events/2014/gpmel14/grand-prix-melbourne-coverage-round-15-pairings
 title: Grand Prix Melbourne Coverage Round 15 Pairings
 published: '2014-03-02'
 column_slug: null

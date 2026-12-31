@@ -2,7 +2,6 @@
 id: zyw9rxeh
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-07-28'
 column_slug: null

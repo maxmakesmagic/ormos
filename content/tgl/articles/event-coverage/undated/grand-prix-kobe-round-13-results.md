@@ -2,7 +2,6 @@
 id: 383sr1ws
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-13-results
 title: 'Grand-Prix Kobe: Round 13 Results'
 published: null
 column_slug: event-coverage

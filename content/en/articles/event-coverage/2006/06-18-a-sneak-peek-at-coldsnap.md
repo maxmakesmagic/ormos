@@ -2,7 +2,6 @@
 id: 6rvab3rz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-18-a-sneak-peek-at-coldsnap
 title: A Sneak Peek at Coldsnap
 published: '2006-06-18'
 column_slug: event-coverage

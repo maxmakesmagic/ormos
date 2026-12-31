@@ -2,7 +2,6 @@
 id: wc8zy2be
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-wpnqualifiers/wpn-championshipsan-juan-qualifier-tournaments
 title: WPN Championship–San Juan Qualifier Tournaments
 published: null
 column_slug: null

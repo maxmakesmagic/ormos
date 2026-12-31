@@ -2,7 +2,6 @@
 id: pcrbqv7r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-notes-on-the-first-two-rounds-of-play
 title: Notes on the first two rounds of play
 published: '2000-01-01'
 column_slug: feature

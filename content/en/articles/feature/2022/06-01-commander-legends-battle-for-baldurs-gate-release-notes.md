@@ -2,7 +2,6 @@
 id: pm0vm1nv
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-01-commander-legends-battle-for-baldurs-gate-release-notes
 title: 'Commander Legends: Battle for Baldur''s Gate Release Notes'
 published: '2022-06-01'
 column_slug: feature

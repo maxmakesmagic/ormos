@@ -2,7 +2,6 @@
 id: deskrw7z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/03-26-outlaws-of-the-land-part-1
 title: Outlaws of the Land, Part 1
 published: '2024-03-26'
 column_slug: makingmagic

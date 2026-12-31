@@ -2,7 +2,6 @@
 id: 9kdsnxca
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/decklists-6-0-drafters-on-day-one
 title: 'Decklists: 6-0 Drafters on Day One'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zfk7jdjh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/07-25-one-at-a-time
 title: One at a Time
 published: '2012-07-25'
 column_slug: limitedinformation

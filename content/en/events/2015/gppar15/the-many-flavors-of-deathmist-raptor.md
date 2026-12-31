@@ -2,7 +2,6 @@
 id: dd42dbx7
 kind: event
 lang: en
-path: /en/events/2015/gppar15/the-many-flavors-of-deathmist-raptor
 title: The Many Flavors of Deathmist Raptor
 published: '2015-05-10'
 column_slug: null

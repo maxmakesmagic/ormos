@@ -2,7 +2,6 @@
 id: ka8kn3xb
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-04-grand-prixbochum-event-information
 title: Grand Prix–Bochum Event Information
 published: '2010-08-04'
 column_slug: feature

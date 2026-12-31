@@ -2,7 +2,6 @@
 id: sjexkxm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-ryan-fuller-vs-alex-shvartsman
 title: 'Round 6: Ryan Fuller vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

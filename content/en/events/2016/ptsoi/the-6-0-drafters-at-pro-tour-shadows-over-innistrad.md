@@ -2,7 +2,6 @@
 id: 30g66mpf
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/the-6-0-drafters-at-pro-tour-shadows-over-innistrad
 title: The 6-0 Drafters at Pro Tour Shadows over Innistrad
 published: '2016-04-23'
 column_slug: null

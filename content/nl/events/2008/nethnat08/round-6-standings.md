@@ -2,7 +2,6 @@
 id: gyq0evvz
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

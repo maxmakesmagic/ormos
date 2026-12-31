@@ -2,7 +2,6 @@
 id: 6cwgtx33
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-20-grand-prix-philadelphia
 title: Grand Prix - Philadelphia
 published: '2005-07-20'
 column_slug: feature

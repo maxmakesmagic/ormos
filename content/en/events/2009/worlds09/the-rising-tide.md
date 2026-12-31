@@ -2,7 +2,6 @@
 id: dja06c1y
 kind: event
 lang: en
-path: /en/events/2009/worlds09/the-rising-tide
 title: The Rising Tide
 published: '2009-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d54j9eyq
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-23-nouns-unverbed
 title: Nouns Unverbed
 published: '2010-12-23'
 column_slug: arcana

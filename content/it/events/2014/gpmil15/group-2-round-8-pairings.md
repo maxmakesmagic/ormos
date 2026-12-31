@@ -2,7 +2,6 @@
 id: jmpybp25
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-8-pairings
 title: GROUP 2, ROUND 8 PAIRINGS
 published: '2014-12-13'
 column_slug: null

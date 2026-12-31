@@ -2,7 +2,6 @@
 id: 3cp9n52q
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-revising-the-list
 title: 'Feature: Revising "The List"'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 10jtwypf
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2022-09-11/vintage-league
 title: Vintage League
 published: '2022-09-11'
 column_slug: null

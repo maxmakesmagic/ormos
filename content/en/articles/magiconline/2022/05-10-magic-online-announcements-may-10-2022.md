@@ -2,7 +2,6 @@
 id: 5jcxfxna
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/05-10-magic-online-announcements-may-10-2022
 title: Magic Online Announcements, May 10, 2022
 published: '2022-05-10'
 column_slug: magiconline

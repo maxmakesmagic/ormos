@@ -2,7 +2,6 @@
 id: m7q2gv0m
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-2-standings
 title: Round 2 Standings
 published: '2018-04-13'
 column_slug: null

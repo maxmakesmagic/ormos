@@ -2,7 +2,6 @@
 id: v5e0kkr7
 kind: article
 lang: en
-path: /en/articles/academy/2006/07-15-instant-gratification
 title: Instant Gratification
 published: '2006-07-15'
 column_slug: academy

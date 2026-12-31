@@ -2,7 +2,6 @@
 id: efr4s526
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-20-draft-simulator-6-20-2011
 title: 'Draft Simulator: 6/20/2011'
 published: '2011-06-20'
 column_slug: feature

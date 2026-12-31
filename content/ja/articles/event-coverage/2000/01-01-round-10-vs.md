@@ -2,7 +2,6 @@
 id: d6k3c3gh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-vs
 title: 'Round 10: 塚本 俊樹 vs 安藤 玲二'
 published: '2000-01-01'
 column_slug: event-coverage

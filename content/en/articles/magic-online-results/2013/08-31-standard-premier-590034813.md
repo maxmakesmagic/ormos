@@ -2,7 +2,6 @@
 id: y217nmg2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-31-standard-premier-590034813
 title: 'Standard Premier #590034813'
 published: '2013-08-31'
 column_slug: magic-online-results

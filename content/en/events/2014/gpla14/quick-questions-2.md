@@ -2,7 +2,6 @@
 id: btbt81jc
 kind: event
 lang: en
-path: /en/events/2014/gpla14/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2014-10-18'
 column_slug: null

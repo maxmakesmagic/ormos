@@ -2,7 +2,6 @@
 id: wsp9pe5f
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-27-wallpaper-of-the-week-takeno-samurai-general
 title: 'Wallpaper of the Week: Takeno, Samurai General'
 published: '2004-08-27'
 column_slug: feature

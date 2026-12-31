@@ -2,7 +2,6 @@
 id: drczhne3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/10-07-artifact-destruction
 title: Artifact Destruction
 published: '2016-10-07'
 column_slug: latestdevelopments

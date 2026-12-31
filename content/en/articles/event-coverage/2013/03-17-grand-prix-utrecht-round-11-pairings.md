@@ -2,7 +2,6 @@
 id: 7grm492n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-11-pairings
 title: Grand Prix Utrecht Round 11 Pairings
 published: '2013-03-17'
 column_slug: event-coverage

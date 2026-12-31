@@ -2,7 +2,6 @@
 id: hrt1aewn
 kind: event
 lang: en
-path: /en/events/2017/pthou/introducing-the-2017-class-of-the-pro-tour-hall-of-fame
 title: Introducing the 2017 Class of the Pro Tour Hall of Fame
 published: '2017-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wrjscpsx
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2020-05-22/modern-league
 title: Modern League
 published: '2020-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jg17hwer
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-24-noah-bradleys-notebook-2
 title: Noah Bradley's Notebook
 published: '2013-01-24'
 column_slug: arcana

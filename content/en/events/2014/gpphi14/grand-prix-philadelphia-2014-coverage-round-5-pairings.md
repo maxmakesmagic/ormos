@@ -2,7 +2,6 @@
 id: cadmbrkp
 kind: event
 lang: en
-path: /en/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-5-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 5 Pairings
 published: '2014-04-12'
 column_slug: null

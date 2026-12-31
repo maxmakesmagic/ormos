@@ -2,7 +2,6 @@
 id: m1s2tsgd
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-3-nicolai-herzog
 title: 'Draft 3: Nicolai Herzog'
 published: null
 column_slug: null

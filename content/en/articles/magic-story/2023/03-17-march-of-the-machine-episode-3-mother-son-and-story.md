@@ -2,7 +2,6 @@
 id: a4rthy95
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-17-march-of-the-machine-episode-3-mother-son-and-story
 title: 'March of the Machine | Episode 3: Mother, Son, and Story'
 published: '2023-03-17'
 column_slug: magic-story

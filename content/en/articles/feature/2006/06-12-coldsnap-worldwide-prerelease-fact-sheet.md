@@ -2,7 +2,6 @@
 id: g7b17w6j
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-12-coldsnap-worldwide-prerelease-fact-sheet
 title: Coldsnap Worldwide Prerelease Fact Sheet
 published: '2006-06-12'
 column_slug: feature

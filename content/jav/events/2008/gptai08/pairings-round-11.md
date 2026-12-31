@@ -2,7 +2,6 @@
 id: 99tk3x8b
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-11
 title: Pairings Round 11
 published: '2008-11-27'
 column_slug: null

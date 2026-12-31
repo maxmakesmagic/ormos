@@ -2,7 +2,6 @@
 id: bdqqj2d1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/09-18-walk-among-the-gods-this-weekend
 title: Walk Among The Gods (This Weekend!)
 published: '2013-09-18'
 column_slug: limitedinformation

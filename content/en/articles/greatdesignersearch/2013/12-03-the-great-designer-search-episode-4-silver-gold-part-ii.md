@@ -2,7 +2,6 @@
 id: 99n0sjym
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-episode-4-silver-gold-part-ii
 title: 'The Great Designer Search Episode #4 "Silver & Gold", Part II'
 published: '2013-12-03'
 column_slug: greatdesignersearch

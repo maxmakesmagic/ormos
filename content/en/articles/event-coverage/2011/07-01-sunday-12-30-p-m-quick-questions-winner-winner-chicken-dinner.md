@@ -2,7 +2,6 @@
 id: mbf8jpez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-sunday-12-30-p-m-quick-questions-winner-winner-chicken-dinner
 title: 'Sunday, 12:30 p.m.: Quick Questions – Winner Winner Chicken Dinner!'
 published: '2011-07-01'
 column_slug: event-coverage

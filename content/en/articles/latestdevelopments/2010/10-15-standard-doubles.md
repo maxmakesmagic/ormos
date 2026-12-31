@@ -2,7 +2,6 @@
 id: 9r3nwafn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/10-15-standard-doubles
 title: Standard Doubles
 published: '2010-10-15'
 column_slug: latestdevelopments

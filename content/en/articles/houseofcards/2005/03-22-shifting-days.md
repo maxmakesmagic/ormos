@@ -2,7 +2,6 @@
 id: btndj6rj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/03-22-shifting-days
 title: Shifting Days
 published: '2005-03-22'
 column_slug: houseofcards

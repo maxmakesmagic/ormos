@@ -2,7 +2,6 @@
 id: 88b58yjv
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/campeonato-nacional-de-magic-venezuela-2011
 title: Campeonato Nacional de Magic Venezuela 2011
 published: null
 column_slug: event-coverage

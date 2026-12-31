@@ -2,7 +2,6 @@
 id: 5znrj1v6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-29-lorwyn-preview-video
 title: Lorwyn Preview Video
 published: '2007-08-29'
 column_slug: arcana

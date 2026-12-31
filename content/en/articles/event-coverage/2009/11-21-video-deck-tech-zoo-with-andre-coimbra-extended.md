@@ -2,7 +2,6 @@
 id: d8rkav7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-deck-tech-zoo-with-andre-coimbra-extended
 title: 'Video Deck Tech: Zoo with Andre Coimbra (Extended)'
 published: '2009-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9kzaqjpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-national-qualifiers
 title: 2011 National Qualifiers
 published: null
 column_slug: event-coverage

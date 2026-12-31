@@ -2,7 +2,6 @@
 id: emj07kqp
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/01-12-gds2-episode-5-booster-shot
 title: 'GDS2 Episode 5: "Booster Shot"'
 published: '2011-01-12'
 column_slug: greatdesignersearch2

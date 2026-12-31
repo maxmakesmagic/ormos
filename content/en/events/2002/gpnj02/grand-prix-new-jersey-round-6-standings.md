@@ -2,7 +2,6 @@
 id: c75xmhv7
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-6-standings
 title: Grand Prix New Jersey Round 6 Standings
 published: null
 column_slug: null

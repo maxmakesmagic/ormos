@@ -2,7 +2,6 @@
 id: 8m6sasx0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-10-grand-prix-london-round-14-results
 title: Grand Prix London Round 14 Results
 published: '2013-02-10'
 column_slug: event-coverage

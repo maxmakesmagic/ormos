@@ -2,7 +2,6 @@
 id: t5nzmfrr
 kind: event
 lang: en
-path: /en/events/2021/sealed-war-block-mcq-2019-05-27/sealed-war-block-mcq
 title: Sealed WAR Block MCQ
 published: '2019-05-27'
 column_slug: null

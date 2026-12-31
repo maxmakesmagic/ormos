@@ -2,7 +2,6 @@
 id: amg10xxf
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/01-07-aether-revolt
 title: Aether Revolt
 published: '2017-01-07'
 column_slug: card-image-gallery

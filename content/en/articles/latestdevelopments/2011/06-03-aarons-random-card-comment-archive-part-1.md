@@ -2,7 +2,6 @@
 id: 7qy7wsj5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/06-03-aarons-random-card-comment-archive-part-1
 title: Aaron's Random Card Comment Archive, Part 1
 published: '2011-06-03'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 4fbb1g1a
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-2-a-clash-of-national-titans
 title: 'Round 2: A Clash of National Titans'
 published: '2012-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6w9b59bf
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-17-five-color-cues
 title: Five-Color Cues
 published: '2009-02-17'
 column_slug: arcana

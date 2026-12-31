@@ -2,7 +2,6 @@
 id: xehck6kj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/06-26-rules-of-engagement
 title: Rules of Engagement
 published: '2009-06-26'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 2rpdjx6y
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

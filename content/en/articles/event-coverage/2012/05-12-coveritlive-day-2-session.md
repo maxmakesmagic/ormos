@@ -2,7 +2,6 @@
 id: nd6g0gab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-coveritlive-day-2-session
 title: 'CoverItLive: Day 2 Session'
 published: '2012-05-12'
 column_slug: event-coverage

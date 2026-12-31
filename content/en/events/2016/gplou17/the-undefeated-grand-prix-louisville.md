@@ -2,7 +2,6 @@
 id: cdzw90yw
 kind: event
 lang: en
-path: /en/events/2016/gplou17/the-undefeated-grand-prix-louisville
 title: 'The Undefeated: Grand Prix Louisville'
 published: '2017-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qq2x27f7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/10-12-round-8-results
 title: Round 8 Results
 published: '2002-10-12'
 column_slug: event-coverage

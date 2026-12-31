@@ -2,7 +2,6 @@
 id: hte3hkgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-10-boys-of-summer-vs-dan-clegg-uncut
 title: 'Round 10: Boys of Summer vs. Dan Clegg Uncut'
 published: '2003-06-08'
 column_slug: event-coverage

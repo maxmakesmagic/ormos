@@ -2,7 +2,6 @@
 id: wd0ameq3
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/05-18-magic-online-announcements-may-18-2021
 title: Magic Online Announcements, May 18, 2021
 published: '2021-05-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: cr6rapyf
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-27-the-brothers-war-mechanics
 title: The Brothers' War Mechanics
 published: '2022-10-27'
 column_slug: feature

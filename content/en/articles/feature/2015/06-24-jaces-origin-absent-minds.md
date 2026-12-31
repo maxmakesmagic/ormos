@@ -2,7 +2,6 @@
 id: fwhtz4v1
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-24-jaces-origin-absent-minds
 title: 'Jace’s Origin: Absent Minds'
 published: '2015-06-24'
 column_slug: feature

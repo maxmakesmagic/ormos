@@ -2,7 +2,6 @@
 id: dt5mapxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-3-absolute-samuals-nurnberg-vs-the-unusual-suspects
 title: 'Round 3: Absolute Samuals Nürnberg vs. The Unusual Suspects'
 published: '2004-04-17'
 column_slug: event-coverage

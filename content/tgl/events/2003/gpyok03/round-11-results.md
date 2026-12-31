@@ -2,7 +2,6 @@
 id: be17qh7x
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

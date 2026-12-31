@@ -2,7 +2,6 @@
 id: yjpw4ft1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/01-28-a-limited-trip-through-time
 title: A Limited Trip Through Time
 published: '2015-01-28'
 column_slug: limitedinformation

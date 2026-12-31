@@ -2,7 +2,6 @@
 id: 1kwhr4a2
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-7-goldmember-vs-phoenix-foundation
 title: 'Round 7: Goldmember vs. Phoenix Foundation'
 published: null
 column_slug: null

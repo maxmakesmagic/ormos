@@ -2,7 +2,6 @@
 id: 0fkccw5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-13-takuya-oosawa-vs-tsuyoshi-fujita
 title: 'Round 13: Takuya Oosawa vs. Tsuyoshi Fujita'
 published: '2004-06-12'
 column_slug: event-coverage

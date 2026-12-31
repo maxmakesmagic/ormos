@@ -2,7 +2,6 @@
 id: wm5hpgrg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-18-standard-premier-304561911
 title: 'Standard Premier #304561911'
 published: '2011-11-18'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 0jdt1wq6
 kind: event
 lang: de
-path: /de/events/2012/gpind13/grand-prix-indianapolis-round-6-pairings
 title: Grand Prix Indianapolis Round 6 Pairings
 published: '2012-12-22'
 column_slug: null

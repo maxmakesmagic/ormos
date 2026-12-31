@@ -2,7 +2,6 @@
 id: 50sj7qyx
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-12-02'
 column_slug: null

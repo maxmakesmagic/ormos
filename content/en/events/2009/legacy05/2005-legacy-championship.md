@@ -2,7 +2,6 @@
 id: 20wex88x
 kind: event
 lang: en
-path: /en/events/2009/legacy05/2005-legacy-championship
 title: 2005 Legacy Championship
 published: '2005-08-29'
 column_slug: null

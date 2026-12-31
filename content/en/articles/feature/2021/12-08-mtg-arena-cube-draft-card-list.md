@@ -2,7 +2,6 @@
 id: 0gxhwce5
 kind: article
 lang: en
-path: /en/articles/feature/2021/12-08-mtg-arena-cube-draft-card-list
 title: MTG Arena Cube Draft Card List
 published: '2021-12-08'
 column_slug: feature

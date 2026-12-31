@@ -2,7 +2,6 @@
 id: cr332k1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-decklists-complete-decklists-t-z
 title: 'Decklists: Complete Decklists T-Z'
 published: '2005-10-30'
 column_slug: event-coverage

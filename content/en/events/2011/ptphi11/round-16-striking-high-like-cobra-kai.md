@@ -2,7 +2,6 @@
 id: sh02vxyw
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-16-striking-high-like-cobra-kai
 title: 'Round 16: Striking High Like Cobra Kai'
 published: '2011-09-03'
 column_slug: null

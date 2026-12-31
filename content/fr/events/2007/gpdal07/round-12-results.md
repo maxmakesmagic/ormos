@@ -2,7 +2,6 @@
 id: dnbcmznm
 kind: event
 lang: fr
-path: /fr/events/2007/gpdal07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

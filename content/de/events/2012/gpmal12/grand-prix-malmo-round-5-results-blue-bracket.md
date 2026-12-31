@@ -2,7 +2,6 @@
 id: yvpm454a
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-5-results-blue-bracket
 title: Grand Prix Malmo Round 5 Results Blue Bracket
 published: '2012-05-19'
 column_slug: null

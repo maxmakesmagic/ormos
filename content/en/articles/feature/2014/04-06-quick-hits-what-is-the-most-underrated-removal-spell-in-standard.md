@@ -2,7 +2,6 @@
 id: 4gsnk8da
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-quick-hits-what-is-the-most-underrated-removal-spell-in-standard
 title: QUICK HITS - WHAT IS THE MOST UNDERRATED REMOVAL SPELL IN STANDARD?
 published: '2014-04-06'
 column_slug: feature

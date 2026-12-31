@@ -2,7 +2,6 @@
 id: 35qqdz73
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/12-19-control-group
 title: Control Group
 published: '2006-12-19'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: q58g85vk
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2015-11-08-5/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-08'
 column_slug: null

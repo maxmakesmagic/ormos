@@ -2,7 +2,6 @@
 id: 4r282901
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-round-11-pairings
 title: Pro Tour-Los Angeles 1999 Round 11 Pairings
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ctp9jqbr
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/semifinals-bo-sun-vs-chihiro-kawada
 title: 'SEMIFINALS: BO SUN VS. CHIHIRO KAWADA'
 published: '2015-01-11'
 column_slug: null

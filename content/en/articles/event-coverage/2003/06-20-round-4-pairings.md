@@ -2,7 +2,6 @@
 id: eysdk9sn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-4-pairings
 title: Round 4 Pairings
 published: '2003-06-20'
 column_slug: event-coverage

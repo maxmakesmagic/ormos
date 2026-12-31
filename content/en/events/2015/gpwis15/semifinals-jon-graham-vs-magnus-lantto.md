@@ -2,7 +2,6 @@
 id: 9q49mt1t
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/semifinals-jon-graham-vs-magnus-lantto
 title: 'Semifinals: Jon Graham vs. Magnus Lantto'
 published: '2015-10-12'
 column_slug: null

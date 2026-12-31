@@ -2,7 +2,6 @@
 id: 1s4f2v7p
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-12-time-spiral-style-guide-white
 title: 'Time Spiral Style Guide: White'
 published: '2006-10-12'
 column_slug: arcana

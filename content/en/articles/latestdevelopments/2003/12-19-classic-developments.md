@@ -2,7 +2,6 @@
 id: j0k4fq5n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/12-19-classic-developments
 title: Classic Developments
 published: '2003-12-19'
 column_slug: latestdevelopments

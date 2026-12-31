@@ -2,7 +2,6 @@
 id: 5g7eg02w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-building-the-deck-carlos-romao
 title: 'Building the deck: Carlos Romão'
 published: '2003-02-22'
 column_slug: event-coverage

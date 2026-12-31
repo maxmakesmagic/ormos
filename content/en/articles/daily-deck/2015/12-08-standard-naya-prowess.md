@@ -2,7 +2,6 @@
 id: tcj5qg42
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-08-standard-naya-prowess
 title: Standard Naya Prowess
 published: '2015-12-08'
 column_slug: daily-deck

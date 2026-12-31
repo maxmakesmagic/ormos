@@ -2,7 +2,6 @@
 id: hk15fhdp
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-3-results
 title: Round 3 Results
 published: '2002-07-13'
 column_slug: event-coverage

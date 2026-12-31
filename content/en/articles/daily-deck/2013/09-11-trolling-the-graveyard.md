@@ -2,7 +2,6 @@
 id: 9ft9tjae
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-11-trolling-the-graveyard
 title: Trolling the Graveyard
 published: '2013-09-11'
 column_slug: daily-deck

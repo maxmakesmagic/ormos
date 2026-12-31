@@ -2,7 +2,6 @@
 id: t8q48qp6
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

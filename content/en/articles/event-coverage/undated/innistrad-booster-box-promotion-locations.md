@@ -2,7 +2,6 @@
 id: w2ktpsfk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/innistrad-booster-box-promotion-locations
 title: Innistrad Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

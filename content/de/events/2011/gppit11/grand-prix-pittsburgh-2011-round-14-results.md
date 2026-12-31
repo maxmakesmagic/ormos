@@ -2,7 +2,6 @@
 id: 1nwm7zbz
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-14-results
 title: Grand Prix Pittsburgh 2011 - Round 14 Results
 published: '2011-08-28'
 column_slug: null

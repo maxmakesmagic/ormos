@@ -2,7 +2,6 @@
 id: 929nb8q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-matt-vienneau-vs-kurtis-hahn
 title: 'Round 14: Matt Vienneau vs. Kurtis Hahn'
 published: '2000-01-01'
 column_slug: event-coverage

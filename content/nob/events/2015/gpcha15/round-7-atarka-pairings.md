@@ -2,7 +2,6 @@
 id: 7qvtmz6a
 kind: event
 lang: nob
-path: /nob/events/2015/gpcha15/round-7-atarka-pairings
 title: ROUND 7 ATARKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

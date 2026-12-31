@@ -2,7 +2,6 @@
 id: 57458n4m
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-1-olle-rade-vs-antonino-de-rosa
 title: 'Round 1: Olle Rade（スウェーデン） vs. Antonino De Rosa（アメリカ）'
 published: null
 column_slug: null

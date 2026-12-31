@@ -2,7 +2,6 @@
 id: ezny8kv5
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/10-01-taigams-scheming
 title: Taigam's Scheming
 published: '2014-10-01'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: stp39snb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/02-05-isd-block-constructed-premier-337294112
 title: 'ISD Block Constructed Premier #337294112'
 published: '2012-02-05'
 column_slug: magic-online-results

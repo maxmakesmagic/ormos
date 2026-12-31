@@ -2,7 +2,6 @@
 id: ybn16fy2
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-05-guild-symbols-in-gatecrash
 title: Guild Symbols in Gatecrash
 published: '2013-03-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kq16fhcw
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/10-13-intotheaether-flips-for-zuberas
 title: IntoTheAether Flips For Zuberas!
 published: '2005-10-13'
 column_slug: intotheaether

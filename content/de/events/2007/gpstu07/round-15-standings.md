@@ -2,7 +2,6 @@
 id: xkjfhv90
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

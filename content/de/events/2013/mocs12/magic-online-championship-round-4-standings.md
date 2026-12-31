@@ -2,7 +2,6 @@
 id: e0s3kve8
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-4-standings
 title: Magic Online Championship Round 4 Standings
 published: '2013-02-22'
 column_slug: null

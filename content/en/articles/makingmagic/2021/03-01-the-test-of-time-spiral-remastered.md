@@ -2,7 +2,6 @@
 id: ae84pvak
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/03-01-the-test-of-time-spiral-remastered
 title: The Test of Time Spiral Remastered
 published: '2021-03-01'
 column_slug: makingmagic

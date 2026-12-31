@@ -2,7 +2,6 @@
 id: zb1jxn6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-dave-humpherys-vs-mike-long
 title: 'Round 11 Feature Match: Dave Humpherys vs. Mike Long'
 published: '2000-01-01'
 column_slug: event-coverage

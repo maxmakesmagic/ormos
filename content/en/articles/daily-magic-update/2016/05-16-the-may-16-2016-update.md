@@ -2,7 +2,6 @@
 id: gvzntqng
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/05-16-the-may-16-2016-update
 title: The May 16, 2016 Update
 published: '2016-05-16'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: j5da8w2j
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-8-standings
 title: Grand Prix Gothenburg Round 8 Standings
 published: '2013-06-08'
 column_slug: event-coverage

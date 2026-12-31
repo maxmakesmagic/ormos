@@ -2,7 +2,6 @@
 id: fnphz9zw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-24-theros-update-bulletin
 title: Theros Update Bulletin
 published: '2013-09-24'
 column_slug: daily-deck

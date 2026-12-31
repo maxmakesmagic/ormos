@@ -2,7 +2,6 @@
 id: 9yh84eat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-tommi-hovi-vs-tomi-walamies
 title: 'Round 1: Tommi Hovi vs. Tomi Walamies'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m68ty7ah
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-2011-latvia-national-championship
 title: 2011 Latvia National Championship
 published: '2009-04-27'
 column_slug: feature

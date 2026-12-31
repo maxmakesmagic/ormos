@@ -2,7 +2,6 @@
 id: 098047c9
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-25-ninth-edition-sortable-spoiler
 title: Ninth Edition Sortable Spoiler
 published: '2005-07-25'
 column_slug: feature

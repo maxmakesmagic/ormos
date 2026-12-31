@@ -2,7 +2,6 @@
 id: wsmbxnqx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-27-4-unchain-vs-raw-dogs
 title: 'ラウンド 4: Unchain vs. Raw Dogs'
 published: '2002-09-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e38jjgwq
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-19-filigree-art-quiz
 title: Filigree Art Quiz
 published: '2008-11-19'
 column_slug: arcana

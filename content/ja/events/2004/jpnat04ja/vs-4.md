@@ -2,7 +2,6 @@
 id: ye77e5f1
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/vs-4
 title: '準々決勝: 藤田 剛史 vs. 三原 槙仁'
 published: null
 column_slug: null

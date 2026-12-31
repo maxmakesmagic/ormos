@@ -2,7 +2,6 @@
 id: t97zf4kf
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-09-08'
 column_slug: null

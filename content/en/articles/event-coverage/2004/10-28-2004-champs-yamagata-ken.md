@@ -2,7 +2,6 @@
 id: y7h6d846
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-yamagata-ken
 title: '2004 Champs: Yamagata-ken'
 published: '2004-10-28'
 column_slug: event-coverage

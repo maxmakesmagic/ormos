@@ -2,7 +2,6 @@
 id: 5sz45wtx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-5-results
 title: Round 5 Results
 published: '2003-08-30'
 column_slug: event-coverage

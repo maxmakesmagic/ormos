@@ -2,7 +2,6 @@
 id: dja51hqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-team-list
 title: Gateway Team List
 published: '2000-01-01'
 column_slug: event-coverage

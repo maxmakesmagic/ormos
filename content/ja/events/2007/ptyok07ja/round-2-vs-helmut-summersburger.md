@@ -2,7 +2,6 @@
 id: 35dn78zd
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-2-vs-helmut-summersburger
 title: 'Round 2 : 藤田 剛史（大阪） vs. Helmut Summersburger（オーストリア）'
 published: null
 column_slug: null

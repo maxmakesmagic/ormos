@@ -2,7 +2,6 @@
 id: ftdkkjx7
 kind: event
 lang: en
-path: /en/events/2018/standard-ptq-2018-10-14/standard-ptq
 title: Standard PTQ
 published: '2018-10-14'
 column_slug: null

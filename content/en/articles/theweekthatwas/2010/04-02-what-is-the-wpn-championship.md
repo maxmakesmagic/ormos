@@ -2,7 +2,6 @@
 id: 4nm8dfar
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/04-02-what-is-the-wpn-championship
 title: What Is the WPN Championship?
 published: '2010-04-02'
 column_slug: theweekthatwas

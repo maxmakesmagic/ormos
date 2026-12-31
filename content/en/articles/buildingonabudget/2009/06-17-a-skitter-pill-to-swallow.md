@@ -2,7 +2,6 @@
 id: 0wv6sttx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/06-17-a-skitter-pill-to-swallow
 title: A Skitter Pill to Swallow
 published: '2009-06-17'
 column_slug: buildingonabudget

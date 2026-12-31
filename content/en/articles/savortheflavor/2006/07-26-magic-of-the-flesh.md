@@ -2,7 +2,6 @@
 id: nq47n5kj
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/07-26-magic-of-the-flesh
 title: Magic of the Flesh
 published: '2006-07-26'
 column_slug: savortheflavor

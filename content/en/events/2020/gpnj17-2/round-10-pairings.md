@@ -2,7 +2,6 @@
 id: ycr24c4j
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-12-17'
 column_slug: null

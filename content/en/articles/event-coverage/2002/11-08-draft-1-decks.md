@@ -2,7 +2,6 @@
 id: ybak76q6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-draft-1-decks
 title: Draft 1 Decks
 published: '2002-11-08'
 column_slug: event-coverage

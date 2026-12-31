@@ -2,7 +2,6 @@
 id: y7y7dqkj
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-08-28'
 column_slug: null

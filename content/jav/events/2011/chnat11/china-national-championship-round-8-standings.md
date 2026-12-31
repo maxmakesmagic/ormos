@@ -2,7 +2,6 @@
 id: z7kk66v8
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-8-standings
 title: China National Championship Round 8 Standings
 published: '2011-07-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v8rhaq0k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-08-working-your-core
 title: Working Your Core
 published: '2013-07-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 9rgxtkmb
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/10-09-tap-one-mountain-part-2
 title: Tap One Mountain, Part 2
 published: '2002-10-09'
 column_slug: uncommonknowledge

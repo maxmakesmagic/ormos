@@ -2,7 +2,6 @@
 id: kyew9h7e
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-09-how-to-exert
 title: How to Exert
 published: '2017-05-09'
 column_slug: feature

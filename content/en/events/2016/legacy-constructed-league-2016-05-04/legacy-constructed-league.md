@@ -2,7 +2,6 @@
 id: k8mq9jbf
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-05-04/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-05-04'
 column_slug: null

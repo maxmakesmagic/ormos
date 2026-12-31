@@ -2,7 +2,6 @@
 id: nrhw708p
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/03-11-slivery-stable
 title: Slivery Stable
 published: '2004-03-11'
 column_slug: houseofcards

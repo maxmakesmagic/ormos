@@ -2,7 +2,6 @@
 id: 2vy9y8rw
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-09-magic-the-naming-arabian-nights
 title: 'Magic: The Naming--Arabian Nights'
 published: '2002-08-09'
 column_slug: feature

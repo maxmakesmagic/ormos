@@ -2,7 +2,6 @@
 id: xj3ftznf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/03-11-sample-variance
 title: Sample Variance
 published: '2008-03-11'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: v4tctj7j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/09-30-the-leak-that-was
 title: The Leak That Was
 published: '2002-09-30'
 column_slug: makingmagic

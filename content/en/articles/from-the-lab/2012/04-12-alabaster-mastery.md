@@ -2,7 +2,6 @@
 id: 1xbm75qa
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/04-12-alabaster-mastery
 title: Alabaster Mastery
 published: '2012-04-12'
 column_slug: from-the-lab

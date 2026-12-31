@@ -2,7 +2,6 @@
 id: sha2ht01
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-22-know-your-flavor-dark-ascension
 title: 'Know Your Flavor: Dark Ascension'
 published: '2012-02-22'
 column_slug: arcana

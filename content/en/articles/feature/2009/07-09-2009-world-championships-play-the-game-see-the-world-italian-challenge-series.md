@@ -2,7 +2,6 @@
 id: cq9956x0
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-09-2009-world-championships-play-the-game-see-the-world-italian-challenge-series
 title: 2009 World Championships PLAY THE GAME, SEE THE WORLD Italian Challenge Series
 published: '2009-07-09'
 column_slug: feature

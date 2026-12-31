@@ -2,7 +2,6 @@
 id: r4f71q09
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-deck-tech-fight-club-with-justin-plocher
 title: 'Video Deck Tech: Fight Club with Justin Plocher'
 published: '2012-05-12'
 column_slug: null

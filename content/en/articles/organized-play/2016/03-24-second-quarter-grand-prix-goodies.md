@@ -2,7 +2,6 @@
 id: n36xv2p3
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/03-24-second-quarter-grand-prix-goodies
 title: Second Quarter Grand Prix Goodies
 published: '2016-03-24'
 column_slug: organized-play

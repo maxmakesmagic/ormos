@@ -2,7 +2,6 @@
 id: 4739v2wk
 kind: event
 lang: en
-path: /en/events/2021/sealed-dtk-block-champ-qual-2015-06-15-2/sealed-dtk-block-champ-qual
 title: Sealed DTK Block Champ Qual
 published: '2015-06-15'
 column_slug: null

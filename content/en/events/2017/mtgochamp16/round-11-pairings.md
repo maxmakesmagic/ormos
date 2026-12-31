@@ -2,7 +2,6 @@
 id: pp8580xh
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9dnfvfjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-6-jin-okamoto-vs-carlos-eduardo-romao
 title: 'Round 6: Jin Okamoto vs. Carlos Eduardo Romao'
 published: '2002-08-14'
 column_slug: event-coverage

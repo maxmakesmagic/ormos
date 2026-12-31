@@ -2,7 +2,6 @@
 id: dj03rvyc
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-26-worldwake-a-video-tour-3
 title: 'Worldwake: A Video Tour'
 published: '2010-02-26'
 column_slug: feature

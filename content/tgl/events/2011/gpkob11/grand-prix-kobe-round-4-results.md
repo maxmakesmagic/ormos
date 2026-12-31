@@ -2,7 +2,6 @@
 id: 1kjmvcbj
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-4-results
 title: Grand Prix Kobe Round 4 Results
 published: '2011-04-23'
 column_slug: null

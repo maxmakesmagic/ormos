@@ -2,7 +2,6 @@
 id: kyc9jtd1
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/10-28-the-liberation-of-sea-gate
 title: The Liberation of Sea Gate
 published: '2015-10-28'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 2kvp18pa
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-03-archenemy-bring-about-the-undead-apocalypse
 title: 'Archenemy : Bring About the Undead Apocalypse'
 published: '2010-06-03'
 column_slug: arcana

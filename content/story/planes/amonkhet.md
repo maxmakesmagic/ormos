@@ -2,7 +2,6 @@
 id: 7e88043e
 kind: story
 lang: en
-path: /story/planes/amonkhet
 title: Amonkhet
 published: null
 authors: []

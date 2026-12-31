@@ -2,7 +2,6 @@
 id: kzf4fba6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-03-grad-prixbochum-champion
 title: Grad Prix–Bochum Champion
 published: '2010-11-03'
 column_slug: daily-deck

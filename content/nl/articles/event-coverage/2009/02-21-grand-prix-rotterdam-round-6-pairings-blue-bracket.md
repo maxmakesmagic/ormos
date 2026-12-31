@@ -2,7 +2,6 @@
 id: 04qdwmym
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-6-pairings-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 6 Pairings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: event-coverage

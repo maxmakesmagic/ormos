@@ -2,7 +2,6 @@
 id: dsw04y9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-gateway-semifinals-victor-van-den-broek-vs-ben-rubin
 title: 'Gateway Semifinals: Victor van den Broek vs. Ben Rubin'
 published: '2002-11-08'
 column_slug: event-coverage

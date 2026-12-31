@@ -2,7 +2,6 @@
 id: p7my787m
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-semifinals-battering-the-mirror
 title: 'Semifinals: Battering the Mirror'
 published: '2012-10-21'
 column_slug: feature

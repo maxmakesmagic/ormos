@@ -2,7 +2,6 @@
 id: cd9434vw
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-12-results
 title: Grand Prix Lille Round 12 Results
 published: '2012-03-04'
 column_slug: null

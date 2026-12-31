@@ -2,7 +2,6 @@
 id: 63q5dphf
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-20-conflux-wallpaper-2
 title: Conflux Wallpaper 2
 published: '2009-01-20'
 column_slug: feature

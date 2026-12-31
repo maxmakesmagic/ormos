@@ -2,7 +2,6 @@
 id: 95pc93a1
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-09-16'
 column_slug: null

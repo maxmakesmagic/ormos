@@ -2,7 +2,6 @@
 id: g4qbx1h8
 kind: event
 lang: nob
-path: /nob/events/2015/vintagechamp15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-08-23'
 column_slug: null

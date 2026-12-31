@@ -2,7 +2,6 @@
 id: 2d17nfh9
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-18-results
 title: ROUND 18 RESULTS
 published: '2008-12-12'
 column_slug: null

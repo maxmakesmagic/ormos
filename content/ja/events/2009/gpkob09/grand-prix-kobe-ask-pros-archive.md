@@ -2,7 +2,6 @@
 id: ewt8aqvn
 kind: event
 lang: ja
-path: /ja/events/2009/gpkob09/grand-prix-kobe-ask-pros-archive
 title: 'Grand-Prix Kobe: Ask Pros Archive'
 published: '2009-04-18'
 column_slug: null

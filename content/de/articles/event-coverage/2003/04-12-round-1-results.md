@@ -2,7 +2,6 @@
 id: 9q7pefgb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-1-results
 title: Round 1 Results
 published: '2003-04-12'
 column_slug: event-coverage

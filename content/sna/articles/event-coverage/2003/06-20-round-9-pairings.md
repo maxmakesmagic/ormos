@@ -2,7 +2,6 @@
 id: ksw3vvqr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-9-pairings
 title: Round 9 Pairings
 published: '2003-06-20'
 column_slug: event-coverage

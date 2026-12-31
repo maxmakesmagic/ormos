@@ -2,7 +2,6 @@
 id: npb225kh
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/03-23-twitch-collections-and-grand-prix-new-jersey
 title: Twitch Collections and Grand Prix New Jersey
 published: '2017-03-23'
 column_slug: organized-play

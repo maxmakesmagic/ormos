@@ -2,7 +2,6 @@
 id: 6gsyfjgq
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-day-1-photo-essay
 title: 'Feature: Day 1 Photo Essay'
 published: '2010-05-28'
 column_slug: null

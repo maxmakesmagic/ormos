@@ -2,7 +2,6 @@
 id: w95c7ksz
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-05-07'
 column_slug: null

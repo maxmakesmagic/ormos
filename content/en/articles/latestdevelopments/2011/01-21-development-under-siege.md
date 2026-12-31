@@ -2,7 +2,6 @@
 id: g16w93rq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/01-21-development-under-siege
 title: Development Under Siege
 published: '2011-01-21'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: x3fakc17
 kind: event
 lang: en
-path: /en/events/2021/gpmontreal19/grand-prix-montreal-2019-final-standings
 title: Grand Prix Montreal 2019 Final Standings
 published: '2019-10-07'
 column_slug: null

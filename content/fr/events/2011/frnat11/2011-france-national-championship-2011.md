@@ -2,7 +2,6 @@
 id: d1c6k9gv
 kind: event
 lang: fr
-path: /fr/events/2011/frnat11/2011-france-national-championship-2011
 title: 2011 France National Championship 2011
 published: '2011-07-24'
 column_slug: null

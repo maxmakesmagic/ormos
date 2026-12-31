@@ -2,7 +2,6 @@
 id: cr7359n7
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-14-shadows-over-innistrad-intro-packs-and-promo-cards
 title: Shadows over Innistrad Intro Packs and Promo Cards
 published: '2016-03-14'
 column_slug: card-preview

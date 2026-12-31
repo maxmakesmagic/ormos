@@ -2,7 +2,6 @@
 id: 3hzvms5j
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/04-23-modern-at-mythic-championship-ii
 title: Modern at Mythic Championship II
 published: '2019-04-23'
 column_slug: competitive-gaming

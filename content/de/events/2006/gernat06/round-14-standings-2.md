@@ -2,7 +2,6 @@
 id: kcvzcksg
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-14-standings-2
 title: Round 14 Standings
 published: null
 column_slug: null

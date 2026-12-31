@@ -2,7 +2,6 @@
 id: bpcebr8x
 kind: event
 lang: en
-path: /en/events/2015/2015wc/semifinals-8-samuel-black-vs-4-seth-manfield
 title: 'Semifinals: (8) Samuel Black vs. (4) Seth Manfield'
 published: '2015-08-30'
 column_slug: null

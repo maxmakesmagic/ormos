@@ -2,7 +2,6 @@
 id: d7ak5zcg
 kind: deck
 lang: en
-path: /en/decks/mol192788-d7ak5zcg
 title: Magic Online Premier Event Top 8 Decklists (mol192788)
 published: null
 event_code: null

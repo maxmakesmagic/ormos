@@ -2,7 +2,6 @@
 id: zx0tx65m
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/10-01-companion-gets-a-round-timer
 title: Companion Gets a Round Timer!
 published: '2019-10-01'
 column_slug: uncategorised

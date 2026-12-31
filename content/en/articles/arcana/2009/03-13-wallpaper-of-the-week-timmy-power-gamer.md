@@ -2,7 +2,6 @@
 id: 0z0y23fd
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-13-wallpaper-of-the-week-timmy-power-gamer
 title: 'Wallpaper of the Week: Timmy, Power Gamer'
 published: '2009-03-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: n9y5wbka
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/02-26-community-spotlight-ptsandiego
 title: 'Community Spotlight: #ptsandiego'
 published: '2010-02-26'
 column_slug: uncategorised

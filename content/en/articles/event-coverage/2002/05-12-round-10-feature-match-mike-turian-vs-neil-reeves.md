@@ -2,7 +2,6 @@
 id: mjwa38s5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-10-feature-match-mike-turian-vs-neil-reeves
 title: Round 10 Feature Match - Mike Turian vs. Neil Reeves
 published: '2002-05-12'
 column_slug: event-coverage

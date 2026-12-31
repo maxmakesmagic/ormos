@@ -2,7 +2,6 @@
 id: nh1t82t0
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-6-feature-match-josh-utter-leyton-vs-pascal-maynard
 title: Round 6 Feature Match Josh Utter-Leyton vs. Pascal Maynard
 published: '2015-01-10'
 column_slug: null

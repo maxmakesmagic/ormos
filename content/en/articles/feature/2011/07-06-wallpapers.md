@@ -2,7 +2,6 @@
 id: jq66xnv8
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-06-wallpapers
 title: Wallpapers
 published: '2011-07-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: eten8qyr
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-01-07'
 column_slug: null

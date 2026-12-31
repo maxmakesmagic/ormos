@@ -2,7 +2,6 @@
 id: 89q82pdx
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/10-06-clan-wars
 title: Clan Wars
 published: '2014-10-06'
 column_slug: from-the-lab

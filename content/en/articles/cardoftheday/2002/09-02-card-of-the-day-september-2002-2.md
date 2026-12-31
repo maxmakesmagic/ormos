@@ -2,7 +2,6 @@
 id: xjh0y9m8
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/09-02-card-of-the-day-september-2002-2
 title: Card of the Day - September, 2002
 published: '2002-09-02'
 column_slug: cardoftheday

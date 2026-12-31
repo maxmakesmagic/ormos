@@ -2,7 +2,6 @@
 id: m2tthd6w
 kind: event
 lang: en
-path: /en/events/2002/gpant02/rune-horvik
 title: Rune Horvik
 published: null
 column_slug: null

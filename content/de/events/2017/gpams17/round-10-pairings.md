@@ -2,7 +2,6 @@
 id: mxb8rpnp
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-06-04'
 column_slug: null

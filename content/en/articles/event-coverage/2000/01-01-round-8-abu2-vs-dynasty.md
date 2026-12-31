@@ -2,7 +2,6 @@
 id: bxhv35js
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-abu2-vs-dynasty
 title: 'Round 8: ABU2 vs Dynasty'
 published: '2000-01-01'
 column_slug: event-coverage

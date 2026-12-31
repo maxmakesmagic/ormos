@@ -2,7 +2,6 @@
 id: 8bahzamj
 kind: event
 lang: en
-path: /en/events/2002/mi02/2002-magic-invitational-onslaught-standard-decks
 title: 2002 Magic Invitational Onslaught Standard Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zbz2g8dx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-02-slow-and-steady
 title: Slow and Steady
 published: '2012-01-02'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: kjj095wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-finals-eugene-harvey-vs-bob-maher-jr
 title: 'Finals: Eugene Harvey vs. Bob Maher, Jr.'
 published: '2003-07-13'
 column_slug: event-coverage

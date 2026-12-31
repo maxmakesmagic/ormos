@@ -2,7 +2,6 @@
 id: r04tvt16
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-19-team-pairings
 title: Round 19 Team Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aekvcg81
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-draft-2-federico-dato
 title: 'Draft 2: Federico Dato'
 published: '2004-06-13'
 column_slug: event-coverage

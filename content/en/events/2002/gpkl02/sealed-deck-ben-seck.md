@@ -2,7 +2,6 @@
 id: s02zc664
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/sealed-deck-ben-seck
 title: 'Sealed Deck: Ben Seck'
 published: null
 column_slug: null

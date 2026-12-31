@@ -2,7 +2,6 @@
 id: kawdavgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-4-mike-long-vs-peter-szigeti
 title: 'Gateway Round 4: Mike Long vs. Peter Szigeti'
 published: '2003-01-17'
 column_slug: event-coverage

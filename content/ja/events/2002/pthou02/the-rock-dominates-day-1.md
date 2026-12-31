@@ -2,7 +2,6 @@
 id: de01bzgc
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/the-rock-dominates-day-1
 title: ■The Rock dominates Day 1
 published: null
 column_slug: null

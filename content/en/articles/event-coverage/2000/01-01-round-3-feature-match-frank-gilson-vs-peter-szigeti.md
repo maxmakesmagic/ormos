@@ -2,7 +2,6 @@
 id: fzb13e7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-frank-gilson-vs-peter-szigeti
 title: Round 3 Feature Match - Frank Gilson vs. Peter Szigeti
 published: '2000-01-01'
 column_slug: event-coverage

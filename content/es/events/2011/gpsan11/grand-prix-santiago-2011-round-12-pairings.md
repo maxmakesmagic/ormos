@@ -2,7 +2,6 @@
 id: tv7c2vhy
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-12-pairings
 title: Grand Prix Santiago 2011 Round 12 Pairings
 published: '2011-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ytnhhfga
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/final-standings-6
 title: Final Standings
 published: null
 column_slug: null

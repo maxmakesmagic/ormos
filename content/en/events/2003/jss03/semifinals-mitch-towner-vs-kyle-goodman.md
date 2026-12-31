@@ -2,7 +2,6 @@
 id: 75g3hm23
 kind: event
 lang: en
-path: /en/events/2003/jss03/semifinals-mitch-towner-vs-kyle-goodman
 title: 'Semifinals: Mitch Towner vs. Kyle Goodman'
 published: null
 column_slug: null

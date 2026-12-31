@@ -2,7 +2,6 @@
 id: gb9131n8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-4-osamu-fujita-vs-tom-haddy
 title: 'Round 4: Osamu Fujita vs. Tom Haddy'
 published: '2003-10-03'
 column_slug: event-coverage

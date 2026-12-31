@@ -2,7 +2,6 @@
 id: 5dqa29xr
 kind: event
 lang: en
-path: /en/events/2011/nagoya11/magic-weekend-nagoya-event-information
 title: Magic Weekend Nagoya Event Information
 published: null
 column_slug: null

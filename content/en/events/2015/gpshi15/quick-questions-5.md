@@ -2,7 +2,6 @@
 id: q2rx15qz
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/quick-questions-5
 title: 'QUICK QUESTIONS #5'
 published: '2015-01-11'
 column_slug: null

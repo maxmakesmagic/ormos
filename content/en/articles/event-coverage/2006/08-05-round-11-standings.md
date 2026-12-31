@@ -2,7 +2,6 @@
 id: a5vebr88
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-05-round-11-standings
 title: Round 11 Standings
 published: '2006-08-05'
 column_slug: event-coverage

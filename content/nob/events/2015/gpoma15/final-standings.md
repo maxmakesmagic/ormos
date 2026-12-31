@@ -2,7 +2,6 @@
 id: w5qradqq
 kind: event
 lang: nob
-path: /nob/events/2015/gpoma15/final-standings
 title: FINAL STANDINGS
 published: '2015-01-12'
 column_slug: null

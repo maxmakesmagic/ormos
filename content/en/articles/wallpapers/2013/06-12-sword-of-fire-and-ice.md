@@ -2,7 +2,6 @@
 id: d1gr1b23
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/06-12-sword-of-fire-and-ice
 title: Sword of Fire and Ice
 published: '2013-06-12'
 column_slug: wallpapers

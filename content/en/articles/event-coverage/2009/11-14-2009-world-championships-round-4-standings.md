@@ -2,7 +2,6 @@
 id: tvwhw6rq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-2009-world-championships-round-4-standings
 title: '2009 World Championships: Round 4 Standings'
 published: '2009-11-14'
 column_slug: event-coverage

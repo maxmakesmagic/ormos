@@ -2,7 +2,6 @@
 id: b5fr2nn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-9-mike-pustilnik-vs-kai-budde
 title: 'Round 9: Mike Pustilnik vs. Kai Budde'
 published: '2002-03-15'
 column_slug: event-coverage

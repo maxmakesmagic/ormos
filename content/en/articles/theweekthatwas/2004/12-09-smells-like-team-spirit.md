@@ -2,7 +2,6 @@
 id: m0tfmxty
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/12-09-smells-like-team-spirit
 title: Smells Like Team Spirit
 published: '2004-12-09'
 column_slug: theweekthatwas

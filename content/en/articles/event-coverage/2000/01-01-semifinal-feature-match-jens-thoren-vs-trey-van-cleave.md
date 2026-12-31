@@ -2,7 +2,6 @@
 id: ya6gtgsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-jens-thoren-vs-trey-van-cleave
 title: 'Semifinal Feature Match: Jens Thoren vs. Trey Van Cleave'
 published: '2000-01-01'
 column_slug: event-coverage

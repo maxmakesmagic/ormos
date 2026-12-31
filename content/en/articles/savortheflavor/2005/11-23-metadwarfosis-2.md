@@ -2,7 +2,6 @@
 id: nmt633ef
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/11-23-metadwarfosis-2
 title: Metadwarfosis
 published: '2005-11-23'
 column_slug: savortheflavor

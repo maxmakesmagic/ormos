@@ -2,7 +2,6 @@
 id: jxewwan4
 kind: event
 lang: en
-path: /en/events/2016/gppra16/top-5-moments
 title: Top 5 Moments
 published: '2016-06-12'
 column_slug: null

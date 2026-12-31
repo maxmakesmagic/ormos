@@ -2,7 +2,6 @@
 id: 4t5nzc8f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-18-gp-vegas-modern-day-1-undefeated-decklists
 title: GP Vegas Modern Day 1 Undefeated Decklists
 published: '2017-06-18'
 column_slug: event-coverage

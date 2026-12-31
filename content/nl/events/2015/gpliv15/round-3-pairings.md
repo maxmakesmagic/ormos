@@ -2,7 +2,6 @@
 id: 25nqsaaq
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-03-07'
 column_slug: null

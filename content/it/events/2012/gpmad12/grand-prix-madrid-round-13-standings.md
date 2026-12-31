@@ -2,7 +2,6 @@
 id: emkpx20t
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-13-standings
 title: Grand Prix Madrid Round 13 Standings
 published: '2012-02-26'
 column_slug: null

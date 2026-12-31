@@ -2,7 +2,6 @@
 id: m2qymv2w
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/12-30-the-kings-of-combo
 title: The Kings of Combo
 published: '2013-12-30'
 column_slug: from-the-lab

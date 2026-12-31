@@ -2,7 +2,6 @@
 id: t8egjzpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-day-2-archive-2009-grand-prixbrighton
 title: 'Day 2 Archive: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

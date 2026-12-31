@@ -2,7 +2,6 @@
 id: c337d197
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/04-11-drafting-around-the-block
 title: Drafting Around the Block
 published: '2008-04-11'
 column_slug: theweekthatwas

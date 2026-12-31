@@ -2,7 +2,6 @@
 id: a5j2dvbe
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/08-31-round-1-pairings
 title: Round 1 Pairings
 published: '2007-08-31'
 column_slug: event-coverage

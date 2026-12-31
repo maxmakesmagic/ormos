@@ -2,7 +2,6 @@
 id: 8fyvsfz8
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-05-round-1-standings
 title: Round 1 Standings
 published: '2004-03-05'
 column_slug: event-coverage

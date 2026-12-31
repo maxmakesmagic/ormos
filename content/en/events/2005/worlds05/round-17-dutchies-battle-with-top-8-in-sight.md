@@ -2,7 +2,6 @@
 id: g6kfbkgb
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-17-dutchies-battle-with-top-8-in-sight
 title: 'Round 17: Dutchies Battle with Top 8 in Sight'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6s4ns6k5
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-21-booster-fun-of-modern-horizons-2
 title: Booster Fun of Modern Horizons 2
 published: '2021-05-21'
 column_slug: feature

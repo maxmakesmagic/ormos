@@ -2,7 +2,6 @@
 id: ykp0pm26
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-19-2008-worlds-in-review
 title: 2008 Worlds in Review
 published: '2008-12-19'
 column_slug: feature

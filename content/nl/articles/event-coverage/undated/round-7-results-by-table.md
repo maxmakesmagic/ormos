@@ -2,7 +2,6 @@
 id: 12ptbnyk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-7-results-by-table
 title: Round 7 Results (by Table)
 published: null
 column_slug: event-coverage

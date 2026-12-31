@@ -2,7 +2,6 @@
 id: 9nb793pp
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-05-alexander-haynes-origin-story
 title: Alexander Hayne's Origin Story
 published: '2015-08-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wn9rcr5m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-6-results-by-player
 title: Round 6 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

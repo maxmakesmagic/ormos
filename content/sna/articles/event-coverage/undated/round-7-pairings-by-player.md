@@ -2,7 +2,6 @@
 id: 98yhkdam
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-7-pairings-by-player
 title: Round 7 Pairings (by Player)
 published: null
 column_slug: event-coverage

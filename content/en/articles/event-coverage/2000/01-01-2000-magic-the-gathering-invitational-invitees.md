@@ -2,7 +2,6 @@
 id: 15zmj8ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-magic-the-gathering-invitational-invitees
 title: '2000 Magic: the Gathering Invitational Invitees'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e210a60d
 kind: event
 lang: en
-path: /en/events/2017/ptxln/top-stories-of-pro-tour-ixalan
 title: Top Stories of Pro Tour Ixalan
 published: '2017-11-05'
 column_slug: null

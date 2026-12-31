@@ -2,7 +2,6 @@
 id: 950sr1n3
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-30-kaladesh-update-bulletin
 title: Kaladesh Update Bulletin
 published: '2016-09-30'
 column_slug: feature

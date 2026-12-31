@@ -2,7 +2,6 @@
 id: s5nm26xc
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-23-spot-the-soldier
 title: Spot the Soldier
 published: '2012-07-23'
 column_slug: arcana

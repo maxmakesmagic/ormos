@@ -2,7 +2,6 @@
 id: pdv90zef
 kind: article
 lang: en
-path: /en/articles/decks/2014/02-26-masashi-oiso-scapeshift
 title: Masashi Oiso - Scapeshift
 published: '2014-02-26'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: d90hdve6
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

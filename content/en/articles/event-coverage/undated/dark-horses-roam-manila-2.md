@@ -2,7 +2,6 @@
 id: pejxxbwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dark-horses-roam-manila-2
 title: Dark Horses Roam Manila!
 published: null
 column_slug: event-coverage

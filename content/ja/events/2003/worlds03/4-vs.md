@@ -2,7 +2,6 @@
 id: 4eq44rtq
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/4-vs
 title: '国別対抗戦ラウンド 4: 日本代表 vs. フランス代表'
 published: null
 column_slug: null

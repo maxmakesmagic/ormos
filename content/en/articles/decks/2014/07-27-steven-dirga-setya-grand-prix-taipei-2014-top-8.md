@@ -2,7 +2,6 @@
 id: 6gtgvqkv
 kind: article
 lang: en
-path: /en/articles/decks/2014/07-27-steven-dirga-setya-grand-prix-taipei-2014-top-8
 title: STEVEN DIRGA SETYA - GRAND PRIX TAIPEI 2014 TOP 8
 published: '2014-07-27'
 column_slug: decks

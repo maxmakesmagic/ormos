@@ -2,7 +2,6 @@
 id: z4n759xz
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2017-07-29'
 column_slug: null

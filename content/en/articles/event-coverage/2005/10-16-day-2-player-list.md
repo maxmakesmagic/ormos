@@ -2,7 +2,6 @@
 id: 1dtfrxc9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-day-2-player-list
 title: Day 2 Player List
 published: '2005-10-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wky8q8wx
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-white-unicorn-moscow-russian-federation
 title: 'Worldwake Game Day: White Unicorn, Moscow, Russian Federation'
 published: null
 column_slug: null

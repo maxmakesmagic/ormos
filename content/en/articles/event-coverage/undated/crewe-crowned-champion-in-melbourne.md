@@ -2,7 +2,6 @@
 id: y5746t50
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/crewe-crowned-champion-in-melbourne
 title: Crewe Crowned Champion in Melbourne
 published: null
 column_slug: event-coverage

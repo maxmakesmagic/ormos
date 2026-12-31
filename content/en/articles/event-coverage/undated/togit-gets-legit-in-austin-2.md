@@ -2,7 +2,6 @@
 id: 0xm2ws2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/togit-gets-legit-in-austin-2
 title: TOGIT Gets LEGIT in Austin!
 published: null
 column_slug: event-coverage

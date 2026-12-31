@@ -2,7 +2,6 @@
 id: 36j211yb
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/quarterfinals-tim-he-vs-andrew-gordon
 title: 'Quarterfinals: Tim He vs. Andrew Gordon'
 published: null
 column_slug: null

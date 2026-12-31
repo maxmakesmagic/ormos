@@ -2,7 +2,6 @@
 id: xa0gme1v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/07-11-hanging-with-roy-g-biv
 title: Hanging with Roy G. Biv
 published: '2005-07-11'
 column_slug: makingmagic

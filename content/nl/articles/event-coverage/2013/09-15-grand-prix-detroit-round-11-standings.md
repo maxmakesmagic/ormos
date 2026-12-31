@@ -2,7 +2,6 @@
 id: re28n2wc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-15-grand-prix-detroit-round-11-standings
 title: Grand Prix Detroit Round 11 Standings
 published: '2013-09-15'
 column_slug: event-coverage

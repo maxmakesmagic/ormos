@@ -2,7 +2,6 @@
 id: z65q7fkz
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-smugglers-copter
 title: 'Single Card Spotlight: Smuggler''s Copter'
 published: '2016-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3q8320gt
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-9-results
 title: Round 9 Results
 published: '2018-04-13'
 column_slug: null

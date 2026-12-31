@@ -2,7 +2,6 @@
 id: k5jcf28p
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

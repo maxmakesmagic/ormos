@@ -2,7 +2,6 @@
 id: qfv4t3yv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-2-results
 title: Round 2 Results
 published: '2003-04-27'
 column_slug: event-coverage

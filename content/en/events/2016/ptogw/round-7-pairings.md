@@ -2,7 +2,6 @@
 id: kt2cgqd4
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-02-05'
 column_slug: null

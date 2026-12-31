@@ -2,7 +2,6 @@
 id: qxty8zns
 kind: event
 lang: en
-path: /en/events/2016/ptogw/team-introductions
 title: Team Introductions
 published: '2016-02-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 97tttvdf
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/shadows-over-innistrad-fan-kit
 title: Shadows over Innistrad Fan Kit
 published: null
 column_slug: uncategorised

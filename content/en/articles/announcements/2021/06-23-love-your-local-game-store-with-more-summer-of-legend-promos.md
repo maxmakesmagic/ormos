@@ -2,7 +2,6 @@
 id: 8wwza08k
 kind: article
 lang: en
-path: /en/articles/announcements/2021/06-23-love-your-local-game-store-with-more-summer-of-legend-promos
 title: Love Your Local Game Store with More Summer of Legend Promos
 published: '2021-06-23'
 column_slug: announcements

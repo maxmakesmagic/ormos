@@ -2,7 +2,6 @@
 id: 9r3f7ecd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/12-14-opening-up-a-new-world
 title: Opening Up a New World
 published: '2007-12-14'
 column_slug: theweekthatwas

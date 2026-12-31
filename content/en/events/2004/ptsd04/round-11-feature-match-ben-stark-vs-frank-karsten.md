@@ -2,7 +2,6 @@
 id: gck0qv66
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-11-feature-match-ben-stark-vs-frank-karsten
 title: 'Round 11 Feature Match: Ben Stark vs. Frank Karsten'
 published: null
 column_slug: null

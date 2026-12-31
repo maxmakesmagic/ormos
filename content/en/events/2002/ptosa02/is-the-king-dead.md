@@ -2,7 +2,6 @@
 id: tbyrfs39
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/is-the-king-dead
 title: Is the King Dead?
 published: null
 column_slug: null

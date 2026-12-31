@@ -2,7 +2,6 @@
 id: w8snjjez
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-top-8-profiles
 title: Top 8 Profiles
 published: '2013-11-02'
 column_slug: feature

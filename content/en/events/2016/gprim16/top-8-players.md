@@ -2,7 +2,6 @@
 id: 56taqh87
 kind: event
 lang: en
-path: /en/events/2016/gprim16/top-8-players
 title: Top 8 Players
 published: '2016-08-14'
 column_slug: null

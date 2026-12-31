@@ -2,7 +2,6 @@
 id: 6sh1ayjf
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-22-alpha-typos
 title: Alpha Typos
 published: '2009-09-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: z349zyc0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/05-21-opening-the-deck-builders-toolkit
 title: Opening the Deck Builder's Toolkit
 published: '2010-05-21'
 column_slug: uncategorised

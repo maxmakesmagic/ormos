@@ -2,7 +2,6 @@
 id: dq8dfa51
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/04-28-taking-the-top-8-to-the-top-of-game-day
 title: Taking the Top 8 to the Top of Game Day
 published: '2016-04-28'
 column_slug: how-to-build

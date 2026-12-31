@@ -2,7 +2,6 @@
 id: b9ksw3pk
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-3-results
 title: Round 3 Results
 published: '2004-03-19'
 column_slug: event-coverage

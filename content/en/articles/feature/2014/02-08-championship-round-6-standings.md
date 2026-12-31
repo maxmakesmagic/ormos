@@ -2,7 +2,6 @@
 id: 0z646yrf
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-6-standings
 title: Championship Round 6 Standings
 published: '2014-02-08'
 column_slug: feature

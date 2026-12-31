@@ -2,7 +2,6 @@
 id: jkk57e3q
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-9-blue-standings
 title: 'Grand Prix–Lyon: Round 9 Blue Standings'
 published: '2010-05-08'
 column_slug: null

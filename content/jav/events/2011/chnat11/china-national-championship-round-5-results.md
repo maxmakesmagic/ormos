@@ -2,7 +2,6 @@
 id: cj5gzy8k
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-5-results
 title: China National Championship Round 5 Results
 published: '2011-07-01'
 column_slug: null

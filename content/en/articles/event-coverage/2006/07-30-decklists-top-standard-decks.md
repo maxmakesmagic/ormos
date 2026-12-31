@@ -2,7 +2,6 @@
 id: knnrbcvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-decklists-top-standard-decks
 title: 'Decklists: Top Standard Decks'
 published: '2006-07-30'
 column_slug: event-coverage

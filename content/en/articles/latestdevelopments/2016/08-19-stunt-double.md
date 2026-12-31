@@ -2,7 +2,6 @@
 id: 5t6rhdpm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/08-19-stunt-double
 title: Stunt Double
 published: '2016-08-19'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: z8ekkpzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-saturday-09-00-a-m-practicing-for-the-gp
 title: Saturday, 09:00 a.m. - Practicing for the GP
 published: '2014-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cy18cepd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-4-william-jensen-vs-christophe-haim
 title: 'Round 4: William Jensen vs. Christophe Haim'
 published: '2003-08-06'
 column_slug: event-coverage

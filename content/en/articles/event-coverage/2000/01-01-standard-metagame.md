@@ -2,7 +2,6 @@
 id: 9jr83r8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-standard-metagame
 title: Standard Metagame
 published: '2000-01-01'
 column_slug: event-coverage

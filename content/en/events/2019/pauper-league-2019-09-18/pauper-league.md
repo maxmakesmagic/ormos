@@ -2,7 +2,6 @@
 id: yfj01yt6
 kind: event
 lang: en
-path: /en/events/2019/pauper-league-2019-09-18/pauper-league
 title: Pauper League
 published: '2019-09-18'
 column_slug: null

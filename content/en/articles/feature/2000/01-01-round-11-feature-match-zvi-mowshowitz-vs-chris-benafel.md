@@ -2,7 +2,6 @@
 id: tftd0g63
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-feature-match-zvi-mowshowitz-vs-chris-benafel
 title: Round 11 Feature Match - Zvi Mowshowitz vs. Chris Benafel
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b03m12yw
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

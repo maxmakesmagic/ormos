@@ -2,7 +2,6 @@
 id: p8tm7afq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-24-day-1-coverage
 title: Day 1 Coverage
 published: '2010-07-24'
 column_slug: event-coverage

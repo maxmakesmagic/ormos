@@ -2,7 +2,6 @@
 id: ggrch2e0
 kind: event
 lang: en
-path: /en/events/2006/usnat06/draft-report-gabe-walls
 title: 'Draft Report: Gabe Walls'
 published: null
 column_slug: null

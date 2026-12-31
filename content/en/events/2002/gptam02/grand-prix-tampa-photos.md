@@ -2,7 +2,6 @@
 id: 9s3cpqce
 kind: event
 lang: en
-path: /en/events/2002/gptam02/grand-prix-tampa-photos
 title: Grand Prix Tampa Photos
 published: '2002-02-23'
 column_slug: null

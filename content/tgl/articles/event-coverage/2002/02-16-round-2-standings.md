@@ -2,7 +2,6 @@
 id: mzrevd5v
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-2-standings
 title: Round 2 Standings
 published: '2002-02-16'
 column_slug: event-coverage

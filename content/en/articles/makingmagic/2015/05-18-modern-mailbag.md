@@ -2,7 +2,6 @@
 id: hzne81pv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/05-18-modern-mailbag
 title: Modern Mailbag
 published: '2015-05-18'
 column_slug: makingmagic

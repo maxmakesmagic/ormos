@@ -2,7 +2,6 @@
 id: vyqppf81
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-14-a-closer-look-at-marath
 title: A Closer Look at Marath
 published: '2013-10-14'
 column_slug: arcana

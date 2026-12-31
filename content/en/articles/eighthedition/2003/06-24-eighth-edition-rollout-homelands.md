@@ -2,7 +2,6 @@
 id: 19rj9b2a
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-24-eighth-edition-rollout-homelands
 title: Eighth Edition Rollout - Homelands
 published: '2003-06-24'
 column_slug: eighthedition

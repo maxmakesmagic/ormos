@@ -2,7 +2,6 @@
 id: xqg919pb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/04-21-long-hard-road-to-print
 title: Long Hard Road to Print
 published: '2017-04-21'
 column_slug: latestdevelopments

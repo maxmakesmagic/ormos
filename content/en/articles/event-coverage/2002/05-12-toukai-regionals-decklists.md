@@ -2,7 +2,6 @@
 id: nrgwpv0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-toukai-regionals-decklists
 title: Toukai Regionals Decklists
 published: '2002-05-12'
 column_slug: event-coverage

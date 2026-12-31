@@ -2,7 +2,6 @@
 id: kh67ykmg
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-12-maitland-cameron-vs-park-jun-young
 title: 'ROUND 12: MAITLAND CAMERON VS. PARK JUN YOUNG'
 published: '2014-08-23'
 column_slug: null

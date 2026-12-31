@@ -2,7 +2,6 @@
 id: jcd6k9jv
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-7-standings
 title: Grand Prix Bangkok Round 7 Standings
 published: '2013-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 32tgp9en
 kind: event
 lang: nl
-path: /nl/events/2008/gpphi08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

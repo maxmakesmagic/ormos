@@ -2,7 +2,6 @@
 id: 2fgzmw0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-draft-2-mike-long-and-steve-omahoney-schwartz
 title: 'Draft 2: Mike Long and Steve O''Mahoney-Schwartz'
 published: '2002-06-01'
 column_slug: event-coverage

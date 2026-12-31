@@ -2,7 +2,6 @@
 id: 7q4sevkb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/08-17-world-magic-cup-2012round-1-results
 title: World Magic Cup 2012Round 1 Results
 published: '2012-08-17'
 column_slug: event-coverage

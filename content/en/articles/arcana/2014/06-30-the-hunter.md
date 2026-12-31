@@ -2,7 +2,6 @@
 id: x4qbtqfp
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-30-the-hunter
 title: The Hunter
 published: '2014-06-30'
 column_slug: arcana

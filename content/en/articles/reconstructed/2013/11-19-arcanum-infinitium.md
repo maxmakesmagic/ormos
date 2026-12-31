@@ -2,7 +2,6 @@
 id: wmsjeakd
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/11-19-arcanum-infinitium
 title: Arcanum Infinitium
 published: '2013-11-19'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: md8xxx9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/02-01-top-8-profiles
 title: TOP 8 PROFILES
 published: '2015-02-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vc8rpmwy
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-21-draft-simulator-10-21-2013
 title: 'Draft Simulator: 10/21/2013'
 published: '2013-10-21'
 column_slug: feature

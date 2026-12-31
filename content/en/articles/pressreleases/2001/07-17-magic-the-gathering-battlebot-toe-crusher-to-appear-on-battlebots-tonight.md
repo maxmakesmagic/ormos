@@ -2,7 +2,6 @@
 id: 92c24a16
 kind: article
 lang: en
-path: /en/articles/pressreleases/2001/07-17-magic-the-gathering-battlebot-toe-crusher-to-appear-on-battlebots-tonight
 title: 'Magic: The Gathering BattleBot Toe-Crusher to appear on BattleBots tonight'
 published: '2001-07-17'
 column_slug: pressreleases

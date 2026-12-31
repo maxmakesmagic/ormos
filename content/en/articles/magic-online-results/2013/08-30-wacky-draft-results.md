@@ -2,7 +2,6 @@
 id: kyat872z
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-30-wacky-draft-results
 title: Wacky Draft Results
 published: '2013-08-30'
 column_slug: magic-online-results

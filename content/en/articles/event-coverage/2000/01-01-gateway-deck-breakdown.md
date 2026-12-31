@@ -2,7 +2,6 @@
 id: 04c1x8hh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-deck-breakdown
 title: Gateway Deck Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jaxakkt8
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-3-results-blue
 title: Grand Prix Lisbon 05 - Round 3 Results (Blue)
 published: null
 column_slug: null

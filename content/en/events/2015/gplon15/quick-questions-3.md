@@ -2,7 +2,6 @@
 id: thtxrkqy
 kind: event
 lang: en
-path: /en/events/2015/gplon15/quick-questions-3
 title: 'Quick Questions #3'
 published: '2015-08-16'
 column_slug: null

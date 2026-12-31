@@ -2,7 +2,6 @@
 id: ytz392b6
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-5-standings
 title: Round 5 Standings
 published: '2018-03-08'
 column_slug: null

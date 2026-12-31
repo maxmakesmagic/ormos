@@ -2,7 +2,6 @@
 id: ey79664x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-results-3
 title: Round 1 Results
 published: null
 column_slug: event-coverage

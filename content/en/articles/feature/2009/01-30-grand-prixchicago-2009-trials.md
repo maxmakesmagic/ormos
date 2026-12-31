@@ -2,7 +2,6 @@
 id: jnqx1cem
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-30-grand-prixchicago-2009-trials
 title: Grand Prix–Chicago 2009 Trials
 published: '2009-01-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4ch3t5qh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-2-vs-murray-evans
 title: 'Round 2: 津村 健志（広島）vs. Murray Evans（カナダ）'
 published: '2005-11-30'
 column_slug: event-coverage

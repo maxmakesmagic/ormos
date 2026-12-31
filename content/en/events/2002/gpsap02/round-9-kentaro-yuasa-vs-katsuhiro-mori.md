@@ -2,7 +2,6 @@
 id: 27kv5qf1
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-9-kentaro-yuasa-vs-katsuhiro-mori
 title: 'Round 9: Kentaro Yuasa vs. Katsuhiro Mori'
 published: null
 column_slug: null

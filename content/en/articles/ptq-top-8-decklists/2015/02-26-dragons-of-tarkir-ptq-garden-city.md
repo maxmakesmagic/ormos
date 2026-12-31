@@ -2,7 +2,6 @@
 id: rd4am5xr
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-26-dragons-of-tarkir-ptq-garden-city
 title: Dragons of Tarkir PTQ Garden City
 published: '2015-02-26'
 column_slug: ptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 8mkm9qjn
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/quarter-and-semifinal-round-up
 title: Quarter and Semifinal Round-Up
 published: '2015-08-31'
 column_slug: null

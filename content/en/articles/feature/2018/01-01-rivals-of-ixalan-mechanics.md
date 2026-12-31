@@ -2,7 +2,6 @@
 id: gx9h90q6
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-01-rivals-of-ixalan-mechanics
 title: Rivals of Ixalan Mechanics
 published: '2018-01-01'
 column_slug: feature

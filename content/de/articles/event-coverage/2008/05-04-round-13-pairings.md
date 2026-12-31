@@ -2,7 +2,6 @@
 id: dtf3wc6y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-13-pairings
 title: Round 13 Pairings
 published: '2008-05-04'
 column_slug: event-coverage

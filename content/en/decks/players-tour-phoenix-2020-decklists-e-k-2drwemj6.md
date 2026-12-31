@@ -2,7 +2,6 @@
 id: 2drwemj6
 kind: deck
 lang: en
-path: /en/decks/players-tour-phoenix-2020-decklists-e-k-2drwemj6
 title: Players Tour Phoenix 2020 Decklists E-K
 published: null
 event_code: null

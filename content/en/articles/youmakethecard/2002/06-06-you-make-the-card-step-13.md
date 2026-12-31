@@ -2,7 +2,6 @@
 id: fw1fhdct
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/06-06-you-make-the-card-step-13
 title: You Make The Card - Step 13
 published: '2002-06-06'
 column_slug: youmakethecard

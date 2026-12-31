@@ -2,7 +2,6 @@
 id: yfh22rg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-4-results-3
 title: Round 4 Results
 published: '2007-07-27'
 column_slug: event-coverage

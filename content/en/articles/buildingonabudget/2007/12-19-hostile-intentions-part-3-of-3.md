@@ -2,7 +2,6 @@
 id: 13aqpq37
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/12-19-hostile-intentions-part-3-of-3
 title: Hostile Intentions (Part 3 of 3)
 published: '2007-12-19'
 column_slug: buildingonabudget

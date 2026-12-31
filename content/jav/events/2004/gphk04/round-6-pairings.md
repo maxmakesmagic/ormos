@@ -2,7 +2,6 @@
 id: 9td8pcbt
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

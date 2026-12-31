@@ -2,7 +2,6 @@
 id: jmynpv48
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/quarterfinals-lenny-collins-vs-daniel-turner
 title: 'Quarterfinals: Lenny Collins vs. Daniel Turner'
 published: null
 column_slug: null

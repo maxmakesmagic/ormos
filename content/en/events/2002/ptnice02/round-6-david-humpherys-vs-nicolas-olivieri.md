@@ -2,7 +2,6 @@
 id: kff79p4g
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-6-david-humpherys-vs-nicolas-olivieri
 title: 'Round 6: David Humpherys vs. Nicolas Olivieri'
 published: null
 column_slug: null

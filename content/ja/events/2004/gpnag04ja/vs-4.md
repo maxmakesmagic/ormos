@@ -2,7 +2,6 @@
 id: sygezbax
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/vs-4
 title: '準々決勝: 射場本 正巳 vs. 斉藤 友晴'
 published: null
 column_slug: null

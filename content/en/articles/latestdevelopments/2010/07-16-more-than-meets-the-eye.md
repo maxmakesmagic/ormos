@@ -2,7 +2,6 @@
 id: n5328bh8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/07-16-more-than-meets-the-eye
 title: More than Meets the Eye
 published: '2010-07-16'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: s83t0smc
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/07-14-wmcq-decks-and-eldritch-moon-goodness
 title: WMCQ Decks and Eldritch Moon Goodness
 published: '2016-07-14'
 column_slug: organized-play

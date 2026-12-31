@@ -2,7 +2,6 @@
 id: 63nry65q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-12-osamu-fujita-vs-junichi-kinoshita
 title: 'Round 12: Osamu Fujita vs. Junichi Kinoshita'
 published: '2002-08-24'
 column_slug: event-coverage

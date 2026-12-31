@@ -2,7 +2,6 @@
 id: z49vddwc
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-04-16'
 column_slug: null

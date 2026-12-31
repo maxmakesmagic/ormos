@@ -2,7 +2,6 @@
 id: 24n96tw5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/09-07-i-like-it-too
 title: I Like It Too!
 published: '2010-09-07'
 column_slug: seriousfun

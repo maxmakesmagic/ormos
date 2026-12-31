@@ -2,7 +2,6 @@
 id: g6jgm4sa
 kind: event
 lang: en
-path: /en/events/2022/competitive-legacy-constructed-league-2017-11-30/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-11-30'
 column_slug: null

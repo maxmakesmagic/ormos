@@ -2,7 +2,6 @@
 id: 2961yw5p
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-8-results-blue
 title: Round 8 Results (Blue)
 published: null
 column_slug: null

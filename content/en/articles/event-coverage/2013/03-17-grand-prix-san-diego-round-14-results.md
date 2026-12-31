@@ -2,7 +2,6 @@
 id: mqnaatng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-14-results
 title: Grand Prix San Diego Round 14 Results
 published: '2013-03-17'
 column_slug: event-coverage

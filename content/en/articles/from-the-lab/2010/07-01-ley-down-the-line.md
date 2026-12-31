@@ -2,7 +2,6 @@
 id: hacmc2bj
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/07-01-ley-down-the-line
 title: Ley Down The Line
 published: '2010-07-01'
 column_slug: from-the-lab

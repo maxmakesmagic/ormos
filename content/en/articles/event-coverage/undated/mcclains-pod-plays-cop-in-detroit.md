@@ -2,7 +2,6 @@
 id: zsex4k06
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mcclains-pod-plays-cop-in-detroit
 title: McClain's Pod Plays Cop in Detroit
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mx4n30nn
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-standings-round-2
 title: 'Green Bracket: Standings Round 2'
 published: '2008-10-18'
 column_slug: null

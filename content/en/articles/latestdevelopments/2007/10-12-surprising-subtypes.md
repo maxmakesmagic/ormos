@@ -2,7 +2,6 @@
 id: x08z7d6t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/10-12-surprising-subtypes
 title: Surprising Subtypes
 published: '2007-10-12'
 column_slug: latestdevelopments

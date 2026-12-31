@@ -2,7 +2,6 @@
 id: zgv5rsn5
 kind: event
 lang: en
-path: /en/events/2014/gpmon14/fabiano-flies-to-victory-in-montreal
 title: Fabiano Flies to Victory in Montreal
 published: '2014-03-16'
 column_slug: null

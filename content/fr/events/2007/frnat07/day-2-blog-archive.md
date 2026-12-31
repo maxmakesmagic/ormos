@@ -2,7 +2,6 @@
 id: 53zrmv3r
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

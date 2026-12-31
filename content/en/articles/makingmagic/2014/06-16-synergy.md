@@ -2,7 +2,6 @@
 id: mv4666z6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-16-synergy
 title: Synergy
 published: '2014-06-16'
 column_slug: makingmagic

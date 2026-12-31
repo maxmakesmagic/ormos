@@ -2,7 +2,6 @@
 id: 3jyk9aj9
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-16-sdcc-planeswalker-sketches
 title: SDCC Planeswalker Sketches
 published: '2014-12-16'
 column_slug: arcana

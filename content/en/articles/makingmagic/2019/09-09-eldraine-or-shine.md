@@ -2,7 +2,6 @@
 id: 40b9h69d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/09-09-eldraine-or-shine
 title: Eldraine or Shine
 published: '2019-09-09'
 column_slug: makingmagic

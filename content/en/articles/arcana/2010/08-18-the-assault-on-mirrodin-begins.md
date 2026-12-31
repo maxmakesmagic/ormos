@@ -2,7 +2,6 @@
 id: p0bssvnb
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-18-the-assault-on-mirrodin-begins
 title: The Assault on Mirrodin Begins!
 published: '2010-08-18'
 column_slug: arcana

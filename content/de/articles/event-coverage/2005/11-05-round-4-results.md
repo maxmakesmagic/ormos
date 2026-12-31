@@ -2,7 +2,6 @@
 id: 138gme3a
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-4-results
 title: Round 4 Results
 published: '2005-11-05'
 column_slug: event-coverage

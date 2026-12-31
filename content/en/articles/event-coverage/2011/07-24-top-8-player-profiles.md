@@ -2,7 +2,6 @@
 id: rhyr3rgz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-24-top-8-player-profiles
 title: Top 8 - Player Profiles
 published: '2011-07-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8nzj6jkm
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-08-08'
 column_slug: null

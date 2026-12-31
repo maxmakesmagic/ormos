@@ -2,7 +2,6 @@
 id: dnh2h73j
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-3-results
 title: Grand Prix Shanghai Round 3 Results
 published: '2012-07-28'
 column_slug: null

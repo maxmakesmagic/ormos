@@ -2,7 +2,6 @@
 id: x9jj5bnq
 kind: event
 lang: en
-path: /en/events/2002/pthou02/deck-tech-angry-hermit-part-two
 title: 'Deck Tech: Angry Hermit Part Two'
 published: null
 column_slug: null

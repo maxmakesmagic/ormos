@@ -2,7 +2,6 @@
 id: 7ev5jwac
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/01-16-walk-of-ages-vol-2
 title: Walk of Ages, Vol. 2
 published: '2007-01-16'
 column_slug: limitedinformation

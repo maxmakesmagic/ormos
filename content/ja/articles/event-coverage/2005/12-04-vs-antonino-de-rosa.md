@@ -2,7 +2,6 @@
 id: 8gjgtx5r
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-04-vs-antonino-de-rosa
 title: '団体戦決勝: 諸藤 拓馬(福岡) vs. Antonino De Rosa(アメリカ)'
 published: '2005-12-04'
 column_slug: event-coverage

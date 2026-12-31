@@ -2,7 +2,6 @@
 id: 1dgr2jbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-quarterfinals-the-reason-we-play-the-games
 title: 'Quarterfinals: The Reason We Play the Games'
 published: '2013-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: np1stk0h
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/03-03-magic-online-announcements-march-3-2020
 title: Magic Online Announcements, March 3, 2020
 published: '2020-03-03'
 column_slug: magiconline

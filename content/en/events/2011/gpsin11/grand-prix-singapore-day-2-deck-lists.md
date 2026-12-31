@@ -2,7 +2,6 @@
 id: p1g9fw7e
 kind: event
 lang: en
-path: /en/events/2011/gpsin11/grand-prix-singapore-day-2-deck-lists
 title: Grand Prix Singapore Day 2 Deck Lists
 published: '2011-06-05'
 column_slug: null

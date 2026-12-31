@@ -2,7 +2,6 @@
 id: k2rhg1qx
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-01-sol-ring-2
 title: Sol Ring
 published: '2011-06-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3fyx8rxq
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-10-jelger-wiegersma-vs-benjamin-caumes
 title: 'Feature Match Round 10: Jelger Wiegersma vs. Benjamin Caumes'
 published: null
 column_slug: null

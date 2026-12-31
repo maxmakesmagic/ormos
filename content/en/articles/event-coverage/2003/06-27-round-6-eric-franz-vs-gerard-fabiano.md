@@ -2,7 +2,6 @@
 id: 6rs0ahrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-6-eric-franz-vs-gerard-fabiano
 title: 'Round 6: Eric Franz vs. Gerard Fabiano'
 published: '2003-06-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7zy3fbtp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/08-20-heeeeeeres-johnny
 title: Heeeeeere's Johnny!
 published: '2013-08-20'
 column_slug: seriousfun

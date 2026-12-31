@@ -2,7 +2,6 @@
 id: xe3xcwg5
 kind: event
 lang: en
-path: /en/events/2005/ptla05/decklists-complete-decklists-m-s
 title: 'Decklists: Complete Decklists M-S'
 published: null
 column_slug: null

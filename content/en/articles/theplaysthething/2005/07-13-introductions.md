@@ -2,7 +2,6 @@
 id: 90chnegz
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/07-13-introductions
 title: Introductions
 published: '2005-07-13'
 column_slug: theplaysthething

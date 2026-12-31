@@ -2,7 +2,6 @@
 id: 291701vp
 kind: event
 lang: it
-path: /it/events/2016/gpny16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-05-08'
 column_slug: null

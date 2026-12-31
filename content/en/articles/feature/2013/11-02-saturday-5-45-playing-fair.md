@@ -2,7 +2,6 @@
 id: v2z7mqh5
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-saturday-5-45-playing-fair
 title: Saturday 5:45 - Playing "Fair"
 published: '2013-11-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 92wdyq0q
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/11-01-standard-at-pro-tour-ixalan
 title: Standard at Pro Tour Ixalan
 published: '2017-11-01'
 column_slug: top-decks

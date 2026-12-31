@@ -2,7 +2,6 @@
 id: 3nfb2hvv
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-12-11'
 column_slug: null

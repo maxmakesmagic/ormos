@@ -2,7 +2,6 @@
 id: s8yy4y1x
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/nissa-round-1-standings
 title: NISSA ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

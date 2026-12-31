@@ -2,7 +2,6 @@
 id: v61mxw44
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quick-questions-4-if-you-could-turn-back-time-would-you-choose-to-play-another
 title: 'Quick Questions 4: If you could turn back time, would you choose to play another
   deck this weekend after seeing the Shanghai metagame for yourself?'
 published: '2015-05-17'

@@ -2,7 +2,6 @@
 id: hnqm3ha9
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-14-standings
 title: Round 14 Standings
 published: '2018-11-07'
 column_slug: null

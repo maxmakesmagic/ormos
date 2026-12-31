@@ -2,7 +2,6 @@
 id: 683xxd59
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-30-magic-at-the-warped-tour
 title: Magic at the Warped Tour
 published: '2012-05-30'
 column_slug: arcana

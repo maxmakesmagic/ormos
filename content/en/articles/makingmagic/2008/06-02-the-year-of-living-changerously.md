@@ -2,7 +2,6 @@
 id: zfkkjngs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/06-02-the-year-of-living-changerously
 title: The Year of Living Changerously
 published: '2008-06-02'
 column_slug: makingmagic

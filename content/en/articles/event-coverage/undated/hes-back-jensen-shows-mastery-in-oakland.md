@@ -2,7 +2,6 @@
 id: 8mcawcaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hes-back-jensen-shows-mastery-in-oakland
 title: He’s back! Jensen shows mastery in Oakland
 published: null
 column_slug: event-coverage

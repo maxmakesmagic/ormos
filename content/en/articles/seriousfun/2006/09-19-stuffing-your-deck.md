@@ -2,7 +2,6 @@
 id: a0hxcjrh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/09-19-stuffing-your-deck
 title: Stuffing Your Deck
 published: '2006-09-19'
 column_slug: seriousfun

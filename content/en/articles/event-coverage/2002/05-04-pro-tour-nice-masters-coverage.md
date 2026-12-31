@@ -2,7 +2,6 @@
 id: 9rjv5w4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-pro-tour-nice-masters-coverage
 title: Pro Tour Nice Masters Coverage
 published: '2002-05-04'
 column_slug: event-coverage

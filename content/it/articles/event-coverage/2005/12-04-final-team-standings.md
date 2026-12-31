@@ -2,7 +2,6 @@
 id: 8yjns8nj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/12-04-final-team-standings
 title: Final Team Standings
 published: '2005-12-04'
 column_slug: event-coverage

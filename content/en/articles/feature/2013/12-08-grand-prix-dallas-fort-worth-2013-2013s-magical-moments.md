@@ -2,7 +2,6 @@
 id: 68ytmdx9
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-grand-prix-dallas-fort-worth-2013-2013s-magical-moments
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - 2013's MAGICAL MOMENTS
 published: '2013-12-08'
 column_slug: feature

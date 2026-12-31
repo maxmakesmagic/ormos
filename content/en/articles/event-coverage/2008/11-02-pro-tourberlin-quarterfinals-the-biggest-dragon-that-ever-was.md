@@ -2,7 +2,6 @@
 id: jn3srs3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-quarterfinals-the-biggest-dragon-that-ever-was
 title: 'Pro Tour–Berlin Quarterfinals: The Biggest Dragon that Ever Was'
 published: '2008-11-02'
 column_slug: event-coverage

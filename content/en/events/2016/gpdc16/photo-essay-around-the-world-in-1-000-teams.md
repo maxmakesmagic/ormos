@@ -2,7 +2,6 @@
 id: 7dkehk3p
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/photo-essay-around-the-world-in-1-000-teams
 title: 'Photo Essay: Around the World in 1,000+ Teams'
 published: '2016-03-12'
 column_slug: null

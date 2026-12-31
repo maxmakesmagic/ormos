@@ -2,7 +2,6 @@
 id: pkas71cc
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-10-04'
 column_slug: null

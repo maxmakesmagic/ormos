@@ -2,7 +2,6 @@
 id: dt6gv5te
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-6-pairings-green-bracket
 title: 'Round 6: Pairings (Green Bracket)'
 published: null
 column_slug: null

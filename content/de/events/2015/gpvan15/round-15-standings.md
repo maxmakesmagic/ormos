@@ -2,7 +2,6 @@
 id: w1293zyw
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-02-23'
 column_slug: null

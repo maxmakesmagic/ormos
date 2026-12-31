@@ -2,7 +2,6 @@
 id: 0ya0aqsb
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-round-11-results
 title: Grand Prix Auckland 2012 Round 11 Results
 published: '2012-11-03'
 column_slug: null

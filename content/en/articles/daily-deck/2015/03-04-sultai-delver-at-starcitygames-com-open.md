@@ -2,7 +2,6 @@
 id: cmk65g8w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-04-sultai-delver-at-starcitygames-com-open
 title: Sultai Delver at StarCityGames.com Open
 published: '2015-03-04'
 column_slug: daily-deck

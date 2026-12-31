@@ -2,7 +2,6 @@
 id: ngxjxmh2
 kind: article
 lang: en
-path: /en/articles/uncategorised/2008/08-26-gencon-2008-legacy-championship-top-8-decks
 title: GenCon 2008 Legacy Championship Top 8 Decks
 published: '2008-08-26'
 column_slug: uncategorised

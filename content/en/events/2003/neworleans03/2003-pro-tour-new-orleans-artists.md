@@ -2,7 +2,6 @@
 id: d6fedk95
 kind: event
 lang: en
-path: /en/events/2003/neworleans03/2003-pro-tour-new-orleans-artists
 title: 2003 Pro Tour New Orleans Artists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r0pnqvg1
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-12-feature-match-gubitta-betti
 title: 'Round 12: Feature Match Gubitta - Betti'
 published: null
 column_slug: null

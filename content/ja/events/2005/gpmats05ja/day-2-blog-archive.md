@@ -2,7 +2,6 @@
 id: 2vyrj5kr
 kind: event
 lang: ja
-path: /ja/events/2005/gpmats05ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

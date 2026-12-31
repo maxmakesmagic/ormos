@@ -2,7 +2,6 @@
 id: 7h0zmwxv
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-04-magic-online-store-refund-policy
 title: Magic Online Store Refund Policy
 published: '2014-02-04'
 column_slug: magiconline

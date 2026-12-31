@@ -2,7 +2,6 @@
 id: sgsgxry3
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-06-05'
 column_slug: null

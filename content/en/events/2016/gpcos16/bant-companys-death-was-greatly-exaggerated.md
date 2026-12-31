@@ -2,7 +2,6 @@
 id: 1nrmcx7w
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated
 title: Bant Company’s Death was Greatly Exaggerated
 published: '2016-06-05'
 column_slug: null

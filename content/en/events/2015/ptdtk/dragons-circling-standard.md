@@ -2,7 +2,6 @@
 id: 1n7z9320
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/dragons-circling-standard
 title: Dragons Circling Standard
 published: '2015-04-11'
 column_slug: null

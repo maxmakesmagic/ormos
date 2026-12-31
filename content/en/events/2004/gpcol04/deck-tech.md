@@ -2,7 +2,6 @@
 id: 4fbjzqp8
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/deck-tech
 title: 'Deck Tech:'
 published: null
 column_slug: null

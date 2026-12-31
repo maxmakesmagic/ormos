@@ -2,7 +2,6 @@
 id: 2bbbgz14
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/quarterfinal-william-baby-huey-jensen-vs-neil-reeves
 title: Quarterfinal - William "Baby Huey" Jensen vs. Neil Reeves
 published: null
 column_slug: null

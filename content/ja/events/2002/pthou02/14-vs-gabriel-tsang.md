@@ -2,7 +2,6 @@
 id: 9b3ygyzy
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/14-vs-gabriel-tsang
 title: 'ラウンド 14: 浅原晃 vs. Gabriel Tsang'
 published: null
 column_slug: null

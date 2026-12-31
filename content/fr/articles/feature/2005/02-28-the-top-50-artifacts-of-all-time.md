@@ -2,7 +2,6 @@
 id: rm8q71gq
 kind: article
 lang: fr
-path: /fr/articles/feature/2005/02-28-the-top-50-artifacts-of-all-time
 title: Top 50 des Artefacts
 published: '2005-03-16'
 column_slug: feature

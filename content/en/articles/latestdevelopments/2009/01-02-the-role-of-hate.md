@@ -2,7 +2,6 @@
 id: bpbm5c1a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/01-02-the-role-of-hate
 title: The Role of Hate
 published: '2009-01-02'
 column_slug: latestdevelopments

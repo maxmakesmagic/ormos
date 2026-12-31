@@ -2,7 +2,6 @@
 id: 1bgr34pn
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-29-official-rules
 title: OFFICIAL RULES
 published: '2007-11-29'
 column_slug: feature

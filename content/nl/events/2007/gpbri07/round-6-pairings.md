@@ -2,7 +2,6 @@
 id: d30r0q9r
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

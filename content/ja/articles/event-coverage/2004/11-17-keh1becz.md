@@ -2,7 +2,6 @@
 id: keh1becz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/11-17-keh1becz
 title: 神河物語の世界へようこそ
 published: '2004-11-17'
 column_slug: event-coverage

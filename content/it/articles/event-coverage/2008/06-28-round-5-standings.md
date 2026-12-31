@@ -2,7 +2,6 @@
 id: e3e0e5g8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-5-standings
 title: Round 5 Standings
 published: '2008-06-28'
 column_slug: event-coverage

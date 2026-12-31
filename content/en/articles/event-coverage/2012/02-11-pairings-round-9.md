@@ -2,7 +2,6 @@
 id: wy3g8c1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-pairings-round-9
 title: Pairings Round 9
 published: '2012-02-11'
 column_slug: event-coverage

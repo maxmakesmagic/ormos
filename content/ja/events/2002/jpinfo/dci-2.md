@@ -2,7 +2,6 @@
 id: vhx268ev
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/dci-2
 title: DCI 認定大会の主催者へ重要のお知らせ
 published: '2002-10-13'
 column_slug: null

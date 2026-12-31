@@ -2,7 +2,6 @@
 id: ymz5bq8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-round-11-feature-match-carlos-romao-vs-leonardo-labruna
 title: 'Round 11: Feature Match - Carlos Romão vs. Leonardo Labruna'
 published: '2011-09-18'
 column_slug: event-coverage

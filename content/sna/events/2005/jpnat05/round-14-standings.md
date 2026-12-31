@@ -2,7 +2,6 @@
 id: 9tkr4a05
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9j4fggf3
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-13-feature-match-uli-hoenle-vs-lars-birch
 title: Round 13 Feature Match:Uli Hoenle vs Lars Birch
 published: null
 column_slug: null

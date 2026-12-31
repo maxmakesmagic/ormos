@@ -2,7 +2,6 @@
 id: 8gxhjskj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-8-carlos-gomez-villota-vs-diego-mata
 title: 'Round 8: Carlos Gomez Villota vs. Diego Mata'
 published: '2002-03-23'
 column_slug: event-coverage

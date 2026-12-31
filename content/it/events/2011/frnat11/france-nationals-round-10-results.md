@@ -2,7 +2,6 @@
 id: g12afzsc
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-10-results
 title: 'France Nationals: Round 10 Results'
 published: '2011-07-23'
 column_slug: null

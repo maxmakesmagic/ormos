@@ -2,7 +2,6 @@
 id: chx57vgq
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-14-wallpaper-of-the-week-incinerate
 title: 'Wallpaper of the Week: Incinerate'
 published: '2007-09-14'
 column_slug: arcana

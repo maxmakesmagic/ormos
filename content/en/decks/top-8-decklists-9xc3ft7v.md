@@ -2,7 +2,6 @@
 id: 9xc3ft7v
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-9xc3ft7v
 title: TOP 8 DECKLISTS
 published: 2014-11-30
 event_code: null

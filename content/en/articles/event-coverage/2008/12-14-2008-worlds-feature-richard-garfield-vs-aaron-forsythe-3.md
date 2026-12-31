@@ -2,7 +2,6 @@
 id: 5d6mwcp0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-feature-richard-garfield-vs-aaron-forsythe-3
 title: '2008 Worlds Feature: Richard Garfield vs. Aaron Forsythe'
 published: '2008-12-14'
 column_slug: event-coverage

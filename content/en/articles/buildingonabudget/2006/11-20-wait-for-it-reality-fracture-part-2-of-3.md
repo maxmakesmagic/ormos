@@ -2,7 +2,6 @@
 id: ntthqjyv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/11-20-wait-for-it-reality-fracture-part-2-of-3
 title: Wait for it.... (Reality Fracture Part 2 of 3)
 published: '2006-11-20'
 column_slug: buildingonabudget

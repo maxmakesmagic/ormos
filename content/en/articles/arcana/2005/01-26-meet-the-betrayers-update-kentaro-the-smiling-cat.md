@@ -2,7 +2,6 @@
 id: gxtf2tnj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-26-meet-the-betrayers-update-kentaro-the-smiling-cat
 title: 'Meet the Betrayers Update: Kentaro, the Smiling Cat'
 published: '2005-01-26'
 column_slug: arcana

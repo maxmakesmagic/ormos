@@ -2,7 +2,6 @@
 id: cnv69f5a
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-8-sean-buckley-vs-william-huey-jensen
 title: 'Round 8: Sean Buckley vs. William "Huey" Jensen'
 published: null
 column_slug: null

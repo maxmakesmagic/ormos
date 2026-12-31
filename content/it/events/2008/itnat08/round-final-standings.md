@@ -2,7 +2,6 @@
 id: q8xhe3x0
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-final-standings
 title: Round Final Standings
 published: null
 column_slug: null

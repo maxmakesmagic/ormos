@@ -2,7 +2,6 @@
 id: 50zcnfhc
 kind: deck
 lang: en
-path: /en/decks/mol76724-50zcnfhc
 title: Magic Online Premiere Event Top 8 Decklists (mol76724)
 published: null
 event_code: null

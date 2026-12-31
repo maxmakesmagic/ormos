@@ -2,7 +2,6 @@
 id: hrn4sswj
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-17-round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

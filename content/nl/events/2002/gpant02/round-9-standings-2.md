@@ -2,7 +2,6 @@
 id: h8gzsb39
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-9-standings-2
 title: Round 9 Standings
 published: null
 column_slug: null

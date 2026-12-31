@@ -2,7 +2,6 @@
 id: apahb45z
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-10-pairings
 title: Round 10 Pairings
 published: '2015-10-25'
 column_slug: null

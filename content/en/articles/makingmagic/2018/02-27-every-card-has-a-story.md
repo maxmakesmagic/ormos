@@ -2,7 +2,6 @@
 id: 2wtp03hk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/02-27-every-card-has-a-story
 title: Every Card Has a Story
 published: '2018-02-27'
 column_slug: makingmagic

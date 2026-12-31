@@ -2,7 +2,6 @@
 id: akgfrs3b
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/03-10-card-list
 title: 'Magic Online Treasure Chests: March 10, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

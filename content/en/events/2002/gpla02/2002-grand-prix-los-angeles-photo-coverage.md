@@ -2,7 +2,6 @@
 id: rdfsz308
 kind: event
 lang: en
-path: /en/events/2002/gpla02/2002-grand-prix-los-angeles-photo-coverage
 title: 2002 Grand Prix Los Angeles Photo Coverage
 published: null
 column_slug: null

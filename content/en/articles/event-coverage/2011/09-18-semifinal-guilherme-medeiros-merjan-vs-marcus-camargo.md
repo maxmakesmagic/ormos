@@ -2,7 +2,6 @@
 id: 834fq9vj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-semifinal-guilherme-medeiros-merjan-vs-marcus-camargo
 title: Semifinal - Guilherme Medeiros Merjan vs. Marcus Camargo
 published: '2011-09-18'
 column_slug: event-coverage

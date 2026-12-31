@@ -2,7 +2,6 @@
 id: 61sevpfr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2009/06-17-duels-of-the-planeswalkers-update
 title: Duels of the Planeswalkers Update
 published: '2009-06-17'
 column_slug: uncategorised

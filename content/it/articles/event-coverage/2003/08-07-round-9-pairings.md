@@ -2,7 +2,6 @@
 id: m4jpz472
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-round-9-pairings
 title: Round 9 Pairings
 published: '2003-08-07'
 column_slug: event-coverage

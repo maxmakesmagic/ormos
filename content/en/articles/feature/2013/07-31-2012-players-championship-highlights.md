@@ -2,7 +2,6 @@
 id: 21wqza6d
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-2012-players-championship-highlights
 title: 2012 Players Championship Highlights
 published: '2013-07-31'
 column_slug: feature

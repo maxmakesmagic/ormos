@@ -2,7 +2,6 @@
 id: 7nhq78f1
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-25-a-fetching-look-at-fate-reforged
 title: A Fetching Look at Fate Reforged
 published: '2014-12-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: psk2fsp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-day-1-country-breakdown-blue-bracket
 title: Day 1 Country Breakdown (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

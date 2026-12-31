@@ -2,7 +2,6 @@
 id: z407e78q
 kind: event
 lang: en
-path: /en/events/2017/2017wc/friday-video-highlights
 title: Friday Video Highlights
 published: '2017-10-06'
 column_slug: null

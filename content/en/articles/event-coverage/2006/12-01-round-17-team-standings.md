@@ -2,7 +2,6 @@
 id: 6ap7the2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-17-team-standings
 title: Round 17 Team Standings
 published: '2006-12-01'
 column_slug: event-coverage

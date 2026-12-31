@@ -2,7 +2,6 @@
 id: 57s0janw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-13-final-standings
 title: Final Standings
 published: '2003-07-13'
 column_slug: event-coverage

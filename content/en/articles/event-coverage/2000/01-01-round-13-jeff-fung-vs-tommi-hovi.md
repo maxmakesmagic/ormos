@@ -2,7 +2,6 @@
 id: p22jzq4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-jeff-fung-vs-tommi-hovi
 title: 'Round 13: Jeff Fung vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

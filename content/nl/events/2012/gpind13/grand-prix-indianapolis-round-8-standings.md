@@ -2,7 +2,6 @@
 id: f8hyxpg5
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-8-standings
 title: Grand Prix Indianapolis Round 8 Standings
 published: '2012-12-22'
 column_slug: null

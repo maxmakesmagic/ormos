@@ -2,7 +2,6 @@
 id: 0saykr3b
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-10-black-standings
 title: Grand Prix Paris Round 10 Black Standings
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 55rnzh24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-24-magic-the-gathering-2
 title: '| MAGIC: THE GATHERING'
 published: '2010-11-24'
 column_slug: event-coverage

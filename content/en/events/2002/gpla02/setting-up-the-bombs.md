@@ -2,7 +2,6 @@
 id: 9snz0ee9
 kind: event
 lang: en
-path: /en/events/2002/gpla02/setting-up-the-bombs
 title: Setting up the Bombs
 published: null
 column_slug: null

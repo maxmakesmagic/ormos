@@ -2,7 +2,6 @@
 id: 1hd77mxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-round-3-hat-trick
 title: 'Round 3: Hat Trick'
 published: '2009-02-27'
 column_slug: event-coverage

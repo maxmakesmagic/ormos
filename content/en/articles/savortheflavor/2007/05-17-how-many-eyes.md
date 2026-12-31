@@ -2,7 +2,6 @@
 id: mwjd44rv
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/05-17-how-many-eyes
 title: How Many Eyes?
 published: '2007-05-17'
 column_slug: savortheflavor

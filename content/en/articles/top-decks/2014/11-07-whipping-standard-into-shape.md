@@ -2,7 +2,6 @@
 id: 5bwg0m72
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/11-07-whipping-standard-into-shape
 title: Whipping Standard into Shape
 published: '2014-11-07'
 column_slug: top-decks

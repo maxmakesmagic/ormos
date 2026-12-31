@@ -2,7 +2,6 @@
 id: mhzke8tf
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-1-standings
 title: '2009 World Championships: Round 1 Standings'
 published: '2009-11-14'
 column_slug: null

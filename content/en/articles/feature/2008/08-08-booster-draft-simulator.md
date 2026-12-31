@@ -2,7 +2,6 @@
 id: nm0s8xa1
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-booster-draft-simulator
 title: Booster Draft Simulator
 published: '2008-08-08'
 column_slug: feature

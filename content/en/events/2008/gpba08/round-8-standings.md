@@ -2,7 +2,6 @@
 id: w0hzd352
 kind: event
 lang: en
-path: /en/events/2008/gpba08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

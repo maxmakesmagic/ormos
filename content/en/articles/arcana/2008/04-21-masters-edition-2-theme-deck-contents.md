@@ -2,7 +2,6 @@
 id: hd6rmfdj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-21-masters-edition-2-theme-deck-contents
 title: Masters Edition 2 Theme Deck Contents
 published: '2008-04-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: srmby479
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-07-live-coverage-of-2005-grand-prix-osaka-12
 title: Live Coverage of 2005 Grand Prix Osaka
 published: '2005-01-07'
 column_slug: event-coverage

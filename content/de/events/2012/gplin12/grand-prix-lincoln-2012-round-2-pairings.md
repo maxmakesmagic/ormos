@@ -2,7 +2,6 @@
 id: ggqmaz7z
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-2-pairings
 title: Grand Prix Lincoln 2012 - Round 2 Pairings
 published: '2012-02-18'
 column_slug: null

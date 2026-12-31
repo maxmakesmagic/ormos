@@ -2,7 +2,6 @@
 id: dv2k2vgw
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-14-4-reid-duke-temur-energy-vs-11-kelvin-chew-ub-control
 title: 'Round 14: (4) Reid Duke (Temur Energy) vs. (11) Kelvin Chew (UB Control)'
 published: '2017-10-07'
 column_slug: null

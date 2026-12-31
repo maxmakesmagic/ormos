@@ -2,7 +2,6 @@
 id: 10xh37dq
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-05-join-the-magic-extra-life-team
 title: Join the Magic Extra Life Team!
 published: '2015-08-05'
 column_slug: feature

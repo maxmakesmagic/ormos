@@ -2,7 +2,6 @@
 id: e2e6x5jr
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-3-pairings
 title: Grand Prix Singapore 05 - Round 3 Pairings
 published: null
 column_slug: null

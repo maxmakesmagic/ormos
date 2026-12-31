@@ -2,7 +2,6 @@
 id: 0tdnhzcc
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-27-2017-gp-and-rptq-promos
 title: 2017 GP and RPTQ Promos
 published: '2016-10-27'
 column_slug: organized-play

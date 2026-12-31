@@ -2,7 +2,6 @@
 id: q8v19e4h
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/03-27-right-place-wrong-time-2
 title: Right Place, Wrong Time
 published: '2002-03-27'
 column_slug: uncommonknowledge

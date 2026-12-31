@@ -2,7 +2,6 @@
 id: 96xsr1mm
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-10-standings
 title: Pro Tour–Berlin Round 10 Standings
 published: null
 column_slug: null

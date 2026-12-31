@@ -2,7 +2,6 @@
 id: h8zefzfq
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-30-to-the-air-a-true-modern-master
 title: To the Air! A True Modern Master
 published: '2013-05-30'
 column_slug: top-decks

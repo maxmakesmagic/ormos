@@ -2,7 +2,6 @@
 id: 4akx0pp0
 kind: event
 lang: de
-path: /de/events/2012/gpsj12/grand-prix-san-jose-round-14-pairings
 title: Grand Prix San Jose Round 14 Pairings
 published: '2012-10-14'
 column_slug: null

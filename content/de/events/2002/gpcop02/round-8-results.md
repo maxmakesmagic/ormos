@@ -2,7 +2,6 @@
 id: 4amf9sbz
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a1w9nnsv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/05-24-not-quite-to-the-mazes-end
 title: Not Quite To the Maze's End
 published: '2013-05-24'
 column_slug: theweekthatwas

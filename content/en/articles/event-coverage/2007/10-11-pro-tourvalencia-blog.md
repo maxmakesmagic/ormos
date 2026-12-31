@@ -2,7 +2,6 @@
 id: t2a77mm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-11-pro-tourvalencia-blog
 title: Pro Tour–Valencia Blog
 published: '2007-10-11'
 column_slug: event-coverage

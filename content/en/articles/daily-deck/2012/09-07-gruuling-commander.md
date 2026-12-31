@@ -2,7 +2,6 @@
 id: 5p58bpa7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-07-gruuling-commander
 title: Gruuling Commander
 published: '2012-09-07'
 column_slug: daily-deck

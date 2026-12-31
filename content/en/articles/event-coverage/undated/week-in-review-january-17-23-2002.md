@@ -2,7 +2,6 @@
 id: fnfrgfes
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-january-17-23-2002
 title: 'Week In Review: January 17 - 23, 2002'
 published: null
 column_slug: event-coverage

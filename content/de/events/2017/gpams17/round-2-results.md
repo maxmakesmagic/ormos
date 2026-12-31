@@ -2,7 +2,6 @@
 id: bbk9j99a
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-06-03'
 column_slug: null

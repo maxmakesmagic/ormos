@@ -2,7 +2,6 @@
 id: 35xbj7r9
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-06-29'
 column_slug: feature

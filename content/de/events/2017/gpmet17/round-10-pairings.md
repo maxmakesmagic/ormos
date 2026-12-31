@@ -2,7 +2,6 @@
 id: cak2w4nz
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-08-27'
 column_slug: null

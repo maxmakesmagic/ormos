@@ -2,7 +2,6 @@
 id: wpytx439
 kind: event
 lang: en
-path: /en/events/2017/gpshi17/fact-sheet-grand-prix-shizuoka-2017-fact-sheet
 title: FACT SHEET GRAND PRIX SHIZUOKA 2017 FACT SHEET
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h7aryyks
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-5-results-blue-bracket
 title: Round 5 Results (Blue Bracket)
 published: null
 column_slug: null

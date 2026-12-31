@@ -2,7 +2,6 @@
 id: 7x37eehp
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

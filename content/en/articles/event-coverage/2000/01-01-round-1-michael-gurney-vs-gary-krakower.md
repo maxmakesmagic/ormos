@@ -2,7 +2,6 @@
 id: jgmk2rdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-michael-gurney-vs-gary-krakower
 title: 'Round 1: Michael Gurney vs. Gary Krakower'
 published: '2000-01-01'
 column_slug: event-coverage

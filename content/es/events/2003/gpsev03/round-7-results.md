@@ -2,7 +2,6 @@
 id: km53pb6y
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

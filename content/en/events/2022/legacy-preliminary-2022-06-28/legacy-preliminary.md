@@ -2,7 +2,6 @@
 id: myaxzytm
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-06-28/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-06-28'
 column_slug: null

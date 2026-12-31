@@ -2,7 +2,6 @@
 id: 6h98t6x4
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-1-round-2-pairings
 title: '1999 Magic: The Gathering World ChampionshipsDay 1 Round 2 Pairings'
 published: null
 column_slug: event-coverage

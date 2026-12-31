@@ -2,7 +2,6 @@
 id: nfcmhc04
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-20-pauper-challenge-79012409
 title: 'Pauper Challenge #79012409'
 published: '2009-12-20'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: bmeaty8y
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphama06/day-2-player-list-team-roster
 title: Day 2 Player List / Team Roster
 published: null
 column_slug: null

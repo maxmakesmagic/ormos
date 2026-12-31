@@ -2,7 +2,6 @@
 id: vq5hpy19
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/09-18-heliod-god-of-the-sun
 title: Heliod, God of the Sun
 published: '2013-09-18'
 column_slug: wallpapers

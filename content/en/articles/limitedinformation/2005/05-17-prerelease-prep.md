@@ -2,7 +2,6 @@
 id: aj5ty593
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/05-17-prerelease-prep
 title: Prerelease Prep
 published: '2005-05-17'
 column_slug: limitedinformation

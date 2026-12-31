@@ -2,7 +2,6 @@
 id: h3enk7kc
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/04-14-mirage-block-sealed-deck-tournament-i
 title: Mirage Block Sealed Deck Tournament I
 published: '2010-04-14'
 column_slug: magiconline

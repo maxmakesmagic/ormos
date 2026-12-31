@@ -2,7 +2,6 @@
 id: emmdtw8m
 kind: article
 lang: en
-path: /en/articles/how-to-build/2019/08-20-personalizing-commander-2019-merciless-rage
 title: 'Personalizing Commander 2019: Merciless Rage'
 published: '2019-08-20'
 column_slug: how-to-build

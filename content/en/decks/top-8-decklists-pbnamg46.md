@@ -2,7 +2,6 @@
 id: pbnamg46
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-pbnamg46
 title: Top 8 Decklists
 published: 2015-05-03
 event_code: null

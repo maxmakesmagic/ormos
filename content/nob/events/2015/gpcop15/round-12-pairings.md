@@ -2,7 +2,6 @@
 id: cmd76rxd
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-06-21'
 column_slug: null

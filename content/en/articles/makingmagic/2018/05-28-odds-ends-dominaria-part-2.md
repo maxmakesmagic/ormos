@@ -2,7 +2,6 @@
 id: 932rev7e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/05-28-odds-ends-dominaria-part-2
 title: 'Odds & Ends: Dominaria, Part 2'
 published: '2018-05-28'
 column_slug: makingmagic

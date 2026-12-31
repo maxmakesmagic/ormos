@@ -2,7 +2,6 @@
 id: swbwchfn
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-06-how-to-build-with-white
 title: How to Build with White
 published: '2016-12-06'
 column_slug: feature

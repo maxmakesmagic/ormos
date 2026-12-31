@@ -2,7 +2,6 @@
 id: hz8z1ph5
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-8-results-3
 title: Round 8 Results
 published: null
 column_slug: null

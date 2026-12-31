@@ -2,7 +2,6 @@
 id: 3m39dm3k
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/09-19-top-5-wackiest-cards-from-ixalan
 title: Top 5 Wackiest Cards from Ixalan
 published: '2017-09-19'
 column_slug: how-to-build

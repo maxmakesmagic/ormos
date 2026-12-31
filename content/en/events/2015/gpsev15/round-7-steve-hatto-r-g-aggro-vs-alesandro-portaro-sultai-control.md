@@ -2,7 +2,6 @@
 id: pvkcbqg0
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/round-7-steve-hatto-r-g-aggro-vs-alesandro-portaro-sultai-control
 title: 'Round 7: Steve Hatto (R/G Aggro) vs. Alesandro Portaro (Sultai Control)'
 published: '2015-02-14'
 column_slug: null

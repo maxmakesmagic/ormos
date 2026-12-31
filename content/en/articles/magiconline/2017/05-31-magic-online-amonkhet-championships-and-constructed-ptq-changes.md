@@ -2,7 +2,6 @@
 id: 2jrfxz62
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-31-magic-online-amonkhet-championships-and-constructed-ptq-changes
 title: Magic Online Amonkhet Championships and Constructed PTQ Changes
 published: '2017-05-31'
 column_slug: magiconline

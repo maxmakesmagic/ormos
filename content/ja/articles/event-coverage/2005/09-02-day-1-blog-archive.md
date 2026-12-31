@@ -2,7 +2,6 @@
 id: yhthqva6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/09-02-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2005-09-02'
 column_slug: event-coverage

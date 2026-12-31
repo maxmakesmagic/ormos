@@ -2,7 +2,6 @@
 id: edrzymhq
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/02-06-modern-love
 title: Modern Love
 published: '2014-02-06'
 column_slug: perilous-research

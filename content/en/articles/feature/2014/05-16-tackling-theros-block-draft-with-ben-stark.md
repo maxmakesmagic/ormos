@@ -2,7 +2,6 @@
 id: zvm25njd
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-tackling-theros-block-draft-with-ben-stark
 title: TACKLING THEROS BLOCK DRAFT WITH BEN STARK
 published: '2014-05-16'
 column_slug: feature

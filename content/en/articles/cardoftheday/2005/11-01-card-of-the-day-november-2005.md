@@ -2,7 +2,6 @@
 id: c7xhc1k8
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/11-01-card-of-the-day-november-2005
 title: Card of the Day - November, 2005
 published: '2005-11-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: tq1fpeez
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/09-19-playing-gods
 title: Playing Gods
 published: '2013-09-19'
 column_slug: top-decks

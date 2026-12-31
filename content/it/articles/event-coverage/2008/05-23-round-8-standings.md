@@ -2,7 +2,6 @@
 id: qq8kpzm5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-8-standings
 title: Round 8 Standings
 published: '2008-05-23'
 column_slug: event-coverage

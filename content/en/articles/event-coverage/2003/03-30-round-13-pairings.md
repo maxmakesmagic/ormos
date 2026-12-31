@@ -2,7 +2,6 @@
 id: mb6k43k8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-13-pairings
 title: Round 13 Pairings
 published: '2003-03-30'
 column_slug: event-coverage

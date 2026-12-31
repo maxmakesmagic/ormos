@@ -2,7 +2,6 @@
 id: 2mqp3yhb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/10-31-selesnya-united-tokens-on-my-table
 title: 'Selesnya United: Tokens On My Table'
 published: '2005-10-31'
 column_slug: buildingonabudget

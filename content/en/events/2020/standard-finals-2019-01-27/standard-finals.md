@@ -2,7 +2,6 @@
 id: nnxqtzyq
 kind: event
 lang: en
-path: /en/events/2020/standard-finals-2019-01-27/standard-finals
 title: Standard Finals
 published: '2019-01-27'
 column_slug: null

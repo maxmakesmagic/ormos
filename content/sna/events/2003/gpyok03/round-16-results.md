@@ -2,7 +2,6 @@
 id: gwwsb8hw
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

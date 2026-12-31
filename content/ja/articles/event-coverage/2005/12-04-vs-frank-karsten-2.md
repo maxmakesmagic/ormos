@@ -2,7 +2,6 @@
 id: yjjsbvch
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-04-vs-frank-karsten-2
 title: '決勝: 森 勝洋(東京) vs. Frank Karsten(オランダ)'
 published: '2005-12-04'
 column_slug: event-coverage

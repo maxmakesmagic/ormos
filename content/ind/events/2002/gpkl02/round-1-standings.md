@@ -2,7 +2,6 @@
 id: rnwn4jzg
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

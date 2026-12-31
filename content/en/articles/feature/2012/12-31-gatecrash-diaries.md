@@ -2,7 +2,6 @@
 id: dxve6dts
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-31-gatecrash-diaries
 title: Gatecrash Diaries
 published: '2012-12-31'
 column_slug: feature

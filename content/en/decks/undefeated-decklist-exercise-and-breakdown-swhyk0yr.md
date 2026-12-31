@@ -2,7 +2,6 @@
 id: swhyk0yr
 kind: deck
 lang: en
-path: /en/decks/undefeated-decklist-exercise-and-breakdown-swhyk0yr
 title: Undefeated Decklist Exercise and Breakdown
 published: 2016-03-13
 event_code: null

@@ -2,7 +2,6 @@
 id: smf54bpp
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-14-magic-academy-status-report
 title: Magic Academy Status Report
 published: '2006-10-14'
 column_slug: feature

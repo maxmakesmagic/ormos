@@ -2,7 +2,6 @@
 id: 115w3fpa
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/live-coverage-of-2003-pro-tour-yokohama
 title: Live Coverage of 2003 Pro Tour Yokohama
 published: '2003-05-09'
 column_slug: null

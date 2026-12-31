@@ -2,7 +2,6 @@
 id: tyhfn3hr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-15-doran-rock
 title: Doran Rock
 published: '2010-09-15'
 column_slug: daily-deck

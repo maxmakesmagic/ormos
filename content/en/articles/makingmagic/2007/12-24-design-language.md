@@ -2,7 +2,6 @@
 id: rarv86nb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/12-24-design-language
 title: Design Language
 published: '2007-12-24'
 column_slug: makingmagic

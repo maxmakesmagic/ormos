@@ -2,7 +2,6 @@
 id: y7mkgmma
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-05-inside-ethans-head
 title: Inside Ethan's Head
 published: '2014-05-05'
 column_slug: arcana

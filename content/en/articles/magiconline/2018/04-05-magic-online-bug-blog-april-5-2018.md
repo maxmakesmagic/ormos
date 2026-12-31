@@ -2,7 +2,6 @@
 id: qw1frfyx
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/04-05-magic-online-bug-blog-april-5-2018
 title: Magic Online Bug Blog April 5, 2018
 published: '2018-04-05'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: j8rb2d6w
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/jin-okamoto-vs-daniel-zink
 title: '決勝: Jin Okamoto vs. Daniel Zink'
 published: null
 column_slug: null

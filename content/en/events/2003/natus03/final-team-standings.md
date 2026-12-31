@@ -2,7 +2,6 @@
 id: 7st4g1mj
 kind: event
 lang: en
-path: /en/events/2003/natus03/final-team-standings
 title: Final Team Standings
 published: null
 column_slug: null

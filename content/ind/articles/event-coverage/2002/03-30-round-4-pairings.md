@@ -2,7 +2,6 @@
 id: ta9qsttc
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-4-pairings
 title: Round 4 Pairings
 published: '2002-03-30'
 column_slug: event-coverage

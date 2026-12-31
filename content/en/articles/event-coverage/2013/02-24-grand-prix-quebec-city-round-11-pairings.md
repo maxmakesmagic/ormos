@@ -2,7 +2,6 @@
 id: dy79swh0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-24-grand-prix-quebec-city-round-11-pairings
 title: Grand Prix Quebec City Round 11 Pairings
 published: '2013-02-24'
 column_slug: event-coverage

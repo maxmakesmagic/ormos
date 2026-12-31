@@ -2,7 +2,6 @@
 id: jf070v68
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-13-grand-prixoakland-round-9-results
 title: 'Grand Prix–Oakland: Round 9 Results'
 published: '2010-02-13'
 column_slug: event-coverage

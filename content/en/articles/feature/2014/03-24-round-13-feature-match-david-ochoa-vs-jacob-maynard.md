@@ -2,7 +2,6 @@
 id: mcjphrpd
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-round-13-feature-match-david-ochoa-vs-jacob-maynard
 title: ROUND 13 FEATURE MATCH - DAVID OCHOA VS. JACOB MAYNARD
 published: '2014-03-24'
 column_slug: feature

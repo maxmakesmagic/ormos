@@ -2,7 +2,6 @@
 id: c4xdmerx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-05-grand-prix-lille-winner-richard-parker
 title: Grand Prix Lille Winner - Richard Parker
 published: '2012-03-05'
 column_slug: daily-deck

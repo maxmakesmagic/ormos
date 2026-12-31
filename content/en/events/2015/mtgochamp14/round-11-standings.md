@@ -2,7 +2,6 @@
 id: mqqrspdz
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-05-16'
 column_slug: null

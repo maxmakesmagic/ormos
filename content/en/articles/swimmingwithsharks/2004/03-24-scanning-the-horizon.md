@@ -2,7 +2,6 @@
 id: nz13kgpa
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/03-24-scanning-the-horizon
 title: Scanning the Horizon
 published: '2004-03-24'
 column_slug: swimmingwithsharks

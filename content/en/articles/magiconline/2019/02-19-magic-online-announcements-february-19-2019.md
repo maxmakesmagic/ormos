@@ -2,7 +2,6 @@
 id: e02zpgrb
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/02-19-magic-online-announcements-february-19-2019
 title: Magic Online Announcements, February 19, 2019
 published: '2019-02-19'
 column_slug: magiconline

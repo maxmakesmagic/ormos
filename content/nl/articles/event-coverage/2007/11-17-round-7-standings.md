@@ -2,7 +2,6 @@
 id: fqntt7gw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-7-standings
 title: Round 7 Standings
 published: '2007-11-17'
 column_slug: event-coverage

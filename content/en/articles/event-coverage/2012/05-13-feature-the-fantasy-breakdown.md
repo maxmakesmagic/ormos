@@ -2,7 +2,6 @@
 id: 8ptw24j3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-13-feature-the-fantasy-breakdown
 title: 'Feature: The Fantasy Breakdown'
 published: '2012-05-13'
 column_slug: event-coverage

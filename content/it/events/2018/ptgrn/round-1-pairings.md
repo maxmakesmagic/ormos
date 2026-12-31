@@ -2,7 +2,6 @@
 id: h46dp6v5
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-1-pairings
 title: Round 1 Pairings
 published: '2018-11-07'
 column_slug: null

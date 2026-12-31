@@ -2,7 +2,6 @@
 id: jg8keprg
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-11-11/standard-daily
 title: Standard Daily
 published: '2014-11-11'
 column_slug: null

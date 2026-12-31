@@ -2,7 +2,6 @@
 id: yab1yyam
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-22-standard-premier-115497110
 title: 'Standard Premier #115497110'
 published: '2010-04-22'
 column_slug: magic-online-results

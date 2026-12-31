@@ -2,7 +2,6 @@
 id: gc0081dp
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/2010-pro-toursan-diego-standings-by-format
 title: '2010 Pro Tour–San Diego: Standings by Format'
 published: '2010-02-20'
 column_slug: null

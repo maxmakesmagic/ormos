@@ -2,7 +2,6 @@
 id: 2c9yhnf8
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-26-dragons-of-tarkir-ptq-lubbock
 title: Dragons of Tarkir PTQ Lubbock
 published: '2015-02-26'
 column_slug: ptq-top-8-decklists

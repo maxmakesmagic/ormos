@@ -2,7 +2,6 @@
 id: qbwyfe7n
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/quarterfinals-round-up
 title: QUARTERFINALS ROUND-UP
 published: '2014-10-26'
 column_slug: null

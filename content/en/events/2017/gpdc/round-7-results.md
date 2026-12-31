@@ -2,7 +2,6 @@
 id: bhjj8hwt
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-09-02'
 column_slug: null

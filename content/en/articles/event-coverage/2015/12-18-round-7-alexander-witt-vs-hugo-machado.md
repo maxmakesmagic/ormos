@@ -2,7 +2,6 @@
 id: fb3tb2b9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-alexander-witt-vs-hugo-machado
 title: 'Round 7: Alexander Witt vs. Hugo Machado'
 published: '2015-12-18'
 column_slug: event-coverage

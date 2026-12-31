@@ -2,7 +2,6 @@
 id: nrdf0xsb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/04-08-timeward-bound
 title: Timeward Bound
 published: '2010-04-08'
 column_slug: from-the-lab

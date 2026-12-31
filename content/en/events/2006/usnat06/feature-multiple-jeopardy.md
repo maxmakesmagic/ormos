@@ -2,7 +2,6 @@
 id: was4p56m
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-multiple-jeopardy
 title: 'Feature: Multiple Jeopardy'
 published: null
 column_slug: null

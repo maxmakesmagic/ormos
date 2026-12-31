@@ -2,7 +2,6 @@
 id: y31r8vnm
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/y31r8vnm
 title: アマチュア選手権予選ラウンド総括
 published: null
 column_slug: null

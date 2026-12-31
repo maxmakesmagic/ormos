@@ -2,7 +2,6 @@
 id: p091v7fq
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-8-pairings
 title: 'Grand-Prix Kobe: Round 8 Pairings'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f9metg53
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/2012/02-24-world-magic-cup-qualifier-list
 title: World Magic Cup Qualifier List
 published: '2012-02-24'
 column_slug: event-coverage

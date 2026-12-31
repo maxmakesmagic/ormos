@@ -2,7 +2,6 @@
 id: 9ds3ktvs
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/10-17-mirage-black-text-quiz
 title: Mirage Black Text Quiz
 published: '2005-10-17'
 column_slug: buildingonabudget

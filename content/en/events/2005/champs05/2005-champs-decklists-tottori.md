@@ -2,7 +2,6 @@
 id: nz5vnams
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-tottori
 title: '2005 Champs Decklists: Tottori'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zn4rsktj
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2020-06-06/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-06-06'
 column_slug: null

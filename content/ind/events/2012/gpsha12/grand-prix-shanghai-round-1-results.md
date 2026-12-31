@@ -2,7 +2,6 @@
 id: pcnrhr9q
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-1-results
 title: Grand Prix Shanghai Round 1 Results
 published: '2012-07-28'
 column_slug: null

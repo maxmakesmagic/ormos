@@ -2,7 +2,6 @@
 id: yxmdr3dz
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-03-14'
 column_slug: null

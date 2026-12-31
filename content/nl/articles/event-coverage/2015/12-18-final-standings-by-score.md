@@ -2,7 +2,6 @@
 id: 6pc18pda
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-18-final-standings-by-score
 title: Final Standings by Score
 published: '2015-12-18'
 column_slug: event-coverage

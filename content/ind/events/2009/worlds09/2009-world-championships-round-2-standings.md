@@ -2,7 +2,6 @@
 id: 161a13dh
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-2-standings
 title: '2009 World Championships: Round 2 Standings'
 published: '2009-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v78hjsyz
 kind: event
 lang: en
-path: /en/events/2004/brussels04/grand-prix-brussels-3
 title: Grand Prix - Brussels
 published: '2004-03-04'
 column_slug: null

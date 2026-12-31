@@ -2,7 +2,6 @@
 id: 3nnxfbs3
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2014-11-14/vintage-daily
 title: Vintage Daily
 published: '2014-11-14'
 column_slug: null

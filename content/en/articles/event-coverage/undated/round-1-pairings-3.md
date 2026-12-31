@@ -2,7 +2,6 @@
 id: 9wz7b017
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-pairings-3
 title: Round 1 Pairings
 published: null
 column_slug: event-coverage

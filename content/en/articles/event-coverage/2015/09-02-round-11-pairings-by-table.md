@@ -2,7 +2,6 @@
 id: dbxwc9mg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-pairings-by-table
 title: Round 11 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c8gfggbr
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-01-ask-the-pro-april
 title: 'Ask the Pro: April'
 published: '2007-04-01'
 column_slug: feature

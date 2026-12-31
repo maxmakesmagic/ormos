@@ -2,7 +2,6 @@
 id: 6bcgn2mv
 kind: event
 lang: en
-path: /en/events/2003/natcan03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

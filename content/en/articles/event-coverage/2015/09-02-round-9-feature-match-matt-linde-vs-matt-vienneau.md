@@ -2,7 +2,6 @@
 id: w9nrnmw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-feature-match-matt-linde-vs-matt-vienneau
 title: 'Round 9 Feature Match: Matt Linde vs. Matt Vienneau'
 published: '2015-09-02'
 column_slug: event-coverage

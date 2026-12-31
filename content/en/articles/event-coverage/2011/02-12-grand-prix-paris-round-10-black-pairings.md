@@ -2,7 +2,6 @@
 id: egsttbkp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-10-black-pairings
 title: Grand Prix Paris Round 10 Black Pairings
 published: '2011-02-12'
 column_slug: event-coverage

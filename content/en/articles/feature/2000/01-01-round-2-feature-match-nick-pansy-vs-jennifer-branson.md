@@ -2,7 +2,6 @@
 id: sfat21y7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-feature-match-nick-pansy-vs-jennifer-branson
 title: Round 2 Feature Match - Nick Pansy vs. Jennifer Branson
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xwdq2pbf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/08-08-developing-predators
 title: Developing Predators
 published: '2014-08-08'
 column_slug: latestdevelopments

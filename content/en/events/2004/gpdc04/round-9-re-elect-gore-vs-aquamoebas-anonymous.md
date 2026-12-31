@@ -2,7 +2,6 @@
 id: dgzxzyav
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-9-re-elect-gore-vs-aquamoebas-anonymous
 title: 'Round 9: Re-Elect Gore vs. Aquamoebas Anonymous'
 published: null
 column_slug: null

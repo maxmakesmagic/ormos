@@ -2,7 +2,6 @@
 id: 1yb4d3rs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-gateway-semifinals-peter-szigeti-vs-kamiel-cornelissen
 title: 'Gateway Semifinals: Peter Szigeti vs. Kamiel Cornelissen'
 published: '2002-11-08'
 column_slug: event-coverage

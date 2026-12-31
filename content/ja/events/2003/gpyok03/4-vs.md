@@ -2,7 +2,6 @@
 id: 1fwcdda0
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/4-vs
 title: 'ラウンド 4: 中村修平 vs.大礒正嗣'
 published: null
 column_slug: null

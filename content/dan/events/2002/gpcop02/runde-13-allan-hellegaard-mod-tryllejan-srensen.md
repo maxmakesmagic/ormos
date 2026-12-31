@@ -2,7 +2,6 @@
 id: e37hk7tf
 kind: event
 lang: dan
-path: /dan/events/2002/gpcop02/runde-13-allan-hellegaard-mod-tryllejan-srensen
 title: 'Runde 13: Allan Hellegaard mod ''Trylle''Jan Sørensen'
 published: null
 column_slug: null

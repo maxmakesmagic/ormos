@@ -2,7 +2,6 @@
 id: 8e1b3v0n
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-11-21'
 column_slug: null

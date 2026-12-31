@@ -2,7 +2,6 @@
 id: 3kf1hsr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-round-5-feature-match-shaun-mclaren-vs-ricardo-sanchez
 title: Round 5 Feature Match – Shaun McLaren vs. Ricardo Sanchez
 published: '2014-05-10'
 column_slug: event-coverage

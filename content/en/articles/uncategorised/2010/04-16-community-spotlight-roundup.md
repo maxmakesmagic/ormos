@@ -2,7 +2,6 @@
 id: rk1vmpvf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/04-16-community-spotlight-roundup
 title: 'Community Spotlight: Roundup!'
 published: '2010-04-16'
 column_slug: uncategorised

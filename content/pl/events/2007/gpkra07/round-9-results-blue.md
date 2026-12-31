@@ -2,7 +2,6 @@
 id: s5842e5f
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-9-results-blue
 title: Round 9 Results (Blue)
 published: null
 column_slug: null

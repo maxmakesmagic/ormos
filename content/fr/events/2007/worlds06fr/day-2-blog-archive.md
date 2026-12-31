@@ -2,7 +2,6 @@
 id: q8bf9q8e
 kind: event
 lang: fr
-path: /fr/events/2007/worlds06fr/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

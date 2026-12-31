@@ -2,7 +2,6 @@
 id: 4mxnnamh
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-23-the-making-of-number-ten
 title: The Making of Number Ten
 published: '2007-07-23'
 column_slug: feature

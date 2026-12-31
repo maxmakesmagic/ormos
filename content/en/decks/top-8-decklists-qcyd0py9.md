@@ -2,7 +2,6 @@
 id: qcyd0py9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-qcyd0py9
 title: TOP 8 DECKLISTS
 published: 2014-08-24
 event_code: null

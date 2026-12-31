@@ -2,7 +2,6 @@
 id: jay5ry8t
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/04-22-mythic-championship-ii-london-preview
 title: Mythic Championship II – London Preview
 published: '2019-04-22'
 column_slug: competitive-gaming

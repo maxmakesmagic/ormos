@@ -2,7 +2,6 @@
 id: ssg6axbz
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-standard-deck-lists-g-l
 title: 'Pro Tour–San Diego Standard Deck Lists: G-L'
 published: '2010-02-21'
 column_slug: null

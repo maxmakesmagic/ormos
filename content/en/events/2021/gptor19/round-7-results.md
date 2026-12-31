@@ -2,7 +2,6 @@
 id: 2c3f81v0
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-7-results
 title: Round 7 Results
 published: '2019-02-07'
 column_slug: null

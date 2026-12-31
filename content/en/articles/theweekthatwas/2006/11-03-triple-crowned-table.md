@@ -2,7 +2,6 @@
 id: nvcz7pqa
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/11-03-triple-crowned-table
 title: Triple Crowned Table
 published: '2006-11-03'
 column_slug: theweekthatwas

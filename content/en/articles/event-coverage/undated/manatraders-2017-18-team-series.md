@@ -2,7 +2,6 @@
 id: ktf5qf04
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/manatraders-2017-18-team-series
 title: ManaTraders | 2017-18 Team Series
 published: null
 column_slug: event-coverage

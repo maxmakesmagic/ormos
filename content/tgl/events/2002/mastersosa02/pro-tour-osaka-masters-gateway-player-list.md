@@ -2,7 +2,6 @@
 id: 0kvgy3st
 kind: event
 lang: tgl
-path: /tgl/events/2002/mastersosa02/pro-tour-osaka-masters-gateway-player-list
 title: Pro Tour Osaka Masters Gateway Player List
 published: null
 column_slug: null

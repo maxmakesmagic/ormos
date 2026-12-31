@@ -2,7 +2,6 @@
 id: 1n4zwtst
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-2-william-jensen-and-chris-pikula
 title: 'Draft 2: William Jensen and Chris Pikula'
 published: null
 column_slug: null

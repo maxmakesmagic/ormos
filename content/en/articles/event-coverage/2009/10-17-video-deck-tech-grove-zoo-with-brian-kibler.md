@@ -2,7 +2,6 @@
 id: tq1df30q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-video-deck-tech-grove-zoo-with-brian-kibler
 title: 'Video Deck Tech: Grove Zoo with Brian Kibler'
 published: '2009-10-17'
 column_slug: event-coverage

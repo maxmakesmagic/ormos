@@ -2,7 +2,6 @@
 id: 0g95jveh
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-final-standings
 title: 2011 Spain National Championship - Round Final Standings
 published: '2011-08-14'
 column_slug: null

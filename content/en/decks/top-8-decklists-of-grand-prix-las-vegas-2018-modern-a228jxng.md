@@ -2,7 +2,6 @@
 id: a228jxng
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-las-vegas-2018-modern-a228jxng
 title: Top 8 Decklists of Grand Prix Las Vegas 2018 (Modern)
 published: 2018-06-17
 event_code: null

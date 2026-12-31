@@ -2,7 +2,6 @@
 id: tf4t7620
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-02-khans-of-tarkir-packaging
 title: Khans of Tarkir Packaging
 published: '2014-09-02'
 column_slug: arcana

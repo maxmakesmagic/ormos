@@ -2,7 +2,6 @@
 id: 56wg18ca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-21-pro-tourhonolulu-qualifying-season-top-8-decklists
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: '2005-12-21'
 column_slug: event-coverage

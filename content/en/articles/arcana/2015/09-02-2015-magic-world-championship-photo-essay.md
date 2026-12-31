@@ -2,7 +2,6 @@
 id: ttvqe98f
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-02-2015-magic-world-championship-photo-essay
 title: 2015 Magic World Championship Photo Essay
 published: '2015-09-02'
 column_slug: arcana

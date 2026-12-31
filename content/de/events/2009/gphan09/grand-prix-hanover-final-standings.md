@@ -2,7 +2,6 @@
 id: ra2gpthj
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-final-standings
 title: 'Grand-Prix Hanover: Final Standings'
 published: '2009-03-15'
 column_slug: null

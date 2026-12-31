@@ -2,7 +2,6 @@
 id: qbbmv2ke
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/12-27-the-online-standard-and-extended-metagames
 title: The Online Standard and Extended Metagames
 published: '2006-12-27'
 column_slug: onlinetech

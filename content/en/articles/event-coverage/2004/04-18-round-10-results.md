@@ -2,7 +2,6 @@
 id: 90pn9qsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-10-results
 title: Round 10 Results
 published: '2004-04-18'
 column_slug: event-coverage

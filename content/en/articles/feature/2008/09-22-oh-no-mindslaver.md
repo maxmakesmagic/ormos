@@ -2,7 +2,6 @@
 id: r714wx98
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-22-oh-no-mindslaver
 title: Oh no! Mindslaver!
 published: '2008-09-22'
 column_slug: feature

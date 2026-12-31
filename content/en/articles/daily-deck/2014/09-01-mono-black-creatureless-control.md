@@ -2,7 +2,6 @@
 id: bpdx3wbe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-01-mono-black-creatureless-control
 title: Mono-Black Creatureless Control
 published: '2014-09-01'
 column_slug: daily-deck

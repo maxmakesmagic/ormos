@@ -2,7 +2,6 @@
 id: r4x7a5sd
 kind: event
 lang: ja
-path: /ja/events/2004/nagoya05/2005-pro-tournagoya
 title: 2005 年プロツアー・名古屋
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: twpvg33r
 kind: deck
 lang: en
-path: /en/decks/mol336753-twpvg33r
 title: Magic Online Premier Event Top 8 Decklists (mol336753)
 published: null
 event_code: null

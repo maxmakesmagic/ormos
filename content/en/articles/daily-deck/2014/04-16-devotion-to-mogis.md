@@ -2,7 +2,6 @@
 id: 1e1dmjn3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-16-devotion-to-mogis
 title: Devotion to Mogis
 published: '2014-04-16'
 column_slug: daily-deck

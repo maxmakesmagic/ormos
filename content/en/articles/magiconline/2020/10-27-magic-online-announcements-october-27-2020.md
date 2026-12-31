@@ -2,7 +2,6 @@
 id: ehh8pna0
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/10-27-magic-online-announcements-october-27-2020
 title: Magic Online Announcements, October 27, 2020
 published: '2020-10-27'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: a9vgqxqk
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-16-olivier-ruel-vs
 title: 'Round 16 : Olivier Ruel（フランス） vs. 齋藤 友晴（東京）'
 published: null
 column_slug: null

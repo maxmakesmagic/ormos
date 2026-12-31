@@ -2,7 +2,6 @@
 id: 1kp8d6yc
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-04-setting-modern-on-fire
 title: Setting Modern on Fire
 published: '2013-12-04'
 column_slug: feature

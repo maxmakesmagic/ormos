@@ -2,7 +2,6 @@
 id: q486zvy9
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-01-31'
 column_slug: null

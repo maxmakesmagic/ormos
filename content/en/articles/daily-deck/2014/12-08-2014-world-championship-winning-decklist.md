@@ -2,7 +2,6 @@
 id: 4ckerah6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-08-2014-world-championship-winning-decklist
 title: 2014 WORLD CHAMPIONSHIP WINNING DECKLIST
 published: '2014-12-08'
 column_slug: daily-deck

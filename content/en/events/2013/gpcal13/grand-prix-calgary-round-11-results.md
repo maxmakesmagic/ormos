@@ -2,7 +2,6 @@
 id: feh07mrp
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-11-results
 title: Grand Prix Calgary Round 11 Results
 published: '2013-07-28'
 column_slug: null

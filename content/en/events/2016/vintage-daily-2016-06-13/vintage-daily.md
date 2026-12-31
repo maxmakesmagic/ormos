@@ -2,7 +2,6 @@
 id: n9dra83a
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-06-13/vintage-daily
 title: Vintage Daily
 published: '2016-06-13'
 column_slug: null

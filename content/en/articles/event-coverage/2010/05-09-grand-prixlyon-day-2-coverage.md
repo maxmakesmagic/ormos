@@ -2,7 +2,6 @@
 id: v83wdmyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-09-grand-prixlyon-day-2-coverage
 title: 'Grand Prix–Lyon: Day 2 Coverage'
 published: '2010-05-09'
 column_slug: event-coverage

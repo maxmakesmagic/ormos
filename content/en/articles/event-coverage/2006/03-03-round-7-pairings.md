@@ -2,7 +2,6 @@
 id: dz90ht3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-7-pairings
 title: 'Round 7: Pairings'
 published: '2006-03-03'
 column_slug: event-coverage

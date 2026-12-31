@@ -2,7 +2,6 @@
 id: xsn61dyr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-11-wallpaper-of-the-week-shadow-of-doubt
 title: 'Wallpaper of the Week: Shadow of Doubt'
 published: '2005-11-11'
 column_slug: arcana

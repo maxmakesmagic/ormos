@@ -2,7 +2,6 @@
 id: 6wtmrbdf
 kind: deck
 lang: en
-path: /en/decks/mol261275-6wtmrbdf
 title: Magic Online Premier Event Top 8 Decklists (mol261275)
 published: null
 event_code: null

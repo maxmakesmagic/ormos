@@ -2,7 +2,6 @@
 id: k86jv3qs
 kind: event
 lang: en
-path: /en/events/2002/milwaukee02/grand-prix-milwaukee-2002-trial-winners
 title: Grand Prix - Milwaukee 2002 Trial Winners
 published: null
 column_slug: null

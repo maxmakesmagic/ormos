@@ -2,7 +2,6 @@
 id: cq74cmxd
 kind: deck
 lang: en
-path: /en/decks/grand-prix-santa-clara-5-8-decklists-cq74cmxd
 title: Grand Prix Santa Clara 5-8 Decklists
 published: 2018-01-08
 event_code: null

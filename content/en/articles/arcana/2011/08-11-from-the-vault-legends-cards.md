@@ -2,7 +2,6 @@
 id: ah1cvcyp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-11-from-the-vault-legends-cards
 title: 'From the Vault: Legends Cards'
 published: '2011-08-11'
 column_slug: arcana

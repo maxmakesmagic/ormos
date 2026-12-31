@@ -2,7 +2,6 @@
 id: v0jyfm6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-sunday-12-58-p-m-day-2-metagame-breakdown
 title: Sunday, 12:58 p.m. – Day 2 Metagame Breakdown
 published: '2014-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n59hxvb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-16-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2014-01-16'
 column_slug: event-coverage

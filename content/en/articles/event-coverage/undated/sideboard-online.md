@@ -2,7 +2,6 @@
 id: zegy9gvv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sideboard-online
 title: Sideboard Online
 published: null
 column_slug: event-coverage

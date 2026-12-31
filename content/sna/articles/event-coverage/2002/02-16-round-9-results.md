@@ -2,7 +2,6 @@
 id: 09hybwaq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-16-round-9-results
 title: Round 9 Results
 published: '2002-02-16'
 column_slug: event-coverage

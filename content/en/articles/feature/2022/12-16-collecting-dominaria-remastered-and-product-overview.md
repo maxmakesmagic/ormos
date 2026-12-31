@@ -2,7 +2,6 @@
 id: 9kjec8yg
 kind: article
 lang: en
-path: /en/articles/feature/2022/12-16-collecting-dominaria-remastered-and-product-overview
 title: Collecting Dominaria Remastered and Product Overview
 published: '2022-12-16'
 column_slug: feature

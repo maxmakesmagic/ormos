@@ -2,7 +2,6 @@
 id: m4zbmy0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-9-kai-budde-vs-jeff-cunningham
 title: 'Round 9: Kai Budde vs. Jeff Cunningham'
 published: '2003-03-22'
 column_slug: event-coverage

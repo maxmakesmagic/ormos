@@ -2,7 +2,6 @@
 id: vqqaztc2
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-04-final-standings-2
 title: Final Standings
 published: '2007-03-04'
 column_slug: event-coverage

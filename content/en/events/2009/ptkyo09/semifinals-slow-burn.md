@@ -2,7 +2,6 @@
 id: eqdh0atn
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/semifinals-slow-burn
 title: 'Semifinals: Slow Burn'
 published: '2009-02-28'
 column_slug: null

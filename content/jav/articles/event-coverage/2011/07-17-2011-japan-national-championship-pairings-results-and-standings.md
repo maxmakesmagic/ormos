@@ -2,7 +2,6 @@
 id: xfb4nhck
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/07-17-2011-japan-national-championship-pairings-results-and-standings
 title: 2011 Japan National Championship - Pairings, Results, and Standings
 published: '2011-07-17'
 column_slug: event-coverage

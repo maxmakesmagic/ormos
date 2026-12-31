@@ -2,7 +2,6 @@
 id: m1zrnm14
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-zvis-gambit
 title: Wise Words – Zvi's Gambit
 published: '2002-04-17'
 column_slug: null

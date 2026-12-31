@@ -2,7 +2,6 @@
 id: 69xz6bqt
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-drafting-with-brandon-scheel
 title: 'Feature: Drafting with Brandon Scheel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 67gsvr83
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/10-27-grand-prix-antwerp-2013-round-11-results
 title: Grand Prix Antwerp 2013 Round 11 Results
 published: '2013-10-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hz07efbk
 kind: event
 lang: en
-path: /en/events/2005/gpdetr05/grand-prix-detroit-05-day-1-blog-archive
 title: Grand Prix Detroit 05 - Day 1 Blog Archive
 published: null
 column_slug: null

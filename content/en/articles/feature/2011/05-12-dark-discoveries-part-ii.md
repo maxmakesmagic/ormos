@@ -2,7 +2,6 @@
 id: 7pszwn7p
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-12-dark-discoveries-part-ii
 title: Dark Discoveries, Part II
 published: '2011-05-12'
 column_slug: feature

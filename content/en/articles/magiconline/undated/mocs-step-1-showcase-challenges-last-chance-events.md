@@ -2,7 +2,6 @@
 id: janbgybg
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mocs-step-1-showcase-challenges-last-chance-events
 title: MOCS STEP 1 – Showcase Challenges & Last Chance Events
 published: null
 column_slug: magiconline

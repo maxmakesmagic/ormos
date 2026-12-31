@@ -2,7 +2,6 @@
 id: mr3tn9p4
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/nissa-round-1-results
 title: NISSA ROUND 1 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w8ekn7va
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/grandprix-new-orleans-deck-analysis-extended-becomes-chaos
 title: GrandPrix New Orleans Deck Analysis - Extended becomes Chaos!
 published: null
 column_slug: event-coverage

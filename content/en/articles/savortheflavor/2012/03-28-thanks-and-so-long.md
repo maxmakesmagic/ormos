@@ -2,7 +2,6 @@
 id: g9qh64k8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/03-28-thanks-and-so-long
 title: Thanks and So Long
 published: '2012-03-28'
 column_slug: savortheflavor

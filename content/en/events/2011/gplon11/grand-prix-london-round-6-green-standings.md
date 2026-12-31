@@ -2,7 +2,6 @@
 id: 7ygh5rxw
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-6-green-standings
 title: Grand Prix London Round 6 Green Standings
 published: '2011-04-29'
 column_slug: null

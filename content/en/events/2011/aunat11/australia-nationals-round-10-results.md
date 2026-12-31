@@ -2,7 +2,6 @@
 id: y053ebmp
 kind: event
 lang: en
-path: /en/events/2011/aunat11/australia-nationals-round-10-results
 title: 'Australia Nationals: Round 10 Results'
 published: '2011-07-22'
 column_slug: null

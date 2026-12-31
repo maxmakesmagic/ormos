@@ -2,7 +2,6 @@
 id: extcx01x
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0g175vgp
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-08-05'
 column_slug: null

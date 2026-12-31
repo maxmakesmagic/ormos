@@ -2,7 +2,6 @@
 id: 0y88ar64
 kind: event
 lang: en
-path: /en/events/2007/regionals07/2007-regionals
 title: 2007 Regionals
 published: null
 column_slug: null

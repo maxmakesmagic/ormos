@@ -2,7 +2,6 @@
 id: 1gte47dr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/08-03-tweetmtg-party
 title: TweetMTG Party
 published: '2010-08-03'
 column_slug: seriousfun

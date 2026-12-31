@@ -2,7 +2,6 @@
 id: gc67aerh
 kind: event
 lang: en
-path: /en/events/2014/gputr14/artist-feature-filip-burburan
 title: 'ARTIST FEATURE: FILIP BURBURAN'
 published: '2014-08-09'
 column_slug: null

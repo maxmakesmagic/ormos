@@ -2,7 +2,6 @@
 id: 7r31g6zv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/09-04-shenanigans
 title: Shenanigans
 published: '2008-09-04'
 column_slug: buildingonabudget

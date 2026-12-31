@@ -2,7 +2,6 @@
 id: m9064ywp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-2-pairings
 title: Round 2 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 970wzmzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-pairings-by-player
 title: Round 14 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

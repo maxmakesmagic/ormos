@@ -2,7 +2,6 @@
 id: 79xjcmem
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: null
 column_slug: null

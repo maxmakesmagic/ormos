@@ -2,7 +2,6 @@
 id: vf3g6bpk
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-114
 title: 'Drive to Work: Episode 114'
 published: null
 column_slug: podcasts

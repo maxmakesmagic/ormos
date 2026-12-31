@@ -2,7 +2,6 @@
 id: fby093xe
 kind: article
 lang: de
-path: /de/articles/feature/2002/09-04-aufmarsch
 title: Aufmarsch
 published: '2002-09-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bdv76kbx
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-04-22'
 column_slug: null

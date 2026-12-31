@@ -2,7 +2,6 @@
 id: m6j3q6f1
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

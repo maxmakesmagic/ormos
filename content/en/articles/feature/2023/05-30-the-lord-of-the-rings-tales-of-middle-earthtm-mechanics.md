@@ -2,7 +2,6 @@
 id: ed11ha0d
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-mechanics
 title: 'The Lord of the Rings: Tales of Middle-earth™ Mechanics'
 published: '2023-05-30'
 column_slug: feature

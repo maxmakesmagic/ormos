@@ -2,7 +2,6 @@
 id: ycbwwc15
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

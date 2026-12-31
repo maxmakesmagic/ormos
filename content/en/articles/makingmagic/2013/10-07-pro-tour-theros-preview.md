@@ -2,7 +2,6 @@
 id: 683pz8fv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-07-pro-tour-theros-preview
 title: Pro Tour Theros Preview
 published: '2013-10-07'
 column_slug: makingmagic

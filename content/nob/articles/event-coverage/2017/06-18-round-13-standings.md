@@ -2,7 +2,6 @@
 id: 1dyzbmz9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-06-18'
 column_slug: event-coverage

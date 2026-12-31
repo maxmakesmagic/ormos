@@ -2,7 +2,6 @@
 id: scf0q2wj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-27-john-avon-land-sketches
 title: John Avon Land Sketches
 published: '2004-10-27'
 column_slug: arcana

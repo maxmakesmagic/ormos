@@ -2,7 +2,6 @@
 id: 718h62tw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-team-baku-vs-team-paradox
 title: 'Round 2 Feature Match: Team Baku vs. Team Paradox'
 published: '2000-01-01'
 column_slug: event-coverage

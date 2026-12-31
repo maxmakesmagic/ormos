@@ -2,7 +2,6 @@
 id: 8j883yh5
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2013/08-29-theros-card-image-gallery
 title: Theros Card Image Gallery
 published: '2013-08-29'
 column_slug: card-image-gallery

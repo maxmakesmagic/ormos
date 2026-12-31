@@ -2,7 +2,6 @@
 id: nn9q18gc
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-2-blue-results
 title: Round 2 Blue Results
 published: '2010-08-28'
 column_slug: null

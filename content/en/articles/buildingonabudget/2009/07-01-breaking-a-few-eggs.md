@@ -2,7 +2,6 @@
 id: 3ezw90k1
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/07-01-breaking-a-few-eggs
 title: Breaking a Few Eggs
 published: '2009-07-01'
 column_slug: buildingonabudget

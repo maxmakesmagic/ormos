@@ -2,7 +2,6 @@
 id: fpsttjnv
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

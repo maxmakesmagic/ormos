@@ -2,7 +2,6 @@
 id: mx25gacv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-16-fantasy-pro-tour-yokohama-results
 title: Fantasy Pro Tour Yokohama Results
 published: '2003-05-16'
 column_slug: event-coverage

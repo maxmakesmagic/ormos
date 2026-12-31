@@ -2,7 +2,6 @@
 id: 4g4k9v51
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/11-12-decks-of-the-week-11-12-2009
 title: 'Decks of the Week: 11/12/2009'
 published: '2009-11-12'
 column_slug: decks-of-the-week

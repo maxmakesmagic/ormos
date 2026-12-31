@@ -2,7 +2,6 @@
 id: 73dcvj87
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-04-the-gatecrash-guildgates
 title: The Gatecrash Guildgates
 published: '2013-01-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wbfwrqw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-9-results
 title: Round 9 Results
 published: '2005-05-07'
 column_slug: event-coverage

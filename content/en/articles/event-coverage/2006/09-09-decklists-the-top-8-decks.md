@@ -2,7 +2,6 @@
 id: 1h2qsnmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-09-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2006-09-09'
 column_slug: event-coverage

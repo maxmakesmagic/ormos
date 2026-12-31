@@ -2,7 +2,6 @@
 id: 3xhhq76t
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-15-results
 title: Grand Prix Quebec City Round 15 Results
 published: '2013-02-24'
 column_slug: null

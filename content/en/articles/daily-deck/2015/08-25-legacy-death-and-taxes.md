@@ -2,7 +2,6 @@
 id: emdqykad
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-25-legacy-death-and-taxes
 title: Legacy Death and Taxes
 published: '2015-08-25'
 column_slug: daily-deck

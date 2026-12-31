@@ -2,7 +2,6 @@
 id: btz7wfaw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-09-free-association-2
 title: Free Association
 published: '2004-02-09'
 column_slug: makingmagic

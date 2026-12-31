@@ -2,7 +2,6 @@
 id: yth6q03e
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-yth6q03e
 title: TRIAL WINNING DECKLISTS
 published: 2014-11-15
 event_code: null

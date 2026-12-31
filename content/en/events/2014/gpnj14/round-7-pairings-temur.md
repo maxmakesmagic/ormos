@@ -2,7 +2,6 @@
 id: ahz7f7rt
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-pairings-temur
 title: ROUND 7 PAIRINGS - TEMUR
 published: '2014-11-16'
 column_slug: null

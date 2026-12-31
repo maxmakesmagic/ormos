@@ -2,7 +2,6 @@
 id: 23w8svwv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/09-20-a-bear-of-a-combo
 title: A Bear of a Combo
 published: '2002-09-20'
 column_slug: latestdevelopments

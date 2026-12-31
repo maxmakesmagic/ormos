@@ -2,7 +2,6 @@
 id: t430e951
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-11-pairings
 title: 'Grand Prix–Lyon: Round 11 Pairings'
 published: '2010-05-09'
 column_slug: null

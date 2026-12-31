@@ -2,7 +2,6 @@
 id: ptvgj0wc
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-11-sketches-tower-gargoyle
 title: 'Sketches: Tower Gargoyle'
 published: '2008-12-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jjgrj5dj
 kind: article
 lang: ja
-path: /ja/articles/seriousfun/2005/09-06-this-week-a-very-special-blossom
 title: 今週の１枚：非常に特別な花一輪
 published: '2005-09-06'
 column_slug: seriousfun

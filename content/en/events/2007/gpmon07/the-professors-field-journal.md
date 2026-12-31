@@ -2,7 +2,6 @@
 id: 95jmtncm
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/the-professors-field-journal
 title: The Professor's Field Journal
 published: null
 column_slug: null

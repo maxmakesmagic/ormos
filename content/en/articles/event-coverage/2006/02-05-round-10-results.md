@@ -2,7 +2,6 @@
 id: p97254x8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-10-results
 title: 'Round 10: Results'
 published: '2006-02-05'
 column_slug: event-coverage

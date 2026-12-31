@@ -2,7 +2,6 @@
 id: a2chazrh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/03-09-adventures-in-limited
 title: Adventures in Limited
 published: '2010-03-09'
 column_slug: limitedinformation

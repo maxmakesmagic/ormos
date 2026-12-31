@@ -2,7 +2,6 @@
 id: 5fycy95p
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-14-ravnica-high
 title: Ravnica High
 published: '2013-08-14'
 column_slug: feature

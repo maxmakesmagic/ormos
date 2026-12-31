@@ -2,7 +2,6 @@
 id: bgez43ec
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

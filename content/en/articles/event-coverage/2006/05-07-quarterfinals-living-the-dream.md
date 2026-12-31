@@ -2,7 +2,6 @@
 id: 6jebqc0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-quarterfinals-living-the-dream
 title: Quarterfinals:Living the Dream
 published: '2006-05-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bz9w15ej
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/06-17-tools-of-the-trade
 title: Tools of the Trade
 published: '2015-06-17'
 column_slug: limitedinformation

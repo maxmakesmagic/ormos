@@ -2,7 +2,6 @@
 id: 5t649yrz
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-10-results
 title: Round 10 Results
 published: '2018-10-25'
 column_slug: null

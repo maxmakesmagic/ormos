@@ -2,7 +2,6 @@
 id: ba3ggy9f
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-4-standings
 title: BLUE ROUND 4 STANDINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g9h9d8x6
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-14-feature-match-wilfried-ranque-vs-bram-snepvangers
 title: 'Round 14 Feature Match: Wilfried Ranque vs Bram Snepvangers'
 published: null
 column_slug: null

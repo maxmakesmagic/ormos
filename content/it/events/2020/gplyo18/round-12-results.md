@@ -2,7 +2,6 @@
 id: r9zyk57s
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-12-results
 title: Round 12 Results
 published: '2018-02-14'
 column_slug: null

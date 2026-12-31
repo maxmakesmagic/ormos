@@ -2,7 +2,6 @@
 id: ga89nhwz
 kind: event
 lang: en
-path: /en/events/2016/gpden16/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-12-04'
 column_slug: null

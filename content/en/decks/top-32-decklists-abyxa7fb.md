@@ -2,7 +2,6 @@
 id: abyxa7fb
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-abyxa7fb
 title: TOP 32 DECKLISTS
 published: 2016-03-20
 event_code: null

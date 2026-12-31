@@ -2,7 +2,6 @@
 id: eehjpmxd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-7-phoenix-foundation-vs-lnt-super-dario-bros
 title: 'ラウンド 7: Phoenix Foundation vs. LNT Super Dario Bros'
 published: '2003-09-13'
 column_slug: event-coverage

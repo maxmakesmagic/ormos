@@ -2,7 +2,6 @@
 id: cx99mfqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-8-stan-van-der-velden-vs-xavier-petit
 title: 'Round 8: Stan van der Velden vs. Xavier Petit'
 published: '2003-04-12'
 column_slug: event-coverage

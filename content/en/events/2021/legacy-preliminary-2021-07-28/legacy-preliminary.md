@@ -2,7 +2,6 @@
 id: 7bgcsb6f
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-07-28/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-07-28'
 column_slug: null

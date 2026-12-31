@@ -2,7 +2,6 @@
 id: 84thyc2m
 kind: event
 lang: en
-path: /en/events/2014/standard-mocs-2014-08-31/standard-mocs
 title: Standard MOCS
 published: '2014-08-31'
 column_slug: null

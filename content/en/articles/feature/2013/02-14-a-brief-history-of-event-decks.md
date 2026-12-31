@@ -2,7 +2,6 @@
 id: jha0fn56
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-14-a-brief-history-of-event-decks
 title: A Brief History of Event Decks
 published: '2013-02-14'
 column_slug: feature

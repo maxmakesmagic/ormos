@@ -2,7 +2,6 @@
 id: w9v4mxvz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/10-27-afraid-so
 title: Afraid So
 published: '2003-10-27'
 column_slug: makingmagic

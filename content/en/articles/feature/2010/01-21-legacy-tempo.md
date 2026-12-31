@@ -2,7 +2,6 @@
 id: g3cc065p
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-21-legacy-tempo
 title: Legacy Tempo
 published: '2010-01-21'
 column_slug: feature

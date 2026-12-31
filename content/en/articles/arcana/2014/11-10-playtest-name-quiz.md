@@ -2,7 +2,6 @@
 id: 81fe2k33
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-10-playtest-name-quiz
 title: Playtest Name Quiz
 published: '2014-11-10'
 column_slug: arcana

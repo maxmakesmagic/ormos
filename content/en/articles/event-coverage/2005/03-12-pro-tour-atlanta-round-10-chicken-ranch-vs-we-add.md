@@ -2,7 +2,6 @@
 id: 61h59q5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-round-10-chicken-ranch-vs-we-add
 title: 'Pro Tour Atlanta Round 10: Chicken Ranch vs. We Add'
 published: '2005-03-12'
 column_slug: event-coverage

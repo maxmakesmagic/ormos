@@ -2,7 +2,6 @@
 id: 2rx4dx44
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-12-17'
 column_slug: null

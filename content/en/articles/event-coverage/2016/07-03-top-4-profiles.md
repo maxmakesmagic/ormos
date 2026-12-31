@@ -2,7 +2,6 @@
 id: 1d43rabm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/07-03-top-4-profiles
 title: TOP 4 PROFILES
 published: '2016-07-03'
 column_slug: event-coverage

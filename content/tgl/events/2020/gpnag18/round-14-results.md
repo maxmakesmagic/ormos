@@ -2,7 +2,6 @@
 id: 3semrsmv
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-14-results
 title: Round 14 Results
 published: '2018-10-11'
 column_slug: null

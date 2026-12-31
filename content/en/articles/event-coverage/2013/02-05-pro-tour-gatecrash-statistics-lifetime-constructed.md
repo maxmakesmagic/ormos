@@ -2,7 +2,6 @@
 id: k054jgbf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-constructed
 title: 'Pro Tour Gatecrash Statistics: Lifetime Constructed'
 published: '2013-02-05'
 column_slug: event-coverage

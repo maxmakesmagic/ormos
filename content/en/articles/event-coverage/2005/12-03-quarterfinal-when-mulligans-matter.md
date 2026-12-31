@@ -2,7 +2,6 @@
 id: d07vpcz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-quarterfinal-when-mulligans-matter
 title: 'Quarterfinal: When Mulligans Matter'
 published: '2005-12-03'
 column_slug: event-coverage

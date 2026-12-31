@@ -2,7 +2,6 @@
 id: cp576g2n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-16-red-green-aggro
 title: Red-Green Aggro
 published: '2011-09-16'
 column_slug: daily-deck

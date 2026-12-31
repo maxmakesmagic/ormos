@@ -2,7 +2,6 @@
 id: 3x2x3mbf
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-10-16'
 column_slug: null

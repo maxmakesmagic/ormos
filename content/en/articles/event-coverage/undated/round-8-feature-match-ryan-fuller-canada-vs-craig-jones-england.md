@@ -2,7 +2,6 @@
 id: 8tk6rx14
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-ryan-fuller-canada-vs-craig-jones-england
 title: 'Round 8 Feature Match: Ryan Fuller (Canada) vs. Craig Jones (England)'
 published: null
 column_slug: event-coverage

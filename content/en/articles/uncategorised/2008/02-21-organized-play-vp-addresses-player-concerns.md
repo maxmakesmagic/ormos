@@ -2,7 +2,6 @@
 id: 7mp5wwh3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2008/02-21-organized-play-vp-addresses-player-concerns
 title: Organized Play VP Addresses Player Concerns
 published: '2008-02-21'
 column_slug: uncategorised

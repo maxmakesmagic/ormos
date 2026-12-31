@@ -2,7 +2,6 @@
 id: d63nb9gv
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-05-04'
 column_slug: null

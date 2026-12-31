@@ -2,7 +2,6 @@
 id: 4zeb2jqa
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-14-pro-touramsterdam-in-review-2
 title: Pro Tour–Amsterdam in Review
 published: '2010-09-14'
 column_slug: feature

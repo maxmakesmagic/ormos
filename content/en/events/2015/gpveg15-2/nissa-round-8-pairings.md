@@ -2,7 +2,6 @@
 id: ca7a8kb4
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-8-pairings
 title: NISSA ROUND 8 PAIRINGS
 published: '2015-05-30'
 column_slug: null

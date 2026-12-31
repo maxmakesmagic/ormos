@@ -2,7 +2,6 @@
 id: 6t6ryvce
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/2-vs
 title: '国別対抗戦ラウンド 2: 日本代表 vs. フィンランド代表'
 published: null
 column_slug: null

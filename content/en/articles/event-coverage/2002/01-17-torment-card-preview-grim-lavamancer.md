@@ -2,7 +2,6 @@
 id: xhxjcw7p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-17-torment-card-preview-grim-lavamancer
 title: 'Torment Card Preview: Grim Lavamancer'
 published: '2002-01-17'
 column_slug: event-coverage

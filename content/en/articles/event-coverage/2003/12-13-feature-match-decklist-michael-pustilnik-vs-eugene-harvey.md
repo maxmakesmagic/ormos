@@ -2,7 +2,6 @@
 id: f7qspjk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-feature-match-decklist-michael-pustilnik-vs-eugene-harvey
 title: 'Feature Match Decklist: Michael Pustilnik vs. Eugene Harvey'
 published: '2003-12-13'
 column_slug: event-coverage

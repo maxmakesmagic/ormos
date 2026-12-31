@@ -2,7 +2,6 @@
 id: et3cqbcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-draft-1-table-1
 title: 'Draft 1: Table 1'
 published: '2003-07-04'
 column_slug: event-coverage

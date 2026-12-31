@@ -2,7 +2,6 @@
 id: 29femgf7
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-8-pairings-by-player-2
 title: Round 8 Pairings (by Player)
 published: null
 column_slug: event-coverage

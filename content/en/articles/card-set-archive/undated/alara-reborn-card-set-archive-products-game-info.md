@@ -2,7 +2,6 @@
 id: 67fyv38m
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/alara-reborn-card-set-archive-products-game-info
 title: ALARA REBORN - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

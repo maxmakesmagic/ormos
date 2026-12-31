@@ -2,7 +2,6 @@
 id: dyg0sm25
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-7-55-p-m-sealed-deck-building-exercise
 title: Saturday, 7:55 p.m. – Sealed Deck Building Exercise
 published: '2014-03-01'
 column_slug: event-coverage

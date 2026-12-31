@@ -2,7 +2,6 @@
 id: 4qv1tw64
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/final-standings
 title: FINAL STANDINGS
 published: '2016-11-20'
 column_slug: null

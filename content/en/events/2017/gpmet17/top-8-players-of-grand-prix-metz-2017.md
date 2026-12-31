@@ -2,7 +2,6 @@
 id: 6w6cjtd0
 kind: event
 lang: en
-path: /en/events/2017/gpmet17/top-8-players-of-grand-prix-metz-2017
 title: Top 8 Players of Grand Prix Metz 2017
 published: '2017-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 40804bc4
 kind: event
 lang: es
-path: /es/events/2010/spnat10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-08-08'
 column_slug: null

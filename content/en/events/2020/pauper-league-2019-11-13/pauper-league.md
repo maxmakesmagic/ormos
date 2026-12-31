@@ -2,7 +2,6 @@
 id: 8a47kay2
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2019-11-13/pauper-league
 title: Pauper League
 published: '2019-11-13'
 column_slug: null

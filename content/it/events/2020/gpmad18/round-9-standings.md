@@ -2,7 +2,6 @@
 id: pwc7ckmp
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-9-standings
 title: Round 9 Standings
 published: '2018-03-08'
 column_slug: null

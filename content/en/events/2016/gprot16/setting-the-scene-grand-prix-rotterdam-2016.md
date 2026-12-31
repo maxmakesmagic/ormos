@@ -2,7 +2,6 @@
 id: x8gcfg05
 kind: event
 lang: en
-path: /en/events/2016/gprot16/setting-the-scene-grand-prix-rotterdam-2016
 title: Setting the Scene – Grand Prix Rotterdam 2016
 published: '2016-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rqkzkdmk
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-18-core-set-constructed-challenge-79275409
 title: 'Core Set Constructed Challenge #79275409'
 published: '2009-12-18'
 column_slug: magic-online-results

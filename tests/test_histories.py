@@ -26,7 +26,7 @@ def test_article_histories(tmp_path: Path) -> None:
         )
         write_new(
             source / f"content{path}.md",
-            f"---\nid: {key}\nkind: article\npath: {path}\ntitle: {key}\n"
+            f"---\nid: {key}\nkind: article\ntitle: {key}\n"
             f"column_slug: {slug}\ncolumn: {slug.title()}\npublished: '{published}'\n"
             f"history:\n  series: {series}\n  first_seen: '{seen}'\n---\n"
             f'<p>Source note for {key}</p>\n<div id="transcript"><table>{body}</table></div>',
@@ -70,7 +70,7 @@ def test_article_histories(tmp_path: Path) -> None:
     guide = "/en/articles/player-rewards/undated/announcements"
     write_new(
         source / f"content{guide}.md",
-        f"---\nid: guide\nkind: article\npath: {guide}\n"
+        "---\nid: guide\nkind: article\n"
         "column_slug: player-rewards\ncolumn: Player Rewards\n---\nGuide",
     )
     output = tmp_path / "site"

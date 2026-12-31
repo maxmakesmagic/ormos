@@ -2,7 +2,6 @@
 id: 1h7h5trb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-06-grand-prix-oklahoma-city-2013-round-10-results
 title: Grand Prix Oklahoma City 2013 Round 10 Results
 published: '2013-10-06'
 column_slug: event-coverage

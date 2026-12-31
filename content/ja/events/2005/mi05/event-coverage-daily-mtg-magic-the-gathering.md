@@ -2,7 +2,6 @@
 id: g9s4wx6w
 kind: event
 lang: ja
-path: /ja/events/2005/mi05/event-coverage-daily-mtg-magic-the-gathering
 title: 第９回マジック・インビテーショナルの参加者は決まりました！
 published: null
 column_slug: null

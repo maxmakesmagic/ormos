@@ -2,7 +2,6 @@
 id: 90zp6720
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-14-classic-monoblack
 title: Classic Monoblack
 published: '2009-04-14'
 column_slug: daily-deck

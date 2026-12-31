@@ -2,7 +2,6 @@
 id: ds51jf0r
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-12-pairings
 title: '2009 Pro Tour–Kyoto: Round 12 Pairings'
 published: '2009-02-27'
 column_slug: null

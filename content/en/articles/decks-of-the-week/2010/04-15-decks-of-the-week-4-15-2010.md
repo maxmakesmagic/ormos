@@ -2,7 +2,6 @@
 id: q6704t4q
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/04-15-decks-of-the-week-4-15-2010
 title: 'Decks of the Week: 4/15/2010'
 published: '2010-04-15'
 column_slug: decks-of-the-week

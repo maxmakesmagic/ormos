@@ -2,7 +2,6 @@
 id: fkzzhh4h
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2016-01-19/legacy-daily
 title: Legacy Daily
 published: '2016-01-19'
 column_slug: null

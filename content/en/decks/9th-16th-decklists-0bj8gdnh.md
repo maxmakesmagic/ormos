@@ -2,7 +2,6 @@
 id: 0bj8gdnh
 kind: deck
 lang: en
-path: /en/decks/9th-16th-decklists-0bj8gdnh
 title: 9th - 16th Decklists
 published: 2019-01-07
 event_code: null

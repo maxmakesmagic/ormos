@@ -2,7 +2,6 @@
 id: hxqr7htd
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/06-30-lets-make-a-deal
 title: Let's Make a Deal
 published: '2015-06-30'
 column_slug: reconstructed

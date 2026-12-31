@@ -2,7 +2,6 @@
 id: a31dwky5
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/05-02-wishing-you-well
 title: Wishing You Well
 published: '2002-05-02'
 column_slug: houseofcards

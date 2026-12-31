@@ -2,7 +2,6 @@
 id: 53jy04z3
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-round-7-raymond-tan-vs-yi-liu-liu
 title: 'ROUND 7: RAYMOND TAN VS. YI-LIU LIU'
 published: '2014-03-29'
 column_slug: feature

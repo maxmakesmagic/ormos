@@ -2,7 +2,6 @@
 id: myvjppkx
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/top-8-player-profiles
 title: 'Top 8: Player Profiles'
 published: '2011-02-11'
 column_slug: null

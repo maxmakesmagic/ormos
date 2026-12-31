@@ -2,7 +2,6 @@
 id: p00pkp8n
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-3-results
 title: Championship Round 3 Results
 published: '2014-02-08'
 column_slug: feature

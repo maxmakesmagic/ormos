@@ -2,7 +2,6 @@
 id: mr87kqag
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-14-decks-of-the-week-4-14-2011
 title: 'Decks of the Week: 4/14/2011'
 published: '2011-04-14'
 column_slug: feature

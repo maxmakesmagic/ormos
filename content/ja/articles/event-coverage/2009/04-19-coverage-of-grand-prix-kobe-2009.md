@@ -2,7 +2,6 @@
 id: 30580j31
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/04-19-coverage-of-grand-prix-kobe-2009
 title: Coverage of Grand Prix Kobe 2009
 published: '2009-04-19'
 column_slug: event-coverage

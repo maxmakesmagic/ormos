@@ -2,7 +2,6 @@
 id: pcrxc986
 kind: event
 lang: en
-path: /en/events/2020/sealed-iko-block-super-qualifier-2020-06-04/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-06-04'
 column_slug: null

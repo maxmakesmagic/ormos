@@ -2,7 +2,6 @@
 id: 70e9h1b0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-three-feature-match
 title: 'Round Three Feature Match:'
 published: '2004-02-07'
 column_slug: event-coverage

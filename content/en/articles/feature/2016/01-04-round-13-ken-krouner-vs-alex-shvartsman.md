@@ -2,7 +2,6 @@
 id: pktz5ne9
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-13-ken-krouner-vs-alex-shvartsman
 title: 'Round 13: Ken Krouner vs. Alex Shvartsman'
 published: '2016-01-04'
 column_slug: feature

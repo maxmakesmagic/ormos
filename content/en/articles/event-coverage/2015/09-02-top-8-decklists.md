@@ -2,7 +2,6 @@
 id: 5bmy42zm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-decklists
 title: Top 8 Decklists
 published: '2015-09-02'
 column_slug: event-coverage

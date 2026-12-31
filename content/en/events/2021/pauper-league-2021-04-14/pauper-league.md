@@ -2,7 +2,6 @@
 id: rrxvacg8
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-04-14/pauper-league
 title: Pauper League
 published: '2021-04-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jexpwtrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-quick-questions-1-what-common-uncommon-rare-or-mythic-from-born-of-the-gods-do
 title: 'Quick Questions #1 – What common/uncommon/rare or mythic from Born of the
   Gods do you want to open most in Sealed Pack?'
 published: '2014-02-15'

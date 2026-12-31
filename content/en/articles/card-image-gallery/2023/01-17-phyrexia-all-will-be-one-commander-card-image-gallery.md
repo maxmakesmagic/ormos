@@ -2,7 +2,6 @@
 id: by0ye85w
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/01-17-phyrexia-all-will-be-one-commander-card-image-gallery
 title: 'Phyrexia: All Will Be One Commander Card Image Gallery'
 published: '2023-01-17'
 column_slug: card-image-gallery

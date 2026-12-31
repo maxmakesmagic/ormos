@@ -2,7 +2,6 @@
 id: 8nq65pcx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-profiles
 title: Top 8 Profiles
 published: '2015-12-18'
 column_slug: event-coverage

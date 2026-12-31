@@ -2,7 +2,6 @@
 id: d7xe0m3h
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/07-10-azorius-ascendant-control-part-1-of-3
 title: 'Azorius Ascendant: Control! (Part 1 of 3)'
 published: '2006-07-10'
 column_slug: buildingonabudget

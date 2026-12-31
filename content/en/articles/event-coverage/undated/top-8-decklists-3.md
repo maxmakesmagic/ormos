@@ -2,7 +2,6 @@
 id: 5v3vxtm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-decklists-3
 title: Top 8 Decklists
 published: null
 column_slug: event-coverage

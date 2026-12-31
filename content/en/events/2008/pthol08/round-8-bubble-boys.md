@@ -2,7 +2,6 @@
 id: 4k7ykb7p
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-8-bubble-boys
 title: 'Round 8: Bubble Boys'
 published: null
 column_slug: null

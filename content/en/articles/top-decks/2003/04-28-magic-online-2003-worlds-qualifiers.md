@@ -2,7 +2,6 @@
 id: pjk04b2j
 kind: article
 lang: en
-path: /en/articles/top-decks/2003/04-28-magic-online-2003-worlds-qualifiers
 title: Magic Online 2003 Worlds Qualifiers
 published: '2003-04-28'
 column_slug: top-decks

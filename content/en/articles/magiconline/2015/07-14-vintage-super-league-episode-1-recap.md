@@ -2,7 +2,6 @@
 id: hjn64ssz
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-14-vintage-super-league-episode-1-recap
 title: Vintage Super League Episode 1 Recap
 published: '2015-07-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3pkf2qr1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dave-adams-2017-18-team-series
 title: Dave & Adam's | 2017-18 Team Series
 published: null
 column_slug: event-coverage

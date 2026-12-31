@@ -2,7 +2,6 @@
 id: n7ch395m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-results-by-player-2
 title: Round 5 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1s65w8ys
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-05-28'
 column_slug: null

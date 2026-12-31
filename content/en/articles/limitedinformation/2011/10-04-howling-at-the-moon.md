@@ -2,7 +2,6 @@
 id: d95nc5yh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/10-04-howling-at-the-moon
 title: Howling at the Moon
 published: '2011-10-04'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 7fd68z5f
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-7-standings
 title: Round 7 Standings
 published: '2018-01-04'
 column_slug: null

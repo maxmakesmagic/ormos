@@ -2,7 +2,6 @@
 id: dm5636nf
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-10-28'
 column_slug: null

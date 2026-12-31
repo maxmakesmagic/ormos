@@ -2,7 +2,6 @@
 id: 82fvj9k7
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-22-magic-online-news-archive
 title: Magic Online News Archive
 published: '2009-07-22'
 column_slug: feature

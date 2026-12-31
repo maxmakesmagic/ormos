@@ -2,7 +2,6 @@
 id: rkgnzyjf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/04-21-three-ways-to-enjoy-hawaii
 title: Three Ways to Enjoy Hawaii
 published: '2006-04-21'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 438c30m9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2017-candidate-stats
 title: Pro Tour Hall of Fame 2017 Candidate Stats
 published: null
 column_slug: event-coverage

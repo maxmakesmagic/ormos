@@ -2,7 +2,6 @@
 id: qa312fgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-14-feature-match-back-to-the-drawing-board
 title: 'Round 14 Feature Match: Back to the Drawing Board'
 published: '2006-07-29'
 column_slug: event-coverage

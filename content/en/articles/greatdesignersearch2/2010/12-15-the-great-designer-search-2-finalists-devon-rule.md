@@ -2,7 +2,6 @@
 id: 1qcgct02
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-15-the-great-designer-search-2-finalists-devon-rule
 title: 'The Great Designer Search 2 Finalists: Devon Rule'
 published: '2010-12-15'
 column_slug: greatdesignersearch2

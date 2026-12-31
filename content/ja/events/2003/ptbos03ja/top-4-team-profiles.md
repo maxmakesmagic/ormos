@@ -2,7 +2,6 @@
 id: 258q60yt
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/top-4-team-profiles
 title: Top 4 Team Profiles
 published: null
 column_slug: null

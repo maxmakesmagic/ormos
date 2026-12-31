@@ -2,7 +2,6 @@
 id: hj72g076
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/09-02-feature-2
 title: 'Feature: 現在のスタンダード・フォーマットについて'
 published: '2005-09-02'
 column_slug: event-coverage

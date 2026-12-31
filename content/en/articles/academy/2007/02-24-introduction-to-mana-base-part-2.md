@@ -2,7 +2,6 @@
 id: 47hxh5hy
 kind: article
 lang: en
-path: /en/articles/academy/2007/02-24-introduction-to-mana-base-part-2
 title: Introduction to Mana Base, Part 2
 published: '2007-02-24'
 column_slug: academy

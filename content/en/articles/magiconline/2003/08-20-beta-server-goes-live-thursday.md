@@ -2,7 +2,6 @@
 id: 081ngqx9
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/08-20-beta-server-goes-live-thursday
 title: Beta Server Goes Live Thursday
 published: '2003-08-20'
 column_slug: magiconline

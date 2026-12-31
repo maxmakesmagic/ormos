@@ -2,7 +2,6 @@
 id: bskqmtat
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/7-reid-duke-vs-denniz-rachid
 title: 第７回戦：電術師さん抱きしめて Reid Duke(アメリカ) vs. Denniz Rachid(スウェーデン)
 published: '2012-10-19'
 column_slug: null

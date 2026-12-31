@@ -2,7 +2,6 @@
 id: nrca5q4c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-16-grand-prix-washington-d-c-2013-round-6-results
 title: Grand Prix Washington D.C. 2013 Round 6 Results
 published: '2013-11-16'
 column_slug: event-coverage

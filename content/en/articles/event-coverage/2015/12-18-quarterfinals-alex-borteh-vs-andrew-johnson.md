@@ -2,7 +2,6 @@
 id: 3c5vwsza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-alex-borteh-vs-andrew-johnson
 title: 'Quarterfinals: Alex Borteh vs. Andrew Johnson'
 published: '2015-12-18'
 column_slug: event-coverage

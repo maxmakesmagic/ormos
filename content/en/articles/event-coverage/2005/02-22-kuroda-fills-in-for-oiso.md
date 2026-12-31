@@ -2,7 +2,6 @@
 id: m291s49b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-22-kuroda-fills-in-for-oiso
 title: Kuroda fills in for Oiso
 published: '2005-02-22'
 column_slug: event-coverage

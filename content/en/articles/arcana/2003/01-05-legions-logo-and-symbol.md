@@ -2,7 +2,6 @@
 id: jqz7wc7m
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-05-legions-logo-and-symbol
 title: Legions logo and symbol
 published: '2003-01-05'
 column_slug: arcana

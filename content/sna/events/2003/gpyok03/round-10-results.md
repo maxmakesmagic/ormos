@@ -2,7 +2,6 @@
 id: h1qmzrw5
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

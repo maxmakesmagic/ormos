@@ -2,7 +2,6 @@
 id: 4h8s0bsy
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/grand-prix-atlantic-city-firstpick
 title: 'Grand Prix Atlantic City #firstpick'
 published: '2015-05-10'
 column_slug: null

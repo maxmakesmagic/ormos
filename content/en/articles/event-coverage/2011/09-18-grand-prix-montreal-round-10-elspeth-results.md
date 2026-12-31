@@ -2,7 +2,6 @@
 id: kzjc948k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-10-elspeth-results
 title: Grand Prix Montreal Round 10 "Elspeth" Results
 published: '2011-09-18'
 column_slug: event-coverage

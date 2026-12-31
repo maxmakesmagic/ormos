@@ -2,7 +2,6 @@
 id: x7k14xzt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-26-sygg-river-guide-commander
 title: Sygg, River Guide Commander
 published: '2013-06-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: mrrh5452
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-7-results
 title: Round 7 Results
 published: '2010-09-03'
 column_slug: null

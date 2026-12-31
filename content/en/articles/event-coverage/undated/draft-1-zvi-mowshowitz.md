@@ -2,7 +2,6 @@
 id: pvfs29aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-zvi-mowshowitz
 title: 'Draft 1: Zvi Mowshowitz'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jmtysbcf
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/vs-mattias-jorstedt
 title: '決勝: 大礒 正嗣 vs. Mattias Jorstedt'
 published: null
 column_slug: null

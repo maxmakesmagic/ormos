@@ -2,7 +2,6 @@
 id: 4v4p09zd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-results-by-table
 title: Round 10 Results (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

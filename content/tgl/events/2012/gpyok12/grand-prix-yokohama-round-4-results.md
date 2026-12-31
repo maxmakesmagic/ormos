@@ -2,7 +2,6 @@
 id: 6dkpwv9z
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-4-results
 title: Grand Prix Yokohama Round 4 Results
 published: '2012-06-23'
 column_slug: null

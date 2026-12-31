@@ -2,7 +2,6 @@
 id: 0t0hbkt3
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/quarterfinals-patrick-sullivan-vs-eli-aden
 title: 'Quarterfinals: Patrick Sullivan vs. Eli Aden'
 published: null
 column_slug: null

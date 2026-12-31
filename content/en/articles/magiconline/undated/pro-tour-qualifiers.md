@@ -2,7 +2,6 @@
 id: hthk3e3t
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/pro-tour-qualifiers
 title: Pro Tour Qualifiers
 published: null
 column_slug: magiconline

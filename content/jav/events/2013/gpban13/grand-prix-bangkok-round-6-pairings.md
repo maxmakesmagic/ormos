@@ -2,7 +2,6 @@
 id: aw2cqgvx
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-6-pairings
 title: Grand Prix Bangkok Round 6 Pairings
 published: '2013-06-22'
 column_slug: null

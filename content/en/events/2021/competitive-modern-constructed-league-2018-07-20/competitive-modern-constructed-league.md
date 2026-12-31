@@ -2,7 +2,6 @@
 id: bj2cpje5
 kind: event
 lang: en
-path: /en/events/2021/competitive-modern-constructed-league-2018-07-20/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-07-20'
 column_slug: null

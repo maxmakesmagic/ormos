@@ -2,7 +2,6 @@
 id: 6jnwg6h9
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-12-30/standard-league
 title: Standard League
 published: '2019-12-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dg8q622k
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-duels-of-the-planeswalkers-all-about-ai
 title: 'Duels of the Planeswalkers: All about AI'
 published: '2009-06-22'
 column_slug: feature

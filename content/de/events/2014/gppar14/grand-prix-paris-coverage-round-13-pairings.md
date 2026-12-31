@@ -2,7 +2,6 @@
 id: 7wfg316e
 kind: event
 lang: de
-path: /de/events/2014/gppar14/grand-prix-paris-coverage-round-13-pairings
 title: Grand Prix Paris Coverage Round 13 Pairings
 published: '2014-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wpqj0z0s
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-01-13'
 column_slug: null

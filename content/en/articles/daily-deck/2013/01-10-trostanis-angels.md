@@ -2,7 +2,6 @@
 id: jt94q3hs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-10-trostanis-angels
 title: Trostani's Angels
 published: '2013-01-10'
 column_slug: daily-deck

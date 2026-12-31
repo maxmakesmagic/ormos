@@ -2,7 +2,6 @@
 id: vzkfqkg9
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/09-14-a-win-win-exploration
 title: A Win-Win Exploration
 published: '2017-09-14'
 column_slug: card-preview

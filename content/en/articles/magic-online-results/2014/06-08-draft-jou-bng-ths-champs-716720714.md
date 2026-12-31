@@ -2,7 +2,6 @@
 id: takjwtc5
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/06-08-draft-jou-bng-ths-champs-716720714
 title: 'Draft JOU BNG THS Champs #716720714'
 published: '2014-06-08'
 column_slug: magic-online-results

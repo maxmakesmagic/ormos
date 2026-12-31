@@ -2,7 +2,6 @@
 id: pp6xgb40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-darwin-kastle-vs-brian-davis
 title: 'Round 7: Darwin Kastle vs. Brian Davis'
 published: '2000-01-01'
 column_slug: event-coverage

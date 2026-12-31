@@ -2,7 +2,6 @@
 id: jdgqev3f
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-6-zac-elsik-jeskai-control-vs-yuuya-watanabe-bant-aetherworks
 title: 'Round 6: Zac Elsik (Jeskai Control) vs. Yuuya Watanabe (Bant Aetherworks)'
 published: '2016-10-14'
 column_slug: null

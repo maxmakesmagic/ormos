@@ -2,7 +2,6 @@
 id: rqbh8155
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/10-31-friday-nights-politics
 title: 'Friday Nights: "Politics"'
 published: '2013-10-31'
 column_slug: friday-night-magic

@@ -2,7 +2,6 @@
 id: 942aewr3
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-9-results
 title: 'France Nationals: Round 9 Results'
 published: '2011-07-23'
 column_slug: null

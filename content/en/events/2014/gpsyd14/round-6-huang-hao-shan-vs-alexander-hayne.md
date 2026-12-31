@@ -2,7 +2,6 @@
 id: wp2zmrrh
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-6-huang-hao-shan-vs-alexander-hayne
 title: 'ROUND 6: HUANG HAO-SHAN VS. ALEXANDER HAYNE'
 published: '2014-08-23'
 column_slug: null

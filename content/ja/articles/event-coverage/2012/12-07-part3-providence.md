@@ -2,7 +2,6 @@
 id: 6vyypd08
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-07-part3-providence
 title: 【戦略記事】 スタンダードの基本の「き」 Part3:Providence
 published: '2012-12-07'
 column_slug: event-coverage

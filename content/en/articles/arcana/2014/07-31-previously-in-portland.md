@@ -2,7 +2,6 @@
 id: kh1s8y2a
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-31-previously-in-portland
 title: Previously, in Portland
 published: '2014-07-31'
 column_slug: arcana

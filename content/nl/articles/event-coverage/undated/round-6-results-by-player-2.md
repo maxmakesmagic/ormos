@@ -2,7 +2,6 @@
 id: gts116fd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-6-results-by-player-2
 title: Round 6 Results (by Player)
 published: null
 column_slug: event-coverage

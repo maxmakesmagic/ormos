@@ -2,7 +2,6 @@
 id: fmq9kxz3
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

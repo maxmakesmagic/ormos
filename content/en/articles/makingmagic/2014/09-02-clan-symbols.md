@@ -2,7 +2,6 @@
 id: 0wtg50vr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/09-02-clan-symbols
 title: Clan symbols
 published: '2014-09-02'
 column_slug: makingmagic

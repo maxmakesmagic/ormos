@@ -2,7 +2,6 @@
 id: tezr7z5d
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-07-05'
 column_slug: null

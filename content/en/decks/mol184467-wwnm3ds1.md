@@ -2,7 +2,6 @@
 id: wwnm3ds1
 kind: deck
 lang: en
-path: /en/decks/mol184467-wwnm3ds1
 title: Magic Online Premier Event Top 8 Decklists (mol184467)
 published: null
 event_code: null

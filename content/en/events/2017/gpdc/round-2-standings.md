@@ -2,7 +2,6 @@
 id: 7dzdv71d
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-08-01'
 column_slug: null

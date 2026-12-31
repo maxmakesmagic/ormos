@@ -2,7 +2,6 @@
 id: 4yjpcgpr
 kind: event
 lang: nl
-path: /nl/events/2011/gppar11/grand-prix-paris-round-9-black-results
 title: Grand Prix Paris Round 9 Black Results
 published: '2011-02-12'
 column_slug: null

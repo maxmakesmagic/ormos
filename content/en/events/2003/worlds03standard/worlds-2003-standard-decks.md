@@ -2,7 +2,6 @@
 id: 44sjszde
 kind: event
 lang: en
-path: /en/events/2003/worlds03standard/worlds-2003-standard-decks
 title: Worlds 2003 Standard Decks
 published: null
 column_slug: null

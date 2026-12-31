@@ -2,7 +2,6 @@
 id: s0v4k93g
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-sideboard-gppra03-playerlist
 title: sideboard_gppra03_playerlist
 published: '2003-04-12'
 column_slug: event-coverage

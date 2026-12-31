@@ -2,7 +2,6 @@
 id: qx5kj6tn
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-20-may-20-2019-banned-and-restricted-announcement
 title: May 20, 2019 Banned and Restricted Announcement
 published: '2019-05-20'
 column_slug: feature

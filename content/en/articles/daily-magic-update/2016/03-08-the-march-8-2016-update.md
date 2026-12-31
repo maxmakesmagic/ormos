@@ -2,7 +2,6 @@
 id: wsd528nq
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-08-the-march-8-2016-update
 title: The March 8, 2016 Update
 published: '2016-03-08'
 column_slug: daily-magic-update

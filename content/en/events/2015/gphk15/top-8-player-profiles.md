@@ -2,7 +2,6 @@
 id: 578v9jke
 kind: event
 lang: en
-path: /en/events/2015/gphk15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-08-09'
 column_slug: null

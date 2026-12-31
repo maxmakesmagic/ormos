@@ -2,7 +2,6 @@
 id: 69p8wdsb
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x8jynwrt
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-11-pairings
 title: Grand Prix Kobe Round 11 Pairings
 published: '2011-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yxs4ppmw
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-11-pairings
 title: Round 11 Pairings
 published: '2007-06-30'
 column_slug: event-coverage

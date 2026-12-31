@@ -2,7 +2,6 @@
 id: kyd7b782
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-14-magic-at-pax-south-2015
 title: Magic at PAX South 2015
 published: '2015-01-14'
 column_slug: arcana

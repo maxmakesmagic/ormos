@@ -2,7 +2,6 @@
 id: 66tcy034
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-torrential-gearhulk
 title: 'Single Card Spotlight: Torrential Gearhulk'
 published: '2016-10-16'
 column_slug: null

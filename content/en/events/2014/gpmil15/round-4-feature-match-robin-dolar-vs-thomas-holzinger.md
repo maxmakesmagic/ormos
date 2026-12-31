@@ -2,7 +2,6 @@
 id: xv46anrc
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-4-feature-match-robin-dolar-vs-thomas-holzinger
 title: 'ROUND 4 FEATURE MATCH: ROBIN DOLAR VS. THOMAS HOLZINGER'
 published: '2014-12-13'
 column_slug: null

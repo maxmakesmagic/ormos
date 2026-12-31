@@ -2,7 +2,6 @@
 id: cvtwt7g3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-yellow-bracket-round-7-standings
 title: 2011 Grand Prix San Diego Yellow Bracket Round 7 Standings
 published: '2011-11-12'
 column_slug: event-coverage

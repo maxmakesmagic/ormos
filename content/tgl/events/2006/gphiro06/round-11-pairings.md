@@ -2,7 +2,6 @@
 id: ykhkyj6g
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

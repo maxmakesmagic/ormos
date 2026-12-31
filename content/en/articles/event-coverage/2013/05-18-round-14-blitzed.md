@@ -2,7 +2,6 @@
 id: z7adw4nn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-round-14-blitzed
 title: 'Round 14: Blitzed'
 published: '2013-05-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y5ggw5h9
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/2019-01-16-player-rewards
 title: 'Magic Online Player Rewards: first seen January 16, 2019'
 column_slug: player-rewards
 column: Player Rewards

@@ -2,7 +2,6 @@
 id: kg5ttdb9
 kind: event
 lang: en
-path: /en/events/2007/worlds07/world-championships-introduction
 title: World Championships Introduction
 published: null
 column_slug: null

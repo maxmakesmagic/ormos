@@ -2,7 +2,6 @@
 id: 38kekjds
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/07-16-japan-national-championship-round-12-results
 title: Japan National Championship Round 12 Results
 published: '2011-07-16'
 column_slug: event-coverage

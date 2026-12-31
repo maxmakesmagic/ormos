@@ -2,7 +2,6 @@
 id: xj7tkp9y
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/vs-2
 title: '決勝: 檜垣貴生 vs. 中村修平'
 published: null
 column_slug: null

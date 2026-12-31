@@ -2,7 +2,6 @@
 id: 2bz6f69f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-ben-rubin
 title: 'Draft 1: Ben Rubin'
 published: null
 column_slug: event-coverage

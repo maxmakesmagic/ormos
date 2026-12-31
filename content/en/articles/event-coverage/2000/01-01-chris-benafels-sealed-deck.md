@@ -2,7 +2,6 @@
 id: bp6gp9m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-chris-benafels-sealed-deck
 title: Chris Benafel's Sealed Deck
 published: '2000-01-01'
 column_slug: event-coverage

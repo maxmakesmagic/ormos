@@ -2,7 +2,6 @@
 id: 6hjrnt1v
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

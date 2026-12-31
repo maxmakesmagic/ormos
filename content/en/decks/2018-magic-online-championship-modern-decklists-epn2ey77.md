@@ -2,7 +2,6 @@
 id: epn2ey77
 kind: deck
 lang: en
-path: /en/decks/2018-magic-online-championship-modern-decklists-epn2ey77
 title: 2018 Magic Online Championship Modern Decklists
 published: 2019-05-18
 event_code: null

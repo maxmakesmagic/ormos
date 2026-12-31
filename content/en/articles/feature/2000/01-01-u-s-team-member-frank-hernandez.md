@@ -2,7 +2,6 @@
 id: mxjg9fb4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-u-s-team-member-frank-hernandez
 title: U.S. Team Member Frank Hernandez
 published: '2000-01-01'
 column_slug: feature

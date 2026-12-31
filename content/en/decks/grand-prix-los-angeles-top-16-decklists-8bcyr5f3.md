@@ -2,7 +2,6 @@
 id: 8bcyr5f3
 kind: deck
 lang: en
-path: /en/decks/grand-prix-los-angeles-top-16-decklists-8bcyr5f3
 title: Grand Prix Los Angeles Top 16 Decklists
 published: 2018-08-20
 event_code: null

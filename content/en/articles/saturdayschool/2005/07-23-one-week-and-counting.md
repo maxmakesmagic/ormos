@@ -2,7 +2,6 @@
 id: wmdj8cwz
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/07-23-one-week-and-counting
 title: One Week and Counting
 published: '2005-07-23'
 column_slug: saturdayschool

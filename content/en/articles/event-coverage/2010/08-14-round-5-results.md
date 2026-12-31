@@ -2,7 +2,6 @@
 id: ke6xzdc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-5-results
 title: Round 5 Results
 published: '2010-08-14'
 column_slug: event-coverage

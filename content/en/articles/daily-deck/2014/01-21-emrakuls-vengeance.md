@@ -2,7 +2,6 @@
 id: 6yjwjtsq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-21-emrakuls-vengeance
 title: Emrakul's Vengeance
 published: '2014-01-21'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 9wtbdv3b
 kind: deck
 lang: en
-path: /en/decks/mol192790-9wtbdv3b
 title: Magic Online Premier Event Top 8 Decklists (mol192790)
 published: null
 event_code: null

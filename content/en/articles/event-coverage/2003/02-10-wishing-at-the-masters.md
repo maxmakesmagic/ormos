@@ -2,7 +2,6 @@
 id: tgsh6vfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-10-wishing-at-the-masters
 title: Wishing at the Masters
 published: '2003-02-10'
 column_slug: event-coverage

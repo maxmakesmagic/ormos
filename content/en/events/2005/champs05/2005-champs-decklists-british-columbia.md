@@ -2,7 +2,6 @@
 id: f413q9vq
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-british-columbia
 title: '2005 Champs Decklists: British Columbia'
 published: null
 column_slug: null

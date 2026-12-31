@@ -2,7 +2,6 @@
 id: pdcakbhq
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-vs
 title: 'Draft Report: 日本代表 vs. 中国代表と、チームロチェスターの基本概念'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 79yswc7k
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

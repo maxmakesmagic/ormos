@@ -2,7 +2,6 @@
 id: 8bj3c94p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-round-1-chris-benafel-vs-gary-wise
 title: 'Round 1: Chris Benafel vs. Gary Wise'
 published: '2002-05-02'
 column_slug: event-coverage

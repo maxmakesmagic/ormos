@@ -2,7 +2,6 @@
 id: rk6hh5c0
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-15-standings
 title: Grand Prix Toronto Round 15 Standings
 published: '2012-12-09'
 column_slug: null

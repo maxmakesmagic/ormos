@@ -2,7 +2,6 @@
 id: gmcnx883
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/2008-france-national-championship-2
 title: 2008 France National Championship
 published: null
 column_slug: null

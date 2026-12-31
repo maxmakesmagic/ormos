@@ -2,7 +2,6 @@
 id: p8n0cg7v
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-tour-san-juan-2010-standings
 title: PRO TOUR SAN JUAN 2010 STANDINGS
 published: '2010-05-28'
 column_slug: null

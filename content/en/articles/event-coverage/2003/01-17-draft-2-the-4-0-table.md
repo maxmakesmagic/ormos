@@ -2,7 +2,6 @@
 id: 0azma7mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-draft-2-the-4-0-table
 title: 'Draft 2: The 4-0 Table'
 published: '2003-01-17'
 column_slug: event-coverage

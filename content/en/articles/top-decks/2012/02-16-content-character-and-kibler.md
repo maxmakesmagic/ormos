@@ -2,7 +2,6 @@
 id: 5vb2hks9
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/02-16-content-character-and-kibler
 title: Content, Character, and Kibler
 published: '2012-02-16'
 column_slug: top-decks

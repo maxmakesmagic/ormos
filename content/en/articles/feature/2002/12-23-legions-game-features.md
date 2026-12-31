@@ -2,7 +2,6 @@
 id: n7t4g0wy
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-23-legions-game-features
 title: Legions game features
 published: '2002-12-23'
 column_slug: feature

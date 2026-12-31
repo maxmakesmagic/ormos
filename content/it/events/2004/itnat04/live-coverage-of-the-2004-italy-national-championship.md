@@ -2,7 +2,6 @@
 id: v7bkserv
 kind: event
 lang: it
-path: /it/events/2004/itnat04/live-coverage-of-the-2004-italy-national-championship
 title: Live Coverage of the 2004 Italy National Championship
 published: null
 column_slug: null

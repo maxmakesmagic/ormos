@@ -2,7 +2,6 @@
 id: dahpdjv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-23-day-1-blog
 title: Day 1 Blog
 published: '2013-11-23'
 column_slug: event-coverage

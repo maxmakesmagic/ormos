@@ -2,7 +2,6 @@
 id: rcka019f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-decklists-2
 title: Top 8 Decklists
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7art7c9w
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/top-8-profiles
 title: Top 8 Profiles
 published: '2015-10-17'
 column_slug: null

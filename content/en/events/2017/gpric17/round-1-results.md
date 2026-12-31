@@ -2,7 +2,6 @@
 id: kyfs164z
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xg58j3et
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2016-05-29'
 column_slug: null

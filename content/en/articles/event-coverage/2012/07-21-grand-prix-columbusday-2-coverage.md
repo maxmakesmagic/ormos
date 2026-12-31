@@ -2,7 +2,6 @@
 id: bvk3fbkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-21-grand-prix-columbusday-2-coverage
 title: Grand Prix ColumbusDay 2 Coverage
 published: '2012-07-21'
 column_slug: event-coverage

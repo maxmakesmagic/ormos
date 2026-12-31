@@ -2,7 +2,6 @@
 id: pq49c2es
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-3-results-jeskai
 title: ROUND 3 RESULTS - JESKAI
 published: '2014-10-04'
 column_slug: null

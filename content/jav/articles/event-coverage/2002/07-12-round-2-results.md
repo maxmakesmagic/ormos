@@ -2,7 +2,6 @@
 id: m4f81zp9
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-12-round-2-results
 title: Round 2 Results
 published: '2002-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fj1d7kew
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

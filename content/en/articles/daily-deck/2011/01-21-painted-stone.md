@@ -2,7 +2,6 @@
 id: 9r2vxn68
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-21-painted-stone
 title: Painted Stone
 published: '2011-01-21'
 column_slug: daily-deck

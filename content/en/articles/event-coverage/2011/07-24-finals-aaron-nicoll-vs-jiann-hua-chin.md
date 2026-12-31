@@ -2,7 +2,6 @@
 id: 73zphrj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-24-finals-aaron-nicoll-vs-jiann-hua-chin
 title: 'Finals: Aaron Nicoll vs. Jiann Hua Chin'
 published: '2011-07-24'
 column_slug: event-coverage

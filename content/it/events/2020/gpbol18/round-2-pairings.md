@@ -2,7 +2,6 @@
 id: xgzyj227
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-04-24'
 column_slug: null

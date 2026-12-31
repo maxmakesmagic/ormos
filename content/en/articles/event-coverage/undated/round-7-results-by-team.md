@@ -2,7 +2,6 @@
 id: 9hz8de2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-results-by-team
 title: Round 7 Results (by Team)
 published: null
 column_slug: event-coverage

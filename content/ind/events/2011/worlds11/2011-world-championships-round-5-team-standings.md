@@ -2,7 +2,6 @@
 id: 35e3brgw
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-5-team-standings
 title: 2011 World Championships Round 5 Team Standings
 published: '2011-11-17'
 column_slug: null

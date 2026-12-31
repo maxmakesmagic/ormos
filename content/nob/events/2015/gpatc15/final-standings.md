@@ -2,7 +2,6 @@
 id: 60qq17ew
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/final-standings
 title: Final Standings
 published: '2015-05-12'
 column_slug: null

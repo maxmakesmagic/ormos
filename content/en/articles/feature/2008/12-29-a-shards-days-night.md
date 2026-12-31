@@ -2,7 +2,6 @@
 id: 150a4rth
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-29-a-shards-days-night
 title: A Shards Day's Night
 published: '2008-12-29'
 column_slug: feature

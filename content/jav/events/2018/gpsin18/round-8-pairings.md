@@ -2,7 +2,6 @@
 id: 6d582srm
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-06-21'
 column_slug: null

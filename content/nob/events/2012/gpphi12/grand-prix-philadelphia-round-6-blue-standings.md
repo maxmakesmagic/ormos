@@ -2,7 +2,6 @@
 id: x39j2qze
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-standings
 title: Grand Prix Philadelphia Round 6 Blue Standings
 published: '2012-10-27'
 column_slug: null

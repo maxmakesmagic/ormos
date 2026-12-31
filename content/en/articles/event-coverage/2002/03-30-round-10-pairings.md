@@ -2,7 +2,6 @@
 id: 6qhyc9p0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-10-pairings
 title: Round 10 Pairings
 published: '2002-03-30'
 column_slug: event-coverage

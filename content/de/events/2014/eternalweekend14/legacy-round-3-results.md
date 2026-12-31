@@ -2,7 +2,6 @@
 id: j7jr9zcv
 kind: event
 lang: de
-path: /de/events/2014/eternalweekend14/legacy-round-3-results
 title: LEGACY ROUND 3 RESULTS
 published: '2014-10-25'
 column_slug: null

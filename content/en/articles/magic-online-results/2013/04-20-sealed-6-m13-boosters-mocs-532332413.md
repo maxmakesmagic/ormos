@@ -2,7 +2,6 @@
 id: cspsnwsr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-20-sealed-6-m13-boosters-mocs-532332413
 title: 'Sealed 6 M13 Boosters MOCS #532332413'
 published: '2013-04-20'
 column_slug: magic-online-results

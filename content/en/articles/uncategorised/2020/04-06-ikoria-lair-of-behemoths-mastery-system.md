@@ -2,7 +2,6 @@
 id: 7f5hch32
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/04-06-ikoria-lair-of-behemoths-mastery-system
 title: 'Ikoria: Lair of Behemoths Mastery System'
 published: '2020-04-06'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 1r250hgb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-4-pairings
 title: Round 4 Pairings
 published: '2003-06-07'
 column_slug: event-coverage

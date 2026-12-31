@@ -2,7 +2,6 @@
 id: dgbe89x6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/04-21-mtg-arena-premier-play-in-2022
 title: MTG Arena Premier Play in 2022
 published: '2022-04-21'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 2pwvee5t
 kind: event
 lang: en
-path: /en/events/2021/vintage-showcase-challenge-2021-05-30/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2021-05-30'
 column_slug: null

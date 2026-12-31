@@ -2,7 +2,6 @@
 id: tk56g4rc
 kind: event
 lang: nl
-path: /nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-12-standings
 title: Grand Prix Atlanta 2011 Round 12 Standings
 published: '2011-01-23'
 column_slug: null

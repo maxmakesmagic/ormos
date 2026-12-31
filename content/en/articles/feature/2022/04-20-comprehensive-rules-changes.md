@@ -2,7 +2,6 @@
 id: 0rqbn8b9
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-20-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2022-04-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vw00t2ca
 kind: event
 lang: nob
-path: /nob/events/2015/standard-champ-qual-2015-03-11-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-03-11'
 column_slug: null

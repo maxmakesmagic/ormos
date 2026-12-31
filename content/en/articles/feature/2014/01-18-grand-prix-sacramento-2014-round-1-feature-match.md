@@ -2,7 +2,6 @@
 id: 166yr2wv
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-18-grand-prix-sacramento-2014-round-1-feature-match
 title: Grand Prix Sacramento 2014 - Round 1 Feature Match
 published: '2014-01-18'
 column_slug: feature

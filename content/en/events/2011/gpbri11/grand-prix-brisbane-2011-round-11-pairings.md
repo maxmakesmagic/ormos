@@ -2,7 +2,6 @@
 id: vw1zshrb
 kind: event
 lang: en
-path: /en/events/2011/gpbri11/grand-prix-brisbane-2011-round-11-pairings
 title: Grand Prix Brisbane 2011 Round 11 Pairings
 published: '2011-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 345dt0bx
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/semifinals-thales-santos-navarro-vs-pascal-maynard
 title: 'Semifinals: Thales Santos Navarro vs. Pascal Maynard'
 published: '2015-06-28'
 column_slug: null

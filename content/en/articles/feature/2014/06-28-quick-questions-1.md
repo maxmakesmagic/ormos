@@ -2,7 +2,6 @@
 id: hx5drcs1
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-quick-questions-1
 title: 'Quick Questions #1'
 published: '2014-06-28'
 column_slug: feature

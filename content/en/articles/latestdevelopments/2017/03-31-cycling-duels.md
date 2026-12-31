@@ -2,7 +2,6 @@
 id: fsypzws0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/03-31-cycling-duels
 title: Cycling Duels
 published: '2017-03-31'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 8b51c4e7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-3-tiago-chan-vs-matthew-vienneau
 title: 'Round 3: Tiago Chan vs. Matthew Vienneau'
 published: '2002-10-12'
 column_slug: event-coverage

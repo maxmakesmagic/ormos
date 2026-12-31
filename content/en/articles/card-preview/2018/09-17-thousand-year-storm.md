@@ -2,7 +2,6 @@
 id: 2a691x1q
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-17-thousand-year-storm
 title: Thousand-Year Storm
 published: '2018-09-17'
 column_slug: card-preview

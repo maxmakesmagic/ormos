@@ -2,7 +2,6 @@
 id: 50ywdsyj
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-02-piecing-together-the-timeshifted-mosaic
 title: Piecing Together the Timeshifted Mosaic
 published: '2006-10-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gbh82r8w
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-19-wallpaper-of-the-week-stone-rain
 title: 'Wallpaper of the Week: Stone Rain'
 published: '2008-12-19'
 column_slug: arcana

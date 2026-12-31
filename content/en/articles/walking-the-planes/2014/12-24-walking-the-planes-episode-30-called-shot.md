@@ -2,7 +2,6 @@
 id: 5pr6apym
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2014/12-24-walking-the-planes-episode-30-called-shot
 title: 'Walking the Planes, Episode 30: "Called Shot"'
 published: '2014-12-24'
 column_slug: walking-the-planes

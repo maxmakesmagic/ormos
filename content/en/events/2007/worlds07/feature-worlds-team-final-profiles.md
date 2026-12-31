@@ -2,7 +2,6 @@
 id: h69ax8w4
 kind: event
 lang: en
-path: /en/events/2007/worlds07/feature-worlds-team-final-profiles
 title: 'Feature: Worlds Team Final Profiles'
 published: null
 column_slug: null

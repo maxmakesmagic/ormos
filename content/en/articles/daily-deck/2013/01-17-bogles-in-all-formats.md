@@ -2,7 +2,6 @@
 id: c33fc4yx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-17-bogles-in-all-formats
 title: Bogles in All Formats!
 published: '2013-01-17'
 column_slug: daily-deck

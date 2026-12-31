@@ -2,7 +2,6 @@
 id: 87kp6arr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-01-summoning-trap
 title: Summoning Trap
 published: '2010-03-01'
 column_slug: daily-deck

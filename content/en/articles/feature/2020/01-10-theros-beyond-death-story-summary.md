@@ -2,7 +2,6 @@
 id: 4rs6mbga
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-10-theros-beyond-death-story-summary
 title: Theros Beyond Death Story Summary
 published: '2020-01-10'
 column_slug: feature

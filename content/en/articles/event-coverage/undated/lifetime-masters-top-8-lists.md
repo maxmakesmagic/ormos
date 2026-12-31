@@ -2,7 +2,6 @@
 id: 4gc0wt73
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lifetime-masters-top-8-lists
 title: Lifetime Masters Top 8 Lists
 published: null
 column_slug: event-coverage

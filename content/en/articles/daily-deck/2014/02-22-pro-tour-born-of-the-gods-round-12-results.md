@@ -2,7 +2,6 @@
 id: 0v87q86t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-pro-tour-born-of-the-gods-round-12-results
 title: Pro Tour Born of the Gods Round 12 Results
 published: '2014-02-22'
 column_slug: daily-deck

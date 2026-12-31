@@ -2,7 +2,6 @@
 id: pph06jy6
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-23-announcing-planechase-2012-edition
 title: Announcing Planechase (2012 Edition)
 published: '2011-11-23'
 column_slug: arcana

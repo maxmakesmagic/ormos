@@ -2,7 +2,6 @@
 id: szf77rsp
 kind: event
 lang: en
-path: /en/events/2005/jpnat05/morofuji-oiso-shimura-form-team-japan
 title: Morofuji, Oiso, Shimura Form Team Japan
 published: null
 column_slug: null

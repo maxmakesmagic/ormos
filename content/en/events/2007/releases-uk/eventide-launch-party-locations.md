@@ -2,7 +2,6 @@
 id: jfbx3czj
 kind: event
 lang: en
-path: /en/events/2007/releases-uk/eventide-launch-party-locations
 title: Eventide Launch Party Locations
 published: null
 column_slug: null

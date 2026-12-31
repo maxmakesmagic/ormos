@@ -2,7 +2,6 @@
 id: 9tb2k02h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/03-10-mulling-it-over
 title: Mulling it Over
 published: '2009-03-10'
 column_slug: limitedinformation

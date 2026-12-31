@@ -2,7 +2,6 @@
 id: k3zt6px8
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-16-sleeves-when-to-disallow
 title: 'Sleeves: When to Disallow'
 published: '2007-04-16'
 column_slug: feature

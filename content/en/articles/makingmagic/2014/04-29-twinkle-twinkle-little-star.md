@@ -2,7 +2,6 @@
 id: 17a5hx52
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-29-twinkle-twinkle-little-star
 title: Twinkle, Twinkle Little Star
 published: '2014-04-29'
 column_slug: makingmagic

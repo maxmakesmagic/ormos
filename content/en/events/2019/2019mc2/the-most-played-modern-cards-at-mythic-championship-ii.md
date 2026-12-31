@@ -2,7 +2,6 @@
 id: z4ynr1rj
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/the-most-played-modern-cards-at-mythic-championship-ii
 title: The Most-Played Modern Cards at Mythic Championship II
 published: '2019-04-27'
 column_slug: null

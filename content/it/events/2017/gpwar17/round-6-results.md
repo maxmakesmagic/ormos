@@ -2,7 +2,6 @@
 id: 79kkwjc7
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bq00z099
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/11-26-ths-block-constructed-event-637298213
 title: 'THS Block Constructed Event #637298213'
 published: '2013-11-26'
 column_slug: magic-online-results

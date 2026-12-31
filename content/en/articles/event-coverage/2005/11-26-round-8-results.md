@@ -2,7 +2,6 @@
 id: 94fhry69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-26-round-8-results
 title: Round 8 Results
 published: '2005-11-26'
 column_slug: event-coverage

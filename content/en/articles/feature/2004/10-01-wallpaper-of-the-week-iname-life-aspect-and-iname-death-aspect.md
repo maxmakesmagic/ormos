@@ -2,7 +2,6 @@
 id: 7eknyjep
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-01-wallpaper-of-the-week-iname-life-aspect-and-iname-death-aspect
 title: 'Wallpaper of the Week: Iname, Life Aspect and Iname, Death Aspect'
 published: '2004-10-01'
 column_slug: feature

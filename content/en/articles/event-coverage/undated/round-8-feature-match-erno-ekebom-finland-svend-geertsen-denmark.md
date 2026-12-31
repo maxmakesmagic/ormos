@@ -2,7 +2,6 @@
 id: pq49v9ks
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-erno-ekebom-finland-svend-geertsen-denmark
 title: 'Round 8 Feature Match: Erno Ekebom (Finland) - Svend Geertsen (Denmark)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ghy3mzgh
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-01-card-of-the-day-october-2009
 title: Card of the Day - October, 2009
 published: '2009-10-01'
 column_slug: feature

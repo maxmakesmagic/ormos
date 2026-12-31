@@ -2,7 +2,6 @@
 id: 7edd9nqk
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-portland
 title: Magic Origins RTPQ Portland
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

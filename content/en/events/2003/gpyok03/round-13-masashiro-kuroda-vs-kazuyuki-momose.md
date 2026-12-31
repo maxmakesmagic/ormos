@@ -2,7 +2,6 @@
 id: a5tq751a
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-13-masashiro-kuroda-vs-kazuyuki-momose
 title: 'Round 13: Masashiro Kuroda vs. Kazuyuki Momose'
 published: null
 column_slug: null

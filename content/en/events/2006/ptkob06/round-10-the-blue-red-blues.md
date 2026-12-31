@@ -2,7 +2,6 @@
 id: y0ha2tqc
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-10-the-blue-red-blues
 title: 'Round 10: The Blue-Red Blues'
 published: null
 column_slug: null

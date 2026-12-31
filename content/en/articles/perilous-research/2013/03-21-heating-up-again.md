@@ -2,7 +2,6 @@
 id: zyfh64e7
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/03-21-heating-up-again
 title: Heating Up Again
 published: '2013-03-21'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: h3ezccbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-27-grand-prix-anaheim-round-11-results
 title: Grand Prix Anaheim Round 11 Results
 published: '2012-05-27'
 column_slug: event-coverage

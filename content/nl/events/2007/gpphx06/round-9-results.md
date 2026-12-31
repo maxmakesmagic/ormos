@@ -2,7 +2,6 @@
 id: yyarkwgx
 kind: event
 lang: nl
-path: /nl/events/2007/gpphx06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 87g5r4zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-best-performing-standard-decks
 title: Best Performing Standard Decks
 published: '2000-01-01'
 column_slug: event-coverage

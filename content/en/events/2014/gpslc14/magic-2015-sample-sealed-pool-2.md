@@ -2,7 +2,6 @@
 id: 5hdpxbns
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/magic-2015-sample-sealed-pool-2
 title: 'MAGIC 2015 SAMPLE SEALED POOL #2'
 published: '2014-09-06'
 column_slug: null

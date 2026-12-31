@@ -2,7 +2,6 @@
 id: 5e26n69s
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-22-magic-origins-mechanics-article
 title: Magic Origins Mechanics Article
 published: '2015-06-22'
 column_slug: feature

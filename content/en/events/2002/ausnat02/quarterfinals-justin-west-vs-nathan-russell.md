@@ -2,7 +2,6 @@
 id: b2n8kzqx
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/quarterfinals-justin-west-vs-nathan-russell
 title: 'Quarterfinals: Justin West vs. Nathan Russell'
 published: null
 column_slug: null

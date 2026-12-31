@@ -2,7 +2,6 @@
 id: sv06naae
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-drafting-born-of-the-gods-with-undefeated-daniel-fournier
 title: DRAFTING BORN OF THE GODS WITH UNDEFEATED DANIEL FOURNIER
 published: '2014-03-16'
 column_slug: feature

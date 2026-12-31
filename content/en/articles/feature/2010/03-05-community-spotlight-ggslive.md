@@ -2,7 +2,6 @@
 id: 15ev6dp1
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-05-community-spotlight-ggslive
 title: 'Community Spotlight: ggslive'
 published: '2010-03-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yt8y7k9z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/04-07-playtesting-the-very-first-cards
 title: Playtesting the Very First Cards
 published: '2006-04-07'
 column_slug: latestdevelopments

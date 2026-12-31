@@ -2,7 +2,6 @@
 id: vfr0gg3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-zvi-mowshowitz
 title: 'Top 8: Zvi Mowshowitz'
 published: null
 column_slug: event-coverage

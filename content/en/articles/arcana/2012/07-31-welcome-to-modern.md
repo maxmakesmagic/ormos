@@ -2,7 +2,6 @@
 id: kdnthyx2
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-31-welcome-to-modern
 title: Welcome to Modern
 published: '2012-07-31'
 column_slug: arcana

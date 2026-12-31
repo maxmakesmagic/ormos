@@ -2,7 +2,6 @@
 id: 2rr52by8
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-09-03'
 column_slug: null

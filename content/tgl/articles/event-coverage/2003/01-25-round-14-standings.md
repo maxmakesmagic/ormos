@@ -2,7 +2,6 @@
 id: smwda6c3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-14-standings
 title: Round 14 Standings
 published: '2003-01-25'
 column_slug: event-coverage

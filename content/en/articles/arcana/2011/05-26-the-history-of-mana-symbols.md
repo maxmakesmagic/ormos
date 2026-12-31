@@ -2,7 +2,6 @@
 id: b79pan7h
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-26-the-history-of-mana-symbols
 title: The History of Mana Symbols
 published: '2011-05-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: mzxjcz8d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/06-18-getting-to-the-core
 title: Getting to the Core
 published: '2018-06-18'
 column_slug: makingmagic

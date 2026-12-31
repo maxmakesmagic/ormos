@@ -2,7 +2,6 @@
 id: m9z5k471
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-03-mtg-arena-community-spotlight-gladiator-2
 title: 'MTG Arena Community Spotlight: Gladiator'
 published: '2022-08-03'
 column_slug: mtg-arena

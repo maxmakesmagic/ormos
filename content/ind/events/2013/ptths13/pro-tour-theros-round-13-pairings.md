@@ -2,7 +2,6 @@
 id: 6ms4hmz2
 kind: event
 lang: ind
-path: /ind/events/2013/ptths13/pro-tour-theros-round-13-pairings
 title: Pro Tour Theros Round 13 Pairings
 published: '2013-10-12'
 column_slug: null

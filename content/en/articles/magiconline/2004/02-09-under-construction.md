@@ -2,7 +2,6 @@
 id: ym2x1t9r
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/02-09-under-construction
 title: Under Construction
 published: '2004-02-09'
 column_slug: magiconline

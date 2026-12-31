@@ -2,7 +2,6 @@
 id: 0dbbrpcp
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-11-neil-rigby-vs-oliver-schneider
 title: 'Round 11: Neil Rigby vs Oliver Schneider'
 published: null
 column_slug: null

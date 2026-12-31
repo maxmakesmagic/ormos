@@ -2,7 +2,6 @@
 id: j9qs2ny5
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-13-standings
 title: Pro Tour–San Juan Round 13 Standings
 published: '2010-05-28'
 column_slug: null

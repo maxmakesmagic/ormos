@@ -2,7 +2,6 @@
 id: k8tzshn5
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-24-ulvenwald-hydra
 title: Ulvenwald Hydra
 published: '2016-03-24'
 column_slug: card-preview

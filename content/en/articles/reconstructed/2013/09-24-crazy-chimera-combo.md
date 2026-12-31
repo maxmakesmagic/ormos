@@ -2,7 +2,6 @@
 id: b4b646w6
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/09-24-crazy-chimera-combo
 title: Crazy Chimera Combo
 published: '2013-09-24'
 column_slug: reconstructed

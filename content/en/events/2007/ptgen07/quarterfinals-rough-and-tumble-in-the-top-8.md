@@ -2,7 +2,6 @@
 id: nbw6wkdv
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/quarterfinals-rough-and-tumble-in-the-top-8
 title: 'Quarterfinals: Rough and Tumble in the Top 8'
 published: null
 column_slug: null

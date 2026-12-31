@@ -2,7 +2,6 @@
 id: r2x1xn6t
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-2-3-x-1-1-1-vs-my-giants
 title: 'Round 2: (3 x 1)-1+1 vs. My Giants'
 published: null
 column_slug: null

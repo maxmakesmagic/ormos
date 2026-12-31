@@ -2,7 +2,6 @@
 id: 0xww26pq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-8-pairings
 title: Australian Nationals Round 8 Pairings
 published: '2000-01-01'
 column_slug: feature

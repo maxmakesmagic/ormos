@@ -2,7 +2,6 @@
 id: 50mp0x25
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/whats-in-a-team-draft
 title: WHAT'S IN A TEAM DRAFT
 published: '2014-11-02'
 column_slug: null

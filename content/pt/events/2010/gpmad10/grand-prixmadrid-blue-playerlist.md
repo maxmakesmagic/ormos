@@ -2,7 +2,6 @@
 id: ksagt6m7
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-blue-playerlist
 title: 'Grand Prix–Madrid: Blue Playerlist'
 published: '2010-02-28'
 column_slug: null

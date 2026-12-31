@@ -2,7 +2,6 @@
 id: c1nma9td
 kind: article
 lang: ja
-path: /ja/articles/makingmagic/2005/09-05-city-planning-part-i
 title: 都市計画：パート１
 published: '2005-09-05'
 column_slug: makingmagic

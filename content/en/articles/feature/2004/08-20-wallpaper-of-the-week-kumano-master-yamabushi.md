@@ -2,7 +2,6 @@
 id: czb8gn82
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-20-wallpaper-of-the-week-kumano-master-yamabushi
 title: 'Wallpaper of the Week: Kumano, Master Yamabushi'
 published: '2004-08-20'
 column_slug: feature

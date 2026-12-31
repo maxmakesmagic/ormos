@@ -2,7 +2,6 @@
 id: m5x6yvkg
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-15-fate-reforged-update-bulletinoracle-text
 title: Fate Reforged Update Bulletin—Oracle Text
 published: '2015-01-15'
 column_slug: feature

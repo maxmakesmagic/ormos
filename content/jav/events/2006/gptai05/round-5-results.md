@@ -2,7 +2,6 @@
 id: 7jhe8cbt
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

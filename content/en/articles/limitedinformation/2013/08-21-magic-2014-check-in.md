@@ -2,7 +2,6 @@
 id: y6dmcema
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/08-21-magic-2014-check-in
 title: Magic 2014 Check In
 published: '2013-08-21'
 column_slug: limitedinformation

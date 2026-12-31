@@ -2,7 +2,6 @@
 id: 68ze2sc3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-13-grand-prix-philadelphia-2014-coverage-round-14-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 14 Pairings
 published: '2014-04-13'
 column_slug: event-coverage

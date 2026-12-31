@@ -2,7 +2,6 @@
 id: 213ya7f9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-12-mtg-arena-announcements-october-12-2022
 title: MTG Arena Announcements, October 12, 2022
 published: '2022-10-12'
 column_slug: mtg-arena

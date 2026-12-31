@@ -2,7 +2,6 @@
 id: nw589jgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-14-david-linder-vs-mats-neuman
 title: 'Feature Match Round 14: David Linder vs. Mats Neuman'
 published: '2003-11-23'
 column_slug: event-coverage

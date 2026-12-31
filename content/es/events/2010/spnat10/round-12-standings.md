@@ -2,7 +2,6 @@
 id: vqnvem57
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-12-standings
 title: Round 12 Standings
 published: '2010-08-08'
 column_slug: null

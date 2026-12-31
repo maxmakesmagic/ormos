@@ -2,7 +2,6 @@
 id: bhhv854h
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-2-feature-match
 title: ROUND 2 FEATURE MATCH
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4r466bj9
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-26-the-return-of-mono-white-humans
 title: The Return of Mono-White Humans
 published: '2016-06-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k2hjdkzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/canada-national-qualifiers-2011
 title: Canada National Qualifiers 2011
 published: null
 column_slug: event-coverage

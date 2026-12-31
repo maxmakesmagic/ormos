@@ -2,7 +2,6 @@
 id: zveypgfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsquarterfinals-recap
 title: '1999 Magic: The Gathering World ChampionshipsQuarterfinals Recap'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bba1ywde
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/4-vs-christoph-haim-2
 title: 'ラウンド 4: 岡本尋 vs. Christoph Haim'
 published: null
 column_slug: null

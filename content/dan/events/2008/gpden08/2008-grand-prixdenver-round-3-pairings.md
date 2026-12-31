@@ -2,7 +2,6 @@
 id: 48ccky2b
 kind: event
 lang: dan
-path: /dan/events/2008/gpden08/2008-grand-prixdenver-round-3-pairings
 title: 2008 Grand Prix–Denver Round 3 Pairings
 published: null
 column_slug: null

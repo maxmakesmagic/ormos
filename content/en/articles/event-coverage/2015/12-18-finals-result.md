@@ -2,7 +2,6 @@
 id: f394fasp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-result
 title: Finals Result
 published: '2015-12-18'
 column_slug: event-coverage

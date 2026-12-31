@@ -2,7 +2,6 @@
 id: jsk12wrg
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/grand-prix-nagoya-final-standings
 title: Grand Prix Nagoya Final Standings
 published: null
 column_slug: null

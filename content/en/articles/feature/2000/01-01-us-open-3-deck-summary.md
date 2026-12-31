@@ -2,7 +2,6 @@
 id: 53f18fa0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-3-deck-summary
 title: US Open 3 Deck Summary
 published: '2000-01-01'
 column_slug: feature

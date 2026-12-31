@@ -2,7 +2,6 @@
 id: z34p5bsy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/09-09-exactly-whos-in-charge-here
 title: Exactly Who's in Charge Here?
 published: '2003-09-09'
 column_slug: seriousfun

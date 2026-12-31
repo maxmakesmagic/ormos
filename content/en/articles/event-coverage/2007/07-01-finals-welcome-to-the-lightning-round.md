@@ -2,7 +2,6 @@
 id: z6tq2n2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-finals-welcome-to-the-lightning-round
 title: 'Finals: Welcome to the Lightning Round'
 published: '2007-07-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: znphagfh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-gary-wise-vs-jason-the
 title: 'Round 3: Gary Wise vs. Jason The'
 published: '2015-09-02'
 column_slug: event-coverage

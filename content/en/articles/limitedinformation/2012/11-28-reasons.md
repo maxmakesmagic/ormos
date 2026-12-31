@@ -2,7 +2,6 @@
 id: d15hexdv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/11-28-reasons
 title: Reasons
 published: '2012-11-28'
 column_slug: limitedinformation

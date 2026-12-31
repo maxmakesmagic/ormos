@@ -2,7 +2,6 @@
 id: dwqz81jy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-27-omniscience-at-eternal-festival
 title: Omniscience at Eternal Festival
 published: '2014-11-27'
 column_slug: daily-deck

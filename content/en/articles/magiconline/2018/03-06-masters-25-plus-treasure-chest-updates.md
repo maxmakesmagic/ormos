@@ -2,7 +2,6 @@
 id: 4kz0p521
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/03-06-masters-25-plus-treasure-chest-updates
 title: Masters 25, Plus Treasure Chest Updates
 published: '2018-03-06'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: k9wy4car
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-14-its-a-trap
 title: IT'S A TRAP!
 published: '2012-03-14'
 column_slug: daily-deck

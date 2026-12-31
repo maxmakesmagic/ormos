@@ -2,7 +2,6 @@
 id: 4cf0yh63
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/11-30-intotheaether-loves-his-legends
 title: IntoTheAether Loves His Legends
 published: '2004-11-30'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: f3s1t159
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-16-pairings
 title: Grand Prix Baltimore Round 16 Pairings
 published: '2012-02-26'
 column_slug: null

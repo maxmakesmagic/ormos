@@ -2,7 +2,6 @@
 id: bbgrkb9v
 kind: event
 lang: en
-path: /en/events/2009/sandiego10-qualifiers/pro-toursan-diego-2010-qualifiers
 title: Pro Tour–San Diego 2010 Qualifiers
 published: null
 column_slug: null

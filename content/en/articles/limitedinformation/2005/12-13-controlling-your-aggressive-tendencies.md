@@ -2,7 +2,6 @@
 id: 1943vfbg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/12-13-controlling-your-aggressive-tendencies
 title: Controlling Your Aggressive Tendencies
 published: '2005-12-13'
 column_slug: limitedinformation

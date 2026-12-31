@@ -2,7 +2,6 @@
 id: bh0prqph
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-5-results
 title: Grand Prix Vancouver Round 5 Results
 published: '2012-06-23'
 column_slug: null

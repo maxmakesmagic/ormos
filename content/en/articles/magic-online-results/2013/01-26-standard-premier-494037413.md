@@ -2,7 +2,6 @@
 id: fpsc42v3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/01-26-standard-premier-494037413
 title: 'Standard Premier #494037413'
 published: '2013-01-26'
 column_slug: magic-online-results

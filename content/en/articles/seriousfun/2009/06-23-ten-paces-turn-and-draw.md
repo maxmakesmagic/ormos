@@ -2,7 +2,6 @@
 id: 4ftv0fb7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/06-23-ten-paces-turn-and-draw
 title: Ten Paces, Turn, and Draw
 published: '2009-06-23'
 column_slug: seriousfun

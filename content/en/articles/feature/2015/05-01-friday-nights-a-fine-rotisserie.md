@@ -2,7 +2,6 @@
 id: t0kj4cgc
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-01-friday-nights-a-fine-rotisserie
 title: 'Friday Nights: A Fine Rotisserie'
 published: '2015-05-01'
 column_slug: feature

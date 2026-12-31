@@ -2,7 +2,6 @@
 id: 2qy6kk0q
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-3-results
 title: Round 3 Results
 published: '2018-06-21'
 column_slug: null

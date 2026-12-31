@@ -2,7 +2,6 @@
 id: kejb24m4
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

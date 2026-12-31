@@ -2,7 +2,6 @@
 id: 8b9np03a
 kind: event
 lang: en
-path: /en/events/2016/gplou17/top-5-moments-of-grand-prix-louisville
 title: Top 5 Moments of Grand Prix Louisville
 published: '2017-01-08'
 column_slug: null

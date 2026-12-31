@@ -2,7 +2,6 @@
 id: st8kf0yt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-01-goblin-burn
 title: Goblin Burn
 published: '2012-05-01'
 column_slug: daily-deck

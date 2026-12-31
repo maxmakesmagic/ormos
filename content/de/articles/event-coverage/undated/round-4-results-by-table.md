@@ -2,7 +2,6 @@
 id: rbyy9adh
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-4-results-by-table
 title: Round 4 Results (by Table)
 published: null
 column_slug: event-coverage

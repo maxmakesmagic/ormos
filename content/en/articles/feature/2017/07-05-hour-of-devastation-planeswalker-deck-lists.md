@@ -2,7 +2,6 @@
 id: b1ddx7f1
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-05-hour-of-devastation-planeswalker-deck-lists
 title: Hour of Devastation Planeswalker Deck Lists
 published: '2017-07-05'
 column_slug: feature

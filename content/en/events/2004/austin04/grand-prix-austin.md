@@ -2,7 +2,6 @@
 id: fwfy9pm2
 kind: event
 lang: en
-path: /en/events/2004/austin04/grand-prix-austin
 title: Grand Prix - Austin
 published: null
 column_slug: null

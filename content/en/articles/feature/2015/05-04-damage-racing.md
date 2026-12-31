@@ -2,7 +2,6 @@
 id: rka03afa
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-04-damage-racing
 title: Damage Racing
 published: '2015-05-04'
 column_slug: feature

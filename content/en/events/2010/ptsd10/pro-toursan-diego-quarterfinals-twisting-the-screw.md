@@ -2,7 +2,6 @@
 id: crcp37qm
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-quarterfinals-twisting-the-screw
 title: 'Pro Tour–San Diego Quarterfinals: Twisting the Screw'
 published: '2010-02-21'
 column_slug: null

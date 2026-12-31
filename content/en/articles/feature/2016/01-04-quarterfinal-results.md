@@ -2,7 +2,6 @@
 id: zqkr96f4
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-quarterfinal-results
 title: Quarterfinal Results
 published: '2016-01-04'
 column_slug: feature

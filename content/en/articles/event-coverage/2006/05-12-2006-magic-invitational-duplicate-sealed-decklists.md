@@ -2,7 +2,6 @@
 id: npnje6xd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-2006-magic-invitational-duplicate-sealed-decklists
 title: 2006 Magic Invitational Duplicate Sealed Decklists
 published: '2006-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e657035n
 kind: event
 lang: en
-path: /en/events/2017/gpbar17/grand-prix-barcelona-2017-day-1-highlights
 title: Grand Prix Barcelona 2017 Day 1 Highlights
 published: '2017-03-11'
 column_slug: null

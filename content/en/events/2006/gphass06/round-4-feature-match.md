@@ -2,7 +2,6 @@
 id: 22sdne2e
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-4-feature-match
 title: 'Round 4 Feature Match:'
 published: null
 column_slug: null

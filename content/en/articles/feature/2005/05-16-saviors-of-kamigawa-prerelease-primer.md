@@ -2,7 +2,6 @@
 id: e6ncyncb
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-16-saviors-of-kamigawa-prerelease-primer
 title: Saviors of Kamigawa Prerelease Primer
 published: '2005-05-16'
 column_slug: feature

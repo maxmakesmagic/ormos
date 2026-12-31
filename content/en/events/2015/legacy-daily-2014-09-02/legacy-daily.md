@@ -2,7 +2,6 @@
 id: 1nk9azmx
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2014-09-02/legacy-daily
 title: Legacy Daily
 published: '2014-09-02'
 column_slug: null

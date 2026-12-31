@@ -2,7 +2,6 @@
 id: 4j7xx9wd
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/05-01-toronto-tempest-tuesday-and-beyond
 title: Toronto, Tempest, Tuesday, and Beyond
 published: '2015-05-01'
 column_slug: viewing-guide

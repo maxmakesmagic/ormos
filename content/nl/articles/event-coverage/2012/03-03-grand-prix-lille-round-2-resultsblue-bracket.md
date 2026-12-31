@@ -2,7 +2,6 @@
 id: bpp876es
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-2-resultsblue-bracket
 title: Grand Prix Lille Round 2 ResultsBlue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

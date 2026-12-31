@@ -2,7 +2,6 @@
 id: p8y88hax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-7-nobuaki-shikata-vs-satoshi-nakamura
 title: 'Round 7: Nobuaki Shikata vs. Satoshi Nakamura'
 published: '2003-03-29'
 column_slug: event-coverage

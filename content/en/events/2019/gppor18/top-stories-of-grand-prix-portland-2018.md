@@ -2,7 +2,6 @@
 id: zv2wb9vp
 kind: event
 lang: en
-path: /en/events/2019/gppor18/top-stories-of-grand-prix-portland-2018
 title: Top Stories of Grand Prix Portland 2018
 published: '2018-12-10'
 column_slug: null

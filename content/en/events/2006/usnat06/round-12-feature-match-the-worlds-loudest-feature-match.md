@@ -2,7 +2,6 @@
 id: ve73hxvf
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-12-feature-match-the-worlds-loudest-feature-match
 title: 'Round 12 Feature Match: The World''s Loudest Feature Match'
 published: null
 column_slug: null

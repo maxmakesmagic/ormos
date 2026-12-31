@@ -2,7 +2,6 @@
 id: s0bkahzn
 kind: event
 lang: en
-path: /en/events/2004/nac04/2004-north-american-challenge-round-5-feature-match
 title: 2004 North American Challenge Round 5 Feature Match
 published: null
 column_slug: null

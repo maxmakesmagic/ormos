@@ -2,7 +2,6 @@
 id: eds3tb49
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-11-kenichi-fujita-vs-satoshi-nakamura
 title: 'Round 11: Ken''ichi Fujita vs. Satoshi Nakamura'
 published: null
 column_slug: null

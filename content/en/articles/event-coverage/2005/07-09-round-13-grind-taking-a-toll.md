@@ -2,7 +2,6 @@
 id: be1dxs2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-13-grind-taking-a-toll
 title: 'Round 13: Grind Taking a Toll'
 published: '2005-07-09'
 column_slug: event-coverage

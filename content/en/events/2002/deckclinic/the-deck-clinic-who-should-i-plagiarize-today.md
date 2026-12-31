@@ -2,7 +2,6 @@
 id: t12b2xfa
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/the-deck-clinic-who-should-i-plagiarize-today
 title: 'The Deck Clinic: Who Should I Plagiarize Today?'
 published: '2002-04-19'
 column_slug: null

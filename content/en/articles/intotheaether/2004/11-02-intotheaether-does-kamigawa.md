@@ -2,7 +2,6 @@
 id: xwehrqg3
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/11-02-intotheaether-does-kamigawa
 title: IntoTheAether Does Kamigawa
 published: '2004-11-02'
 column_slug: intotheaether

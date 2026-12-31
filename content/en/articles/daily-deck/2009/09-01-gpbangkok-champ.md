@@ -2,7 +2,6 @@
 id: b7qjm4yt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-01-gpbangkok-champ
 title: GP–Bangkok Champ
 published: '2009-09-01'
 column_slug: daily-deck

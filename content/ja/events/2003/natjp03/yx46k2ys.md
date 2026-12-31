@@ -2,7 +2,6 @@
 id: yx46k2ys
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/yx46k2ys
 title: 折り返し地点にて
 published: null
 column_slug: null

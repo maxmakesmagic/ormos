@@ -2,7 +2,6 @@
 id: 3tm1nwgz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-14-circle-of-pi
 title: Circle of Pi
 published: '2014-03-14'
 column_slug: arcana

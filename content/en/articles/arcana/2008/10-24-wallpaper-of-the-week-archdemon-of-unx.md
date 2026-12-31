@@ -2,7 +2,6 @@
 id: g42mjz6m
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-24-wallpaper-of-the-week-archdemon-of-unx
 title: 'Wallpaper of the Week: Archdemon of Unx'
 published: '2008-10-24'
 column_slug: arcana

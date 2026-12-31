@@ -2,7 +2,6 @@
 id: 6hx8k28g
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-8-results
 title: Round 8 Results
 published: '2002-06-01'
 column_slug: null

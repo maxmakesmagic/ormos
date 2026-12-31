@@ -2,7 +2,6 @@
 id: 5m4j581x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-day-1-player-list-green
 title: Day 1 Player List (Green)
 published: '2007-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wzkxp7qp
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/deck-tech-zombie-emerge-delirium-with-eliott-boussaud
 title: 'Deck Tech: Zombie Emerge Delirium with Eliott Boussaud'
 published: '2016-10-30'
 column_slug: null

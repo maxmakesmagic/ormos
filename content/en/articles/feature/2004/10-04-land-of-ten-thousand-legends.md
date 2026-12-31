@@ -2,7 +2,6 @@
 id: a8tx6q99
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-04-land-of-ten-thousand-legends
 title: Land of Ten-Thousand Legends
 published: '2004-10-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 39qxw969
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-7-results
 title: Round 7 Results
 published: '2018-09-07'
 column_slug: null

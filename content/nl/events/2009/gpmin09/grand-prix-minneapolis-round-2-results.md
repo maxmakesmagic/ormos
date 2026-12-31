@@ -2,7 +2,6 @@
 id: v5dtwntr
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-2-results
 title: 'Grand Prix Minneapolis: Round 2 Results'
 published: '2009-11-14'
 column_slug: null

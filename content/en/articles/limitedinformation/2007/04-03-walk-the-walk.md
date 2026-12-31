@@ -2,7 +2,6 @@
 id: vp8wkfz7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/04-03-walk-the-walk
 title: Walk the Walk
 published: '2007-04-03'
 column_slug: limitedinformation

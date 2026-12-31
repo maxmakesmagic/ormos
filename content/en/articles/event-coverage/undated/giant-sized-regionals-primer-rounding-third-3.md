@@ -2,7 +2,6 @@
 id: fpft9x37
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/giant-sized-regionals-primer-rounding-third-3
 title: 'Giant Sized Regionals Primer: Rounding Third'
 published: null
 column_slug: event-coverage

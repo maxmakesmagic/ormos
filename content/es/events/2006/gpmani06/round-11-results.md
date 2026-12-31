@@ -2,7 +2,6 @@
 id: d10jfpyf
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

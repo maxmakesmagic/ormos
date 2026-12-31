@@ -2,7 +2,6 @@
 id: 5nej0kjb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-round-9-thats-what-you-get-for-thinking
 title: 'Pro Tour–Honolulu Round 9: "That''s What You Get For Thinking!"'
 published: '2009-06-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3jg8zfjj
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-01-03'
 column_slug: null

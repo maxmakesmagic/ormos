@@ -2,7 +2,6 @@
 id: 1wptr5p0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/04-02-the-shadowy-pendulum
 title: The Shadowy Pendulum
 published: '2008-04-02'
 column_slug: savortheflavor

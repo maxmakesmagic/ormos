@@ -2,7 +2,6 @@
 id: fe2epf0p
 kind: deck
 lang: en
-path: /en/decks/mol132816-fe2epf0p
 title: Magic Online Premier Event Top 8 Decklists (mol132816)
 published: null
 event_code: null

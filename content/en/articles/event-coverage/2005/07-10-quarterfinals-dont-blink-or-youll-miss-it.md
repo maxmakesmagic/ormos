@@ -2,7 +2,6 @@
 id: qhjch9t9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-quarterfinals-dont-blink-or-youll-miss-it
 title: 'Quarterfinals: Don''t Blink, or You''ll Miss It'
 published: '2005-07-10'
 column_slug: event-coverage

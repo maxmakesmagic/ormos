@@ -2,7 +2,6 @@
 id: g43nvnv7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/02-15-waste-not-want-not
 title: Waste Not, Want Not
 published: '2012-02-15'
 column_slug: buildingonabudget

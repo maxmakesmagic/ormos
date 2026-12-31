@@ -2,7 +2,6 @@
 id: zyf5m44j
 kind: event
 lang: ja
-path: /ja/events/2003/kobe04/2004-pro-tourkobe
 title: 2004 年プロツアー・神戸
 published: null
 column_slug: null

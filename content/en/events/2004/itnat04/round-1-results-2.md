@@ -2,7 +2,6 @@
 id: m1zvvfec
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-1-results-2
 title: Round 1 Results
 published: null
 column_slug: null

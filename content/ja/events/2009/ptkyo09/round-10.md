@@ -2,7 +2,6 @@
 id: qm724zb8
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-10
 title: Round 10
 published: '2009-02-28'
 column_slug: null

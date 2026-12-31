@@ -2,7 +2,6 @@
 id: dredawka
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-2-results
 title: Grand Prix Yokohama Black Round 2 Results
 published: '2013-03-02'
 column_slug: null

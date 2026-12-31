@@ -2,7 +2,6 @@
 id: 6xyh3b6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-10-results
 title: Round 10 Results
 published: '2010-07-23'
 column_slug: event-coverage

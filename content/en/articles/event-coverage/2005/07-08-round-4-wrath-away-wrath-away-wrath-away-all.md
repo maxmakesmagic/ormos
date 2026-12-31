@@ -2,7 +2,6 @@
 id: qp93p8rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-4-wrath-away-wrath-away-wrath-away-all
 title: 'Round 4: Wrath Away, Wrath Away, Wrath Away All'
 published: '2005-07-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3wyj3te9
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-08-24'
 column_slug: null

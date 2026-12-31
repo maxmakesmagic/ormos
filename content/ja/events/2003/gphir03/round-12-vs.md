@@ -2,7 +2,6 @@
 id: qj6kqfp7
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/round-12-vs
 title: 'Round 12: 檜垣貴生 vs. 森勝洋'
 published: null
 column_slug: null

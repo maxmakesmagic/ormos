@@ -2,7 +2,6 @@
 id: fpfrgm8n
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-08-13'
 column_slug: null

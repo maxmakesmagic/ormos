@@ -2,7 +2,6 @@
 id: cnt58p9e
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-14-pairings
 title: Grand Prix Leipzig 05 - Round 14 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9771yj3r
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/07-15-round-7-pairings
 title: Round 7 Pairings
 published: '2007-07-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 84wx8e3a
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-4-standings
 title: Japan National Championship Round 4 Standings
 published: '2011-07-16'
 column_slug: null

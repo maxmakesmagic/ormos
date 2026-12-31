@@ -2,7 +2,6 @@
 id: c5arxhwv
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/quarterfinals-jelger-wiegersma-splinter-twin-vs-15-jacob-wilson-abzan
 title: 'Quarterfinals: Jelger Wiegersma (Splinter Twin) vs. (15) Jacob Wilson (Abzan)'
 published: '2015-02-08'
 column_slug: null

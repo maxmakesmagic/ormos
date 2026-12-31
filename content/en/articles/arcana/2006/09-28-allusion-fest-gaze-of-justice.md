@@ -2,7 +2,6 @@
 id: 1jkpkyc5
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-28-allusion-fest-gaze-of-justice
 title: 'Allusion-Fest: Gaze of Justice'
 published: '2006-09-28'
 column_slug: arcana

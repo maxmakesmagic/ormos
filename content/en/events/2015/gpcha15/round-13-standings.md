@@ -2,7 +2,6 @@
 id: cdd0bz40
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-06-14'
 column_slug: null

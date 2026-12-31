@@ -2,7 +2,6 @@
 id: dtadebwn
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/05-09-opening-the-gates
 title: Opening the Gates
 published: '2013-05-09'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: wdfvxd4e
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-03-19'
 column_slug: null

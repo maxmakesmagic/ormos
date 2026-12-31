@@ -2,7 +2,6 @@
 id: 5aww5ezf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-benedikt-klauser-vs-jelger-wiegersma
 title: 'Round 7: Benedikt Klauser vs. Jelger Wiegersma'
 published: null
 column_slug: event-coverage

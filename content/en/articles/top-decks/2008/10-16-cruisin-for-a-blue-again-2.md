@@ -2,7 +2,6 @@
 id: 7wjmh2qg
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/10-16-cruisin-for-a-blue-again-2
 title: Cruisin' for a Blue Again
 published: '2008-10-16'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: ds3rknba
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2020-01-08/pauper-league
 title: Pauper League
 published: '2020-01-08'
 column_slug: null

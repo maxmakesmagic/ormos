@@ -2,7 +2,6 @@
 id: z6446s6h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-15-what-i-love-about-magic-the-content
 title: 'What I Love About Magic: The Content'
 published: '2017-02-15'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: b35ea3sa
 kind: event
 lang: en
-path: /en/events/2003/gppra03/quarterfinals-jelger-wiegersma-vs-raphael-levy
 title: 'Quarterfinals: Jelger Wiegersma vs. Raphael Levy'
 published: null
 column_slug: null

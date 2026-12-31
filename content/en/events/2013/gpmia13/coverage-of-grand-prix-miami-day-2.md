@@ -2,7 +2,6 @@
 id: kejd1cnn
 kind: event
 lang: en
-path: /en/events/2013/gpmia13/coverage-of-grand-prix-miami-day-2
 title: Coverage of Grand Prix Miami Day 2
 published: '2013-06-29'
 column_slug: null

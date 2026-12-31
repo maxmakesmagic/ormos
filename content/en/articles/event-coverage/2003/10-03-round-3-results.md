@@ -2,7 +2,6 @@
 id: 5mnzywra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-3-results
 title: Round 3 Results
 published: '2003-10-03'
 column_slug: event-coverage

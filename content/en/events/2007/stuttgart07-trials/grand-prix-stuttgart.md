@@ -2,7 +2,6 @@
 id: 5d17ey8x
 kind: event
 lang: en
-path: /en/events/2007/stuttgart07-trials/grand-prix-stuttgart
 title: Grand Prix – Stuttgart
 published: null
 column_slug: null

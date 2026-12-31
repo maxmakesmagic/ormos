@@ -2,7 +2,6 @@
 id: r6596g13
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-7-standings
 title: Round 7 Standings
 published: '2003-09-13'
 column_slug: event-coverage

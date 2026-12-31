@@ -2,7 +2,6 @@
 id: b7vvs4xm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-05-grand-prix-denver-round-8-results
 title: Grand Prix Denver Round 8 Results
 published: '2013-01-05'
 column_slug: event-coverage

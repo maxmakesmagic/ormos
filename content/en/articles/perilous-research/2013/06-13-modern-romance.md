@@ -2,7 +2,6 @@
 id: b7dygdz2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/06-13-modern-romance
 title: Modern Romance
 published: '2013-06-13'
 column_slug: perilous-research

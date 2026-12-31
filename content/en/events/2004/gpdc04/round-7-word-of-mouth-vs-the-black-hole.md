@@ -2,7 +2,6 @@
 id: dssknw80
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-7-word-of-mouth-vs-the-black-hole
 title: 'Round 7: Word of Mouth vs. The Black Hole'
 published: null
 column_slug: null

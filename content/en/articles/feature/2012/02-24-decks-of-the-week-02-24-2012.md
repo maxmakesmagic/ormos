@@ -2,7 +2,6 @@
 id: ajhppjxq
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-24-decks-of-the-week-02-24-2012
 title: 'Decks of the Week: 02/24/2012'
 published: '2012-02-24'
 column_slug: feature

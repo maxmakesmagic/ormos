@@ -2,7 +2,6 @@
 id: 4dn0pr05
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-seven-mike-turian-vs-tim-mckenna
 title: Feature Match Round Seven - Mike Turian vs. Tim McKenna
 published: null
 column_slug: event-coverage

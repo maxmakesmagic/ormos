@@ -2,7 +2,6 @@
 id: phbx9f0q
 kind: article
 lang: en
-path: /en/articles/feature/2020/02-29-secret-lair-drop-series-thalia-to-tie-in-with-mtg-arena
 title: 'Secret Lair Drop Series: Thalia to Tie-In with MTG Arena'
 published: '2020-02-29'
 column_slug: feature

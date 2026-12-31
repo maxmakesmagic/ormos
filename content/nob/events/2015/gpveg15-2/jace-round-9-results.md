@@ -2,7 +2,6 @@
 id: tx1j5df5
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-2/jace-round-9-results
 title: JACE ROUND 9 RESULTS
 published: '2015-05-31'
 column_slug: null

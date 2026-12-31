@@ -2,7 +2,6 @@
 id: eccw8e07
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/02-20-skeletons-in-r-ds-closet
 title: Skeletons in R&D’s Closet
 published: '2004-02-20'
 column_slug: latestdevelopments

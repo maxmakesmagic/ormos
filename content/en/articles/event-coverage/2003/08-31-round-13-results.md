@@ -2,7 +2,6 @@
 id: xc4wh6g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-13-results
 title: Round 13 Results
 published: '2003-08-31'
 column_slug: event-coverage

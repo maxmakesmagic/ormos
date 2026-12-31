@@ -2,7 +2,6 @@
 id: vx7e8y0n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2018/05-11-round-8-pairings
 title: Round 8 Pairings
 published: '2018-05-11'
 column_slug: event-coverage

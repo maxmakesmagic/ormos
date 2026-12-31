@@ -2,7 +2,6 @@
 id: b1f4mm61
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-2-results
 title: Round 2 Results
 published: '2009-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1cx75g5q
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-02-mtg-arena-announcements-march-2-2022
 title: MTG Arena Announcements, March 2, 2022
 published: '2022-03-02'
 column_slug: mtg-arena

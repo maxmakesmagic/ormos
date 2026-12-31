@@ -2,7 +2,6 @@
 id: fjtxd9v5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/04-27-two-out-of-three
 title: Two Out Of Three
 published: '2004-04-27'
 column_slug: seriousfun

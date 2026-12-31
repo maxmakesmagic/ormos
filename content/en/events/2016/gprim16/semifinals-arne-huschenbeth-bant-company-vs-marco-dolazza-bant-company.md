@@ -2,7 +2,6 @@
 id: rj6s84g6
 kind: event
 lang: en
-path: /en/events/2016/gprim16/semifinals-arne-huschenbeth-bant-company-vs-marco-dolazza-bant-company
 title: 'Semifinals: Arne Huschenbeth (Bant Company) vs. Marco Dolazza (Bant Company)'
 published: '2016-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jegxgmey
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/semifinals-stefano-fiore-ita-vs-reinhard-blech-deu
 title: 'Semifinals: Stefano Fiore (ITA) vs. Reinhard Blech (DEU)'
 published: null
 column_slug: null

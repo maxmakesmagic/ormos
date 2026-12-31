@@ -2,7 +2,6 @@
 id: jhq7qptf
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-13-vs
 title: 'Feature Match Round 13: 信下淳 vs. 横山正'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bch3wqvr
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/black-green-midrange-with-11-reid-duke-2
 title: Black-Green Midrange with (11) Reid Duke
 published: '2016-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5deq7vmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-decklists-top-standard-decks
 title: 'Decklists: Top Standard Decks'
 published: '2012-08-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bzkjc1jd
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-4-osyp-lebedowicz-vs-brian-kibler-bombs-everywhere
 title: 'Round 4: Osyp Lebedowicz vs. Brian Kibler: Bombs Everywhere'
 published: null
 column_slug: null

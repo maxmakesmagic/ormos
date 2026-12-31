@@ -2,7 +2,6 @@
 id: yc0n3gkz
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/sealed-deck-shuhei-nakamura
 title: 'Sealed Deck: Shuhei Nakamura'
 published: '2015-03-13'
 column_slug: null

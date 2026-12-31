@@ -2,7 +2,6 @@
 id: tfh9qja1
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-26-round-15-results
 title: Round 15 Results
 published: '2015-10-26'
 column_slug: event-coverage

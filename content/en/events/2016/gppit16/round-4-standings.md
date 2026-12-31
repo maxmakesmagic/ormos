@@ -2,7 +2,6 @@
 id: dzpx4e8x
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-06-25'
 column_slug: null

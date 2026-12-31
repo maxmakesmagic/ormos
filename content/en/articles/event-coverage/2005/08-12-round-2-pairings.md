@@ -2,7 +2,6 @@
 id: egfx2xqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-2-pairings
 title: Round 2 Pairings
 published: '2005-08-12'
 column_slug: event-coverage

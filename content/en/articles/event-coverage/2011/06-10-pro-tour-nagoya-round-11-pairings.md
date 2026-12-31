@@ -2,7 +2,6 @@
 id: bqc9yjj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-11-pairings
 title: Pro Tour Nagoya Round 11 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

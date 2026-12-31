@@ -2,7 +2,6 @@
 id: wqazggg4
 kind: event
 lang: sna
-path: /sna/events/2012/gpnag12/grand-prix-nagoya-round-16-results
 title: Grand Prix Nagoya Round 16 Results
 published: '2012-12-09'
 column_slug: null

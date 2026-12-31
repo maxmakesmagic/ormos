@@ -2,7 +2,6 @@
 id: fzs36g5r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/02-28-a-tribute-to-punisher
 title: A Tribute to Punisher
 published: '2014-02-28'
 column_slug: latestdevelopments

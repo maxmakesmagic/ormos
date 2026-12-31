@@ -2,7 +2,6 @@
 id: 9qrdy4z7
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-5-blue-pairings
 title: Grand Prix London Round 5 Blue Pairings
 published: '2011-04-29'
 column_slug: null

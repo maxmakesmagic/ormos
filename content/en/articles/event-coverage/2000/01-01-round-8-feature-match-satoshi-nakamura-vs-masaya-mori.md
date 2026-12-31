@@ -2,7 +2,6 @@
 id: 68jz0nb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-satoshi-nakamura-vs-masaya-mori
 title: 'Round 8 Feature Match: Satoshi Nakamura vs. Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

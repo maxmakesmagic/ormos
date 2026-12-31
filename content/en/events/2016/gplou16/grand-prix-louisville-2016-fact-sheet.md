@@ -2,7 +2,6 @@
 id: ccxe42pf
 kind: event
 lang: en
-path: /en/events/2016/gplou16/grand-prix-louisville-2016-fact-sheet
 title: GRAND PRIX LOUISVILLE 2016 FACT SHEET
 published: null
 column_slug: null

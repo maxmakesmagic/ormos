@@ -2,7 +2,6 @@
 id: bad8zxth
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/12-03-promises-to-keep
 title: Promises to Keep
 published: '2015-12-03'
 column_slug: magic-story

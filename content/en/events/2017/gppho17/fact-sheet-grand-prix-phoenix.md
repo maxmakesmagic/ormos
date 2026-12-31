@@ -2,7 +2,6 @@
 id: xvgyvcba
 kind: event
 lang: en
-path: /en/events/2017/gppho17/fact-sheet-grand-prix-phoenix
 title: FACT SHEET GRAND PRIX PHOENIX
 published: null
 column_slug: null

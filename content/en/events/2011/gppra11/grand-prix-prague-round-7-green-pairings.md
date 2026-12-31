@@ -2,7 +2,6 @@
 id: 1nxj405a
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-7-green-pairings
 title: Grand Prix Prague Round 7 Green Pairings
 published: '2011-05-21'
 column_slug: null

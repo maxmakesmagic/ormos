@@ -2,7 +2,6 @@
 id: 2ktpxfes
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/12-01-mtgos-own-aklein-goes-to-worlds
 title: MTGO’s Own AKlein Goes To Worlds!
 published: '2005-12-01'
 column_slug: intotheaether

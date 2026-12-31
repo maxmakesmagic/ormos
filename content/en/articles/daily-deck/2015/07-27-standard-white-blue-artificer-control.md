@@ -2,7 +2,6 @@
 id: sgsqry1t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-27-standard-white-blue-artificer-control
 title: Standard White-Blue Artificer Control
 published: '2015-07-27'
 column_slug: daily-deck

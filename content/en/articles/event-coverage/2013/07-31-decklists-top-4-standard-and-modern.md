@@ -2,7 +2,6 @@
 id: 6z6f7pps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-decklists-top-4-standard-and-modern
 title: 'Decklists: Top 4, Standard and Modern'
 published: '2013-07-31'
 column_slug: event-coverage

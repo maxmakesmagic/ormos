@@ -2,7 +2,6 @@
 id: 6rfsc7tc
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-last-chance-qualifier-deck-lists-and-winners
 title: 'Feature: Last Chance Qualifier Deck Lists and Winners'
 published: '2011-06-10'
 column_slug: null

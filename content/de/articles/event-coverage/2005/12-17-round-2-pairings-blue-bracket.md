@@ -2,7 +2,6 @@
 id: yp7eqf9a
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-2-pairings-blue-bracket
 title: Round 2 Pairings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

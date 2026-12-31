@@ -2,7 +2,6 @@
 id: w39vq6rc
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-10-16'
 column_slug: null

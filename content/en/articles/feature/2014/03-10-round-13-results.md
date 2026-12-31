@@ -2,7 +2,6 @@
 id: syk8eyhw
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-round-13-results
 title: ROUND 13 RESULTS
 published: '2014-03-10'
 column_slug: feature

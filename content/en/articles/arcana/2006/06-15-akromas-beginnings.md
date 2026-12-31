@@ -2,7 +2,6 @@
 id: p23m3d09
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-15-akromas-beginnings
 title: Akroma’s Beginnings
 published: '2006-06-15'
 column_slug: arcana

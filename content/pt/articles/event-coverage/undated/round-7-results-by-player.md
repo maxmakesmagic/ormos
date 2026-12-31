@@ -2,7 +2,6 @@
 id: 5mvzysa9
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-7-results-by-player
 title: Round 7 Results (by Player)
 published: null
 column_slug: event-coverage

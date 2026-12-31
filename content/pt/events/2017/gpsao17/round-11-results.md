@@ -2,7 +2,6 @@
 id: hnnqnc4x
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-08-13'
 column_slug: null

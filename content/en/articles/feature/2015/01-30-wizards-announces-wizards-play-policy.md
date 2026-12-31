@@ -2,7 +2,6 @@
 id: 8h3y737s
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-30-wizards-announces-wizards-play-policy
 title: Wizards Announces Wizards Play Policy
 published: '2015-01-30'
 column_slug: feature

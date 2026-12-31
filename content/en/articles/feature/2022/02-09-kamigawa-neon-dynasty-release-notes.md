@@ -2,7 +2,6 @@
 id: 5k6gkvjq
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-09-kamigawa-neon-dynasty-release-notes
 title: 'Kamigawa: Neon Dynasty Release Notes'
 published: '2022-02-09'
 column_slug: feature

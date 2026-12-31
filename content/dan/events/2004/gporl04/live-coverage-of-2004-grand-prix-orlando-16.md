@@ -2,7 +2,6 @@
 id: pnyw3nae
 kind: event
 lang: dan
-path: /dan/events/2004/gporl04/live-coverage-of-2004-grand-prix-orlando-16
 title: Live Coverage of 2004 Grand Prix Orlando
 published: null
 column_slug: null

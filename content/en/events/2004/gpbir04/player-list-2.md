@@ -2,7 +2,6 @@
 id: ymwz4emx
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/player-list-2
 title: Player List
 published: null
 column_slug: null

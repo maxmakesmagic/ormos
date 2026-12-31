@@ -2,7 +2,6 @@
 id: nj3r93df
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-quarterfinals-arjan-van-leeuwen-vs-wolfgang-eder
 title: 'Quarterfinals: Arjan van Leeuwen vs. Wolfgang Eder'
 published: '2002-03-05'
 column_slug: event-coverage

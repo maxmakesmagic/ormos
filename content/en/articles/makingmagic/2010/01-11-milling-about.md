@@ -2,7 +2,6 @@
 id: zpzbfah2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/01-11-milling-about
 title: Milling, About
 published: '2010-01-11'
 column_slug: makingmagic

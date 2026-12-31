@@ -2,7 +2,6 @@
 id: y3wwgjhj
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/2-justin-gary-vs-zvi-mowshowitz
 title: 'ラウンド 2: Justin Gary vs. Zvi Mowshowitz'
 published: null
 column_slug: null

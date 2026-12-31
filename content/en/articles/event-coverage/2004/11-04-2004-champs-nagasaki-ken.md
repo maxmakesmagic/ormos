@@ -2,7 +2,6 @@
 id: aj51ffh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-nagasaki-ken
 title: '2004 Champs: Nagasaki-ken'
 published: '2004-11-04'
 column_slug: event-coverage

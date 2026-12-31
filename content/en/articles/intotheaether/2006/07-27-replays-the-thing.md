@@ -2,7 +2,6 @@
 id: gd9keybb
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/07-27-replays-the-thing
 title: Replay’s the Thing
 published: '2006-07-27'
 column_slug: intotheaether

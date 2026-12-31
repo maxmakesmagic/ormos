@@ -2,7 +2,6 @@
 id: hv4ccb4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-09-03'
 column_slug: event-coverage

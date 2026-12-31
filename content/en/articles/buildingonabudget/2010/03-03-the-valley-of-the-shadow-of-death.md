@@ -2,7 +2,6 @@
 id: banyvj9g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/03-03-the-valley-of-the-shadow-of-death
 title: The Valley of the Shadow of Death
 published: '2010-03-03'
 column_slug: buildingonabudget

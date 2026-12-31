@@ -2,7 +2,6 @@
 id: 8j42rpg4
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-8-explosive-draws
 title: 'Pro Tour–Berlin Round 8: Explosive Draws'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cq55wz81
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-16-parallel-lives
 title: Parallel Lives
 published: '2011-12-16'
 column_slug: feature

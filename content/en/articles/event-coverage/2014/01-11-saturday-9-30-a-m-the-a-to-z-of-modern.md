@@ -2,7 +2,6 @@
 id: f8n7yqz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-saturday-9-30-a-m-the-a-to-z-of-modern
 title: Saturday, 9:30 a.m. – The A to Z of Modern
 published: '2014-01-11'
 column_slug: event-coverage

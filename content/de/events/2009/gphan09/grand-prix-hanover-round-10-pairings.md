@@ -2,7 +2,6 @@
 id: fsv1vmmd
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-10-pairings
 title: 'Grand-Prix Hanover: Round 10 Pairings'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h9w9jspy
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-7-justin-gary-vs-rob-dougherty
 title: 'Round 7: Justin Gary vs. Rob Dougherty'
 published: null
 column_slug: null

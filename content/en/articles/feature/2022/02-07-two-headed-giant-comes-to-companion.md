@@ -2,7 +2,6 @@
 id: 3wwz4t8f
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-07-two-headed-giant-comes-to-companion
 title: Two-Headed Giant Comes to Companion
 published: '2022-02-07'
 column_slug: feature

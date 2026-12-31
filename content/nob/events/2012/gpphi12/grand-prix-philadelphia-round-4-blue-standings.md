@@ -2,7 +2,6 @@
 id: b1z8nzhv
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-standings
 title: Grand Prix Philadelphia Round 4 Blue Standings
 published: '2012-10-27'
 column_slug: null

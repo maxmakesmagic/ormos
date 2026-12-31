@@ -2,7 +2,6 @@
 id: qt04a41n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-scott-johns-vs-tom-swan
 title: 'Finals: Scott Johns vs. Tom Swan'
 published: '2000-01-01'
 column_slug: event-coverage

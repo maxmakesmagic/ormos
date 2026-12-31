@@ -2,7 +2,6 @@
 id: b693zsaq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/11-01-making-the-most-of-your-bombs
 title: Making The Most Of Your Bombs
 published: '2005-11-01'
 column_slug: limitedinformation

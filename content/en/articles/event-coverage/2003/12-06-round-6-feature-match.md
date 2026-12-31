@@ -2,7 +2,6 @@
 id: yyygxr8h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-06-round-6-feature-match
 title: 'Round 6 Feature Match:'
 published: '2003-12-06'
 column_slug: event-coverage

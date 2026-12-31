@@ -2,7 +2,6 @@
 id: ntd52tdz
 kind: event
 lang: en
-path: /en/events/2010/florence10/grand-prixflorence-2010-trials
 title: Grand Prix–Florence 2010 Trials
 published: null
 column_slug: null

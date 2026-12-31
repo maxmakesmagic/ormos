@@ -2,7 +2,6 @@
 id: cp8mzcgv
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-arkham-asylum-norwich-connecticut
 title: 'Scars of Mirrodin Game Day: Arkham Asylum, Norwich, Connecticut'
 published: null
 column_slug: null

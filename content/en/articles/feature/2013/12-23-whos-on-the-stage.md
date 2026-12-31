@@ -2,7 +2,6 @@
 id: ht7sz937
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-23-whos-on-the-stage
 title: Who's on the Stage?
 published: '2013-12-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8rvse7kp
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/10-22-building-a-champion
 title: Building a Champion
 published: '2003-10-22'
 column_slug: learningcurve

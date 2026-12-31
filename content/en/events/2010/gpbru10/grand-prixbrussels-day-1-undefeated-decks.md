@@ -2,7 +2,6 @@
 id: r6c6gxry
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-day-1-undefeated-decks
 title: 'Grand Prix–Brussels: Day 1 Undefeated Decks'
 published: '2010-03-28'
 column_slug: null

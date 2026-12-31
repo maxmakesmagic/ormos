@@ -2,7 +2,6 @@
 id: 3pwrka7n
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-15-grand-prixvancouver
 title: Grand Prix–Vancouver
 published: '2007-11-15'
 column_slug: feature

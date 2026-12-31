@@ -2,7 +2,6 @@
 id: 2swmqdkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-auction-of-the-geniuses-bidding
 title: Auction of the Geniuses Bidding
 published: '2006-05-10'
 column_slug: event-coverage

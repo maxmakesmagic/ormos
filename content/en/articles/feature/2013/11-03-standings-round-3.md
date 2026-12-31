@@ -2,7 +2,6 @@
 id: d83j795k
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-standings-round-3
 title: Standings Round 3
 published: '2013-11-03'
 column_slug: feature

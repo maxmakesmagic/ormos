@@ -2,7 +2,6 @@
 id: sv1wsssd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-6-feature-match-marlon-avila-gutierrez-vs-armando-mexicano
 title: Round 6 Feature Match – Marlon Avila Gutierrez vs. Armando Mexicano
 published: '2014-02-15'
 column_slug: event-coverage

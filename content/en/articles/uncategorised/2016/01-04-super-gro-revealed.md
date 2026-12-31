@@ -2,7 +2,6 @@
 id: 9hvfkn1p
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-04-super-gro-revealed
 title: Super-Gro Revealed!
 published: '2016-01-04'
 column_slug: uncategorised

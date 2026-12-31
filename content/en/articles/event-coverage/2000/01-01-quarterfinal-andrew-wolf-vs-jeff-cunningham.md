@@ -2,7 +2,6 @@
 id: 3s1sn1hw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-andrew-wolf-vs-jeff-cunningham
 title: 'Quarterfinal: Andrew Wolf vs. Jeff Cunningham'
 published: '2000-01-01'
 column_slug: event-coverage

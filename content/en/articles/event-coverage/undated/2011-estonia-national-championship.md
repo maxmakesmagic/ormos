@@ -2,7 +2,6 @@
 id: bg52fscq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-estonia-national-championship
 title: 2011 Estonia National Championship
 published: null
 column_slug: event-coverage

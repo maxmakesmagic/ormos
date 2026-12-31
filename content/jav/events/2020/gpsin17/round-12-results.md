@@ -2,7 +2,6 @@
 id: 9wakwmsn
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-12-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gh66s70g
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/09-05-updates-to-golden-packs-and-individual-card-rewards
 title: Updates to Golden Packs and Individual Card Rewards
 published: '2023-09-05'
 column_slug: mtg-arena

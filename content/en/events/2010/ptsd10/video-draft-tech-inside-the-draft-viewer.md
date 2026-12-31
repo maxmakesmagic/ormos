@@ -2,7 +2,6 @@
 id: je6mrvck
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-draft-tech-inside-the-draft-viewer
 title: 'Video Draft Tech: Inside the Draft Viewer'
 published: '2010-02-19'
 column_slug: null

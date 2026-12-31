@@ -2,7 +2,6 @@
 id: x3dcfywn
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/final-standings-by-score-2
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

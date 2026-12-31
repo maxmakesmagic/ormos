@@ -2,7 +2,6 @@
 id: 0p915tny
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-01-artist-easter-eggs
 title: Artist "Easter eggs"
 published: '2004-04-01'
 column_slug: arcana

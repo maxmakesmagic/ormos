@@ -2,7 +2,6 @@
 id: c53a72rn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-feature-jss-wrap-up
 title: 'Feature: JSS Wrap-Up'
 published: '2005-08-14'
 column_slug: event-coverage

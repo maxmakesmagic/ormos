@@ -2,7 +2,6 @@
 id: 1gqcwv2m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-11-pairings
 title: Round 11 Pairings
 published: '2002-02-16'
 column_slug: event-coverage

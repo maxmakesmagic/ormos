@@ -2,7 +2,6 @@
 id: d99yd984
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/07-31-magic-online-announcements-july-31-2018
 title: Magic Online Announcements, July 31, 2018
 published: '2018-07-31'
 column_slug: magiconline

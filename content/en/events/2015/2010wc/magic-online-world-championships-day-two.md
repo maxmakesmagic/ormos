@@ -2,7 +2,6 @@
 id: p6q50qsh
 kind: event
 lang: en
-path: /en/events/2015/2010wc/magic-online-world-championships-day-two
 title: Magic Online World Championships Day Two
 published: '2010-12-11'
 column_slug: null

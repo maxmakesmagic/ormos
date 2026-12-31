@@ -2,7 +2,6 @@
 id: k5phvzfk
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-10-pairings
 title: Grand Prix Melbourne Round 10 Pairings
 published: '2012-04-01'
 column_slug: null

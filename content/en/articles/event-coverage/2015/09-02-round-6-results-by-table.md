@@ -2,7 +2,6 @@
 id: gyc72gyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-results-by-table
 title: Round 6 Results (By Table)
 published: '2015-09-02'
 column_slug: event-coverage

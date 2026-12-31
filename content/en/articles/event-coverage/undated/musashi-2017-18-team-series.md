@@ -2,7 +2,6 @@
 id: nrt0p4g6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/musashi-2017-18-team-series
 title: Musashi | 2017-18 Team Series
 published: null
 column_slug: event-coverage

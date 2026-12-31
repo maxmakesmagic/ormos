@@ -2,7 +2,6 @@
 id: m4w0kftn
 kind: deck
 lang: en
-path: /en/decks/mol204014-m4w0kftn
 title: Magic Online Premier Event Top 8 Decklists (mol204014)
 published: null
 event_code: null

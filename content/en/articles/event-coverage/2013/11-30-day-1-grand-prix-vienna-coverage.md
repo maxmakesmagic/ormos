@@ -2,7 +2,6 @@
 id: hdcw52a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-day-1-grand-prix-vienna-coverage
 title: Day 1 Grand Prix Vienna Coverage
 published: '2013-11-30'
 column_slug: event-coverage

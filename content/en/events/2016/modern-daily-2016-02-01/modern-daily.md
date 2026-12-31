@@ -2,7 +2,6 @@
 id: hb39he1k
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-02-01/modern-daily
 title: Modern Daily
 published: '2016-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d9perrr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-24-pro-tour-amsterdam-2004-winner
 title: Pro Tour-Amsterdam 2004 Winner
 published: '2010-08-24'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: vf8dpdw1
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-05-grand-prix-albuquerque-event-information
 title: Grand Prix Albuquerque Event Information
 published: '2013-09-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zjakgbk7
 kind: event
 lang: en
-path: /en/events/2002/jpnews/the-finals-2002
 title: The Finals 2002 について
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: htr3f6k5
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-6-white-standings
 title: Round 6 White Standings
 published: '2010-10-23'
 column_slug: null

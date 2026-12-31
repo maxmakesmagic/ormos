@@ -2,7 +2,6 @@
 id: j9ev7vbe
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-11-01'
 column_slug: null

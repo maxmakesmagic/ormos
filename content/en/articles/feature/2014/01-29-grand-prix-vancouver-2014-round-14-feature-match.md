@@ -2,7 +2,6 @@
 id: ht6c3qj3
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-round-14-feature-match
 title: GRAND PRIX VANCOUVER 2014 - ROUND 14 FEATURE MATCH
 published: '2014-01-29'
 column_slug: feature

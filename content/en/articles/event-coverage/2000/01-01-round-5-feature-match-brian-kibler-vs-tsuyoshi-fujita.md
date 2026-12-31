@@ -2,7 +2,6 @@
 id: tr71kfxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-brian-kibler-vs-tsuyoshi-fujita
 title: 'Round 5 Feature Match: Brian Kibler vs. Tsuyoshi Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

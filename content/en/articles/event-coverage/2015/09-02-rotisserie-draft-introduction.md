@@ -2,7 +2,6 @@
 id: 7yy2dzc8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-rotisserie-draft-introduction
 title: Rotisserie Draft Introduction
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8m5tkd0f
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-13-play-like-posty-in-post-malones-arena-concert-event
 title: Play Like Posty in Post Malone's Arena Concert Event
 published: '2022-10-13'
 column_slug: mtg-arena

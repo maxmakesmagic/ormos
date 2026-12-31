@@ -2,7 +2,6 @@
 id: 3kqd654d
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-04-the-developers-column
 title: The Developers' Column
 published: '2003-02-04'
 column_slug: magiconline

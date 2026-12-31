@@ -2,7 +2,6 @@
 id: qys1a3nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-results-round-1
 title: Results Round 1
 published: '2011-11-17'
 column_slug: event-coverage

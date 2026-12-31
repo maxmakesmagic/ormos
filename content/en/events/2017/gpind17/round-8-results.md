@@ -2,7 +2,6 @@
 id: emz8wm0y
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qynyq1kp
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-18-grand-prix-toronto-event-information
 title: Grand Prix Toronto Event Information
 published: '2012-10-18'
 column_slug: feature

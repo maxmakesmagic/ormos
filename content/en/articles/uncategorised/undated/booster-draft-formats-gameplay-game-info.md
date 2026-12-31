@@ -2,7 +2,6 @@
 id: zyngncrj
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/booster-draft-formats-gameplay-game-info
 title: BOOSTER DRAFT - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

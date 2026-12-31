@@ -2,7 +2,6 @@
 id: 99zv35d7
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-09-grand-prix-oakland-byes
 title: Grand Prix Oakland Byes
 published: '2004-01-09'
 column_slug: feature

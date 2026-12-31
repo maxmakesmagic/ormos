@@ -2,7 +2,6 @@
 id: qrdcty6r
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/05-08-premeditated-murder
 title: Premeditated Murder
 published: '2014-05-08'
 column_slug: command-tower

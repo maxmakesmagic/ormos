@@ -2,7 +2,6 @@
 id: vv5axq7c
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-6-results
 title: Round 6 Results
 published: '2004-06-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 279mwdmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-5-results
 title: Round 5 Results
 published: '2002-05-11'
 column_slug: event-coverage

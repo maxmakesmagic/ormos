@@ -2,7 +2,6 @@
 id: zmk1g0rp
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

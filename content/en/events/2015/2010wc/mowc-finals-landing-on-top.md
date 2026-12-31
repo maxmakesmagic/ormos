@@ -2,7 +2,6 @@
 id: wd9384p6
 kind: event
 lang: en
-path: /en/events/2015/2010wc/mowc-finals-landing-on-top
 title: 'MOWC Finals: Landing on Top'
 published: '2010-12-13'
 column_slug: null

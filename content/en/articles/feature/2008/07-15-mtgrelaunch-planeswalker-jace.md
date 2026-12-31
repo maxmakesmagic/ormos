@@ -2,7 +2,6 @@
 id: bb451rj4
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-jace
 title: mtgrelaunch_planeswalker_jace
 published: '2008-07-15'
 column_slug: feature

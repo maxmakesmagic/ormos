@@ -2,7 +2,6 @@
 id: b13ewcbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-15-day-1-highlights-of-grand-prix-hong-kong-2018
 title: Day 1 Highlights of Grand Prix Hong Kong 2018
 published: '2018-09-15'
 column_slug: event-coverage

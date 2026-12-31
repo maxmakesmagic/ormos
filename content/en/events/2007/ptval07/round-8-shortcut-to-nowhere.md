@@ -2,7 +2,6 @@
 id: rpjg40nj
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-8-shortcut-to-nowhere
 title: 'Round 8: Shortcut to Nowhere'
 published: null
 column_slug: null

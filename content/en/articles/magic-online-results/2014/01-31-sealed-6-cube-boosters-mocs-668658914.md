@@ -2,7 +2,6 @@
 id: hhw8camz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-31-sealed-6-cube-boosters-mocs-668658914
 title: 'Sealed 6 Cube Boosters MOCS #668658914'
 published: '2014-01-31'
 column_slug: magic-online-results

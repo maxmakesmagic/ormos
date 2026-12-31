@@ -2,7 +2,6 @@
 id: hsv8y215
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-3-standings
 title: Round 3 Standings
 published: '2008-08-02'
 column_slug: event-coverage

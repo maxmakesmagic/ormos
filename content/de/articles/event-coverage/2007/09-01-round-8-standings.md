@@ -2,7 +2,6 @@
 id: sa6kz2ac
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-8-standings
 title: Round 8 Standings
 published: '2007-09-01'
 column_slug: event-coverage

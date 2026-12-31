@@ -2,7 +2,6 @@
 id: s9mzssff
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-22-july-through-september-fnm-promo-update
 title: July Through September FNM Promo Update
 published: '2017-05-22'
 column_slug: feature

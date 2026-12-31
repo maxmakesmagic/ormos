@@ -2,7 +2,6 @@
 id: qkzfk8zq
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-6-results
 title: Round 6 Results
 published: '2018-07-26'
 column_slug: null

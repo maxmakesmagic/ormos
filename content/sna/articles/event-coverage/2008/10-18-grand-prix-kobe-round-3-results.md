@@ -2,7 +2,6 @@
 id: qchp4hfd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/10-18-grand-prix-kobe-round-3-results
 title: 'Grand-Prix Kobe: Round 3 Results'
 published: '2008-10-18'
 column_slug: event-coverage

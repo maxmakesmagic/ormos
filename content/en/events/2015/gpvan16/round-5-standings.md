@@ -2,7 +2,6 @@
 id: 22hzjs03
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-01-30'
 column_slug: null

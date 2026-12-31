@@ -2,7 +2,6 @@
 id: 1zxvgazg
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/10-12-15-vs-guillaume-wafo-tapa
 title: 第15回戦：封じられし未来 三原 槙仁（日本） vs. Guillaume Wafo-Tapa（フランス）
 published: '2013-10-12'
 column_slug: event-coverage

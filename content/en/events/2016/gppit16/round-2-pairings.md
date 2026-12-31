@@ -2,7 +2,6 @@
 id: gxxn7d2m
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-06-25'
 column_slug: null

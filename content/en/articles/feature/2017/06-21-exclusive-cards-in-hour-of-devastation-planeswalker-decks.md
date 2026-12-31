@@ -2,7 +2,6 @@
 id: k6trsntq
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-21-exclusive-cards-in-hour-of-devastation-planeswalker-decks
 title: Exclusive Cards in Hour of Devastation Planeswalker Decks
 published: '2017-06-21'
 column_slug: feature

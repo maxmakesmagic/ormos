@@ -2,7 +2,6 @@
 id: rfw1csfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-7-results
 title: China National Championship Round 7 Results
 published: '2011-07-01'
 column_slug: event-coverage

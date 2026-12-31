@@ -2,7 +2,6 @@
 id: mc0kg5j7
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-10-09'
 column_slug: null

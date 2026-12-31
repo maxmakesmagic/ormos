@@ -2,7 +2,6 @@
 id: 1m1z01v9
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-01-28'
 column_slug: null

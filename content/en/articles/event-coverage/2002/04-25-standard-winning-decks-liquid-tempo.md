@@ -2,7 +2,6 @@
 id: bnkxpvn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-25-standard-winning-decks-liquid-tempo
 title: 'Standard Winning Decks: Liquid Tempo'
 published: '2002-04-25'
 column_slug: event-coverage

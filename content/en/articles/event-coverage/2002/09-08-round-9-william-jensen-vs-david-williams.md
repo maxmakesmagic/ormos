@@ -2,7 +2,6 @@
 id: wtzcgtgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-9-william-jensen-vs-david-williams
 title: 'Round 9: William Jensen vs. David Williams'
 published: '2002-09-08'
 column_slug: event-coverage

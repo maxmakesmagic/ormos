@@ -2,7 +2,6 @@
 id: 0zvg014p
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-01-godsend-part-1-e-book-on-sale-today
 title: Godsend Part 1 E-Book On Sale Today!
 published: '2014-04-01'
 column_slug: feature

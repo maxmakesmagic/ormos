@@ -2,7 +2,6 @@
 id: hhvyqxm6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/09-04-2004-world-championships-feature
 title: 2004 World Championships Feature
 published: '2004-09-04'
 column_slug: event-coverage

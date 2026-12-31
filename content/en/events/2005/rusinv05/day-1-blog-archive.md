@@ -2,7 +2,6 @@
 id: b01qvk60
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

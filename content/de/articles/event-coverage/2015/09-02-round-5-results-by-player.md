@@ -2,7 +2,6 @@
 id: 5f4zkw31
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-5-results-by-player
 title: Round 5 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

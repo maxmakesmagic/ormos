@@ -2,7 +2,6 @@
 id: 0zhk1rzk
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-1-results
 title: ROUND 1 RESULTS
 published: '2008-12-13'
 column_slug: null

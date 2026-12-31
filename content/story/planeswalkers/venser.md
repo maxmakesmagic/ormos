@@ -2,7 +2,6 @@
 id: jpb7ahdd
 kind: story
 lang: en
-path: /story/planeswalkers/venser
 title: VENSER
 published: null
 authors: []

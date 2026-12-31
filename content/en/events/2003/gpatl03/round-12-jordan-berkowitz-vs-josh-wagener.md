@@ -2,7 +2,6 @@
 id: 7e5rcmv4
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-12-jordan-berkowitz-vs-josh-wagener
 title: 'Round 12: Jordan Berkowitz vs. Josh Wagener'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b5xr41z9
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-18-metagame-mentor-modern-metagame-roundup-august-2022
 title: 'Metagame Mentor: Modern Metagame Roundup – August 2022'
 published: '2022-08-18'
 column_slug: feature

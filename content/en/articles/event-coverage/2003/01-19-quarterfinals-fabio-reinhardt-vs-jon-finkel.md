@@ -2,7 +2,6 @@
 id: d1r3wp2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-quarterfinals-fabio-reinhardt-vs-jon-finkel
 title: 'Quarterfinals: Fabio Reinhardt vs. Jon Finkel'
 published: '2003-01-19'
 column_slug: event-coverage

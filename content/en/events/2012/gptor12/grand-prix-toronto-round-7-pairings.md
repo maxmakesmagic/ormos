@@ -2,7 +2,6 @@
 id: xfjgw6sg
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-7-pairings
 title: Grand Prix Toronto Round 7 Pairings
 published: '2012-12-08'
 column_slug: null

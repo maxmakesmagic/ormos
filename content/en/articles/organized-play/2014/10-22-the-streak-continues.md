@@ -2,7 +2,6 @@
 id: 4w1fmdhj
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/10-22-the-streak-continues
 title: The Streak Continues
 published: '2014-10-22'
 column_slug: organized-play

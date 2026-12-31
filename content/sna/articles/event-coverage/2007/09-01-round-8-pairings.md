@@ -2,7 +2,6 @@
 id: 4pr44e2e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-8-pairings
 title: Round 8 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

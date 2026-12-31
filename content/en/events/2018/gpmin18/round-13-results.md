@@ -2,7 +2,6 @@
 id: 4kvb5qw3
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-13-results
 title: Round 13 Results
 published: '2018-07-26'
 column_slug: null

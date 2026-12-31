@@ -2,7 +2,6 @@
 id: gq4d0vq3
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-deck-tech-its-hammer-time
 title: 'Feature: Deck Tech -- It''s Hammer Time!'
 published: null
 column_slug: null

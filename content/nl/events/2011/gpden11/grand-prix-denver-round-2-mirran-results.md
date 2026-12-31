@@ -2,7 +2,6 @@
 id: ehg0dyzf
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-2-mirran-results
 title: Grand Prix Denver Round 2 Mirran Results
 published: '2011-02-19'
 column_slug: null

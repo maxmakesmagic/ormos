@@ -2,7 +2,6 @@
 id: jdhcd9qx
 kind: event
 lang: en
-path: /en/events/2010/ptams10/feature-win-a-trip-to-paris-in-the-wpn-championships-daccord
 title: 'Feature: Win a Trip to Paris in the WPN Championships? D’accord!'
 published: '2010-09-05'
 column_slug: null

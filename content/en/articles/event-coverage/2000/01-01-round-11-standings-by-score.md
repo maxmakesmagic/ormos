@@ -2,7 +2,6 @@
 id: hdbpjg50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-standings-by-score
 title: Round 11 Standings (by Score)
 published: '2000-01-01'
 column_slug: event-coverage

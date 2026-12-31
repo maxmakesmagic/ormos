@@ -2,7 +2,6 @@
 id: v22252jy
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/the-best-team-at-the-pro-tour
 title: The Best Team at the Pro Tour
 published: '2015-10-17'
 column_slug: null

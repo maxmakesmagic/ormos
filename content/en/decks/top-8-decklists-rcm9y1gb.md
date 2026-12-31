@@ -2,7 +2,6 @@
 id: rcm9y1gb
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-rcm9y1gb
 title: Top 8 Decklists
 published: 2017-06-16
 event_code: null

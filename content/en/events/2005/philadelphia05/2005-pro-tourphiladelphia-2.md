@@ -2,7 +2,6 @@
 id: kaxkw3y7
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/2005-pro-tourphiladelphia-2
 title: 2005 Pro Tour–Philadelphia
 published: null
 column_slug: null

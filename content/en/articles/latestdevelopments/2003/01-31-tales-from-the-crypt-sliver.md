@@ -2,7 +2,6 @@
 id: cz5e2pcq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/01-31-tales-from-the-crypt-sliver
 title: Tales from the Crypt Sliver
 published: '2003-01-31'
 column_slug: latestdevelopments

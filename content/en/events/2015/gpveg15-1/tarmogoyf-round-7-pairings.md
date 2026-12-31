@@ -2,7 +2,6 @@
 id: zr116j26
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-7-pairings
 title: TARMOGOYF ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

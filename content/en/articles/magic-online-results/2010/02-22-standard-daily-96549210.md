@@ -2,7 +2,6 @@
 id: peedh53n
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-22-standard-daily-96549210
 title: 'Standard Daily #96549210'
 published: '2010-02-22'
 column_slug: magic-online-results

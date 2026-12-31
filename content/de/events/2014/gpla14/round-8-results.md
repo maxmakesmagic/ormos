@@ -2,7 +2,6 @@
 id: bfrsfgqp
 kind: event
 lang: de
-path: /de/events/2014/gpla14/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-10-18'
 column_slug: null

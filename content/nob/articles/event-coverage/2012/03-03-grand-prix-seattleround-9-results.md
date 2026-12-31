@@ -2,7 +2,6 @@
 id: 3n9jdcb6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-03-grand-prix-seattleround-9-results
 title: Grand Prix SeattleRound 9 Results
 published: '2012-03-03'
 column_slug: event-coverage

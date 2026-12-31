@@ -2,7 +2,6 @@
 id: 69bmsrna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-28-round-13-draw-two
 title: 'Round 13: Draw Two'
 published: '2009-02-28'
 column_slug: event-coverage

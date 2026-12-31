@@ -2,7 +2,6 @@
 id: x2804dwn
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-x2804dwn
 title: Grand Prix Trial Winning Decklists
 published: 2016-05-28
 event_code: null

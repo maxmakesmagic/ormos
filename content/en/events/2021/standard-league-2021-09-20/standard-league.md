@@ -2,7 +2,6 @@
 id: 5ecpmaxs
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-09-20/standard-league
 title: Standard League
 published: '2021-09-20'
 column_slug: null

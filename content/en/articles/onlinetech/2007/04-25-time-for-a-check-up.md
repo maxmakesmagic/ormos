@@ -2,7 +2,6 @@
 id: svgcp5w6
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/04-25-time-for-a-check-up
 title: Time for a Check-Up
 published: '2007-04-25'
 column_slug: onlinetech

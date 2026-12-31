@@ -2,7 +2,6 @@
 id: z23c7xvx
 kind: event
 lang: en
-path: /en/events/2018/pt25a/semifinals-utter-leyton-stark-juza-vs-carvalho-saporito-romao
 title: 'Semifinals: Utter-Leyton/Stark/Jůza vs. Carvalho/Saporito/Romão'
 published: '2018-08-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hjc9zvhk
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/1-vs-christian-valenti
 title: 第１回戦：不吉の前兆 津村 健志(日本) vs. Christian Valenti (アメリカ)
 published: '2012-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k0bx05vk
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-10-standings
 title: Grand Prix Madrid Round 10 Standings
 published: '2012-02-26'
 column_slug: null

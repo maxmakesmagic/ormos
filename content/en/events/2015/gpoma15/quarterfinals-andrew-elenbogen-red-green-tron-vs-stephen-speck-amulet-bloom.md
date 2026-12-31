@@ -2,7 +2,6 @@
 id: ssfba4mg
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/quarterfinals-andrew-elenbogen-red-green-tron-vs-stephen-speck-amulet-bloom
 title: 'Quarterfinals: Andrew Elenbogen (Red-Green Tron) vs. Stephen Speck (Amulet
   Bloom)'
 published: '2015-01-12'

@@ -2,7 +2,6 @@
 id: jz0h907k
 kind: event
 lang: sna
-path: /sna/events/2002/gputs02/round-9-pairings-4
 title: Round 9 Pairings
 published: null
 column_slug: null

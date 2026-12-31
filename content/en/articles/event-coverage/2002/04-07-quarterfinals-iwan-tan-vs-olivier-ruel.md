@@ -2,7 +2,6 @@
 id: 6be85a6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-quarterfinals-iwan-tan-vs-olivier-ruel
 title: 'Quarterfinals: Iwan Tan vs. Olivier Ruel'
 published: '2002-04-07'
 column_slug: event-coverage

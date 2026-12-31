@@ -2,7 +2,6 @@
 id: 32ygj1m0
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-08-10'
 column_slug: null

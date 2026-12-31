@@ -2,7 +2,6 @@
 id: 05c6qd00
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-07-magic-online-bug-blog-may-7-2015
 title: Magic Online Bug Blog May 7, 2015
 published: '2015-05-07'
 column_slug: magiconline

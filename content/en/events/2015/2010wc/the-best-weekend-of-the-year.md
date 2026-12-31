@@ -2,7 +2,6 @@
 id: amysfffm
 kind: event
 lang: en
-path: /en/events/2015/2010wc/the-best-weekend-of-the-year
 title: The Best Weekend of the Year
 published: '2010-12-11'
 column_slug: null

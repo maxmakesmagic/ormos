@@ -2,7 +2,6 @@
 id: tykz1ty4
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-09-commander-2019-edition-release-notes
 title: Commander (2019 Edition) Release Notes
 published: '2019-08-09'
 column_slug: feature

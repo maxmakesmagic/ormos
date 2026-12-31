@@ -2,7 +2,6 @@
 id: kbb70hvh
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-1-jin-okamoto-vs-jens-thoren
 title: 'Round 1: Jin Okamoto vs. Jens Thoren'
 published: null
 column_slug: null

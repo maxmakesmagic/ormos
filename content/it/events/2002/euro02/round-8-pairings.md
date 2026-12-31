@@ -2,7 +2,6 @@
 id: fccf2xej
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0nw60376
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-07-31'
 column_slug: null

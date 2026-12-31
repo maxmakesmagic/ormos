@@ -2,7 +2,6 @@
 id: eeweq71k
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-22-khans-of-tarkir-ptq-seattle-wa
 title: Khans of Tarkir PTQ Seattle, WA
 published: '2014-08-22'
 column_slug: feature

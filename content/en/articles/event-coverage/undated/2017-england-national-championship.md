@@ -2,7 +2,6 @@
 id: vfyd6c2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-england-national-championship
 title: 2017 England National Championship
 published: null
 column_slug: event-coverage

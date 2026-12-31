@@ -2,7 +2,6 @@
 id: g4tcmnha
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-4-standings
 title: VINTAGE ROUND 4 STANDINGS
 published: '2014-10-26'
 column_slug: null

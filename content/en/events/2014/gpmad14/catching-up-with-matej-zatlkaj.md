@@ -2,7 +2,6 @@
 id: 5g9br38a
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/catching-up-with-matej-zatlkaj
 title: CATCHING UP WITH MATEJ ZATLKAJ
 published: '2014-11-15'
 column_slug: null

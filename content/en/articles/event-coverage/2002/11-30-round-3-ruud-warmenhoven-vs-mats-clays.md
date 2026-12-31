@@ -2,7 +2,6 @@
 id: fjz69m02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-3-ruud-warmenhoven-vs-mats-clays
 title: 'Round 3: Ruud Warmenhoven vs. Mats Clays'
 published: '2002-11-30'
 column_slug: event-coverage

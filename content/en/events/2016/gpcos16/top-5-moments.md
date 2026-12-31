@@ -2,7 +2,6 @@
 id: v6g0fx7q
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/top-5-moments
 title: Top 5 Moments
 published: '2016-06-06'
 column_slug: null

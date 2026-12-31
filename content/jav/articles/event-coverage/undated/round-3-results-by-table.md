@@ -2,7 +2,6 @@
 id: b63qww2t
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-3-results-by-table
 title: Round 3 Results by Table
 published: null
 column_slug: event-coverage

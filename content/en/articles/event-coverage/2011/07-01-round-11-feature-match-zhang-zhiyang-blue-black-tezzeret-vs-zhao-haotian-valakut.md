@@ -2,7 +2,6 @@
 id: vkf1ser8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-round-11-feature-match-zhang-zhiyang-blue-black-tezzeret-vs-zhao-haotian-valakut
 title: 'Round 11: Feature Match – Zhang Zhiyang (Blue Black Tezzeret) vs. Zhao Haotian
   (Valakut)'
 published: '2011-07-01'

@@ -2,7 +2,6 @@
 id: 31036zre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-3-feature-match-stan-van-der-velden-vs-julien-bertrand
 title: 'Round 3 Feature Match: Stan van der Velden vs Julien Bertrand'
 published: '2004-05-29'
 column_slug: event-coverage

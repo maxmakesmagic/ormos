@@ -2,7 +2,6 @@
 id: 7ghcxn7k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-30-mono-green-infect
 title: Mono-Green Infect
 published: '2011-09-30'
 column_slug: daily-deck

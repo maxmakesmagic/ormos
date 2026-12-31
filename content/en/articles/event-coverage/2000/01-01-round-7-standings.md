@@ -2,7 +2,6 @@
 id: y972pckj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-standings
 title: Round 7 Standings
 published: '2000-01-01'
 column_slug: event-coverage

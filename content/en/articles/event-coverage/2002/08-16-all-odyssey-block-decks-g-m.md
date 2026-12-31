@@ -2,7 +2,6 @@
 id: qstsgs0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-all-odyssey-block-decks-g-m
 title: All Odyssey Block Decks (G-M)
 published: '2002-08-16'
 column_slug: event-coverage

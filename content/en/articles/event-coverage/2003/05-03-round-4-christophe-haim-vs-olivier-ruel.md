@@ -2,7 +2,6 @@
 id: aj0z6mpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-4-christophe-haim-vs-olivier-ruel
 title: 'Round 4: Christophe Haim vs. Olivier Ruel'
 published: '2003-05-03'
 column_slug: event-coverage

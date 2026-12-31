@@ -2,7 +2,6 @@
 id: 5c71mntm
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-09-07'
 column_slug: null

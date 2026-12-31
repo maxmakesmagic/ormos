@@ -2,7 +2,6 @@
 id: pes800nt
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/draft-one-coverage-justin-west
 title: 'Draft One Coverage: Justin West'
 published: null
 column_slug: null

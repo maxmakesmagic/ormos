@@ -2,7 +2,6 @@
 id: d7kq0y1r
 kind: event
 lang: en
-path: /en/events/2015/gphou16/history-pro-tour-prep-and-reunion-at-grand-prix-houston
 title: History, Pro Tour Prep, and Reunion at Grand Prix Houston
 published: '2016-02-28'
 column_slug: null

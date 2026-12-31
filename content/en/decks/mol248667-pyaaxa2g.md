@@ -2,7 +2,6 @@
 id: pyaaxa2g
 kind: deck
 lang: en
-path: /en/decks/mol248667-pyaaxa2g
 title: Magic Online Premier Event Top 8 Decklists (mol248667)
 published: null
 event_code: null

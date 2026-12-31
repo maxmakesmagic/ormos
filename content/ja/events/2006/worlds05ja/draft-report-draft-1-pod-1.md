@@ -2,7 +2,6 @@
 id: 5rz12gr8
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-draft-1-pod-1
 title: 'Draft Report: Draft 1- Pod 1 森 勝洋'
 published: null
 column_slug: null

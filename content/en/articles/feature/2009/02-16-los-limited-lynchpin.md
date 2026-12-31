@@ -2,7 +2,6 @@
 id: 74n6exqn
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-los-limited-lynchpin
 title: Lo's Limited Lynchpin
 published: '2009-02-16'
 column_slug: feature

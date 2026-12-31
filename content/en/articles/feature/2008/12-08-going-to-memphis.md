@@ -2,7 +2,6 @@
 id: 081ednhy
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-08-going-to-memphis
 title: Going to Memphis
 published: '2008-12-08'
 column_slug: feature

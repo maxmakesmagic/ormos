@@ -2,7 +2,6 @@
 id: t4tvwdyw
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-06-01'
 column_slug: null

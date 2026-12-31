@@ -2,7 +2,6 @@
 id: 03m0xcmv
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-12-02'
 column_slug: null

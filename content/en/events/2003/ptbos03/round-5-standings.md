@@ -2,7 +2,6 @@
 id: ep39yjr7
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

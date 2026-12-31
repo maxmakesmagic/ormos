@@ -2,7 +2,6 @@
 id: 5bt9vtxa
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-25-perilous-realms-and-more
 title: Perilous Realms and More
 published: '2012-06-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ee3qqgg9
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/final-standings
 title: Final Standings
 published: null
 column_slug: null

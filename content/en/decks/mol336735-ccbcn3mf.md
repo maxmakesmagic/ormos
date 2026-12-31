@@ -2,7 +2,6 @@
 id: ccbcn3mf
 kind: deck
 lang: en
-path: /en/decks/mol336735-ccbcn3mf
 title: Magic Online Premier Event Top 8 Decklists (mol336735)
 published: null
 event_code: null

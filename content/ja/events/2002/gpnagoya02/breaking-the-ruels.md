@@ -2,7 +2,6 @@
 id: meyadh2y
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/breaking-the-ruels
 title: シールド構築：Breaking the Ruels
 published: null
 column_slug: null

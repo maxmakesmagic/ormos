@@ -2,7 +2,6 @@
 id: eac9b2wh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-friday-8-15-p-m-modernize
 title: Friday, 8:15 p.m. – Modernize?
 published: '2011-08-12'
 column_slug: event-coverage

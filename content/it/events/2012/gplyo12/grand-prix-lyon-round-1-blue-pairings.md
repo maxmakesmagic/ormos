@@ -2,7 +2,6 @@
 id: j8d99zc2
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-1-blue-pairings
 title: Grand Prix Lyon Round 1 Blue Pairings
 published: '2012-11-03'
 column_slug: null

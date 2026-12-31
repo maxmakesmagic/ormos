@@ -2,7 +2,6 @@
 id: 9075kwvd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-final-standings-by-score
 title: Final Standings by Score
 published: '2015-12-16'
 column_slug: event-coverage

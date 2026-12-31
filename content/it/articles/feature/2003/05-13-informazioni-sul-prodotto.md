@@ -2,7 +2,6 @@
 id: 9q80vjeq
 kind: article
 lang: it
-path: /it/articles/feature/2003/05-13-informazioni-sul-prodotto
 title: Informazioni sul Prodotto
 published: '2003-05-13'
 column_slug: feature

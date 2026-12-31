@@ -2,7 +2,6 @@
 id: 6m73cmx1
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-8-results
 title: Round 8 Results
 published: '2009-07-18'
 column_slug: null

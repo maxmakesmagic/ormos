@@ -2,7 +2,6 @@
 id: jec6pa63
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/02-27-vintage-and-modern
 title: Vintage and Modern
 published: '2015-02-27'
 column_slug: viewing-guide

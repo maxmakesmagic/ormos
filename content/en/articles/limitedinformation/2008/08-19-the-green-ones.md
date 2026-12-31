@@ -2,7 +2,6 @@
 id: zj94v6bj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/08-19-the-green-ones
 title: The Green Ones
 published: '2008-08-19'
 column_slug: limitedinformation

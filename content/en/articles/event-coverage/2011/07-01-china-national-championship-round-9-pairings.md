@@ -2,7 +2,6 @@
 id: vdxv264q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-9-pairings
 title: China National Championship Round 9 Pairings
 published: '2011-07-01'
 column_slug: event-coverage

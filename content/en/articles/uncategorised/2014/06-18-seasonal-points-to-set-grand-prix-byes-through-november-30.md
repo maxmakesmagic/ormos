@@ -2,7 +2,6 @@
 id: 2vgfrdq7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-18-seasonal-points-to-set-grand-prix-byes-through-november-30
 title: Seasonal Points to Set Grand Prix Byes through November 30
 published: '2014-06-18'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: vky1ffmj
 kind: deck
 lang: en
-path: /en/decks/mol336711-vky1ffmj
 title: Magic Online Premier Event Top 8 Decklists (mol336711)
 published: null
 event_code: null

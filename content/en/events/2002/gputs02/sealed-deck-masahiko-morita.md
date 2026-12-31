@@ -2,7 +2,6 @@
 id: wkve9k0r
 kind: event
 lang: en
-path: /en/events/2002/gputs02/sealed-deck-masahiko-morita
 title: 'Sealed Deck: Masahiko Morita'
 published: null
 column_slug: null

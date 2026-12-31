@@ -2,7 +2,6 @@
 id: swz5pgbr
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 94p7bhp9
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-05-scourge-fat-pack-puzzle-3
 title: Scourge Fat Pack puzzle
 published: '2003-06-05'
 column_slug: arcana

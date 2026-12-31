@@ -2,7 +2,6 @@
 id: b17cvxf7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-04-augusts-fnm-card
 title: August's FNM Card
 published: '2011-08-04'
 column_slug: arcana

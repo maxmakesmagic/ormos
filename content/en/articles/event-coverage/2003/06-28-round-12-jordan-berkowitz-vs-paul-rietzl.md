@@ -2,7 +2,6 @@
 id: e3w51tq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-12-jordan-berkowitz-vs-paul-rietzl
 title: 'Round 12: Jordan Berkowitz vs. Paul Rietzl'
 published: '2003-06-28'
 column_slug: event-coverage

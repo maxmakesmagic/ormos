@@ -2,7 +2,6 @@
 id: bkm1dkhf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-23-grand-prix-chicago-2014-winning-decklist
 title: Grand Prix Chicago 2014 Winning Decklist
 published: '2014-06-23'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: rwne67rs
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-10-04'
 column_slug: null

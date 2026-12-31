@@ -2,7 +2,6 @@
 id: zd1ra1bn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999round-2-feature-match
 title: Pro Tour-Chicago 1999Round 2 Feature Match
 published: '2000-01-01'
 column_slug: feature

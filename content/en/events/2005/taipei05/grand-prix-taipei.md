@@ -2,7 +2,6 @@
 id: 7h0f4gye
 kind: event
 lang: en
-path: /en/events/2005/taipei05/grand-prix-taipei
 title: Grand Prix - Taipei
 published: null
 column_slug: null

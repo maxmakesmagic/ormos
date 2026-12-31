@@ -2,7 +2,6 @@
 id: ff3pspkx
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d04w3hp1
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-05-22'
 column_slug: null

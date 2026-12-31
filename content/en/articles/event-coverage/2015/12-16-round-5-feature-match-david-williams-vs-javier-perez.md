@@ -2,7 +2,6 @@
 id: nq4vmvek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-david-williams-vs-javier-perez
 title: 'Round 5 Feature Match: David Williams vs. Javier Perez'
 published: '2015-12-16'
 column_slug: event-coverage

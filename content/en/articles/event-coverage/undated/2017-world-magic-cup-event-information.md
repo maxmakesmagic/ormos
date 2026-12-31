@@ -2,7 +2,6 @@
 id: dyfmy0ng
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-world-magic-cup-event-information
 title: 2017 World Magic Cup Event Information
 published: null
 column_slug: event-coverage

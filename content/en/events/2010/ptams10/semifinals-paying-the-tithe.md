@@ -2,7 +2,6 @@
 id: 9kec8ef3
 kind: event
 lang: en
-path: /en/events/2010/ptams10/semifinals-paying-the-tithe
 title: 'Semifinals: Paying the Tithe'
 published: '2010-09-05'
 column_slug: null

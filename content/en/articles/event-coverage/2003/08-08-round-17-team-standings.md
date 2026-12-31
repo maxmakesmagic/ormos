@@ -2,7 +2,6 @@
 id: b2xjvj4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-17-team-standings
 title: Round 17 Team Standings
 published: '2003-08-08'
 column_slug: event-coverage

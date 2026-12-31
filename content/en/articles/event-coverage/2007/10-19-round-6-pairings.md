@@ -2,7 +2,6 @@
 id: f9n349ga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-6-pairings
 title: Round 6 Pairings
 published: '2007-10-19'
 column_slug: event-coverage

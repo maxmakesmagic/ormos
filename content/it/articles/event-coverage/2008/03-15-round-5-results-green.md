@@ -2,7 +2,6 @@
 id: 0xb9pk57
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-5-results-green
 title: Round 5 Results (Green)
 published: '2008-03-15'
 column_slug: event-coverage

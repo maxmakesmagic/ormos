@@ -2,7 +2,6 @@
 id: xmz8w8tq
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/grand-prix-vancouver-2014-round-11-results
 title: Grand Prix Vancouver 2014 Round 11 Results
 published: '2014-01-26'
 column_slug: null

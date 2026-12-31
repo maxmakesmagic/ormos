@@ -2,7 +2,6 @@
 id: 3kq0k0hp
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2008-12-13'
 column_slug: null

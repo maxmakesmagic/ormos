@@ -2,7 +2,6 @@
 id: pn5sb9vj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-06-announcing-duels-of-the-planeswalkers-2013
 title: Announcing Duels of the Planeswalkers 2013
 published: '2012-04-06'
 column_slug: arcana

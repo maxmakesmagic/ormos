@@ -2,7 +2,6 @@
 id: 22y1zzvq
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-final-standings
 title: Grand Prix Paris Final Standings
 published: '2011-02-13'
 column_slug: null

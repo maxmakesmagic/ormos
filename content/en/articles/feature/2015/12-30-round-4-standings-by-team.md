@@ -2,7 +2,6 @@
 id: c8te6fa8
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-4-standings-by-team
 title: Round 4 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

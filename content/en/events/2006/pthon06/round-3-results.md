@@ -2,7 +2,6 @@
 id: 3456ne0d
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-3-results
 title: 'Round 3: Results'
 published: null
 column_slug: null

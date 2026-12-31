@@ -2,7 +2,6 @@
 id: 5xk5bbjn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-9-results-green-bracket
 title: 'Round 9: Results (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fgef94yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-12-pairings
 title: Round 12 Pairings
 published: '2003-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a70mkxxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-round-15-round-up
 title: Round 15 Round-Up
 published: '2013-12-01'
 column_slug: event-coverage

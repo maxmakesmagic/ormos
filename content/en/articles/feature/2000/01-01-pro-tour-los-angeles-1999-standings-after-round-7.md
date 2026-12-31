@@ -2,7 +2,6 @@
 id: hr6tx8qz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-standings-after-round-7
 title: Pro Tour-Los Angeles 1999 Standings after Round 7
 published: '2000-01-01'
 column_slug: feature

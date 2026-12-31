@@ -2,7 +2,6 @@
 id: b5bt98tj
 kind: article
 lang: en
-path: /en/articles/adeptarticles/2003/05-07-mystake-free-magic
 title: Mystake-Free Magic
 published: '2003-05-07'
 column_slug: adeptarticles

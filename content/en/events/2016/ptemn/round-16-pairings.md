@@ -2,7 +2,6 @@
 id: s2x2j3r1
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2016-08-06'
 column_slug: null

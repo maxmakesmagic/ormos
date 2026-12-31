@@ -2,7 +2,6 @@
 id: cj9kv2bd
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

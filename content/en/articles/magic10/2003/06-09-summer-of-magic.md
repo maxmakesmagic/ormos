@@ -2,7 +2,6 @@
 id: zychprbq
 kind: article
 lang: en
-path: /en/articles/magic10/2003/06-09-summer-of-magic
 title: Summer of Magic
 published: '2003-06-09'
 column_slug: magic10

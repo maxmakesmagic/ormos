@@ -2,7 +2,6 @@
 id: wce4vteh
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/07-10-battle-for-zendikar-rptq-edmonton
 title: Battle for Zendikar RPTQ Edmonton
 published: '2015-07-10'
 column_slug: rptq-top-8-decklists

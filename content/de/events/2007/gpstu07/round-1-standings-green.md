@@ -2,7 +2,6 @@
 id: 448mcn8a
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-1-standings-green
 title: Round 1 Standings (Green)
 published: null
 column_slug: null

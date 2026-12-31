@@ -2,7 +2,6 @@
 id: h78977gd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-legacy-championship-top-8-player-profiles
 title: Legacy Championship Top 8 – Player Profiles
 published: '2011-08-06'
 column_slug: event-coverage

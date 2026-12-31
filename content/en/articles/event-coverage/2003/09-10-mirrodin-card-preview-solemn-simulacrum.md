@@ -2,7 +2,6 @@
 id: ewptwe3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-10-mirrodin-card-preview-solemn-simulacrum
 title: 'Mirrodin Card Preview: Solemn Simulacrum'
 published: '2003-09-10'
 column_slug: event-coverage

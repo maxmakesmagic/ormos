@@ -2,7 +2,6 @@
 id: 06y860qb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-28-round-12-standings
 title: Round 12 Standings
 published: '2007-07-28'
 column_slug: event-coverage

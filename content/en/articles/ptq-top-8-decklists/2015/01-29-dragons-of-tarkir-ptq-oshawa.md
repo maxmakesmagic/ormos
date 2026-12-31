@@ -2,7 +2,6 @@
 id: g8hyt6fx
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-29-dragons-of-tarkir-ptq-oshawa
 title: Dragons of Tarkir PTQ Oshawa
 published: '2015-01-29'
 column_slug: ptq-top-8-decklists

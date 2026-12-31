@@ -2,7 +2,6 @@
 id: xvng92dj
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/03-01-saturday-school-17
 title: 'Saturday School #17'
 published: '2003-03-01'
 column_slug: saturdayschool

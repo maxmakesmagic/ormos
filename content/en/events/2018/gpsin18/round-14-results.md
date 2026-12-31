@@ -2,7 +2,6 @@
 id: v6sdmwy7
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-14-results
 title: Round 14 Results
 published: '2018-06-21'
 column_slug: null

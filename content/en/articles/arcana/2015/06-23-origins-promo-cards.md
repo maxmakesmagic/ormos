@@ -2,7 +2,6 @@
 id: c3gehd0a
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-23-origins-promo-cards
 title: Origins Promo Cards
 published: '2015-06-23'
 column_slug: arcana

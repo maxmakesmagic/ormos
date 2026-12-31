@@ -2,7 +2,6 @@
 id: fbd9335p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-kazuo-imura-vs-masahiro-nose
 title: 'Round 1: Kazuo Imura vs. Masahiro Nose'
 published: '2000-01-01'
 column_slug: event-coverage

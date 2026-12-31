@@ -2,7 +2,6 @@
 id: 0krye93t
 kind: event
 lang: swe
-path: /swe/events/2013/wc13/magic-world-championship-final-standings
 title: Magic World Championship Final Standings
 published: '2013-08-04'
 column_slug: null

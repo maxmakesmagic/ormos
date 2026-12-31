@@ -2,7 +2,6 @@
 id: gkbmke7m
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-27-phyrexia-all-will-be-one-release-notes
 title: 'Phyrexia: All Will Be One Release Notes'
 published: '2023-01-27'
 column_slug: feature

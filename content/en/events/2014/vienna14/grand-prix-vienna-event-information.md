@@ -2,7 +2,6 @@
 id: 3rzx5a64
 kind: event
 lang: en
-path: /en/events/2014/vienna14/grand-prix-vienna-event-information
 title: Grand Prix Vienna Event Information
 published: '2014-02-20'
 column_slug: null

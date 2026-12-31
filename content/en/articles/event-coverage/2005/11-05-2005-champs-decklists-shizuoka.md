@@ -2,7 +2,6 @@
 id: te78kvva
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-shizuoka
 title: '2005 Champs Decklists: Shizuoka'
 published: '2005-11-05'
 column_slug: event-coverage

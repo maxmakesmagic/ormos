@@ -2,7 +2,6 @@
 id: re94pdvd
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/videos
 title: Videos
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3tk3pv18
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/01-13-the-january-13-2016-update
 title: The January 13, 2016 Update
 published: '2016-01-13'
 column_slug: daily-magic-update

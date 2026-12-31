@@ -2,7 +2,6 @@
 id: ydhxx83y
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/06-05-eldritch-moon-rptq-decklists-bangkok
 title: Eldritch Moon RPTQ Decklists Bangkok
 published: '2016-06-05'
 column_slug: rptq-top-8-decklists

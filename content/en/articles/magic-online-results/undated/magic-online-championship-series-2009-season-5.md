@@ -2,7 +2,6 @@
 id: 292j7yyh
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-5
 title: Magic Online Championship Series - 2009 Season 5
 published: null
 column_slug: magic-online-results

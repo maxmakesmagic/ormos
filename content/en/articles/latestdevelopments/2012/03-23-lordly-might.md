@@ -2,7 +2,6 @@
 id: 71c8dbfx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/03-23-lordly-might
 title: Lordly Might
 published: '2012-03-23'
 column_slug: latestdevelopments

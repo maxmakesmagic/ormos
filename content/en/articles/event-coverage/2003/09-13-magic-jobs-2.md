@@ -2,7 +2,6 @@
 id: r8ft4qag
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/09-13-magic-jobs-2
 title: Magic Jobs!
 published: '2003-09-13'
 column_slug: event-coverage

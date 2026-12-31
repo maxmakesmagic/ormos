@@ -2,7 +2,6 @@
 id: rbc5684s
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-23-turbo-fog
 title: Turbo Fog
 published: '2009-11-23'
 column_slug: feature

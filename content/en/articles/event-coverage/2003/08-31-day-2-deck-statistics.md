@@ -2,7 +2,6 @@
 id: 5a5bhhd9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-day-2-deck-statistics
 title: Day 2 Deck Statistics
 published: '2003-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ydpkc46n
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-13-you-make-the-mirage-theme-deck-part-3-2
 title: You Make the Mirage Theme Deck - Part 3
 published: '2005-10-13'
 column_slug: feature

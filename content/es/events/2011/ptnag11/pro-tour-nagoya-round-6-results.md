@@ -2,7 +2,6 @@
 id: m3sggrhn
 kind: event
 lang: es
-path: /es/events/2011/ptnag11/pro-tour-nagoya-round-6-results
 title: Pro Tour Nagoya Round 6 Results
 published: '2011-06-10'
 column_slug: null

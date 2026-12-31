@@ -2,7 +2,6 @@
 id: gwb09fsd
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/jon-finkel-vs-benjamin-caumes
 title: '準々決勝: Jon Finkel vs. Benjamin Caumes'
 published: null
 column_slug: null

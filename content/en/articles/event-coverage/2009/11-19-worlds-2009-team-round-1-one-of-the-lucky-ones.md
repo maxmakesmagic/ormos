@@ -2,7 +2,6 @@
 id: 8wd3b23z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-worlds-2009-team-round-1-one-of-the-lucky-ones
 title: 'Worlds 2009 Team Round 1: One of the Lucky Ones'
 published: '2009-11-19'
 column_slug: event-coverage

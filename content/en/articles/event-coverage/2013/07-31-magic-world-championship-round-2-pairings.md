@@ -2,7 +2,6 @@
 id: 7k1rhn1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-2-pairings
 title: Magic World Championship Round 2 Pairings
 published: '2013-07-31'
 column_slug: event-coverage

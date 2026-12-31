@@ -2,7 +2,6 @@
 id: pawn7t44
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/09-02-vorthos-ish
 title: Vorthos-ish
 published: '2015-09-02'
 column_slug: limitedinformation

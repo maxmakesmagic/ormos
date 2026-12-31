@@ -2,7 +2,6 @@
 id: zhve17zg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-pairings-5
 title: Round 2 Pairings
 published: null
 column_slug: event-coverage

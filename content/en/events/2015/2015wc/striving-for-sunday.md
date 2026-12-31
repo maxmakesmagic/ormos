@@ -2,7 +2,6 @@
 id: 9vjwct04
 kind: event
 lang: en
-path: /en/events/2015/2015wc/striving-for-sunday
 title: Striving for Sunday
 published: '2015-08-28'
 column_slug: null

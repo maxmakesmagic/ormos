@@ -2,7 +2,6 @@
 id: f60e3rva
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-09-10'
 column_slug: null

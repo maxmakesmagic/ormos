@@ -2,7 +2,6 @@
 id: 0r7ra368
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-6-standings
 title: 'Grand Prix–Houston: Round 6 Standings'
 published: '2010-04-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yzj24phc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-results-by-player-15
 title: Round 9 Results (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y674617n
 kind: event
 lang: en
-path: /en/events/2013/gpban13/day-1-coverage-of-grand-prix-bangkok
 title: Day 1 Coverage of Grand Prix Bangkok
 published: '2013-06-22'
 column_slug: null

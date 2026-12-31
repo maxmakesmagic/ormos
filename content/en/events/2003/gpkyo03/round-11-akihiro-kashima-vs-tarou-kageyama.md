@@ -2,7 +2,6 @@
 id: ek3qpkgb
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-11-akihiro-kashima-vs-tarou-kageyama
 title: 'Round 11: Akihiro Kashima vs. Tarou Kageyama'
 published: null
 column_slug: null

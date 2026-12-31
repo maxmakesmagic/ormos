@@ -2,7 +2,6 @@
 id: dmjpey33
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-4-great-shades-of-elvish
 title: 'Pro Tour–Berlin Round 4: Great Shades of Elvish'
 published: null
 column_slug: null

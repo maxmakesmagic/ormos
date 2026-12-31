@@ -2,7 +2,6 @@
 id: jdfmc9m5
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-teams-round-3-how-do-you-solve-a
 title: '2010 Magic: The Gathering World Championships Teams Round 3: How Do You Solve
   a Problem Like Progenitus?'
 published: '2010-12-11'

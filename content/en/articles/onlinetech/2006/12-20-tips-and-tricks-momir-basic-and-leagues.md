@@ -2,7 +2,6 @@
 id: k3yg00tq
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/12-20-tips-and-tricks-momir-basic-and-leagues
 title: Tips and Tricks, Momir BASIC, and Leagues
 published: '2006-12-20'
 column_slug: onlinetech

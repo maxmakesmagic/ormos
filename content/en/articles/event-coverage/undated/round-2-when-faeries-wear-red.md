@@ -2,7 +2,6 @@
 id: 3h8nxmbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-when-faeries-wear-red
 title: 'Round 2: When Faeries Wear Red'
 published: null
 column_slug: event-coverage

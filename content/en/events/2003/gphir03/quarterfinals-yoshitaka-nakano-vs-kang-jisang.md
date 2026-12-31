@@ -2,7 +2,6 @@
 id: mjrvy7xw
 kind: event
 lang: en
-path: /en/events/2003/gphir03/quarterfinals-yoshitaka-nakano-vs-kang-jisang
 title: 'Quarterfinals: Yoshitaka Nakano vs. Kang Jisang'
 published: null
 column_slug: null

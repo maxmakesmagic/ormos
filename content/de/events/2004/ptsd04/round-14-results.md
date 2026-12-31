@@ -2,7 +2,6 @@
 id: 39w2fw1a
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

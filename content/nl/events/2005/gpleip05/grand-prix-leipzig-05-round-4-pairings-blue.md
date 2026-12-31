@@ -2,7 +2,6 @@
 id: bf12x831
 kind: event
 lang: nl
-path: /nl/events/2005/gpleip05/grand-prix-leipzig-05-round-4-pairings-blue
 title: Grand Prix Leipzig 05 - Round 4 Pairings (Blue)
 published: null
 column_slug: null

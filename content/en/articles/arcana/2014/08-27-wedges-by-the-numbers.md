@@ -2,7 +2,6 @@
 id: fhry6hn0
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-27-wedges-by-the-numbers
 title: Wedges, by the Numbers
 published: '2014-08-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: syarp17s
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3h6vj08n
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-02-12'
 column_slug: null

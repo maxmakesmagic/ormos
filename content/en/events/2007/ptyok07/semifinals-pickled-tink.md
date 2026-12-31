@@ -2,7 +2,6 @@
 id: fsv7rsrq
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/semifinals-pickled-tink
 title: 'Semifinals: Pickled Tink'
 published: null
 column_slug: null

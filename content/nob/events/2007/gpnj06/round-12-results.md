@@ -2,7 +2,6 @@
 id: 5r922q43
 kind: event
 lang: nob
-path: /nob/events/2007/gpnj06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

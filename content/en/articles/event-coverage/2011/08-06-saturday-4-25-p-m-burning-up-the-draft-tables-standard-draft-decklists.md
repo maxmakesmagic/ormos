@@ -2,7 +2,6 @@
 id: 4d0w2jwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-saturday-4-25-p-m-burning-up-the-draft-tables-standard-draft-decklists
 title: 'Saturday, 4:25 p.m.: Burning Up the Draft Tables – Standard Draft Decklists'
 published: '2011-08-06'
 column_slug: event-coverage

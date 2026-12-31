@@ -2,7 +2,6 @@
 id: e3t9wb5k
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-2
 title: 'Round 2:'
 published: null
 column_slug: null

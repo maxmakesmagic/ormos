@@ -2,7 +2,6 @@
 id: qkp91a6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-quarterfinals-jens-krause-vs-florent-jeudon
 title: 'Quarterfinals: Jens Krause vs. Florent Jeudon'
 published: '2002-10-13'
 column_slug: event-coverage

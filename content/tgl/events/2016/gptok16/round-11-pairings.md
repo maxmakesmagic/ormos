@@ -2,7 +2,6 @@
 id: 0rh5e0ta
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-05-08'
 column_slug: null

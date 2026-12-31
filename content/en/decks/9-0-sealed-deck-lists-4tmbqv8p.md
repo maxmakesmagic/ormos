@@ -2,7 +2,6 @@
 id: 4tmbqv8p
 kind: deck
 lang: en
-path: /en/decks/9-0-sealed-deck-lists-4tmbqv8p
 title: 9-0 Sealed Deck Lists
 published: 2017-08-27
 event_code: null

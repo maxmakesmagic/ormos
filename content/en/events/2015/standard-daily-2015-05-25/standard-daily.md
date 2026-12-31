@@ -2,7 +2,6 @@
 id: dztnszwq
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-05-25/standard-daily
 title: Standard Daily
 published: '2015-05-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n18bdtte
 kind: event
 lang: en
-path: /en/events/2016/gplon16/how-to-play-when-every-game-is-mental-magic
 title: How to Play When Every Game is Mental Magic
 published: '2016-10-09'
 column_slug: null

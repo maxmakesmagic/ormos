@@ -2,7 +2,6 @@
 id: tta1q16g
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

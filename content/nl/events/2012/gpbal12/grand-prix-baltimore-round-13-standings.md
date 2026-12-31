@@ -2,7 +2,6 @@
 id: aq76sqnv
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-13-standings
 title: Grand Prix Baltimore Round 13 Standings
 published: '2012-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ntnece82
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: '2010-12-09'
 column_slug: null

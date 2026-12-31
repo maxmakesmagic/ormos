@@ -2,7 +2,6 @@
 id: q2ekhx1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-3-pairings
 title: Round 3 Pairings
 published: '2003-08-23'
 column_slug: event-coverage

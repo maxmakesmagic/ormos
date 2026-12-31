@@ -2,7 +2,6 @@
 id: qrdt9bjv
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-5-feature-match-something-wicked-this-way-comers
 title: 'Round 5 Feature Match: Something Wicked This Way Comers'
 published: '2012-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vrw1ef9w
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-5-standings-by-player-2
 title: Round 5 Standings (by Player)
 published: null
 column_slug: event-coverage

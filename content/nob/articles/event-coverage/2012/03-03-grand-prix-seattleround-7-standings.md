@@ -2,7 +2,6 @@
 id: jja25t0j
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-03-grand-prix-seattleround-7-standings
 title: Grand Prix SeattleRound 7 Standings
 published: '2012-03-03'
 column_slug: event-coverage

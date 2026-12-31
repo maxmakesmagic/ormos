@@ -2,7 +2,6 @@
 id: wxhjwd20
 kind: event
 lang: sna
-path: /sna/events/2004/gpnag04/2004-grand-prix-nagoya-round-12-results
 title: 2004 Grand Prix Nagoya Round 12 Results
 published: null
 column_slug: null

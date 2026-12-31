@@ -2,7 +2,6 @@
 id: vqn0pq9m
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/04-05-how-to-tell-if-youre-infected
 title: How to Tell if You're Infected
 published: '2011-04-05'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 8s390qk4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-7-bluff-redux-or-swing-for-two
 title: 'Round 7: Bluff Redux, or Swing for Two?'
 published: '2006-05-05'
 column_slug: event-coverage

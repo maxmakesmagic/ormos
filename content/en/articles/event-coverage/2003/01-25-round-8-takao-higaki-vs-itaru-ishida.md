@@ -2,7 +2,6 @@
 id: gtw2g9e8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-8-takao-higaki-vs-itaru-ishida
 title: 'Round 8: Takao Higaki vs. Itaru Ishida'
 published: '2003-01-25'
 column_slug: event-coverage

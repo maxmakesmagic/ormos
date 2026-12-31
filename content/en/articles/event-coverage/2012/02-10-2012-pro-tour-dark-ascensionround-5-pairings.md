@@ -2,7 +2,6 @@
 id: aabsdtmn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-2012-pro-tour-dark-ascensionround-5-pairings
 title: 2012 Pro Tour Dark AscensionRound 5 Pairings
 published: '2012-02-10'
 column_slug: event-coverage

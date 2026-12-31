@@ -2,7 +2,6 @@
 id: nqxfnpkn
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-30-magic-online-event-updatesdecember-2016
 title: Magic Online Event Updates—December 2016
 published: '2016-11-30'
 column_slug: magiconline

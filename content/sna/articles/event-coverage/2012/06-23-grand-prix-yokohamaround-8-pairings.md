@@ -2,7 +2,6 @@
 id: ypxtpr0a
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-8-pairings
 title: Grand Prix YokohamaRound 8 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

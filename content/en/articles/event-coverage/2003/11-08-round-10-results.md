@@ -2,7 +2,6 @@
 id: q9xhngxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-10-results
 title: Round 10 Results
 published: '2003-11-08'
 column_slug: event-coverage

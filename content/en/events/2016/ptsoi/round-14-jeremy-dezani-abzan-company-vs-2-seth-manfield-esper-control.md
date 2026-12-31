@@ -2,7 +2,6 @@
 id: rtq373am
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-14-jeremy-dezani-abzan-company-vs-2-seth-manfield-esper-control
 title: 'Round 14: Jérémy Dezani (Abzan Company) vs. (2) Seth Manfield (Esper Control)'
 published: '2016-04-23'
 column_slug: null

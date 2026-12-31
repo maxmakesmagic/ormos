@@ -2,7 +2,6 @@
 id: tkqnhpp4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-02-the-souls-of-azorius
 title: The Souls of Azorius
 published: '2012-11-02'
 column_slug: arcana

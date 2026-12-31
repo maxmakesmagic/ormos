@@ -2,7 +2,6 @@
 id: 6y5dhrnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-shizuoka-2015
 title: GRAND PRIX SHIZUOKA 2015
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jna5w9fa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-25-wolves
 title: Wolves!
 published: '2013-04-25'
 column_slug: daily-deck

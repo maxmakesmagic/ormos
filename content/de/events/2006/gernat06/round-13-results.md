@@ -2,7 +2,6 @@
 id: 6etnw9wv
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

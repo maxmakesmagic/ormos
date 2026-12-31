@@ -2,7 +2,6 @@
 id: 0faazpek
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-spotlight-on-wolfir-silverheart
 title: 'Feature: Spotlight on Wolfir Silverheart'
 published: '2012-05-11'
 column_slug: null

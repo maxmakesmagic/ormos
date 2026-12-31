@@ -2,7 +2,6 @@
 id: e6x4xbcd
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/deck-construction-raw-dogs
 title: 'Deck Construction: Raw Dogs'
 published: null
 column_slug: null

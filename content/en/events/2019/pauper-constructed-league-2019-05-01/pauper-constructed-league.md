@@ -2,7 +2,6 @@
 id: eytprz5b
 kind: event
 lang: en
-path: /en/events/2019/pauper-constructed-league-2019-05-01/pauper-constructed-league
 title: Pauper Constructed League
 published: '2019-05-01'
 column_slug: null

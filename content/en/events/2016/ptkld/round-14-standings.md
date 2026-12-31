@@ -2,7 +2,6 @@
 id: gm65h6yz
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-10-15'
 column_slug: null

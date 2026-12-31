@@ -2,7 +2,6 @@
 id: 0zvk9p6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-draft-2-rob-nadebaum
 title: 'Draft 2: Rob Nadebaum'
 published: '2003-03-30'
 column_slug: event-coverage

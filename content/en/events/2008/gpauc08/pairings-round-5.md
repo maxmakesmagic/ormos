@@ -2,7 +2,6 @@
 id: z08mp0nb
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/pairings-round-5
 title: Pairings Round 5
 published: '2008-11-21'
 column_slug: null

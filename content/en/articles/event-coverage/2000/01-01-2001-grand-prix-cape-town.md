@@ -2,7 +2,6 @@
 id: tskzn1yw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-cape-town
 title: 2001 Grand Prix Cape Town
 published: '2000-01-01'
 column_slug: event-coverage

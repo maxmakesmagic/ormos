@@ -2,7 +2,6 @@
 id: 2ef2n4dp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-29-wise-words
 title: 'Wise Words: 思い出の日々'
 published: '2003-05-29'
 column_slug: event-coverage

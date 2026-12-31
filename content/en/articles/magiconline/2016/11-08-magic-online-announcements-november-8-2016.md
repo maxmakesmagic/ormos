@@ -2,7 +2,6 @@
 id: p1avns3v
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-08-magic-online-announcements-november-8-2016
 title: Magic Online Announcements November 8, 2016
 published: '2016-11-08'
 column_slug: magiconline

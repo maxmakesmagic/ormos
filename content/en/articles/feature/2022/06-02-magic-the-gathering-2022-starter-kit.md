@@ -2,7 +2,6 @@
 id: ydnj9qms
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-02-magic-the-gathering-2022-starter-kit
 title: 'Magic: The Gathering 2022 Starter Kit'
 published: '2022-06-02'
 column_slug: feature

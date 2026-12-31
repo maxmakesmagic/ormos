@@ -2,7 +2,6 @@
 id: a9fapmp8
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/final-standings
 title: Final Standings
 published: null
 column_slug: null

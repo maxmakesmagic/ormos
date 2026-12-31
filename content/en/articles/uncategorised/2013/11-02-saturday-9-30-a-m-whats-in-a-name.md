@@ -2,7 +2,6 @@
 id: p04xtbj7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-02-saturday-9-30-a-m-whats-in-a-name
 title: Saturday, 9:30 a.m. – What's in a Name?
 published: '2013-11-02'
 column_slug: uncategorised

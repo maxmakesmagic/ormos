@@ -2,7 +2,6 @@
 id: fmy8wmjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-top-4-profiles
 title: Top 4 – Profiles
 published: '2014-06-01'
 column_slug: event-coverage

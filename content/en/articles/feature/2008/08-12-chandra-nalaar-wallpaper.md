@@ -2,7 +2,6 @@
 id: w9n0z0xc
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-chandra-nalaar-wallpaper
 title: Chandra Nalaar Wallpaper
 published: '2008-08-12'
 column_slug: feature

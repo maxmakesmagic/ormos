@@ -2,7 +2,6 @@
 id: 4hj0w4cz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/06-16-grand-prix-manilaround-5-results
 title: Grand Prix ManilaRound 5 Results
 published: '2012-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yzadmx63
 kind: article
 lang: en
-path: /en/articles/announcements/2020/10-12-october-12-2020-banned-and-restricted-announcement
 title: October 12, 2020 Banned and Restricted Announcement
 published: '2020-10-12'
 column_slug: announcements

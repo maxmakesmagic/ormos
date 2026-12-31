@@ -2,7 +2,6 @@
 id: pv1pz98a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/12-12-topical-blend-2
 title: 'Topical Blend #2'
 published: '2005-12-12'
 column_slug: makingmagic

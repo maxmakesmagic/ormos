@@ -2,7 +2,6 @@
 id: 8zeja1zm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/11-04-the-luke-and-duke-show
 title: The Luke and Duke Show
 published: '2011-11-04'
 column_slug: theweekthatwas

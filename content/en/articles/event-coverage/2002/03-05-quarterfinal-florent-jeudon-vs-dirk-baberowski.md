@@ -2,7 +2,6 @@
 id: yd50edfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-quarterfinal-florent-jeudon-vs-dirk-baberowski
 title: 'Quarterfinal: Florent Jeudon vs. Dirk Baberowski'
 published: '2002-03-05'
 column_slug: event-coverage

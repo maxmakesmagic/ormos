@@ -2,7 +2,6 @@
 id: ekqjkjzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-eight-dale-taylor-vs-ken-bearl
 title: Feature Match Round Eight - Dale Taylor vs Ken Bearl
 published: null
 column_slug: event-coverage

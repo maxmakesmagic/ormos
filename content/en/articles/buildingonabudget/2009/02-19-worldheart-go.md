@@ -2,7 +2,6 @@
 id: 1xy26chr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/02-19-worldheart-go
 title: Worldheart Go
 published: '2009-02-19'
 column_slug: buildingonabudget

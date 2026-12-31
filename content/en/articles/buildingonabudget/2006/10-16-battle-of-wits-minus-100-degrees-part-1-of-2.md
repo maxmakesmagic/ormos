@@ -2,7 +2,6 @@
 id: 13gxpg0r
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/10-16-battle-of-wits-minus-100-degrees-part-1-of-2
 title: Battle of Wits, Minus 100 Degrees (Part 1 of 2)
 published: '2006-10-16'
 column_slug: buildingonabudget

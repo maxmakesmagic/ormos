@@ -2,7 +2,6 @@
 id: 31n703se
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-02-14'
 column_slug: null

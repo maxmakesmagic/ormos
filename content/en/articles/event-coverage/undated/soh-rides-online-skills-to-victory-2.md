@@ -2,7 +2,6 @@
 id: af8zpr6p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/soh-rides-online-skills-to-victory-2
 title: Soh Rides Online Skills to Victory
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2dsjd4cb
 kind: event
 lang: en
-path: /en/events/2006/bilbao05/grand-prix-bilbao
 title: Grand Prix - Bilbao
 published: null
 column_slug: null

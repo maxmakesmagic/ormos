@@ -2,7 +2,6 @@
 id: h3k37xqq
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-05-30'
 column_slug: null

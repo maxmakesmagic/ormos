@@ -2,7 +2,6 @@
 id: 3pkf0x8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-konrad-zawadzki-vs-eivind-nitter
 title: 'Round 13: Konrad Zawadzki vs. Eivind Nitter'
 published: '2000-01-01'
 column_slug: event-coverage

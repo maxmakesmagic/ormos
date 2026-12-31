@@ -2,7 +2,6 @@
 id: r9fdhp1k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/09-28-four-hundred-and-counting
 title: Four Hundred and Counting
 published: '2009-09-28'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: p95kmdda
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-3-feature-match-raw-dogs-vs-yourmovegames-com
 title: 'Round 3 Feature Match: Raw Dogs vs. yourmovegames.com'
 published: '2002-06-29'
 column_slug: event-coverage

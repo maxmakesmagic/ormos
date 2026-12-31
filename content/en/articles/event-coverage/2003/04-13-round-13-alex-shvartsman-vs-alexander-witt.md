@@ -2,7 +2,6 @@
 id: mncx19z6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-13-alex-shvartsman-vs-alexander-witt
 title: 'Round 13: Alex Shvartsman vs. Alexander Witt'
 published: '2003-04-13'
 column_slug: event-coverage

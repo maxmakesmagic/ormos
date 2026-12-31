@@ -2,7 +2,6 @@
 id: ng3abd86
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-2002-world-championships-coverage
 title: 2002 World Championships Coverage
 published: '2002-08-18'
 column_slug: event-coverage

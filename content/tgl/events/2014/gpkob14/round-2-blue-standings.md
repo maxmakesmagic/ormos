@@ -2,7 +2,6 @@
 id: bvspgpg8
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-2-blue-standings
 title: ROUND 2 BLUE STANDINGS
 published: '2014-08-22'
 column_slug: null

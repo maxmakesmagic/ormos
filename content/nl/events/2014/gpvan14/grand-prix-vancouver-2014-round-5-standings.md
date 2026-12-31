@@ -2,7 +2,6 @@
 id: m04xed0h
 kind: event
 lang: nl
-path: /nl/events/2014/gpvan14/grand-prix-vancouver-2014-round-5-standings
 title: Grand Prix Vancouver 2014 Round 5 Standings
 published: '2014-01-25'
 column_slug: null

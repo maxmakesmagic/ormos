@@ -2,7 +2,6 @@
 id: 26wvdte9
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-27-triple-judgment-draft
 title: Triple Judgment Draft
 published: '2002-09-27'
 column_slug: magiconline

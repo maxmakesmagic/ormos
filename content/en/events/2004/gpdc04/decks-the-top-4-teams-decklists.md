@@ -2,7 +2,6 @@
 id: m9bansda
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/decks-the-top-4-teams-decklists
 title: 'Decks: The Top 4 Teams Decklists'
 published: null
 column_slug: null

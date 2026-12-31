@@ -2,7 +2,6 @@
 id: gmsc4aaz
 kind: event
 lang: it
-path: /it/events/2019/gpnj19/round-5-results
 title: Round 5 Results
 published: '2019-01-24'
 column_slug: null

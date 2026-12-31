@@ -2,7 +2,6 @@
 id: 0rjafzht
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-01-announcing-drive-to-work-the-box-set
 title: 'Announcing Drive to Work: The Box Set'
 published: '2015-04-01'
 column_slug: feature

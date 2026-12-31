@@ -2,7 +2,6 @@
 id: 8kfmt2ym
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/03-04-war-comes-to-magic-online
 title: War Comes to Magic Online!
 published: '2011-03-04'
 column_slug: magiconline

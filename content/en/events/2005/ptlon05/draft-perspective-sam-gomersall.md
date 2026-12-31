@@ -2,7 +2,6 @@
 id: gzcheweh
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/draft-perspective-sam-gomersall
 title: 'Draft Perspective: Sam Gomersall'
 published: null
 column_slug: null

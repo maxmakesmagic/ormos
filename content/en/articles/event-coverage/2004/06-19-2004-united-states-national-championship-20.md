@@ -2,7 +2,6 @@
 id: ypyxm2s2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-19-2004-united-states-national-championship-20
 title: 2004 United States National Championship
 published: '2004-06-19'
 column_slug: event-coverage

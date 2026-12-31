@@ -2,7 +2,6 @@
 id: tdv6jhx3
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

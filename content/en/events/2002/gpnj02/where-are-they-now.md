@@ -2,7 +2,6 @@
 id: r36byvwt
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/where-are-they-now
 title: Where are they now?
 published: null
 column_slug: null

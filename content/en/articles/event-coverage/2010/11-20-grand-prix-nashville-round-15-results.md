@@ -2,7 +2,6 @@
 id: 7f2q4ng6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-15-results
 title: Grand Prix-Nashville Round 15 Results
 published: '2010-11-20'
 column_slug: event-coverage

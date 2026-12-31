@@ -2,7 +2,6 @@
 id: g45q5f9w
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-grand-prix-brisbane
 title: GRAND PRIX BRISBANE
 published: '2013-09-17'
 column_slug: feature

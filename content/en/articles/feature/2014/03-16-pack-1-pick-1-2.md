@@ -2,7 +2,6 @@
 id: s78bcdpr
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-pack-1-pick-1-2
 title: 'PACK 1, PICK 1 #2'
 published: '2014-03-16'
 column_slug: feature

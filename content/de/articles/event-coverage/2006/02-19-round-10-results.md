@@ -2,7 +2,6 @@
 id: rgfvrpz5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-10-results
 title: 'Round 10: Results'
 published: '2006-02-19'
 column_slug: event-coverage

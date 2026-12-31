@@ -2,7 +2,6 @@
 id: j64reecf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-moscow-round-12-pairings
 title: Grand Prix Moscow Round 12 Pairings
 published: '2012-09-16'
 column_slug: event-coverage

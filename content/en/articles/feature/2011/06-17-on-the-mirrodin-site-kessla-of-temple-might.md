@@ -2,7 +2,6 @@
 id: 22tgvkrs
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-17-on-the-mirrodin-site-kessla-of-temple-might
 title: 'On the Mirrodin Site: Kessla of Temple Might'
 published: '2011-06-17'
 column_slug: feature

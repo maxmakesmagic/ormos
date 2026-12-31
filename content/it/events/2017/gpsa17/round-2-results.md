@@ -2,7 +2,6 @@
 id: sqyz61jm
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-04-01'
 column_slug: null

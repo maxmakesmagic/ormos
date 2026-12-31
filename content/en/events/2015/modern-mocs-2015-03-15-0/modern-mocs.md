@@ -2,7 +2,6 @@
 id: q44emd7t
 kind: event
 lang: en
-path: /en/events/2015/modern-mocs-2015-03-15-0/modern-mocs
 title: Modern MOCS
 published: '2015-03-15'
 column_slug: null

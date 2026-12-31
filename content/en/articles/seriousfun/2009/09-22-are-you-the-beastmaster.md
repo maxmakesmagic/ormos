@@ -2,7 +2,6 @@
 id: 11n7av4b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/09-22-are-you-the-beastmaster
 title: Are You the Beastmaster?
 published: '2009-09-22'
 column_slug: seriousfun

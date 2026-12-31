@@ -2,7 +2,6 @@
 id: xkertyqq
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-13-comic-book-3
 title: Comic Book!
 published: '2011-10-13'
 column_slug: arcana

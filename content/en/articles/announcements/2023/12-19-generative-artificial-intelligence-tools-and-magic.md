@@ -2,7 +2,6 @@
 id: nc1mtnhb
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-19-generative-artificial-intelligence-tools-and-magic
 title: Generative Artificial Intelligence Tools and Magic
 published: '2023-12-19'
 column_slug: announcements

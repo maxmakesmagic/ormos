@@ -2,7 +2,6 @@
 id: ttvnr3f4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/06-28-illusions-of-grandeur
 title: Illusions of Grandeur
 published: '2011-06-28'
 column_slug: limitedinformation

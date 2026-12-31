@@ -2,7 +2,6 @@
 id: m85f9e31
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-10-18'
 column_slug: null

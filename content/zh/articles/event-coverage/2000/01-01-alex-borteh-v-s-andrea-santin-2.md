@@ -2,7 +2,6 @@
 id: y3y9vpfq
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-alex-borteh-v-s-andrea-santin-2
 title: 準決賽：Alex Borteh(美國) v.s. Andrea Santin(義大利)
 published: '2000-01-01'
 column_slug: event-coverage

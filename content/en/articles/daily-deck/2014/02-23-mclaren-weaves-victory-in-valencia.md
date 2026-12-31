@@ -2,7 +2,6 @@
 id: ecq2bfmk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-23-mclaren-weaves-victory-in-valencia
 title: McLaren Weaves Victory in Valencia
 published: '2014-02-23'
 column_slug: daily-deck

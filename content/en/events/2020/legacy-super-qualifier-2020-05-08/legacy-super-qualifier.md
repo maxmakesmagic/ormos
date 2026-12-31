@@ -2,7 +2,6 @@
 id: 5yce7fd7
 kind: event
 lang: en
-path: /en/events/2020/legacy-super-qualifier-2020-05-08/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2020-05-08'
 column_slug: null

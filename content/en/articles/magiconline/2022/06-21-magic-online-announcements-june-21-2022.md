@@ -2,7 +2,6 @@
 id: wcwq73qj
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/06-21-magic-online-announcements-june-21-2022
 title: Magic Online Announcements, June 21, 2022
 published: '2022-06-21'
 column_slug: magiconline

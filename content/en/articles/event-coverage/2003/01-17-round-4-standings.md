@@ -2,7 +2,6 @@
 id: btv1rjqf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-4-standings
 title: Round 4 Standings
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v5y6a2y6
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-9-standings
 title: Grand Prix Anaheim Round 9 Standings
 published: '2012-05-26'
 column_slug: null

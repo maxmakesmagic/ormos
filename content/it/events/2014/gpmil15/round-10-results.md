@@ -2,7 +2,6 @@
 id: z6rpd4h2
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-12-14'
 column_slug: null

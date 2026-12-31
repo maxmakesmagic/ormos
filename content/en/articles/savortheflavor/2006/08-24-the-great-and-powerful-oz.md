@@ -2,7 +2,6 @@
 id: v5wjv6vy
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/08-24-the-great-and-powerful-oz
 title: The Great and Powerful Oz
 published: '2006-08-24'
 column_slug: savortheflavor

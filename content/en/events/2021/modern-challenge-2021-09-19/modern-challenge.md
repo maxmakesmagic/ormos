@@ -2,7 +2,6 @@
 id: drw5qgaz
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-09-19/modern-challenge
 title: Modern Challenge
 published: '2021-09-19'
 column_slug: null

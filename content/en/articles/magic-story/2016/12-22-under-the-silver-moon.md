@@ -2,7 +2,6 @@
 id: rc81vcck
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/12-22-under-the-silver-moon
 title: Under the Silver Moon
 published: '2016-12-22'
 column_slug: magic-story

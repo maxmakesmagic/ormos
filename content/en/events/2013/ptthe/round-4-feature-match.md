@@ -2,7 +2,6 @@
 id: dzprhe3y
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-4-feature-match
 title: Round 4 Feature Match
 published: '2013-10-10'
 column_slug: null

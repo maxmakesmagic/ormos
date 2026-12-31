@@ -2,7 +2,6 @@
 id: crddg8dy
 kind: event
 lang: en
-path: /en/events/2011/worlds11/modern-deck-lists-4-2-record-or-better
 title: Modern Deck Lists, 4-2 Record or Better
 published: '2011-11-20'
 column_slug: null

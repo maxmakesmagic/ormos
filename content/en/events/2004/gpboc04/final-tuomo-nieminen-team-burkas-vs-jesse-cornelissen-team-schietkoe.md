@@ -2,7 +2,6 @@
 id: 3yy89ppj
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/final-tuomo-nieminen-team-burkas-vs-jesse-cornelissen-team-schietkoe
 title: 'Final: Tuomo Nieminen (Team Burkas) vs. Jesse Cornelissen (Team Schietkoe)'
 published: null
 column_slug: null

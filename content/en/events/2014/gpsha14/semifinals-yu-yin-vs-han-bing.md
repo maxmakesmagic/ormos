@@ -2,7 +2,6 @@
 id: 7tsbv2yt
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/semifinals-yu-yin-vs-han-bing
 title: 'SEMIFINALS: YU YIN VS HAN BING'
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jkzbj3mj
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-seven-feature-match-rob-dougherty-vs-joshua-wagener
 title: 'Round Seven Feature Match: Rob Dougherty vs. Joshua Wagener'
 published: null
 column_slug: null

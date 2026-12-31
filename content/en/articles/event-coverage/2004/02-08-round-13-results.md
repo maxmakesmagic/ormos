@@ -2,7 +2,6 @@
 id: vsdvr19k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-13-results
 title: Round 13 Results
 published: '2004-02-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pmtfst2w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-18-12-vs-hoelzl-johannes
 title: 'ラウンド 12: 真木孝一郎 vs. Hoelzl Johannes'
 published: '2003-01-18'
 column_slug: event-coverage

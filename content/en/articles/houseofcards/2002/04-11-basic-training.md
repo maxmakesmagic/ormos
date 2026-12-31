@@ -2,7 +2,6 @@
 id: ahf6kq1n
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/04-11-basic-training
 title: Basic Training
 published: '2002-04-11'
 column_slug: houseofcards

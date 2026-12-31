@@ -2,7 +2,6 @@
 id: snhjh622
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-01-draft-simulator-4-1-2013
 title: 'Draft Simulator: 4/1/2013'
 published: '2013-04-01'
 column_slug: feature

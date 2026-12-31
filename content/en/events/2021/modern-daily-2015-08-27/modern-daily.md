@@ -2,7 +2,6 @@
 id: 59va8bt5
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-08-27/modern-daily
 title: Modern Daily
 published: '2015-08-27'
 column_slug: null

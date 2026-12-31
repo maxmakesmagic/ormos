@@ -2,7 +2,6 @@
 id: wgzp5vbe
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-20-invitation-list-for-pro-tour-philadelphia-2011
 title: Invitation List for Pro Tour Philadelphia 2011
 published: '2011-04-20'
 column_slug: feature

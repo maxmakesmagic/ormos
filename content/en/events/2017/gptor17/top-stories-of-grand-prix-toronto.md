@@ -2,7 +2,6 @@
 id: 62kmp1a2
 kind: event
 lang: en
-path: /en/events/2017/gptor17/top-stories-of-grand-prix-toronto
 title: Top Stories of Grand Prix Toronto
 published: '2017-07-23'
 column_slug: null

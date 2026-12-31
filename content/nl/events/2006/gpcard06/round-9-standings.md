@@ -2,7 +2,6 @@
 id: degyyb84
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

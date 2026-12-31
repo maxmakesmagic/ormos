@@ -2,7 +2,6 @@
 id: 62t5ba4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-20-grand-prix-louisville-2013-round-10-pairings
 title: Grand Prix Louisville 2013 Round 10 Pairings
 published: '2013-10-20'
 column_slug: event-coverage

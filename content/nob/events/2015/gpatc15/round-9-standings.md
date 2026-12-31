@@ -2,7 +2,6 @@
 id: b4nxz41q
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-05-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 77zt4q01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-8-gary-wise-vs-david-humpherys
 title: 'Round 8: Gary Wise vs. David Humpherys'
 published: '2002-10-19'
 column_slug: event-coverage

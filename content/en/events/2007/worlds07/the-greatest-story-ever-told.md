@@ -2,7 +2,6 @@
 id: 3e54h12b
 kind: event
 lang: en
-path: /en/events/2007/worlds07/the-greatest-story-ever-told
 title: The Greatest Story Ever Told
 published: null
 column_slug: null

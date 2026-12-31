@@ -2,7 +2,6 @@
 id: 0f389kqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-deck-tech-twelvepost
 title: 'Deck Tech: TwelvePost'
 published: '2004-02-27'
 column_slug: event-coverage

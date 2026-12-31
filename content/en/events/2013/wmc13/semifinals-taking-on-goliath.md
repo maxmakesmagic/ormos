@@ -2,7 +2,6 @@
 id: x9x9dczv
 kind: event
 lang: en
-path: /en/events/2013/wmc13/semifinals-taking-on-goliath
 title: 'Semifinals: Taking on Goliath'
 published: '2013-08-04'
 column_slug: null

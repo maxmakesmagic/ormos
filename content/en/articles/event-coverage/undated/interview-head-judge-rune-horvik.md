@@ -2,7 +2,6 @@
 id: q0d82yxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/interview-head-judge-rune-horvik
 title: 'Interview: Head Judge Rune Horvik'
 published: null
 column_slug: event-coverage

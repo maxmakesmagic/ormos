@@ -2,7 +2,6 @@
 id: 6yyy3vk4
 kind: event
 lang: en
-path: /en/events/2009/gprot09/grand-prix-rotterdam-day-one-country-breakdown-green-bracket
 title: 'Grand-Prix Rotterdam: Day One Country Breakdown (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

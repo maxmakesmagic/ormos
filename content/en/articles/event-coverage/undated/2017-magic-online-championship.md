@@ -2,7 +2,6 @@
 id: 19jvrct5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-magic-online-championship
 title: 2017 Magic Online Championship
 published: null
 column_slug: event-coverage

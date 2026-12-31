@@ -2,7 +2,6 @@
 id: v73da08d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-tamber
 title: Draft 2, Tamber
 published: '2000-01-01'
 column_slug: event-coverage

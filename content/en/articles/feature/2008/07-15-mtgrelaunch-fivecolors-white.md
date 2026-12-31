@@ -2,7 +2,6 @@
 id: dqjpe10m
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-fivecolors-white
 title: mtgrelaunch_fivecolors_white
 published: '2008-07-15'
 column_slug: feature

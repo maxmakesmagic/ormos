@@ -2,7 +2,6 @@
 id: p2qtzd0e
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-green-round-3-pairings
 title: Green Round 3 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

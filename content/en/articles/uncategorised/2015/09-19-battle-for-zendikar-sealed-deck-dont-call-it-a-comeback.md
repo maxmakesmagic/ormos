@@ -2,7 +2,6 @@
 id: 7svv97db
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-19-battle-for-zendikar-sealed-deck-dont-call-it-a-comeback
 title: Battle for Zendikar Sealed Deck – Don’t Call it a Comeback
 published: '2015-09-19'
 column_slug: uncategorised

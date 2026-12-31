@@ -2,7 +2,6 @@
 id: yqkwcbw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-7-richard-hoaen-vs-tsuyoshi-ikeda
 title: 'Round 7: Richard Hoaen vs. Tsuyoshi Ikeda'
 published: '2003-05-09'
 column_slug: event-coverage

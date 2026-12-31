@@ -2,7 +2,6 @@
 id: w5s5sdnh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/12-08-storm-scale-theros-and-theros-beyond-death
 title: 'Storm Scale: Theros and Theros Beyond Death'
 published: '2020-12-08'
 column_slug: makingmagic

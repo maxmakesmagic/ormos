@@ -2,7 +2,6 @@
 id: njbt8asz
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2020-05-13/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-05-13'
 column_slug: null

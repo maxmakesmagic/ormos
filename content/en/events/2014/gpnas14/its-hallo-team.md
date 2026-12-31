@@ -2,7 +2,6 @@
 id: kw7x8dt9
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/its-hallo-team
 title: IT'S HALLO-TEAM!
 published: '2014-11-02'
 column_slug: null

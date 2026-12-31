@@ -2,7 +2,6 @@
 id: dcx4yhg4
 kind: event
 lang: es
-path: /es/events/2008/gpman08/results-round-6
 title: Results Round 6
 published: '2008-08-29'
 column_slug: null

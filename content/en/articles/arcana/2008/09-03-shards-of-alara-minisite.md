@@ -2,7 +2,6 @@
 id: d169wgww
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-03-shards-of-alara-minisite
 title: Shards of Alara Minisite
 published: '2008-09-03'
 column_slug: arcana

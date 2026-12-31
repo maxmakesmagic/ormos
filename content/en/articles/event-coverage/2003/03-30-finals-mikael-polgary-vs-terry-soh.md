@@ -2,7 +2,6 @@
 id: 802p8vmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-finals-mikael-polgary-vs-terry-soh
 title: 'Finals: Mikael Polgary vs. Terry Soh'
 published: '2003-03-30'
 column_slug: event-coverage

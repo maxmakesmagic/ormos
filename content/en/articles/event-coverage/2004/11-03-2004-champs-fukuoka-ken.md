@@ -2,7 +2,6 @@
 id: rm0crewr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-fukuoka-ken
 title: '2004 Champs: Fukuoka-ken'
 published: '2004-11-03'
 column_slug: event-coverage

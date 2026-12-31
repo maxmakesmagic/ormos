@@ -2,7 +2,6 @@
 id: 4bg6grnc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-final-standings
 title: Round Final Standings
 published: '2008-08-03'
 column_slug: event-coverage

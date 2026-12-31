@@ -2,7 +2,6 @@
 id: gdetdac8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-4-standings
 title: Grand Prix New Jersey Round 4 Standings
 published: '2002-06-29'
 column_slug: event-coverage

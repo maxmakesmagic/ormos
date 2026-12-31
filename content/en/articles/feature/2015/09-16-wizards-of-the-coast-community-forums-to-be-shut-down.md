@@ -2,7 +2,6 @@
 id: mbxq0wbm
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-16-wizards-of-the-coast-community-forums-to-be-shut-down
 title: Wizards of the Coast Community Forums to be Shut Down
 published: '2015-09-16'
 column_slug: feature

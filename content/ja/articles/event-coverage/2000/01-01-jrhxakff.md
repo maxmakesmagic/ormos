@@ -2,7 +2,6 @@
 id: jrhxakff
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-jrhxakff
 title: 日本勢参戦チーム紹介
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r1ejsn5v
 kind: event
 lang: de
-path: /de/events/2015/ptori/round-16-results
 title: ROUND 16 RESULTS
 published: '2015-08-01'
 column_slug: null

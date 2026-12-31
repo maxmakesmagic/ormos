@@ -2,7 +2,6 @@
 id: afhvtqy9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-18-2011-gen-con-magic-event-schedule
 title: 2011 Gen Con Magic Event Schedule
 published: '2011-07-18'
 column_slug: event-coverage

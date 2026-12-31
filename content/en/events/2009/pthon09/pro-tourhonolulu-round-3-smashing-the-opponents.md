@@ -2,7 +2,6 @@
 id: tc5qyznx
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-3-smashing-the-opponents
 title: 'Pro Tour–Honolulu Round 3: Smashing the Opponents'
 published: '2009-06-05'
 column_slug: null

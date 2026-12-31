@@ -2,7 +2,6 @@
 id: xzhp5wtx
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-08-12'
 column_slug: null

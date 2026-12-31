@@ -2,7 +2,6 @@
 id: aqzvajgv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-2000-asia-pacific-championship-player-roster
 title: 2000 Asia Pacific Championship Player Roster
 published: '2000-01-01'
 column_slug: event-coverage

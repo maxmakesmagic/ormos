@@ -2,7 +2,6 @@
 id: zcwnb4tg
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-11-22'
 column_slug: null

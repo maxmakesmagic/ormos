@@ -2,7 +2,6 @@
 id: e83snaqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-14-pairings
 title: 'Grand-Prix Rotterdam: Round 14 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

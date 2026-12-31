@@ -2,7 +2,6 @@
 id: t42mnnym
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-05-join-the-time-spiral-remastered-launch-party-on-spelltable
 title: Join the Time Spiral Remastered Launch Party on Spelltable
 published: '2021-03-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qwkxnjfv
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-03-oath-of-the-gatewatch-rptq-tokyo
 title: Oath of the Gatewatch RPTQ Tokyo
 published: '2015-11-03'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: r3nf3hda
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/taisuke-ishii-steppes-all-over-the-competition
 title: Taisuke Ishii Steppes All Over the Competition
 published: null
 column_slug: event-coverage

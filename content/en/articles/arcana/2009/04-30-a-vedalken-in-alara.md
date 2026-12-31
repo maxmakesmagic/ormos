@@ -2,7 +2,6 @@
 id: 7edmwepz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-30-a-vedalken-in-alara
 title: A Vedalken in Alara
 published: '2009-04-30'
 column_slug: arcana

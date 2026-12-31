@@ -2,7 +2,6 @@
 id: 7ek80gra
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-10-28/pioneer-league
 title: Pioneer League
 published: '2021-10-28'
 column_slug: null

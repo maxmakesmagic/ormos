@@ -2,7 +2,6 @@
 id: rccvbw00
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-milan-2014-coverage-events
 title: GRAND PRIX MILAN 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

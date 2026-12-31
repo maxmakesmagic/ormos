@@ -2,7 +2,6 @@
 id: asr7z1n7
 kind: event
 lang: de
-path: /de/events/2007/gpmas07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

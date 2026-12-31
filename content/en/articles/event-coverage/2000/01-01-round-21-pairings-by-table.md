@@ -2,7 +2,6 @@
 id: wj6v75ng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-21-pairings-by-table
 title: Round 21 Pairings (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

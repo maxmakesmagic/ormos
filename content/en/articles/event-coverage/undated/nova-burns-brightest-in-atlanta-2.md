@@ -2,7 +2,6 @@
 id: jajbtm2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2
 title: Nova Burns Brightest in Atlanta!
 published: null
 column_slug: event-coverage

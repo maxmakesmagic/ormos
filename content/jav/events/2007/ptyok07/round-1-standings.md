@@ -2,7 +2,6 @@
 id: b746ktfm
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ef7a6tp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-2011-canada-national-championship-round-3-standings
 title: 2011 Canada National Championship - Round 3 Standings
 published: '2011-08-19'
 column_slug: event-coverage

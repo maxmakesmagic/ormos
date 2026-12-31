@@ -2,7 +2,6 @@
 id: q8zhtxh1
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-06-fate-reforged-clash-pack
 title: Fate Reforged Clash Pack
 published: '2015-01-06'
 column_slug: arcana

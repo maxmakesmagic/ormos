@@ -2,7 +2,6 @@
 id: 5hrf8p3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-10-all-time-mvps-ball-lightning
 title: 'All-Time MVPs: Ball Lightning'
 published: '2003-06-10'
 column_slug: event-coverage

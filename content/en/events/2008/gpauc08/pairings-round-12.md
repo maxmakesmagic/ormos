@@ -2,7 +2,6 @@
 id: p98ecj0c
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/pairings-round-12
 title: Pairings Round 12
 published: '2008-11-21'
 column_slug: null

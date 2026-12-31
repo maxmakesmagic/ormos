@@ -2,7 +2,6 @@
 id: 5g27pe9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/decklists-complete-decklists-a-f
 title: 'Decklists: Complete Decklists A-F'
 published: null
 column_slug: event-coverage

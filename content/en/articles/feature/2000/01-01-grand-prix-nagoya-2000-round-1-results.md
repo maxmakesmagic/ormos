@@ -2,7 +2,6 @@
 id: b6rh9g8b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-round-1-results
 title: Grand Prix-Nagoya 2000 Round 1 Results
 published: '2000-01-01'
 column_slug: feature

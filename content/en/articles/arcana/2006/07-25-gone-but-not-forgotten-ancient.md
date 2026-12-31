@@ -2,7 +2,6 @@
 id: 084sd14m
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-25-gone-but-not-forgotten-ancient
 title: Gone but not Forgotten Ancient
 published: '2006-07-25'
 column_slug: arcana

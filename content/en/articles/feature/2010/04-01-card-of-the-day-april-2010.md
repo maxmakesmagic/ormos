@@ -2,7 +2,6 @@
 id: b49pb706
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-01-card-of-the-day-april-2010
 title: Card of the Day - April, 2010
 published: '2010-04-01'
 column_slug: feature

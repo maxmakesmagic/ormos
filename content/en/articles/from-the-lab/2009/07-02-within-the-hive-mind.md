@@ -2,7 +2,6 @@
 id: wne0vz15
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/07-02-within-the-hive-mind
 title: Within the Hive Mind
 published: '2009-07-02'
 column_slug: from-the-lab

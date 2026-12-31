@@ -2,7 +2,6 @@
 id: n5vaa5yh
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-04-legends-product-images
 title: Legends product images
 published: '2002-03-04'
 column_slug: arcana

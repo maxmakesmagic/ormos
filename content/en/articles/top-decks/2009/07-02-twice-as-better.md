@@ -2,7 +2,6 @@
 id: p4sexj4b
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/07-02-twice-as-better
 title: Twice as Better
 published: '2009-07-02'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: j66q933c
 kind: event
 lang: en
-path: /en/events/2021/sealed-xln-block-regional-ptq-2018-04-08/sealed-xln-block-regional-ptq
 title: Sealed XLN Block Regional PTQ
 published: '2018-04-08'
 column_slug: null

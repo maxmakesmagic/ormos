@@ -2,7 +2,6 @@
 id: c9aavbg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-9-pairings
 title: Round 9 Pairings
 published: '2002-06-15'
 column_slug: event-coverage

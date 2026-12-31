@@ -2,7 +2,6 @@
 id: w7sc4mhw
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/sealed-deck-svend-geertsen
 title: 'Sealed Deck: Svend Geertsen'
 published: null
 column_slug: null

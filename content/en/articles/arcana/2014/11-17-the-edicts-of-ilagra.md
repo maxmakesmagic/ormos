@@ -2,7 +2,6 @@
 id: 7sysbjw4
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-17-the-edicts-of-ilagra
 title: The Edicts of Ilagra
 published: '2014-11-17'
 column_slug: arcana

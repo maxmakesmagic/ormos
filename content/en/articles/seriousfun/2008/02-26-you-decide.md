@@ -2,7 +2,6 @@
 id: 993bc6hx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/02-26-you-decide
 title: You Decide
 published: '2008-02-26'
 column_slug: seriousfun

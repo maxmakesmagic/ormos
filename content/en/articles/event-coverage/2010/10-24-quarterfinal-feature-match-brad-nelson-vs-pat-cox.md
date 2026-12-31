@@ -2,7 +2,6 @@
 id: wcw9zbcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-quarterfinal-feature-match-brad-nelson-vs-pat-cox
 title: Quarterfinal Feature Match – Brad Nelson vs. Pat Cox
 published: '2010-10-24'
 column_slug: event-coverage

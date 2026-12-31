@@ -2,7 +2,6 @@
 id: nja9hd62
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-11-results
 title: Round 11 Results
 published: '2018-05-30'
 column_slug: null

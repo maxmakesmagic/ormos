@@ -2,7 +2,6 @@
 id: xxr0fpfe
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-02-synergizing-standard-showdownin-graphics
 title: Synergizing Standard Showdown—in Graphics
 published: '2016-12-02'
 column_slug: feature

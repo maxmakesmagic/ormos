@@ -2,7 +2,6 @@
 id: qts88r2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-30-magic-online-championship-coverage-final-standings
 title: Magic Online Championship Coverage Final Standings
 published: '2014-03-30'
 column_slug: event-coverage

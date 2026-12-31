@@ -2,7 +2,6 @@
 id: 30hafg4v
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-18-round-8-results
 title: ROUND 8 RESULTS
 published: '2015-04-18'
 column_slug: event-coverage

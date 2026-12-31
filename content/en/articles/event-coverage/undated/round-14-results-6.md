@@ -2,7 +2,6 @@
 id: vzffch34
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-results-6
 title: Round 14 Results
 published: null
 column_slug: event-coverage

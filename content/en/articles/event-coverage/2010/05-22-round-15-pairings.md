@@ -2,7 +2,6 @@
 id: z7tbcrpg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-15-pairings
 title: Round 15 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1edb9a00
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-4-standings
 title: Round 4 Standings
 published: '2018-08-02'
 column_slug: null

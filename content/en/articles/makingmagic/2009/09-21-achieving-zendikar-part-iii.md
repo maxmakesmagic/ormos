@@ -2,7 +2,6 @@
 id: qjnrs7m0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/09-21-achieving-zendikar-part-iii
 title: Achieving Zendikar, Part III
 published: '2009-09-21'
 column_slug: makingmagic

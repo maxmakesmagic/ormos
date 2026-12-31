@@ -2,7 +2,6 @@
 id: svhnc081
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-week-in-review-august-410
 title: 'Week in Review: August 4–10'
 published: '2003-08-06'
 column_slug: event-coverage

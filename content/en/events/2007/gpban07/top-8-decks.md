@@ -2,7 +2,6 @@
 id: 71azmadk
 kind: event
 lang: en
-path: /en/events/2007/gpban07/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

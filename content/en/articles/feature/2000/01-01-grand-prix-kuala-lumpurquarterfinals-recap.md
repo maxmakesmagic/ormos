@@ -2,7 +2,6 @@
 id: 1986psrn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurquarterfinals-recap
 title: Grand Prix-Kuala LumpurQuarterfinals Recap
 published: '2000-01-01'
 column_slug: feature

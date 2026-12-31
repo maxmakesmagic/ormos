@@ -2,7 +2,6 @@
 id: b5vm2mbt
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-5-pairings
 title: Grand Prix Oakland Round 5 Pairings
 published: '2013-08-24'
 column_slug: null

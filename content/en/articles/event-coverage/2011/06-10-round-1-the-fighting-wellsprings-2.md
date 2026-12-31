@@ -2,7 +2,6 @@
 id: astb3ss4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-round-1-the-fighting-wellsprings-2
 title: 'Round 1: The Fighting... Wellsprings?'
 published: '2011-06-10'
 column_slug: event-coverage

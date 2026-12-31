@@ -2,7 +2,6 @@
 id: mms3ns0g
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/01-25-remembering-itaru-ishida
 title: Remembering Itaru Ishida
 published: '2013-01-25'
 column_slug: theweekthatwas

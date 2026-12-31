@@ -2,7 +2,6 @@
 id: f5m6akgx
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-31-grand-prix-taipei-byes
 title: Grand Prix Taipei Byes
 published: '2005-05-31'
 column_slug: feature

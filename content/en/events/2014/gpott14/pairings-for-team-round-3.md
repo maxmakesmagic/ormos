@@ -2,7 +2,6 @@
 id: tc0fv1zr
 kind: event
 lang: en
-path: /en/events/2014/gpott14/pairings-for-team-round-3
 title: Pairings for Team Round 3
 published: '2011-11-19'
 column_slug: null

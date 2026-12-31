@@ -2,7 +2,6 @@
 id: hc07rz2j
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2015/12-16-round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

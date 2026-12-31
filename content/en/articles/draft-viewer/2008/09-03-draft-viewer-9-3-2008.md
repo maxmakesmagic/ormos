@@ -2,7 +2,6 @@
 id: j2x23sbf
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2008/09-03-draft-viewer-9-3-2008
 title: 'Draft Viewer: 9/3/2008'
 published: '2008-09-03'
 column_slug: draft-viewer

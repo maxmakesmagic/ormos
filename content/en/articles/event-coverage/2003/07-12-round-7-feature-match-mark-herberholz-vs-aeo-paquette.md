@@ -2,7 +2,6 @@
 id: y6hwf0ps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-7-feature-match-mark-herberholz-vs-aeo-paquette
 title: 'Round 7 Feature Match: Mark Herberholz vs. Aeo Paquette'
 published: '2003-07-12'
 column_slug: event-coverage

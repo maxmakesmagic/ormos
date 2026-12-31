@@ -2,7 +2,6 @@
 id: rk068bkm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-4-results
 title: Round 4 Results
 published: '2008-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 72wd6jbp
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/06-07-magic-onlines-final-war-mark-events
 title: Magic Online's Final War Mark Events
 published: '2011-06-07'
 column_slug: magiconline

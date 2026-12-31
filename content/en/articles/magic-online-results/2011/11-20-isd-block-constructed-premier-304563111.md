@@ -2,7 +2,6 @@
 id: rm377w27
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-20-isd-block-constructed-premier-304563111
 title: 'ISD Block Constructed Premier #304563111'
 published: '2011-11-20'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 73r1fgj6
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/06-09-fable-of-tree-and-owl
 title: Fable of Tree and Owl
 published: '2015-06-09'
 column_slug: my-favorite-flavor

@@ -2,7 +2,6 @@
 id: pjbq7vse
 kind: event
 lang: en
-path: /en/events/2002/gpla02/sealed-deck-bob-maher-jr
 title: 'Sealed Deck: Bob Maher, Jr.'
 published: null
 column_slug: null

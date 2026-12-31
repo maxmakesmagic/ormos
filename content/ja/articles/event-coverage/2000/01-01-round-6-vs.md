@@ -2,7 +2,6 @@
 id: d0xzrmqz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-6-vs
 title: 'Round 6: 塩津龍馬 vs. 森 勝洋'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d61j1jgx
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/5-vs
 title: 'ラウンド 5: 鹿田暢亮 vs. 百瀬和之'
 published: null
 column_slug: null

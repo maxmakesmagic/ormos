@@ -2,7 +2,6 @@
 id: 9rdg2nez
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-guardian-games-portland-oregon
 title: 'Rise of the Eldrazi Game Day: Guardian Games, Portland, Oregon'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 38z3w609
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-10-results
 title: Round 10 Results
 published: '2006-05-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4mm80gz9
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2016-03-14/vintage-daily
 title: Vintage Daily
 published: '2016-03-14'
 column_slug: null

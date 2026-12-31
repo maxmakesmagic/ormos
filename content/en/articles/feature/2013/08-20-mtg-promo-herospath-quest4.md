@@ -2,7 +2,6 @@
 id: gx3f7mzg
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-20-mtg-promo-herospath-quest4
 title: mtg_promo_herospath_quest4
 published: '2013-08-20'
 column_slug: feature

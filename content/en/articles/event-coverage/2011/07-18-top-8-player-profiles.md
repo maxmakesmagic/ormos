@@ -2,7 +2,6 @@
 id: cpskbky0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-18-top-8-player-profiles
 title: Top 8 – Player Profiles
 published: '2011-07-18'
 column_slug: event-coverage

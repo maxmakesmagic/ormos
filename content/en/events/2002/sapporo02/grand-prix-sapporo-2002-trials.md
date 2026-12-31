@@ -2,7 +2,6 @@
 id: vzc6mgsk
 kind: event
 lang: en
-path: /en/events/2002/sapporo02/grand-prix-sapporo-2002-trials
 title: Grand Prix - Sapporo 2002 Trials
 published: null
 column_slug: null

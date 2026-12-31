@@ -2,7 +2,6 @@
 id: th64q24g
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-6-results-blue
 title: Round 6 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

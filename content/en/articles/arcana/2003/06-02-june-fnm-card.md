@@ -2,7 +2,6 @@
 id: 3vmspa60
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-02-june-fnm-card
 title: June FNM Card
 published: '2003-06-02'
 column_slug: arcana

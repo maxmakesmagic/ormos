@@ -2,7 +2,6 @@
 id: rz046a1x
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/10-27-you-down-with-o-t-t
 title: You Down with O-T-T?
 published: '2010-10-27'
 column_slug: savortheflavor

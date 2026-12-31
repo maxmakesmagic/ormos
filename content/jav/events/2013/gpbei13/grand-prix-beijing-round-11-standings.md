@@ -2,7 +2,6 @@
 id: yc0wymd2
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-11-standings
 title: Grand Prix Beijing Round 11 Standings
 published: '2013-05-12'
 column_slug: null

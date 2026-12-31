@@ -2,7 +2,6 @@
 id: ja0md5gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-grand-prix-los-angeles-top-8-decklists
 title: 'Grand-Prix Los Angeles: Top 8 Decklists'
 published: '2008-10-18'
 column_slug: event-coverage

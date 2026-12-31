@@ -2,7 +2,6 @@
 id: qm8b0e9a
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-magic-state-province-territory-island-champs-alberta
 title: '2004 Magic State/Province/ Territory/Island Champs: Alberta'
 published: null
 column_slug: null

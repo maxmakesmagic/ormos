@@ -2,7 +2,6 @@
 id: epfar5kv
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

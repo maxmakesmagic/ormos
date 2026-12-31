@@ -2,7 +2,6 @@
 id: 8rtdsxfn
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2012-08-17'
 column_slug: null

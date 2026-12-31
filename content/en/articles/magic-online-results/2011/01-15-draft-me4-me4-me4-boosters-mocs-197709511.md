@@ -2,7 +2,6 @@
 id: k2p5ywxq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-15-draft-me4-me4-me4-boosters-mocs-197709511
 title: 'Draft ME4 ME4 ME4 Boosters MOCS #197709511'
 published: '2011-01-15'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 38bf1p12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-martin-juza
 title: 'Player Profile: Martin Juza'
 published: '2012-08-26'
 column_slug: event-coverage

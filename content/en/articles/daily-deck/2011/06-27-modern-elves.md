@@ -2,7 +2,6 @@
 id: 5qpa9kxt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-27-modern-elves
 title: Modern Elves
 published: '2011-06-27'
 column_slug: daily-deck

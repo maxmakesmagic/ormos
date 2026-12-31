@@ -2,7 +2,6 @@
 id: bakqqky4
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/02-08-you-make-the-card-3-step-2-card-type
 title: You Make the Card 3 Step 2 - Card Type
 published: '2005-02-08'
 column_slug: youmakethecard3

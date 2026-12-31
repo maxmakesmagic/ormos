@@ -2,7 +2,6 @@
 id: dk5wyp27
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-round-14-pairings
 title: Grand Prix Lisbon 05 - Round 14 Pairings
 published: '2005-04-24'
 column_slug: event-coverage

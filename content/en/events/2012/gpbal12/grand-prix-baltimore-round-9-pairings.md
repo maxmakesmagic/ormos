@@ -2,7 +2,6 @@
 id: w1xb3q9y
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-9-pairings
 title: Grand Prix Baltimore Round 9 Pairings
 published: '2012-02-25'
 column_slug: null

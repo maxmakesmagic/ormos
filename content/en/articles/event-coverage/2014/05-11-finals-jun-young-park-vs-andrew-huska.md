@@ -2,7 +2,6 @@
 id: 3246by64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-finals-jun-young-park-vs-andrew-huska
 title: Finals -Jun Young Park vs. Andrew Huska
 published: '2014-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wanevsrk
 kind: event
 lang: es
-path: /es/events/2020/gpmc14/grand-prix-mexico-city-coverage-round-7-pairings
 title: Grand Prix Mexico City Coverage Round 7 Pairings
 published: '2014-02-15'
 column_slug: null

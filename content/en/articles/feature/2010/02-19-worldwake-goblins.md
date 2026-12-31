@@ -2,7 +2,6 @@
 id: y5wtbykz
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-19-worldwake-goblins
 title: Worldwake Goblins
 published: '2010-02-19'
 column_slug: feature

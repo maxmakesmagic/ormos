@@ -2,7 +2,6 @@
 id: ra14cmwn
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

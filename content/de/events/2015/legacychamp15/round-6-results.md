@@ -2,7 +2,6 @@
 id: tz4za626
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-08-22'
 column_slug: null

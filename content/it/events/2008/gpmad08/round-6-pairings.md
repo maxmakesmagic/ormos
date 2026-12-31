@@ -2,7 +2,6 @@
 id: jhz8whcd
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

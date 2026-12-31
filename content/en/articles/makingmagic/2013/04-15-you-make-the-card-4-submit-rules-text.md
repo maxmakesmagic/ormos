@@ -2,7 +2,6 @@
 id: dmd9f82a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-15-you-make-the-card-4-submit-rules-text
 title: You Make the Card 4 – Submit Rules Text
 published: '2013-04-15'
 column_slug: makingmagic

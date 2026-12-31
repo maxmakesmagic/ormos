@@ -2,7 +2,6 @@
 id: 9szbtmjc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-sideboard-ptyok03-introja
 title: sideboard_ptyok03_introja
 published: '2003-05-09'
 column_slug: event-coverage

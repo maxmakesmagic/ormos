@@ -2,7 +2,6 @@
 id: f1gqgf84
 kind: article
 lang: en
-path: /en/articles/announcements/2023/04-24-secret-lair-artist-series-alayna-danner-statement
 title: 'Secret Lair Artist Series: Alayna Danner Statement'
 published: '2023-04-24'
 column_slug: announcements

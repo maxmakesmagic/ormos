@@ -2,7 +2,6 @@
 id: k28v0w6m
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/07-16-bounce-is-the-new-black
 title: Bounce is the New Black
 published: '2014-07-16'
 column_slug: limitedinformation

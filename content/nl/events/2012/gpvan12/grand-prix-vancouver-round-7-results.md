@@ -2,7 +2,6 @@
 id: t0qcee3r
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-7-results
 title: Grand Prix Vancouver Round 7 Results
 published: '2012-06-23'
 column_slug: null

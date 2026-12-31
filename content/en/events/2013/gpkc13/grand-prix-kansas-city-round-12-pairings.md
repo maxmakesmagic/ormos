@@ -2,7 +2,6 @@
 id: qckt59n7
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-12-pairings
 title: Grand Prix Kansas City Round 12 Pairings
 published: '2013-07-07'
 column_slug: null

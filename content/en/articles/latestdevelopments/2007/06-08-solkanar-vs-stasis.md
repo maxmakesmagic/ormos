@@ -2,7 +2,6 @@
 id: 0mnqjbdt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/06-08-solkanar-vs-stasis
 title: Sol'kanar vs. Stasis
 published: '2007-06-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: jaytpw9v
 kind: deck
 lang: en
-path: /en/decks/grand-prix-providence-2018-9-16-decklists-jaytpw9v
 title: Grand Prix Providence 2018 9-16 Decklists
 published: 2018-08-20
 event_code: null

@@ -2,7 +2,6 @@
 id: jtya1myz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-top-8-draft-mattias-jorstedt
 title: 'Top 8 Draft: Mattias Jorstedt'
 published: '2002-03-05'
 column_slug: event-coverage

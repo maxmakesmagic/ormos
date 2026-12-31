@@ -2,7 +2,6 @@
 id: mssw9tbd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-19-erayoffinity
 title: Erayoffinity
 published: '2011-09-19'
 column_slug: daily-deck

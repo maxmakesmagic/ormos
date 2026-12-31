@@ -2,7 +2,6 @@
 id: 45eccyer
 kind: event
 lang: en
-path: /en/events/2013/ptthe/finals-masterclass
 title: 'Finals: Masterclass'
 published: '2013-10-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v1ryw2zj
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-02-deathly-dominion
 title: DEATHLY DOMINION
 published: '2014-10-02'
 column_slug: decks

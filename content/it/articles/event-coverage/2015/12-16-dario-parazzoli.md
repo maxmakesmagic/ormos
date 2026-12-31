@@ -2,7 +2,6 @@
 id: skg676kv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-dario-parazzoli
 title: Dario Parazzoli
 published: '2015-12-16'
 column_slug: event-coverage

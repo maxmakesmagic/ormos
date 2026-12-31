@@ -2,7 +2,6 @@
 id: 2ad1hhmh
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/04-29-choices-in-the-new-alara
 title: Choices in the New Alara
 published: '2009-04-29'
 column_slug: savortheflavor

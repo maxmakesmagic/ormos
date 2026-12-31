@@ -2,7 +2,6 @@
 id: bkvt60xb
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-bkvt60xb
 title: Top 8 Decklists
 published: 2019-04-27
 event_code: null

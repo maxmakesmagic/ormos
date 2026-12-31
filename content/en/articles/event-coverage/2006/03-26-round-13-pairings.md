@@ -2,7 +2,6 @@
 id: m8vtqtb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-13-pairings
 title: Round 13 Pairings
 published: '2006-03-26'
 column_slug: event-coverage

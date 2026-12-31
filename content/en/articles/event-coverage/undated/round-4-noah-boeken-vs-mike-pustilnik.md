@@ -2,7 +2,6 @@
 id: gwz92x8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-noah-boeken-vs-mike-pustilnik
 title: 'Round 4: Noah Boeken vs. Mike Pustilnik'
 published: null
 column_slug: event-coverage

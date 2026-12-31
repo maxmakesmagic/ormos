@@ -2,7 +2,6 @@
 id: p36bpd1n
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-introduction-to-tempo
 title: Introduction to Tempo
 published: '2013-12-03'
 column_slug: feature

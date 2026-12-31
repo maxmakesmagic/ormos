@@ -2,7 +2,6 @@
 id: q2dy3gy6
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-01-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qy7yrzek
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-1-pairings-by-player
 title: Round 1 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

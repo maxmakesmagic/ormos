@@ -2,7 +2,6 @@
 id: rknk06tg
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-9-results
 title: Round 9 Results
 published: '2018-01-25'
 column_slug: null

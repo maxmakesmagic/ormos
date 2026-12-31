@@ -2,7 +2,6 @@
 id: 92czap8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-20-elijah-pollock-canada-vs-jussi-perala-finland
 title: 'Round 20: Elijah Pollock (Canada) vs. Jussi Perälä (Finland)'
 published: '2000-01-01'
 column_slug: event-coverage

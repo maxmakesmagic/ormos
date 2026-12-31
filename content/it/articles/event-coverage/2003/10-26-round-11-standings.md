@@ -2,7 +2,6 @@
 id: 8vw37xjn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-26-round-11-standings
 title: Round 11 Standings
 published: '2003-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jmtka8e8
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-23-revamped-premier-play-coming-in-2012
 title: Revamped Premier Play Coming in 2012
 published: '2011-12-23'
 column_slug: feature

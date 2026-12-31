@@ -2,7 +2,6 @@
 id: hgqdm8bn
 kind: article
 lang: en
-path: /en/articles/announcements/2018/09-20-guilds-of-ravnica-planeswalker-decklists
 title: Guilds of Ravnica Planeswalker Decklists
 published: '2018-09-20'
 column_slug: announcements

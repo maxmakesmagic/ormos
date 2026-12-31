@@ -2,7 +2,6 @@
 id: 929350j5
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-round-1-results
 title: Round 1 Results
 published: '2013-11-02'
 column_slug: feature

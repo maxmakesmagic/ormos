@@ -2,7 +2,6 @@
 id: j3hvx0h9
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/top-4-teams-of-grand-prix-santa-clara-2018
 title: Top 4 Teams of Grand Prix Santa Clara 2018
 published: '2018-01-08'
 column_slug: null

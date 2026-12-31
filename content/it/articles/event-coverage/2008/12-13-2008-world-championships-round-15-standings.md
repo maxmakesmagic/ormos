@@ -2,7 +2,6 @@
 id: 2yjzxh80
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-13-2008-world-championships-round-15-standings
 title: '2008 World Championships: Round 15 Standings'
 published: '2008-12-13'
 column_slug: event-coverage

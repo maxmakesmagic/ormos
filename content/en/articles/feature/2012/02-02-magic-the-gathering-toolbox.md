@@ -2,7 +2,6 @@
 id: dr77j2fk
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-02-magic-the-gathering-toolbox
 title: 'Magic: The Gathering Toolbox'
 published: '2012-02-02'
 column_slug: feature

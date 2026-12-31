@@ -2,7 +2,6 @@
 id: e0j98h92
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-2-results-blue-bracket
 title: Round 2 Results (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

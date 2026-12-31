@@ -2,7 +2,6 @@
 id: z20vd0m6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/04-19-deck-drafting-debunked
 title: Deck Drafting Debunked
 published: '2005-04-19'
 column_slug: limitedinformation

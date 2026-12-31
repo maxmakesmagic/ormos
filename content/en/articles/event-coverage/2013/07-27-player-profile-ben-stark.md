@@ -2,7 +2,6 @@
 id: h3p1gxe5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-ben-stark
 title: 'Player Profile: Ben Stark'
 published: '2013-07-27'
 column_slug: event-coverage

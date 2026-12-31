@@ -2,7 +2,6 @@
 id: tn5kgd8y
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/03-08-legendary-difficulties
 title: Legendary Difficulties
 published: '2002-03-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: pndab9gd
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3h76bprh
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

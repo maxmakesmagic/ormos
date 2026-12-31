@@ -2,7 +2,6 @@
 id: w4ys54sy
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/11-16-aggro-control-combomodern-style
 title: Aggro, Control, Combo—Modern Style!
 published: '2015-11-16'
 column_slug: reconstructed

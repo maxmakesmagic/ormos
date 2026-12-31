@@ -2,7 +2,6 @@
 id: t8d7h8pb
 kind: event
 lang: en
-path: /en/events/2017/gpkyo17/fact-sheet-grand-prix-kyoto-2017
 title: FACT SHEET GRAND PRIX KYOTO 2017
 published: null
 column_slug: null

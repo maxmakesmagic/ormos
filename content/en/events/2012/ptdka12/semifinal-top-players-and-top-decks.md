@@ -2,7 +2,6 @@
 id: 5je0w835
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/semifinal-top-players-and-top-decks
 title: Semifinal Top Players and Top Decks
 published: '2012-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4sxr9mxb
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-03-pro-tour-magic-origins-a-photo-essay
 title: 'Pro Tour Magic Origins: A Photo Essay'
 published: '2015-08-03'
 column_slug: arcana

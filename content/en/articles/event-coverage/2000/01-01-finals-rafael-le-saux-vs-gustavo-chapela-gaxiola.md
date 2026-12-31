@@ -2,7 +2,6 @@
 id: dzcj4v3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-rafael-le-saux-vs-gustavo-chapela-gaxiola
 title: Finals - Rafael Le Saux vs. Gustavo Chapela Gaxiola
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d96394qv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

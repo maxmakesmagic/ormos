@@ -2,7 +2,6 @@
 id: h9w9bft6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/01-05-building-on-a-budget-vaultatog
 title: Building On A Budget - Vaultatog
 published: '2004-01-05'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 62evbm1m
 kind: event
 lang: it
-path: /it/events/2012/tpc12/coveritlive-feature-quick-hits-favorite-ravnica-guild
 title: 'CoverItLive Feature Quick Hits: Favorite Ravnica guild'
 published: '2012-08-29'
 column_slug: null

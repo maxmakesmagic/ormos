@@ -2,7 +2,6 @@
 id: kgzx3gkp
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-03-mirrodin-besieged
 title: Mirrodin Besieged
 published: '2010-11-03'
 column_slug: feature

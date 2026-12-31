@@ -2,7 +2,6 @@
 id: wg2z6562
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-09-2011-us-national-champ
 title: 2011 US National Champ
 published: '2011-08-09'
 column_slug: feature

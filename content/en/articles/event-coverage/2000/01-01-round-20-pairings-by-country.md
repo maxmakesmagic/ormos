@@ -2,7 +2,6 @@
 id: 7jqrg5ny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-20-pairings-by-country
 title: Round 20 Pairings (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

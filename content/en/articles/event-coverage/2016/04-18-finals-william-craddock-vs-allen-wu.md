@@ -2,7 +2,6 @@
 id: 3jpqh1hs
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/04-18-finals-william-craddock-vs-allen-wu
 title: 'Finals: William Craddock vs. Allen Wu'
 published: '2016-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pmx792zb
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-07-18'
 column_slug: null

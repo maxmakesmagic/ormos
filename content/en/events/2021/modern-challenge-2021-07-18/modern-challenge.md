@@ -2,7 +2,6 @@
 id: gsx1ez2a
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-07-18/modern-challenge
 title: Modern Challenge
 published: '2021-07-18'
 column_slug: null

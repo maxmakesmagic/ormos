@@ -2,7 +2,6 @@
 id: ebr5b35v
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-09-mtg-arena-announcements-march-9-2022
 title: MTG Arena Announcements, March 9, 2022
 published: '2022-03-09'
 column_slug: mtg-arena

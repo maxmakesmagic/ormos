@@ -2,7 +2,6 @@
 id: y0ab5ejb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-29-modern-mastery-part-two
 title: Modern Mastery, Part Two
 published: '2013-05-29'
 column_slug: limitedinformation

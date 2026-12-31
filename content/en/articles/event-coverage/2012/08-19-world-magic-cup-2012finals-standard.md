@@ -2,7 +2,6 @@
 id: 9sbdxtnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-world-magic-cup-2012finals-standard
 title: World Magic Cup 2012Finals Standard
 published: '2012-08-19'
 column_slug: event-coverage

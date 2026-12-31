@@ -2,7 +2,6 @@
 id: mh0bjeh5
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/08-26-peasants-creatures-and-wacky-hats
 title: Peasants, Creatures, and Wacky Hats
 published: '2004-08-26'
 column_slug: houseofcards

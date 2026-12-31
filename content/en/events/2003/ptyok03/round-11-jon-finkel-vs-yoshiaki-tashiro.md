@@ -2,7 +2,6 @@
 id: zw8abnc8
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-11-jon-finkel-vs-yoshiaki-tashiro
 title: 'Round 11: Jon Finkel vs. Yoshiaki Tashiro'
 published: null
 column_slug: null

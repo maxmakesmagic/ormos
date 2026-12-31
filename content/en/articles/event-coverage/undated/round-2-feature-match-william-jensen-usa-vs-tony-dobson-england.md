@@ -2,7 +2,6 @@
 id: sykz2f4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-william-jensen-usa-vs-tony-dobson-england
 title: 'Round 2 Feature Match: William Jensen (USA) vs. Tony Dobson (England)'
 published: null
 column_slug: event-coverage

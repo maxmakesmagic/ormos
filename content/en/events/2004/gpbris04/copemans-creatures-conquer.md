@@ -2,7 +2,6 @@
 id: x1p59837
 kind: event
 lang: en
-path: /en/events/2004/gpbris04/copemans-creatures-conquer
 title: Copeman's Creatures Conquer
 published: null
 column_slug: null

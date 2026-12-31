@@ -2,7 +2,6 @@
 id: 400rbn45
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-masters-1-vs-david-jafari
 title: 'Masters ラウンド 1: 藤田剛史 vs. David Jafari'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a5gav5xa
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-25-round-14-pairings-2
 title: Round 14 Pairings
 published: '2015-10-25'
 column_slug: event-coverage

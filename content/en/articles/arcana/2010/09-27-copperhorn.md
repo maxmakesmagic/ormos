@@ -2,7 +2,6 @@
 id: 6px8hpy9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-27-copperhorn
 title: Copperhorn
 published: '2010-09-27'
 column_slug: arcana

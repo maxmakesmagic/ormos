@@ -2,7 +2,6 @@
 id: 0vb8akw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-20-grand-prix-bilbao-round-11-results
 title: Grand Prix Bilbao Round 11 Results
 published: '2013-01-20'
 column_slug: event-coverage

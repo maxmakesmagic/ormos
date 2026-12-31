@@ -2,7 +2,6 @@
 id: 0j992gss
 kind: article
 lang: en
-path: /en/articles/rules-update/2002/10-18-october-rulings-and-errata
 title: October Rulings and Errata
 published: '2002-10-18'
 column_slug: rules-update

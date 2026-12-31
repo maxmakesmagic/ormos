@@ -2,7 +2,6 @@
 id: ryxtez55
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-06-22/vintage-challenge
 title: Vintage Challenge
 published: '2020-06-22'
 column_slug: null

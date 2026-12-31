@@ -2,7 +2,6 @@
 id: xy0sxjf3
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/feature-match-2-brian-kibler-vs-dirk-baberowski
 title: 'Feature Match ラウンド 2: Brian Kibler vs. Dirk Baberowski'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 09krchbz
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-9-pairings-jeskai
 title: ROUND 9 PAIRINGS - JESKAI
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h033rebq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-12-pairings
 title: Grand Prix Beijing Round 12 Pairings
 published: '2013-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h0xbhb0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-2002-grand-prix-sao-paulo-coverage
 title: 2002 Grand Prix Sao Paulo Coverage
 published: '2002-07-13'
 column_slug: event-coverage

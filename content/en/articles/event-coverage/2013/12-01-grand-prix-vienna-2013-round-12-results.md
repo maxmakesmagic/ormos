@@ -2,7 +2,6 @@
 id: 4nqtxmyc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-grand-prix-vienna-2013-round-12-results
 title: Grand Prix Vienna 2013 Round 12 Results
 published: '2013-12-01'
 column_slug: event-coverage

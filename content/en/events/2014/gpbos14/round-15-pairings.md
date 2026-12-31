@@ -2,7 +2,6 @@
 id: 8sv1ydkd
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-07-27'
 column_slug: null

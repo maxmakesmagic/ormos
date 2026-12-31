@@ -2,7 +2,6 @@
 id: g5fachbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-satoshi-nakamura-vs-michihisa-onoda
 title: 'Round 6: Satoshi Nakamura vs. Michihisa Onoda'
 published: '2015-09-02'
 column_slug: event-coverage

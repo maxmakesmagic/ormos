@@ -2,7 +2,6 @@
 id: p1xjde5m
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-feature-match-www-alphabetaunlimited-com-vs-two-men-and-a-baby
 title: 'Round 8 Feature Match: www.alphabetaunlimited.com vs. Two men and a baby'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: p38b03va
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-10-results
 title: Grand Prix Bangkok Round 10 Results
 published: '2013-06-23'
 column_slug: null

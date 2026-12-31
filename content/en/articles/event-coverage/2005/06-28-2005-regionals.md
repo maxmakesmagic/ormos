@@ -2,7 +2,6 @@
 id: 0ch8ea3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-28-2005-regionals
 title: 2005 Regionals
 published: '2005-06-28'
 column_slug: event-coverage

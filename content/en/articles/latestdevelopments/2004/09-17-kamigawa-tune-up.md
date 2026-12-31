@@ -2,7 +2,6 @@
 id: 2016addy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/09-17-kamigawa-tune-up
 title: Kamigawa Tune-up
 published: '2004-09-17'
 column_slug: latestdevelopments

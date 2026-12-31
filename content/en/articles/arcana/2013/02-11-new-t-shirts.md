@@ -2,7 +2,6 @@
 id: 8dq1j195
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-11-new-t-shirts
 title: New T-Shirts!
 published: '2013-02-11'
 column_slug: arcana

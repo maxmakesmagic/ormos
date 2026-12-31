@@ -2,7 +2,6 @@
 id: bjetb91z
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/08-23-the-onslaught-top-slot-okay-slots
 title: The Onslaught Top Slot... Okay, Slots
 published: '2007-08-23'
 column_slug: swimmingwithsharks

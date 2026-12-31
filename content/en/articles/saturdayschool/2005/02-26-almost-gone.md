@@ -2,7 +2,6 @@
 id: 5smw8p4t
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/02-26-almost-gone
 title: Almost Gone
 published: '2005-02-26'
 column_slug: saturdayschool

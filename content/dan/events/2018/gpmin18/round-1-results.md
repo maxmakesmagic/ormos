@@ -2,7 +2,6 @@
 id: w35x9ket
 kind: event
 lang: dan
-path: /dan/events/2018/gpmin18/round-1-results
 title: Round 1 Results
 published: '2018-07-26'
 column_slug: null

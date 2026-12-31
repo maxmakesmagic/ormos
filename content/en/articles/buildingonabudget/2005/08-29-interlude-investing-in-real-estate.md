@@ -2,7 +2,6 @@
 id: ntfzw4zs
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/08-29-interlude-investing-in-real-estate
 title: 'Interlude: Investing in Real Estate'
 published: '2005-08-29'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 9p8f1se0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-3-jin-okamoto-vs-justin-gary
 title: 'Round 3: Jin Okamoto vs. Justin Gary'
 published: '2003-08-06'
 column_slug: event-coverage

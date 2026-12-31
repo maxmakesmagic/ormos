@@ -2,7 +2,6 @@
 id: h9mpf9ec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-5-results
 title: Round 5 Results
 published: '2003-10-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: arszjyc8
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-preview
 title: 'Video Feature: Preview'
 published: '2013-02-14'
 column_slug: null

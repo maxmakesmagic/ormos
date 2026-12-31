@@ -2,7 +2,6 @@
 id: v2rt12g2
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/04-18-mtg-arena-development-dominaria-and-events-coming-soon
 title: 'MTG Arena Development: Dominaria and Events Coming Soon!'
 published: '2018-04-18'
 column_slug: mtg-arena

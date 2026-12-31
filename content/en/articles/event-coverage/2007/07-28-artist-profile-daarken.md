@@ -2,7 +2,6 @@
 id: q6d29eqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-artist-profile-daarken
 title: 'Artist Profile: Daarken'
 published: '2007-07-28'
 column_slug: event-coverage

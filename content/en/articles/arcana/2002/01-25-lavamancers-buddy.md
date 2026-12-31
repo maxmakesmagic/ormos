@@ -2,7 +2,6 @@
 id: xnha9v7n
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-25-lavamancers-buddy
 title: Lavamancer's Buddy
 published: '2002-01-25'
 column_slug: arcana

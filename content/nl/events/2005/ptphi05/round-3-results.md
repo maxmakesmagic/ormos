@@ -2,7 +2,6 @@
 id: rbdab4sc
 kind: event
 lang: nl
-path: /nl/events/2005/ptphi05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

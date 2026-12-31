@@ -2,7 +2,6 @@
 id: qzrwqets
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-6-vs
 title: 'Round 6: 諸藤 拓馬(福岡) vs. 三原 槙仁(千葉)'
 published: '2012-06-23'
 column_slug: event-coverage

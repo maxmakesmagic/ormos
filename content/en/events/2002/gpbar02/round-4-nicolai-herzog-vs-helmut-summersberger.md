@@ -2,7 +2,6 @@
 id: edwv9r3c
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-4-nicolai-herzog-vs-helmut-summersberger
 title: 'Round 4: Nicolaï Herzog vs. Helmut Summersberger'
 published: null
 column_slug: null

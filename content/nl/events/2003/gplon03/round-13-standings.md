@@ -2,7 +2,6 @@
 id: paq0kbd5
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

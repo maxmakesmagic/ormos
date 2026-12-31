@@ -2,7 +2,6 @@
 id: tw3k8se2
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-xtreme-games-lindenhurst-illinois
 title: 'Scars of Mirrodin Game Day: Xtreme Games, Lindenhurst, Illinois'
 published: null
 column_slug: null

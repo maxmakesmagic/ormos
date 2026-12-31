@@ -2,7 +2,6 @@
 id: gq3nt206
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-10-gabriel-nassif-enchantress
 title: Gabriel Nassif - Enchantress
 published: '2014-06-10'
 column_slug: decks

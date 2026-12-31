@@ -2,7 +2,6 @@
 id: j68vxxpx
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/11-19-mercy
 title: Mercy
 published: '2014-11-19'
 column_slug: magic-story

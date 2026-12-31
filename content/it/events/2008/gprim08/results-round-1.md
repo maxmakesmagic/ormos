@@ -2,7 +2,6 @@
 id: xkd5hr18
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-1
 title: Results Round 1
 published: '2008-09-13'
 column_slug: null

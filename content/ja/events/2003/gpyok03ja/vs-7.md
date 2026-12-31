@@ -2,7 +2,6 @@
 id: kcwx55d4
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-7
 title: 'ジュニア選手権決勝: 道場遼大 vs. 内山正裕'
 published: null
 column_slug: null

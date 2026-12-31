@@ -2,7 +2,6 @@
 id: j1k2ja56
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-13-standings
 title: 'Round 13: Standings'
 published: '2006-02-19'
 column_slug: event-coverage

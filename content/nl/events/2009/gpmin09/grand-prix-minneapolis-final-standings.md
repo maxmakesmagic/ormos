@@ -2,7 +2,6 @@
 id: 00ej3fhp
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-final-standings
 title: 'Grand Prix Minneapolis: Final Standings'
 published: '2009-11-15'
 column_slug: null

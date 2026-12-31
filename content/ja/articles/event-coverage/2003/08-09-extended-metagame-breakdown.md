@@ -2,7 +2,6 @@
 id: 4xzwcavm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-09-extended-metagame-breakdown
 title: Extended Metagame Breakdown
 published: '2003-08-09'
 column_slug: event-coverage

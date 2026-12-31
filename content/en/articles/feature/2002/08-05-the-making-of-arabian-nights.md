@@ -2,7 +2,6 @@
 id: sj66bzn1
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-05-the-making-of-arabian-nights
 title: The Making of Arabian Nights
 published: '2002-08-05'
 column_slug: feature

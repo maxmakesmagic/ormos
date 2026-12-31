@@ -2,7 +2,6 @@
 id: c6wbsg7t
 kind: event
 lang: ind
-path: /ind/events/2006/gpmani06/round-11-pods
 title: Round 11 Pods
 published: null
 column_slug: null

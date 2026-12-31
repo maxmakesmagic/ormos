@@ -2,7 +2,6 @@
 id: 19c1qgkm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-6-pairings
 title: Round 6 Pairings
 published: '2006-08-19'
 column_slug: event-coverage

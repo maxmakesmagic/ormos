@@ -2,7 +2,6 @@
 id: ph2ttngz
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2015-12-29/legacy-daily
 title: Legacy Daily
 published: '2015-12-29'
 column_slug: null

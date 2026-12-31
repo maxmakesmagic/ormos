@@ -2,7 +2,6 @@
 id: b0e8f3ab
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/12-09-the-legion-of-beatdown
 title: The Legion of Beatdown
 published: '2005-12-09'
 column_slug: latestdevelopments

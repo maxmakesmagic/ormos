@@ -2,7 +2,6 @@
 id: 3bqq0mra
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-17-round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

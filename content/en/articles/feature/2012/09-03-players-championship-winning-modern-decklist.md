@@ -2,7 +2,6 @@
 id: 2xhes6e5
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-03-players-championship-winning-modern-decklist
 title: 'Players Championship: Winning Modern Decklist'
 published: '2012-09-03'
 column_slug: feature

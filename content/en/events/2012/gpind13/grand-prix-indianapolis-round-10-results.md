@@ -2,7 +2,6 @@
 id: 2wghe67y
 kind: event
 lang: en
-path: /en/events/2012/gpind13/grand-prix-indianapolis-round-10-results
 title: Grand Prix Indianapolis Round 10 Results
 published: '2012-12-23'
 column_slug: null

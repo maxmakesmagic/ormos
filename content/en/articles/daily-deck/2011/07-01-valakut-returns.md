@@ -2,7 +2,6 @@
 id: 53yxhtx6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-01-valakut-returns
 title: Valakut Returns
 published: '2011-07-01'
 column_slug: daily-deck

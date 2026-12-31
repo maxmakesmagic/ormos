@@ -2,7 +2,6 @@
 id: mnkmnc77
 kind: event
 lang: de
-path: /de/events/2006/gpbarc06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

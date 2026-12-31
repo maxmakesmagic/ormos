@@ -2,7 +2,6 @@
 id: peqe25n3
 kind: event
 lang: en
-path: /en/events/2011/paris11-format/pro-tour-paris-2011-event-information
 title: Pro Tour Paris 2011 Event Information
 published: null
 column_slug: null

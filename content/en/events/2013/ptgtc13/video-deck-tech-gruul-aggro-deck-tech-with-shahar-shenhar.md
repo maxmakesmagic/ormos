@@ -2,7 +2,6 @@
 id: sxny7bmf
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-deck-tech-gruul-aggro-deck-tech-with-shahar-shenhar
 title: 'Video Deck Tech: ''Gruul Aggro'' Deck Tech with Shahar Shenhar'
 published: '2013-02-16'
 column_slug: null

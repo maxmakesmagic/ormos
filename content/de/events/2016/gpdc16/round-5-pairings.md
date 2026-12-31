@@ -2,7 +2,6 @@
 id: gba2byh0
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8zjyr3y0
 kind: deck
 lang: en
-path: /en/decks/18-20-match-point-decklists-8zjyr3y0
 title: 18-20 Match Point Decklists
 published: 2018-11-11
 event_code: null

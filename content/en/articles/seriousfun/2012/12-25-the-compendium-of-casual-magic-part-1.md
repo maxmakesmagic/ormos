@@ -2,7 +2,6 @@
 id: c0b8mr6a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/12-25-the-compendium-of-casual-magic-part-1
 title: The Compendium of Casual Magic, Part 1
 published: '2012-12-25'
 column_slug: seriousfun

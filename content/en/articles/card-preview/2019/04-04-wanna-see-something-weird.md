@@ -2,7 +2,6 @@
 id: d7k95smc
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-04-wanna-see-something-weird
 title: Wanna See Something Weird?
 published: '2019-04-04'
 column_slug: card-preview

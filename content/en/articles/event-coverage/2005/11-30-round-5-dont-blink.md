@@ -2,7 +2,6 @@
 id: z3n4f0d5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-5-dont-blink
 title: 'Round 5: Don''t Blink'
 published: '2005-11-30'
 column_slug: event-coverage

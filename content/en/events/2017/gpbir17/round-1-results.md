@@ -2,7 +2,6 @@
 id: 1nqtzx2b
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-08-12'
 column_slug: null

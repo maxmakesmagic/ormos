@@ -2,7 +2,6 @@
 id: v9ybbv55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: '2006-03-04'
 column_slug: event-coverage

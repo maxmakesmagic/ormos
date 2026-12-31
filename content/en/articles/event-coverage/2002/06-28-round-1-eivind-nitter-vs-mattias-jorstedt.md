@@ -2,7 +2,6 @@
 id: a3v99g7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-1-eivind-nitter-vs-mattias-jorstedt
 title: 'Round 1: Eivind Nitter vs. Mattias Jorstedt'
 published: '2002-06-28'
 column_slug: event-coverage

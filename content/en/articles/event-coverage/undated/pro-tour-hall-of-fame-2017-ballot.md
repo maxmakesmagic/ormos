@@ -2,7 +2,6 @@
 id: qtsey3k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2017-ballot
 title: Pro Tour Hall of Fame 2017 Ballot
 published: null
 column_slug: event-coverage

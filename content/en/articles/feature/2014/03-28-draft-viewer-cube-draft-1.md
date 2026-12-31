@@ -2,7 +2,6 @@
 id: 02zjancj
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-draft-viewer-cube-draft-1
 title: 'DRAFT VIEWER: CUBE DRAFT 1'
 published: '2014-03-28'
 column_slug: feature

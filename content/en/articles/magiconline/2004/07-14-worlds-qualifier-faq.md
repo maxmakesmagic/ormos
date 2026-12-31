@@ -2,7 +2,6 @@
 id: qydj7ys3
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/07-14-worlds-qualifier-faq
 title: Worlds Qualifier FAQ
 published: '2004-07-14'
 column_slug: magiconline

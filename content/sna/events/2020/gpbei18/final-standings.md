@@ -2,7 +2,6 @@
 id: hw2hygb5
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/final-standings
 title: Final Standings
 published: '2018-05-07'
 column_slug: null

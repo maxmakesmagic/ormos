@@ -2,7 +2,6 @@
 id: jy8srv38
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-8-standings
 title: Round 8 Standings
 published: '2015-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s6meqn2n
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-13
 title: Standings Round 13
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zb2khb0a
 kind: event
 lang: de
-path: /de/events/2002/gptam02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

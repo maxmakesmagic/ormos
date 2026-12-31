@@ -2,7 +2,6 @@
 id: 5w4megwp
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-05-15/pauper-challenge
 title: Pauper Challenge
 published: '2022-05-15'
 column_slug: null

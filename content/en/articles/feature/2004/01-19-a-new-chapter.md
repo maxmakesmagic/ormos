@@ -2,7 +2,6 @@
 id: r4s8s54w
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-19-a-new-chapter
 title: A New Chapter
 published: '2004-01-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 55ej13fs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-3-pairings
 title: Magic World Championship Round 3 Pairings
 published: '2013-07-31'
 column_slug: event-coverage

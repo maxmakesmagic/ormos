@@ -2,7 +2,6 @@
 id: mwnt134z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-24-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2012-07-24'
 column_slug: event-coverage

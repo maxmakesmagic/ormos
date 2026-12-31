@@ -2,7 +2,6 @@
 id: 5f40pgk5
 kind: event
 lang: en
-path: /en/events/2014/cincinnati14/grand-prix-cincinnati-event-information
 title: Grand Prix Cincinnati Event Information
 published: null
 column_slug: null

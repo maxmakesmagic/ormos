@@ -2,7 +2,6 @@
 id: gj5g0av5
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-14-the-dominarian-roots-of-masters-25
 title: The Dominarian Roots of Masters 25
 published: '2018-03-14'
 column_slug: feature

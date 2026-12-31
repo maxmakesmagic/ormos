@@ -2,7 +2,6 @@
 id: p65r1sbz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-quarterfinals-gerardo-godinez-vs-andres-hojman
 title: 'Quarterfinals: Gerardo Godinez vs. Andres Hojman'
 published: '2000-01-01'
 column_slug: event-coverage

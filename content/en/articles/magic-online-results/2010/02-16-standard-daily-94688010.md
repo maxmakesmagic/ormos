@@ -2,7 +2,6 @@
 id: cztz0a9r
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-16-standard-daily-94688010
 title: 'Standard Daily #94688010'
 published: '2010-02-16'
 column_slug: magic-online-results

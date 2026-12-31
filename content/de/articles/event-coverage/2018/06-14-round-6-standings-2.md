@@ -2,7 +2,6 @@
 id: mw5qdd6p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-6-standings-2
 title: Round 6 Standings
 published: '2018-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wptvax11
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-05-16'
 column_slug: null

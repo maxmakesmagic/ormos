@@ -2,7 +2,6 @@
 id: 9kzvrvcr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-16-grand-prix-moscow-winning-decklist
 title: Grand Prix Moscow Winning Decklist
 published: '2014-06-16'
 column_slug: daily-deck

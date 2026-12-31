@@ -2,7 +2,6 @@
 id: nxr8zsws
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-25-elves-in-extended
 title: Elves in Extended
 published: '2010-01-25'
 column_slug: daily-deck

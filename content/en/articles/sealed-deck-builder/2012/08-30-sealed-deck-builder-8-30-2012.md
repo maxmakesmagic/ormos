@@ -2,7 +2,6 @@
 id: ft39rg8g
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2012/08-30-sealed-deck-builder-8-30-2012
 title: 'Sealed Deck Builder: 8/30/2012'
 published: '2012-08-30'
 column_slug: sealed-deck-builder

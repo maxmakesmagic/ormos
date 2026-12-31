@@ -2,7 +2,6 @@
 id: 4rp9zb2f
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-26'
 column_slug: null

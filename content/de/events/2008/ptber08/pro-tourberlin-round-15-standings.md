@@ -2,7 +2,6 @@
 id: 4nwcamr4
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-15-standings
 title: Pro Tour–Berlin Round 15 Standings
 published: null
 column_slug: null

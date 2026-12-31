@@ -2,7 +2,6 @@
 id: fvygwe8t
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/01-08-and-in-the-darkness-bind-them
 title: And in the Darkness Bind Them
 published: '2015-01-08'
 column_slug: command-tower

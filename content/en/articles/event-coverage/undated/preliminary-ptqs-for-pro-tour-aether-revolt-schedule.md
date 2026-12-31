@@ -2,7 +2,6 @@
 id: 3vzcjr5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-aether-revolt-schedule
 title: Preliminary PTQs for Pro Tour Aether Revolt Schedule
 published: null
 column_slug: event-coverage

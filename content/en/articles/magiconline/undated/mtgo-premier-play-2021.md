@@ -2,7 +2,6 @@
 id: w6yqpq52
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-premier-play-2021
 title: MTGO Premier Play 2021
 published: null
 column_slug: magiconline

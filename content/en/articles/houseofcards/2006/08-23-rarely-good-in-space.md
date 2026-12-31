@@ -2,7 +2,6 @@
 id: hqzw36ph
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/08-23-rarely-good-in-space
 title: Rarely Good in Space
 published: '2006-08-23'
 column_slug: houseofcards

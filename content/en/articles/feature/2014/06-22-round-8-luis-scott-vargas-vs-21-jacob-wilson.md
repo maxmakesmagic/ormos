@@ -2,7 +2,6 @@
 id: ffjcfy6w
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-round-8-luis-scott-vargas-vs-21-jacob-wilson
 title: 'Round 8: Luis Scott-Vargas vs. (21) Jacob Wilson'
 published: '2014-06-22'
 column_slug: feature

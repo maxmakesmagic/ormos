@@ -2,7 +2,6 @@
 id: w2rzhb3r
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-28-king-of-bant
 title: King of Bant
 published: '2014-02-28'
 column_slug: feature

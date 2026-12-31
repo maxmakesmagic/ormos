@@ -2,7 +2,6 @@
 id: as9x99fy
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-23-its-the-goldest
 title: It's the Goldest!
 published: '2009-04-23'
 column_slug: arcana

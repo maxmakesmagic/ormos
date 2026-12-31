@@ -2,7 +2,6 @@
 id: 4htj437z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-13-2008-world-championships-round-14-results
 title: '2008 World Championships: Round 14 Results'
 published: '2008-12-13'
 column_slug: event-coverage

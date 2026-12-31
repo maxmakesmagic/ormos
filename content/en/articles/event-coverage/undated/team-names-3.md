@@ -2,7 +2,6 @@
 id: rt8d99yz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-names-3
 title: Team Names
 published: null
 column_slug: event-coverage

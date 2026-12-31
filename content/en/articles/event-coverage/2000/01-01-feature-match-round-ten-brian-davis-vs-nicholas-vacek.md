@@ -2,7 +2,6 @@
 id: t54awyqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-ten-brian-davis-vs-nicholas-vacek
 title: Feature Match Round Ten - Brian Davis vs Nicholas Vacek
 published: '2000-01-01'
 column_slug: event-coverage

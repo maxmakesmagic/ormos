@@ -2,7 +2,6 @@
 id: fyjavmy3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-1-jens-thoren-vs-noah-boeken
 title: 'Round 1: Jens Thoren vs. Noah Boeken'
 published: '2002-05-03'
 column_slug: event-coverage

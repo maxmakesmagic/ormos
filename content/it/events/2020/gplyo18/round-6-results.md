@@ -2,7 +2,6 @@
 id: mtyp9b4c
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-6-results
 title: Round 6 Results
 published: '2018-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a5ztqa4w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-12-bushwhacker-aggro
 title: Bushwhacker Aggro
 published: '2009-10-12'
 column_slug: daily-deck

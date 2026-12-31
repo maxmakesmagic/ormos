@@ -2,7 +2,6 @@
 id: dewtnqqy
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-06-12'
 column_slug: null

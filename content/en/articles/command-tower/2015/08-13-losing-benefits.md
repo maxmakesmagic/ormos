@@ -2,7 +2,6 @@
 id: mrja19vg
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/08-13-losing-benefits
 title: Losing Benefits
 published: '2015-08-13'
 column_slug: command-tower

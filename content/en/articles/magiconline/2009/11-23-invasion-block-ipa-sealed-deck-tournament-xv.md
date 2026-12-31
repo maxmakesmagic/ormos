@@ -2,7 +2,6 @@
 id: efpqp6sh
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/11-23-invasion-block-ipa-sealed-deck-tournament-xv
 title: Invasion Block (IPA) Sealed Deck Tournament XV
 published: '2009-11-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: bf64anky
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/01-31-saturday-open-events-february-2006
 title: Saturday Open Events – February 2006
 published: '2006-01-31'
 column_slug: magiconline

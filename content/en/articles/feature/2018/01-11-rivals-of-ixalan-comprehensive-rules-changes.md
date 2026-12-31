@@ -2,7 +2,6 @@
 id: s0gf828v
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-11-rivals-of-ixalan-comprehensive-rules-changes
 title: Rivals of Ixalan Comprehensive Rules Changes
 published: '2018-01-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b21nsetx
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-09-duels-of-the-planeswalkers-expands-to-pc-ps3-in-2010
 title: Duels of the Planeswalkers Expands to PC, PS3 in 2010
 published: '2009-11-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aqsktped
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/round-11-feature-match-makihito-mihara-vs-gao-zhen-xing
 title: 'Round 11 Feature Match: Makihito Mihara vs. Gao Zhen Xing'
 published: '2016-04-17'
 column_slug: null

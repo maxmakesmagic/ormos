@@ -2,7 +2,6 @@
 id: 2wwxsrwb
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

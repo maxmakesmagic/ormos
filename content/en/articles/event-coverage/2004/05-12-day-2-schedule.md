@@ -2,7 +2,6 @@
 id: y497p1jz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-day-2-schedule
 title: Day 2 Schedule
 published: '2004-05-12'
 column_slug: event-coverage

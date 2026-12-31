@@ -2,7 +2,6 @@
 id: k0cbscpw
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-mark-rosewater-archive
 title: Mark Rosewater Archive
 published: '2010-03-22'
 column_slug: feature

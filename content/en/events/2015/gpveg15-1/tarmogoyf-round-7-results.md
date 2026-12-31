@@ -2,7 +2,6 @@
 id: zy078vtt
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-7-results
 title: TARMOGOYF ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

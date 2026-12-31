@@ -2,7 +2,6 @@
 id: wjj1b5q1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-round-9-feature-match-2
 title: 'Round 9 Feature Match:'
 published: '2003-10-25'
 column_slug: event-coverage

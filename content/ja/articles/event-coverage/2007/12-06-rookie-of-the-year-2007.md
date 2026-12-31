@@ -2,7 +2,6 @@
 id: d9stjr13
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2007/12-06-rookie-of-the-year-2007
 title: Rookie of the Year 2007 ― 渡辺 雄也(神奈川)
 published: '2007-12-06'
 column_slug: event-coverage

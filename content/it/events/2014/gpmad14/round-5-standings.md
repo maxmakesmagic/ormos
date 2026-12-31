@@ -2,7 +2,6 @@
 id: 1s9p59ck
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-11-15'
 column_slug: null

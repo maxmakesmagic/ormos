@@ -2,7 +2,6 @@
 id: r479gpnc
 kind: event
 lang: en
-path: /en/events/2005/worlds05/team-finals-boom-boom-goes-the-dynamite
 title: 'Team Finals: Boom Boom Goes the Dynamite'
 published: null
 column_slug: null

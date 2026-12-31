@@ -2,7 +2,6 @@
 id: a8gd393v
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-2-pairings
 title: 'France Nationals: Round 2 Pairings'
 published: '2011-07-22'
 column_slug: null

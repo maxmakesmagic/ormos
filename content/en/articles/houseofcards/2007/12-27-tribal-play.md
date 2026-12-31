@@ -2,7 +2,6 @@
 id: cr5t43mr
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/12-27-tribal-play
 title: Tribal Play
 published: '2007-12-27'
 column_slug: houseofcards

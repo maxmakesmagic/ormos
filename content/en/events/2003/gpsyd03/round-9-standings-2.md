@@ -2,7 +2,6 @@
 id: 31ccbzs3
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-9-standings-2
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tm7n55dt
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2014-12-20/pauper-daily
 title: Pauper Daily
 published: '2014-12-20'
 column_slug: null

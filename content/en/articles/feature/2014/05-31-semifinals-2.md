@@ -2,7 +2,6 @@
 id: t91xk2r3
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-semifinals-2
 title: 'SEMIFINALS #2'
 published: '2014-05-31'
 column_slug: feature

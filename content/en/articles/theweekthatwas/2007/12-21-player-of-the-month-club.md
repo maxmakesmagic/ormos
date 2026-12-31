@@ -2,7 +2,6 @@
 id: 4fr6a7a9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/12-21-player-of-the-month-club
 title: Player of the Month Club
 published: '2007-12-21'
 column_slug: theweekthatwas

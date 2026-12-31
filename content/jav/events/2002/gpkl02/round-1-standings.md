@@ -2,7 +2,6 @@
 id: 4d59j8ah
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

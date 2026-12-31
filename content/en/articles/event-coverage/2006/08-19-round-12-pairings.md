@@ -2,7 +2,6 @@
 id: jzvv6ypt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-19-round-12-pairings
 title: Round 12 Pairings
 published: '2006-08-19'
 column_slug: event-coverage

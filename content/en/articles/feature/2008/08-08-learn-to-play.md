@@ -2,7 +2,6 @@
 id: j1pzx09r
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-learn-to-play
 title: Learn to Play
 published: '2008-08-08'
 column_slug: feature

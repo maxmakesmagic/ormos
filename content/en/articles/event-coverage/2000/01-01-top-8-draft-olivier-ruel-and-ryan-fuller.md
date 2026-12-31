@@ -2,7 +2,6 @@
 id: hh3kwncx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-olivier-ruel-and-ryan-fuller
 title: 'Top 8 Draft: Olivier Ruel and Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

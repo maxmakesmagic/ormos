@@ -2,7 +2,6 @@
 id: rb1vyjfy
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-14-stephan-meyer-vs-stefan-jedlicka
 title: 'Round 14: Stephan Meyer vs. Stefan Jedlicka'
 published: null
 column_slug: null

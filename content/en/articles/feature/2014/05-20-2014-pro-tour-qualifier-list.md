@@ -2,7 +2,6 @@
 id: 8jg4tecx
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-20-2014-pro-tour-qualifier-list
 title: 2014 Pro Tour Qualifier List
 published: '2014-05-20'
 column_slug: feature

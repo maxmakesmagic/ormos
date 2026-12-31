@@ -2,7 +2,6 @@
 id: gvzg1az6
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-12-one-match-at-a-time
 title: 'Round 12: One Match at a Time'
 published: '2011-09-03'
 column_slug: null

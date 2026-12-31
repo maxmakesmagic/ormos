@@ -2,7 +2,6 @@
 id: n6wzfrxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-darwin-kastle-usa-vs-satoshi-nakamura-japan
 title: 'Round 1 Feature Match: Darwin Kastle (USA) vs. Satoshi Nakamura (Japan)'
 published: null
 column_slug: event-coverage

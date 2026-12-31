@@ -2,7 +2,6 @@
 id: 53g2gad1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/01-30-one-last-look
 title: One Last Look
 published: '2009-01-30'
 column_slug: theweekthatwas

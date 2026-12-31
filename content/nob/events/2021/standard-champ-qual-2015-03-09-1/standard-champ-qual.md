@@ -2,7 +2,6 @@
 id: baxkxftz
 kind: event
 lang: nob
-path: /nob/events/2021/standard-champ-qual-2015-03-09-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-03-09'
 column_slug: null

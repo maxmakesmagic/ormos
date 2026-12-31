@@ -2,7 +2,6 @@
 id: mkd34kb8
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-results-3
 title: Round 5 Results
 published: null
 column_slug: null

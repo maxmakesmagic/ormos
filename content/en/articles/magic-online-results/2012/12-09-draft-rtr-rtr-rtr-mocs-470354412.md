@@ -2,7 +2,6 @@
 id: jf45gg3n
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-09-draft-rtr-rtr-rtr-mocs-470354412
 title: 'Draft RTR RTR RTR MOCS #470354412'
 published: '2012-12-09'
 column_slug: magic-online-results

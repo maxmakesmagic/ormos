@@ -2,7 +2,6 @@
 id: 1nh8pd9y
 kind: event
 lang: dan
-path: /dan/events/2014/gporl14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 58x93jpc
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/05-01-wallpaper-of-the-week-tajic-blade-of-the-legion
 title: 'Wallpaper of the Week: Tajic, Blade of the Legion'
 published: '2013-05-01'
 column_slug: wallpapers

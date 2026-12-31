@@ -2,7 +2,6 @@
 id: fsy3x6eq
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2003/11-22-round-7-results
 title: Round 7 Results
 published: '2003-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d3hz0bas
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/08-20-un-believable
 title: Un-Believable
 published: '2004-08-20'
 column_slug: latestdevelopments

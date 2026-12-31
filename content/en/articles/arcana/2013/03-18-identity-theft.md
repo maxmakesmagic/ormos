@@ -2,7 +2,6 @@
 id: 51v43ag2
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-18-identity-theft
 title: Identity Theft
 published: '2013-03-18'
 column_slug: arcana

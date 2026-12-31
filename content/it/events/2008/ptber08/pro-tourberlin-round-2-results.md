@@ -2,7 +2,6 @@
 id: tnb4h488
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-2-results
 title: Pro Tour–Berlin Round 2 Results
 published: null
 column_slug: null

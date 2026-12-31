@@ -2,7 +2,6 @@
 id: 3nm4rny7
 kind: event
 lang: en
-path: /en/events/2021/sealed-vma-block-champ-qual-2014-08-20-2/sealed-vma-block-champ-qual
 title: Sealed VMA Block Champ Qual
 published: '2014-08-20'
 column_slug: null

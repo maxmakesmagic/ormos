@@ -2,7 +2,6 @@
 id: 0vf206qh
 kind: event
 lang: nob
-path: /nob/events/2016/pauper-constructed-league-2016-11-17-2/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-11-17'
 column_slug: null

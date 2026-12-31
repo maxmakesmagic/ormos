@@ -2,7 +2,6 @@
 id: 1r0r725c
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-6-blue-standings
 title: Grand Prix London Round 6 Blue Standings
 published: '2011-04-29'
 column_slug: null

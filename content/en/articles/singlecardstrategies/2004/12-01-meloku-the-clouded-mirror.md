@@ -2,7 +2,6 @@
 id: jxbjts2x
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/12-01-meloku-the-clouded-mirror
 title: Meloku the Clouded Mirror
 published: '2004-12-01'
 column_slug: singlecardstrategies

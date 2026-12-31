@@ -2,7 +2,6 @@
 id: men05bkh
 kind: article
 lang: fr
-path: /fr/articles/savortheflavor/2008/04-02-the-shadowy-pendulum
 title: Le balancier des ombres
 published: '2008-04-02'
 column_slug: savortheflavor

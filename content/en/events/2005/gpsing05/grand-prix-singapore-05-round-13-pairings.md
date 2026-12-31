@@ -2,7 +2,6 @@
 id: 1b8s1jrt
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-round-13-pairings
 title: Grand Prix Singapore 05 - Round 13 Pairings
 published: null
 column_slug: null

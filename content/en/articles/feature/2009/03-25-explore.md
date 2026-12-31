@@ -2,7 +2,6 @@
 id: afzkxz7n
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-25-explore
 title: Explore
 published: '2009-03-25'
 column_slug: feature

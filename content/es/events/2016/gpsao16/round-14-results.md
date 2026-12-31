@@ -2,7 +2,6 @@
 id: 1vza8pbg
 kind: event
 lang: es
-path: /es/events/2016/gpsao16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-07-03'
 column_slug: null

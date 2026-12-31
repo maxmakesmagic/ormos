@@ -2,7 +2,6 @@
 id: zb9gw3hc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-menno-dolstra-netherlands-vs-daniel-omahoney-schwartz
 title: 'Quarterfinal Feature Match: Menno Dolstra (Netherlands) vs. Daniel O''Mahoney-Schwartz
   (USA)'
 published: null

@@ -2,7 +2,6 @@
 id: 6qj70s8c
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-14-standings
 title: Grand Prix Prague Round 14 Standings
 published: '2013-09-01'
 column_slug: null

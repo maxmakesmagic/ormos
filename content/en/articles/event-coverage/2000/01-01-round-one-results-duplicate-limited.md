@@ -2,7 +2,6 @@
 id: 8z080r9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-one-results-duplicate-limited
 title: Round One Results (Duplicate Limited)
 published: '2000-01-01'
 column_slug: event-coverage

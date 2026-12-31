@@ -2,7 +2,6 @@
 id: vgqa83k1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-final-kenny-oberg-vs-anton-jonsson
 title: Final - Kenny Öberg vs. Anton Jonsson
 published: '2010-08-29'
 column_slug: event-coverage

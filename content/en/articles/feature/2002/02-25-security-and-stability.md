@@ -2,7 +2,6 @@
 id: 2sj12x9p
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-25-security-and-stability
 title: Security and Stability
 published: '2002-02-25'
 column_slug: feature

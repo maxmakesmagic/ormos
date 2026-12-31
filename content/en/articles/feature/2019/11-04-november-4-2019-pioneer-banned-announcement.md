@@ -2,7 +2,6 @@
 id: veme26vr
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-04-november-4-2019-pioneer-banned-announcement
 title: November 4, 2019 Pioneer Banned Announcement
 published: '2019-11-04'
 column_slug: feature

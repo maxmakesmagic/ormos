@@ -2,7 +2,6 @@
 id: xmzmd6n6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/08-28-state-of-design-2008
 title: State of Design 2008
 published: '2008-08-28'
 column_slug: makingmagic

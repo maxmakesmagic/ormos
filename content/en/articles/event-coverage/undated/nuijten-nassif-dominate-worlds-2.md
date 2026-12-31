@@ -2,7 +2,6 @@
 id: byjgx5fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nuijten-nassif-dominate-worlds-2
 title: Nuijten, Nassif dominate Worlds
 published: null
 column_slug: event-coverage

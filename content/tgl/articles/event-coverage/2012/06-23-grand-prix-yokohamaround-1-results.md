@@ -2,7 +2,6 @@
 id: abjrng64
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-1-results
 title: Grand Prix YokohamaRound 1 Results
 published: '2012-06-23'
 column_slug: event-coverage

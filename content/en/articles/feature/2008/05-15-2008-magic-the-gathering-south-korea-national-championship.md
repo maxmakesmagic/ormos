@@ -2,7 +2,6 @@
 id: 9m09s40x
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-15-2008-magic-the-gathering-south-korea-national-championship
 title: '2008 Magic: The Gathering South Korea National Championship'
 published: '2008-05-15'
 column_slug: feature

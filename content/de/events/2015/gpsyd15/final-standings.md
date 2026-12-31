@@ -2,7 +2,6 @@
 id: c8chd2er
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/final-standings
 title: FINAL STANDINGS
 published: '2015-10-11'
 column_slug: null

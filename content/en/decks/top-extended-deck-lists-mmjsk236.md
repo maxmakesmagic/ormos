@@ -2,7 +2,6 @@
 id: mmjsk236
 kind: deck
 lang: en
-path: /en/decks/top-extended-deck-lists-mmjsk236
 title: Top Extended Deck Lists
 published: 2010-12-12
 event_code: null

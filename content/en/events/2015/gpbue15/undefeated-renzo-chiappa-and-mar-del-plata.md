@@ -2,7 +2,6 @@
 id: tvpw8acm
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/undefeated-renzo-chiappa-and-mar-del-plata
 title: 'Undefeated: Renzo Chiappa and Mar Del Plata'
 published: '2015-06-28'
 column_slug: null

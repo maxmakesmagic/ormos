@@ -2,7 +2,6 @@
 id: swanmfx2
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/finals-how-sweep-it-is
 title: 'Finals: How Sweep It Is!'
 published: null
 column_slug: null

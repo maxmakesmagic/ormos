@@ -2,7 +2,6 @@
 id: n8bqwd4v
 kind: event
 lang: de
-path: /de/events/2015/gplyo15/round-1-results
 title: Round 1 Results
 published: '2015-10-31'
 column_slug: null

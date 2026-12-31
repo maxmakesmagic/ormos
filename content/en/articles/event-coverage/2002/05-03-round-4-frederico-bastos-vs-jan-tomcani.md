@@ -2,7 +2,6 @@
 id: wzztgjm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-4-frederico-bastos-vs-jan-tomcani
 title: 'Round 4: Frederico Bastos vs. Jan Tomcani'
 published: '2002-05-03'
 column_slug: event-coverage

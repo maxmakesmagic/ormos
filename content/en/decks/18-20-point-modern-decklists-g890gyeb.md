@@ -2,7 +2,6 @@
 id: g890gyeb
 kind: deck
 lang: en
-path: /en/decks/18-20-point-modern-decklists-g890gyeb
 title: 18-20 Point Modern Decklists
 published: 2016-02-07
 event_code: null

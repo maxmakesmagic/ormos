@@ -2,7 +2,6 @@
 id: m2j879y8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/06-07-disadvantaged
 title: Disadvantaged
 published: '2010-06-07'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: g1vyvv09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-1-noah-barnett-vs-steven-gutierrez
 title: 'Round 1: Noah Barnett vs. Steven Gutierrez'
 published: '2003-06-28'
 column_slug: event-coverage

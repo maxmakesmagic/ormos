@@ -2,7 +2,6 @@
 id: 87bmttce
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2ne829na
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-22-affinity
 title: Affinity
 published: '2011-03-22'
 column_slug: feature

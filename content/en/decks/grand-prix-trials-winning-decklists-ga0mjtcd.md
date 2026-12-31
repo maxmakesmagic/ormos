@@ -2,7 +2,6 @@
 id: ga0mjtcd
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trials-winning-decklists-ga0mjtcd
 title: Grand Prix Trials Winning Decklists
 published: 2015-11-21
 event_code: null

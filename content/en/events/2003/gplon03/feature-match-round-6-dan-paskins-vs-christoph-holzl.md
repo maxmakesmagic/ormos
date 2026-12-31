@@ -2,7 +2,6 @@
 id: 2xn16jnc
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-6-dan-paskins-vs-christoph-holzl
 title: 'Feature Match Round 6: Dan Paskins vs. Christoph Hölzl'
 published: null
 column_slug: null

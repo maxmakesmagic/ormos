@@ -2,7 +2,6 @@
 id: 032m4f4z
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-14-gun-control
 title: Gun control
 published: '2002-11-14'
 column_slug: arcana

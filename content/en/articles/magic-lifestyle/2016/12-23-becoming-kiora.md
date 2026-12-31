@@ -2,7 +2,6 @@
 id: rvvmaet3
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/12-23-becoming-kiora
 title: Becoming Kiora
 published: '2016-12-23'
 column_slug: magic-lifestyle

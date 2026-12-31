@@ -2,7 +2,6 @@
 id: krczqa8n
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-8-results-3
 title: Round 8 Results
 published: null
 column_slug: null

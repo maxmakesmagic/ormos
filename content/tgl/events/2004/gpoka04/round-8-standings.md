@@ -2,7 +2,6 @@
 id: 5t9xrxec
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

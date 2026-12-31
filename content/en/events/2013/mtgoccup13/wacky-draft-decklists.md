@@ -2,7 +2,6 @@
 id: 7y4fr8f5
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/wacky-draft-decklists
 title: Wacky Draft Decklists
 published: '2012-08-30'
 column_slug: null

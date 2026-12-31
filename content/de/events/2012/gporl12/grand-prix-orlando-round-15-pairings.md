@@ -2,7 +2,6 @@
 id: a8ggqf7d
 kind: event
 lang: de
-path: /de/events/2012/gporl12/grand-prix-orlando-round-15-pairings
 title: Grand Prix Orlando Round 15 Pairings
 published: '2012-01-14'
 column_slug: null

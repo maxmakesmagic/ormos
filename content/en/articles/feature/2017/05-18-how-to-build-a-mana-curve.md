@@ -2,7 +2,6 @@
 id: wmw6hz56
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-18-how-to-build-a-mana-curve
 title: How to Build a Mana Curve
 published: '2017-05-18'
 column_slug: feature

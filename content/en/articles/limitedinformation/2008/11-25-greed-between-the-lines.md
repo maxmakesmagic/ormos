@@ -2,7 +2,6 @@
 id: kf8e7p4e
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/11-25-greed-between-the-lines
 title: Greed between the Lines
 published: '2008-11-25'
 column_slug: limitedinformation

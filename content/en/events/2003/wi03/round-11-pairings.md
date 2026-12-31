@@ -2,7 +2,6 @@
 id: 454k0hf7
 kind: event
 lang: en
-path: /en/events/2003/wi03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

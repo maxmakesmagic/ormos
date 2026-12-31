@@ -2,7 +2,6 @@
 id: zk6c8xjx
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-5-results-green
 title: Round 5 Results (Green)
 published: null
 column_slug: null

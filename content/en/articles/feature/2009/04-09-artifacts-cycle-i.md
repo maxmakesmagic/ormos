@@ -2,7 +2,6 @@
 id: h6rgnyrg
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-09-artifacts-cycle-i
 title: Artifacts Cycle I
 published: '2009-04-09'
 column_slug: feature

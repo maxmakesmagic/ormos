@@ -2,7 +2,6 @@
 id: rp532ycg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-11-pairings
 title: Round 11 Pairings
 published: '2003-08-22'
 column_slug: event-coverage

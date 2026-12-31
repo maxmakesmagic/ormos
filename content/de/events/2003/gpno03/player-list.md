@@ -2,7 +2,6 @@
 id: 2038v29n
 kind: event
 lang: de
-path: /de/events/2003/gpno03/player-list
 title: Player List
 published: null
 column_slug: null

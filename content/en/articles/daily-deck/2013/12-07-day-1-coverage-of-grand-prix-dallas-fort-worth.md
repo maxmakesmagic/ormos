@@ -2,7 +2,6 @@
 id: k4j0kypj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-07-day-1-coverage-of-grand-prix-dallas-fort-worth
 title: Day 1 Coverage of Grand Prix Dallas Fort Worth
 published: '2013-12-07'
 column_slug: daily-deck

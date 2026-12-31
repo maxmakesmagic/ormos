@@ -2,7 +2,6 @@
 id: b02jxsr8
 kind: event
 lang: en
-path: /en/events/2004/gphk04/live-coverage-of-2004-grand-prix-hong-kong
 title: Live Coverage of 2004 Grand Prix Hong Kong
 published: null
 column_slug: null

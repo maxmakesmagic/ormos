@@ -2,7 +2,6 @@
 id: nk3z43eq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/04-08-day-of-the-dragon
 title: Day of the Dragon
 published: '2015-04-08'
 column_slug: limitedinformation

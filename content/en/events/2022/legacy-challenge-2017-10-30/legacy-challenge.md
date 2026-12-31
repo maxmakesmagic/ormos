@@ -2,7 +2,6 @@
 id: 90bt7cnc
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2017-10-30/legacy-challenge
 title: Legacy Challenge
 published: '2017-10-30'
 column_slug: null

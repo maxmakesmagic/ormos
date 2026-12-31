@@ -2,7 +2,6 @@
 id: jy2bjwtv
 kind: event
 lang: en
-path: /en/events/2014/melbourne14/grand-prix-melbourne-event-information
 title: Grand Prix Melbourne Event Information
 published: null
 column_slug: null

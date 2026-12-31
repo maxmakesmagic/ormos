@@ -2,7 +2,6 @@
 id: cd8pnz50
 kind: event
 lang: nl
-path: /nl/events/2011/ptnag11/pro-tour-nagoya-round-16-results
 title: Pro Tour Nagoya Round 16 Results
 published: '2011-06-11'
 column_slug: null

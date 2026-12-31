@@ -2,7 +2,6 @@
 id: bfatbvwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/premier-event-decklists
 title: Premier Event Decklists
 published: null
 column_slug: event-coverage

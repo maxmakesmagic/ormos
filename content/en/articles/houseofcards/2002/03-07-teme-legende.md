@@ -2,7 +2,6 @@
 id: kgzbb7zg
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/03-07-teme-legende
 title: Teme, Legende
 published: '2002-03-07'
 column_slug: houseofcards

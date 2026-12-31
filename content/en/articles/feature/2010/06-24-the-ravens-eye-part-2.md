@@ -2,7 +2,6 @@
 id: 9xzkmx4f
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-24-the-ravens-eye-part-2
 title: The Raven's Eye, Part 2
 published: '2010-06-24'
 column_slug: feature

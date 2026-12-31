@@ -2,7 +2,6 @@
 id: zvc9tdv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-1-standings
 title: Round 1 Standings
 published: '2018-04-05'
 column_slug: event-coverage

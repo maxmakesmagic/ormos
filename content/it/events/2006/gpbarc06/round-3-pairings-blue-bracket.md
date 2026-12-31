@@ -2,7 +2,6 @@
 id: px55watw
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-3-pairings-blue-bracket
 title: Round 3 Pairings (Blue Bracket)
 published: null
 column_slug: null

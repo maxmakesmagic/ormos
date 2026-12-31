@@ -2,7 +2,6 @@
 id: 88qmgndm
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-22-changes-to-magic-product-languages-in-2024
 title: Changes to Magic Product Languages in 2024
 published: '2024-02-22'
 column_slug: announcements

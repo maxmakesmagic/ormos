@@ -2,7 +2,6 @@
 id: rj4kka8t
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-30-pro-toursan-juan-public-event-information
 title: Pro Tour–San Juan Public Event Information
 published: '2010-03-30'
 column_slug: feature

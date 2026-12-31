@@ -2,7 +2,6 @@
 id: 5fbe0ck8
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-17-archenemy
 title: Archenemy
 published: '2010-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: key7q7ve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-selectionsjon-finkel-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsJon Finkel
   vs. Gary Wise'
 published: '2015-12-18'

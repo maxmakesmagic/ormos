@@ -2,7 +2,6 @@
 id: 99pg96kw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-29-chimera
 title: Chimera
 published: '2010-06-29'
 column_slug: daily-deck

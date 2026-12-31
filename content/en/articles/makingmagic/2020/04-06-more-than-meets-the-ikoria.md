@@ -2,7 +2,6 @@
 id: 9cd7twy6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/04-06-more-than-meets-the-ikoria
 title: More Than Meets the Ikoria
 published: '2020-04-06'
 column_slug: makingmagic

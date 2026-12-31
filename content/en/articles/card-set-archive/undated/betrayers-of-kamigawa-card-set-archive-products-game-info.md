@@ -2,7 +2,6 @@
 id: y74g2k6n
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/betrayers-of-kamigawa-card-set-archive-products-game-info
 title: BETRAYERS OF KAMIGAWA - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

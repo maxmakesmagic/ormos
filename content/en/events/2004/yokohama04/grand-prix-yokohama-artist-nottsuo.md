@@ -2,7 +2,6 @@
 id: aem8prkn
 kind: event
 lang: en
-path: /en/events/2004/yokohama04/grand-prix-yokohama-artist-nottsuo
 title: Grand Prix Yokohama Artist - Nottsuo
 published: null
 column_slug: null

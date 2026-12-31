@@ -2,7 +2,6 @@
 id: wwtxqktb
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/top-5-moments-of-grand-prix-madrid-2016
 title: Top 5 Moments of Grand Prix Madrid 2016
 published: '2016-12-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7amaj1fz
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

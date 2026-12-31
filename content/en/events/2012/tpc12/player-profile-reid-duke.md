@@ -2,7 +2,6 @@
 id: 140zs47x
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-reid-duke
 title: 'Player Profile: Reid Duke'
 published: null
 column_slug: null

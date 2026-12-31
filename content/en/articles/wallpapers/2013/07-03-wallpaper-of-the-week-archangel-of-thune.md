@@ -2,7 +2,6 @@
 id: q5a7qsza
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/07-03-wallpaper-of-the-week-archangel-of-thune
 title: 'Wallpaper of the Week: Archangel of Thune'
 published: '2013-07-03'
 column_slug: wallpapers

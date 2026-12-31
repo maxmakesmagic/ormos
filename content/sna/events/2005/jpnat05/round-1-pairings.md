@@ -2,7 +2,6 @@
 id: 88g6z9k6
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

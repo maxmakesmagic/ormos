@@ -2,7 +2,6 @@
 id: depe19w3
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2020-06-18/standard-league
 title: Standard League
 published: '2020-06-18'
 column_slug: null

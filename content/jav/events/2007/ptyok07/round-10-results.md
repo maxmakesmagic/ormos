@@ -2,7 +2,6 @@
 id: sv8a889s
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

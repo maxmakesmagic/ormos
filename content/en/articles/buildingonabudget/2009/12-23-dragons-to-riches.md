@@ -2,7 +2,6 @@
 id: dj9m7agr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/12-23-dragons-to-riches
 title: Dragons to Riches
 published: '2009-12-23'
 column_slug: buildingonabudget

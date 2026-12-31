@@ -2,7 +2,6 @@
 id: 8243gbbd
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2019/09-20-throne-of-eldraine-card-image-gallery
 title: Throne of Eldraine Card Image Gallery
 published: '2019-09-20'
 column_slug: card-image-gallery

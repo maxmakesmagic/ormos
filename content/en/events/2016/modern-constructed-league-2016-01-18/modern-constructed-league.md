@@ -2,7 +2,6 @@
 id: r44ya756
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-01-18/modern-constructed-league
 title: Modern Constructed League
 published: '2016-01-18'
 column_slug: null

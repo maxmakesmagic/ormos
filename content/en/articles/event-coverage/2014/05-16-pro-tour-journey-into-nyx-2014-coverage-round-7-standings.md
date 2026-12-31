@@ -2,7 +2,6 @@
 id: rchdtwbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-pro-tour-journey-into-nyx-2014-coverage-round-7-standings
 title: Pro Tour Journey into Nyx 2014 Coverage Round 7 Standings
 published: '2014-05-16'
 column_slug: event-coverage

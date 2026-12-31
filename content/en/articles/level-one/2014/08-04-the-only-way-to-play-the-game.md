@@ -2,7 +2,6 @@
 id: qakh1v3y
 kind: article
 lang: en
-path: /en/articles/level-one/2014/08-04-the-only-way-to-play-the-game
 title: The Only Way to Play the Game
 published: '2014-08-04'
 column_slug: level-one

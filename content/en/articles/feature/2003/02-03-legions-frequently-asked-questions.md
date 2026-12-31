@@ -2,7 +2,6 @@
 id: xnwbedxh
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-03-legions-frequently-asked-questions
 title: Legions Frequently Asked Questions
 published: '2003-02-03'
 column_slug: feature

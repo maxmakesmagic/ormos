@@ -2,7 +2,6 @@
 id: rh79ze79
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-18-wallpaper-of-the-week-luminarch-ascension
 title: 'Wallpaper of the Week: Luminarch Ascension'
 published: '2009-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nrqe2654
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/final-standings
 title: Final Standings
 published: '2018-07-01'
 column_slug: null

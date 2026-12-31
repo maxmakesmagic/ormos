@@ -2,7 +2,6 @@
 id: 23wc8zdv
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/finals-michael-majors-blue-red-tutelage-vs-artur-villela-abzan-constellation
 title: 'Finals: Michael Majors (Blue-Red Tutelage) vs. Artur Villela (Abzan Constellation)'
 published: '2015-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tw4phje6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-saturday-3-51pm-philadelphia-on-my-mind
 title: Saturday, 3:51pm - Philadelphia On My Mind
 published: '2011-08-20'
 column_slug: event-coverage

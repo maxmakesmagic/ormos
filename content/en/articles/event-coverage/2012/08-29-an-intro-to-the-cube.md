@@ -2,7 +2,6 @@
 id: mwfdkw41
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-an-intro-to-the-cube
 title: An Intro to the Cube
 published: '2012-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5k48eqa7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-05-alchemy-the-brothers-war-card-image-gallery
 title: 'Alchemy: The Brothers'' War Card Image Gallery'
 published: '2022-12-05'
 column_slug: mtg-arena

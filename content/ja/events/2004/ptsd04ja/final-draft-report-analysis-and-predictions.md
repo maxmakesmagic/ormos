@@ -2,7 +2,6 @@
 id: e3nczw5z
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/final-draft-report-analysis-and-predictions
 title: Final Draft Report：Analysis and Predictions
 published: null
 column_slug: null

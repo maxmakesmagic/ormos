@@ -2,7 +2,6 @@
 id: zkvx5b87
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-30-the-burying-part-1
 title: The Burying, Part 1
 published: '2013-01-30'
 column_slug: feature

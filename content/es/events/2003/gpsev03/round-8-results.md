@@ -2,7 +2,6 @@
 id: 2chy3tv7
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

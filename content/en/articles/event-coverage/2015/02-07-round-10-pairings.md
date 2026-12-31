@@ -2,7 +2,6 @@
 id: j2epb4wv
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y8qfyhjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-with-the-champions-potato-nation
 title: 'Interview with the Champions: Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

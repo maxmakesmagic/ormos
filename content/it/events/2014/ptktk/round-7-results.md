@@ -2,7 +2,6 @@
 id: h8rwatyd
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-10-10'
 column_slug: null

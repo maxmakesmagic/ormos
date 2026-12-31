@@ -2,7 +2,6 @@
 id: 8pmy13ar
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/grand-prix-kuala-lumpur-top-8-decks
 title: Grand Prix Kuala Lumpur Top 8 Decks
 published: null
 column_slug: null

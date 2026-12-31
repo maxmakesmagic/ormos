@@ -2,7 +2,6 @@
 id: wj3k243b
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-round-15-results
 title: Grand Prix Milan 2011 Round 15 Results
 published: '2011-10-09'
 column_slug: null

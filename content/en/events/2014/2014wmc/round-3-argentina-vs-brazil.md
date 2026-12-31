@@ -2,7 +2,6 @@
 id: h2594zhs
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-3-argentina-vs-brazil
 title: 'ROUND 3: ARGENTINA VS. BRAZIL'
 published: '2014-12-05'
 column_slug: null

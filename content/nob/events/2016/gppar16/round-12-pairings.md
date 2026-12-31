@@ -2,7 +2,6 @@
 id: 5aad115a
 kind: event
 lang: nob
-path: /nob/events/2016/gppar16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-03-20'
 column_slug: null

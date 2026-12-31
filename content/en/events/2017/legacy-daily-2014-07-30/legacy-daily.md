@@ -2,7 +2,6 @@
 id: m73a9kyq
 kind: event
 lang: en
-path: /en/events/2017/legacy-daily-2014-07-30/legacy-daily
 title: Legacy Daily
 published: '2014-07-30'
 column_slug: null

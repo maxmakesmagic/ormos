@@ -2,7 +2,6 @@
 id: emmgpzbb
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-10-31'
 column_slug: null

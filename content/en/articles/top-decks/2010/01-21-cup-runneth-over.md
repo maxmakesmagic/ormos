@@ -2,7 +2,6 @@
 id: 4qg7z73p
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/01-21-cup-runneth-over
 title: Cup Runneth Over
 published: '2010-01-21'
 column_slug: top-decks

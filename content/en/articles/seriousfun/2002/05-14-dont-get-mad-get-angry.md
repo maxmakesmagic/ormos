@@ -2,7 +2,6 @@
 id: fmqy5a0e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/05-14-dont-get-mad-get-angry
 title: Don't Get Mad, Get Angry
 published: '2002-05-14'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: fc7049x5
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/team-unified-standard-metagame-breakdown
 title: Team Unified Standard Metagame Breakdown
 published: '2015-12-11'
 column_slug: null

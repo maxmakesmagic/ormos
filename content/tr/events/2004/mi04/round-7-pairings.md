@@ -2,7 +2,6 @@
 id: xm17n2ya
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

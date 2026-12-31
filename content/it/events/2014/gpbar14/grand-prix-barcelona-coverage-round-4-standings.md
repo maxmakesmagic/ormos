@@ -2,7 +2,6 @@
 id: wq4t43ce
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-4-standings
 title: Grand Prix Barcelona Coverage Round 4 Standings
 published: '2014-03-01'
 column_slug: null

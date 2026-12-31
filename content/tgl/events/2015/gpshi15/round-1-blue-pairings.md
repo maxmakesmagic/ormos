@@ -2,7 +2,6 @@
 id: gm9w8q9g
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-1-blue-pairings
 title: ROUND 1 BLUE PAIRINGS
 published: '2015-01-10'
 column_slug: null

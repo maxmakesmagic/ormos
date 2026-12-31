@@ -2,7 +2,6 @@
 id: 0dgcs7dk
 kind: event
 lang: en
-path: /en/events/2015/sealed-bfz-block-champ-qual-2015-10-31-3/sealed-bfz-block-champ-qual
 title: Sealed BFZ Block Champ Qual
 published: '2015-10-31'
 column_slug: null

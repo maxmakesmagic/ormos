@@ -2,7 +2,6 @@
 id: dq09gs2m
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-26-concerns-with-modern-masters-2015-edition-booster-packs
 title: Concerns with Modern Masters 2015 Edition Booster Packs
 published: '2015-05-26'
 column_slug: feature

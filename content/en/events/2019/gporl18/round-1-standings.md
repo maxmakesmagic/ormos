@@ -2,7 +2,6 @@
 id: e5geetpz
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-1-standings
 title: Round 1 Standings
 published: '2018-08-10'
 column_slug: null

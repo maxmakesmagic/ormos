@@ -2,7 +2,6 @@
 id: e4gthe6z
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-08-09'
 column_slug: null

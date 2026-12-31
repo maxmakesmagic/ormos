@@ -2,7 +2,6 @@
 id: w2scb2v5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-all-odyssey-block-decks-a-f
 title: All Odyssey Block Decks (A-F)
 published: '2002-08-16'
 column_slug: event-coverage

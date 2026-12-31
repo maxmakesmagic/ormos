@@ -2,7 +2,6 @@
 id: zr1am3tq
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: crqnzvwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-famer-lone-star-in-dallas
 title: Hall of Famer Lone Star in Dallas!
 published: null
 column_slug: event-coverage

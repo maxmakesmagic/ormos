@@ -2,7 +2,6 @@
 id: w74s6pnr
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-07-18'
 column_slug: null

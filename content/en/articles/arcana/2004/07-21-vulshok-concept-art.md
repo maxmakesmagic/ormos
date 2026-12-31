@@ -2,7 +2,6 @@
 id: 3z5zd19w
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-21-vulshok-concept-art
 title: Vulshok Concept Art
 published: '2004-07-21'
 column_slug: arcana

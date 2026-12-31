@@ -2,7 +2,6 @@
 id: vnyeq3v5
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-12-results
 title: Grand Prix-Manila Round 12 Results
 published: '2010-06-12'
 column_slug: null

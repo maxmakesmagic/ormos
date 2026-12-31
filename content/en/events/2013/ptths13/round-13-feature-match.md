@@ -2,7 +2,6 @@
 id: 1ty0vmkn
 kind: event
 lang: en
-path: /en/events/2013/ptths13/round-13-feature-match
 title: Round 13 Feature Match
 published: '2013-10-12'
 column_slug: null

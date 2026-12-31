@@ -2,7 +2,6 @@
 id: 6660t4v0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-milan-2015
 title: GRAND PRIX MILAN 2015
 published: null
 column_slug: event-coverage

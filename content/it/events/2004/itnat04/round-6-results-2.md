@@ -2,7 +2,6 @@
 id: m9htk4ak
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-6-results-2
 title: Round 6 Results
 published: null
 column_slug: null

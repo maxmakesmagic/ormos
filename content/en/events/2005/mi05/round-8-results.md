@@ -2,7 +2,6 @@
 id: dhhd0zmd
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

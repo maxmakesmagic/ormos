@@ -2,7 +2,6 @@
 id: 5apnv90e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-fourth-draft-pods
 title: Fourth Draft Pods
 published: '2000-01-01'
 column_slug: event-coverage

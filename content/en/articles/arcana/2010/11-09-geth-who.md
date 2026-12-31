@@ -2,7 +2,6 @@
 id: 90gb2f3y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-09-geth-who
 title: Geth Who!
 published: '2010-11-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gdn86bdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-4-round-6-pairings
 title: '1999 Magic: The Gathering World ChampionshipsDay 4 Round 6 Pairings'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pbfg4yre
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-03-26'
 column_slug: null

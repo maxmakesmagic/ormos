@@ -2,7 +2,6 @@
 id: 27nvgwha
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/06-28-a-view-from-the-cheap-seats
 title: A View from the Cheap Seats
 published: '2007-06-28'
 column_slug: swimmingwithsharks

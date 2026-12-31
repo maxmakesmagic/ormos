@@ -2,7 +2,6 @@
 id: wavfr4z1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/03-02-grand-prix-yokohama-round-1-pairings
 title: Grand Prix Yokohama Round 1 Pairings
 published: '2013-03-02'
 column_slug: event-coverage

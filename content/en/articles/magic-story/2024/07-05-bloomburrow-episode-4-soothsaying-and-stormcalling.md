@@ -2,7 +2,6 @@
 id: yz0v5tvw
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/07-05-bloomburrow-episode-4-soothsaying-and-stormcalling
 title: 'Bloomburrow | Episode 4: Soothsaying and Stormcalling'
 published: '2024-07-05'
 column_slug: magic-story

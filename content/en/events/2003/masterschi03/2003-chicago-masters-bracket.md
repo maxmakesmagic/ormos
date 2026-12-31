@@ -2,7 +2,6 @@
 id: w4vqex9y
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/2003-chicago-masters-bracket
 title: 2003 Chicago Masters Bracket
 published: null
 column_slug: null

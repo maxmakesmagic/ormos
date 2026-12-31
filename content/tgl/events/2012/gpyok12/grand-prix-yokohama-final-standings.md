@@ -2,7 +2,6 @@
 id: wx066v8f
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-final-standings
 title: Grand Prix Yokohama Final Standings
 published: '2012-06-24'
 column_slug: null

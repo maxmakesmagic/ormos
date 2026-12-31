@@ -2,7 +2,6 @@
 id: dqgk5yvf
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

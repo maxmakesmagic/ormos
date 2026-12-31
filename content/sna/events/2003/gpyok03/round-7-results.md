@@ -2,7 +2,6 @@
 id: 1dr5weyw
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

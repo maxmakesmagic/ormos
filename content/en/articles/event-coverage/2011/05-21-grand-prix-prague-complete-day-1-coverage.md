@@ -2,7 +2,6 @@
 id: zjfhj3dm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-complete-day-1-coverage
 title: Grand Prix Prague - Complete Day 1 Coverage
 published: '2011-05-21'
 column_slug: event-coverage

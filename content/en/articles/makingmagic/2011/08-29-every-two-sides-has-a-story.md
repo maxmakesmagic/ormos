@@ -2,7 +2,6 @@
 id: k2h6xcp5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story
 title: Every Two Sides Has a Story
 published: '2011-08-29'
 column_slug: makingmagic

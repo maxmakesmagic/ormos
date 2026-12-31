@@ -2,7 +2,6 @@
 id: jes0n2at
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-05-30/modern-preliminary
 title: Modern Preliminary
 published: '2020-05-30'
 column_slug: null

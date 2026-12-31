@@ -2,7 +2,6 @@
 id: ws25a4k8
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/dragons-of-tarkir-hits-the-modern-scene
 title: Dragons of Tarkir Hits the Modern Scene
 published: '2015-06-13'
 column_slug: null

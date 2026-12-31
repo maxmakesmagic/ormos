@@ -2,7 +2,6 @@
 id: eskt248g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/08-26-womp-rats-and-turbolasers
 title: Womp Rats and Turbolasers
 published: '2014-08-26'
 column_slug: seriousfun

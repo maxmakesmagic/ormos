@@ -2,7 +2,6 @@
 id: 5ad22wk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-4-pairings
 title: Round 4 Pairings
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4tq0agkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-semifinals-andy-stokinger-vs-ken-krouner
 title: 'Semifinals: Andy Stokinger vs Ken Krouner'
 published: '2003-05-02'
 column_slug: event-coverage

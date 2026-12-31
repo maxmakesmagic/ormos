@@ -2,7 +2,6 @@
 id: y08ptmbq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/09-02-morofuji-oiso-shimura-form-team-japan
 title: Morofuji, Oiso, Shimura Form Team Japan
 published: '2005-09-02'
 column_slug: event-coverage

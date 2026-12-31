@@ -2,7 +2,6 @@
 id: s8vfxaf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-2-chris-pape-vs-paul-sottosanti
 title: 'Round 2: Chris Pape vs. Paul Sottosanti'
 published: '2003-08-30'
 column_slug: event-coverage

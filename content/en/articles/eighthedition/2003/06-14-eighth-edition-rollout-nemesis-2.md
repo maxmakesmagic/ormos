@@ -2,7 +2,6 @@
 id: 4y8c2q2s
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-14-eighth-edition-rollout-nemesis-2
 title: Eighth Edition Rollout - Nemesis
 published: '2003-06-14'
 column_slug: eighthedition

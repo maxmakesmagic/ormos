@@ -2,7 +2,6 @@
 id: e1c507j8
 kind: event
 lang: en
-path: /en/events/2017/gpbei17/fact-sheet-grand-prix-beijing
 title: FACT SHEET GRAND PRIX BEIJING
 published: null
 column_slug: null

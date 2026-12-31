@@ -2,7 +2,6 @@
 id: xe2gv0cz
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-7-results-10
 title: Round 7 Results
 published: null
 column_slug: null

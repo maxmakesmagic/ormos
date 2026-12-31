@@ -2,7 +2,6 @@
 id: x848cqpf
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-28-announcing-magic-the-gathering-foundations
 title: 'Announcing Magic: The Gathering Foundations'
 published: '2024-06-28'
 column_slug: announcements

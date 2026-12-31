@@ -2,7 +2,6 @@
 id: 5ftnznm7
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-3-results
 title: Grand Prix New Jersey Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: je999cmd
 kind: event
 lang: en
-path: /en/events/2020/competitive-vintage-constructed-league-2018-11-20/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-11-20'
 column_slug: null

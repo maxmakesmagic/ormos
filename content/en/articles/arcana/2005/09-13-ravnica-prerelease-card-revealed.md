@@ -2,7 +2,6 @@
 id: 5fk0agzj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-13-ravnica-prerelease-card-revealed
 title: Ravnica Prerelease Card Revealed
 published: '2005-09-13'
 column_slug: arcana

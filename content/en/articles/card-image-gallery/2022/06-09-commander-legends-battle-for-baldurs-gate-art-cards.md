@@ -2,7 +2,6 @@
 id: bbnztvrc
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/06-09-commander-legends-battle-for-baldurs-gate-art-cards
 title: 'Commander Legends: Battle for Baldur''s Gate Art Cards'
 published: '2022-06-09'
 column_slug: card-image-gallery

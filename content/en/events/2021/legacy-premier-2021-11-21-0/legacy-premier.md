@@ -2,7 +2,6 @@
 id: brpyjqkt
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2021-11-21-0/legacy-premier
 title: Legacy Premier
 published: '2021-11-21'
 column_slug: null

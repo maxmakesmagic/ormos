@@ -2,7 +2,6 @@
 id: snh3vk0n
 kind: event
 lang: en
-path: /en/events/2015/gppar15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-10'
 column_slug: null

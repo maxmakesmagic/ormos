@@ -2,7 +2,6 @@
 id: dsavdh4x
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-16-results
 title: ROUND 16 RESULTS
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n02zn2ja
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-04-morningtide-art-quiz
 title: Morningtide Art Quiz
 published: '2008-02-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9981aftn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists-19
 title: 'Pro Tour Dragon''s Maze Qualifier Season: Top 8 Modern Decklists'
 published: null
 column_slug: event-coverage

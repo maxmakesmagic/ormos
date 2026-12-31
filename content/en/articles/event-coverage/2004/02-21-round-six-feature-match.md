@@ -2,7 +2,6 @@
 id: nb2kte75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-21-round-six-feature-match
 title: 'Round Six Feature Match:'
 published: '2004-02-21'
 column_slug: event-coverage

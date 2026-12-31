@@ -2,7 +2,6 @@
 id: tkejk304
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-10-results
 title: Round 10 Results
 published: '2006-10-20'
 column_slug: event-coverage

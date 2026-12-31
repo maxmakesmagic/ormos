@@ -2,7 +2,6 @@
 id: n03gxqzx
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/draft-2-jelger-wiegersma
 title: 'Draft 2: Jelger Wiegersma'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vdsy1tgy
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ev2dbech
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/09-07-champion-of-the-parish
 title: Champion of the Parish
 published: '2011-09-07'
 column_slug: savortheflavor

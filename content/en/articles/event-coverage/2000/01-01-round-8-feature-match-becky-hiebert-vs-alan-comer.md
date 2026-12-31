@@ -2,7 +2,6 @@
 id: g05byzfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-becky-hiebert-vs-alan-comer
 title: 'Round 8 Feature Match: Becky Hiebert vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

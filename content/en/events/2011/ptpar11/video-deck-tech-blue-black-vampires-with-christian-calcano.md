@@ -2,7 +2,6 @@
 id: rmfe2ent
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-deck-tech-blue-black-vampires-with-christian-calcano
 title: 'Video Deck Tech: Blue-black Vampires with Christian Calcano'
 published: '2011-02-11'
 column_slug: null

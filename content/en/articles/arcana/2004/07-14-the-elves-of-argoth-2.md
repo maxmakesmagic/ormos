@@ -2,7 +2,6 @@
 id: jxbek47e
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-14-the-elves-of-argoth-2
 title: The Elves of Argoth
 published: '2004-07-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ckdbcs71
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-14-bubble-match
 title: ROUND 14 BUBBLE MATCH
 published: '2014-08-10'
 column_slug: null

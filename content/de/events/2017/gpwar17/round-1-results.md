@@ -2,7 +2,6 @@
 id: 9gqfqseg
 kind: event
 lang: de
-path: /de/events/2017/gpwar17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-11-11'
 column_slug: null

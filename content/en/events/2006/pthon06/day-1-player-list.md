@@ -2,7 +2,6 @@
 id: fdy6cky7
 kind: event
 lang: en
-path: /en/events/2006/pthon06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: msa9d0bd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-brazil-nationals-day-2-blog
 title: Brazil Nationals Day 2 Blog
 published: '2011-09-18'
 column_slug: event-coverage

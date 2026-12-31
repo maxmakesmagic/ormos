@@ -2,7 +2,6 @@
 id: 80hssc6e
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/05-16-wallpaper-of-the-week-reknit
 title: 'Wallpaper of the Week: Reknit'
 published: '2008-05-16'
 column_slug: wallpapers

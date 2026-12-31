@@ -2,7 +2,6 @@
 id: kpj77en0
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-9-feature-match-gary-wise-vs-sam-gomersall
 title: 'Round 9 Feature Match: Gary Wise vs. Sam Gomersall'
 published: null
 column_slug: null

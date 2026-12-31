@@ -2,7 +2,6 @@
 id: ss36mg9k
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-05-wallpaper-of-the-week-mageta-the-lion
 title: 'Wallpaper of the Week: Mageta the Lion'
 published: '2003-09-05'
 column_slug: feature

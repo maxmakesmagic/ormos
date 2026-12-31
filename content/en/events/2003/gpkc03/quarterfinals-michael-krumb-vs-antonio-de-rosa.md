@@ -2,7 +2,6 @@
 id: qzsrvmtm
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/quarterfinals-michael-krumb-vs-antonio-de-rosa
 title: 'Quarterfinals: Michael Krumb vs. Antonio De Rosa'
 published: null
 column_slug: null

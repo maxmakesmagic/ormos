@@ -2,7 +2,6 @@
 id: 89zyw939
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-5-results
 title: Grand Prix St. Louis Round 5 Results
 published: '2000-01-01'
 column_slug: feature

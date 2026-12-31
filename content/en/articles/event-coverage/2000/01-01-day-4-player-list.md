@@ -2,7 +2,6 @@
 id: ggzetxt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-4-player-list
 title: Day 4 Player List
 published: '2000-01-01'
 column_slug: event-coverage

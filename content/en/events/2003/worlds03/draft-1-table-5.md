@@ -2,7 +2,6 @@
 id: pxjy6cc8
 kind: event
 lang: en
-path: /en/events/2003/worlds03/draft-1-table-5
 title: 'Draft 1: Table 5'
 published: null
 column_slug: null

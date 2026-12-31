@@ -2,7 +2,6 @@
 id: hbg3jymq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-9
 title: Pairings Round 9
 published: '2008-10-18'
 column_slug: event-coverage

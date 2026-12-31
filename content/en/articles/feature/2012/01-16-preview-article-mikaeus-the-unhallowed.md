@@ -2,7 +2,6 @@
 id: mgbzatg1
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-16-preview-article-mikaeus-the-unhallowed
 title: 'Preview Article: Mikaeus, the Unhallowed'
 published: '2012-01-16'
 column_slug: feature

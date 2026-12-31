@@ -2,7 +2,6 @@
 id: 1vr400qh
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-24-starter-kit-2023-decklists
 title: Starter Kit 2023 Decklists
 published: '2023-08-24'
 column_slug: announcements

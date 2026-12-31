@@ -2,7 +2,6 @@
 id: dmzbc04v
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/home-sweet-home
 title: Home Sweet Home
 published: '2015-10-31'
 column_slug: null

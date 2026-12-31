@@ -2,7 +2,6 @@
 id: pkyart9n
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/07-21-nimble-obstructionist
 title: Nimble Obstructionist
 published: '2017-07-21'
 column_slug: the-inkwell

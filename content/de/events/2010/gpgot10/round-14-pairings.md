@@ -2,7 +2,6 @@
 id: 9t2s9861
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-08-29'
 column_slug: null

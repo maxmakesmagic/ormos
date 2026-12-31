@@ -2,7 +2,6 @@
 id: 2sgyp8h1
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-10-elias-watsfeldt-vs-david-reitbauer
 title: 'ROUND 10: ELIAS WATSFELDT VS. DAVID REITBAUER'
 published: '2014-05-10'
 column_slug: feature

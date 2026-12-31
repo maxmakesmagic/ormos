@@ -2,7 +2,6 @@
 id: p5x2kpv9
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-quaterfinals-a-ghost-of-a-chance
 title: 'Quaterfinals: A Ghost of a Chance'
 published: '2013-08-04'
 column_slug: feature

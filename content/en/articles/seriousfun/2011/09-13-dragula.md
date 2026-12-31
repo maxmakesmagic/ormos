@@ -2,7 +2,6 @@
 id: 1m8grd5q
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/09-13-dragula
 title: Dragula
 published: '2011-09-13'
 column_slug: seriousfun

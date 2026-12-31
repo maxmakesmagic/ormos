@@ -2,7 +2,6 @@
 id: 2jknm8xa
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/06-11-vintage-black
 title: Vintage Black
 published: '2014-06-11'
 column_slug: from-the-lab

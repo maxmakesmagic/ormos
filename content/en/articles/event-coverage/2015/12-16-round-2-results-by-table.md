@@ -2,7 +2,6 @@
 id: gnt7z54y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-results-by-table
 title: Round 2 Results By Table
 published: '2015-12-16'
 column_slug: event-coverage

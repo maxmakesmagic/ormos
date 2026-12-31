@@ -2,7 +2,6 @@
 id: h88tceq6
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-10-pods
 title: 'Round 10: Pods'
 published: null
 column_slug: null

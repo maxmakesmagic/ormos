@@ -2,7 +2,6 @@
 id: mzfs2ke4
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-11-pairings
 title: 'Grand-Prix Los Angeles: Round 11 Pairings'
 published: '2008-10-18'
 column_slug: null

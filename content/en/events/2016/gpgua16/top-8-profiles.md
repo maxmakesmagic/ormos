@@ -2,7 +2,6 @@
 id: z8vc0jab
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/top-8-profiles
 title: Top 8 Profiles
 published: '2016-08-28'
 column_slug: null

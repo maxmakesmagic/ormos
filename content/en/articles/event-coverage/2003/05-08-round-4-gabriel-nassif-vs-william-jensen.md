@@ -2,7 +2,6 @@
 id: x4g7sfzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-4-gabriel-nassif-vs-william-jensen
 title: 'Round 4: Gabriel Nassif vs. William Jensen'
 published: '2003-05-08'
 column_slug: event-coverage

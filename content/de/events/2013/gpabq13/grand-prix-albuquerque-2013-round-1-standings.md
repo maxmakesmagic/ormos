@@ -2,7 +2,6 @@
 id: k19tp8nn
 kind: event
 lang: de
-path: /de/events/2013/gpabq13/grand-prix-albuquerque-2013-round-1-standings
 title: Grand Prix Albuquerque 2013 Round 1 Standings
 published: '2013-11-23'
 column_slug: null

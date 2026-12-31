@@ -2,7 +2,6 @@
 id: 48sxj2c9
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-6-chris-benafel-vs-roc-herms-pont-ponza-vs-angry-hermit
 title: 'Round 6: Chris Benafel vs. Roc Herms Pont Ponza vs. Angry Hermit'
 published: null
 column_slug: feature

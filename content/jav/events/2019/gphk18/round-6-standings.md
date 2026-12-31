@@ -2,7 +2,6 @@
 id: vx5rrh7h
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-6-standings
 title: Round 6 Standings
 published: '2018-09-11'
 column_slug: null

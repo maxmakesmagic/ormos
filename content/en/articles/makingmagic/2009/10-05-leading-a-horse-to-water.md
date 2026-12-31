@@ -2,7 +2,6 @@
 id: 7tzkw8py
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/10-05-leading-a-horse-to-water
 title: Leading a Horse to Water
 published: '2009-10-05'
 column_slug: makingmagic

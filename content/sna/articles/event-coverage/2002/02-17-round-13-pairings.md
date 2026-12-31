@@ -2,7 +2,6 @@
 id: epp0tbez
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-17-round-13-pairings
 title: Round 13 Pairings
 published: '2002-02-17'
 column_slug: event-coverage

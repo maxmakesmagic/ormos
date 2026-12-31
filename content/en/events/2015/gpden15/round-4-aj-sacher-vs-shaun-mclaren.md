@@ -2,7 +2,6 @@
 id: 99srdhqe
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-4-aj-sacher-vs-shaun-mclaren
 title: 'ROUND 4: AJ SACHER VS. SHAUN MCLAREN'
 published: '2015-01-03'
 column_slug: null

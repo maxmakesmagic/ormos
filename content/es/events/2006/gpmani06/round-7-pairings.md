@@ -2,7 +2,6 @@
 id: ax040m3d
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

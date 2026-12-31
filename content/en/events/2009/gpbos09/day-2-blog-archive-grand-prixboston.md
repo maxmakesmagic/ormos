@@ -2,7 +2,6 @@
 id: gkhxg0yd
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/day-2-blog-archive-grand-prixboston
 title: Day 2 Blog Archive - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

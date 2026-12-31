@@ -2,7 +2,6 @@
 id: 6dx7zt7m
 kind: event
 lang: ja
-path: /ja/events/2012/tpc12jp/6dx7zt7m
 title: キューブ・ドラフトの道しるべ
 published: null
 column_slug: null

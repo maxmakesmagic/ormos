@@ -2,7 +2,6 @@
 id: 60rejx52
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-twelve-aaron-rzepka-vs-adam-bernstein
 title: 'Round twelve: Aaron Rzepka vs. Adam Bernstein'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5rxbax9y
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/03-05-thats-just-gross
 title: That's Just Gross
 published: '2014-03-05'
 column_slug: from-the-lab

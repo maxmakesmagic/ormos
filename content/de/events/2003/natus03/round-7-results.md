@@ -2,7 +2,6 @@
 id: j1t2znyr
 kind: event
 lang: de
-path: /de/events/2003/natus03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ft8nkd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/deck-lists-other-standard-lists-h-m
 title: 'Deck Lists: Other Standard Lists H-M'
 published: null
 column_slug: event-coverage

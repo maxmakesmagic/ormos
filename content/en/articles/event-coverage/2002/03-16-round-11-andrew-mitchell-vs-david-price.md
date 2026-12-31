@@ -2,7 +2,6 @@
 id: w7yhf5cc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-11-andrew-mitchell-vs-david-price
 title: 'Round 11: Andrew Mitchell vs. David Price'
 published: '2002-03-16'
 column_slug: event-coverage

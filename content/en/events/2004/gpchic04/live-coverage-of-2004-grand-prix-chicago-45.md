@@ -2,7 +2,6 @@
 id: ze2p3e4w
 kind: event
 lang: en
-path: /en/events/2004/gpchic04/live-coverage-of-2004-grand-prix-chicago-45
 title: Live Coverage of 2004 Grand Prix Chicago
 published: null
 column_slug: null

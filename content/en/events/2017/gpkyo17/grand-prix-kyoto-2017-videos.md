@@ -2,7 +2,6 @@
 id: 1raja4ba
 kind: event
 lang: en
-path: /en/events/2017/gpkyo17/grand-prix-kyoto-2017-videos
 title: Grand Prix Kyoto 2017 Videos
 published: null
 column_slug: null

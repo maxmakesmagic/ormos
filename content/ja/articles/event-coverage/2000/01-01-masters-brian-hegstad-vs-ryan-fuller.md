@@ -2,7 +2,6 @@
 id: pxhr3ttf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-masters-brian-hegstad-vs-ryan-fuller
 title: 'Masters 準決勝: Brian Hegstad vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

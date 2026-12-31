@@ -2,7 +2,6 @@
 id: 74r9tvax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-12-player-of-the-year-match-the-full-nelson
 title: 'Player of the Year Match: The Full Nelson'
 published: '2012-02-12'
 column_slug: event-coverage

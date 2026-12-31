@@ -2,7 +2,6 @@
 id: 2zj92y7j
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/grand-prix-minneapolis-round-15-results
 title: Grand Prix Minneapolis Round 15 Results
 published: '2012-05-20'
 column_slug: null

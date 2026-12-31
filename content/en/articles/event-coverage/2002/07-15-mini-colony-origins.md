@@ -2,7 +2,6 @@
 id: bndwnk16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-15-mini-colony-origins
 title: 'Mini-Colony: Origins'
 published: '2002-07-15'
 column_slug: event-coverage

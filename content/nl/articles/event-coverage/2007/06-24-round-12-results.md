@@ -2,7 +2,6 @@
 id: dv8k2pss
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/06-24-round-12-results
 title: Round 12 Results
 published: '2007-06-24'
 column_slug: event-coverage

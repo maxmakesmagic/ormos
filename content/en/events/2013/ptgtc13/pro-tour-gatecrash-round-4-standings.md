@@ -2,7 +2,6 @@
 id: c51mtvav
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-4-standings
 title: Pro Tour Gatecrash Round 4 Standings
 published: '2013-02-15'
 column_slug: null

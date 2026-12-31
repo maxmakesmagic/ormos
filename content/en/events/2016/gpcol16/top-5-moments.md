@@ -2,7 +2,6 @@
 id: wah7r99f
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/top-5-moments
 title: Top 5 Moments
 published: '2016-06-13'
 column_slug: null

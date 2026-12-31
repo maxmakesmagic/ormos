@@ -2,7 +2,6 @@
 id: m8fmy77h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-18-quarterfinals-quarterfinal-round-up
 title: 'Quarterfinals: Quarterfinal Round-Up'
 published: '2011-07-18'
 column_slug: event-coverage

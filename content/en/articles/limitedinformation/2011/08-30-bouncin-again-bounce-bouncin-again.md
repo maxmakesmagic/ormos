@@ -2,7 +2,6 @@
 id: ppp1pf6d
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/08-30-bouncin-again-bounce-bouncin-again
 title: Bouncin' Again, Bounce-Bouncin' again
 published: '2011-08-30'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: gycm9fsc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-day-2-deck-breakdown
 title: Day 2 Deck Breakdown
 published: '2015-12-16'
 column_slug: event-coverage

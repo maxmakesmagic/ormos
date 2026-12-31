@@ -2,7 +2,6 @@
 id: 10h605hy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/12-14-the-myr-of-dark-steel
 title: The Myr of (Dark)Steel
 published: '2010-12-14'
 column_slug: seriousfun

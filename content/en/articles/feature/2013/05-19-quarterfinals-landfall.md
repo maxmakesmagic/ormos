@@ -2,7 +2,6 @@
 id: 336e13ca
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-quarterfinals-landfall
 title: 'Quarterfinals: Landfall'
 published: '2013-05-19'
 column_slug: feature

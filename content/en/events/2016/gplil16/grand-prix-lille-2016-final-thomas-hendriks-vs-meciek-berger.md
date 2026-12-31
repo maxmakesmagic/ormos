@@ -2,7 +2,6 @@
 id: cd4mzpb4
 kind: event
 lang: en
-path: /en/events/2016/gplil16/grand-prix-lille-2016-final-thomas-hendriks-vs-meciek-berger
 title: Grand Prix Lille 2016 Final – Thomas Hendriks vs Meciek Berger
 published: '2016-08-28'
 column_slug: null

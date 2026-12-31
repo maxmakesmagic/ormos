@@ -2,7 +2,6 @@
 id: q96fgv8b
 kind: event
 lang: nob
-path: /nob/events/2022/pauper-constructed-league-2018-02-07/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-02-07'
 column_slug: null

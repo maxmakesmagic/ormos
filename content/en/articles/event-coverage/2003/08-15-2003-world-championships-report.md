@@ -2,7 +2,6 @@
 id: 1st1c0nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-15-2003-world-championships-report
 title: 2003 World Championships Report
 published: '2003-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5y76nzsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

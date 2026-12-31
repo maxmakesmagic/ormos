@@ -2,7 +2,6 @@
 id: 934ra2hw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-30-wallpaper-of-the-week-rooftop-storm
 title: 'Wallpaper of the Week: Rooftop Storm'
 published: '2011-09-30'
 column_slug: arcana

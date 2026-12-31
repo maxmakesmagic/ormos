@@ -2,7 +2,6 @@
 id: wf2jxy6j
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-5-pairings-blue-bracket
 title: Grand Prix Malmo Round 5 Pairings Blue Bracket
 published: '2012-05-19'
 column_slug: null

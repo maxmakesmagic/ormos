@@ -2,7 +2,6 @@
 id: f5gbg847
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-3-results
 title: Round 3 Results
 published: '2010-08-20'
 column_slug: null

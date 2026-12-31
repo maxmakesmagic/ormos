@@ -2,7 +2,6 @@
 id: 7njf3v5g
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/final-nicolai-herzog-vs-stijn-cornelissen
 title: 'Final: Nicolai Herzog vs. Stijn Cornelissen'
 published: null
 column_slug: null

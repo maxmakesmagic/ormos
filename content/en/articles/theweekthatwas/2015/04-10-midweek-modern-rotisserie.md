@@ -2,7 +2,6 @@
 id: cv1yfdb5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/04-10-midweek-modern-rotisserie
 title: Midweek Modern Rotisserie
 published: '2015-04-10'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: yy34j16n
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-13-pairings
 title: Round 13 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

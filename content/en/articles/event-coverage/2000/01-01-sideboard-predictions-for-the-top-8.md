@@ -2,7 +2,6 @@
 id: nq2qjncn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sideboard-predictions-for-the-top-8
 title: Sideboard Predictions for the Top 8
 published: '2000-01-01'
 column_slug: event-coverage

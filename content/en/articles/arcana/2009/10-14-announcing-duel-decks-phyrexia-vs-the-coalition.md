@@ -2,7 +2,6 @@
 id: 9x1k15sn
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-14-announcing-duel-decks-phyrexia-vs-the-coalition
 title: 'Announcing Duel Decks: Phyrexia vs. The Coalition'
 published: '2009-10-14'
 column_slug: arcana

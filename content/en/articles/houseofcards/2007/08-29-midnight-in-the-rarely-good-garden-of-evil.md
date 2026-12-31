@@ -2,7 +2,6 @@
 id: 98bgxs5n
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/08-29-midnight-in-the-rarely-good-garden-of-evil
 title: Midnight in the Rarely Good Garden of Evil
 published: '2007-08-29'
 column_slug: houseofcards

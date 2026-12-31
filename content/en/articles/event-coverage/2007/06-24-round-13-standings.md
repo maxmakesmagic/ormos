@@ -2,7 +2,6 @@
 id: r9cvrd3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-24-round-13-standings
 title: Round 13 Standings
 published: '2007-06-24'
 column_slug: event-coverage

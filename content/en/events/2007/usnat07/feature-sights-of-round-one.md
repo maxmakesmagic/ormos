@@ -2,7 +2,6 @@
 id: knbrp376
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-sights-of-round-one
 title: 'Feature: Sights of Round One'
 published: null
 column_slug: null

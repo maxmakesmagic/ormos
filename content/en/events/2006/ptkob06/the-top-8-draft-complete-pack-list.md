@@ -2,7 +2,6 @@
 id: m1hc8egv
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/the-top-8-draft-complete-pack-list
 title: 'The Top 8 Draft: Complete Pack List'
 published: null
 column_slug: null

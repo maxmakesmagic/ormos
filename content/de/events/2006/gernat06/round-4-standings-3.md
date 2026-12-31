@@ -2,7 +2,6 @@
 id: s8gvw9p2
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-4-standings-3
 title: Round 4 Standings
 published: null
 column_slug: null

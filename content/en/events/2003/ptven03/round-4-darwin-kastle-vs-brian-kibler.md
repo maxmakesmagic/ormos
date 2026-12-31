@@ -2,7 +2,6 @@
 id: vdh5abs7
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-4-darwin-kastle-vs-brian-kibler
 title: 'Round 4: Darwin Kastle vs. Brian Kibler'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3wkaps0n
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-21-wallpaper-of-the-week-curse-of-oblivion
 title: 'Wallpaper of the Week: Curse of Oblivion'
 published: '2011-10-21'
 column_slug: arcana

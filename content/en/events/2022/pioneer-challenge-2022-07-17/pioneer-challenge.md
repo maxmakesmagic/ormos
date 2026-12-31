@@ -2,7 +2,6 @@
 id: bfg81fee
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-07-17/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-07-17'
 column_slug: null

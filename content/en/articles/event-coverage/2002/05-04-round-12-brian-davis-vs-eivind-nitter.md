@@ -2,7 +2,6 @@
 id: gmhnr2ab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-12-brian-davis-vs-eivind-nitter
 title: 'Round 12: Brian Davis vs. Eivind Nitter'
 published: '2002-05-04'
 column_slug: event-coverage

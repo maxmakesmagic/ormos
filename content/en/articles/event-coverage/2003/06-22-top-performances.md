@@ -2,7 +2,6 @@
 id: w8adzs4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-top-performances
 title: Top Performances
 published: '2003-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2vtndvk1
 kind: event
 lang: en
-path: /en/events/2016/ptkld/pro-tour-kaladesh-3-0-drafters
 title: Pro Tour Kaladesh 3-0 Drafters
 published: '2016-10-15'
 column_slug: null

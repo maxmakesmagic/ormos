@@ -2,7 +2,6 @@
 id: zqdgncmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-7-26-p-m-journey-into-nyx-and-modern
 title: Saturday, 7:26 p.m. – Journey into Nyx and Modern
 published: '2014-05-10'
 column_slug: event-coverage

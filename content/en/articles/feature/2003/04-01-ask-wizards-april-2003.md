@@ -2,7 +2,6 @@
 id: yaeqrhec
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-01-ask-wizards-april-2003
 title: Ask Wizards - April, 2003
 published: '2003-04-01'
 column_slug: feature

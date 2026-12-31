@@ -2,7 +2,6 @@
 id: cae0a3d3
 kind: story
 lang: en
-path: /story/planeswalkers/samut
 title: Samut
 published: null
 authors: []

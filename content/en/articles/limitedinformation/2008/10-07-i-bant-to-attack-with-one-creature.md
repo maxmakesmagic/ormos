@@ -2,7 +2,6 @@
 id: 5qd324b1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/10-07-i-bant-to-attack-with-one-creature
 title: I Bant to Attack With One Creature
 published: '2008-10-07'
 column_slug: limitedinformation

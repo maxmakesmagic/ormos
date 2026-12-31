@@ -2,7 +2,6 @@
 id: ybx4hdn9
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-from-the-vault-twenty
 title: 'From the Vault: Twenty'
 published: '2013-11-29'
 column_slug: feature

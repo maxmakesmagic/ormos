@@ -2,7 +2,6 @@
 id: c18780z6
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/06-04-my-magic-endings
 title: My Magic Endings
 published: '2015-06-04'
 column_slug: command-tower

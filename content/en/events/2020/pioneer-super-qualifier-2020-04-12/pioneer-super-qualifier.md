@@ -2,7 +2,6 @@
 id: srdf9scp
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-04-12/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-04-12'
 column_slug: null

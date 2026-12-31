@@ -2,7 +2,6 @@
 id: 4xg1ns5m
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/09-11-dig-through-time
 title: Dig Through Time
 published: '2014-09-11'
 column_slug: perilous-research

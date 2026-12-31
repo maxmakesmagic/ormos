@@ -2,7 +2,6 @@
 id: jzb59kyg
 kind: event
 lang: de
-path: /de/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-11-pairings
 title: Grand Prix Oklahoma City 2013 Round 11 Pairings
 published: '2013-10-06'
 column_slug: null

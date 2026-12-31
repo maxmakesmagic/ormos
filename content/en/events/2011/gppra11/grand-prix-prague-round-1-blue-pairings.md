@@ -2,7 +2,6 @@
 id: z6gs71pc
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-1-blue-pairings
 title: Grand Prix Prague Round 1 Blue Pairings
 published: '2011-05-21'
 column_slug: null

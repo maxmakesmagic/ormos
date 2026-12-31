@@ -2,7 +2,6 @@
 id: gy95w7gd
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-02-18'
 column_slug: null

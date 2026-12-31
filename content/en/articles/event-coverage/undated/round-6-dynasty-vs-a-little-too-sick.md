@@ -2,7 +2,6 @@
 id: xtnazx8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-dynasty-vs-a-little-too-sick
 title: 'Round 6: Dynasty vs. A Little Too Sick'
 published: null
 column_slug: event-coverage

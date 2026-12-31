@@ -2,7 +2,6 @@
 id: sydpdvhb
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-2-fruits-vs-team-butchers
 title: 'Round 2: Fruits vs. Team Butchers'
 published: null
 column_slug: null

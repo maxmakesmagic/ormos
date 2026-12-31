@@ -2,7 +2,6 @@
 id: 14wtabed
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-16-makis-matsoukas-vs-18-andrea-mengucci
 title: 'Round 16: Makis Matsoukas vs. (18) Andrea Mengucci'
 published: '2018-02-03'
 column_slug: null

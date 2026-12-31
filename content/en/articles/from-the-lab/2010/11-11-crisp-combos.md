@@ -2,7 +2,6 @@
 id: 0zaa5k5p
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/11-11-crisp-combos
 title: Crisp Combos
 published: '2010-11-11'
 column_slug: from-the-lab

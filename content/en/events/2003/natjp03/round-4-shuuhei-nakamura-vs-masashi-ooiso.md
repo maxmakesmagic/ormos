@@ -2,7 +2,6 @@
 id: trseg0q6
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-4-shuuhei-nakamura-vs-masashi-ooiso
 title: 'Round 4: Shuuhei Nakamura vs. Masashi Ooiso'
 published: null
 column_slug: null

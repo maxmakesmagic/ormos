@@ -2,7 +2,6 @@
 id: yyyyp2r5
 kind: event
 lang: en
-path: /en/events/2002/jpwelcome/sideboard-online-japanese-welcome
 title: Sideboard Online Japanese Welcome
 published: null
 column_slug: null

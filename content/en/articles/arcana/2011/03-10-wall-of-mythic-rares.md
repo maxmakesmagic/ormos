@@ -2,7 +2,6 @@
 id: snatcspt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-10-wall-of-mythic-rares
 title: Wall of Mythic Rares
 published: '2011-03-10'
 column_slug: arcana

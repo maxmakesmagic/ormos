@@ -2,7 +2,6 @@
 id: 1qsbpw4f
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/08-26-dominaria-united-commander-card-image-gallery
 title: Dominaria United Commander Card Image Gallery
 published: '2022-08-26'
 column_slug: card-image-gallery

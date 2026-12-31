@@ -2,7 +2,6 @@
 id: wxrhw4g2
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/final-standings
 title: FINAL STANDINGS
 published: '2016-04-18'
 column_slug: null

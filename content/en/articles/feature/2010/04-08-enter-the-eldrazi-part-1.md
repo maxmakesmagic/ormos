@@ -2,7 +2,6 @@
 id: jz0rttfr
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-08-enter-the-eldrazi-part-1
 title: Enter the Eldrazi, Part 1
 published: '2010-04-08'
 column_slug: feature

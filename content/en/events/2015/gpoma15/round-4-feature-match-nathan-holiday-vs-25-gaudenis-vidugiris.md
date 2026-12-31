@@ -2,7 +2,6 @@
 id: 179d73fc
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-4-feature-match-nathan-holiday-vs-25-gaudenis-vidugiris
 title: 'Round 4 Feature Match: Nathan Holiday vs. (25) Gaudenis Vidugiris'
 published: '2015-01-10'
 column_slug: null

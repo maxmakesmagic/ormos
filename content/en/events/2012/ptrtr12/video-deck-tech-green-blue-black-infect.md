@@ -2,7 +2,6 @@
 id: xmjk5jcr
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-deck-tech-green-blue-black-infect
 title: 'Video Deck Tech: Green-blue-black Infect'
 published: '2012-10-20'
 column_slug: null

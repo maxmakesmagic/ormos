@@ -2,7 +2,6 @@
 id: cha1w59b
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/preview
 title: 'Preview: 熱い夏がはじまる'
 published: null
 column_slug: null

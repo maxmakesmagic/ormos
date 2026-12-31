@@ -2,7 +2,6 @@
 id: tam366nr
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-2-pairings
 title: Grand Prix Detroit 05 - Round 2 Pairings
 published: null
 column_slug: null

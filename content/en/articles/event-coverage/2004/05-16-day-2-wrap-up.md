@@ -2,7 +2,6 @@
 id: 4wca0vjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-day-2-wrap-up
 title: Day 2 Wrap-Up
 published: '2004-05-16'
 column_slug: event-coverage

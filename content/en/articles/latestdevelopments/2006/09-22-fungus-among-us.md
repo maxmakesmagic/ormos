@@ -2,7 +2,6 @@
 id: 07cx7dvs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/09-22-fungus-among-us
 title: Fungus Among Us
 published: '2006-09-22'
 column_slug: latestdevelopments

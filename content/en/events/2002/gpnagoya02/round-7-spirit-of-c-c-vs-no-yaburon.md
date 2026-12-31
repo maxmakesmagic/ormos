@@ -2,7 +2,6 @@
 id: wnda2hnk
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-7-spirit-of-c-c-vs-no-yaburon
 title: 'Round 7: Spirit of C.C. vs. No Yaburon'
 published: null
 column_slug: null

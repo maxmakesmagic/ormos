@@ -2,7 +2,6 @@
 id: ccpqf8w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-round-2-bitter-justice
 title: '2008 Worlds Round 2: Bitter Justice'
 published: '2008-12-11'
 column_slug: event-coverage

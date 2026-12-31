@@ -2,7 +2,6 @@
 id: 1aqnhvkp
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/pro-tour-hall-of-fame-2011-ballot
 title: PRO TOUR HALL OF FAME 2011 BALLOT
 published: null
 column_slug: event-coverage

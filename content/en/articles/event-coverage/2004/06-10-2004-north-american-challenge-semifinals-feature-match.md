@@ -2,7 +2,6 @@
 id: dw6z281v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-2004-north-american-challenge-semifinals-feature-match
 title: 2004 North American Challenge Semifinals Feature Match
 published: '2004-06-10'
 column_slug: event-coverage

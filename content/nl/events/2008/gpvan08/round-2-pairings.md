@@ -2,7 +2,6 @@
 id: m99vd7sf
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

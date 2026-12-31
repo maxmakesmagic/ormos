@@ -2,7 +2,6 @@
 id: n8kz1pfb
 kind: event
 lang: nl
-path: /nl/events/2013/gpcha13/grand-prix-charlotte-blue-round-2-results
 title: Grand Prix Charlotte Blue Round 2 Results
 published: '2013-02-23'
 column_slug: null

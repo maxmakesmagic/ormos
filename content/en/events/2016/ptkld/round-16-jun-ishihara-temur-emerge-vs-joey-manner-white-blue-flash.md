@@ -2,7 +2,6 @@
 id: 3qp5ybd4
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-16-jun-ishihara-temur-emerge-vs-joey-manner-white-blue-flash
 title: 'Round 16: Jun Ishihara (Temur Emerge) vs. Joey Manner (White-Blue Flash)'
 published: '2016-10-16'
 column_slug: null

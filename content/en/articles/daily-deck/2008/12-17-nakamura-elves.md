@@ -2,7 +2,6 @@
 id: n0p4654p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-17-nakamura-elves
 title: Nakamura Elves
 published: '2008-12-17'
 column_slug: daily-deck

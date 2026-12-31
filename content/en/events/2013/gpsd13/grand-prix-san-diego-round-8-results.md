@@ -2,7 +2,6 @@
 id: 1jg24j97
 kind: event
 lang: en
-path: /en/events/2013/gpsd13/grand-prix-san-diego-round-8-results
 title: Grand Prix San Diego Round 8 Results
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdt9qbxk
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-1-white-standings
 title: ROUND 1 WHITE STANDINGS
 published: '2014-11-29'
 column_slug: null

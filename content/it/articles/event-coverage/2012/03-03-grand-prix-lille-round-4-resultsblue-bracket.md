@@ -2,7 +2,6 @@
 id: dw7d8591
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-03-grand-prix-lille-round-4-resultsblue-bracket
 title: Grand Prix Lille Round 4 ResultsBlue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

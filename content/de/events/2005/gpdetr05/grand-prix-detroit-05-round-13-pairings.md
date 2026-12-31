@@ -2,7 +2,6 @@
 id: hqvdzndn
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-13-pairings
 title: Grand Prix Detroit 05 - Round 13 Pairings
 published: null
 column_slug: null

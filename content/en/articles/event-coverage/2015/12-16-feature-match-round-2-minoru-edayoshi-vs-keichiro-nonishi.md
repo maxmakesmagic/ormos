@@ -2,7 +2,6 @@
 id: s0a4fwv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-2-minoru-edayoshi-vs-keichiro-nonishi
 title: 'Feature Match Round 2: Minoru Edayoshi vs. Keichiro Nonishi'
 published: '2015-12-16'
 column_slug: event-coverage

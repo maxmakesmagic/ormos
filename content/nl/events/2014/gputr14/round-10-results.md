@@ -2,7 +2,6 @@
 id: tgj77gc9
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-08-10'
 column_slug: null

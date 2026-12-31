@@ -2,7 +2,6 @@
 id: mtpmset5
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-6-black-results
 title: ROUND 6 BLACK RESULTS
 published: '2015-01-10'
 column_slug: null

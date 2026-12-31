@@ -2,7 +2,6 @@
 id: d5ge22mr
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-1-vs-2
 title: 'Feature Match ラウンド 1: 黒田正城 vs. 植野真一'
 published: null
 column_slug: null

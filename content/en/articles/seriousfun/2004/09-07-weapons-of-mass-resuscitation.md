@@ -2,7 +2,6 @@
 id: s8xyp2ex
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/09-07-weapons-of-mass-resuscitation
 title: Weapons Of Mass Resuscitation
 published: '2004-09-07'
 column_slug: seriousfun

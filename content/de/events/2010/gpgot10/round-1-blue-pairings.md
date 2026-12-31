@@ -2,7 +2,6 @@
 id: 4fy3ffqt
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-1-blue-pairings
 title: Round 1 Blue Pairings
 published: '2010-08-28'
 column_slug: null

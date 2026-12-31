@@ -2,7 +2,6 @@
 id: kdy4jk1e
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-kdy4jk1e
 title: Grand Prix Trial Winning Decklists
 published: 2015-01-10
 event_code: null

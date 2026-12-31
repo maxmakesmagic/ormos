@@ -2,7 +2,6 @@
 id: 5scnh3qa
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-03-2016-world-magic-cup-hype
 title: 2016 World Magic Cup Hype
 published: '2016-11-03'
 column_slug: organized-play

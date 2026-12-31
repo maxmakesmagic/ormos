@@ -2,7 +2,6 @@
 id: 0kwmw2hx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-28-new-magic-artists
 title: New Magic Artists
 published: '2004-07-28'
 column_slug: arcana

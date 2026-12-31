@@ -2,7 +2,6 @@
 id: m9zgzg00
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/07-17-round-6-pairings-2009-grand-prixbrighton
 title: 'Round 6 Pairings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

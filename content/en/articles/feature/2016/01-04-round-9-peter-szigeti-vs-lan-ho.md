@@ -2,7 +2,6 @@
 id: wy2z0fka
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-9-peter-szigeti-vs-lan-ho
 title: 'Round 9: Peter Szigeti vs. Lan Ho'
 published: '2016-01-04'
 column_slug: feature

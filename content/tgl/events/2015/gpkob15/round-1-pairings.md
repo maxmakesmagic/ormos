@@ -2,7 +2,6 @@
 id: byr6c34t
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-11-22'
 column_slug: null

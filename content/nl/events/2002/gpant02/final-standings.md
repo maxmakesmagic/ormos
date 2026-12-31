@@ -2,7 +2,6 @@
 id: z4g0yren
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/final-standings
 title: Final Standings
 published: null
 column_slug: null

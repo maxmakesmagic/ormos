@@ -2,7 +2,6 @@
 id: v9379phf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-round-6-standings
 title: Super Series Championship Round 6 Standings
 published: '2000-01-01'
 column_slug: feature

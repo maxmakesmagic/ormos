@@ -2,7 +2,6 @@
 id: 59146m3j
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-27-join-the-modern-horizons-2-prerelease-event-on-spelltable
 title: Join the Modern Horizons 2 Prerelease Event on SpellTable
 published: '2021-05-27'
 column_slug: feature

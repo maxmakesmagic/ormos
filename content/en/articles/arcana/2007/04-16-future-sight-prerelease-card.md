@@ -2,7 +2,6 @@
 id: 6e3n9h5z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-16-future-sight-prerelease-card
 title: Future Sight Prerelease Card
 published: '2007-04-16'
 column_slug: arcana

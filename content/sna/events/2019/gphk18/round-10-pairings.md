@@ -2,7 +2,6 @@
 id: 706vt7f0
 kind: event
 lang: sna
-path: /sna/events/2019/gphk18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-09-11'
 column_slug: null

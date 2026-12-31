@@ -2,7 +2,6 @@
 id: kwsvrr8q
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-25-mythic-invitational-and-pax-east-survival-guide
 title: Mythic Invitational and PAX East Survival Guide
 published: '2019-03-25'
 column_slug: competitive-gaming

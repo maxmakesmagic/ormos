@@ -2,7 +2,6 @@
 id: 2mbfjse0
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/2003-grand-prix-yokohama-top-8-decks
 title: 2003 Grand Prix Yokohama Top 8 Decks
 published: null
 column_slug: null

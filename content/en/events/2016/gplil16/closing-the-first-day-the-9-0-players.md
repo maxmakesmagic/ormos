@@ -2,7 +2,6 @@
 id: 4z81wra2
 kind: event
 lang: en
-path: /en/events/2016/gplil16/closing-the-first-day-the-9-0-players
 title: 'Closing the First Day: The 9-0 Players'
 published: '2016-08-27'
 column_slug: null

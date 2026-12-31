@@ -2,7 +2,6 @@
 id: wh91ydm2
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-02-25'
 column_slug: null

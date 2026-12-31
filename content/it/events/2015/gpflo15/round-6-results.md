@@ -2,7 +2,6 @@
 id: xhvhp3vb
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-05-16'
 column_slug: null

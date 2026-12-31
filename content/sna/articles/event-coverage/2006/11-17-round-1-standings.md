@@ -2,7 +2,6 @@
 id: nvdwymyn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-17-round-1-standings
 title: Round 1 Standings
 published: '2006-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zp6tq4w1
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-03-03'
 column_slug: null

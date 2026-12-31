@@ -2,7 +2,6 @@
 id: 5hgcn9db
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/11-17-legacy-weapon
 title: Legacy Weapon
 published: '2005-11-17'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 01vazc96
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-07-grand-prix-kuala-lumpur-event-information
 title: Grand Prix Kuala Lumpur Event Information
 published: '2013-12-07'
 column_slug: feature

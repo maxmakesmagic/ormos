@@ -2,7 +2,6 @@
 id: 40wyy78a
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-13-sick-centaurs
 title: Sick Centaurs
 published: '2013-03-13'
 column_slug: arcana

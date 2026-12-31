@@ -2,7 +2,6 @@
 id: rtyk30k5
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-4-white-standings
 title: Grand Prix Richmond Coverage Round 4 White Standings
 published: '2014-03-08'
 column_slug: null

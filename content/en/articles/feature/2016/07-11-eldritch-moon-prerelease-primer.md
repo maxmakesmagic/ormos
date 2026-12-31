@@ -2,7 +2,6 @@
 id: ghxsatk5
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-11-eldritch-moon-prerelease-primer
 title: Eldritch Moon Prerelease Primer
 published: '2016-07-11'
 column_slug: feature

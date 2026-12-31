@@ -2,7 +2,6 @@
 id: b4vcn91b
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

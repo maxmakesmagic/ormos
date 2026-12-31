@@ -2,7 +2,6 @@
 id: fzyeqhy1
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-15-standings
 title: Pro Tour Paris Round 15 Standings
 published: '2011-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 487tgkgv
 kind: event
 lang: jav
-path: /jav/events/2012/gpana12/grand-prix-anaheim-round-11-results
 title: Grand Prix Anaheim Round 11 Results
 published: '2012-05-27'
 column_slug: null

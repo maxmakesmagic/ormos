@@ -2,7 +2,6 @@
 id: yt3r59dt
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-07-18/modern-daily
 title: Modern Daily
 published: '2014-07-18'
 column_slug: null

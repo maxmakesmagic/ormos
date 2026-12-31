@@ -2,7 +2,6 @@
 id: zrwjqcrn
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-elves-vs-goblins-theme-decks
 title: Elves vs Goblins Theme Decks
 published: '2008-08-18'
 column_slug: feature

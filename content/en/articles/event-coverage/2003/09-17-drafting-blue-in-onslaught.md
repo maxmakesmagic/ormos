@@ -2,7 +2,6 @@
 id: hpy5p12v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-17-drafting-blue-in-onslaught
 title: Drafting Blue in Onslaught
 published: '2003-09-17'
 column_slug: event-coverage

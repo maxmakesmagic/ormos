@@ -2,7 +2,6 @@
 id: eta28nk6
 kind: event
 lang: es
-path: /es/events/2017/ptxln/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-11-04'
 column_slug: null

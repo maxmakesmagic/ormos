@@ -2,7 +2,6 @@
 id: 3e4752e9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-video-deck-tech-uwr-with-jeremy-dezani
 title: 'Video Deck Tech: UWR with Jeremy Dezani'
 published: '2014-02-21'
 column_slug: daily-deck

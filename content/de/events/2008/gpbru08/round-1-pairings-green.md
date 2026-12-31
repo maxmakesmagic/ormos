@@ -2,7 +2,6 @@
 id: 1aky3bpa
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: null
 column_slug: null

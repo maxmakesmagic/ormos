@@ -2,7 +2,6 @@
 id: ed6kk2x1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-quarterfinals-david-ochoa-vs-philip-bau
 title: Quarterfinals - David Ochoa vs Philip Bau
 published: '2010-09-12'
 column_slug: event-coverage

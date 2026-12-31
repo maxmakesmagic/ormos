@@ -2,7 +2,6 @@
 id: er0pmcew
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-9-results
 title: 2004 Grand Prix Nagoya Round 9 Results
 published: '2004-08-28'
 column_slug: event-coverage

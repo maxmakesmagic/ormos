@@ -2,7 +2,6 @@
 id: a8f884e2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/05-01-alara-recapped
 title: Alara Recapped
 published: '2009-05-01'
 column_slug: theweekthatwas

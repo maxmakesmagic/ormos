@@ -2,7 +2,6 @@
 id: 8mfxb1ac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-video-deck-tech-kuldotha-forgemaster-with-martin-juza
 title: 'Video Deck Tech: Kuldotha Forgemaster with Martin Juza'
 published: '2011-02-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qa5w0d6b
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/09-23-tazeem
 title: Tazeem
 published: '2009-09-23'
 column_slug: wallpapers

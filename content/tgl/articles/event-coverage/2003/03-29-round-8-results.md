@@ -2,7 +2,6 @@
 id: wtk5wjfe
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-29-round-8-results
 title: Round 8 Results
 published: '2003-03-29'
 column_slug: event-coverage

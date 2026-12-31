@@ -2,7 +2,6 @@
 id: x12j0z2p
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-5-standings-blue-bracket
 title: 'Round 5: Standings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

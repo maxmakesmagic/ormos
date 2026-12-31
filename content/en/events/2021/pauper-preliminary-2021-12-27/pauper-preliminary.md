@@ -2,7 +2,6 @@
 id: 6dbj6cen
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-12-27/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-12-27'
 column_slug: null

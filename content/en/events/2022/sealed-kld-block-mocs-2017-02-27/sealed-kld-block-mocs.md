@@ -2,7 +2,6 @@
 id: zr0sp92y
 kind: event
 lang: en
-path: /en/events/2022/sealed-kld-block-mocs-2017-02-27/sealed-kld-block-mocs
 title: Sealed KLD Block MOCS
 published: '2017-02-27'
 column_slug: null

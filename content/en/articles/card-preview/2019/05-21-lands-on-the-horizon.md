@@ -2,7 +2,6 @@
 id: pvt4j55p
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-21-lands-on-the-horizon
 title: Lands on the Horizon
 published: '2019-05-21'
 column_slug: card-preview

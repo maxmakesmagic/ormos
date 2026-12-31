@@ -2,7 +2,6 @@
 id: yttbt65z
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-14-austin-bursavich-infect-vs-nathan-smith-burn
 title: 'Round 14: Austin Bursavich (Infect) vs. Nathan Smith (Burn)'
 published: '2015-02-07'
 column_slug: null

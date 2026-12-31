@@ -2,7 +2,6 @@
 id: p4hc1aej
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: null
 column_slug: null

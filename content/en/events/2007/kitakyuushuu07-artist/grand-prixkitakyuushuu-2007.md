@@ -2,7 +2,6 @@
 id: n3rxkges
 kind: event
 lang: en
-path: /en/events/2007/kitakyuushuu07-artist/grand-prixkitakyuushuu-2007
 title: Grand Prix–Kitakyuushuu 2007
 published: null
 column_slug: null

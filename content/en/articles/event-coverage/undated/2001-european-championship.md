@@ -2,7 +2,6 @@
 id: 5vjhy0ks
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-european-championship
 title: 2001 European Championship
 published: null
 column_slug: event-coverage

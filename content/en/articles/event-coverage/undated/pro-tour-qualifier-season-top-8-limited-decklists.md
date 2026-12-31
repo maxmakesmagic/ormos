@@ -2,7 +2,6 @@
 id: n9j5zsac
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-qualifier-season-top-8-limited-decklists
 title: 'Pro Tour Qualifier Season: Top 8 Limited Decklists'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 976kc044
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/lifetime-grand-prix-top-8s-2
 title: Lifetime Grand Prix Top 8s
 published: null
 column_slug: event-coverage

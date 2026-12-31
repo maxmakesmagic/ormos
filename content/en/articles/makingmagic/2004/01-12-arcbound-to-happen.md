@@ -2,7 +2,6 @@
 id: sdgavk9n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/01-12-arcbound-to-happen
 title: Arcbound To Happen
 published: '2004-01-12'
 column_slug: makingmagic

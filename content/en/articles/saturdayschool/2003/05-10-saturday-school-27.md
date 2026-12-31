@@ -2,7 +2,6 @@
 id: gtry681p
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/05-10-saturday-school-27
 title: 'Saturday School #27'
 published: '2003-05-10'
 column_slug: saturdayschool

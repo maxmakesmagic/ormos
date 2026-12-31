@@ -2,7 +2,6 @@
 id: e8mpr06k
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-pro-tour-nice
 title: Fantasy Pro Tour for Pro Tour Nice
 published: '2002-04-29'
 column_slug: null

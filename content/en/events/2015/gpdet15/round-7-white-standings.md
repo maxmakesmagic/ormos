@@ -2,7 +2,6 @@
 id: v1vgxd56
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-7-white-standings
 title: ROUND 7 WHITE STANDINGS
 published: '2015-08-15'
 column_slug: null

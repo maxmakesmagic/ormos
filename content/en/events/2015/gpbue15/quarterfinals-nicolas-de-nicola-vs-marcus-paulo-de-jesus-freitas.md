@@ -2,7 +2,6 @@
 id: rgtaz5p2
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/quarterfinals-nicolas-de-nicola-vs-marcus-paulo-de-jesus-freitas
 title: 'Quarterfinals: Nicolas De Nicola vs. Marcus Paulo De Jesus Freitas'
 published: '2015-06-28'
 column_slug: null

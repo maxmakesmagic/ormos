@@ -2,7 +2,6 @@
 id: vx58kbz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-venice-results-4
 title: Fantasy Pro Tour Venice Results
 published: null
 column_slug: event-coverage

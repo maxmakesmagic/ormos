@@ -2,7 +2,6 @@
 id: fk8f2765
 kind: event
 lang: en
-path: /en/events/2013/wc13/2013-world-championship-statistics-vs-field
 title: '2013 World Championship Statistics: Vs. Field'
 published: null
 column_slug: null

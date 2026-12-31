@@ -2,7 +2,6 @@
 id: x0322hhj
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-14-tomohiro-kaji-vs-ryouma-shiozu
 title: 'Round 14: Tomohiro Kaji vs. Ryouma Shiozu'
 published: null
 column_slug: null

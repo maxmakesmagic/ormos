@@ -2,7 +2,6 @@
 id: fc51yv3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-2-pairings
 title: Round 2 Pairings
 published: '2003-05-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sa1waga4
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-04-memorializing-dominaria
 title: Memorializing Dominaria
 published: '2018-04-04'
 column_slug: card-preview

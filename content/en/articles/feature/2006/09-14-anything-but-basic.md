@@ -2,7 +2,6 @@
 id: 7r4kkksd
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-14-anything-but-basic
 title: Anything But Basic
 published: '2006-09-14'
 column_slug: feature

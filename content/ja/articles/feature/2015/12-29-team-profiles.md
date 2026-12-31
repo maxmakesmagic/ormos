@@ -2,7 +2,6 @@
 id: ryeyqk0b
 kind: article
 lang: ja
-path: /ja/articles/feature/2015/12-29-team-profiles
 title: Team Profiles
 published: '2015-12-29'
 column_slug: feature

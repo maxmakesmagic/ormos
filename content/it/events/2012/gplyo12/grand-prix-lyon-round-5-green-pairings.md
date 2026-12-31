@@ -2,7 +2,6 @@
 id: 5kras5f5
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-5-green-pairings
 title: Grand Prix Lyon Round 5 Green Pairings
 published: '2012-11-03'
 column_slug: null

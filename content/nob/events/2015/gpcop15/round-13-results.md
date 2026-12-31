@@ -2,7 +2,6 @@
 id: ndfvgrbk
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-06-21'
 column_slug: null

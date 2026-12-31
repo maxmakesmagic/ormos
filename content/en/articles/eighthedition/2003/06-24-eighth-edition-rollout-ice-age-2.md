@@ -2,7 +2,6 @@
 id: vsdnebkc
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-24-eighth-edition-rollout-ice-age-2
 title: Eighth Edition Rollout - Ice Age
 published: '2003-06-24'
 column_slug: eighthedition

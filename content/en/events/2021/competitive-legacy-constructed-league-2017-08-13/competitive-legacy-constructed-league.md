@@ -2,7 +2,6 @@
 id: a0q2y9jc
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2017-08-13/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-08-13'
 column_slug: null

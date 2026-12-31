@@ -2,7 +2,6 @@
 id: h56nhkcj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-02-magic-stats-guy
 title: Magic Stats Guy
 published: '2014-10-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: tk3hcdh5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-14-inside-r-d-at-pro-tour-khans-of-tarkir
 title: Inside R&D at Pro Tour Khans of Tarkir
 published: '2014-10-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8gzjdec7
 kind: deck
 lang: en
-path: /en/decks/mol287832-8gzjdec7
 title: Magic Online Premier Event Top 8 Decklists (mol287832)
 published: null
 event_code: null

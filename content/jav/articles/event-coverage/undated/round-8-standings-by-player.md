@@ -2,7 +2,6 @@
 id: d34kr63e
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-8-standings-by-player
 title: Round 8 Standings by Player
 published: null
 column_slug: event-coverage

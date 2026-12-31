@@ -2,7 +2,6 @@
 id: 95jehvwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-penta-brazil-is-still-partying
 title: 'Penta: Brazil is Still Partying'
 published: '2002-07-13'
 column_slug: event-coverage

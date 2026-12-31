@@ -2,7 +2,6 @@
 id: 4e0fmg2j
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/planechase-2012-edition-card-set-archive-products-game-info
 title: PLANECHASE (2012 EDITION) - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

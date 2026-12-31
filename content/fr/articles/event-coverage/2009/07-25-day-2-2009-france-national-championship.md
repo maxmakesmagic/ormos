@@ -2,7 +2,6 @@
 id: qpmbdskf
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2009/07-25-day-2-2009-france-national-championship
 title: 'Day 2: 2009 France National Championship'
 published: '2009-07-25'
 column_slug: event-coverage

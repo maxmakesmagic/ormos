@@ -2,7 +2,6 @@
 id: xk278dj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-18-round-12-feature-match-itaru-ishida-v-chikara-nakajima
 title: 'Round 12 Feature Match: Itaru Ishida v. Chikara Nakajima'
 published: '2002-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0jk5hn06
 kind: article
 lang: es
-path: /es/articles/arcana/2004/04-08-announcement-the-kamigawa-block
 title: 'Anuncio: El ciclo Kamigawa'
 published: '2004-04-20'
 column_slug: arcana

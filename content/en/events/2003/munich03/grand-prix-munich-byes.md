@@ -2,7 +2,6 @@
 id: bvpwja3g
 kind: event
 lang: en
-path: /en/events/2003/munich03/grand-prix-munich-byes
 title: Grand Prix Munich Byes
 published: null
 column_slug: null

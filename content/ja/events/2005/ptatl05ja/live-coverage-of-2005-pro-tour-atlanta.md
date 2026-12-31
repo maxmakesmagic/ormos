@@ -2,7 +2,6 @@
 id: wspmcbpb
 kind: event
 lang: ja
-path: /ja/events/2005/ptatl05ja/live-coverage-of-2005-pro-tour-atlanta
 title: Live Coverage of 2005 Pro Tour Atlanta
 published: null
 column_slug: null

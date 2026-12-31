@@ -2,7 +2,6 @@
 id: gf3w11hy
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/03-02-izzet-the-aether
 title: Izzet the Aether!
 published: '2006-03-02'
 column_slug: intotheaether

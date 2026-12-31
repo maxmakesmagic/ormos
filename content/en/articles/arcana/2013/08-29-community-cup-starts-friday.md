@@ -2,7 +2,6 @@
 id: a30k51f9
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-29-community-cup-starts-friday
 title: Community Cup Starts Friday!
 published: '2013-08-29'
 column_slug: arcana

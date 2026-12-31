@@ -2,7 +2,6 @@
 id: cc43y0ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-saturday-at-worlds
 title: 'Video: Saturday at Worlds'
 published: '2009-11-21'
 column_slug: event-coverage

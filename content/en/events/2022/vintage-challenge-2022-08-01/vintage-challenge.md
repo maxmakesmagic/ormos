@@ -2,7 +2,6 @@
 id: 3sfk2edj
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-08-01/vintage-challenge
 title: Vintage Challenge
 published: '2022-08-01'
 column_slug: null

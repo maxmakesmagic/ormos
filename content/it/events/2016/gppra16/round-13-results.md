@@ -2,7 +2,6 @@
 id: zj35s2kz
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-06-12'
 column_slug: null

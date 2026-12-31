@@ -2,7 +2,6 @@
 id: a2ygg62c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-18-onslaught-limited-review-zombies
 title: 'Onslaught Limited Review: Zombies'
 published: '2003-02-18'
 column_slug: event-coverage

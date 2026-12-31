@@ -2,7 +2,6 @@
 id: 1bfejh2s
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-4-pairings
 title: Round 4 Pairings
 published: '2011-07-22'
 column_slug: null

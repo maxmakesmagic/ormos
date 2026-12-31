@@ -2,7 +2,6 @@
 id: 0fq2ajm6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/07-25-wallpaper-of-the-week-diabolic-revelation
 title: 'Wallpaper of the Week: Diabolic Revelation'
 published: '2012-07-25'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: vh2mbye2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-magic-online-championship-round-9-pairings
 title: Magic Online Championship Round 9 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

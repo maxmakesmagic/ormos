@@ -2,7 +2,6 @@
 id: 8q42chjg
 kind: event
 lang: en
-path: /en/events/2012/gptor12/edel-tops-toronto
 title: Edel Tops Toronto!
 published: '2012-12-09'
 column_slug: null

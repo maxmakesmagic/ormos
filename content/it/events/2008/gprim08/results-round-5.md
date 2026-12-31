@@ -2,7 +2,6 @@
 id: hsvrxxqv
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-5
 title: Results Round 5
 published: '2008-09-13'
 column_slug: null

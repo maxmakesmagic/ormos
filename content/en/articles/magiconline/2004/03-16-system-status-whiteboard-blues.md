@@ -2,7 +2,6 @@
 id: 02qgc35q
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-16-system-status-whiteboard-blues
 title: 'System Status: Whiteboard Blues'
 published: '2004-03-16'
 column_slug: magiconline

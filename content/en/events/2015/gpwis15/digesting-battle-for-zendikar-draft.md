@@ -2,7 +2,6 @@
 id: hf8420kw
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/digesting-battle-for-zendikar-draft
 title: Digesting Battle for Zendikar Draft
 published: '2015-10-11'
 column_slug: null

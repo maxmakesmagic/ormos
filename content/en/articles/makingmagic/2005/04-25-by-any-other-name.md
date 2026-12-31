@@ -2,7 +2,6 @@
 id: 62328t7j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/04-25-by-any-other-name
 title: By Any Other Name
 published: '2005-04-25'
 column_slug: makingmagic

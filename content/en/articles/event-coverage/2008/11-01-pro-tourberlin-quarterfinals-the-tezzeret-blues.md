@@ -2,7 +2,6 @@
 id: pvrhch33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-quarterfinals-the-tezzeret-blues
 title: 'Pro Tour–Berlin Quarterfinals: The Tezzeret Blues'
 published: '2008-11-01'
 column_slug: event-coverage

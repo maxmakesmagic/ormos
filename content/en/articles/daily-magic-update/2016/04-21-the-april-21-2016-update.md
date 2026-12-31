@@ -2,7 +2,6 @@
 id: 804gtm0m
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-21-the-april-21-2016-update
 title: The April 21, 2016 Update
 published: '2016-04-21'
 column_slug: daily-magic-update

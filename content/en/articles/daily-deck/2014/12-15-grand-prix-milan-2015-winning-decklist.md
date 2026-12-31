@@ -2,7 +2,6 @@
 id: pzxcgynf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-15-grand-prix-milan-2015-winning-decklist
 title: GRAND PRIX MILAN 2015 WINNING DECKLIST
 published: '2014-12-15'
 column_slug: daily-deck

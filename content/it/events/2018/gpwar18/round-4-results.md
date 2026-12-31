@@ -2,7 +2,6 @@
 id: 4bnsrv27
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-4-results
 title: Round 4 Results
 published: '2018-11-21'
 column_slug: null

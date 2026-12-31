@@ -2,7 +2,6 @@
 id: zh67db6f
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/14-lee-ji-hoon-vs-kang-jisang
 title: 'ラウンド 14: Lee Ji-Hoon vs. Kang Jisang'
 published: null
 column_slug: null

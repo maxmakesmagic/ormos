@@ -2,7 +2,6 @@
 id: 95w8apt0
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-08-08'
 column_slug: null

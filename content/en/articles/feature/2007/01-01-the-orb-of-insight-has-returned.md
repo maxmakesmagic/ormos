@@ -2,7 +2,6 @@
 id: fh9c2dt4
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-01-the-orb-of-insight-has-returned
 title: The Orb of Insight has returned!
 published: '2007-01-01'
 column_slug: feature

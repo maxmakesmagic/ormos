@@ -2,7 +2,6 @@
 id: rfnstbr0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-10-pairings
 title: Grand Prix Rimini Round 10 Pairings
 published: '2013-07-28'
 column_slug: event-coverage

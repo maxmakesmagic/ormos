@@ -2,7 +2,6 @@
 id: xkt7x919
 kind: event
 lang: en
-path: /en/events/2010/houston10/grand-prixhouston-2010-trials
 title: Grand Prix–Houston 2010 Trials
 published: null
 column_slug: null

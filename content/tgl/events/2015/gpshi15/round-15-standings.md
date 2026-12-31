@@ -2,7 +2,6 @@
 id: c0b1twx5
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-01-11'
 column_slug: null

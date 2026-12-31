@@ -2,7 +2,6 @@
 id: 8gtktcyc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-21-sealed-6-m13-boosters-mocs-532332713
 title: 'Sealed 6 M13 Boosters MOCS #532332713'
 published: '2013-04-21'
 column_slug: magic-online-results

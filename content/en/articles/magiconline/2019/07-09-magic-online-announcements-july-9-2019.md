@@ -2,7 +2,6 @@
 id: d9907bct
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/07-09-magic-online-announcements-july-9-2019
 title: Magic Online Announcements, July 9, 2019
 published: '2019-07-09'
 column_slug: magiconline

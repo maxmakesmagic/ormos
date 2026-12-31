@@ -2,7 +2,6 @@
 id: 9z0asy1r
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/from-the-vault-angels-card-set-archive-products-game-info
 title: 'FROM THE VAULT: ANGELS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

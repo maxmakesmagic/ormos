@@ -2,7 +2,6 @@
 id: t040badp
 kind: article
 lang: en
-path: /en/articles/magicthegathering-combos/2003/06-14-magicthegathering-combos
 title: MagicTheGathering.Combos
 published: '2003-06-14'
 column_slug: magicthegathering-combos

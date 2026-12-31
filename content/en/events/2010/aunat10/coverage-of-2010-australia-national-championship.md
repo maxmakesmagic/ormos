@@ -2,7 +2,6 @@
 id: dpg2gtt3
 kind: event
 lang: en
-path: /en/events/2010/aunat10/coverage-of-2010-australia-national-championship
 title: Coverage of 2010 Australia National Championship
 published: '2010-07-25'
 column_slug: null

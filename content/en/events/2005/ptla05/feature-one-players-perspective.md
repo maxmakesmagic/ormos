@@ -2,7 +2,6 @@
 id: fek5x46y
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-one-players-perspective
 title: 'Feature: One Player''s Perspective'
 published: null
 column_slug: null

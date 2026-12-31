@@ -2,7 +2,6 @@
 id: ckf6v06f
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/vs-2
 title: '決勝 : 森 勝洋（東京） vs. 山本 昇平（広島）'
 published: null
 column_slug: null

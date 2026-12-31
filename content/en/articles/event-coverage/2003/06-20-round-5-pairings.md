@@ -2,7 +2,6 @@
 id: pc2f2mkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-5-pairings
 title: Round 5 Pairings
 published: '2003-06-20'
 column_slug: event-coverage

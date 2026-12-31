@@ -2,7 +2,6 @@
 id: hqanbmty
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-31-when-to-cast-your-spells
 title: When to Cast Your Spells
 published: '2015-08-31'
 column_slug: feature

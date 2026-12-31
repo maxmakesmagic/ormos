@@ -2,7 +2,6 @@
 id: y4txx81d
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

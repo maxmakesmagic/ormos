@@ -2,7 +2,6 @@
 id: aghydanj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-scott-wills-england-vs-eivind-nitter-norway
 title: 'Quarterfinal Feature Match: Scott Wills (England) vs. Eivind Nitter (Norway)'
 published: '2015-09-02'
 column_slug: event-coverage

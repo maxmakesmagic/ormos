@@ -2,7 +2,6 @@
 id: sgtbm5e8
 kind: event
 lang: sna
-path: /sna/events/2012/gpsha12/grand-prix-shanghai-round-11-results
 title: Grand Prix Shanghai Round 11 Results
 published: '2012-07-29'
 column_slug: null

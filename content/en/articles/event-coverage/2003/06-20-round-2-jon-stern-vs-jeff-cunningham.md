@@ -2,7 +2,6 @@
 id: zr5rayj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-2-jon-stern-vs-jeff-cunningham
 title: 'Round 2: Jon Stern vs. Jeff Cunningham'
 published: '2003-06-20'
 column_slug: event-coverage

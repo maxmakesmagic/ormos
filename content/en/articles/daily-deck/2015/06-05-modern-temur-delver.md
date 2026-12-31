@@ -2,7 +2,6 @@
 id: 7sqv25h0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-05-modern-temur-delver
 title: Modern Temur Delver
 published: '2015-06-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8ew35yrs
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-7-standings-blue-bracket
 title: Round 7 Standings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

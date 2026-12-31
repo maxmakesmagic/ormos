@@ -2,7 +2,6 @@
 id: t2wknqs0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/07-17-force-of-will
 title: Force of Will
 published: '2007-07-17'
 column_slug: limitedinformation

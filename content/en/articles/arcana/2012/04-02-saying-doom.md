@@ -2,7 +2,6 @@
 id: pyk1q06w
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-02-saying-doom
 title: Saying Doom
 published: '2012-04-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1p6tfc1r
 kind: event
 lang: it
-path: /it/events/2012/gpsea12/grand-prix-seattle-round-6-pairings
 title: Grand Prix Seattle Round 6 Pairings
 published: '2012-03-03'
 column_slug: null

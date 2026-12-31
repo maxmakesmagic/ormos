@@ -2,7 +2,6 @@
 id: pye4awdt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-13-standard-daily-94686810
 title: 'Standard Daily #94686810'
 published: '2010-02-13'
 column_slug: magic-online-results

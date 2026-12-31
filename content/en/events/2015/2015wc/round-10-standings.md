@@ -2,7 +2,6 @@
 id: k0tyk0vy
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-28'
 column_slug: null

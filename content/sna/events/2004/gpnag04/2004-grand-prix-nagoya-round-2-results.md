@@ -2,7 +2,6 @@
 id: xf4v4eca
 kind: event
 lang: sna
-path: /sna/events/2004/gpnag04/2004-grand-prix-nagoya-round-2-results
 title: 2004 Grand Prix Nagoya Round 2 Results
 published: null
 column_slug: null

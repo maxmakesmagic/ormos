@@ -2,7 +2,6 @@
 id: qxd9z233
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-08-blue-devotion
 title: Blue Devotion
 published: '2015-05-08'
 column_slug: daily-deck

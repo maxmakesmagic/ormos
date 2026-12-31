@@ -2,7 +2,6 @@
 id: s5yqafqe
 kind: event
 lang: en
-path: /en/events/2011/paris11-spellslingers/magic-weekend-paris-spellslingers
 title: Magic Weekend Paris Spellslingers
 published: null
 column_slug: null

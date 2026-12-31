@@ -2,7 +2,6 @@
 id: 7ksa8mek
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-03-30/vintage-daily
 title: Vintage Daily
 published: '2015-03-30'
 column_slug: null

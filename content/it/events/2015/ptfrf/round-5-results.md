@@ -2,7 +2,6 @@
 id: jgs65g12
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-02-06'
 column_slug: null

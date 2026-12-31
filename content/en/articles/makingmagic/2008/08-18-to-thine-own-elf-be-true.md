@@ -2,7 +2,6 @@
 id: 9jagvrv5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/08-18-to-thine-own-elf-be-true
 title: To Thine Own Elf Be True
 published: '2008-08-18'
 column_slug: makingmagic

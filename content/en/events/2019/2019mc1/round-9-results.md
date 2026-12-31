@@ -2,7 +2,6 @@
 id: g1081ncp
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-9-results
 title: Round 9 Results
 published: '2019-02-19'
 column_slug: null

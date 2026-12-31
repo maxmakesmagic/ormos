@@ -2,7 +2,6 @@
 id: zcxmx7b8
 kind: deck
 lang: en
-path: /en/decks/mol425307-zcxmx7b8
 title: Magic Online Premier Event Top 8 Decklists (mol425307)
 published: null
 event_code: null

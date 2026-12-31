@@ -2,7 +2,6 @@
 id: 8vcx702j
 kind: event
 lang: en
-path: /en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-31
 title: 'Pro Tour–Los Angeles Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

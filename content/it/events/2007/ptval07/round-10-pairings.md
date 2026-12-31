@@ -2,7 +2,6 @@
 id: 6mjvhxtf
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

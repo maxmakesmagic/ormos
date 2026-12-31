@@ -2,7 +2,6 @@
 id: 5h7kxb8a
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-27-signed-beta-set
 title: Signed Beta Set
 published: '2012-12-27'
 column_slug: arcana

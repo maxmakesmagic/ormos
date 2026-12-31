@@ -2,7 +2,6 @@
 id: r8v72fab
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/10-08-investigating-your-suggestions
 title: Investigating Your Suggestions
 published: '2003-10-08'
 column_slug: learningcurve

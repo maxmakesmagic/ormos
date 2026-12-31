@@ -2,7 +2,6 @@
 id: cm32da31
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-6-masahiko-morita-vs-tomohide-sasagawa
 title: 'Round 6: Masahiko Morita vs. Tomohide Sasagawa'
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ta1da8d3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-results-by-player-2
 title: Round 3 Results by Player
 published: '2015-09-02'
 column_slug: event-coverage

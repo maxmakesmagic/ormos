@@ -2,7 +2,6 @@
 id: mja03p61
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-10-celebrate-pride-month-in-june-with-magic-presents-pride
 title: 'Celebrate Pride Month in June with Magic Presents: Pride'
 published: '2024-06-10'
 column_slug: announcements

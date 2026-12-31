@@ -2,7 +2,6 @@
 id: shva165g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-13-sometimes-the-bear-gets-you
 title: 'Round 13: Sometimes the Bear Gets You'
 published: '2007-07-28'
 column_slug: event-coverage

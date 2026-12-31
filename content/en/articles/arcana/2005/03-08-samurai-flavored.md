@@ -2,7 +2,6 @@
 id: yxesbxg1
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-08-samurai-flavored
 title: Samurai Flavored
 published: '2005-03-08'
 column_slug: arcana

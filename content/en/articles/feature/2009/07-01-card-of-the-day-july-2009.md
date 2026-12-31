@@ -2,7 +2,6 @@
 id: tq2b4xg2
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-01-card-of-the-day-july-2009
 title: Card of the Day - July, 2009
 published: '2009-07-01'
 column_slug: feature

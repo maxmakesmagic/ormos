@@ -2,7 +2,6 @@
 id: kkb3n3a0
 kind: article
 lang: en
-path: /en/articles/academy/2007/07-14-ten-beginner-mistakes
 title: Ten Beginner Mistakes
 published: '2007-07-14'
 column_slug: academy

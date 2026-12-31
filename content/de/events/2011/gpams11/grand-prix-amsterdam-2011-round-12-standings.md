@@ -2,7 +2,6 @@
 id: nf33m1ft
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-round-12-standings
 title: Grand Prix Amsterdam 2011 Round 12 Standings
 published: '2011-10-22'
 column_slug: null

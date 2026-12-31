@@ -2,7 +2,6 @@
 id: kcha0qhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-3-down-the-drain
 title: 'Round 3: Down the Drain'
 published: '2007-02-09'
 column_slug: event-coverage

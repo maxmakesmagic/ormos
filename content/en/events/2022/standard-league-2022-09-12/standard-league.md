@@ -2,7 +2,6 @@
 id: pbnyf4sc
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-09-12/standard-league
 title: Standard League
 published: '2022-09-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gz1kse3v
 kind: event
 lang: en
-path: /en/events/2003/gppit03/sealed-deck-2-the-muppet-show
 title: 'Sealed Deck 2: The Muppet Show'
 published: null
 column_slug: null

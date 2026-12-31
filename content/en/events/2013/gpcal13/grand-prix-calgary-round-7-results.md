@@ -2,7 +2,6 @@
 id: tjh64ngy
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-7-results
 title: Grand Prix Calgary Round 7 Results
 published: '2013-07-27'
 column_slug: null

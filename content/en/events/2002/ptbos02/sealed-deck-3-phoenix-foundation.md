@@ -2,7 +2,6 @@
 id: dtntspxq
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/sealed-deck-3-phoenix-foundation
 title: 'Sealed Deck 3: Phoenix Foundation'
 published: null
 column_slug: null

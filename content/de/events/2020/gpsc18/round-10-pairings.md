@@ -2,7 +2,6 @@
 id: 04ex5s5g
 kind: event
 lang: de
-path: /de/events/2020/gpsc18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-01-04'
 column_slug: null

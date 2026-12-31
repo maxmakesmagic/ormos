@@ -2,7 +2,6 @@
 id: 1sfgcqyf
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/04-09-grand-prix-dallas-round-5-results
 title: Grand Prix Dallas Round 5 Results
 published: '2011-04-09'
 column_slug: event-coverage

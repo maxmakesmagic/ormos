@@ -2,7 +2,6 @@
 id: 9qaqc90a
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-10-grand-prix-los-angeles-2002-trial-winners
 title: Grand Prix - Los Angeles 2002 Trial Winners
 published: '2002-10-10'
 column_slug: feature

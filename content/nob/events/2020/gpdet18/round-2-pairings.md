@@ -2,7 +2,6 @@
 id: 99tm3ke4
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-09-07'
 column_slug: null

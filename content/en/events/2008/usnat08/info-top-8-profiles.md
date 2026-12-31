@@ -2,7 +2,6 @@
 id: mnaryvv4
 kind: event
 lang: en
-path: /en/events/2008/usnat08/info-top-8-profiles
 title: 'Info: Top 8 Profiles'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 949yyv0v
 kind: event
 lang: it
-path: /it/events/2018/ptrix/round-13-pairings
 title: Round 13 Pairings
 published: '2018-02-03'
 column_slug: null

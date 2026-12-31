@@ -2,7 +2,6 @@
 id: 5k4103j7
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-22-grand-prix-milan-2014-event-information
 title: Grand Prix Milan 2014 Event Information
 published: '2014-04-22'
 column_slug: feature

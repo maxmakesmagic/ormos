@@ -2,7 +2,6 @@
 id: b479k7yp
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-28-wallpaper-of-the-week-upwelling
 title: 'Wallpaper of the Week: Upwelling'
 published: '2007-09-28'
 column_slug: arcana

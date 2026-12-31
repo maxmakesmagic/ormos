@@ -2,7 +2,6 @@
 id: 0jab7v6a
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/01-22-building-competitively-with-oath
 title: Building Competitively with Oath
 published: '2016-01-22'
 column_slug: top-decks

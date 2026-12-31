@@ -2,7 +2,6 @@
 id: m6n8h5ge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-nine-standings
 title: Round Nine Standings
 published: '2000-01-01'
 column_slug: event-coverage

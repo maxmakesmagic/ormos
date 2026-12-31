@@ -2,7 +2,6 @@
 id: zs375stq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/06-29-a-breath-of-fresh-air
 title: A Breath Of Fresh Air
 published: '2004-06-29'
 column_slug: seriousfun

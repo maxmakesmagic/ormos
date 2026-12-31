@@ -2,7 +2,6 @@
 id: 6x9c6p9f
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/grand-prix-kobe-round-9-roundup
 title: Grand Prix Kobe Round 9 Roundup
 published: '2015-11-21'
 column_slug: null

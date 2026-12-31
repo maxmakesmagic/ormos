@@ -2,7 +2,6 @@
 id: 7nhgsqhe
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-04-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm
 title: 'A Planeswalker''s Guide to New Phyrexia: The Vicious Swarm'
 published: '2011-04-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: p3kts47c
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/09-01-its-good-to-be-king-very-good
 title: It's Good to Be King. Very Good.
 published: '2011-09-01'
 column_slug: top-decks

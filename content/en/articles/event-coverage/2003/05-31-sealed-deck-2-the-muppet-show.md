@@ -2,7 +2,6 @@
 id: gwphs75f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-sealed-deck-2-the-muppet-show
 title: 'Sealed Deck 2: The Muppet Show'
 published: '2003-05-31'
 column_slug: event-coverage

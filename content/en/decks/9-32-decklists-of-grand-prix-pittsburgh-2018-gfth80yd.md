@@ -2,7 +2,6 @@
 id: gfth80yd
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-of-grand-prix-pittsburgh-2018-gfth80yd
 title: 9-32 Decklists of Grand Prix Pittsburgh 2018
 published: 2018-06-24
 event_code: null

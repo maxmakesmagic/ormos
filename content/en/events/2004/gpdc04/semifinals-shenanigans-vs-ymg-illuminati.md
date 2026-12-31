@@ -2,7 +2,6 @@
 id: 4he35tqy
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/semifinals-shenanigans-vs-ymg-illuminati
 title: 'Semifinals: Shenanigans vs. YMG/Illuminati'
 published: null
 column_slug: null

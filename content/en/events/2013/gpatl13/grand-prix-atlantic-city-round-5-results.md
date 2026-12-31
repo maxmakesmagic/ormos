@@ -2,7 +2,6 @@
 id: ra329chp
 kind: event
 lang: en
-path: /en/events/2013/gpatl13/grand-prix-atlantic-city-round-5-results
 title: Grand Prix Atlantic City Round 5 Results
 published: '2013-01-12'
 column_slug: null

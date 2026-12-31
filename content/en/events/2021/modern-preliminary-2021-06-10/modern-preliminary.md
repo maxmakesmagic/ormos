@@ -2,7 +2,6 @@
 id: rweceqxt
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-06-10/modern-preliminary
 title: Modern Preliminary
 published: '2021-06-10'
 column_slug: null

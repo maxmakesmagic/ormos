@@ -2,7 +2,6 @@
 id: mkcxaax2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-kyle-rose-vs-kamiel-cornelissen
 title: 'Quarterfinal Feature Match: Kyle Rose vs. Kamiel Cornelissen'
 published: null
 column_slug: event-coverage

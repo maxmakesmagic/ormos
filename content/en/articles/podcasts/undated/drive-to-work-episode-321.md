@@ -2,7 +2,6 @@
 id: tpr35rbq
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-321
 title: 'Drive to Work: Episode 321'
 published: null
 column_slug: podcasts

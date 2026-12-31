@@ -2,7 +2,6 @@
 id: e896kdx6
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-10-nathan-holiday-vs-charlie-rinehart
 title: 'ROUND 10: NATHAN HOLIDAY VS. CHARLIE RINEHART'
 published: '2014-07-27'
 column_slug: null

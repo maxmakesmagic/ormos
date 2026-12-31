@@ -2,7 +2,6 @@
 id: tw5qqydt
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-6-one-step-ahead
 title: 'Round 6: One Step Ahead'
 published: '2013-05-17'
 column_slug: null

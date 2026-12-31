@@ -2,7 +2,6 @@
 id: 8d8stb76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-3-4-place-playoff-richard-hoaen-vs-guillaume-daoust
 title: '3/4-Place Playoff: Richard Hoaen vs. Guillaume Daoust'
 published: '2003-06-22'
 column_slug: event-coverage

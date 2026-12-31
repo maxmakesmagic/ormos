@@ -2,7 +2,6 @@
 id: jyt0b7x9
 kind: event
 lang: en
-path: /en/events/2009/nottingham05/grand-prix-nottingham-2005-side-events-schedule
 title: Grand Prix Nottingham 2005 Side Events Schedule
 published: null
 column_slug: null

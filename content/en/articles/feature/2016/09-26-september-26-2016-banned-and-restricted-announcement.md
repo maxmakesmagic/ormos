@@ -2,7 +2,6 @@
 id: tazadjef
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-26-september-26-2016-banned-and-restricted-announcement
 title: September 26, 2016 Banned and Restricted Announcement
 published: '2016-09-26'
 column_slug: feature

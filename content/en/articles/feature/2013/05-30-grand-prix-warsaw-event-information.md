@@ -2,7 +2,6 @@
 id: mvzhmr2q
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-30-grand-prix-warsaw-event-information
 title: Grand Prix Warsaw Event Information
 published: '2013-05-30'
 column_slug: feature

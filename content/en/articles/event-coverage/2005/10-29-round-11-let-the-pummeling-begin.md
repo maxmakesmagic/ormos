@@ -2,7 +2,6 @@
 id: b2rg9rp9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-11-let-the-pummeling-begin
 title: 'Round 11: Let the Pummeling Begin'
 published: '2005-10-29'
 column_slug: event-coverage

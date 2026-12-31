@@ -2,7 +2,6 @@
 id: sdr4w9p7
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-02-grand-prix-lisbon
 title: Grand Prix - Lisbon
 published: '2005-03-02'
 column_slug: feature

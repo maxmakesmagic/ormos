@@ -2,7 +2,6 @@
 id: 9tcby66a
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-3-only-right-answers
 title: 'Pro Tour–Berlin Round 3: Only Right Answers'
 published: null
 column_slug: null

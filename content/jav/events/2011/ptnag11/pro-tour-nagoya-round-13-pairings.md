@@ -2,7 +2,6 @@
 id: j59t5bqm
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-13-pairings
 title: Pro Tour Nagoya Round 13 Pairings
 published: '2011-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y7hjw4xc
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-09-magic-story-podcast-wizards
 title: 'Magic Story Podcast: Wizards'
 published: '2017-08-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rgke08wp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-day-2-decks
 title: Day 2 Decks
 published: '2008-03-16'
 column_slug: event-coverage

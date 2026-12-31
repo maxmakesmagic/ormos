@@ -2,7 +2,6 @@
 id: gjjt8wtq
 kind: event
 lang: de
-path: /de/events/2020/gpsc18/round-5-results
 title: Round 5 Results
 published: '2018-01-04'
 column_slug: null

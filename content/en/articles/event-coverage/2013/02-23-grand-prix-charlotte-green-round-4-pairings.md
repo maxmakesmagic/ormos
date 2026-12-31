@@ -2,7 +2,6 @@
 id: z32e6cr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-4-pairings
 title: Grand Prix Charlotte Green Round 4 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

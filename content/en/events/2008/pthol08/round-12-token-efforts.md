@@ -2,7 +2,6 @@
 id: p18x4a95
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-12-token-efforts
 title: 'Round 12: Token Efforts'
 published: null
 column_slug: null

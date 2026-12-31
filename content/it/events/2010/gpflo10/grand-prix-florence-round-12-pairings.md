@@ -2,7 +2,6 @@
 id: rs9xjame
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-12-pairings
 title: Grand Prix-Florence Round 12 Pairings
 published: '2010-11-28'
 column_slug: null

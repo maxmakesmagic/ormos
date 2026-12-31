@@ -2,7 +2,6 @@
 id: rggp2xpx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-02-creative-differences
 title: Creative Differences
 published: '2012-01-02'
 column_slug: makingmagic

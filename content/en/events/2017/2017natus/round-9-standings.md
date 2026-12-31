@@ -2,7 +2,6 @@
 id: sbvcyxd1
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-10-15'
 column_slug: null

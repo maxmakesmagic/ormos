@@ -2,7 +2,6 @@
 id: hg2mjgry
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/06-23-mtg-arena-state-of-the-game-june-2020
 title: 'MTG Arena: State of The Game – June 2020'
 published: '2020-06-23'
 column_slug: mtg-arena

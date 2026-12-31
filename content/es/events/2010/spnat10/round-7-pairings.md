@@ -2,7 +2,6 @@
 id: r1j49h5w
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-7-pairings
 title: Round 7 Pairings
 published: '2010-08-07'
 column_slug: null

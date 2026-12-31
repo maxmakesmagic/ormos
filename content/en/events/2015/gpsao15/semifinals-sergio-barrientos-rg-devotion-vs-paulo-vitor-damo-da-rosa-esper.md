@@ -2,7 +2,6 @@
 id: y9qfj3sa
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/semifinals-sergio-barrientos-rg-devotion-vs-paulo-vitor-damo-da-rosa-esper
 title: 'Semifinals: Sergio Barrientos (RG Devotion) vs. Paulo Vitor Damo da Rosa (Esper
   Dragons)'
 published: '2015-05-03'

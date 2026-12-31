@@ -2,7 +2,6 @@
 id: q4d1efzz
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

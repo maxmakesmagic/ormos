@@ -2,7 +2,6 @@
 id: vvha0327
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2019-08-14/pauper-league
 title: Pauper League
 published: '2019-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8wz1sfs0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/02-26-serieusement-amusant
 title: Sérieusement Amusant
 published: '2013-02-26'
 column_slug: seriousfun

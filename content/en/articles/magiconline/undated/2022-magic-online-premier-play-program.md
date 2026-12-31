@@ -2,7 +2,6 @@
 id: 17w43rq1
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/2022-magic-online-premier-play-program
 title: 2022 Magic Online Premier Play Program
 published: null
 column_slug: magiconline

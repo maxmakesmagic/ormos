@@ -2,7 +2,6 @@
 id: rsya8p9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-4-pairings-2
 title: Round 4 Pairings
 published: '2003-01-17'
 column_slug: event-coverage

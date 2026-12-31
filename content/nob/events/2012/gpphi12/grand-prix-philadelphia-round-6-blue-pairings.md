@@ -2,7 +2,6 @@
 id: hdcc1r2d
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-pairings
 title: Grand Prix Philadelphia Round 6 Blue Pairings
 published: '2012-10-27'
 column_slug: null

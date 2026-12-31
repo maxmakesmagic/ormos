@@ -2,7 +2,6 @@
 id: 4b1g14tb
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-13-from-the-vault-packaging
 title: From the Vault Packaging
 published: '2013-06-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a56ny8mf
 kind: event
 lang: nl
-path: /nl/events/2012/gpchi12/grand-prix-chicago-round-15-results
 title: Grand Prix Chicago Round 15 Results
 published: '2012-11-11'
 column_slug: null

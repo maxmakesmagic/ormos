@@ -2,7 +2,6 @@
 id: hp0dm8sj
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-15-pairings
 title: Grand Prix Prague Round 15 Pairings
 published: '2011-05-21'
 column_slug: null

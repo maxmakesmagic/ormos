@@ -2,7 +2,6 @@
 id: s4ax48hs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-6-eivind-nitter-vs-stan-van-der-velden
 title: 'Round 6: Eivind Nitter vs. Stan van der Velden'
 published: '2002-03-23'
 column_slug: event-coverage

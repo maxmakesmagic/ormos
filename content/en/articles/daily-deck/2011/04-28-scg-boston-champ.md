@@ -2,7 +2,6 @@
 id: p8vh5trk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-28-scg-boston-champ
 title: SCG Boston Champ
 published: '2011-04-28'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z8fgrf14
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-10-results
 title: Round 10 Results
 published: '2018-09-07'
 column_slug: null

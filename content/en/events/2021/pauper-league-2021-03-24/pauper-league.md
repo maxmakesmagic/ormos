@@ -2,7 +2,6 @@
 id: s3j99gw3
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-03-24/pauper-league
 title: Pauper League
 published: '2021-03-24'
 column_slug: null

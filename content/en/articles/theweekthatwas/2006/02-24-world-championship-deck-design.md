@@ -2,7 +2,6 @@
 id: 88h1wp1f
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/02-24-world-championship-deck-design
 title: World Championship Deck Design
 published: '2006-02-24'
 column_slug: theweekthatwas

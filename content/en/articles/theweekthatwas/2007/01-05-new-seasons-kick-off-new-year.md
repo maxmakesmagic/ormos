@@ -2,7 +2,6 @@
 id: 6vt3ksje
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/01-05-new-seasons-kick-off-new-year
 title: New Seasons Kick off New Year
 published: '2007-01-05'
 column_slug: theweekthatwas

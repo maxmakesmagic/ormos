@@ -2,7 +2,6 @@
 id: jg0y3yks
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-day-1-blog-archive
 title: Grand Prix Singapore 05 - Day 1 Blog Archive
 published: null
 column_slug: null

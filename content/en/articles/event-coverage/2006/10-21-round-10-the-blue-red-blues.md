@@ -2,7 +2,6 @@
 id: etvp6zhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-10-the-blue-red-blues
 title: 'Round 10: The Blue-Red Blues'
 published: '2006-10-21'
 column_slug: event-coverage

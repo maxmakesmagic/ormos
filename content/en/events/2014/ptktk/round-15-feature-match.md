@@ -2,7 +2,6 @@
 id: 9tn0srkj
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-15-feature-match
 title: ROUND 15 FEATURE MATCH
 published: '2014-10-12'
 column_slug: null

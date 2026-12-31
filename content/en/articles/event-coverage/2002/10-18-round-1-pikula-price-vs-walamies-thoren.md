@@ -2,7 +2,6 @@
 id: 86tg8mvv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-1-pikula-price-vs-walamies-thoren
 title: 'Round 1: Pikula & Price vs. Walamies & Thoren'
 published: '2002-10-18'
 column_slug: event-coverage

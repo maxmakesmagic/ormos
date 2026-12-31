@@ -2,7 +2,6 @@
 id: a80ynxvv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-21-armadillos
 title: Armadillos
 published: '2002-06-21'
 column_slug: arcana

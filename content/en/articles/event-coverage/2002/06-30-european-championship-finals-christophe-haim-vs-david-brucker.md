@@ -2,7 +2,6 @@
 id: nrh5dwx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-european-championship-finals-christophe-haim-vs-david-brucker
 title: 'European Championship Finals: Christophe Haim vs. David Brucker'
 published: '2002-06-30'
 column_slug: event-coverage

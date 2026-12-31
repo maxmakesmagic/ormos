@@ -2,7 +2,6 @@
 id: 8c1cbhcv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/04-03-march-of-the-machine-learning-part-2
 title: March of the Machine Learning, Part 2
 published: '2023-04-03'
 column_slug: makingmagic

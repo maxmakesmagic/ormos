@@ -2,7 +2,6 @@
 id: 12qnj33x
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/13-vs-sylvain-lauriol
 title: 'ラウンド 13: 藤田剛史 vs. Sylvain Lauriol'
 published: null
 column_slug: null

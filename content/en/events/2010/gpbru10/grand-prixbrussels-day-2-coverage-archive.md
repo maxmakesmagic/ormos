@@ -2,7 +2,6 @@
 id: 92swncap
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-day-2-coverage-archive
 title: 'Grand Prix–Brussels: Day 2 Coverage Archive'
 published: '2010-03-28'
 column_slug: null

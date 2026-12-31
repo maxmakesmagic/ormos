@@ -2,7 +2,6 @@
 id: 8edyz511
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-15-a-real-fight
 title: 'Round 15: A Real Fight'
 published: '2010-09-04'
 column_slug: null

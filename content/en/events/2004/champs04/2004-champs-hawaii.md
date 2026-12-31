@@ -2,7 +2,6 @@
 id: ms4a4mkb
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-hawaii
 title: '2004 Champs: Hawaii'
 published: null
 column_slug: null

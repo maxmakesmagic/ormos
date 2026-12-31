@@ -2,7 +2,6 @@
 id: gjeynkh9
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-26-the-cube-is-back
 title: The Cube Is Back
 published: '2012-09-26'
 column_slug: arcana

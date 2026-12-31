@@ -2,7 +2,6 @@
 id: 3qhxgjp9
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-round-16-feature-match-a-mythic-clash
 title: 'Round 16 Feature Match: A Mythic Clash'
 published: '2012-02-10'
 column_slug: organized-play

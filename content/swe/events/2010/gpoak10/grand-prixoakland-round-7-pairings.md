@@ -2,7 +2,6 @@
 id: 4sda7ryx
 kind: event
 lang: swe
-path: /swe/events/2010/gpoak10/grand-prixoakland-round-7-pairings
 title: 'Grand Prix–Oakland: Round 7 Pairings'
 published: '2010-02-13'
 column_slug: null

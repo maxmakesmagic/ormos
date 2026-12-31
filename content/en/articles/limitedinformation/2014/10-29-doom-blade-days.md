@@ -2,7 +2,6 @@
 id: 8qb2xcw2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/10-29-doom-blade-days
 title: Doom Blade Days
 published: '2014-10-29'
 column_slug: limitedinformation

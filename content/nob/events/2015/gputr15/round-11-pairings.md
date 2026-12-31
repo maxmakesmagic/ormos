@@ -2,7 +2,6 @@
 id: y65dfwa5
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-31'
 column_slug: null

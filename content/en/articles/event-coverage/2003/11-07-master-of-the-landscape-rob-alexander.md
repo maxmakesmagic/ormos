@@ -2,7 +2,6 @@
 id: sj3jadqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-07-master-of-the-landscape-rob-alexander
 title: 'Master of the Landscape: Rob Alexander'
 published: '2003-11-07'
 column_slug: event-coverage

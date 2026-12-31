@@ -2,7 +2,6 @@
 id: pbzfbfe6
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-3-pairings
 title: Pro Tour Gatecrash Round 3 Pairings
 published: '2013-02-15'
 column_slug: null

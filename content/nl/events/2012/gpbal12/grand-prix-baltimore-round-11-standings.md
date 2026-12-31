@@ -2,7 +2,6 @@
 id: mw7cwvtj
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-11-standings
 title: Grand Prix Baltimore Round 11 Standings
 published: '2012-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7tw23az0
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-02-11'
 column_slug: null

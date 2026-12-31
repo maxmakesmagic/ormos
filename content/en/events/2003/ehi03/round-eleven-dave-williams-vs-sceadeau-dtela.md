@@ -2,7 +2,6 @@
 id: nqvx10mm
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-eleven-dave-williams-vs-sceadeau-dtela
 title: 'Round eleven: Dave Williams vs. Sceadeau D’Tela'
 published: null
 column_slug: null

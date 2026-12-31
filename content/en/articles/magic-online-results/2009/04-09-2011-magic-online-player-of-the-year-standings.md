@@ -2,7 +2,6 @@
 id: 328w8zwh
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/04-09-2011-magic-online-player-of-the-year-standings
 title: 2011 Magic Online Player of the Year Standings
 published: '2009-04-09'
 column_slug: magic-online-results

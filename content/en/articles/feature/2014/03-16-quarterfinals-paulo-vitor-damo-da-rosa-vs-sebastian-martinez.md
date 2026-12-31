@@ -2,7 +2,6 @@
 id: 5bjd077x
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-quarterfinals-paulo-vitor-damo-da-rosa-vs-sebastian-martinez
 title: 'QUARTERFINALS: PAULO VITOR DAMO DA ROSA VS. SEBASTIAN MARTINEZ'
 published: '2014-03-16'
 column_slug: feature

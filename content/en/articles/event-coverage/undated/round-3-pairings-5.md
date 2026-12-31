@@ -2,7 +2,6 @@
 id: ehexb5y2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-pairings-5
 title: Round 3 Pairings
 published: null
 column_slug: event-coverage

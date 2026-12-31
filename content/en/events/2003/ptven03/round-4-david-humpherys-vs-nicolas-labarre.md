@@ -2,7 +2,6 @@
 id: 11hh735p
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-4-david-humpherys-vs-nicolas-labarre
 title: 'Round 4: David Humpherys vs. Nicolas Labarre'
 published: null
 column_slug: null

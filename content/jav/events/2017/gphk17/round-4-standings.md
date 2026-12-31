@@ -2,7 +2,6 @@
 id: kq776nzr
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-10-28'
 column_slug: null

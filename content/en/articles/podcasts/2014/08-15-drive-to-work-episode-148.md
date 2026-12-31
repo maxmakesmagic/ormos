@@ -2,7 +2,6 @@
 id: dx7vctwv
 kind: article
 lang: en
-path: /en/articles/podcasts/2014/08-15-drive-to-work-episode-148
 title: 'Drive to Work: Episode 148'
 published: '2014-08-15'
 column_slug: podcasts

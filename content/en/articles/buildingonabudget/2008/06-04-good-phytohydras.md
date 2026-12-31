@@ -2,7 +2,6 @@
 id: pe1m2qz5
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/06-04-good-phytohydras
 title: Good Phytohydras!
 published: '2008-06-04'
 column_slug: buildingonabudget

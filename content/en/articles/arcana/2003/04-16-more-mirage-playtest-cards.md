@@ -2,7 +2,6 @@
 id: 0kh5zrd9
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-16-more-mirage-playtest-cards
 title: More Mirage playtest cards
 published: '2003-04-16'
 column_slug: arcana

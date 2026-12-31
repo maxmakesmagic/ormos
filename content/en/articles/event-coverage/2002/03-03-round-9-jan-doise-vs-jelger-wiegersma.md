@@ -2,7 +2,6 @@
 id: d8t4v3m6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-9-jan-doise-vs-jelger-wiegersma
 title: 'Round 9: Jan Doise vs. Jelger Wiegersma'
 published: '2002-03-03'
 column_slug: event-coverage

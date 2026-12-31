@@ -2,7 +2,6 @@
 id: askg28s9
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/08-02-giant-monsters-win-major-championships
 title: Giant Monsters Win Major Championships
 published: '2007-08-02'
 column_slug: swimmingwithsharks

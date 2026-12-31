@@ -2,7 +2,6 @@
 id: fjekwz6a
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/12-29-throwing-down-the-gauntlet
 title: Throwing Down the Gauntlet
 published: '2005-12-29'
 column_slug: swimmingwithsharks

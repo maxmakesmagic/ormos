@@ -2,7 +2,6 @@
 id: w4em549d
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-04-when-mana-symbols-attack
 title: When Mana Symbols Attack
 published: '2008-07-04'
 column_slug: feature

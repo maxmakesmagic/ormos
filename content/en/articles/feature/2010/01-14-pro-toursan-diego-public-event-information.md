@@ -2,7 +2,6 @@
 id: wqmc8thq
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-14-pro-toursan-diego-public-event-information
 title: Pro Tour–San Diego Public Event Information
 published: '2010-01-14'
 column_slug: feature

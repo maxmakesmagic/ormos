@@ -2,7 +2,6 @@
 id: 2nm72ff4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-17-grand-prix-washington-d-c-2013-round-11-results
 title: Grand Prix Washington D.C. 2013 Round 11 Results
 published: '2013-11-17'
 column_slug: event-coverage

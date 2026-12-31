@@ -2,7 +2,6 @@
 id: 3z99gq7t
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-17-sketches-kagemaro-first-to-suffer
 title: 'Sketches: Kagemaro, First to Suffer'
 published: '2005-05-17'
 column_slug: arcana

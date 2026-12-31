@@ -2,7 +2,6 @@
 id: qdqgb4an
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-ken-ho-all-stars-vs-the-ancient-kavus
 title: 'Semifinals: Ken Ho All-Stars vs. The Ancient Kavus'
 published: '2000-01-01'
 column_slug: feature

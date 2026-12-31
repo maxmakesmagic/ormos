@@ -2,7 +2,6 @@
 id: 05gcwfsx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/07-26-any-questions
 title: Any questions?
 published: '2005-07-26'
 column_slug: limitedinformation

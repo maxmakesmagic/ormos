@@ -2,7 +2,6 @@
 id: 1evtk3sd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-23-grand-prix-kobe-round-8-pairings
 title: Grand Prix Kobe Round 8 Pairings
 published: '2011-04-23'
 column_slug: event-coverage

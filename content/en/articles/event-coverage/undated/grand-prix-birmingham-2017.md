@@ -2,7 +2,6 @@
 id: qmt56y1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-birmingham-2017
 title: Grand Prix Birmingham 2017
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t3j5w90q
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-6-standings-green
 title: Grand Prix Leipzig 05 - Round 6 Standings (Green)
 published: '2005-03-26'
 column_slug: event-coverage

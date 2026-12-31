@@ -2,7 +2,6 @@
 id: b8f7megt
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-02-dark-ascension-game-day-date-change
 title: Dark Ascension Game Day Date Change
 published: '2011-09-02'
 column_slug: feature

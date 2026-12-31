@@ -2,7 +2,6 @@
 id: jy5zhnb4
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-07-30/legacy-league
 title: Legacy League
 published: '2022-07-30'
 column_slug: null

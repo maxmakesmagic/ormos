@@ -2,7 +2,6 @@
 id: wznp5cvv
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/1-vs-devid-price
 title: 'ラウンド 1: 岡本尋 vs Devid, Price'
 published: null
 column_slug: null

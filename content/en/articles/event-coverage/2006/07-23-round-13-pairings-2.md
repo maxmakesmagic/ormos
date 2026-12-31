@@ -2,7 +2,6 @@
 id: 1ddd71h2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-13-pairings-2
 title: Round 13 Pairings
 published: '2006-07-23'
 column_slug: event-coverage

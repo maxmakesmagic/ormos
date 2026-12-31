@@ -2,7 +2,6 @@
 id: kydns59a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-sydney-coverage
 title: 2000 Grand Prix Sydney Coverage
 published: null
 column_slug: event-coverage

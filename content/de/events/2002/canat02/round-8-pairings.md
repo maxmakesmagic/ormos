@@ -2,7 +2,6 @@
 id: qnh1a5cj
 kind: event
 lang: de
-path: /de/events/2002/canat02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

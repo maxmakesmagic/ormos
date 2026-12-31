@@ -2,7 +2,6 @@
 id: jms18z7s
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-17-classic-premier-86786310
 title: 'Classic Premier #86786310'
 published: '2010-01-17'
 column_slug: magic-online-results

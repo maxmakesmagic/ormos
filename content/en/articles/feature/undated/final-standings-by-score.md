@@ -2,7 +2,6 @@
 id: a17pvxkt
 kind: article
 lang: en
-path: /en/articles/feature/undated/final-standings-by-score
 title: Final Standings (By Score)
 published: null
 column_slug: feature

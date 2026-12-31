@@ -2,7 +2,6 @@
 id: 1457bqzs
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-20-trap-control
 title: Trap Control
 published: '2009-11-20'
 column_slug: feature

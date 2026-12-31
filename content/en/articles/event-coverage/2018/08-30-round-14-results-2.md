@@ -2,7 +2,6 @@
 id: f2ej1ap4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-14-results-2
 title: Round 14 Results
 published: '2018-08-30'
 column_slug: event-coverage

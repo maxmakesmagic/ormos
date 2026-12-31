@@ -2,7 +2,6 @@
 id: 39rqxr46
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-18-duels-on-ipad
 title: Duels on iPad
 published: '2012-06-18'
 column_slug: feature

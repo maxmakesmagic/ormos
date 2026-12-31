@@ -2,7 +2,6 @@
 id: dwgkdkmr
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/06-13-mtg-arena-june-0-15-01-00-patch-notes
 title: 'MTG Arena: June 0.15.01.00 Patch Notes'
 published: '2019-06-13'
 column_slug: mtg-arena

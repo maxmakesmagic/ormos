@@ -2,7 +2,6 @@
 id: yfegvpex
 kind: event
 lang: de
-path: /de/events/2020/gpmon18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-10-04'
 column_slug: null

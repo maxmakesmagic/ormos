@@ -2,7 +2,6 @@
 id: ak27brdp
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-25-time-travel-and-other-perks-of-magic-development
 title: Time Travel (and Other Perks of Magic Development)
 published: '2011-07-25'
 column_slug: feature

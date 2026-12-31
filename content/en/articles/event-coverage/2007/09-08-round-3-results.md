@@ -2,7 +2,6 @@
 id: kxr3hjd9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-08-round-3-results
 title: Round 3 Results
 published: '2007-09-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3z6v5jy5
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-8-results
 title: China National Championship Round 8 Results
 published: '2011-07-01'
 column_slug: null

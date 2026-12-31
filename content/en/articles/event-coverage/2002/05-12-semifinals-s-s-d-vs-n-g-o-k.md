@@ -2,7 +2,6 @@
 id: e63w8qqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-semifinals-s-s-d-vs-n-g-o-k
 title: 'Semifinals: S.S.D. vs. N.G.O.K.'
 published: '2002-05-12'
 column_slug: event-coverage

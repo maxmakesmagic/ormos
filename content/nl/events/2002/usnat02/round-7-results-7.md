@@ -2,7 +2,6 @@
 id: q4jat01w
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-7-results-7
 title: Round 7 Results
 published: null
 column_slug: null

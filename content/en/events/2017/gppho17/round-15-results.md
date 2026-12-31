@@ -2,7 +2,6 @@
 id: 0d0zajwy
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-10-29'
 column_slug: null

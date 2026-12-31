@@ -2,7 +2,6 @@
 id: nnkv2r7s
 kind: event
 lang: en
-path: /en/events/2017/gppoa17/fact-sheet-grand-prix-porto-alegre-2017
 title: FACT SHEET GRAND PRIX PORTO ALEGRE 2017
 published: null
 column_slug: null

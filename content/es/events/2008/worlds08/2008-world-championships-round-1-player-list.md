@@ -2,7 +2,6 @@
 id: xppxbh11
 kind: event
 lang: es
-path: /es/events/2008/worlds08/2008-world-championships-round-1-player-list
 title: '2008 World Championships: Round 1 Player List'
 published: '2008-10-18'
 column_slug: null

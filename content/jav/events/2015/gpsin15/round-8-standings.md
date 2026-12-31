@@ -2,7 +2,6 @@
 id: f5wvbrw6
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-06-27'
 column_slug: null

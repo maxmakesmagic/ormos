@@ -2,7 +2,6 @@
 id: e5t5650s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-7-eivind-nitter-vs-olivier-ruel
 title: 'Round 7: Eivind Nitter vs. Olivier Ruel'
 published: '2002-05-03'
 column_slug: event-coverage

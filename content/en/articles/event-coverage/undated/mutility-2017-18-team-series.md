@@ -2,7 +2,6 @@
 id: j5nf940w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mutility-2017-18-team-series
 title: Mutility | 2017-18 Team Series
 published: null
 column_slug: event-coverage

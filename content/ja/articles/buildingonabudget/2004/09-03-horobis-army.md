@@ -2,7 +2,6 @@
 id: 7xar1med
 kind: article
 lang: ja
-path: /ja/articles/buildingonabudget/2004/09-03-horobis-army
 title: お手軽デッキ：崩老卑の軍団
 published: '2004-09-03'
 column_slug: buildingonabudget

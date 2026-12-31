@@ -2,7 +2,6 @@
 id: xjbtgnht
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-17-from-the-vault-realms-contents
 title: 'From the Vault: Realms Contents'
 published: '2012-08-17'
 column_slug: arcana

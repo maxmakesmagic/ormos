@@ -2,7 +2,6 @@
 id: kbbmfw2w
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-16-a-trip-through-the-archives
 title: A Trip Through the Archives
 published: '2010-09-16'
 column_slug: arcana

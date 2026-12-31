@@ -2,7 +2,6 @@
 id: ngrcypn0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/05-04-mining-the-past
 title: Mining the Past
 published: '2015-05-04'
 column_slug: makingmagic

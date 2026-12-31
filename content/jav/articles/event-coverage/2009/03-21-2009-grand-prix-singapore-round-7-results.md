@@ -2,7 +2,6 @@
 id: 3a6pw0s0
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2009/03-21-2009-grand-prix-singapore-round-7-results
 title: '2009 Grand Prix Singapore: Round 7 Results'
 published: '2009-03-21'
 column_slug: event-coverage

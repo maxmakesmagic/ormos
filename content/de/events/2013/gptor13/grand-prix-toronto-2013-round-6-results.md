@@ -2,7 +2,6 @@
 id: 2zcm9nx2
 kind: event
 lang: de
-path: /de/events/2013/gptor13/grand-prix-toronto-2013-round-6-results
 title: Grand Prix Toronto 2013 Round 6 Results
 published: '2013-11-30'
 column_slug: null

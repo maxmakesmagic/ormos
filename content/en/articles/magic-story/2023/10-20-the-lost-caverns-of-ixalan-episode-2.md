@@ -2,7 +2,6 @@
 id: zz50d5ze
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/10-20-the-lost-caverns-of-ixalan-episode-2
 title: The Lost Caverns of Ixalan | Episode 2
 published: '2023-10-20'
 column_slug: magic-story

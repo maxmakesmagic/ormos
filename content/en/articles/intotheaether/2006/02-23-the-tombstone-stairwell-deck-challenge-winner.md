@@ -2,7 +2,6 @@
 id: haezy4s2
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/02-23-the-tombstone-stairwell-deck-challenge-winner
 title: The Tombstone Stairwell Deck Challenge Winner!
 published: '2006-02-23'
 column_slug: intotheaether

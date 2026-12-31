@@ -2,7 +2,6 @@
 id: zz7w2gxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-12-too-much-fat
 title: 'Round 12: Too Much Fat'
 published: '2005-07-09'
 column_slug: event-coverage

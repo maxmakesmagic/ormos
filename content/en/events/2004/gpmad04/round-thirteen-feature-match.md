@@ -2,7 +2,6 @@
 id: 9t01gksh
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-thirteen-feature-match
 title: 'Round Thirteen Feature Match:'
 published: null
 column_slug: null

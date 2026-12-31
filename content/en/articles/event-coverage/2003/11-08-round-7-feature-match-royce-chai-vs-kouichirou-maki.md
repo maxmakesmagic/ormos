@@ -2,7 +2,6 @@
 id: qg59dd2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-7-feature-match-royce-chai-vs-kouichirou-maki
 title: 'Round 7 Feature Match: Royce Chai vs. Kouichirou Maki'
 published: '2003-11-08'
 column_slug: event-coverage

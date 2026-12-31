@@ -2,7 +2,6 @@
 id: zhmwyd2k
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-12-wallpaper-of-the-week-blizzard-elemental
 title: 'Wallpaper of the Week: Blizzard Elemental'
 published: '2003-12-12'
 column_slug: feature

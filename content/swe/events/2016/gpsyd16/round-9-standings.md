@@ -2,7 +2,6 @@
 id: 5khpq346
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k0tstsgx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-18-landstill
 title: Landstill
 published: '2011-05-18'
 column_slug: daily-deck

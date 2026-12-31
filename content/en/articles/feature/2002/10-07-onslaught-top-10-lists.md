@@ -2,7 +2,6 @@
 id: bzm0d9kh
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-07-onslaught-top-10-lists
 title: Onslaught Top 10 Lists
 published: '2002-10-07'
 column_slug: feature

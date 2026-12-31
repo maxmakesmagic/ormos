@@ -2,7 +2,6 @@
 id: 8zfw4yne
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-08-12'
 column_slug: null

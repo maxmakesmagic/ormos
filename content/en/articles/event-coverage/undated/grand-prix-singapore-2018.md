@@ -2,7 +2,6 @@
 id: e8nz0pg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-singapore-2018
 title: Grand Prix Singapore 2018
 published: null
 column_slug: event-coverage

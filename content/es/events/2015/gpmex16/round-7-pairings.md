@@ -2,7 +2,6 @@
 id: t73m2tzb
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-01-31'
 column_slug: null

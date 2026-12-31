@@ -2,7 +2,6 @@
 id: ma03b150
 kind: event
 lang: nl
-path: /nl/events/2012/gpatl12/grand-prix-atlanta-round-8-results
 title: Grand Prix Atlanta Round 8 Results
 published: '2012-06-30'
 column_slug: null

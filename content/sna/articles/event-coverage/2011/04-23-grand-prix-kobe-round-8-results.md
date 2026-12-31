@@ -2,7 +2,6 @@
 id: 0bddnazk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-23-grand-prix-kobe-round-8-results
 title: Grand Prix Kobe Round 8 Results
 published: '2011-04-23'
 column_slug: event-coverage

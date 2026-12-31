@@ -2,7 +2,6 @@
 id: c7vz82hw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/ptq
 title: PTQベネチア福岡予選レポート
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b2t2ehw5
 kind: event
 lang: en
-path: /en/events/2008/usnat08/quarterfinals-it-was-just-as-close-as-we-thought
 title: 'Quarterfinals: "It Was Just as Close as We Thought"'
 published: null
 column_slug: null

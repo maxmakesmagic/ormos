@@ -2,7 +2,6 @@
 id: n1khk714
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/02-27-world-magic-cup-qualifier-schedule-set
 title: World Magic Cup Qualifier Schedule Set
 published: '2013-02-27'
 column_slug: makingmagic

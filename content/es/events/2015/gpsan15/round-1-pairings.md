@@ -2,7 +2,6 @@
 id: xwaym4p0
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-08-29'
 column_slug: null

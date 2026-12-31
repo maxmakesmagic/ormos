@@ -2,7 +2,6 @@
 id: pqs0cwvc
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/09-04-world-renowned
 title: World Renowned
 published: '2015-09-04'
 column_slug: organized-play

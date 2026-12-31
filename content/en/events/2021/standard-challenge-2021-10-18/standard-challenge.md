@@ -2,7 +2,6 @@
 id: tmrpyk6v
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-10-18/standard-challenge
 title: Standard Challenge
 published: '2021-10-18'
 column_slug: null

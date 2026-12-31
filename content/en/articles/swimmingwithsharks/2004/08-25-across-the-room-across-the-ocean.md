@@ -2,7 +2,6 @@
 id: wg2wqw9z
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/08-25-across-the-room-across-the-ocean
 title: Across the Room, Across the Ocean
 published: '2004-08-25'
 column_slug: swimmingwithsharks

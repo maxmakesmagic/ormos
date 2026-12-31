@@ -2,7 +2,6 @@
 id: mxrshwht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1700-flag-winners
 title: 1700-Flag Winners
 published: '2000-01-01'
 column_slug: event-coverage

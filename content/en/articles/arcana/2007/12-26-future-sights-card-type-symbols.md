@@ -2,7 +2,6 @@
 id: 3jpe7zzq
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-26-future-sights-card-type-symbols
 title: Future Sight’s Card Type Symbols
 published: '2007-12-26'
 column_slug: arcana

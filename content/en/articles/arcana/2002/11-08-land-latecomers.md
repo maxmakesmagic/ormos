@@ -2,7 +2,6 @@
 id: 0hqe1jvv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-08-land-latecomers
 title: Land latecomers
 published: '2002-11-08'
 column_slug: arcana

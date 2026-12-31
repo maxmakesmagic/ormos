@@ -2,7 +2,6 @@
 id: j7jzsg53
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-j7jzsg53
 title: Top 8 Decklists
 published: 2017-08-27
 event_code: null

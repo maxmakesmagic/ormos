@@ -2,7 +2,6 @@
 id: q94cxew8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-23-budget-burn
 title: Budget Burn
 published: '2010-06-23'
 column_slug: daily-deck

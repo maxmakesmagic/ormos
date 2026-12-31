@@ -2,7 +2,6 @@
 id: 84544xx3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/07-24-pro-tour-magic-2015-event-coverage-roundtable
 title: Pro Tour Magic 2015 Event Coverage Roundtable
 published: '2014-07-24'
 column_slug: theweekthatwas

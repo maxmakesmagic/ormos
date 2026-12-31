@@ -2,7 +2,6 @@
 id: ahyfvaar
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-08-10'
 column_slug: null

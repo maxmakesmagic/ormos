@@ -2,7 +2,6 @@
 id: 16ddye3d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

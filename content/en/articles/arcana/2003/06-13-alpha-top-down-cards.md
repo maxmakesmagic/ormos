@@ -2,7 +2,6 @@
 id: 71f30e0m
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-13-alpha-top-down-cards
 title: Alpha Top-Down cards
 published: '2003-06-13'
 column_slug: arcana

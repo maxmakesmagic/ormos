@@ -2,7 +2,6 @@
 id: w6dnwfap
 kind: event
 lang: en
-path: /en/events/2004/webcast/magic-the-gathering-pro-tour-bittorrent-faq
 title: 'Magic : The Gathering Pro Tour BitTorrent FAQ'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4zttj6qa
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-18-vs-javier-domingues
 title: 'Round 18: 津村 健志(広島) vs. Javier Domingues(スペイン)'
 published: null
 column_slug: null

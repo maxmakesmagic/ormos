@@ -2,7 +2,6 @@
 id: gpp0me3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-results-9
 title: Round 7 Results
 published: null
 column_slug: event-coverage

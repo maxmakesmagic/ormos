@@ -2,7 +2,6 @@
 id: phj8avdz
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-10-pairings
 title: Round 10 Pairings
 published: '2009-07-18'
 column_slug: null

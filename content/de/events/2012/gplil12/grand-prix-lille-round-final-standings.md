@@ -2,7 +2,6 @@
 id: t164y4a5
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-final-standings
 title: Grand Prix Lille Round Final Standings
 published: '2012-03-04'
 column_slug: null

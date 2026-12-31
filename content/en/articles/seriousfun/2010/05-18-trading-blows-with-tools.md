@@ -2,7 +2,6 @@
 id: gkh2r3yf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/05-18-trading-blows-with-tools
 title: Trading Blows with Tools
 published: '2010-05-18'
 column_slug: seriousfun

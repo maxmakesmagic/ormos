@@ -2,7 +2,6 @@
 id: 9fg1sdrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-6-pairings-2
 title: Round 6 Pairings
 published: '2007-07-27'
 column_slug: event-coverage

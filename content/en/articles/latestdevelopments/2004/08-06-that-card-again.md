@@ -2,7 +2,6 @@
 id: yy3wd00e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/08-06-that-card-again
 title: That Card Again
 published: '2004-08-06'
 column_slug: latestdevelopments

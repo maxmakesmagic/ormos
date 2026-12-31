@@ -2,7 +2,6 @@
 id: hv29bmf0
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-03-meet-your-new-innovation-lab
 title: Meet Your New Innovation Lab
 published: '2016-05-03'
 column_slug: magiconline

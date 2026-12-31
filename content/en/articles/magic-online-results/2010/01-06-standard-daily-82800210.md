@@ -2,7 +2,6 @@
 id: tpqmehzy
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-06-standard-daily-82800210
 title: 'Standard Daily #82800210'
 published: '2010-01-06'
 column_slug: magic-online-results

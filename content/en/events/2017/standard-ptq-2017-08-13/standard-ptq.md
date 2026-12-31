@@ -2,7 +2,6 @@
 id: awjrbdap
 kind: event
 lang: en
-path: /en/events/2017/standard-ptq-2017-08-13/standard-ptq
 title: Standard PTQ
 published: '2017-08-13'
 column_slug: null

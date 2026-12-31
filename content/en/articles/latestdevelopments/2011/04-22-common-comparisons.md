@@ -2,7 +2,6 @@
 id: 05w51mgz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/04-22-common-comparisons
 title: Common Comparisons
 published: '2011-04-22'
 column_slug: latestdevelopments

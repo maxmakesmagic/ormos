@@ -2,7 +2,6 @@
 id: 65kvd6vp
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-6-pairings
 title: Pro Tour Dragon's Maze Round 6 Pairings
 published: '2013-05-17'
 column_slug: null

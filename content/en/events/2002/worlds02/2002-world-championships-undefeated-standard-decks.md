@@ -2,7 +2,6 @@
 id: 9nz9ze1b
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-undefeated-standard-decks
 title: 2002 World Championships Undefeated Standard Decks
 published: null
 column_slug: null

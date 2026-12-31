@@ -2,7 +2,6 @@
 id: 9b4mtdg4
 kind: event
 lang: dan
-path: /dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-5-pairings
 title: Grand Prix Charlotte Blue Round 5 Pairings
 published: '2013-02-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4e9nyfv9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/02-03-cruelty-on-a-budget
 title: Cruelty on a Budget
 published: '2010-02-03'
 column_slug: buildingonabudget

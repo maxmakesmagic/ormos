@@ -2,7 +2,6 @@
 id: kxqp92gw
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-01-03'
 column_slug: null

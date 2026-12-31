@@ -2,7 +2,6 @@
 id: 2mtx5sac
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-13-anton-jonsson-vs-jens-thoren
 title: 'ラウンド 13: Anton Jonsson vs. Jens Thoren'
 published: '2002-08-15'
 column_slug: event-coverage

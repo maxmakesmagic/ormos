@@ -2,7 +2,6 @@
 id: h2s586ya
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-02-standard-premier-90964810
 title: 'Standard Premier #90964810'
 published: '2010-02-02'
 column_slug: magic-online-results

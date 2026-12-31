@@ -2,7 +2,6 @@
 id: kpqr5dm6
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2009/03-20-2009-grand-prix-singapore-round-5-results
 title: '2009 Grand Prix Singapore: Round 5 Results'
 published: '2009-03-20'
 column_slug: event-coverage

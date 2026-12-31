@@ -2,7 +2,6 @@
 id: 3466sj6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-6-pairings
 title: Round 6 Pairings
 published: '2005-12-17'
 column_slug: event-coverage

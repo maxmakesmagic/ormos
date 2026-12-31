@@ -2,7 +2,6 @@
 id: vpdr2qjk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/04-11-wallpaper-of-the-week-grim-poppet
 title: 'Wallpaper of the Week: Grim Poppet'
 published: '2008-04-11'
 column_slug: wallpapers

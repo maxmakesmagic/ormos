@@ -2,7 +2,6 @@
 id: 57vs046q
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/07-01-card-of-the-day-july-2005
 title: Card of the Day - July, 2005
 published: '2005-07-01'
 column_slug: cardoftheday

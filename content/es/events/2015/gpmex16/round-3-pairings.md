@@ -2,7 +2,6 @@
 id: h0m6n89b
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-01-31'
 column_slug: null

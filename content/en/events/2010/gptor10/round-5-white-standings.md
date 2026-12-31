@@ -2,7 +2,6 @@
 id: 3t4rmcbd
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-5-white-standings
 title: Round 5 White Standings
 published: '2010-10-23'
 column_slug: null

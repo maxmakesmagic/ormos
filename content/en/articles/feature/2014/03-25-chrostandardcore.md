@@ -2,7 +2,6 @@
 id: cta2768f
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-25-chrostandardcore
 title: Chrostandardcore
 published: '2014-03-25'
 column_slug: feature

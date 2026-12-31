@@ -2,7 +2,6 @@
 id: fg3dj6mb
 kind: story
 lang: en
-path: /story/planeswalkers/how-planeswalker-cards-work
 title: How Planeswalker Cards Work
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: nqdcr8ga
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-10-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rg2ynem
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-29-2005-legacy-championship
 title: 2005 Legacy Championship
 published: '2005-08-29'
 column_slug: feature

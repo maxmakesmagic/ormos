@@ -2,7 +2,6 @@
 id: 14rrwf99
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-05-06'
 column_slug: null

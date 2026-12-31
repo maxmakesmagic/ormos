@@ -2,7 +2,6 @@
 id: ee2d1jqd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/03-02-a-sliver-in-time
 title: A Sliver in Time
 published: '2007-03-02'
 column_slug: theweekthatwas

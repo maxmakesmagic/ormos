@@ -2,7 +2,6 @@
 id: bz683qgr
 kind: event
 lang: en
-path: /en/events/2009/austin09-videocontest/magic-the-gathering-pro-touraustin-video-contest-official-rules
 title: 'Magic: The Gathering® Pro Tour–Austin Video Contest Official Rules'
 published: null
 column_slug: null

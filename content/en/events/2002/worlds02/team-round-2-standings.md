@@ -2,7 +2,6 @@
 id: nm042jjh
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-2-standings
 title: Team Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wv8px3dj
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-10-rules-revealed
 title: Rules Revealed
 published: '2009-08-10'
 column_slug: feature

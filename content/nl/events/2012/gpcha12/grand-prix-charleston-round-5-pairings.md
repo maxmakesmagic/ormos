@@ -2,7 +2,6 @@
 id: a8ajrdkc
 kind: event
 lang: nl
-path: /nl/events/2012/gpcha12/grand-prix-charleston-round-5-pairings
 title: Grand Prix Charleston Round 5 Pairings
 published: '2012-11-17'
 column_slug: null

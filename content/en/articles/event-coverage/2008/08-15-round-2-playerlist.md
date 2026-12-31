@@ -2,7 +2,6 @@
 id: 89929j67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-2-playerlist
 title: Round 2 Playerlist
 published: '2008-08-15'
 column_slug: event-coverage

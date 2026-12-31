@@ -2,7 +2,6 @@
 id: cac8ans6
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-12-standings
 title: Round 12 Standings
 published: '2018-09-11'
 column_slug: null

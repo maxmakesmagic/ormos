@@ -2,7 +2,6 @@
 id: p94kadbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-welcome-to-2000-grand-prix-helsinki
 title: Welcome to 2000 Grand Prix Helsinki
 published: '2015-12-16'
 column_slug: event-coverage

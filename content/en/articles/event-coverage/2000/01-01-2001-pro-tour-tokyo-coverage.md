@@ -2,7 +2,6 @@
 id: cncr9amw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-pro-tour-tokyo-coverage
 title: 2001 Pro Tour Tokyo Coverage
 published: '2000-01-01'
 column_slug: event-coverage

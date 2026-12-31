@@ -2,7 +2,6 @@
 id: bx545j4f
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/12-06-creatures-why-bother
 title: Creatures? Why Bother?
 published: '2004-12-06'
 column_slug: limitedinformation

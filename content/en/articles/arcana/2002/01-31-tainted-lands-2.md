@@ -2,7 +2,6 @@
 id: 80krfq6e
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-31-tainted-lands-2
 title: Tainted Lands
 published: '2002-01-31'
 column_slug: arcana

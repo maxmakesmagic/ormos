@@ -2,7 +2,6 @@
 id: qvg4ypk0
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-05-20'
 column_slug: null

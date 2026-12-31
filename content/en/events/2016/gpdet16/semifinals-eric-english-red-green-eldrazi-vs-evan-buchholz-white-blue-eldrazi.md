@@ -2,7 +2,6 @@
 id: qk1ms5nb
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/semifinals-eric-english-red-green-eldrazi-vs-evan-buchholz-white-blue-eldrazi
 title: 'Semifinals: Eric English (Red-Green Eldrazi) vs. Evan Buchholz (White-Blue
   Eldrazi)'
 published: '2016-03-06'

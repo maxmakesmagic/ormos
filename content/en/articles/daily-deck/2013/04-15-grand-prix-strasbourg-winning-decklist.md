@@ -2,7 +2,6 @@
 id: grbmtakx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-15-grand-prix-strasbourg-winning-decklist
 title: Grand Prix Strasbourg Winning Decklist
 published: '2013-04-15'
 column_slug: daily-deck

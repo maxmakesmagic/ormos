@@ -2,7 +2,6 @@
 id: vd5sg88x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-finals-machine-head-vs-fires
 title: Finalｓ 金 民守 ( Machine Head ) VS 松尾 悟郎 ( Fires )
 published: '2000-01-01'
 column_slug: event-coverage

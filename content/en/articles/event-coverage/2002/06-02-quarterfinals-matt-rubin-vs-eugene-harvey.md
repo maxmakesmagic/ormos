@@ -2,7 +2,6 @@
 id: vknk7myw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-quarterfinals-matt-rubin-vs-eugene-harvey
 title: 'Quarterfinals: Matt Rubin vs. Eugene Harvey'
 published: '2002-06-02'
 column_slug: event-coverage

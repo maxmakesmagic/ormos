@@ -2,7 +2,6 @@
 id: wf852wya
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2010/09-17-on-the-mirrodin-site-september-13-17
 title: 'On the Mirrodin Site: September 13-17'
 published: '2010-09-17'
 column_slug: on-the-mirrodin-site

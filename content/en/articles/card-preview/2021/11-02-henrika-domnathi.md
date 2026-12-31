@@ -2,7 +2,6 @@
 id: s80096e0
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/11-02-henrika-domnathi
 title: Henrika Domnathi
 published: '2021-11-02'
 column_slug: card-preview

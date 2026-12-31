@@ -2,7 +2,6 @@
 id: fy4wk01d
 kind: event
 lang: en
-path: /en/events/2006/worlds06/news-update-on-disqualifications
 title: 'News: Update on Disqualifications'
 published: null
 column_slug: null

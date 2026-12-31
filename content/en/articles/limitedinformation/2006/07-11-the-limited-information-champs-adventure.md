@@ -2,7 +2,6 @@
 id: crzdjn65
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/07-11-the-limited-information-champs-adventure
 title: The Limited Information Champs Adventure
 published: '2006-07-11'
 column_slug: limitedinformation

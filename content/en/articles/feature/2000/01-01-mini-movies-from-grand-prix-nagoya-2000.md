@@ -2,7 +2,6 @@
 id: n7nzj6mq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-mini-movies-from-grand-prix-nagoya-2000
 title: Mini-Movies from Grand Prix-Nagoya 2000
 published: '2000-01-01'
 column_slug: feature

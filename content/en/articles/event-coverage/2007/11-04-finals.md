@@ -2,7 +2,6 @@
 id: qznb6g99
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-finals
 title: Finals
 published: '2007-11-04'
 column_slug: event-coverage

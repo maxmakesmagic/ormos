@@ -2,7 +2,6 @@
 id: 2eh4e6pf
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-23-magic-story-podcast-cats
 title: 'Magic Story Podcast: Cats'
 published: '2017-08-23'
 column_slug: feature

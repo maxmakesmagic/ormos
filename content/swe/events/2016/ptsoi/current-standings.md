@@ -2,7 +2,6 @@
 id: mtsw1rzj
 kind: event
 lang: swe
-path: /swe/events/2016/ptsoi/current-standings
 title: Current Standings
 published: '2016-04-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 84qdfe49
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/04-18-wild-and-free
 title: Wild and Free
 published: '2013-04-18'
 column_slug: perilous-research

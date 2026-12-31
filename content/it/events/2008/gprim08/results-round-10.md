@@ -2,7 +2,6 @@
 id: g00zyc21
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-10
 title: Results Round 10
 published: '2008-09-13'
 column_slug: null

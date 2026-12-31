@@ -2,7 +2,6 @@
 id: h7mt3737
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-07-collecting-streets-of-new-capenna
 title: Collecting Streets of New Capenna
 published: '2022-04-07'
 column_slug: feature

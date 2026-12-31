@@ -2,7 +2,6 @@
 id: d6hgzvr5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-01-round-11-standings
 title: Round 11 Standings
 published: '2008-06-01'
 column_slug: event-coverage

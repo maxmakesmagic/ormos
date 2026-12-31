@@ -2,7 +2,6 @@
 id: ar7mab7m
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-16-round-15-pairings
 title: Round 15 Pairings
 published: '2008-03-16'
 column_slug: event-coverage

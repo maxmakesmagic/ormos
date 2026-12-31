@@ -2,7 +2,6 @@
 id: 5qcz6w9a
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

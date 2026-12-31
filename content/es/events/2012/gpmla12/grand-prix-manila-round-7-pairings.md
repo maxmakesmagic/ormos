@@ -2,7 +2,6 @@
 id: 92bk9aaz
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-7-pairings
 title: Grand Prix Manila Round 7 Pairings
 published: '2012-06-16'
 column_slug: null

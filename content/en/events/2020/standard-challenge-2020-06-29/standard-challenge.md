@@ -2,7 +2,6 @@
 id: kca4mzce
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-06-29/standard-challenge
 title: Standard Challenge
 published: '2020-06-29'
 column_slug: null

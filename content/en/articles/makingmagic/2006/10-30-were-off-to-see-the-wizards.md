@@ -2,7 +2,6 @@
 id: pqnms21m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/10-30-were-off-to-see-the-wizards
 title: We’re Off To See The Wizards
 published: '2006-10-30'
 column_slug: makingmagic

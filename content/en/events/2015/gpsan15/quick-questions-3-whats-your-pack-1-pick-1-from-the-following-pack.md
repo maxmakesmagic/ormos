@@ -2,7 +2,6 @@
 id: va543frj
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/quick-questions-3-whats-your-pack-1-pick-1-from-the-following-pack
 title: 'Quick Questions #3: What’s your Pack 1, Pick 1, from the following pack?'
 published: '2015-08-30'
 column_slug: null

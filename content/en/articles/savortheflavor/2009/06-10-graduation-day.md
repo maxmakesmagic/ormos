@@ -2,7 +2,6 @@
 id: sf57ddr2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/06-10-graduation-day
 title: Graduation Day
 published: '2009-06-10'
 column_slug: savortheflavor

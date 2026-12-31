@@ -2,7 +2,6 @@
 id: fnmea0s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-ryan-fuller-vs-lucas-hager
 title: 'Round 5: Ryan Fuller vs. Lucas Hager'
 published: '2000-01-01'
 column_slug: event-coverage

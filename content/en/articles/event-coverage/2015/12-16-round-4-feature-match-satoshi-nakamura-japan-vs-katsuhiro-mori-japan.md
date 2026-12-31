@@ -2,7 +2,6 @@
 id: cax4zrb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-satoshi-nakamura-japan-vs-katsuhiro-mori-japan
 title: Round 4 Feature Match - Satoshi Nakamura (Japan) Vs Katsuhiro Mori (Japan)
 published: '2015-12-16'
 column_slug: event-coverage

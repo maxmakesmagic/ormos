@@ -2,7 +2,6 @@
 id: 8v5x2ky9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-29-day-2-decklists
 title: Day 2 Decklists
 published: '2008-06-29'
 column_slug: event-coverage

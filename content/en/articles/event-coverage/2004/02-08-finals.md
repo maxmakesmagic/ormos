@@ -2,7 +2,6 @@
 id: hjp6z4dv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-finals
 title: 'Finals:'
 published: '2004-02-08'
 column_slug: event-coverage

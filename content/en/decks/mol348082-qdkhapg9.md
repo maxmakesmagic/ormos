@@ -2,7 +2,6 @@
 id: qdkhapg9
 kind: deck
 lang: en
-path: /en/decks/mol348082-qdkhapg9
 title: Magic Online Premier Event Top 8 Decklists (mol348082)
 published: null
 event_code: null

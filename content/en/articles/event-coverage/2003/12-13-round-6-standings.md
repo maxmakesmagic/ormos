@@ -2,7 +2,6 @@
 id: cnwtr806
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-6-standings
 title: Round 6 Standings
 published: '2003-12-13'
 column_slug: event-coverage

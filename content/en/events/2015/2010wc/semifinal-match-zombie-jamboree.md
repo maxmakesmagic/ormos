@@ -2,7 +2,6 @@
 id: mdq1qpr3
 kind: event
 lang: en
-path: /en/events/2015/2010wc/semifinal-match-zombie-jamboree
 title: 'Semifinal Match: Zombie Jamboree'
 published: '2010-12-12'
 column_slug: null

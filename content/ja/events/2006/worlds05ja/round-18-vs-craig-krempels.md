@@ -2,7 +2,6 @@
 id: 3kn7wa8w
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-18-vs-craig-krempels
 title: 'Round 18: 浅原 晃(神奈川) vs. Craig Krempels(アメリカ)'
 published: null
 column_slug: null

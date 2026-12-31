@@ -2,7 +2,6 @@
 id: j7a0hyjw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-day-2-player-list
 title: Day 2 Player List
 published: '2008-11-21'
 column_slug: event-coverage

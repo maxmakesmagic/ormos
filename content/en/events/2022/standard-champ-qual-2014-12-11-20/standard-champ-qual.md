@@ -2,7 +2,6 @@
 id: htmzz0mc
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2014-12-11-20/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z6n4szbq
 kind: event
 lang: en
-path: /en/events/2003/yokohama03/2003-pro-touryokohama-2
 title: 2003 Pro Tour–Yokohama
 published: null
 column_slug: null

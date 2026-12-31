@@ -2,7 +2,6 @@
 id: fnsv1yxy
 kind: event
 lang: en
-path: /en/events/2022/competitive-standard-constructed-league-2016-12-18/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-12-18'
 column_slug: null

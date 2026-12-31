@@ -2,7 +2,6 @@
 id: 5rddrefc
 kind: deck
 lang: en
-path: /en/decks/top-modern-decklists-m-r-5rddrefc
 title: 'Top Modern Decklists: M-R'
 published: 2015-02-08
 event_code: null

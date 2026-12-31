@@ -2,7 +2,6 @@
 id: 983a9q9r
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/03-04-underrated-all-stars-and-translation-to-morningtide
 title: Underrated All-Stars (and Translation to Morningtide)
 published: '2008-03-04'
 column_slug: limitedinformation

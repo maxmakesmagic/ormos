@@ -2,7 +2,6 @@
 id: 03js8xmc
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: '0x480cbf'
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/07-21-nicol-bolas-archenemy
 title: Nicol Bolas, Archenemy
 published: '2010-07-21'
 column_slug: savortheflavor

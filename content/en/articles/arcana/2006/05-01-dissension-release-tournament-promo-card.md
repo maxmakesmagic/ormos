@@ -2,7 +2,6 @@
 id: s441fbtf
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-01-dissension-release-tournament-promo-card
 title: Dissension Release Tournament Promo Card
 published: '2006-05-01'
 column_slug: arcana

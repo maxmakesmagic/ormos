@@ -2,7 +2,6 @@
 id: m5hk6n58
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-20-croatian-nationals
 title: Croatian Nationals
 published: '2009-07-20'
 column_slug: feature

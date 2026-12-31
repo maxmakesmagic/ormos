@@ -2,7 +2,6 @@
 id: 5ffgfg3p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/01-05-a-solemn-oath-part-2
 title: A Solemn Oath, Part 2
 published: '2016-01-05'
 column_slug: makingmagic

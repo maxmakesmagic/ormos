@@ -2,7 +2,6 @@
 id: tcn5cp28
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-24-prerelease-primer
 title: Prerelease Primer
 published: '2003-01-24'
 column_slug: feature

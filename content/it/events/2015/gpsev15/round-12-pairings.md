@@ -2,7 +2,6 @@
 id: bfbwqt3z
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-02-15'
 column_slug: null

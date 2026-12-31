@@ -2,7 +2,6 @@
 id: 1az8weq3
 kind: event
 lang: de
-path: /de/events/2002/gptam02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

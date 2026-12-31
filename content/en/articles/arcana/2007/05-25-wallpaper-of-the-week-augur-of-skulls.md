@@ -2,7 +2,6 @@
 id: c5523km7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-25-wallpaper-of-the-week-augur-of-skulls
 title: 'Wallpaper of the Week: Augur of Skulls'
 published: '2007-05-25'
 column_slug: arcana

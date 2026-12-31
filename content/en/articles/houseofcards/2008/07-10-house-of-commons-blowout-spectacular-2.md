@@ -2,7 +2,6 @@
 id: 3wnp7118
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/07-10-house-of-commons-blowout-spectacular-2
 title: House of Commons Blowout Spectacular 2!!!
 published: '2008-07-10'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: pbrhzbxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-2-feature-match-goldnight-or-glory
 title: 'Round 2 Feature Match: Goldnight or Glory?'
 published: '2012-05-11'
 column_slug: event-coverage

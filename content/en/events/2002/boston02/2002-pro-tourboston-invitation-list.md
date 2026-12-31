@@ -2,7 +2,6 @@
 id: n1jwngcm
 kind: event
 lang: en
-path: /en/events/2002/boston02/2002-pro-tourboston-invitation-list
 title: 2002 Pro Tour—Boston Invitation List
 published: '2002-09-10'
 column_slug: null

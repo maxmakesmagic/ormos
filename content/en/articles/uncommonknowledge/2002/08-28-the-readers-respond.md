@@ -2,7 +2,6 @@
 id: jn9h5fqz
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/08-28-the-readers-respond
 title: The Readers Respond
 published: '2002-08-28'
 column_slug: uncommonknowledge

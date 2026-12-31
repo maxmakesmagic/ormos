@@ -2,7 +2,6 @@
 id: qax746jn
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: edwkz3bg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-28-scars-of-mirrodin-intro-packs
 title: Scars of Mirrodin Intro Packs
 published: '2010-09-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7q58qqy1
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-6-results-blue-bracket
 title: Grand Prix Malmo Round 6 Results Blue Bracket
 published: '2012-05-19'
 column_slug: null

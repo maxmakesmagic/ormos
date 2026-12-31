@@ -2,7 +2,6 @@
 id: z1vnqcry
 kind: event
 lang: en
-path: /en/events/2012/wmc12/welcome-to-the-world-magic-cup
 title: Welcome to the World Magic Cup
 published: '2012-08-17'
 column_slug: null

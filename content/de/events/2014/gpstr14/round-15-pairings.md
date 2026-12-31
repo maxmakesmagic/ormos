@@ -2,7 +2,6 @@
 id: esgesr0p
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-11-30'
 column_slug: null

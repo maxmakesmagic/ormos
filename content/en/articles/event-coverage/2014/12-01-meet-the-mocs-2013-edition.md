@@ -2,7 +2,6 @@
 id: t0z3vpzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-01-meet-the-mocs-2013-edition
 title: 'Meet the MOCS: 2013 Edition'
 published: '2014-12-01'
 column_slug: event-coverage

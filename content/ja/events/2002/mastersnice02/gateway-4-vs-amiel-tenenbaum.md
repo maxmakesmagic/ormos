@@ -2,7 +2,6 @@
 id: ykttpj25
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/gateway-4-vs-amiel-tenenbaum
 title: 'Gateway ラウンド 4: 岡本尋 vs. Amiel Tenenbaum'
 published: null
 column_slug: null

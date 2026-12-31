@@ -2,7 +2,6 @@
 id: g96qm3tc
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-22-dragons-maze-rules-updates
 title: Dragon's Maze Rules Updates
 published: '2013-04-22'
 column_slug: feature

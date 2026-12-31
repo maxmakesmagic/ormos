@@ -2,7 +2,6 @@
 id: y6ze3ts9
 kind: event
 lang: en
-path: /en/events/2015/2010wc/teams-round-4-burning-rubber
 title: 'Teams Round 4: Burning Rubber'
 published: '2010-12-11'
 column_slug: null

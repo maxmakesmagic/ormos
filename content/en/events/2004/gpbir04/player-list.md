@@ -2,7 +2,6 @@
 id: jme751c4
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/player-list
 title: Player List
 published: null
 column_slug: null

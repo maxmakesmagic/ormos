@@ -2,7 +2,6 @@
 id: 39var3y1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-1-standings
 title: Grand Prix Houston Round 1 Standings
 published: '2013-06-15'
 column_slug: event-coverage

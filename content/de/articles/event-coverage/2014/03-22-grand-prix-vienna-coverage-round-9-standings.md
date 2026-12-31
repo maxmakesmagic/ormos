@@ -2,7 +2,6 @@
 id: bf7n93zs
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-9-standings
 title: Grand Prix Vienna Coverage Round 9 Standings
 published: '2014-03-22'
 column_slug: event-coverage

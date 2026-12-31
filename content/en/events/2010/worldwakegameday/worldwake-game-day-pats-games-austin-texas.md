@@ -2,7 +2,6 @@
 id: pv064g75
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-pats-games-austin-texas
 title: 'Worldwake Game Day: Pat''s Games, Austin, Texas'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6frn382r
 kind: article
 lang: en
-path: /en/articles/decks/2014/01-29-mono-black-devotion
 title: Mono Black Devotion
 published: '2014-01-29'
 column_slug: decks

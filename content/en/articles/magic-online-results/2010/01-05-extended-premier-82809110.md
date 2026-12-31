@@ -2,7 +2,6 @@
 id: w73m866z
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-05-extended-premier-82809110
 title: 'Extended Premier #82809110'
 published: '2010-01-05'
 column_slug: magic-online-results

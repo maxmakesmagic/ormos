@@ -2,7 +2,6 @@
 id: 0rz97sh5
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/standard-suites-from-overseas
 title: STANDARD SUITES FROM OVERSEAS
 published: '2015-01-25'
 column_slug: null

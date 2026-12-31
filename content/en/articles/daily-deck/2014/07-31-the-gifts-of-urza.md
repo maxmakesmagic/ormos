@@ -2,7 +2,6 @@
 id: a71rvtbr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-31-the-gifts-of-urza
 title: The Gifts of Urza
 published: '2014-07-31'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: nd6s4r4f
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-03-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g6rdwx83
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-g6rdwx83
 title: Top 32 Decklists
 published: 2015-06-28
 event_code: null

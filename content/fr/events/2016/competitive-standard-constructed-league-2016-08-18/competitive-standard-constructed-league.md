@@ -2,7 +2,6 @@
 id: 33vqa1z0
 kind: event
 lang: fr
-path: /fr/events/2016/competitive-standard-constructed-league-2016-08-18/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-08-18'
 column_slug: null

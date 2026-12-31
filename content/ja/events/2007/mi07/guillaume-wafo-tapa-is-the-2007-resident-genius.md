@@ -2,7 +2,6 @@
 id: tcnpw6ye
 kind: event
 lang: ja
-path: /ja/events/2007/mi07/guillaume-wafo-tapa-is-the-2007-resident-genius
 title: ２００７年のレジデント・ジニアスはギョーム・ワフォ＝タパに決定！
 published: null
 column_slug: null

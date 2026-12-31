@@ -2,7 +2,6 @@
 id: 7h6k36cr
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-17-2014-community-cup-highlight-reel
 title: '2014 Community Cup: Highlight Reel'
 published: '2014-09-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: synjsx5p
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-7-pairings-blue-bracket
 title: Round 7 Pairings (Blue Bracket)
 published: null
 column_slug: null

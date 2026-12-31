@@ -2,7 +2,6 @@
 id: dsj01h49
 kind: deck
 lang: en
-path: /en/decks/last-chance-trial-winning-decklists-dsj01h49
 title: Last Chance Trial Winning Decklists
 published: 2016-05-21
 event_code: null

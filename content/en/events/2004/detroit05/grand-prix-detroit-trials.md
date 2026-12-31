@@ -2,7 +2,6 @@
 id: vz9vyfxr
 kind: event
 lang: en
-path: /en/events/2004/detroit05/grand-prix-detroit-trials
 title: Grand Prix - Detroit Trials
 published: null
 column_slug: null

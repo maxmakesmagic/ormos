@@ -2,7 +2,6 @@
 id: f972d0pf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/05-13-journey-into-nyx-multiplayer-edition
 title: 'Journey into Nyx: Multiplayer Edition'
 published: '2014-05-13'
 column_slug: seriousfun

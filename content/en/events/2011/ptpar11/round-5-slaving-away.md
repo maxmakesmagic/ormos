@@ -2,7 +2,6 @@
 id: 53k9d6ar
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-5-slaving-away
 title: 'Round 5: Slaving Away'
 published: '2011-02-10'
 column_slug: null

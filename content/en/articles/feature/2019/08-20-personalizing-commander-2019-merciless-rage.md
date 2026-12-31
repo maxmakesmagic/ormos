@@ -2,7 +2,6 @@
 id: 9vcdh6t8
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-20-personalizing-commander-2019-merciless-rage
 title: 'Personalizing Commander 2019: Merciless Rage'
 published: '2019-08-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mq5y67tp
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/semifinals-phoenix-foundation-vs-the-brockafellars-2
 title: 'Semifinals: Phoenix Foundation vs. The Brockafellars'
 published: null
 column_slug: null

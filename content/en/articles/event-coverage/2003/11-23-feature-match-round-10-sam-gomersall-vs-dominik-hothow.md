@@ -2,7 +2,6 @@
 id: ytzbde1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-10-sam-gomersall-vs-dominik-hothow
 title: 'Feature Match Round 10: Sam Gomersall vs. Dominik Hothow'
 published: '2003-11-23'
 column_slug: event-coverage

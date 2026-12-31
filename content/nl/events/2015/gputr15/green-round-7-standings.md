@@ -2,7 +2,6 @@
 id: p5yz081j
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-7-standings
 title: GREEN ROUND 7 STANDINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: khyg2bfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kai-budde-magic-pro-tour-hall-of-fame
 title: 'Kai Budde : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

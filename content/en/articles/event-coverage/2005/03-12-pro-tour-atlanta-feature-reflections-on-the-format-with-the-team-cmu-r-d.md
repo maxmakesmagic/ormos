@@ -2,7 +2,6 @@
 id: q4s18q0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-feature-reflections-on-the-format-with-the-team-cmu-r-d
 title: 'Pro Tour Atlanta Feature: Reflections on the Format with the Team CMU/R&D'
 published: '2005-03-12'
 column_slug: event-coverage

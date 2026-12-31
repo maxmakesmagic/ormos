@@ -2,7 +2,6 @@
 id: 6tg8b19g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-5-feature-match-itaru-ishida-v-chikara-nakajima
 title: 'Round 5 Feature Match: Itaru Ishida v. Chikara Nakajima'
 published: '2002-10-12'
 column_slug: event-coverage

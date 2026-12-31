@@ -2,7 +2,6 @@
 id: 95xnkfbf
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-30-hour-of-devastation-release-notes
 title: Hour of Devastation Release Notes
 published: '2017-06-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zjjkjg3m
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-5-yellow-results
 title: ROUND 5 YELLOW RESULTS
 published: '2014-11-29'
 column_slug: null

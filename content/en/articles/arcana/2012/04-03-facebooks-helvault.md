@@ -2,7 +2,6 @@
 id: gzdb12np
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-03-facebooks-helvault
 title: Facebook's Helvault
 published: '2012-04-03'
 column_slug: arcana

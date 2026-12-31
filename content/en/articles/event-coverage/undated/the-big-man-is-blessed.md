@@ -2,7 +2,6 @@
 id: v36dvszj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-big-man-is-blessed
 title: The Big Man is Blessed!
 published: null
 column_slug: event-coverage

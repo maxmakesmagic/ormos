@@ -2,7 +2,6 @@
 id: dtczmhwr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/03-07-is-this-your-fateful-hour
 title: Is This Your Fateful Hour?
 published: '2012-03-07'
 column_slug: savortheflavor

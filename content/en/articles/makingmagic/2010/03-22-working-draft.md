@@ -2,7 +2,6 @@
 id: a4db9p9c
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/03-22-working-draft
 title: Working Draft
 published: '2010-03-22'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ytys84hb
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-17-grand-prix-oklahoma-city-2013-trials
 title: Grand Prix Oklahoma City 2013 Trials
 published: '2013-01-17'
 column_slug: feature

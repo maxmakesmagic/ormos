@@ -2,7 +2,6 @@
 id: ewet39h2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-quarterfinals-sideboarding-surprises-steal-the-show-kyle-goodman-vs-antonino-de
 title: 'Quarterfinals: Sideboarding Surprises Steal the Show:Kyle Goodman vs. Antonino
   De Rosa'
 published: '2005-08-14'

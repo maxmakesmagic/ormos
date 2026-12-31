@@ -2,7 +2,6 @@
 id: j3429bb8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-3-pairings-2
 title: Round 3 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

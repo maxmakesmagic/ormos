@@ -2,7 +2,6 @@
 id: 5gjf4ax7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-04-spiders
 title: Spiders!
 published: '2010-01-04'
 column_slug: daily-deck

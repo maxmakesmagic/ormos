@@ -2,7 +2,6 @@
 id: g3rn43g2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wijaya-slices-through-the-competition
 title: Wijaya Slices Through the Competition!
 published: null
 column_slug: event-coverage

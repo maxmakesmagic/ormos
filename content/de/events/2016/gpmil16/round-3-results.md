@@ -2,7 +2,6 @@
 id: eyd11n34
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-12-10'
 column_slug: null

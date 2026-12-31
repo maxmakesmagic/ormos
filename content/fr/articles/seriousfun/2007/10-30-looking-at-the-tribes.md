@@ -2,7 +2,6 @@
 id: y7fsh3kh
 kind: article
 lang: fr
-path: /fr/articles/seriousfun/2007/10-30-looking-at-the-tribes
 title: Un premier regard sur les potentialités multijoueurs de certaines des tribus
   de Lorwyn — et un concours pour les lecteurs.
 published: '2007-10-30'

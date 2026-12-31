@@ -2,7 +2,6 @@
 id: 0wez26tq
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

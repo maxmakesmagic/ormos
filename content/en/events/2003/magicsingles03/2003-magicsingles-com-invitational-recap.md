@@ -2,7 +2,6 @@
 id: tmdf4922
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/2003-magicsingles-com-invitational-recap
 title: 2003 MagicSingles.com Invitational Recap
 published: null
 column_slug: null

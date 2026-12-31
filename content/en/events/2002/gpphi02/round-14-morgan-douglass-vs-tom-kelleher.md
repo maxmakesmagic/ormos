@@ -2,7 +2,6 @@
 id: 9tnvdc8x
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-14-morgan-douglass-vs-tom-kelleher
 title: 'Round 14: Morgan Douglass vs. Tom Kelleher'
 published: null
 column_slug: null

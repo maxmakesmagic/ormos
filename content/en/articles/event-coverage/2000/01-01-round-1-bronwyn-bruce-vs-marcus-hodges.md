@@ -2,7 +2,6 @@
 id: 8f2dc4dh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-bronwyn-bruce-vs-marcus-hodges
 title: 'Round 1: Bronwyn Bruce vs. Marcus Hodges'
 published: '2000-01-01'
 column_slug: event-coverage

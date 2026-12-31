@@ -2,7 +2,6 @@
 id: 76kkd78g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/07-16-two-plus-two
 title: Two Plus Two
 published: '2007-07-16'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ntq8neez
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/featured-releases-products-game-info
 title: FEATURED RELEASES - PRODUCTS - GAME INFO
 published: null
 column_slug: uncategorised

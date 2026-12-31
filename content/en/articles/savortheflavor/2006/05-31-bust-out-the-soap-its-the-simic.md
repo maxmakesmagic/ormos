@@ -2,7 +2,6 @@
 id: 95qpgazk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/05-31-bust-out-the-soap-its-the-simic
 title: Bust Out the Soap, It’s the Simic!
 published: '2006-05-31'
 column_slug: savortheflavor

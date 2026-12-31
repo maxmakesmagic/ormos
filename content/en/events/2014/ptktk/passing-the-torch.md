@@ -2,7 +2,6 @@
 id: aaq2f8qp
 kind: event
 lang: en
-path: /en/events/2014/ptktk/passing-the-torch
 title: PASSING THE TORCH
 published: '2014-10-13'
 column_slug: null

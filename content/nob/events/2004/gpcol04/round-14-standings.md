@@ -2,7 +2,6 @@
 id: 10m869qv
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

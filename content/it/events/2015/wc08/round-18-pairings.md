@@ -2,7 +2,6 @@
 id: hp5687aw
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-18-pairings
 title: ROUND 18 PAIRINGS
 published: '2008-12-13'
 column_slug: null

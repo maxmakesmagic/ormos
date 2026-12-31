@@ -2,7 +2,6 @@
 id: 9nyeysqz
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-17-faith-in-birds
 title: Faith in Birds
 published: '2022-08-17'
 column_slug: magic-story

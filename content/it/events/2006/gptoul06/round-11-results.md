@@ -2,7 +2,6 @@
 id: szztbs7d
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

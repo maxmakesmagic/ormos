@@ -2,7 +2,6 @@
 id: 22cyjvg5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-the-top-tables-and-the-dealers
 title: THE TOP TABLES AND THE DEALERS
 published: '2014-03-08'
 column_slug: feature

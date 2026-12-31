@@ -2,7 +2,6 @@
 id: 1ytsmwft
 kind: article
 lang: es
-path: /es/articles/makingmagic/2002/09-23-tribals-in-your-court
 title: Tribus en la corte
 published: '2002-10-01'
 column_slug: makingmagic

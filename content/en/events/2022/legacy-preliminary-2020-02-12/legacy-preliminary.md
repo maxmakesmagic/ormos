@@ -2,7 +2,6 @@
 id: s68pywqz
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-02-12/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-02-12'
 column_slug: null

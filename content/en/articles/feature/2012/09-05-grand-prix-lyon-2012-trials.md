@@ -2,7 +2,6 @@
 id: s31sh5g9
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-05-grand-prix-lyon-2012-trials
 title: Grand Prix Lyon 2012 Trials
 published: '2012-09-05'
 column_slug: feature

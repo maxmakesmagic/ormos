@@ -2,7 +2,6 @@
 id: f8bf0rbr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-31-round-5-results
 title: Round 5 Results
 published: '2008-05-31'
 column_slug: event-coverage

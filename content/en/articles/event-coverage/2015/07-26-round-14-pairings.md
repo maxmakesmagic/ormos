@@ -2,7 +2,6 @@
 id: 1y3tfg82
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/07-26-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-07-26'
 column_slug: event-coverage

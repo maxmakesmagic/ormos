@@ -2,7 +2,6 @@
 id: c4cghd80
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-ov/ohio-valley-regionals
 title: Ohio Valley Regionals
 published: null
 column_slug: null

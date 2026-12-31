@@ -2,7 +2,6 @@
 id: 0zbb90xb
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-standard-decklists-played-by-top-8-competitors
 title: Standard Decklists Played by Top 8 Competitors
 published: '2014-02-09'
 column_slug: feature

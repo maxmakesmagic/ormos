@@ -2,7 +2,6 @@
 id: tpsv09k9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/vidugiris-triumphant-in-tampa
 title: Vidugiris Triumphant in Tampa
 published: null
 column_slug: event-coverage

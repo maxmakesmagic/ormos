@@ -2,7 +2,6 @@
 id: 6zrrx8tz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-pairings-by-team
 title: Round 6 Pairings (by Team)
 published: null
 column_slug: event-coverage

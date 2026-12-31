@@ -2,7 +2,6 @@
 id: tntewhks
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-24-japan-stands-tall-at-worlds-again
 title: Japan Stands Tall at Worlds Again
 published: '2011-11-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dp07qjgw
 kind: event
 lang: en
-path: /en/events/2016/gppar16/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2016-03-20'
 column_slug: null

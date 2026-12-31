@@ -2,7 +2,6 @@
 id: zwvag097
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/welcoming-our-eldrazi-overlords
 title: Welcoming our Eldrazi Overlords
 published: '2016-01-10'
 column_slug: null

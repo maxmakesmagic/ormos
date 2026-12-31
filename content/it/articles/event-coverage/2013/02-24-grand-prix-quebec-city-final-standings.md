@@ -2,7 +2,6 @@
 id: 58fvgpam
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/02-24-grand-prix-quebec-city-final-standings
 title: Grand Prix Quebec City Final Standings
 published: '2013-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ehrf7t1a
 kind: article
 lang: en
-path: /en/articles/announcements/2017/12-06-unstable-variants
 title: Unstable Variants
 published: '2017-12-06'
 column_slug: announcements

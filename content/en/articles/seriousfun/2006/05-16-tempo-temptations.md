@@ -2,7 +2,6 @@
 id: p7k627b8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/05-16-tempo-temptations
 title: Tempo Temptations
 published: '2006-05-16'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: w5tgw86h
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-24-magic-online-bug-blog-september-24-2015
 title: Magic Online Bug Blog September 24, 2015
 published: '2015-09-24'
 column_slug: magiconline

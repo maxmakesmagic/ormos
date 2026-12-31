@@ -2,7 +2,6 @@
 id: a2swedp4
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-19-planeswalker-chase
 title: Planeswalker Chase
 published: '2009-11-19'
 column_slug: feature

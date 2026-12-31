@@ -2,7 +2,6 @@
 id: w59rd6yr
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/10-31-podcasting-from-pro-tourberlin
 title: Podcasting from Pro Tour–Berlin
 published: '2008-10-31'
 column_slug: podcasts

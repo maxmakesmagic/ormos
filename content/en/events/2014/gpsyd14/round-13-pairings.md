@@ -2,7 +2,6 @@
 id: 0n0tjvga
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a2wdfd9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-lost-in-moscow
 title: Lost in Moscow
 published: '2000-01-01'
 column_slug: event-coverage

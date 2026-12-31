@@ -2,7 +2,6 @@
 id: f7vytmpd
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-13-masashi-ooiso-vs-satoshi-nakamura
 title: 'Round 13: Masashi Ooiso vs. Satoshi Nakamura'
 published: null
 column_slug: null

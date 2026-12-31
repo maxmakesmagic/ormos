@@ -2,7 +2,6 @@
 id: 7ex7k2ft
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-2011-iceland-national-championship
 title: 2011 Iceland National Championship
 published: '2009-05-13'
 column_slug: feature

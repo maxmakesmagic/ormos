@@ -2,7 +2,6 @@
 id: zkt6chfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-three-feature-match-2
 title: 'Round Three Feature Match:'
 published: '2003-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ycxsk5ax
 kind: event
 lang: en
-path: /en/events/2003/jpfin02/day-2-top-8-decks
 title: Day 2 Top 8 Decks
 published: null
 column_slug: null

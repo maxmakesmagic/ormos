@@ -2,7 +2,6 @@
 id: mn9nh8ps
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

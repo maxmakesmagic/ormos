@@ -2,7 +2,6 @@
 id: 8jjm31vr
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/8jjm31vr
 title: マスターズ決勝ドラフト考察
 published: null
 column_slug: null

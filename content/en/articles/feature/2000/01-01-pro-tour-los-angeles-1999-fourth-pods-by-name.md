@@ -2,7 +2,6 @@
 id: ww4r6tgp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-fourth-pods-by-name
 title: Pro Tour-Los Angeles 1999 Fourth Pods by Name
 published: '2000-01-01'
 column_slug: feature

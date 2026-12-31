@@ -2,7 +2,6 @@
 id: 0hfw4526
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-draft-les-plus-class-vs-phoenix-foundation
 title: 'Finals Draft: Les Plus Class vs. Phoenix Foundation'
 published: null
 column_slug: event-coverage

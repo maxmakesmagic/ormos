@@ -2,7 +2,6 @@
 id: ttjed099
 kind: event
 lang: jav
-path: /jav/events/2016/gpkyo16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-09-11'
 column_slug: null

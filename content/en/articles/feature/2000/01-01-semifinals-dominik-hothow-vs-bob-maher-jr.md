@@ -2,7 +2,6 @@
 id: mv7jctfs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-dominik-hothow-vs-bob-maher-jr
 title: Semifinals Dominik Hothow vs. Bob Maher, Jr.
 published: '2000-01-01'
 column_slug: feature

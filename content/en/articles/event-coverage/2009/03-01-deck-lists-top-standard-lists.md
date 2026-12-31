@@ -2,7 +2,6 @@
 id: 9529mn7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-01-deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: '2009-03-01'
 column_slug: event-coverage

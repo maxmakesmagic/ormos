@@ -2,7 +2,6 @@
 id: hdsfwgvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsday-2-round-11-feature-match
 title: 1999 Canadian NationalsDay 2 Round 11 Feature Match
 published: '2015-09-02'
 column_slug: event-coverage

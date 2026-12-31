@@ -2,7 +2,6 @@
 id: a5f3rpqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-9-feature-match-2017-vs-bergerons
 title: 'Round 9 Feature Match: 2017 vs. Bergerons'
 published: '2002-06-30'
 column_slug: event-coverage

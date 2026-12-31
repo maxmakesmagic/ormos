@@ -2,7 +2,6 @@
 id: 4nc3f1sh
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-9-dirk-baberowski-vs-raphael-levy
 title: 'Round 9: Dirk Baberowski vs. Raphael Levy'
 published: null
 column_slug: null

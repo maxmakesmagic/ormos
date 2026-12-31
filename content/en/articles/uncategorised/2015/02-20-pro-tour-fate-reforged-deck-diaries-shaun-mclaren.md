@@ -2,7 +2,6 @@
 id: 1344gd5h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/02-20-pro-tour-fate-reforged-deck-diaries-shaun-mclaren
 title: 'Pro Tour Fate Reforged Deck Diaries: Shaun McLaren'
 published: '2015-02-20'
 column_slug: uncategorised

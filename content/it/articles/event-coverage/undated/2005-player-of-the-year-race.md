@@ -2,7 +2,6 @@
 id: 514g0x30
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/2005-player-of-the-year-race
 title: 2005 Player of the Year Race
 published: null
 column_slug: event-coverage

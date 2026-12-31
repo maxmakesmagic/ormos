@@ -2,7 +2,6 @@
 id: jdagak51
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-14-st-patricks-day-pot-o-gold-event
 title: St. Patrick's Day "Pot o' Gold" Event
 published: '2014-03-14'
 column_slug: magiconline

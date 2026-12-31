@@ -2,7 +2,6 @@
 id: adq5rpsx
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-3-standings-6
 title: Round 3 Standings
 published: null
 column_slug: null

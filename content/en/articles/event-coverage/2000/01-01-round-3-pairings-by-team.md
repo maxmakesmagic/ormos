@@ -2,7 +2,6 @@
 id: 64sccw5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-pairings-by-team
 title: Round 3 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

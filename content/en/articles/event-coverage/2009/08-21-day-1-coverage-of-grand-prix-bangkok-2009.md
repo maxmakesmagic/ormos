@@ -2,7 +2,6 @@
 id: mc13548y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-21-day-1-coverage-of-grand-prix-bangkok-2009
 title: Day 1 Coverage of Grand Prix Bangkok 2009
 published: '2009-08-21'
 column_slug: event-coverage

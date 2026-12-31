@@ -2,7 +2,6 @@
 id: avemp7tm
 kind: event
 lang: es
-path: /es/events/2009/gpsea09/grand-prix-seatle-tacoma-round-13-results
 title: 'Grand-Prix Seatle-Tacoma: Round 13 Results'
 published: '2009-05-31'
 column_slug: null

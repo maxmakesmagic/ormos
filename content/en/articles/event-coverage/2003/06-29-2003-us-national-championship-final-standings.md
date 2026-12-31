@@ -2,7 +2,6 @@
 id: a9s87cye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-2003-us-national-championship-final-standings
 title: 2003 US National Championship Final Standings
 published: '2003-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q2z6dcd6
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-10-09'
 column_slug: null

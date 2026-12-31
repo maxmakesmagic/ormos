@@ -2,7 +2,6 @@
 id: 5t825c2w
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2008-12-13'
 column_slug: null

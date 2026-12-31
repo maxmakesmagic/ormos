@@ -2,7 +2,6 @@
 id: h6c5dc48
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/08-15-a-season-of-swearing-about-peaches
 title: A Season of Swearing About Peaches
 published: '2014-08-15'
 column_slug: theweekthatwas

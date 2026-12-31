@@ -2,7 +2,6 @@
 id: c1k4rv56
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/08-18-the-black-list
 title: The Black List
 published: '2009-08-18'
 column_slug: seriousfun

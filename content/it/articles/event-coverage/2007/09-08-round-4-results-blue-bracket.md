@@ -2,7 +2,6 @@
 id: 7fdjzazg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-4-results-blue-bracket
 title: Round 4 Results (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wp1pzkdt
 kind: event
 lang: en
-path: /en/events/2013/wc13/two-color-combos-in-magic-2014-draft
 title: Two-Color Combos in Magic 2014 Draft
 published: '2013-08-01'
 column_slug: null

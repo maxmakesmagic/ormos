@@ -2,7 +2,6 @@
 id: z7f3tfx5
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/11-23-swimming-with-the-legends-of-time-spiral
 title: Swimming with the Legends of Time Spiral
 published: '2006-11-23'
 column_slug: swimmingwithsharks

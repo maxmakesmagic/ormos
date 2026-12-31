@@ -2,7 +2,6 @@
 id: m8ph43yw
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-01-07'
 column_slug: null

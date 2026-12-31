@@ -2,7 +2,6 @@
 id: z0jaygaz
 kind: event
 lang: nob
-path: /nob/events/2013/gpatl13/grand-prix-atlantic-city-round-16-standings
 title: Grand Prix Atlantic City Round 16 Standings
 published: '2013-01-13'
 column_slug: null

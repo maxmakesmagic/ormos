@@ -2,7 +2,6 @@
 id: 44mbnn3t
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/04-03-introducing-the-r-d-challenge
 title: Introducing the R&D Challenge!
 published: '2013-04-03'
 column_slug: magiconline

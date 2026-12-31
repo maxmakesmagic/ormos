@@ -2,7 +2,6 @@
 id: etza17rf
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-05-wall-of-mythic-rares-iona-shield-of-emeria
 title: 'Wall of Mythic Rares: Iona, Shield of Emeria'
 published: '2011-12-05'
 column_slug: arcana

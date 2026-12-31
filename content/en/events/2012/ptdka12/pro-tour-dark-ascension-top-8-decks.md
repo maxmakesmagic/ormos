@@ -2,7 +2,6 @@
 id: tg5p0dtr
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/pro-tour-dark-ascension-top-8-decks
 title: Pro Tour Dark Ascension Top 8 Decks
 published: '2012-02-10'
 column_slug: null

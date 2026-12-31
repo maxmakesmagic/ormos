@@ -2,7 +2,6 @@
 id: ec1x345n
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/11-03-magic-online-deck-series
 title: Magic Online Deck Series
 published: '2010-11-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 1apz8j20
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-22-magic-2010-art-quiz
 title: Magic 2010 Art Quiz
 published: '2009-07-22'
 column_slug: arcana

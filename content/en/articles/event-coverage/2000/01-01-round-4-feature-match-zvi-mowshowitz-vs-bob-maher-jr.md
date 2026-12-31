@@ -2,7 +2,6 @@
 id: wfhmcter
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-zvi-mowshowitz-vs-bob-maher-jr
 title: 'Round 4 Feature Match: Zvi Mowshowitz vs. Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

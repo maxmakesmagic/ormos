@@ -2,7 +2,6 @@
 id: cve1s6np
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-round-12-pairings
 title: Round 12 Pairings
 published: '2008-02-24'
 column_slug: event-coverage

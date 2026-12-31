@@ -2,7 +2,6 @@
 id: x8gy5q5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-kyoto-finals-tsuyoshi-fujita-vs-yuki-murakami
 title: 'Grand Prix Kyoto Finals: Tsuyoshi Fujita vs. Yuki Murakami'
 published: '2015-12-16'
 column_slug: event-coverage

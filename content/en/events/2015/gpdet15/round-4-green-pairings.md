@@ -2,7 +2,6 @@
 id: bh0gqhms
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-4-green-pairings
 title: ROUND 4 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

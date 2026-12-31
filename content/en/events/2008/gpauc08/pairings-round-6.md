@@ -2,7 +2,6 @@
 id: 2efttyfs
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/pairings-round-6
 title: Pairings Round 6
 published: '2008-11-21'
 column_slug: null

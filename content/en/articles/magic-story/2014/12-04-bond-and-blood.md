@@ -2,7 +2,6 @@
 id: teza4cvg
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/12-04-bond-and-blood
 title: Bond and Blood
 published: '2014-12-04'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 7k8n1y0t
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-14-magic-2011-prerelease-and-launch-party-cards
 title: Magic 2011 Prerelease and Launch Party Cards
 published: '2010-06-14'
 column_slug: arcana

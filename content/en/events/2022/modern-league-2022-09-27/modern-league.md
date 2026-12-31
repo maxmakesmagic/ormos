@@ -2,7 +2,6 @@
 id: sgvem3xe
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-09-27/modern-league
 title: Modern League
 published: '2022-09-27'
 column_slug: null

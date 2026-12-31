@@ -2,7 +2,6 @@
 id: xdyy7taj
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-13-fast-and-furious
 title: 'Round 13: Fast and Furious'
 published: null
 column_slug: null

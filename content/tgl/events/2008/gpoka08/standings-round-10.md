@@ -2,7 +2,6 @@
 id: wv1fyenx
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-10
 title: Standings Round 10
 published: '2008-11-21'
 column_slug: null

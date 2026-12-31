@@ -2,7 +2,6 @@
 id: 1vd97gnx
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-23-a-planeswalkers-journey-through-the-pro-tour
 title: A Planeswalker's Journey through the Pro Tour
 published: '2008-10-23'
 column_slug: feature

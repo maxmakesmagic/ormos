@@ -2,7 +2,6 @@
 id: apm71xbt
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-liverpool-2017-apm71xbt
 title: Grand Prix Trial Winning Decklists of Grand Prix Liverpool 2017
 published: 2017-10-28
 event_code: null

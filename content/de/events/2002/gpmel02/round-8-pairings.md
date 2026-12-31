@@ -2,7 +2,6 @@
 id: 5ghagayp
 kind: event
 lang: de
-path: /de/events/2002/gpmel02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

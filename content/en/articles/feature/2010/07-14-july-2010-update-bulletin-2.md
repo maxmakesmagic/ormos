@@ -2,7 +2,6 @@
 id: chy1wt1a
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-14-july-2010-update-bulletin-2
 title: July 2010 Update Bulletin
 published: '2010-07-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h4tq7bjh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-01-wallpaper-of-the-week-devastating-dreams
 title: 'Wallpaper of the Week: Devastating Dreams'
 published: '2003-12-01'
 column_slug: arcana

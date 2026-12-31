@@ -2,7 +2,6 @@
 id: dgak0evd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: '2007-07-27'
 column_slug: event-coverage

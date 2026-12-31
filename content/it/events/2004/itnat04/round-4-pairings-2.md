@@ -2,7 +2,6 @@
 id: e0x1d56w
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-4-pairings-2
 title: Round 4 Pairings
 published: null
 column_slug: null

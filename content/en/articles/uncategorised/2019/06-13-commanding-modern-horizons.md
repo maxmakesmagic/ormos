@@ -2,7 +2,6 @@
 id: 15ce4jfk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/06-13-commanding-modern-horizons
 title: Commanding Modern Horizons
 published: '2019-06-13'
 column_slug: uncategorised

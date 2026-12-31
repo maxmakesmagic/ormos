@@ -2,7 +2,6 @@
 id: w0fqbjey
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-10-pairings
 title: Round 10 Pairings
 published: '2018-11-28'
 column_slug: event-coverage

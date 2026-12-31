@@ -2,7 +2,6 @@
 id: h0kst232
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

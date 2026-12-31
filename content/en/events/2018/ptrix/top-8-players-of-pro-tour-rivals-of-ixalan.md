@@ -2,7 +2,6 @@
 id: 9q905ctp
 kind: event
 lang: en
-path: /en/events/2018/ptrix/top-8-players-of-pro-tour-rivals-of-ixalan
 title: Top 8 Players of Pro Tour Rivals of Ixalan
 published: '2018-02-03'
 column_slug: null

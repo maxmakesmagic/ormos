@@ -2,7 +2,6 @@
 id: rgyq6c87
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-04-sketches-vedalken-entrancer
 title: 'Sketches: Vedalken Entrancer'
 published: '2012-07-04'
 column_slug: arcana

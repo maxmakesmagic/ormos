@@ -2,7 +2,6 @@
 id: 0m6ptw4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-gateway-round-6-nicolai-herzog-vs-jin-okamoto
 title: 'Gateway Round 6: Nicolai Herzog vs. Jin Okamoto'
 published: '2002-05-02'
 column_slug: event-coverage

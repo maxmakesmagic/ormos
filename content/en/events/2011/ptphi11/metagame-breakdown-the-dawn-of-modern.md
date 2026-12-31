@@ -2,7 +2,6 @@
 id: n5xrm6vf
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/metagame-breakdown-the-dawn-of-modern
 title: 'Metagame Breakdown: The Dawn of Modern'
 published: '2011-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g5739hz8
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-05-07'
 column_slug: null

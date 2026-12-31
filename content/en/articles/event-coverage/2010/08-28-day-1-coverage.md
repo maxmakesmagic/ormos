@@ -2,7 +2,6 @@
 id: c4hm0t4j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-28-day-1-coverage
 title: Day 1 Coverage
 published: '2010-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4kdtmk5r
 kind: event
 lang: en
-path: /en/events/2007/daytonabeach07-trials/grand-prixdaytona-beach
 title: Grand Prix–Daytona Beach
 published: null
 column_slug: null

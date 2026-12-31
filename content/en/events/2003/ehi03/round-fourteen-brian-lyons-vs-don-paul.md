@@ -2,7 +2,6 @@
 id: b4p0hzvj
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-fourteen-brian-lyons-vs-don-paul
 title: 'Round fourteen: Brian Lyons vs. Don Paul'
 published: null
 column_slug: null

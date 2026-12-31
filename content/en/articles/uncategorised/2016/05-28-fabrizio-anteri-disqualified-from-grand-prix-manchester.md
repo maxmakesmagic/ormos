@@ -2,7 +2,6 @@
 id: 379eqvjm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/05-28-fabrizio-anteri-disqualified-from-grand-prix-manchester
 title: Fabrizio Anteri Disqualified from Grand Prix Manchester
 published: '2016-05-28'
 column_slug: uncategorised

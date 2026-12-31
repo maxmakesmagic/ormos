@@ -2,7 +2,6 @@
 id: s83rcmgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-maher-stands-tall-in-auction-action
 title: Maher Stands Tall in Auction Action
 published: '2005-05-17'
 column_slug: event-coverage

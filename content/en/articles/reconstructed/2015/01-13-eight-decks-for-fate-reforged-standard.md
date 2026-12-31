@@ -2,7 +2,6 @@
 id: hrwe7vyv
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/01-13-eight-decks-for-fate-reforged-standard
 title: Eight Decks for Fate Reforged Standard
 published: '2015-01-13'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 96n0yytz
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/08-08-why-we-havent-reverted
 title: Why We Haven't Reverted
 published: '2003-08-08'
 column_slug: magiconline

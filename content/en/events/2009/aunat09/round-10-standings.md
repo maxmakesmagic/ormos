@@ -2,7 +2,6 @@
 id: a0mhg86n
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-10-standings
 title: Round 10 Standings
 published: '2009-07-18'
 column_slug: null

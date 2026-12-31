@@ -2,7 +2,6 @@
 id: 2xeb3n8c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-table-1
 title: 'Draft 1: Table 1'
 published: '2000-01-01'
 column_slug: event-coverage

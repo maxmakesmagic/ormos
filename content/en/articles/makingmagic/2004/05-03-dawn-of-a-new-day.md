@@ -2,7 +2,6 @@
 id: 85w64evw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/05-03-dawn-of-a-new-day
 title: Dawn of a New Day
 published: '2004-05-03'
 column_slug: makingmagic

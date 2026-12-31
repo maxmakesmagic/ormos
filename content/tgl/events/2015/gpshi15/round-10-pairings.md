@@ -2,7 +2,6 @@
 id: yx3mysb1
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-01-11'
 column_slug: null

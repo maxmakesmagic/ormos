@@ -2,7 +2,6 @@
 id: 9197k7fp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-potato-nation-vs-team-flees
 title: 'Round 3: Potato Nation vs. Team Flees'
 published: '2000-01-01'
 column_slug: feature

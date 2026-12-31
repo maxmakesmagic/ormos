@@ -2,7 +2,6 @@
 id: a0ymht1x
 kind: event
 lang: en
-path: /en/events/2021/competitive-vintage-constructed-league-2018-07-08/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-07-08'
 column_slug: null

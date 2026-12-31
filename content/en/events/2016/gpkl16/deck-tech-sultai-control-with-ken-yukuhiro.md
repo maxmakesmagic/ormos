@@ -2,7 +2,6 @@
 id: 9xwb58v6
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/deck-tech-sultai-control-with-ken-yukuhiro
 title: 'Deck Tech: Sultai Control with Ken Yukuhiro'
 published: '2016-10-22'
 column_slug: null

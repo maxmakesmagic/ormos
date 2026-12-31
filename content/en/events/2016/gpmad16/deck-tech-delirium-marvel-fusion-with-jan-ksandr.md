@@ -2,7 +2,6 @@
 id: q0br5b3x
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/deck-tech-delirium-marvel-fusion-with-jan-ksandr
 title: 'Deck Tech: Delirium/Marvel Fusion with Jan Ksandr'
 published: '2016-12-03'
 column_slug: null

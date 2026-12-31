@@ -2,7 +2,6 @@
 id: ak0ft7jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-1-standings
 title: Grand Prix New Jersey Round 1 Standings
 published: '2002-06-29'
 column_slug: event-coverage

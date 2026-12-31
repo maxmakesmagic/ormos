@@ -2,7 +2,6 @@
 id: 5swhbp8e
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-08-06'
 column_slug: null

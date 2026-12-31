@@ -2,7 +2,6 @@
 id: 6aq62gqe
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

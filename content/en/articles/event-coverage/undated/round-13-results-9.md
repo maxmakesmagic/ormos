@@ -2,7 +2,6 @@
 id: q83e9asc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-9
 title: Round 13 Results
 published: null
 column_slug: event-coverage

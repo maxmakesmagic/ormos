@@ -2,7 +2,6 @@
 id: pjfyt1cb
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/sealed-deck-formats-gameplay-game-info
 title: SEALED DECK - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: bhj56zpq
 kind: deck
 lang: en
-path: /en/decks/cube-stipulations-draft-decklists-bhj56zpq
 title: Cube Stipulations Draft Decklists
 published: 2015-09-19
 event_code: null

@@ -2,7 +2,6 @@
 id: nkf03ppg
 kind: event
 lang: jav
-path: /jav/events/2004/nagoya04/grand-prixnagoya-trial-schedule
 title: Grand Prix—Nagoya Trial Schedule
 published: null
 column_slug: null

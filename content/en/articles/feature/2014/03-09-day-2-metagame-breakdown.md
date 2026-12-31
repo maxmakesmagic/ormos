@@ -2,7 +2,6 @@
 id: hgcryfay
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3y0f2gmv
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-5-standings
 title: Pro Tour Nagoya Round 5 Standings
 published: '2011-06-10'
 column_slug: null

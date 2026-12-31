@@ -2,7 +2,6 @@
 id: xw44tpx4
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 61ygrj9h
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/11-12-something-not-in-unhinged
 title: Something Not In Unhinged…
 published: '2004-11-12'
 column_slug: latestdevelopments

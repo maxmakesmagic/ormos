@@ -2,7 +2,6 @@
 id: gkjqzh2b
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-31-sketches-scab-clan-mauler
 title: 'Sketches: Scab-Clan Mauler'
 published: '2006-01-31'
 column_slug: arcana

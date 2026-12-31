@@ -2,7 +2,6 @@
 id: 1egd50cp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-16-mono-black-creatureless-control
 title: Mono-Black Creatureless Control
 published: '2014-12-16'
 column_slug: daily-deck

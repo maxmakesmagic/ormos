@@ -2,7 +2,6 @@
 id: fmkqyrr1
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/06-01-the-magic-story-shadows-over-innistrad-e-book-collection
 title: The Magic Story Shadows over Innistrad E-Book Collection
 published: '2016-06-01'
 column_slug: magic-story

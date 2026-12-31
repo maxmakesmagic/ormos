@@ -2,7 +2,6 @@
 id: 3vfyrfhz
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/11-01-the-greatest-azorius-1-0
 title: The Greatest Azorius 1.0
 published: '2012-11-01'
 column_slug: top-decks

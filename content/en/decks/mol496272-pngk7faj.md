@@ -2,7 +2,6 @@
 id: pngk7faj
 kind: deck
 lang: en
-path: /en/decks/mol496272-pngk7faj
 title: Magic Online Premier Event Top 8 Decklists (mol496272)
 published: null
 event_code: null

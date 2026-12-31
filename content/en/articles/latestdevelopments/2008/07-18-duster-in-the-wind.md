@@ -2,7 +2,6 @@
 id: c8x7pstr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/07-18-duster-in-the-wind
 title: Duster in the Wind
 published: '2008-07-18'
 column_slug: latestdevelopments

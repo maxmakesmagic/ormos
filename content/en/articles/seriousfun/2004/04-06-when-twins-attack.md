@@ -2,7 +2,6 @@
 id: q9wyh8y1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/04-06-when-twins-attack
 title: When Twins Attack
 published: '2004-04-06'
 column_slug: seriousfun

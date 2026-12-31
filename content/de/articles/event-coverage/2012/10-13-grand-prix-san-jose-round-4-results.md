@@ -2,7 +2,6 @@
 id: nttdx6mp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-4-results
 title: Grand Prix San Jose Round 4 Results
 published: '2012-10-13'
 column_slug: event-coverage

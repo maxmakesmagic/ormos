@@ -2,7 +2,6 @@
 id: rzd2dd5m
 kind: article
 lang: en
-path: /en/articles/feature/2023/03-29-what-is-planechase-and-why-is-it-awesome
 title: What Is Planechase, and Why Is It Awesome?
 published: '2023-03-29'
 column_slug: feature

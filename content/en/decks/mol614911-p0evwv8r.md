@@ -2,7 +2,6 @@
 id: p0evwv8r
 kind: deck
 lang: en
-path: /en/decks/mol614911-p0evwv8r
 title: Magic Online Premier Event Top 8 Decklists (mol614911)
 published: null
 event_code: null

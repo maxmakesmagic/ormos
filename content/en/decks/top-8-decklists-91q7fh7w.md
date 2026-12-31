@@ -2,7 +2,6 @@
 id: 91q7fh7w
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-91q7fh7w
 title: TOP 8 DECKLISTS
 published: 2014-11-23
 event_code: null

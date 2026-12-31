@@ -2,7 +2,6 @@
 id: 7k9b66h8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-14-junichirou-bando-vs-shunsuke-kamei
 title: 'Round 14: Jun''ichirou Bando vs. Shunsuke Kamei'
 published: '2004-06-12'
 column_slug: event-coverage

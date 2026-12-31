@@ -2,7 +2,6 @@
 id: g2vhr903
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-11-results
 title: Round 11 Results
 published: '2016-01-04'
 column_slug: feature

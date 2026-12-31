@@ -2,7 +2,6 @@
 id: dv5d6wtv
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-14-standings
 title: Round 14 Standings
 published: '2010-12-11'
 column_slug: null

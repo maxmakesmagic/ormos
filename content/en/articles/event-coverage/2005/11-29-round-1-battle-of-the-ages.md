@@ -2,7 +2,6 @@
 id: s68rrtqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-round-1-battle-of-the-ages
 title: 'Round 1: Battle of the Ages'
 published: '2005-11-29'
 column_slug: event-coverage

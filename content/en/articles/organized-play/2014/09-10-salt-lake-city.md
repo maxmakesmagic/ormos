@@ -2,7 +2,6 @@
 id: h4694z3b
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/09-10-salt-lake-city
 title: Salt Lake City
 published: '2014-09-10'
 column_slug: organized-play

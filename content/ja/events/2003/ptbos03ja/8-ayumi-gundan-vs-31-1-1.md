@@ -2,7 +2,6 @@
 id: 9zmkwk4a
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/8-ayumi-gundan-vs-31-1-1
 title: 'ラウンド 8: Ayumi Gundan vs (3×1)-1+1'
 published: null
 column_slug: null

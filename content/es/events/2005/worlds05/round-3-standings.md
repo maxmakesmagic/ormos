@@ -2,7 +2,6 @@
 id: g4c7w96j
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

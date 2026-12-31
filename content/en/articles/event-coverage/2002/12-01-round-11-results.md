@@ -2,7 +2,6 @@
 id: b7rzvq1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-11-results
 title: Round 11 Results
 published: '2002-12-01'
 column_slug: event-coverage

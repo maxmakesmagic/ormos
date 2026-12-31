@@ -2,7 +2,6 @@
 id: 543fn2zz
 kind: event
 lang: en
-path: /en/events/2008/pthol08/pro-tourhollywood-blog
 title: Pro Tour–Hollywood Blog
 published: null
 column_slug: null

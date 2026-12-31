@@ -2,7 +2,6 @@
 id: 31v3ep25
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-1-standings-blue-bracket
 title: Grand Prix Lille Round 1 Standings Blue Bracket
 published: '2012-03-03'
 column_slug: null

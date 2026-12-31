@@ -2,7 +2,6 @@
 id: nmj187qy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-goteborg
 title: Live Coverage of 2003 Grand Prix Goteborg
 published: null
 column_slug: event-coverage

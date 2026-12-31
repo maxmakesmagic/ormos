@@ -2,7 +2,6 @@
 id: jgt611m7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-16-olivier-books-road-trip-to-invitational
 title: Olivier Books Road Trip to Invitational
 published: '2005-03-16'
 column_slug: event-coverage

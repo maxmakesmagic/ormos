@@ -2,7 +2,6 @@
 id: 04zq3891
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-13-devign-inspiration
 title: Devign Inspiration
 published: '2014-01-13'
 column_slug: feature

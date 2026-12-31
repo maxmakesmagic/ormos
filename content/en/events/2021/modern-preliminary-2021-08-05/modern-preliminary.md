@@ -2,7 +2,6 @@
 id: bbnfr157
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-08-05/modern-preliminary
 title: Modern Preliminary
 published: '2021-08-05'
 column_slug: null

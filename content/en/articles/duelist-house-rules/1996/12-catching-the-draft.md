@@ -2,7 +2,6 @@
 id: d57a2ee4
 kind: article
 lang: en
-path: /en/articles/duelist-house-rules/1996/12-catching-the-draft
 title: Catching the Draft
 published: '1996'
 column_slug: duelist-house-rules

@@ -2,7 +2,6 @@
 id: ygyctdwj
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-drafting-with-patrick-sullivan
 title: 'Feature: Drafting with Patrick Sullivan'
 published: null
 column_slug: null

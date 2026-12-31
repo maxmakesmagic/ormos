@@ -2,7 +2,6 @@
 id: 18x39h7e
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-7-standings
 title: 'Grand Prix–Oakland: Round 7 Standings'
 published: '2010-02-13'
 column_slug: null

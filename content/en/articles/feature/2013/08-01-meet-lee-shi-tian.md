@@ -2,7 +2,6 @@
 id: gr7f6qct
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-meet-lee-shi-tian
 title: Meet Lee Shi Tian
 published: '2013-08-01'
 column_slug: feature

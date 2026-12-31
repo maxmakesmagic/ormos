@@ -2,7 +2,6 @@
 id: kkprhpvs
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/top-8-introduction
 title: Top 8 Introduction
 published: null
 column_slug: null

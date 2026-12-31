@@ -2,7 +2,6 @@
 id: pvz2p1ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-eternal-magic-selangor-malaysia
 title: 'Rise of the Eldrazi Game Day: Eternal Magic, Selangor, Malaysia'
 published: '2010-05-26'
 column_slug: event-coverage

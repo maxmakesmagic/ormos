@@ -2,7 +2,6 @@
 id: f2d1ww4f
 kind: event
 lang: en
-path: /en/events/2013/wc13/5-little-magic-2014-cards-with-a-big-impact
 title: 5 Little Magic 2014 Cards with a Big Impact
 published: '2013-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ej7zpzr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/thrinaxes-sprout-for-giusti-in-brussels
 title: Thrinaxes Sprout for Giusti in Brussels
 published: null
 column_slug: event-coverage

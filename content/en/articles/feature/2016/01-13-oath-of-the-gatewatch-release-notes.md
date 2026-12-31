@@ -2,7 +2,6 @@
 id: sj9cwj8b
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-13-oath-of-the-gatewatch-release-notes
 title: Oath of the Gatewatch Release Notes
 published: '2016-01-13'
 column_slug: feature

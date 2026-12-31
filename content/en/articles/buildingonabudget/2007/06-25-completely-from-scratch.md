@@ -2,7 +2,6 @@
 id: f04fsfx4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/06-25-completely-from-scratch
 title: Completely From Scratch
 published: '2007-06-25'
 column_slug: buildingonabudget

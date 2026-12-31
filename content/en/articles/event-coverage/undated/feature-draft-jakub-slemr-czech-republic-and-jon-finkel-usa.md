@@ -2,7 +2,6 @@
 id: hxtnsxpg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-draft-jakub-slemr-czech-republic-and-jon-finkel-usa
 title: 'Feature Draft: Jakub Slemr (Czech Republic) and Jon Finkel (USA)'
 published: null
 column_slug: event-coverage

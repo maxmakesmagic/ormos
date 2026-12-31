@@ -2,7 +2,6 @@
 id: hjxf300k
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-15-june-through-august-fnm-promo-update
 title: June through August FNM Promo Update
 published: '2014-05-15'
 column_slug: feature

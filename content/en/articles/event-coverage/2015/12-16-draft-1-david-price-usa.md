@@ -2,7 +2,6 @@
 id: q29bt2ph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-david-price-usa
 title: 'Draft 1: David Price (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

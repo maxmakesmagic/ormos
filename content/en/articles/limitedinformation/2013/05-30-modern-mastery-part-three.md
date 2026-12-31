@@ -2,7 +2,6 @@
 id: qqg5sv6p
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-30-modern-mastery-part-three
 title: Modern Mastery, Part Three
 published: '2013-05-30'
 column_slug: limitedinformation

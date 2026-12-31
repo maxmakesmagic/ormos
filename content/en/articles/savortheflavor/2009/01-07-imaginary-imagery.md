@@ -2,7 +2,6 @@
 id: 8azpx1v5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/01-07-imaginary-imagery
 title: Imaginary Imagery
 published: '2009-01-07'
 column_slug: savortheflavor

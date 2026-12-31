@@ -2,7 +2,6 @@
 id: 61862hxp
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/09-06-selecting-ninth-edition-week-13
 title: Selecting Ninth Edition Week 13
 published: '2004-09-06'
 column_slug: selecting9e

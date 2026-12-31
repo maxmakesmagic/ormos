@@ -2,7 +2,6 @@
 id: qghntvzn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-3-dg-in-dc-vs-www-westcoastgames-com
 title: 'Round 3: DG in DC vs. www.westcoastgames.com'
 published: '2004-04-17'
 column_slug: event-coverage

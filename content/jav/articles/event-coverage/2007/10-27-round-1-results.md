@@ -2,7 +2,6 @@
 id: t96e2h2x
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-1-results
 title: Round 1 Results
 published: '2007-10-27'
 column_slug: event-coverage

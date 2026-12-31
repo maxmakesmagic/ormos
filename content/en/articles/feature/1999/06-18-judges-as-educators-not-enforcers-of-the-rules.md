@@ -2,7 +2,6 @@
 id: jfz2ax11
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-18-judges-as-educators-not-enforcers-of-the-rules
 title: Judges as Educators, not Enforcers, of the Rules
 published: '1999-06-18'
 column_slug: feature

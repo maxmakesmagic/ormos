@@ -2,7 +2,6 @@
 id: dh1pb0fq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/05-05-magic-online-championship-series-2011-season-5
 title: Magic Online Championship Series - 2011 Season 5
 published: '2011-05-05'
 column_slug: magic-online-results

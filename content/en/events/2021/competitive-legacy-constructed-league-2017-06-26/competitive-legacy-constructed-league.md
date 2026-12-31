@@ -2,7 +2,6 @@
 id: 1b4jsbtg
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2017-06-26/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-06-26'
 column_slug: null

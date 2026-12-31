@@ -2,7 +2,6 @@
 id: 6x2aafv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-tom-van-de-logt-vs-tiago-chan
 title: 'Round 11: Tom van de Logt vs. Tiago Chan'
 published: '2000-01-01'
 column_slug: event-coverage

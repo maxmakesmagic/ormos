@@ -2,7 +2,6 @@
 id: 54c781f9
 kind: article
 lang: en
-path: /en/articles/duelist-dominian-chronicles/1997/20-a-dark-corner-of-the-multiverse
 title: A Dark Corner of the Multiverse
 published: '1997'
 column_slug: duelist-dominian-chronicles

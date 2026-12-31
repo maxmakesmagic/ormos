@@ -2,7 +2,6 @@
 id: 5mm511tb
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-22-a-call-for-concession
 title: A Call For Concession
 published: '2002-10-22'
 column_slug: magiconline

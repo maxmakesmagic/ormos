@@ -2,7 +2,6 @@
 id: 1qb6s8ya
 kind: event
 lang: en
-path: /en/events/2021/gpportland19/grand-prix-portland-2019-final-standings
 title: Grand Prix Portland 2019 Final Standings
 published: '2019-12-24'
 column_slug: null

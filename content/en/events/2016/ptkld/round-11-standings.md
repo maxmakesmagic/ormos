@@ -2,7 +2,6 @@
 id: j401e4mz
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-15'
 column_slug: null

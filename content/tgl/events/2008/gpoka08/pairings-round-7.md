@@ -2,7 +2,6 @@
 id: 8yhvwh13
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/pairings-round-7
 title: Pairings Round 7
 published: '2008-11-21'
 column_slug: null

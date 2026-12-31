@@ -2,7 +2,6 @@
 id: dfssrtrw
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/06-30-infinite-appetite
 title: Infinite Appetite
 published: '2011-06-30'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 7actbq5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-top-8-profile-christophe-haim
 title: 'Top 8 Profile: Christophe Haim'
 published: '2002-03-17'
 column_slug: event-coverage

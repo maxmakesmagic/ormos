@@ -2,7 +2,6 @@
 id: 1r857nks
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018
 title: Top Stories of Grand Prix Warsaw 2018
 published: '2018-11-25'
 column_slug: null

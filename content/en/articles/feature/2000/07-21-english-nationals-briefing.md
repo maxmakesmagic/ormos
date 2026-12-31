@@ -2,7 +2,6 @@
 id: qvhnzg36
 kind: article
 lang: en
-path: /en/articles/feature/2000/07-21-english-nationals-briefing
 title: English Nationals Briefing
 published: '2000-07-21'
 column_slug: feature

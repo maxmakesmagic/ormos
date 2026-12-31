@@ -2,7 +2,6 @@
 id: yv7a9q3p
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/videos
 title: Videos
 published: null
 column_slug: null

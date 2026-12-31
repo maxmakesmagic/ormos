@@ -2,7 +2,6 @@
 id: 1rk5pwmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-may-june-2003-season
 title: Grand Prix May/June 2003 Season
 published: null
 column_slug: event-coverage

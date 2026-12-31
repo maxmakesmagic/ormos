@@ -2,7 +2,6 @@
 id: yyayvmht
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-goodbye-2001
 title: Wise Words - Goodbye 2001!
 published: null
 column_slug: null

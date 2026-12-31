@@ -2,7 +2,6 @@
 id: zzffwa6m
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/09-13-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-09-13'
 column_slug: event-coverage

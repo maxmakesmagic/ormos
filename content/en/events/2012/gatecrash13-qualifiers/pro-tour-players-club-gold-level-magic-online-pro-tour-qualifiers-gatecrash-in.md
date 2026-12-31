@@ -2,7 +2,6 @@
 id: ck5t06dr
 kind: event
 lang: en
-path: /en/events/2012/gatecrash13-qualifiers/pro-tour-players-club-gold-level-magic-online-pro-tour-qualifiers-gatecrash-in
 title: 'Pro Tour Players Club – Gold Level Magic Online Pro Tour Qualifiers: Gatecrash
   in Montreal'
 published: null

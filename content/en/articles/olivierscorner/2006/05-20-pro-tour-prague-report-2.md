@@ -2,7 +2,6 @@
 id: 9t3hj0xa
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-20-pro-tour-prague-report-2
 title: 'Pro Tour Prague: Report 2'
 published: '2006-05-20'
 column_slug: olivierscorner

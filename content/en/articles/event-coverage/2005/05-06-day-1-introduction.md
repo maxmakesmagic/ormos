@@ -2,7 +2,6 @@
 id: mn9s7q8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-day-1-introduction
 title: Day 1 Introduction
 published: '2005-05-06'
 column_slug: event-coverage

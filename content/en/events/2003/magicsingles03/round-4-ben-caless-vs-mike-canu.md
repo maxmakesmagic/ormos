@@ -2,7 +2,6 @@
 id: cg3cz7ky
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-4-ben-caless-vs-mike-canu
 title: 'Round 4: Ben Caless vs. Mike Canu'
 published: null
 column_slug: null

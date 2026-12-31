@@ -2,7 +2,6 @@
 id: a4y1hvt9
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/05-23-grand-prix-niigata-2009-round-4-standings
 title: 'Grand Prix Niigata 2009: Round 4 Standings'
 published: '2009-05-23'
 column_slug: event-coverage

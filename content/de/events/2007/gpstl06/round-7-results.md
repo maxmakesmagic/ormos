@@ -2,7 +2,6 @@
 id: bvgzkva3
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

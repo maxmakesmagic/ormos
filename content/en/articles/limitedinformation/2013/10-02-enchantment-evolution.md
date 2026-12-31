@@ -2,7 +2,6 @@
 id: 7279sba3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/10-02-enchantment-evolution
 title: Enchantment Evolution
 published: '2013-10-02'
 column_slug: limitedinformation

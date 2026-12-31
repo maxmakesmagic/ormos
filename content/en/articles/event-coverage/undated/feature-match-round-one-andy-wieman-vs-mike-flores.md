@@ -2,7 +2,6 @@
 id: ap0hj3ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-one-andy-wieman-vs-mike-flores
 title: Feature Match Round One - Andy Wieman vs Mike Flores
 published: null
 column_slug: event-coverage

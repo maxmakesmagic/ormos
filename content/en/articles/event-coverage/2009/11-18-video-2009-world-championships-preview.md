@@ -2,7 +2,6 @@
 id: be1eqkv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-18-video-2009-world-championships-preview
 title: 'Video: 2009 World Championships Preview'
 published: '2009-11-18'
 column_slug: event-coverage

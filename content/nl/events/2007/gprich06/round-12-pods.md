@@ -2,7 +2,6 @@
 id: 5xzpetpq
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-12-pods
 title: 'Round 12: Pods'
 published: null
 column_slug: null

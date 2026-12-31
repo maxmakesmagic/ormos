@@ -2,7 +2,6 @@
 id: sd9gk72b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-10-legions-card-preview-root-sliver
 title: 'Legions Card Preview: Root Sliver'
 published: '2003-01-10'
 column_slug: event-coverage

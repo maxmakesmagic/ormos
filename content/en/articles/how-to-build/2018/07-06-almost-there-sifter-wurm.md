@@ -2,7 +2,6 @@
 id: mvbf88r1
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/07-06-almost-there-sifter-wurm
 title: 'Almost There: Sifter Wurm'
 published: '2018-07-06'
 column_slug: how-to-build

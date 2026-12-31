@@ -2,7 +2,6 @@
 id: w5dcx3zt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-finals-tuomo-nieminen-vs-gabe-walls
 title: 'Team Finals: Tuomo Nieminen vs. Gabe Walls'
 published: '2003-08-10'
 column_slug: event-coverage

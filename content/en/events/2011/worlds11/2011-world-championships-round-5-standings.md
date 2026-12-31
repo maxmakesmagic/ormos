@@ -2,7 +2,6 @@
 id: 44pt1wep
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-5-standings
 title: 2011 World Championships Round 5 Standings
 published: '2011-11-17'
 column_slug: null

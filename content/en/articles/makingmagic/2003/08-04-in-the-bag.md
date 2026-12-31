@@ -2,7 +2,6 @@
 id: 8vmn1pzh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/08-04-in-the-bag
 title: In the Bag
 published: '2003-08-04'
 column_slug: makingmagic

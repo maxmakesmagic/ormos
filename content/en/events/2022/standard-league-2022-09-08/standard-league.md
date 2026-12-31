@@ -2,7 +2,6 @@
 id: z7kyd9ew
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-09-08/standard-league
 title: Standard League
 published: '2022-09-08'
 column_slug: null

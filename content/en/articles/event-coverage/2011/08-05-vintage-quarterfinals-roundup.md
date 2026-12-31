@@ -2,7 +2,6 @@
 id: e7etfh8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-vintage-quarterfinals-roundup
 title: Vintage Quarterfinals Roundup
 published: '2011-08-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: msyp8ceh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-24-whispering-thief
 title: Whispering Thief
 published: '2013-05-24'
 column_slug: daily-deck

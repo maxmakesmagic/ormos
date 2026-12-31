@@ -2,7 +2,6 @@
 id: t48cf8km
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-5-pairings
 title: Pro Tour–San Juan Round 5 Pairings
 published: '2010-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g66wcv7h
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

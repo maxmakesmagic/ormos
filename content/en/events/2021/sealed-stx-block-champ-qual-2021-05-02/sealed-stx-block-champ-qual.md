@@ -2,7 +2,6 @@
 id: te67tqdc
 kind: event
 lang: en
-path: /en/events/2021/sealed-stx-block-champ-qual-2021-05-02/sealed-stx-block-champ-qual
 title: Sealed STX Block Champ Qual
 published: '2021-05-02'
 column_slug: null

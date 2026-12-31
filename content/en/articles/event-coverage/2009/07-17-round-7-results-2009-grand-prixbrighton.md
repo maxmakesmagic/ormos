@@ -2,7 +2,6 @@
 id: y606p344
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-7-results-2009-grand-prixbrighton
 title: 'Round 7 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

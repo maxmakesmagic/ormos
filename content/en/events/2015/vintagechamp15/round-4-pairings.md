@@ -2,7 +2,6 @@
 id: czxbvjyz
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-08-23'
 column_slug: null

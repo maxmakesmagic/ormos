@@ -2,7 +2,6 @@
 id: tnha6k6t
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-04-mocs-at-pax-east
 title: MOCS At PAX East
 published: '2013-04-04'
 column_slug: arcana

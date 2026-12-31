@@ -2,7 +2,6 @@
 id: p9gkf8dm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-11-round-12-results
 title: Round 12 Results
 published: '2007-11-11'
 column_slug: event-coverage

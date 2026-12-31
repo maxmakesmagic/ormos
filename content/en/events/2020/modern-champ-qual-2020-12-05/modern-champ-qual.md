@@ -2,7 +2,6 @@
 id: drhas8ys
 kind: event
 lang: en
-path: /en/events/2020/modern-champ-qual-2020-12-05/modern-champ-qual
 title: Modern Champ Qual
 published: '2020-12-05'
 column_slug: null

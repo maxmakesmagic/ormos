@@ -2,7 +2,6 @@
 id: hn92marh
 kind: event
 lang: en
-path: /en/events/2002/euro02/european-championship-quick-interviews
 title: European Championship Quick Interviews
 published: null
 column_slug: null

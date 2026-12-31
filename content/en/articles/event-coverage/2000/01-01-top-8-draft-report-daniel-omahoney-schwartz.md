@@ -2,7 +2,6 @@
 id: 2swrw0da
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-report-daniel-omahoney-schwartz
 title: 'Top 8 Draft Report: Daniel O''Mahoney-Schwartz'
 published: '2000-01-01'
 column_slug: event-coverage

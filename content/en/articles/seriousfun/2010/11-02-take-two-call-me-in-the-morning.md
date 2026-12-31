@@ -2,7 +2,6 @@
 id: kq6y3cr8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-02-take-two-call-me-in-the-morning
 title: Take Two, Call Me in the Morning
 published: '2010-11-02'
 column_slug: seriousfun

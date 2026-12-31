@@ -2,7 +2,6 @@
 id: k2yrrd62
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-10-13/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-10-13'
 column_slug: null

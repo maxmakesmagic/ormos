@@ -2,7 +2,6 @@
 id: r75z7aj9
 kind: event
 lang: en
-path: /en/events/2017/gphk17/grand-prix-hong-kong-2017-day-1-highlights
 title: Grand Prix Hong Kong 2017 Day 1 Highlights
 published: '2017-10-28'
 column_slug: null

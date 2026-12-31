@@ -2,7 +2,6 @@
 id: xrmnc5hd
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-statistics-lifetime-by-event-type
 title: 'Pro Tour Born of the Gods Statistics: Lifetime by Event Type'
 published: null
 column_slug: null

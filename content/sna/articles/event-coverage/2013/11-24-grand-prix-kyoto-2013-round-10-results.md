@@ -2,7 +2,6 @@
 id: yys20wsy
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-round-10-results
 title: Grand Prix Kyoto 2013 Round 10 Results
 published: '2013-11-24'
 column_slug: event-coverage

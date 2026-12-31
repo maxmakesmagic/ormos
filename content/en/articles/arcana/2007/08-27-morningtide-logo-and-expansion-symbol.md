@@ -2,7 +2,6 @@
 id: g9ecmy73
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-27-morningtide-logo-and-expansion-symbol
 title: Morningtide Logo and Expansion Symbol
 published: '2007-08-27'
 column_slug: arcana

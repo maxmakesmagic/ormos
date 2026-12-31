@@ -2,7 +2,6 @@
 id: n14tykwp
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-2-green-standings
 title: ROUND 2 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

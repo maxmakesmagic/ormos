@@ -2,7 +2,6 @@
 id: qw6ycjmc
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-magic-combos
 title: Magic Combos
 published: '2008-08-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cqccemvt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-16-the-elves-of-llanowar
 title: The elves of Llanowar
 published: '2005-08-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8aqsd70h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-grand-prix-trial-decklists
 title: Grand Prix Trial Decklists
 published: '2003-08-30'
 column_slug: event-coverage

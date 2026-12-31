@@ -2,7 +2,6 @@
 id: jbv2x8x9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-25th-anniversary-2
 title: Pro Tour 25th Anniversary
 published: null
 column_slug: event-coverage

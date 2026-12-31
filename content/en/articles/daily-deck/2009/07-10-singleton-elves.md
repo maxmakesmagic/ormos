@@ -2,7 +2,6 @@
 id: zq8kxtpc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-10-singleton-elves
 title: Singleton Elves
 published: '2009-07-10'
 column_slug: daily-deck

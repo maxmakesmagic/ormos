@@ -2,7 +2,6 @@
 id: nc19400t
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

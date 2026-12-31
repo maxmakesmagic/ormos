@@ -2,7 +2,6 @@
 id: kn5zjczj
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/finals-ps2-vs-2020-2
 title: 'Finals: PS2 vs. 2020'
 published: null
 column_slug: null

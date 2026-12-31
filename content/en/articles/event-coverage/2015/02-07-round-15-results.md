@@ -2,7 +2,6 @@
 id: hynm1jnf
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-15-results
 title: ROUND 15 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

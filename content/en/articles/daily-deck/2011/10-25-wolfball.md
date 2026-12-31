@@ -2,7 +2,6 @@
 id: betnvb4x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-25-wolfball
 title: Wolfball
 published: '2011-10-25'
 column_slug: daily-deck

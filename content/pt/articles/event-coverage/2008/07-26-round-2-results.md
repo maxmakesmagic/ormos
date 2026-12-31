@@ -2,7 +2,6 @@
 id: nv6peca4
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2008/07-26-round-2-results
 title: Round 2 Results
 published: '2008-07-26'
 column_slug: event-coverage

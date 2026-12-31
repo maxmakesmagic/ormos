@@ -2,7 +2,6 @@
 id: 75r88fvg
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-20-ixalan-planeswalker-deck-lists
 title: Ixalan Planeswalker Deck Lists
 published: '2017-09-20'
 column_slug: feature

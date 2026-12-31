@@ -2,7 +2,6 @@
 id: cd44jqyx
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-25-grand-prix-liverpool-expected-to-sell-out
 title: Grand Prix Liverpool Expected to Sell Out
 published: '2015-02-25'
 column_slug: feature

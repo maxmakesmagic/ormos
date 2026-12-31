@@ -2,7 +2,6 @@
 id: n79ztw61
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-08-26'
 column_slug: null

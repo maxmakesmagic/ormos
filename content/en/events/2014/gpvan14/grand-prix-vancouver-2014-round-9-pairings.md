@@ -2,7 +2,6 @@
 id: v90be451
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/grand-prix-vancouver-2014-round-9-pairings
 title: Grand Prix Vancouver 2014 Round 9 Pairings
 published: '2014-01-25'
 column_slug: null

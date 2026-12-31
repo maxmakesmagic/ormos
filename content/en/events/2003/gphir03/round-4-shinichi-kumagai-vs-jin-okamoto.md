@@ -2,7 +2,6 @@
 id: pe77aaas
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-4-shinichi-kumagai-vs-jin-okamoto
 title: 'Round 4: Shinichi Kumagai vs. Jin Okamoto'
 published: null
 column_slug: null

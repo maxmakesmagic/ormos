@@ -2,7 +2,6 @@
 id: 9mhvhc1e
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-23'
 column_slug: null

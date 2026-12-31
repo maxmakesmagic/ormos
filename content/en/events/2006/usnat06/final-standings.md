@@ -2,7 +2,6 @@
 id: vcxkbqs4
 kind: event
 lang: en
-path: /en/events/2006/usnat06/final-standings
 title: Final Standings
 published: null
 column_slug: null

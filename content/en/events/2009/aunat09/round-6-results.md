@@ -2,7 +2,6 @@
 id: 19q8hkay
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-6-results
 title: Round 6 Results
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ksbq4j7r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/02-23-cycling-round-the-track
 title: Cycling Round the Track
 published: '2009-02-23'
 column_slug: makingmagic

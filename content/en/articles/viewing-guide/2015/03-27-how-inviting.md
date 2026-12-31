@@ -2,7 +2,6 @@
 id: zmmbdhmq
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/03-27-how-inviting
 title: How Inviting
 published: '2015-03-27'
 column_slug: viewing-guide

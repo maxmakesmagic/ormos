@@ -2,7 +2,6 @@
 id: 5994173b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-25-gifts-ungiven
 title: Gifts Ungiven
 published: '2009-09-25'
 column_slug: daily-deck

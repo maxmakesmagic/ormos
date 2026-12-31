@@ -2,7 +2,6 @@
 id: 2624pgsx
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-quick-hits-what-is-your-best-sideboard-card
 title: QUICK HITS – WHAT IS YOUR BEST SIDEBOARD CARD?
 published: '2014-03-09'
 column_slug: feature

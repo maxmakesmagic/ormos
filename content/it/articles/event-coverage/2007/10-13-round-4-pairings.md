@@ -2,7 +2,6 @@
 id: 13b15x20
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-4-pairings
 title: Round 4 Pairings
 published: '2007-10-13'
 column_slug: event-coverage

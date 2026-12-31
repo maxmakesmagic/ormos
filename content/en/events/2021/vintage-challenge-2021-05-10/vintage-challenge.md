@@ -2,7 +2,6 @@
 id: yehsx3tv
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-05-10/vintage-challenge
 title: Vintage Challenge
 published: '2021-05-10'
 column_slug: null

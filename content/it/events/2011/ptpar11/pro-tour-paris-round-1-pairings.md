@@ -2,7 +2,6 @@
 id: 4r0fcsxs
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-1-pairings
 title: Pro Tour Paris Round 1 Pairings
 published: '2011-02-10'
 column_slug: null

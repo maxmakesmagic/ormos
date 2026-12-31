@@ -2,7 +2,6 @@
 id: gxaefhs6
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-08-12'
 column_slug: null

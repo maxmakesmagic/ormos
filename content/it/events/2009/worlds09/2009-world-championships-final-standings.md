@@ -2,7 +2,6 @@
 id: vv72qcye
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-final-standings
 title: '2009 World Championships: Final Standings'
 published: null
 column_slug: null

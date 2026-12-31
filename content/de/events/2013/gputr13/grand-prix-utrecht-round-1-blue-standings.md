@@ -2,7 +2,6 @@
 id: 4zbfq1hy
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-1-blue-standings
 title: Grand Prix Utrecht Round 1 Blue Standings
 published: '2013-03-16'
 column_slug: null

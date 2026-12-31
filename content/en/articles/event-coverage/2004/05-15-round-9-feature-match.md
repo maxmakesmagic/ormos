@@ -2,7 +2,6 @@
 id: q6g6p7b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: '2004-05-15'
 column_slug: event-coverage

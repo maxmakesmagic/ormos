@@ -2,7 +2,6 @@
 id: rf4yfc4m
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/07-30-double-masters-variants
 title: Double Masters Variants
 published: '2020-07-30'
 column_slug: card-image-gallery

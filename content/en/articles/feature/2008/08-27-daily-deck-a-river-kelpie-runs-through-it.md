@@ -2,7 +2,6 @@
 id: h0hmxes6
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-27-daily-deck-a-river-kelpie-runs-through-it
 title: 'Daily Deck: A River (Kelpie) Runs Through It'
 published: '2008-08-27'
 column_slug: feature

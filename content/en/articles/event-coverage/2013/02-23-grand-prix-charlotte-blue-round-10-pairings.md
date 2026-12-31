@@ -2,7 +2,6 @@
 id: xx21n3dg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-10-pairings
 title: Grand Prix Charlotte Blue Round 10 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

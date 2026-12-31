@@ -2,7 +2,6 @@
 id: j1ds89qt
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-12-improving-our-approach-to-magic-online-data
 title: Improving Our Approach to Magic Online Data
 published: '2018-02-12'
 column_slug: magiconline

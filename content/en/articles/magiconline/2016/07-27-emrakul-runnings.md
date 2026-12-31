@@ -2,7 +2,6 @@
 id: 8argjn09
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/07-27-emrakul-runnings
 title: Emrakul Runnings
 published: '2016-07-27'
 column_slug: magiconline

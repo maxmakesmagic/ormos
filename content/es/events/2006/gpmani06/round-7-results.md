@@ -2,7 +2,6 @@
 id: jyhq7mcn
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

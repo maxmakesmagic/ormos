@@ -2,7 +2,6 @@
 id: ah0jyjq8
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/productpage-ancillaryevergreen-dueldeckselvesvsgoblins
 title: ProductPage_AncillaryEvergreen_DuelDecksElvesVsGoblins
 published: null
 column_slug: uncategorised

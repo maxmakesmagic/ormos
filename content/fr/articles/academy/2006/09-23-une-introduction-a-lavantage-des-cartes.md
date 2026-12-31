@@ -2,7 +2,6 @@
 id: 05wmnb61
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/09-23-une-introduction-a-lavantage-des-cartes
 title: Une introduction à l'avantage des cartes
 published: '2006-09-23'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: 415qs1as
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-18-round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-06-18'
 column_slug: event-coverage

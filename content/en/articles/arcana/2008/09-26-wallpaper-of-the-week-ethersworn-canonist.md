@@ -2,7 +2,6 @@
 id: t568pzh2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-26-wallpaper-of-the-week-ethersworn-canonist
 title: 'Wallpaper of the Week: Ethersworn Canonist'
 published: '2008-09-26'
 column_slug: arcana

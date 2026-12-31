@@ -2,7 +2,6 @@
 id: q3yd7nzf
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-05-magic-dossier-jenna-helland
 title: 'Magic Dossier: Jenna Helland'
 published: '2008-03-05'
 column_slug: arcana

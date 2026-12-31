@@ -2,7 +2,6 @@
 id: evw40580
 kind: event
 lang: en
-path: /en/events/2016/gppar16/the-five-most-important-oath-of-the-gatewatch-cards-for-standard
 title: The Five Most Important Oath of the Gatewatch Cards for Standard
 published: '2016-03-19'
 column_slug: null

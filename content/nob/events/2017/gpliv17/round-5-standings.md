@@ -2,7 +2,6 @@
 id: 3xynsaqa
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-10-28'
 column_slug: null

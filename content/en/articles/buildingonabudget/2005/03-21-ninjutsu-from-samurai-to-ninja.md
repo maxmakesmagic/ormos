@@ -2,7 +2,6 @@
 id: 5ff6vfde
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/03-21-ninjutsu-from-samurai-to-ninja
 title: 'Ninjutsu: From Samurai to Ninja'
 published: '2005-03-21'
 column_slug: buildingonabudget

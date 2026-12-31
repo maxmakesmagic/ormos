@@ -2,7 +2,6 @@
 id: vhaf54vd
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/final-standings
 title: Final Standings
 published: '2018-11-19'
 column_slug: null

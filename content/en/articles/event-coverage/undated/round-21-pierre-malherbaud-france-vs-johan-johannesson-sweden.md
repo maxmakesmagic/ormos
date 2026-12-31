@@ -2,7 +2,6 @@
 id: 54fpj036
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-21-pierre-malherbaud-france-vs-johan-johannesson-sweden
 title: 'Round 21: Pierre Malherbaud (France) vs. Johan Johannesson (Sweden)'
 published: null
 column_slug: event-coverage

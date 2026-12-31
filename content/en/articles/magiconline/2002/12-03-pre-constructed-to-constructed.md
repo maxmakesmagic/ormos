@@ -2,7 +2,6 @@
 id: nxajnvzd
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-03-pre-constructed-to-constructed
 title: Pre-constructed to Constructed
 published: '2002-12-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: e0qb0brz
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-21-remi-fortier-valencia-champ
 title: Remi Fortier Valencia Champ
 published: '2009-01-21'
 column_slug: feature

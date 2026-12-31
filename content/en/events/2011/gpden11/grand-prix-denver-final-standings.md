@@ -2,7 +2,6 @@
 id: 28r6cwpn
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-final-standings
 title: Grand Prix Denver Final Standings
 published: '2011-02-20'
 column_slug: null

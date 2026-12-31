@@ -2,7 +2,6 @@
 id: shhkxq96
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/01-02-topical-blend-1-to-err-is-human
 title: 'Topical Blend #1 – To Err Is Human'
 published: '2006-01-02'
 column_slug: makingmagic

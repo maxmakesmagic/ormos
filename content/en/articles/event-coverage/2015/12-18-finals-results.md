@@ -2,7 +2,6 @@
 id: 6pjq19c6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-results
 title: Finals Results
 published: '2015-12-18'
 column_slug: event-coverage

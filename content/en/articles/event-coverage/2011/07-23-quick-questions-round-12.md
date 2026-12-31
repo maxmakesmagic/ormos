@@ -2,7 +2,6 @@
 id: x3vrsf12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-quick-questions-round-12
 title: 'Quick Questions: Round 12'
 published: '2011-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tkvvbyyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-28-deck-lists-top-8-standard
 title: 'Deck Lists: Top 8 Standard'
 published: '2009-02-28'
 column_slug: event-coverage

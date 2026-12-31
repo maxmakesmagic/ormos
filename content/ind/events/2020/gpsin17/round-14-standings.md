@@ -2,7 +2,6 @@
 id: cjyk13hv
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-12-17'
 column_slug: null

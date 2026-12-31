@@ -2,7 +2,6 @@
 id: 8vvj42rp
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

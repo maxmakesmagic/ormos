@@ -2,7 +2,6 @@
 id: mvptee18
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2017-11-05/vintage-challenge
 title: Vintage Challenge
 published: '2017-11-05'
 column_slug: null

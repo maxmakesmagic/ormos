@@ -2,7 +2,6 @@
 id: 3r1f7g3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-4-great-shades-of-elvish
 title: 'Pro Tour–Berlin Round 4: Great Shades of Elvish'
 published: '2008-10-31'
 column_slug: event-coverage

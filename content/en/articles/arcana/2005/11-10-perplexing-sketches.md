@@ -2,7 +2,6 @@
 id: 90b6tztx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-10-perplexing-sketches
 title: Perplexing Sketches
 published: '2005-11-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cg7zcg4t
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/6-kamiel-cornelissen-vs
 title: 'ラウンド 6: Kamiel Cornelissen vs. 石田格'
 published: null
 column_slug: null

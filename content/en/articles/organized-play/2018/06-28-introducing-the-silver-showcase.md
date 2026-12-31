@@ -2,7 +2,6 @@
 id: vkg9cjxa
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/06-28-introducing-the-silver-showcase
 title: Introducing the Silver Showcase
 published: '2018-06-28'
 column_slug: organized-play

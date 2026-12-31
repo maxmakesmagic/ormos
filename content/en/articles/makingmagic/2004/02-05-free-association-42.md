@@ -2,7 +2,6 @@
 id: hqn84hpm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-42
 title: "Free Association: Shoulders of Giants"
 published: '2004-02-05'
 column_slug: makingmagic

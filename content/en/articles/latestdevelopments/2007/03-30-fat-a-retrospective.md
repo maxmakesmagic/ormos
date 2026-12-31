@@ -2,7 +2,6 @@
 id: 8xkkrshm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-30-fat-a-retrospective
 title: 'Fat: A Retrospective'
 published: '2007-03-30'
 column_slug: latestdevelopments

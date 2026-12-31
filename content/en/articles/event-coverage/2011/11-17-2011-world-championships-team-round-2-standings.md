@@ -2,7 +2,6 @@
 id: dfketvy1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-2011-world-championships-team-round-2-standings
 title: 2011 World Championships Team Round 2 Standings
 published: '2011-11-17'
 column_slug: event-coverage

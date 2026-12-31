@@ -2,7 +2,6 @@
 id: 3vc6tyyn
 kind: event
 lang: en
-path: /en/events/2014/gpla14/deck-tech-enchantress-with-floch
 title: 'DECK TECH: ENCHANTRESS WITH FLOCH'
 published: '2014-10-19'
 column_slug: null

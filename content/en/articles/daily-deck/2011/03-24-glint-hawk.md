@@ -2,7 +2,6 @@
 id: wcvyym7n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-24-glint-hawk
 title: Glint Hawk
 published: '2011-03-24'
 column_slug: daily-deck

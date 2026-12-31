@@ -2,7 +2,6 @@
 id: zswqgypd
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/decks-krumbled-by-ichorid
 title: Decks Krumb'led by Ichorid
 published: null
 column_slug: null

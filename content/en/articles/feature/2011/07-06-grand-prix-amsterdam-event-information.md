@@ -2,7 +2,6 @@
 id: x9knze5b
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-06-grand-prix-amsterdam-event-information
 title: Grand Prix Amsterdam Event Information
 published: '2011-07-06'
 column_slug: feature

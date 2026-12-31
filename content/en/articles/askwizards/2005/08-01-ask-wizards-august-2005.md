@@ -2,7 +2,6 @@
 id: 7s8vaabs
 kind: article
 lang: en
-path: /en/articles/askwizards/2005/08-01-ask-wizards-august-2005
 title: Ask Wizards - August, 2005
 published: '2005-08-01'
 column_slug: askwizards

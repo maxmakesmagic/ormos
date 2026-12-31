@@ -2,7 +2,6 @@
 id: 0jmf08r5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-kentucky
 title: '2005 Champs Decklists: Kentucky'
 published: '2005-10-24'
 column_slug: event-coverage

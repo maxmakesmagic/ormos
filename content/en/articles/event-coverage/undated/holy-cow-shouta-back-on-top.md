@@ -2,7 +2,6 @@
 id: masycap2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/holy-cow-shouta-back-on-top
 title: Holy Cow! Shouta Back on Top!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ma4n23sq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/04-17-bridging-the-gap
 title: Bridging the Gap
 published: '2008-04-17'
 column_slug: houseofcards

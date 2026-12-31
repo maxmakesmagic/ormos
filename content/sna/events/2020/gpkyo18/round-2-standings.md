@@ -2,7 +2,6 @@
 id: sze3tzsp
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-2-standings
 title: Round 2 Standings
 published: '2018-03-15'
 column_slug: null

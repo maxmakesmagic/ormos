@@ -2,7 +2,6 @@
 id: ek3kbbjg
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/03-03-time-spiral-remastered
 title: Time Spiral Remastered
 published: '2021-03-03'
 column_slug: card-image-gallery

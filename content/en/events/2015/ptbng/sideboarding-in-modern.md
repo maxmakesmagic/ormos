@@ -2,7 +2,6 @@
 id: ktgcsv32
 kind: event
 lang: en
-path: /en/events/2015/ptbng/sideboarding-in-modern
 title: Sideboarding in Modern
 published: '2014-02-22'
 column_slug: null

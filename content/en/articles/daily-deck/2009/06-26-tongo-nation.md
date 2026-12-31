@@ -2,7 +2,6 @@
 id: g3pry5ze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-26-tongo-nation
 title: Tongo Nation
 published: '2009-06-26'
 column_slug: daily-deck

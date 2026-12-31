@@ -2,7 +2,6 @@
 id: cda2tr1q
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-grand-prix-cincinnati-2014-round-12-pairings
 title: GRAND PRIX CINCINNATI 2014 ROUND 12 PAIRINGS
 published: '2014-03-23'
 column_slug: feature

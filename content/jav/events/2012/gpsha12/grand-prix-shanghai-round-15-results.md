@@ -2,7 +2,6 @@
 id: tfmnbfwa
 kind: event
 lang: jav
-path: /jav/events/2012/gpsha12/grand-prix-shanghai-round-15-results
 title: Grand Prix Shanghai Round 15 Results
 published: '2012-07-29'
 column_slug: null

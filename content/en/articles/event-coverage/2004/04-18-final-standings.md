@@ -2,7 +2,6 @@
 id: pey85eyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-standings
 title: Final Standings
 published: '2004-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0rmzhkew
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-11-the-mirror-has-two-faeries
 title: 'Round 11: The Mirror Has Two Faeries'
 published: null
 column_slug: null

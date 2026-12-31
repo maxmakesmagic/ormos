@@ -2,7 +2,6 @@
 id: gw51cjtq
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/11-09-saturday-school-3
 title: 'Saturday School #3'
 published: '2002-11-09'
 column_slug: saturdayschool

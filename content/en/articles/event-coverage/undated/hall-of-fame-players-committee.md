@@ -2,7 +2,6 @@
 id: 8q905159
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-players-committee
 title: Hall of Fame Players Committee
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5w0wwce4
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-5w0wwce4
 title: TOP 16 DECKLISTS
 published: 2014-10-20
 event_code: null

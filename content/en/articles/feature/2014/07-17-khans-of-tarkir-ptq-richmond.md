@@ -2,7 +2,6 @@
 id: kp3kwefs
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-17-khans-of-tarkir-ptq-richmond
 title: Khans of Tarkir PTQ Richmond
 published: '2014-07-17'
 column_slug: feature

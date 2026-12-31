@@ -2,7 +2,6 @@
 id: zb10mhzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-02-nicol-bolas-playmat-participating-stores
 title: Nicol Bolas Playmat Participating Stores
 published: '2009-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 91f36atg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-25-rankings-top-players-coverage-events
 title: TOP 25 RANKINGS - TOP PLAYERS - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4fft708p
 kind: event
 lang: en
-path: /en/events/2016/gppit16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-06-26'
 column_slug: null

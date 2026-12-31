@@ -2,7 +2,6 @@
 id: p41g7wce
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-11-leech-elves
 title: Leech Elves
 published: '2009-06-11'
 column_slug: daily-deck

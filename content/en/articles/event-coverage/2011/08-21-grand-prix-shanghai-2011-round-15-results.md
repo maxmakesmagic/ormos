@@ -2,7 +2,6 @@
 id: 8v5qtns0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-grand-prix-shanghai-2011-round-15-results
 title: Grand Prix Shanghai 2011 - Round 15 Results
 published: '2011-08-21'
 column_slug: event-coverage

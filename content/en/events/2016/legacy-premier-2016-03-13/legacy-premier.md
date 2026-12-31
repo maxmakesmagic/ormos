@@ -2,7 +2,6 @@
 id: 7n919y8k
 kind: event
 lang: en
-path: /en/events/2016/legacy-premier-2016-03-13/legacy-premier
 title: Legacy Premier
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1cm5mj5p
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

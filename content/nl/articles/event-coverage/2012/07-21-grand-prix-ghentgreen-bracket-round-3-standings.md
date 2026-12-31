@@ -2,7 +2,6 @@
 id: 0akbak99
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-3-standings
 title: Grand Prix GhentGreen Bracket Round 3 Standings
 published: '2012-07-21'
 column_slug: event-coverage

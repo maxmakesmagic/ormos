@@ -2,7 +2,6 @@
 id: 70svgxqm
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/05-10-drafting-with-gaby-spartz-shadows-over-innistrad
 title: 'Drafting with Gaby Spartz: Shadows over Innistrad'
 published: '2016-05-10'
 column_slug: how-to-play-limited

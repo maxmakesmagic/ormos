@@ -2,7 +2,6 @@
 id: y2prmzqz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-10-mono-red-beatdown-at-big-magic-open
 title: Mono-Red Beatdown at BIG MAGIC Open
 published: '2014-11-10'
 column_slug: daily-deck

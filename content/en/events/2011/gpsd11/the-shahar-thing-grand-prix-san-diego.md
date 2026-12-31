@@ -2,7 +2,6 @@
 id: vqh8e7qb
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/the-shahar-thing-grand-prix-san-diego
 title: The Shahar Thing! Grand Prix San Diego
 published: '2011-11-13'
 column_slug: null

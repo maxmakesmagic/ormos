@@ -2,7 +2,6 @@
 id: 8web809y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-15-pairings
 title: Grand Prix Houston Round 15 Pairings
 published: '2013-06-16'
 column_slug: event-coverage

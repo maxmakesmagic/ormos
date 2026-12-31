@@ -2,7 +2,6 @@
 id: 64jeay8e
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-14-standings
 title: Grand Prix Lyon Round 14 Standings
 published: '2012-11-04'
 column_slug: null

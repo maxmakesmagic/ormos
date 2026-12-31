@@ -2,7 +2,6 @@
 id: 5272fhdx
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/final-standings
 title: FINAL STANDINGS
 published: '2014-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bcmnfqr2
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-15-pairings
 title: Grand Prix Paris Round 15 Pairings
 published: '2011-02-13'
 column_slug: null

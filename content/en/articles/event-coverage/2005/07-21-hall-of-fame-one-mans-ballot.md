@@ -2,7 +2,6 @@
 id: jynyb05n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-21-hall-of-fame-one-mans-ballot
 title: 'Hall of Fame: One Man''s Ballot'
 published: '2005-07-21'
 column_slug: event-coverage

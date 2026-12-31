@@ -2,7 +2,6 @@
 id: 6xb2x8j4
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/11-30-que-font-nos-petits-gars
 title: Que font nos petits gars ?
 published: '2002-11-30'
 column_slug: event-coverage

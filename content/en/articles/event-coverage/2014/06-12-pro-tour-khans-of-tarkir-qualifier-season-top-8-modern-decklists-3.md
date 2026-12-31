@@ -2,7 +2,6 @@
 id: hrata9qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-12-pro-tour-khans-of-tarkir-qualifier-season-top-8-modern-decklists-3
 title: 'Pro Tour Khans of Tarkir Qualifier Season: Top 8 Modern Decklists'
 published: '2014-06-12'
 column_slug: event-coverage

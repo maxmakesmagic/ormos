@@ -2,7 +2,6 @@
 id: z7m0d7d9
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-7-pang-ming-wee-vs-masayuki-higashino
 title: 'Round 7: Pang Ming Wee vs. Masayuki Higashino'
 published: null
 column_slug: null

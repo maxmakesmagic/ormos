@@ -2,7 +2,6 @@
 id: k9ctn1m7
 kind: event
 lang: nob
-path: /nob/events/2016/gpalb16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-04-17'
 column_slug: null

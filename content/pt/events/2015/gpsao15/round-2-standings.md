@@ -2,7 +2,6 @@
 id: mmhfc637
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-05-02'
 column_slug: null

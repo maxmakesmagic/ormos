@@ -2,7 +2,6 @@
 id: 11wzkc7p
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-metz-2017-11wzkc7p
 title: Top 8 Decklists of Grand Prix Metz 2017
 published: 2017-08-27
 event_code: null

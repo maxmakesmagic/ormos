@@ -2,7 +2,6 @@
 id: 94h0b88f
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-4-standings-green-bracket
 title: 'Grand-Prix Barcelona: Round 4 Standings (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

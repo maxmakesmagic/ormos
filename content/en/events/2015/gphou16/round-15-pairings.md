@@ -2,7 +2,6 @@
 id: tfyy9ryd
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-02-29'
 column_slug: null

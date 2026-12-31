@@ -2,7 +2,6 @@
 id: anyz5a42
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-30-collecting-the-lord-of-the-rings-tales-of-middle-earthtm
 title: 'Collecting The Lord of the Rings: Tales of Middle-earth™'
 published: '2023-05-30'
 column_slug: feature

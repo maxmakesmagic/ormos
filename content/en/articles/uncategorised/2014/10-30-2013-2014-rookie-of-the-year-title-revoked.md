@@ -2,7 +2,6 @@
 id: g00sbnte
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-30-2013-2014-rookie-of-the-year-title-revoked
 title: 2013-2014 Rookie of the Year Title Revoked
 published: '2014-10-30'
 column_slug: uncategorised

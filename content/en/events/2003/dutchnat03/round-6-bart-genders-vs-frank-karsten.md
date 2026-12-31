@@ -2,7 +2,6 @@
 id: 06xhfy13
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-6-bart-genders-vs-frank-karsten
 title: 'Round 6: Bart Genders vs Frank Karsten'
 published: null
 column_slug: null

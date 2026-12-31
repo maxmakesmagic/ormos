@@ -2,7 +2,6 @@
 id: h7adfz6g
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-21-the-two-sides
 title: The Two Sides
 published: '2011-09-21'
 column_slug: arcana

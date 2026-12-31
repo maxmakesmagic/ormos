@@ -2,7 +2,6 @@
 id: 5f18a41d
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-05-2008-japan-national-championships
 title: 2008 Japan National Championships
 published: '2004-04-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4nh3pnna
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-05-17/vintage-challenge
 title: Vintage Challenge
 published: '2021-05-17'
 column_slug: null

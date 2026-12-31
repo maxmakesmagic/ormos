@@ -2,7 +2,6 @@
 id: dnh51xbe
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/07-04-intimidation-tactics
 title: Intimidation Tactics
 published: '2013-07-04'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: pfsnvk8d
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8jr2y21g
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-10-results
 title: Grand Prix Seattle Round 10 Results
 published: '2012-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8cmvmn13
 kind: event
 lang: sna
-path: /sna/events/2009/jpnat09/round-3-pairings
 title: Round 3 Pairings
 published: '2009-07-17'
 column_slug: null

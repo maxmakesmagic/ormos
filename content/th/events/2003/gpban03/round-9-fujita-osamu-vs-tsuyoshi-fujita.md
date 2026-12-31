@@ -2,7 +2,6 @@
 id: 3q5cax9b
 kind: event
 lang: th
-path: /th/events/2003/gpban03/round-9-fujita-osamu-vs-tsuyoshi-fujita
 title: 'Round 9: Fujita Osamu vs Tsuyoshi Fujita'
 published: null
 column_slug: null

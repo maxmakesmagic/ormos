@@ -2,7 +2,6 @@
 id: 3mx6gh49
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-27-round-10-results
 title: Round 10 Results
 published: '2008-07-27'
 column_slug: event-coverage

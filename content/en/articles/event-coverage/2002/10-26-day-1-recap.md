@@ -2,7 +2,6 @@
 id: ezm4d4dt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-day-1-recap
 title: Day 1 Recap
 published: '2002-10-26'
 column_slug: event-coverage

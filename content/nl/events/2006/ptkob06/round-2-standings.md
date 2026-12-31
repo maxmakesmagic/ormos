@@ -2,7 +2,6 @@
 id: fj90da1w
 kind: event
 lang: nl
-path: /nl/events/2006/ptkob06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

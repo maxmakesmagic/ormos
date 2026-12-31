@@ -2,7 +2,6 @@
 id: jwv2qjd1
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-6-mirran-results
 title: Grand Prix Denver Round 6 Mirran Results
 published: '2011-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3tcyxr5v
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-02-eventide-minisite-update
 title: Eventide Minisite Update!
 published: '2008-07-02'
 column_slug: feature

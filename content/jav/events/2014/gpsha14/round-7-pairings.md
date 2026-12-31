@@ -2,7 +2,6 @@
 id: 9kvgqgk4
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-10-04'
 column_slug: null

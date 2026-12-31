@@ -2,7 +2,6 @@
 id: j0w0djxy
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-10-04'
 column_slug: null

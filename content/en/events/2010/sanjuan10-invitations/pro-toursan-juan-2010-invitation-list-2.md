@@ -2,7 +2,6 @@
 id: jjp22ytd
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-invitations/pro-toursan-juan-2010-invitation-list-2
 title: Pro Tour–San Juan 2010 Invitation List
 published: null
 column_slug: null

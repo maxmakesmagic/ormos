@@ -2,7 +2,6 @@
 id: 66wq5eva
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-miami-2015
 title: GRAND PRIX MIAMI 2015
 published: null
 column_slug: event-coverage

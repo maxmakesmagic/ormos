@@ -2,7 +2,6 @@
 id: hfda8grh
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/01-27-the-january-27-2016-update
 title: The January 27, 2016 Update
 published: '2016-01-27'
 column_slug: daily-magic-update

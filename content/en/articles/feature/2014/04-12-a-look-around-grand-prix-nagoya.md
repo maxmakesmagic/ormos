@@ -2,7 +2,6 @@
 id: nmb4275h
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-a-look-around-grand-prix-nagoya
 title: A LOOK AROUND GRAND PRIX NAGOYA
 published: '2014-04-12'
 column_slug: feature

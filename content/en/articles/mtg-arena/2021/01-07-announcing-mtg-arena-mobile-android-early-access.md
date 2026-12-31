@@ -2,7 +2,6 @@
 id: 7j0md0x1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/01-07-announcing-mtg-arena-mobile-android-early-access
 title: Announcing MTG Arena Mobile Android Early Access
 published: '2021-01-07'
 column_slug: mtg-arena

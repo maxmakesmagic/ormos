@@ -2,7 +2,6 @@
 id: wjz29h6y
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-7-calamity-game
 title: 'Pro Tour–Berlin Round 7: Calamity Game'
 published: null
 column_slug: null

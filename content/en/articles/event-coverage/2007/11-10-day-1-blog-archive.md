@@ -2,7 +2,6 @@
 id: 44e10f4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-10-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2007-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 73z0h6aw
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-3-standings
 title: 2011 Great Britain National Championship - Round 3 Standings
 published: '2011-08-19'
 column_slug: null

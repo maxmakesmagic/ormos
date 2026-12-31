@@ -2,7 +2,6 @@
 id: 159qj2c9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-super-series-championship-2000
 title: Photo Coverage of Super Series Championship 2000
 published: '2000-01-01'
 column_slug: feature

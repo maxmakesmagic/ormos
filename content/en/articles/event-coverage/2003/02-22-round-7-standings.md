@@ -2,7 +2,6 @@
 id: c2amyzyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-7-standings
 title: Round 7 Standings
 published: '2003-02-22'
 column_slug: event-coverage

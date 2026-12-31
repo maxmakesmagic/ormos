@@ -2,7 +2,6 @@
 id: qsxce16h
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-01-29'
 column_slug: null

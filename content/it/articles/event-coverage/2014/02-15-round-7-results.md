@@ -2,7 +2,6 @@
 id: cr6tk51n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-7-results
 title: Round 7 Results
 published: '2014-02-15'
 column_slug: event-coverage

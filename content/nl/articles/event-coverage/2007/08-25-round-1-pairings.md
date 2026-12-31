@@ -2,7 +2,6 @@
 id: 9gq11z3v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-1-pairings
 title: Round 1 Pairings
 published: '2007-08-25'
 column_slug: event-coverage

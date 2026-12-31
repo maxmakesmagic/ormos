@@ -2,7 +2,6 @@
 id: hrrsbpcd
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/04-27-saproling-cluster
 title: Saproling Cluster
 published: '2005-04-27'
 column_slug: singlecardstrategies

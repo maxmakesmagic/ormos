@@ -2,7 +2,6 @@
 id: r8rqk5g0
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-6-results
 title: Round 6 Results
 published: '2015-10-24'
 column_slug: null

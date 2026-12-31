@@ -2,7 +2,6 @@
 id: xh5d72c0
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-famous-people-play-magic-who-wins
 title: Famous People Play Magic, Who Wins?
 published: '2008-09-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qty2bg0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-top-8-draft
 title: Top 8 Draft
 published: '2003-01-19'
 column_slug: event-coverage

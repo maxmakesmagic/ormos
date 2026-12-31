@@ -2,7 +2,6 @@
 id: 08fa9t43
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/10-12-heartless
 title: Heartless
 published: '2011-10-12'
 column_slug: buildingonabudget

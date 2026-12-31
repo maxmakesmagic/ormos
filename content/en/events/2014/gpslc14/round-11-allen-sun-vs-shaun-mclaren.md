@@ -2,7 +2,6 @@
 id: rx03hpvg
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-11-allen-sun-vs-shaun-mclaren
 title: 'ROUND 11: ALLEN SUN VS. SHAUN MCLAREN'
 published: '2014-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: naam4fx8
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-23-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2020-06-23'
 column_slug: feature

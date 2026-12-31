@@ -2,7 +2,6 @@
 id: 8jpwg2kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-03-march-banned-restricted-announcement
 title: March Banned/Restricted Announcement
 published: '2003-03-03'
 column_slug: event-coverage

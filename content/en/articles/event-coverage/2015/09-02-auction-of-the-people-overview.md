@@ -2,7 +2,6 @@
 id: gattf2rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-auction-of-the-people-overview
 title: 'Auction of the People: Overview'
 published: '2015-09-02'
 column_slug: event-coverage

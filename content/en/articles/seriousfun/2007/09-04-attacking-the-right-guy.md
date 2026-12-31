@@ -2,7 +2,6 @@
 id: m2ym9gc1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/09-04-attacking-the-right-guy
 title: Attacking the Right Guy
 published: '2007-09-04'
 column_slug: seriousfun

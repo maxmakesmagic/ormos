@@ -2,7 +2,6 @@
 id: hg4hp31g
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/pro-tour-fate-reforged-modern-metagame-breakdown
 title: Pro Tour Fate Reforged Modern Metagame Breakdown
 published: '2015-02-06'
 column_slug: null

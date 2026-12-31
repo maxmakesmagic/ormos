@@ -2,7 +2,6 @@
 id: tx7y9arp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/05-18-mtg-arena-announcements-may-18-2022
 title: MTG Arena Announcements, May 18, 2022
 published: '2022-05-18'
 column_slug: mtg-arena

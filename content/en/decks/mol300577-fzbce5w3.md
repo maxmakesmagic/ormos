@@ -2,7 +2,6 @@
 id: fzbce5w3
 kind: deck
 lang: en
-path: /en/decks/mol300577-fzbce5w3
 title: Magic Online Premier Event Top 8 Decklists (mol300577)
 published: null
 event_code: null

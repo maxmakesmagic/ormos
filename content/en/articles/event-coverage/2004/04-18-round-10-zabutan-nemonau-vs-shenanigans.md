@@ -2,7 +2,6 @@
 id: j4qeydhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-10-zabutan-nemonau-vs-shenanigans
 title: 'Round 10: Zabutan Nemonau vs. Shenanigans'
 published: '2004-04-18'
 column_slug: event-coverage

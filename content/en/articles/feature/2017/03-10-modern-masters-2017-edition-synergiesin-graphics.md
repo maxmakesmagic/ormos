@@ -2,7 +2,6 @@
 id: q5sqy9hy
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-10-modern-masters-2017-edition-synergiesin-graphics
 title: Modern Masters 2017 Edition Synergies—In Graphics
 published: '2017-03-10'
 column_slug: feature

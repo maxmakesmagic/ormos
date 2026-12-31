@@ -2,7 +2,6 @@
 id: gdsjkmcy
 kind: event
 lang: en
-path: /en/events/2002/gpla02/quarterfinals-ken-krouner-vs-allen-sun
 title: 'Quarterfinals: Ken Krouner vs. Allen Sun'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0qs6dg23
 kind: event
 lang: it
-path: /it/events/2011/gpmon11/grand-prix-montreal-round-5-elspeth-standings
 title: Grand Prix Montreal Round 5 "Elspeth" Standings
 published: '2011-09-17'
 column_slug: null

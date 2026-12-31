@@ -2,7 +2,6 @@
 id: pk4apdba
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-japan-nationals
 title: 2002 Japan Nationals
 published: null
 column_slug: event-coverage

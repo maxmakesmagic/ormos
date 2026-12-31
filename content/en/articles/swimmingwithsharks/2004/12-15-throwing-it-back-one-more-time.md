@@ -2,7 +2,6 @@
 id: 5fryn2b1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/12-15-throwing-it-back-one-more-time
 title: Throwing it Back One More Time
 published: '2004-12-15'
 column_slug: swimmingwithsharks

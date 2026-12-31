@@ -2,7 +2,6 @@
 id: qynrz9tt
 kind: event
 lang: en
-path: /en/events/2017/legacy-challenge-2017-07-03/legacy-challenge
 title: Legacy Challenge
 published: '2017-07-03'
 column_slug: null

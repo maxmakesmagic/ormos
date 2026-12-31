@@ -2,7 +2,6 @@
 id: sx3dg29f
 kind: article
 lang: en
-path: /en/articles/feature/2024/05-21-collecting-modern-horizons-3
 title: Collecting Modern Horizons 3
 published: '2024-05-21'
 column_slug: feature

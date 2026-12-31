@@ -2,7 +2,6 @@
 id: andy69z7
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-one-round-1-results
 title: STAGE ONE ROUND 1 RESULTS
 published: '2016-11-19'
 column_slug: null

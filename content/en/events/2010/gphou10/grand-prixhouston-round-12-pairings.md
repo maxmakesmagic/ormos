@@ -2,7 +2,6 @@
 id: mqzjae0t
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-12-pairings
 title: 'Grand Prix–Houston: Round 12 Pairings'
 published: '2010-04-03'
 column_slug: null

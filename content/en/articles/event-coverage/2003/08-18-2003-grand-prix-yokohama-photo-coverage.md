@@ -2,7 +2,6 @@
 id: evhdf4pk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-18-2003-grand-prix-yokohama-photo-coverage
 title: 2003 Grand Prix Yokohama Photo Coverage
 published: '2003-08-18'
 column_slug: event-coverage

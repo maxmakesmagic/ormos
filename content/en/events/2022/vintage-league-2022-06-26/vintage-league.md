@@ -2,7 +2,6 @@
 id: eh2td3tw
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2022-06-26/vintage-league
 title: Vintage League
 published: '2022-06-26'
 column_slug: null

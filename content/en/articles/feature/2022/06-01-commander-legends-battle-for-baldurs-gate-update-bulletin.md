@@ -2,7 +2,6 @@
 id: rc1tcfr0
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-01-commander-legends-battle-for-baldurs-gate-update-bulletin
 title: 'Commander Legends: Battle for Baldur''s Gate Update Bulletin'
 published: '2022-06-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9d3337st
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-feature-spreading-the-news
 title: 'Feature: Spreading the News'
 published: '2007-10-12'
 column_slug: event-coverage

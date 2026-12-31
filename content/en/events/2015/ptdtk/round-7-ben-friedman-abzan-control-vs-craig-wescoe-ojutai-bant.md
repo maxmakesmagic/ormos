@@ -2,7 +2,6 @@
 id: t4qx9dxr
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-7-ben-friedman-abzan-control-vs-craig-wescoe-ojutai-bant
 title: 'Round 7: Ben Friedman (Abzan Control) vs. Craig Wescoe (Ojutai Bant)'
 published: '2015-04-10'
 column_slug: null

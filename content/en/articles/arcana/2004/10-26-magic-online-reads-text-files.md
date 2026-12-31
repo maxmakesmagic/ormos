@@ -2,7 +2,6 @@
 id: 4eyprrtv
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-26-magic-online-reads-text-files
 title: Magic Online reads text files!
 published: '2004-10-26'
 column_slug: arcana

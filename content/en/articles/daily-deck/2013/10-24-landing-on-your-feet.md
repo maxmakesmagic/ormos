@@ -2,7 +2,6 @@
 id: j2vxe1pv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-24-landing-on-your-feet
 title: Landing on Your Feet
 published: '2013-10-24'
 column_slug: daily-deck

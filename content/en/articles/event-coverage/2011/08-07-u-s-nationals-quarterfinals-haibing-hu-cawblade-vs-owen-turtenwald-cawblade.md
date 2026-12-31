@@ -2,7 +2,6 @@
 id: q1jppm01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-nationals-quarterfinals-haibing-hu-cawblade-vs-owen-turtenwald-cawblade
 title: U.S. Nationals Quarterfinals – Haibing Hu (CawBlade) vs. Owen Turtenwald (CawBlade)
 published: '2011-08-07'
 column_slug: event-coverage

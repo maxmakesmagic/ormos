@@ -2,7 +2,6 @@
 id: fv346zt2
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-learning-from-the-grinders
 title: 'Feature: Learning From the Grinders'
 published: null
 column_slug: null

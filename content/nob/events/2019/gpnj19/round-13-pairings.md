@@ -2,7 +2,6 @@
 id: b5d7txjn
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-13-pairings
 title: Round 13 Pairings
 published: '2019-01-24'
 column_slug: null

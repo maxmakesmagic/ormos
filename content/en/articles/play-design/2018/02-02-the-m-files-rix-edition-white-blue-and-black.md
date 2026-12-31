@@ -2,7 +2,6 @@
 id: q5sxyea6
 kind: article
 lang: en
-path: /en/articles/play-design/2018/02-02-the-m-files-rix-edition-white-blue-and-black
 title: 'The M-Files: RIX Edition – White, Blue, and Black'
 published: '2018-02-02'
 column_slug: play-design

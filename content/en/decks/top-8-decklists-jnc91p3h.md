@@ -2,7 +2,6 @@
 id: jnc91p3h
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-jnc91p3h
 title: Tournament Results & Decklists
 published: null
 event_code: null

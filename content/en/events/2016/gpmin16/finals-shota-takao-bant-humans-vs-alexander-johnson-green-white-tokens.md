@@ -2,7 +2,6 @@
 id: yd65h814
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/finals-shota-takao-bant-humans-vs-alexander-johnson-green-white-tokens
 title: 'Finals: Shota Takao ( Bant Humans) vs. Alexander Johnson (Green-White Tokens)'
 published: '2016-05-30'
 column_slug: null

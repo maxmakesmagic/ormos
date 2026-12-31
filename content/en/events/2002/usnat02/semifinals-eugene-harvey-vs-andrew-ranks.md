@@ -2,7 +2,6 @@
 id: xpp5p13r
 kind: event
 lang: en
-path: /en/events/2002/usnat02/semifinals-eugene-harvey-vs-andrew-ranks
 title: 'Semifinals: Eugene Harvey vs. Andrew Ranks'
 published: null
 column_slug: null

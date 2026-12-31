@@ -2,7 +2,6 @@
 id: nhggswen
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-viability
 title: 'Wise Words: Viability'
 published: '2002-09-11'
 column_slug: null

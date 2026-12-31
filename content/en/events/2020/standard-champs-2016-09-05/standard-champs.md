@@ -2,7 +2,6 @@
 id: vyw9kma4
 kind: event
 lang: en
-path: /en/events/2020/standard-champs-2016-09-05/standard-champs
 title: Standard Champs
 published: '2016-09-05'
 column_slug: null

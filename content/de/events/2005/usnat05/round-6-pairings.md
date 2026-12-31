@@ -2,7 +2,6 @@
 id: qbmnc19p
 kind: event
 lang: de
-path: /de/events/2005/usnat05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

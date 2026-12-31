@@ -2,7 +2,6 @@
 id: 40j847aw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/04-14-grand-prix-strasbourg-round-14-results
 title: Grand Prix Strasbourg Round 14 Results
 published: '2013-04-14'
 column_slug: event-coverage

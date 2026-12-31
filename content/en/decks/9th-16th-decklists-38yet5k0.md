@@ -2,7 +2,6 @@
 id: 38yet5k0
 kind: deck
 lang: en
-path: /en/decks/9th-16th-decklists-38yet5k0
 title: 9th - 16th Decklists
 published: 2018-12-10
 event_code: null

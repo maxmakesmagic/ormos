@@ -2,7 +2,6 @@
 id: dr5acdyy
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-14-stranger-things-are-happening-in-the-secret-lair
 title: Stranger Things Are Happening in the Secret Lair
 published: '2021-10-14'
 column_slug: feature

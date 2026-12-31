@@ -2,7 +2,6 @@
 id: zvsmc42p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-06-bloxathid
 title: Bloxathid
 published: '2009-05-06'
 column_slug: daily-deck

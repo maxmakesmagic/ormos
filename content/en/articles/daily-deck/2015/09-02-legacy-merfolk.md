@@ -2,7 +2,6 @@
 id: wddaq0yp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-02-legacy-merfolk
 title: Legacy Merfolk
 published: '2015-09-02'
 column_slug: daily-deck

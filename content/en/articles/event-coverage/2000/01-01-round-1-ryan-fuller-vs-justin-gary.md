@@ -2,7 +2,6 @@
 id: q1cs1918
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-ryan-fuller-vs-justin-gary
 title: 'Round 1: Ryan Fuller vs. Justin Gary'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kamrvqqe
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/pro-tour-osaka-day-1-recap
 title: Pro Tour Osaka Day 1 Recap
 published: null
 column_slug: null

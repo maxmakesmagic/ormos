@@ -2,7 +2,6 @@
 id: kmbhq5gs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-12-round-5-standings
 title: Round 5 Standings
 published: '2003-07-12'
 column_slug: event-coverage

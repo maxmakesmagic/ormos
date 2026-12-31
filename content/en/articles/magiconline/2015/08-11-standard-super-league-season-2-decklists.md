@@ -2,7 +2,6 @@
 id: d12x9nw3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-11-standard-super-league-season-2-decklists
 title: Standard Super League Season 2 Decklists
 published: '2015-08-11'
 column_slug: magiconline

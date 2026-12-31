@@ -2,7 +2,6 @@
 id: 60cpmzgm
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2016-08-14/legacy-premier
 title: Legacy Premier
 published: '2016-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3bgp1dq0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-7-pairings
 title: Round 7 Pairings
 published: '2010-07-02'
 column_slug: event-coverage

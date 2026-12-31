@@ -2,7 +2,6 @@
 id: pvgefx2d
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-06-20'
 column_slug: null

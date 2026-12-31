@@ -2,7 +2,6 @@
 id: anmdn5d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-sean-smith-vs-joel-frank
 title: 'Quarterfinal Feature Match: Sean Smith vs. Joel Frank'
 published: '2015-12-16'
 column_slug: event-coverage

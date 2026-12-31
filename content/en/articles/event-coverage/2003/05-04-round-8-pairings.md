@@ -2,7 +2,6 @@
 id: 9dfmkc07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-8-pairings
 title: Round 8 Pairings
 published: '2003-05-04'
 column_slug: event-coverage

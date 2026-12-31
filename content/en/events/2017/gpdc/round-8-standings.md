@@ -2,7 +2,6 @@
 id: d2cgxtxr
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-08-01'
 column_slug: null

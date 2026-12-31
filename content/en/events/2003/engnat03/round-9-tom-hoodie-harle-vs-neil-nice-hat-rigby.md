@@ -2,7 +2,6 @@
 id: 6v7bvfmz
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-9-tom-hoodie-harle-vs-neil-nice-hat-rigby
 title: 'Round 9: Tom “Hoodie” Harle vs Neil “Nice Hat” Rigby'
 published: null
 column_slug: null

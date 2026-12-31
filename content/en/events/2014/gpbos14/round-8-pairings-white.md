@@ -2,7 +2,6 @@
 id: 43qx3mnm
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-8-pairings-white
 title: ROUND 8 PAIRINGS - WHITE
 published: '2014-07-27'
 column_slug: null

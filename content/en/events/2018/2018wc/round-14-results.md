@@ -2,7 +2,6 @@
 id: z4xg862k
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-14-results
 title: Round 14 Results
 published: '2018-09-19'
 column_slug: null

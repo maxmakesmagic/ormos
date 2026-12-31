@@ -2,7 +2,6 @@
 id: qmcmz94b
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-05-09'
 column_slug: null

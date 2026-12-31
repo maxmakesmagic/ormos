@@ -2,7 +2,6 @@
 id: 8a6h1m3h
 kind: event
 lang: en
-path: /en/events/2016/sealed-bfz-block-champs-2016-02-29/sealed-bfz-block-champs
 title: Sealed BFZ Block Champs
 published: '2016-02-29'
 column_slug: null

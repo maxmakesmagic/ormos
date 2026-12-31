@@ -2,7 +2,6 @@
 id: fvvchtef
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2017-11-19/vintage-challenge
 title: Vintage Challenge
 published: '2017-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nx4bpcw7
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-30-top-5-moments
 title: Top 5 Moments
 published: '2016-05-30'
 column_slug: event-coverage

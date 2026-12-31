@@ -2,7 +2,6 @@
 id: mn89j0bt
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-04-08'
 column_slug: null

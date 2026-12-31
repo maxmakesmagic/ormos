@@ -2,7 +2,6 @@
 id: yvq1q273
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-draft-1-jelger-wiegersma
 title: 'Draft 1: Jelger Wiegersma'
 published: '2003-04-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 855kfsap
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/top-5-cards
 title: TOP 5 CARDS
 published: '2014-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k4k2mgvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-7-results
 title: Round 7 Results
 published: '2002-11-08'
 column_slug: event-coverage

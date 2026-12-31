@@ -2,7 +2,6 @@
 id: 2900mk8t
 kind: event
 lang: en
-path: /en/events/2003/gpana03/finals
 title: 'Finals:'
 published: null
 column_slug: null

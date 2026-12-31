@@ -2,7 +2,6 @@
 id: rt6t5awk
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-05-14'
 column_slug: null

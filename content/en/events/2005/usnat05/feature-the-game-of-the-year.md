@@ -2,7 +2,6 @@
 id: se2nc5zh
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-the-game-of-the-year
 title: 'Feature: The Game of the Year'
 published: null
 column_slug: null

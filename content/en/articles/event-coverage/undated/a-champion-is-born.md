@@ -2,7 +2,6 @@
 id: 6d6597vc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/a-champion-is-born
 title: A Champion is Born!
 published: null
 column_slug: event-coverage

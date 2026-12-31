@@ -2,7 +2,6 @@
 id: 927pv6qg
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-10-standings
 title: Round 10 Standings
 published: '2018-09-11'
 column_slug: null

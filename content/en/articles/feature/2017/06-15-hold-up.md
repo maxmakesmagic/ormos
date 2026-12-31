@@ -2,7 +2,6 @@
 id: gnpbjjay
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-15-hold-up
 title: Hold Up!
 published: '2017-06-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0xx2mpqf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-urzas-saga
 title: Urza's Saga
 published: '2008-08-11'
 column_slug: feature

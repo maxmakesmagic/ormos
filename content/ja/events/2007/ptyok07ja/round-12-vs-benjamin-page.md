@@ -2,7 +2,6 @@
 id: q4nr17df
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-12-vs-benjamin-page
 title: 'Round 12 : 大礒 正嗣（広島） vs. Benjamin Page（カナダ）'
 published: null
 column_slug: null

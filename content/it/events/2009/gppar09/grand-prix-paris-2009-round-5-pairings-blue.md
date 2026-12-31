@@ -2,7 +2,6 @@
 id: 6grfqmxp
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-5-pairings-blue
 title: 'Grand Prix Paris 2009: Round 5 Pairings Blue'
 published: '2009-11-07'
 column_slug: null

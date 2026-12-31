@@ -2,7 +2,6 @@
 id: 5b5g2dv4
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

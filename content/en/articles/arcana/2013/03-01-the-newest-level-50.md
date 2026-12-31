@@ -2,7 +2,6 @@
 id: v0mchd97
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-01-the-newest-level-50
 title: The Newest Level 50
 published: '2013-03-01'
 column_slug: arcana

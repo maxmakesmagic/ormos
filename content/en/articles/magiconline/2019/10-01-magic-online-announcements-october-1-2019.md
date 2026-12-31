@@ -2,7 +2,6 @@
 id: p6h7pagr
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/10-01-magic-online-announcements-october-1-2019
 title: Magic Online Announcements, October 1, 2019
 published: '2019-10-01'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: sd8v7jks
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/07-31-round-4-green-results
 title: Round 4 Green Results
 published: '2010-07-31'
 column_slug: event-coverage

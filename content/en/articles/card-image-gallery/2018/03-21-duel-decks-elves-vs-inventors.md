@@ -2,7 +2,6 @@
 id: 407tn2jx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/03-21-duel-decks-elves-vs-inventors
 title: 'Duel Decks: Elves vs. Inventors'
 published: '2018-03-21'
 column_slug: card-image-gallery

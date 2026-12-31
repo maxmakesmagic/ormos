@@ -2,7 +2,6 @@
 id: 6ndeena5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe
 title: Live Coverage of 2004 Pro Tour Kobe
 published: '2004-02-23'
 column_slug: event-coverage

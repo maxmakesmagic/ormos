@@ -2,7 +2,6 @@
 id: wcqx349f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-statement-regarding-the-disqualification-of-tomoharu-saitou
 title: Statement Regarding the Disqualification of Tomoharu Saitou
 published: '2015-09-02'
 column_slug: event-coverage

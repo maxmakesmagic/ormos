@@ -2,7 +2,6 @@
 id: sbd0pk9v
 kind: deck
 lang: en
-path: /en/decks/mol76721-sbd0pk9v
 title: Magic Online Premiere Event Top 8 Decklists (mol76721)
 published: null
 event_code: null

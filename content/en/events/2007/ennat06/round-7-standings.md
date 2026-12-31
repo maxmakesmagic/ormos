@@ -2,7 +2,6 @@
 id: bvcj2q8n
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

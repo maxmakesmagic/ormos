@@ -2,7 +2,6 @@
 id: t3j8mf0k
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-10-standings
 title: Round 10 Standings
 published: '2018-04-13'
 column_slug: null

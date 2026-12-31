@@ -2,7 +2,6 @@
 id: m0r7pp6m
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

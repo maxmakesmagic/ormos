@@ -2,7 +2,6 @@
 id: qpmy2psa
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-17-eighth-edition-rollout-urzas-legacy-2
 title: Eighth Edition Rollout - Urza's Legacy
 published: '2003-06-17'
 column_slug: eighthedition

@@ -2,7 +2,6 @@
 id: jcawyjws
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/10-24-innistrad
 title: INNISTRAD
 published: '2013-10-24'
 column_slug: uncategorised

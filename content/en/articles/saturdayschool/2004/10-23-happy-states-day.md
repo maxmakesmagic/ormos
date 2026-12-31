@@ -2,7 +2,6 @@
 id: d4e8vdxs
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/10-23-happy-states-day
 title: Happy States Day!
 published: '2004-10-23'
 column_slug: saturdayschool

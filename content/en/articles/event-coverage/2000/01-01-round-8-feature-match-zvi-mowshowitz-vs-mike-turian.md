@@ -2,7 +2,6 @@
 id: 1xs75wvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-zvi-mowshowitz-vs-mike-turian
 title: Round 8 Feature Match - Zvi Mowshowitz vs. Mike Turian
 published: '2000-01-01'
 column_slug: event-coverage

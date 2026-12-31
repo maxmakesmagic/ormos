@@ -2,7 +2,6 @@
 id: wt6dwhff
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-01-no-force-bant
 title: No-Force Bant
 published: '2011-06-01'
 column_slug: daily-deck

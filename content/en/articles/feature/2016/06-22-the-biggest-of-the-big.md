@@ -2,7 +2,6 @@
 id: 7cjt92cn
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-22-the-biggest-of-the-big
 title: The Biggest of the Big
 published: '2016-06-22'
 column_slug: feature

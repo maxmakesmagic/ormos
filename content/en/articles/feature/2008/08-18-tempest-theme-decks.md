@@ -2,7 +2,6 @@
 id: pv64qcpe
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-tempest-theme-decks
 title: Tempest Theme Decks
 published: '2008-08-18'
 column_slug: feature

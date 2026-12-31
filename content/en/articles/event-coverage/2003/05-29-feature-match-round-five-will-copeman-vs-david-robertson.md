@@ -2,7 +2,6 @@
 id: j09q65ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-five-will-copeman-vs-david-robertson
 title: 'Feature Match Round Five: Will Copeman vs David Robertson'
 published: '2003-05-29'
 column_slug: event-coverage

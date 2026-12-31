@@ -2,7 +2,6 @@
 id: vjnf1ayc
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-03-grand-prix-orlando-2014-trials
 title: Grand Prix Orlando 2014 Trials
 published: '2014-04-03'
 column_slug: feature

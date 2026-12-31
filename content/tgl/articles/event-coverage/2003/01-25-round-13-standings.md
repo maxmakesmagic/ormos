@@ -2,7 +2,6 @@
 id: qq6fxm81
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-13-standings
 title: Round 13 Standings
 published: '2003-01-25'
 column_slug: event-coverage

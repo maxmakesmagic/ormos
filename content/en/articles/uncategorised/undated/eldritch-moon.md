@@ -2,7 +2,6 @@
 id: ae81w5s9
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eldritch-moon
 title: Eldritch Moon
 published: null
 column_slug: uncategorised

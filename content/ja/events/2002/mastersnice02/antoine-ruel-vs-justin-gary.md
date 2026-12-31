@@ -2,7 +2,6 @@
 id: fzjvzbhx
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/antoine-ruel-vs-justin-gary
 title: '準決勝: Antoine Ruel vs. Justin Gary'
 published: null
 column_slug: null

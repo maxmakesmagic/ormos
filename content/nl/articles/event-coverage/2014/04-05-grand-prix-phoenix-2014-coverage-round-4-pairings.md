@@ -2,7 +2,6 @@
 id: m9bdaese
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/04-05-grand-prix-phoenix-2014-coverage-round-4-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 4 Pairings
 published: '2014-04-05'
 column_slug: event-coverage

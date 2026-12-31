@@ -2,7 +2,6 @@
 id: 6xw2dd0e
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/09-15-elvish-aberration
 title: Elvish Aberration
 published: '2004-09-15'
 column_slug: singlecardstrategies

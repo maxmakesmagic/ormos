@@ -2,7 +2,6 @@
 id: vpybb3gw
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-2-standings
 title: Grand Prix Sacramento 2014 Round 2 Standings
 published: '2014-01-18'
 column_slug: null

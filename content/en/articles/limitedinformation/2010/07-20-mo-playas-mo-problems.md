@@ -2,7 +2,6 @@
 id: nzmeww3w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/07-20-mo-playas-mo-problems
 title: Mo' Playas, Mo' Problems
 published: '2010-07-20'
 column_slug: limitedinformation

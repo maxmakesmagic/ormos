@@ -2,7 +2,6 @@
 id: fbgebkpm
 kind: event
 lang: en
-path: /en/events/2021/competitive-vintage-constructed-league-2017-09-30/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-09-30'
 column_slug: null

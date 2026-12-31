@@ -2,7 +2,6 @@
 id: 2kvw5jwx
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-20-different-scent
 title: Different Scent
 published: '2002-08-20'
 column_slug: arcana

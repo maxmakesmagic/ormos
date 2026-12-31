@@ -2,7 +2,6 @@
 id: 78xgv0ca
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-12-blues-slag-islands
 title: Blue's Slag Islands
 published: '2007-03-12'
 column_slug: arcana

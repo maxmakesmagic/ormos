@@ -2,7 +2,6 @@
 id: 4nazkzbz
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/meet-petr-sochurek
 title: Meet Petr Sochůrek
 published: '2015-10-31'
 column_slug: null

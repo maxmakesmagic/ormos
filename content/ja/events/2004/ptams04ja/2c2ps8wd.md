@@ -2,7 +2,6 @@
 id: 2c2ps8wd
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/2c2ps8wd
 title: 準々決勝
 published: null
 column_slug: null

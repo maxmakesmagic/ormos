@@ -2,7 +2,6 @@
 id: 5hw1w3ed
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-7-results
 title: 'Round 7: Results'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 80px2yh3
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-24-mike-mcartor-memorial
 title: Mike McArtor Memorial
 published: '2015-03-24'
 column_slug: feature

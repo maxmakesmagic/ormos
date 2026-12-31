@@ -2,7 +2,6 @@
 id: 41jjgpmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-1-pairings
 title: Round 1 Pairings
 published: '2018-05-11'
 column_slug: event-coverage

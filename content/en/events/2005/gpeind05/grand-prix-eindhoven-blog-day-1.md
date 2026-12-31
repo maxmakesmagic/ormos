@@ -2,7 +2,6 @@
 id: fdh8j075
 kind: event
 lang: en
-path: /en/events/2005/gpeind05/grand-prix-eindhoven-blog-day-1
 title: 'Grand Prix-Eindhoven Blog: Day 1'
 published: null
 column_slug: null

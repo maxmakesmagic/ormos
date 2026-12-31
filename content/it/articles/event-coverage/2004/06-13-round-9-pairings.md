@@ -2,7 +2,6 @@
 id: k2xmgdfm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-9-pairings
 title: Round 9 Pairings
 published: '2004-06-13'
 column_slug: event-coverage

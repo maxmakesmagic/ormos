@@ -2,7 +2,6 @@
 id: 1z99fys1
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-22-2012-edition-release-promo
 title: (2012 Edition) Release Promo
 published: '2012-05-22'
 column_slug: arcana

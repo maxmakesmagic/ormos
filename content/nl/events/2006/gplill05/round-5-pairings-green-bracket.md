@@ -2,7 +2,6 @@
 id: yyerp72d
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-5-pairings-green-bracket
 title: Round 5 Pairings (Green Bracket)
 published: null
 column_slug: null

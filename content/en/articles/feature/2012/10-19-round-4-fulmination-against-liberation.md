@@ -2,7 +2,6 @@
 id: tbr08gea
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-4-fulmination-against-liberation
 title: 'Round 4: Fulmination against Liberation'
 published: '2012-10-19'
 column_slug: feature

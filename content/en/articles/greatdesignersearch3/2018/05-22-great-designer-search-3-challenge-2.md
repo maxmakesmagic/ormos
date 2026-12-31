@@ -2,7 +2,6 @@
 id: 5brpvd0s
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/05-22-great-designer-search-3-challenge-2
 title: 'Great Designer Search 3 – Challenge #2'
 published: '2018-05-22'
 column_slug: greatdesignersearch3

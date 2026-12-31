@@ -2,7 +2,6 @@
 id: xsb9tshk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/06-06-shadowmoors-impact-on-standard
 title: Shadowmoor's Impact on Standard
 published: '2008-06-06'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 4dsr3cmq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-07-the-incredible-journey-part-1
 title: The Incredible Journey, Part 1
 published: '2014-04-07'
 column_slug: makingmagic

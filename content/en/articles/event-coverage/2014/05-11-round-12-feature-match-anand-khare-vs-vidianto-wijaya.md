@@ -2,7 +2,6 @@
 id: c4t3tj6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-round-12-feature-match-anand-khare-vs-vidianto-wijaya
 title: Round 12 Feature Match – Anand Khare vs. Vidianto Wijaya
 published: '2014-05-11'
 column_slug: event-coverage

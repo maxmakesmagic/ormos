@@ -2,7 +2,6 @@
 id: 9vkxjxa2
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

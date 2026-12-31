@@ -2,7 +2,6 @@
 id: 5xnep0za
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-06-round-7-pairings
 title: Round 7 Pairings
 published: '2002-04-06'
 column_slug: event-coverage

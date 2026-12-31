@@ -2,7 +2,6 @@
 id: 4n95944r
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/02-22-magic-online-announcements-february-22-2022
 title: Magic Online Announcements, February 22, 2022
 published: '2022-02-22'
 column_slug: magiconline

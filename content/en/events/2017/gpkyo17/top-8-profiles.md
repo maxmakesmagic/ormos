@@ -2,7 +2,6 @@
 id: 37j7845z
 kind: event
 lang: en
-path: /en/events/2017/gpkyo17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-07-23'
 column_slug: null

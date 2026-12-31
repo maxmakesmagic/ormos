@@ -2,7 +2,6 @@
 id: s3krnbym
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-8-standings
 title: Round 8 Standings
 published: '2018-02-02'
 column_slug: null

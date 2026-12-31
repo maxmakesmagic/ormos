@@ -2,7 +2,6 @@
 id: 9accd2kd
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-15-pairings
 title: Grand Prix Moscow Round 15 Pairings
 published: '2012-09-16'
 column_slug: null

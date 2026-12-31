@@ -2,7 +2,6 @@
 id: xrs11wz5
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-06-07'
 column_slug: null

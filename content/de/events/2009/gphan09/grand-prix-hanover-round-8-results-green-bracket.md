@@ -2,7 +2,6 @@
 id: g05r008f
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-8-results-green-bracket
 title: 'Grand-Prix Hanover: Round 8 Results (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tj2tksm9
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-10-kai-budde-vs-eugene-harvey
 title: 'Round 10: Kai Budde vs. Eugene Harvey'
 published: null
 column_slug: null

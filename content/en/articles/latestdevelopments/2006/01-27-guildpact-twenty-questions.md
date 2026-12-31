@@ -2,7 +2,6 @@
 id: 0kwxw59v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/01-27-guildpact-twenty-questions
 title: 'Guildpact: Twenty Questions'
 published: '2006-01-27'
 column_slug: latestdevelopments

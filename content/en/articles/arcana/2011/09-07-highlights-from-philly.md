@@ -2,7 +2,6 @@
 id: fx1d5h7t
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-07-highlights-from-philly
 title: Highlights from Philly
 published: '2011-09-07'
 column_slug: arcana

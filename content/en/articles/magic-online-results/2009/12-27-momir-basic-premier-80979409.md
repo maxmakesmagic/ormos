@@ -2,7 +2,6 @@
 id: 5a0f6qdw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-27-momir-basic-premier-80979409
 title: 'Momir Basic Premier #80979409'
 published: '2009-12-27'
 column_slug: magic-online-results

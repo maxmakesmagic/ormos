@@ -2,7 +2,6 @@
 id: 41bz6qdd
 kind: event
 lang: ja
-path: /ja/events/2008/gpkob08/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

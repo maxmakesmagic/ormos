@@ -2,7 +2,6 @@
 id: j2scbjff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-15-2006-champs-decklists
 title: 2006 Champs Decklists
 published: '2006-11-15'
 column_slug: event-coverage

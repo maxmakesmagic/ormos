@@ -2,7 +2,6 @@
 id: agaat5wk
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-something-to-do-louisville-kentucky
 title: 'Scars of Mirrodin Game Day: Something To Do, Louisville, Kentucky'
 published: null
 column_slug: null

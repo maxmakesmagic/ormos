@@ -2,7 +2,6 @@
 id: jefex0de
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-the-professors-field-journal
 title: The Professor's Field Journal
 published: '2007-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yhjedtg0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/04-18-common-knowledge
 title: Common Knowledge
 published: '2011-04-18'
 column_slug: makingmagic

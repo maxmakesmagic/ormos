@@ -2,7 +2,6 @@
 id: 58wn5d6b
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2f1r86ky
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-8-feature-match-masahiko-morita-vs-yuuki-murakami
 title: 'Round 8 Feature Match: Masahiko Morita vs. Yuuki Murakami'
 published: '2002-06-01'
 column_slug: null

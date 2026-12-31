@@ -2,7 +2,6 @@
 id: 6zn2nxzk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/08-16-from-the-teeming-millions
 title: From the Teeming Millions
 published: '2011-08-16'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: gn4a8psk
 kind: event
 lang: en
-path: /en/events/2012/ghent12/grand-prix-ghent-event-information
 title: Grand Prix Ghent Event Information
 published: null
 column_slug: null

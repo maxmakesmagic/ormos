@@ -2,7 +2,6 @@
 id: 831524m2
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-08-26'
 column_slug: null

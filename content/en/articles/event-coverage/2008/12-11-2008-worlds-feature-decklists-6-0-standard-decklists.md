@@ -2,7 +2,6 @@
 id: tfc2csfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-feature-decklists-6-0-standard-decklists
 title: '2008 Worlds Feature: Decklists: 6-0 Standard Decklists'
 published: '2008-12-11'
 column_slug: event-coverage

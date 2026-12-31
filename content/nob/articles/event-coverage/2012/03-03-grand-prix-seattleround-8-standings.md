@@ -2,7 +2,6 @@
 id: aj9383hx
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-03-grand-prix-seattleround-8-standings
 title: Grand Prix SeattleRound 8 Standings
 published: '2012-03-03'
 column_slug: event-coverage

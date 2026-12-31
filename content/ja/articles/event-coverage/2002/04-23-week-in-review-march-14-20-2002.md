@@ -2,7 +2,6 @@
 id: kbwskt9t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/04-23-week-in-review-march-14-20-2002
 title: 'Week In Review: March 14-20, 2002'
 published: '2002-04-23'
 column_slug: event-coverage

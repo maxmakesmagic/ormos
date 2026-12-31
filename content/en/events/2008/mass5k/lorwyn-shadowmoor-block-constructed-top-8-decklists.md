@@ -2,7 +2,6 @@
 id: 6dx8r4sf
 kind: event
 lang: en
-path: /en/events/2008/mass5k/lorwyn-shadowmoor-block-constructed-top-8-decklists
 title: Lorwyn/ Shadowmoor Block Constructed Top 8 Decklists
 published: null
 column_slug: null

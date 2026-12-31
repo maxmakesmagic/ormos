@@ -2,7 +2,6 @@
 id: 14kz0j7f
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/01-15-real-ultimate-pauper
 title: Real Ultimate Pauper
 published: '2009-01-15'
 column_slug: buildingonabudget

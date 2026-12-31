@@ -2,7 +2,6 @@
 id: aw37drfs
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-archetype-breakdown-for-pro-tour-dragons-maze
 title: Archetype Breakdown for Pro Tour Dragon's Maze
 published: '2013-05-19'
 column_slug: feature

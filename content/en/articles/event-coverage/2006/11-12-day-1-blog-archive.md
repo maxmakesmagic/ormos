@@ -2,7 +2,6 @@
 id: s3gee008
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-11-12'
 column_slug: event-coverage

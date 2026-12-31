@@ -2,7 +2,6 @@
 id: kd8yfd3h
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-02-new-phyrexia-prerelease-primer
 title: New Phyrexia Prerelease Primer
 published: '2011-05-02'
 column_slug: feature

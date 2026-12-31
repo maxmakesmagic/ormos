@@ -2,7 +2,6 @@
 id: xzecp4qp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-2013-world-championship-statistics-career
 title: '2013 World Championship Statistics: Career'
 published: '2013-07-27'
 column_slug: event-coverage

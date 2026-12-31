@@ -2,7 +2,6 @@
 id: 5cw03ds3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-patrick-mello-germany-vs-marcio-carvalho-portugal
 title: 'Round 11 Feature Match: Patrick Mello (Germany) vs. Marcio Carvalho (Portugal)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7ap09tfn
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/blue-bracket-round-5-results
 title: BLUE BRACKET ROUND 5 RESULTS
 published: '2010-11-21'
 column_slug: null

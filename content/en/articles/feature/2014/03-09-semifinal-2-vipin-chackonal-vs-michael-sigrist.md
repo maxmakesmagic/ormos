@@ -2,7 +2,6 @@
 id: ja5w3zk3
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-semifinal-2-vipin-chackonal-vs-michael-sigrist
 title: SEMIFINAL 2 - VIPIN CHACKONAL VS. MICHAEL SIGRIST
 published: '2014-03-09'
 column_slug: feature

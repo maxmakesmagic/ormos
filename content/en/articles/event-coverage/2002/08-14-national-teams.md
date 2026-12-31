@@ -2,7 +2,6 @@
 id: hjjm3xye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-national-teams
 title: National Teams
 published: '2002-08-14'
 column_slug: event-coverage

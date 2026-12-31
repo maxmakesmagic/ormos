@@ -2,7 +2,6 @@
 id: 9gdf1sky
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-feature-the-game-of-the-year
 title: 'Feature: The Game of the Year'
 published: '2005-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xzchxa0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-15-act-two-of-three
 title: Act Two of Three
 published: '2007-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bxwdd0ae
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-11-grand-prix-verona-winning-decklist
 title: Grand Prix Verona Winning Decklist
 published: '2013-03-11'
 column_slug: feature

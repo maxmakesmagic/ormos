@@ -2,7 +2,6 @@
 id: d8hbvh18
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-12-modern-loam-at-pro-tour-fate-reforged
 title: Modern Loam at Pro Tour Fate Reforged
 published: '2015-03-12'
 column_slug: daily-deck

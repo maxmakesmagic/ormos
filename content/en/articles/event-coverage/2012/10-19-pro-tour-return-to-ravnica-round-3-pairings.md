@@ -2,7 +2,6 @@
 id: 4z8350wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-pro-tour-return-to-ravnica-round-3-pairings
 title: Pro Tour Return to Ravnica Round 3 Pairings
 published: '2012-10-19'
 column_slug: event-coverage

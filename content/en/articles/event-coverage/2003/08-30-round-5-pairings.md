@@ -2,7 +2,6 @@
 id: ppzgb5jz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-5-pairings
 title: Round 5 Pairings
 published: '2003-08-30'
 column_slug: event-coverage

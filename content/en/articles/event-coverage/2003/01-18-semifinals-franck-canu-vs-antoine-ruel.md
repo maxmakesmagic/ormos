@@ -2,7 +2,6 @@
 id: wnjc1eed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-semifinals-franck-canu-vs-antoine-ruel
 title: 'Semifinals: Franck Canu vs. Antoine Ruel'
 published: '2003-01-18'
 column_slug: event-coverage

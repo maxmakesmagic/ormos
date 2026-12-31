@@ -2,7 +2,6 @@
 id: 6837jbhg
 kind: article
 lang: en
-path: /en/articles/feature/2021/12-21-magic-the-gathering-and-post-malone-team-up-for-a-year-long-celebration-of
 title: 'Magic: The Gathering and Post Malone Team Up For a Year-Long Celebration of
   Making Friday Night Magic'
 published: '2021-12-21'

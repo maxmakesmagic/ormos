@@ -2,7 +2,6 @@
 id: mp8brtzx
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-19-dragons-of-tarkir-update-bulletin
 title: Dragons of Tarkir Update Bulletin
 published: '2015-03-19'
 column_slug: feature

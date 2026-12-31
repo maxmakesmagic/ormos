@@ -2,7 +2,6 @@
 id: kh2sdchc
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-8-standings
 title: Round 8 Standings
 published: '2002-07-13'
 column_slug: event-coverage

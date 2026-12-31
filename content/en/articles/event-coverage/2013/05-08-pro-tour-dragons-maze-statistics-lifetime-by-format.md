@@ -2,7 +2,6 @@
 id: 3mf69kvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-08-pro-tour-dragons-maze-statistics-lifetime-by-format
 title: 'Pro Tour Dragon''s Maze Statistics: Lifetime by Format'
 published: '2013-05-08'
 column_slug: event-coverage

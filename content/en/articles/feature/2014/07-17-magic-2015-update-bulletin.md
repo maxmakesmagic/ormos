@@ -2,7 +2,6 @@
 id: rrf13j2j
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-17-magic-2015-update-bulletin
 title: Magic 2015 Update Bulletin
 published: '2014-07-17'
 column_slug: feature

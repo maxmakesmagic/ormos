@@ -2,7 +2,6 @@
 id: v72dyqe1
 kind: event
 lang: sna
-path: /sna/events/2005/gpmats05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

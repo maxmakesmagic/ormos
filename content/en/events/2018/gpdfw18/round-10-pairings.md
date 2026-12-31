@@ -2,7 +2,6 @@
 id: 1z4ffp7q
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-05-06'
 column_slug: null

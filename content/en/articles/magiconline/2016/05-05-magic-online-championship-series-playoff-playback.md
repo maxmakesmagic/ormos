@@ -2,7 +2,6 @@
 id: xze6pqgs
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-05-magic-online-championship-series-playoff-playback
 title: Magic Online Championship Series Playoff Playback
 published: '2016-05-05'
 column_slug: magiconline

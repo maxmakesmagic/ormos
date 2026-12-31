@@ -2,7 +2,6 @@
 id: trdjrds3
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/finals-the-brockafellars-vs-original-slackers-3
 title: 'Finals: The Brockafellars vs. Original Slackers'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hznt9919
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-19-world-magic-cup-qualifier-italy
 title: World Magic Cup Qualifier Italy
 published: '2014-09-19'
 column_slug: feature

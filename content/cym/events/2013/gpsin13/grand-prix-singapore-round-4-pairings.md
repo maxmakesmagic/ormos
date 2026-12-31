@@ -2,7 +2,6 @@
 id: fwbva4j2
 kind: event
 lang: cym
-path: /cym/events/2013/gpsin13/grand-prix-singapore-round-4-pairings
 title: Grand Prix Singapore Round 4 Pairings
 published: '2013-01-12'
 column_slug: null

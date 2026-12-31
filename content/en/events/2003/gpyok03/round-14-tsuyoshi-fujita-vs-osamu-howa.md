@@ -2,7 +2,6 @@
 id: v8m6gwe8
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-14-tsuyoshi-fujita-vs-osamu-howa
 title: 'Round 14: Tsuyoshi Fujita vs. Osamu Howa'
 published: null
 column_slug: null

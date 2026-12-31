@@ -2,7 +2,6 @@
 id: rsyppnkn
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-12-japanese-mps-lands
 title: Japanese MPS Lands
 published: '2012-03-12'
 column_slug: arcana

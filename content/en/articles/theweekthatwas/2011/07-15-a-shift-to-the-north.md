@@ -2,7 +2,6 @@
 id: 2gsd7e4e
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/07-15-a-shift-to-the-north
 title: A Shift to the North
 published: '2011-07-15'
 column_slug: theweekthatwas

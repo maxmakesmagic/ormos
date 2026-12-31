@@ -2,7 +2,6 @@
 id: 8z55v8by
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-2006-magic-invitational-block-party-decklists
 title: 2006 Magic Invitational Block Party Decklists
 published: '2006-05-11'
 column_slug: event-coverage

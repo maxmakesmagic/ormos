@@ -2,7 +2,6 @@
 id: cdkc4wap
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/live-coverage-of-2004-grand-prix-sendai
 title: Live Coverage of 2004 Grand Prix Sendai
 published: null
 column_slug: null

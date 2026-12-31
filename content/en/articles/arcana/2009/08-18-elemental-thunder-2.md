@@ -2,7 +2,6 @@
 id: xy9x68px
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-18-elemental-thunder-2
 title: Elemental Thunder
 published: '2009-08-18'
 column_slug: arcana

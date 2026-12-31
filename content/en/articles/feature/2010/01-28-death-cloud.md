@@ -2,7 +2,6 @@
 id: 564xk1ma
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-28-death-cloud
 title: Death Cloud
 published: '2010-01-28'
 column_slug: feature

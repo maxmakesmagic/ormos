@@ -2,7 +2,6 @@
 id: xp11xps2
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-christoph-lippert
 title: 'Top 8 Profile: Christoph Lippert'
 published: null
 column_slug: null

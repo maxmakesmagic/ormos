@@ -2,7 +2,6 @@
 id: j8ttf8xh
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-13-standings-4
 title: Round 13 Standings
 published: null
 column_slug: null

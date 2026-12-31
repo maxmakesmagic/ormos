@@ -2,7 +2,6 @@
 id: k29kdn0c
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/03-21-if-you-want-to-make-an-omelet
 title: If You Want to Make An Omelet…
 published: '2013-03-21'
 column_slug: top-decks

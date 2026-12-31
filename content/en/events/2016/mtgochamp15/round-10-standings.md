@@ -2,7 +2,6 @@
 id: nr5s4z82
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-05-14'
 column_slug: null

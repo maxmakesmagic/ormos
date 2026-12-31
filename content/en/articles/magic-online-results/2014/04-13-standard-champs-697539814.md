@@ -2,7 +2,6 @@
 id: g4pafp27
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-13-standard-champs-697539814
 title: 'Standard Champs #697539814'
 published: '2014-04-13'
 column_slug: magic-online-results

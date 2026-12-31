@@ -2,7 +2,6 @@
 id: b1q9qybt
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-06-designing-guildpact
 title: Designing Guildpact
 published: '2006-02-06'
 column_slug: feature

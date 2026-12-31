@@ -2,7 +2,6 @@
 id: grnbm4wk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-antoine-ruel-vs-ryan-fuller
 title: 'Round 4: Antoine Ruel vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 94grf2vn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-20-e-3-promo-card
 title: E-3 promo card
 published: '2003-05-20'
 column_slug: arcana

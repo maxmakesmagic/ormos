@@ -2,7 +2,6 @@
 id: y5newnn2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

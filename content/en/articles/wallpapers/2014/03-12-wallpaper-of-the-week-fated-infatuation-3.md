@@ -2,7 +2,6 @@
 id: wx4csjek
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-12-wallpaper-of-the-week-fated-infatuation-3
 title: 'Wallpaper of the Week: Fated Infatuation'
 published: '2014-03-12'
 column_slug: wallpapers

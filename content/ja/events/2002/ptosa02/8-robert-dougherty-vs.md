@@ -2,7 +2,6 @@
 id: ncx706gn
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/8-robert-dougherty-vs
 title: 'ラウンド 8: Robert Dougherty vs. 石田格'
 published: null
 column_slug: null

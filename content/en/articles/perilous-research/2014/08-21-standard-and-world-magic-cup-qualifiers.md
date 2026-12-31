@@ -2,7 +2,6 @@
 id: phrcdrnw
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/08-21-standard-and-world-magic-cup-qualifiers
 title: Standard and World Magic Cup Qualifiers!
 published: '2014-08-21'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: sva8g234
 kind: event
 lang: en
-path: /en/events/2010/gpkl10/grand-prixkuala-lumpur-day-2-decklists
 title: 'Grand Prix–Kuala Lumpur: Day 2 Decklists'
 published: '2010-03-14'
 column_slug: null

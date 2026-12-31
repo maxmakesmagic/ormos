@@ -2,7 +2,6 @@
 id: asw7nxfn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-31-khans-of-tarkir-ptq-bountiful
 title: Khans of Tarkir PTQ Bountiful
 published: '2014-07-31'
 column_slug: uncategorised

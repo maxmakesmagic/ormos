@@ -2,7 +2,6 @@
 id: 4k004y6e
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-11
 title: Standings Round 11
 published: '2008-11-21'
 column_slug: null

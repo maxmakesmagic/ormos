@@ -2,7 +2,6 @@
 id: kmjgh395
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-6-zvi-mowshowitz-vs-mike-long
 title: 'Round 6: Zvi Mowshowitz vs. Mike Long'
 published: null
 column_slug: null

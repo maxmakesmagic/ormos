@@ -2,7 +2,6 @@
 id: jnatt9dv
 kind: event
 lang: en
-path: /en/events/2022/modern-showcase-challenge-2022-09-18/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2022-09-18'
 column_slug: null

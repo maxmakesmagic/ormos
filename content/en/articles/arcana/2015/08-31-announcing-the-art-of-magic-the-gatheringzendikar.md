@@ -2,7 +2,6 @@
 id: 22fzk15f
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-31-announcing-the-art-of-magic-the-gatheringzendikar
 title: 'Announcing The Art of Magic: The Gathering—Zendikar'
 published: '2015-08-31'
 column_slug: arcana

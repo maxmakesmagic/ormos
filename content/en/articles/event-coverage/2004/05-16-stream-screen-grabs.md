@@ -2,7 +2,6 @@
 id: g5gh3tw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-stream-screen-grabs
 title: Stream Screen Grabs
 published: '2004-05-16'
 column_slug: event-coverage

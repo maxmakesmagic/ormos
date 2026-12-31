@@ -2,7 +2,6 @@
 id: a8y1jxzx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-world-championship-finals-jon-finkel-usa-vs-bob-maher-jr-usa
 title: World Championship Finals Jon Finkel (USA) vs. Bob Maher, Jr. (USA)
 published: '2000-01-01'
 column_slug: feature

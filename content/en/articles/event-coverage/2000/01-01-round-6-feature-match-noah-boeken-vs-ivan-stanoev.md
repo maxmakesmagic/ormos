@@ -2,7 +2,6 @@
 id: 1y4c41mm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-noah-boeken-vs-ivan-stanoev
 title: 'Round 6 Feature Match: Noah Boeken vs. Ivan Stanoev'
 published: '2000-01-01'
 column_slug: event-coverage

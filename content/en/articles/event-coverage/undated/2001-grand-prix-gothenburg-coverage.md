@@ -2,7 +2,6 @@
 id: yabzgk4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-gothenburg-coverage
 title: 2001 GRAND PRIX GOTHENBURG COVERAGE
 published: null
 column_slug: event-coverage

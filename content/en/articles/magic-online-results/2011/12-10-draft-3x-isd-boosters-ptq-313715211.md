@@ -2,7 +2,6 @@
 id: 7ev3q8rm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/12-10-draft-3x-isd-boosters-ptq-313715211
 title: 'Draft 3x ISD Boosters PTQ #313715211'
 published: '2011-12-10'
 column_slug: magic-online-results

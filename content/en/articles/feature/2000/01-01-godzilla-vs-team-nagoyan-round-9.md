@@ -2,7 +2,6 @@
 id: af80tabc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-godzilla-vs-team-nagoyan-round-9
 title: Godzilla vs. Team Nagoyan - Round 9
 published: '2000-01-01'
 column_slug: feature

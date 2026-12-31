@@ -2,7 +2,6 @@
 id: 245ggxzz
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-01-25'
 column_slug: null

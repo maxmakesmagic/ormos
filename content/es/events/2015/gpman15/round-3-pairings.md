@@ -2,7 +2,6 @@
 id: rb42fn7m
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-01-03'
 column_slug: null

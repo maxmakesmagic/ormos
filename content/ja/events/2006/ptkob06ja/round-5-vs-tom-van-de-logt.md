@@ -2,7 +2,6 @@
 id: dhxnk11g
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-5-vs-tom-van-de-logt
 title: 'Round 5: 中村 修平(大阪) vs. Tom van de Logt(オランダ)'
 published: null
 column_slug: null

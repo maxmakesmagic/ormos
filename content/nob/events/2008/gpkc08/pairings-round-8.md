@@ -2,7 +2,6 @@
 id: 00kwnx6f
 kind: event
 lang: nob
-path: /nob/events/2008/gpkc08/pairings-round-8
 title: Pairings Round 8
 published: '2008-10-18'
 column_slug: null

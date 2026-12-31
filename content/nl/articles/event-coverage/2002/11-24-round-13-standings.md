@@ -2,7 +2,6 @@
 id: c5ak089x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-24-round-13-standings
 title: Round 13 Standings
 published: '2002-11-24'
 column_slug: event-coverage

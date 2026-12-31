@@ -2,7 +2,6 @@
 id: c792xegn
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-07-02/legacy-daily
 title: Legacy Daily
 published: '2015-07-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k1cqvm54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-green-bracket-round-4-pairings
 title: 2011 Grand Prix San Diego Green Bracket Round 4 Pairings
 published: '2011-11-12'
 column_slug: event-coverage

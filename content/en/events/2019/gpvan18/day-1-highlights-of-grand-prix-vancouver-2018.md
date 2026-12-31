@@ -2,7 +2,6 @@
 id: jmhar8yy
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/day-1-highlights-of-grand-prix-vancouver-2018
 title: Day 1 Highlights of Grand Prix Vancouver 2018
 published: '2018-12-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zj7xt1y4
 kind: article
 lang: en
-path: /en/articles/feature/2021/08-09-release-changes-for-jumpstart-historic-horizons-and-mtg-arena-updates
 title: 'Release Changes for Jumpstart: Historic Horizons and MTG Arena Updates'
 published: '2021-08-09'
 column_slug: feature

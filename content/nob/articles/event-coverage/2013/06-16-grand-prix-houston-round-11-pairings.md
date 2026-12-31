@@ -2,7 +2,6 @@
 id: eag607sm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-16-grand-prix-houston-round-11-pairings
 title: Grand Prix Houston Round 11 Pairings
 published: '2013-06-16'
 column_slug: event-coverage

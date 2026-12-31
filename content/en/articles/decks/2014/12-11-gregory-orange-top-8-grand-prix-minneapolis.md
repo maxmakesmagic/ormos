@@ -2,7 +2,6 @@
 id: y1bhnxg2
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-gregory-orange-top-8-grand-prix-minneapolis
 title: Gregory Orange Top 8 Grand Prix Minneapolis
 published: '2014-12-11'
 column_slug: decks

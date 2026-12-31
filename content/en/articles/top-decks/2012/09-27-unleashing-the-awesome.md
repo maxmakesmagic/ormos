@@ -2,7 +2,6 @@
 id: hs6y7zbh
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/09-27-unleashing-the-awesome
 title: Unleashing the Awesome
 published: '2012-09-27'
 column_slug: top-decks

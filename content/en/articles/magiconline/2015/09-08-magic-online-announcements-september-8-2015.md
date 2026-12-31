@@ -2,7 +2,6 @@
 id: e32a4epg
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-08-magic-online-announcements-september-8-2015
 title: Magic Online Announcements September 8, 2015
 published: '2015-09-08'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 4kqhe36q
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-09-06'
 column_slug: null

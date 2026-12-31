@@ -2,7 +2,6 @@
 id: b84yfafz
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-6-results-2
 title: Round 6 Results
 published: null
 column_slug: null

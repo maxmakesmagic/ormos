@@ -2,7 +2,6 @@
 id: sezc3wjx
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-top-8-player-profiles
 title: Grand Prix–Brussels:Top 8 Player Profiles
 published: '2010-03-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yqr2fpp7
 kind: article
 lang: en
-path: /en/articles/askwizards/2004/03-12-the-unglued-secret-message
 title: The Unglued Secret Message
 published: '2004-03-12'
 column_slug: askwizards

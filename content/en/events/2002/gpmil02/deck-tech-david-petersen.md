@@ -2,7 +2,6 @@
 id: a1h49jqs
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/deck-tech-david-petersen
 title: 'Deck Tech: David Petersen'
 published: null
 column_slug: null

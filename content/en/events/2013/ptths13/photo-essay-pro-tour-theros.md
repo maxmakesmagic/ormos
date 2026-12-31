@@ -2,7 +2,6 @@
 id: ysvk93ap
 kind: event
 lang: en
-path: /en/events/2013/ptths13/photo-essay-pro-tour-theros
 title: 'Photo Essay: Pro Tour Theros'
 published: '2013-10-12'
 column_slug: null

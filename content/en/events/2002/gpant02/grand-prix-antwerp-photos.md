@@ -2,7 +2,6 @@
 id: tnb5hx1f
 kind: event
 lang: en
-path: /en/events/2002/gpant02/grand-prix-antwerp-photos
 title: Grand Prix Antwerp Photos
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: c0sbxvqh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-10-pairings
 title: Round 10 Pairings
 published: '2006-04-09'
 column_slug: event-coverage

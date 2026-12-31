@@ -2,7 +2,6 @@
 id: pp7hzthc
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-03-13/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-13'
 column_slug: null

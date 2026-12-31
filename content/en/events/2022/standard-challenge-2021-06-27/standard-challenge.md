@@ -2,7 +2,6 @@
 id: c2vsnwt4
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-06-27/standard-challenge
 title: Standard Challenge
 published: '2021-06-27'
 column_slug: null

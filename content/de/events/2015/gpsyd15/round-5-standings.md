@@ -2,7 +2,6 @@
 id: 5mwp6wby
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-10-10'
 column_slug: null

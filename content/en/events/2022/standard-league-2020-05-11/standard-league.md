@@ -2,7 +2,6 @@
 id: wsv9qtz3
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2020-05-11/standard-league
 title: Standard League
 published: '2020-05-11'
 column_slug: null

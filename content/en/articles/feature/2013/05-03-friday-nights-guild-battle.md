@@ -2,7 +2,6 @@
 id: nmgq5xnd
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-03-friday-nights-guild-battle
 title: Friday Nights—"Guild Battle"
 published: '2013-05-03'
 column_slug: feature

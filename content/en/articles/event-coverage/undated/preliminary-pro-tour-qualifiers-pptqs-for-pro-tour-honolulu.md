@@ -2,7 +2,6 @@
 id: 53cryyts
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-pptqs-for-pro-tour-honolulu
 title: Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour Honolulu
 published: null
 column_slug: event-coverage

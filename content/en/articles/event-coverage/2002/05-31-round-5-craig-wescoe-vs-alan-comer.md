@@ -2,7 +2,6 @@
 id: 9nb0x7s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-5-craig-wescoe-vs-alan-comer
 title: 'Round 5: Craig Wescoe vs. Alan Comer'
 published: '2002-05-31'
 column_slug: event-coverage

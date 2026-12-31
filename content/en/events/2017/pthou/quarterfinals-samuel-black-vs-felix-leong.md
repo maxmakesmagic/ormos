@@ -2,7 +2,6 @@
 id: 2x0bejky
 kind: event
 lang: en
-path: /en/events/2017/pthou/quarterfinals-samuel-black-vs-felix-leong
 title: 'Quarterfinals: Samuel Black vs. Felix Leong'
 published: '2017-07-30'
 column_slug: null

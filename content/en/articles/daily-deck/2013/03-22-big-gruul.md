@@ -2,7 +2,6 @@
 id: rwyssr4m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-22-big-gruul
 title: Big Gruul
 published: '2013-03-22'
 column_slug: daily-deck

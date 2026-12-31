@@ -2,7 +2,6 @@
 id: gdvpkyb2
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2017-08-13/vintage-challenge
 title: Vintage Challenge
 published: '2017-08-13'
 column_slug: null

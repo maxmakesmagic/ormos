@@ -2,7 +2,6 @@
 id: zdp1bmz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-satoshi-nakamura-vs-tomohiro-maruyama
 title: 'Round 8 Feature Match: Satoshi Nakamura vs. Tomohiro Maruyama'
 published: null
 column_slug: event-coverage

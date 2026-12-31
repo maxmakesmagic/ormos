@@ -2,7 +2,6 @@
 id: mdvf0wqf
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/is-it-bant-tokens-or-green-white-control
 title: Is It Bant Tokens or Green-White Control?
 published: '2015-10-24'
 column_slug: null

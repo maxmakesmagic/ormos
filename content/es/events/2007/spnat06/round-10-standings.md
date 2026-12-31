@@ -2,7 +2,6 @@
 id: z97e12ym
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

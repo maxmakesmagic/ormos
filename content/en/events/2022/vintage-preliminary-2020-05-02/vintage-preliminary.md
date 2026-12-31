@@ -2,7 +2,6 @@
 id: 1zn2ap8h
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-05-02/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-05-02'
 column_slug: null

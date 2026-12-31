@@ -2,7 +2,6 @@
 id: xhdp82b8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-by-player-7
 title: Round 7 Standings (by Player)
 published: null
 column_slug: event-coverage

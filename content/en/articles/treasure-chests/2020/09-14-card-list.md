@@ -2,7 +2,6 @@
 id: 7z092p4g
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2020/09-14-card-list
 title: 'Magic Online Treasure Chests: September 14, 2020'
 column_slug: treasure-chests
 column: Treasure Chests

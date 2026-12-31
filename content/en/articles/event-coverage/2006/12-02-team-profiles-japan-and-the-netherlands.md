@@ -2,7 +2,6 @@
 id: kvj2s6r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-team-profiles-japan-and-the-netherlands
 title: 'Team Profiles: Japan and the Netherlands'
 published: '2006-12-02'
 column_slug: event-coverage

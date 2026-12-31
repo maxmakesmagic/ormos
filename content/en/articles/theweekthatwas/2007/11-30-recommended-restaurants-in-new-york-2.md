@@ -2,7 +2,6 @@
 id: 31nmpjbj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/11-30-recommended-restaurants-in-new-york-2
 title: Recommended Restaurants in New York
 published: '2007-11-30'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 1yk3cvvr
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

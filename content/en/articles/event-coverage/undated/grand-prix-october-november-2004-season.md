@@ -2,7 +2,6 @@
 id: m02wr43d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-october-november-2004-season
 title: Grand Prix October - November 2004 Season
 published: null
 column_slug: event-coverage

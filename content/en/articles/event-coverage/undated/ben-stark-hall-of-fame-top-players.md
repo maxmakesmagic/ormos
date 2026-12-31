@@ -2,7 +2,6 @@
 id: ft0cbx9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ben-stark-hall-of-fame-top-players
 title: BEN STARK - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

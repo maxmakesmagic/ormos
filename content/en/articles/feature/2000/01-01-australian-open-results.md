@@ -2,7 +2,6 @@
 id: pz3jbbjc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-open-results
 title: Australian Open Results
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4m9aa9a3
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

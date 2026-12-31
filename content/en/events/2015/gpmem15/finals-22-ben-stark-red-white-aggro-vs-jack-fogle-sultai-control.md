@@ -2,7 +2,6 @@
 id: x22gwf2r
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/finals-22-ben-stark-red-white-aggro-vs-jack-fogle-sultai-control
 title: 'Finals: (22) Ben Stark (Red-White Aggro) vs. Jack Fogle (Sultai Control)'
 published: '2015-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wnsqpxqv
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-1-results-3
 title: Round 1 Results
 published: null
 column_slug: null

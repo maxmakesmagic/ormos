@@ -2,7 +2,6 @@
 id: 6ew9nxx8
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-04-magic-online-announcements-september-4-2014-prize-rotation-notification
 title: 'Magic Online Announcements September 4, 2014: Prize Rotation Notification'
 published: '2014-09-04'
 column_slug: magiconline

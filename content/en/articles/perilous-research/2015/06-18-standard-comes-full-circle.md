@@ -2,7 +2,6 @@
 id: rjapjrhd
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/06-18-standard-comes-full-circle
 title: Standard Comes Full Circle
 published: '2015-06-18'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: pmndnf1h
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-colorado-standard
 title: '2010 National Qualifiers: Colorado, Standard'
 published: null
 column_slug: null

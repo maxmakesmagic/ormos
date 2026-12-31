@@ -2,7 +2,6 @@
 id: ha4vn869
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-6-pairings
 title: Round 6 Pairings
 published: '2002-11-30'
 column_slug: event-coverage

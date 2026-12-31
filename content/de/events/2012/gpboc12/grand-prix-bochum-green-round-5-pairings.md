@@ -2,7 +2,6 @@
 id: 4qz20557
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-5-pairings
 title: Grand Prix Bochum Green Round 5 Pairings
 published: '2012-11-17'
 column_slug: null

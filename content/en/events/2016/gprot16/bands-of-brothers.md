@@ -2,7 +2,6 @@
 id: 9szs104n
 kind: event
 lang: en
-path: /en/events/2016/gprot16/bands-of-brothers
 title: Bands of Brothers
 published: '2016-11-12'
 column_slug: null

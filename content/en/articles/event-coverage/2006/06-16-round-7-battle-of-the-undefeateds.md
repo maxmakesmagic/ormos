@@ -2,7 +2,6 @@
 id: 547rbpdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-7-battle-of-the-undefeateds
 title: 'Round 7: Battle of the Undefeateds'
 published: '2006-06-16'
 column_slug: event-coverage

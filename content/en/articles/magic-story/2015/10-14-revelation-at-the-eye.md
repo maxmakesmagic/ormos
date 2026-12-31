@@ -2,7 +2,6 @@
 id: wty24a8d
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/10-14-revelation-at-the-eye
 title: Revelation at the Eye
 published: '2015-10-14'
 column_slug: magic-story

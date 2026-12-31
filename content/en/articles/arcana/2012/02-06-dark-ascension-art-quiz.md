@@ -2,7 +2,6 @@
 id: 3q64afrx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-06-dark-ascension-art-quiz
 title: Dark Ascension Art Quiz
 published: '2012-02-06'
 column_slug: arcana

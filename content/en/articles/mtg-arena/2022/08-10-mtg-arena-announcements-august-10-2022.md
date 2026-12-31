@@ -2,7 +2,6 @@
 id: hswv8vaw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-10-mtg-arena-announcements-august-10-2022
 title: MTG Arena Announcements, August 10, 2022
 published: '2022-08-10'
 column_slug: mtg-arena

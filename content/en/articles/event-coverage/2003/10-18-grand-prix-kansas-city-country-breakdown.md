@@ -2,7 +2,6 @@
 id: m4272vxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-grand-prix-kansas-city-country-breakdown
 title: Grand Prix Kansas City Country Breakdown
 published: '2003-10-18'
 column_slug: event-coverage

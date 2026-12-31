@@ -2,7 +2,6 @@
 id: ngwqqtyq
 kind: article
 lang: ja
-path: /ja/articles/feature/2006/01-09-ngwqqtyq
 title: ギルドパクトに署名を
 published: '2006-01-09'
 column_slug: feature

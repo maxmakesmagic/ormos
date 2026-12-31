@@ -2,7 +2,6 @@
 id: djn6598g
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-18-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2021-06-18'
 column_slug: feature

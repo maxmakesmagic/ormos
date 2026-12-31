@@ -2,7 +2,6 @@
 id: hyp7fx9a
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-30-mythic-conscription
 title: Mythic Conscription
 published: '2010-08-30'
 column_slug: feature

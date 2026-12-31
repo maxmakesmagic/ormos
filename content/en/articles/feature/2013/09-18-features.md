@@ -2,7 +2,6 @@
 id: ew23ey4v
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-features
 title: FEATURES
 published: '2013-09-18'
 column_slug: feature

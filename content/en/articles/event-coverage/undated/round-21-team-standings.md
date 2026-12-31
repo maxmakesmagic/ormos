@@ -2,7 +2,6 @@
 id: 8y23qz12
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-21-team-standings
 title: Round 21 Team Standings
 published: null
 column_slug: event-coverage

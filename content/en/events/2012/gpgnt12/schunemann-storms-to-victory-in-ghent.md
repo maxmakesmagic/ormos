@@ -2,7 +2,6 @@
 id: svtzvyqr
 kind: event
 lang: en
-path: /en/events/2012/gpgnt12/schunemann-storms-to-victory-in-ghent
 title: Schünemann Storms to Victory in Ghent!
 published: '2012-07-22'
 column_slug: null

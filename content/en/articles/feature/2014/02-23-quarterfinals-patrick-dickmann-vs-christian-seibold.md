@@ -2,7 +2,6 @@
 id: 94bd7gpf
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-quarterfinals-patrick-dickmann-vs-christian-seibold
 title: 'QUARTERFINALS: PATRICK DICKMANN VS. CHRISTIAN SEIBOLD'
 published: '2014-02-23'
 column_slug: feature

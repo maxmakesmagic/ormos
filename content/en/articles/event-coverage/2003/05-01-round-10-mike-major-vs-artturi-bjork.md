@@ -2,7 +2,6 @@
 id: e309cb5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-10-mike-major-vs-artturi-bjork
 title: 'Round 10: Mike Major vs Artturi Bjork'
 published: '2003-05-01'
 column_slug: event-coverage

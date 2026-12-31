@@ -2,7 +2,6 @@
 id: 7x7r4zc3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/08-18-feed-forward-ii
 title: Feed Forward II
 published: '2011-08-18'
 column_slug: from-the-lab

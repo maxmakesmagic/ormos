@@ -2,7 +2,6 @@
 id: na8f9rpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-2009-pro-touraustin-round-13-pairings
 title: '2009 Pro Tour–Austin: Round 13 Pairings'
 published: '2009-10-17'
 column_slug: event-coverage

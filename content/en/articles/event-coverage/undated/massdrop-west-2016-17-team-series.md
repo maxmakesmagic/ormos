@@ -2,7 +2,6 @@
 id: 1yrjz1vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/massdrop-west-2016-17-team-series
 title: Massdrop West | 2016-17 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jayjnf7n
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2002/04-24-behind-the-canvas-terese-nielsen
 title: 'Behind the Canvas: Terese Nielsen'
 published: '2002-04-24'
 column_slug: behind-the-canvas

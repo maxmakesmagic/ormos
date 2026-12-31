@@ -2,7 +2,6 @@
 id: hf1wxfwd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/07-06-the-counter-before-the-storm
 title: The Counter Before the Storm
 published: '2010-07-06'
 column_slug: seriousfun

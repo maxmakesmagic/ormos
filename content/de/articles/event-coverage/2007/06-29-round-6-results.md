@@ -2,7 +2,6 @@
 id: 2bxbe8gq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/06-29-round-6-results
 title: Round 6 Results
 published: '2007-06-29'
 column_slug: event-coverage

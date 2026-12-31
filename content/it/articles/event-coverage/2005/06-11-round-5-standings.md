@@ -2,7 +2,6 @@
 id: rpmxs8s6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-5-standings
 title: Round 5 Standings
 published: '2005-06-11'
 column_slug: event-coverage

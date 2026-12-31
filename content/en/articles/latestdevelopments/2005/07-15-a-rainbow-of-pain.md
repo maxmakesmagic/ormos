@@ -2,7 +2,6 @@
 id: ewgrs65m
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/07-15-a-rainbow-of-pain
 title: A Rainbow of Pain
 published: '2005-07-15'
 column_slug: latestdevelopments

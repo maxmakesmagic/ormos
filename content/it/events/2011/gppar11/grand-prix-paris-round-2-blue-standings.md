@@ -2,7 +2,6 @@
 id: nj9ppg9s
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-2-blue-standings
 title: Grand Prix Paris Round 2 Blue Standings
 published: '2011-02-12'
 column_slug: null

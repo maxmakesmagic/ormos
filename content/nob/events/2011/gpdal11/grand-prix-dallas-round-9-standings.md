@@ -2,7 +2,6 @@
 id: zj4sf9sb
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-9-standings
 title: Grand Prix Dallas Round 9 Standings
 published: '2011-04-09'
 column_slug: null

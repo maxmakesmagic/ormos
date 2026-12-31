@@ -2,7 +2,6 @@
 id: a3490kdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-7-pang-ming-wee-vs-masayuki-higashino
 title: 'Round 7: Pang Ming Wee vs. Masayuki Higashino'
 published: '2002-03-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j8ceryeg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-16-puzzle-answer
 title: Puzzle answer
 published: '2002-10-16'
 column_slug: arcana

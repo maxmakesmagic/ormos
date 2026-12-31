@@ -2,7 +2,6 @@
 id: tp5vrvgr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/01-28-day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: '2006-01-28'
 column_slug: event-coverage

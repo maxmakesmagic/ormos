@@ -2,7 +2,6 @@
 id: 4wyz5han
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/04-16-standard-at-pro-tour-dragons-of-tarkir
 title: Standard at Pro Tour Dragons of Tarkir
 published: '2015-04-16'
 column_slug: perilous-research

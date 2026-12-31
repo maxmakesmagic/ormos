@@ -2,7 +2,6 @@
 id: v70mfwqf
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-11-feature-match-benedikt-klauser-vs-olivier-ruel
 title: 'Round 11 Feature Match: Benedikt Klauser VS Olivier Ruel'
 published: null
 column_slug: event-coverage

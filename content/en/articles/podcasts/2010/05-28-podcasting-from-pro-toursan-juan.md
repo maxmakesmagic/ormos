@@ -2,7 +2,6 @@
 id: n6cegf4d
 kind: article
 lang: en
-path: /en/articles/podcasts/2010/05-28-podcasting-from-pro-toursan-juan
 title: Podcasting from Pro Tour–San Juan
 published: '2010-05-28'
 column_slug: podcasts

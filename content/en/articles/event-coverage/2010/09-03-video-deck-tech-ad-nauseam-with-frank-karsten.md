@@ -2,7 +2,6 @@
 id: fj941s3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-deck-tech-ad-nauseam-with-frank-karsten
 title: 'Video Deck Tech: Ad Nauseam with Frank Karsten'
 published: '2010-09-03'
 column_slug: event-coverage

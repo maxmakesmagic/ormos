@@ -2,7 +2,6 @@
 id: 15jx1jhc
 kind: event
 lang: it
-path: /it/events/2011/gpmon11/grand-prix-montreal-round-4-sorin-pairings
 title: Grand Prix Montreal Round 4 "Sorin" Pairings
 published: '2011-09-17'
 column_slug: null

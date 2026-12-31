@@ -2,7 +2,6 @@
 id: 98yf31aa
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/08-19-introducing-the-2011-hall-of-fame-class
 title: Introducing the 2011 Hall of Fame Class
 published: '2011-08-19'
 column_slug: theweekthatwas

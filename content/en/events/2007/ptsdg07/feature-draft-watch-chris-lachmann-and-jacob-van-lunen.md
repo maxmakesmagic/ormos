@@ -2,7 +2,6 @@
 id: 6q5jfhgr
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-draft-watch-chris-lachmann-and-jacob-van-lunen
 title: 'Feature: Draft Watch – Chris Lachmann and Jacob van Lunen'
 published: null
 column_slug: null

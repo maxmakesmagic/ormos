@@ -2,7 +2,6 @@
 id: m9ttw34g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/world-magic-cup-national-champions-3
 title: World Magic Cup - National Champions
 published: null
 column_slug: event-coverage

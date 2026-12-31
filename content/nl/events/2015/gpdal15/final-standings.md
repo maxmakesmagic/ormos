@@ -2,7 +2,6 @@
 id: b8ahzahm
 kind: event
 lang: nl
-path: /nl/events/2015/gpdal15/final-standings
 title: FINAL STANDINGS
 published: '2015-07-28'
 column_slug: null

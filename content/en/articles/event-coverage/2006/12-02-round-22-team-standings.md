@@ -2,7 +2,6 @@
 id: kn8vbgkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-round-22-team-standings
 title: Round 22 Team Standings
 published: '2006-12-02'
 column_slug: event-coverage

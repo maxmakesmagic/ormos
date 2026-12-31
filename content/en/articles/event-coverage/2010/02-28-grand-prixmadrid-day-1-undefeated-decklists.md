@@ -2,7 +2,6 @@
 id: s3zc3mtv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-28-grand-prixmadrid-day-1-undefeated-decklists
 title: 'Grand Prix–Madrid: Day 1 Undefeated Decklists'
 published: '2010-02-28'
 column_slug: event-coverage

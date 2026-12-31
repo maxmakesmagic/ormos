@@ -2,7 +2,6 @@
 id: psqqyb9q
 kind: event
 lang: en
-path: /en/events/2002/jpinfo/torment-spoiler-list
 title: Torment Spoiler List
 published: '2002-01-29'
 column_slug: null

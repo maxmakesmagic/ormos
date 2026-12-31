@@ -2,7 +2,6 @@
 id: zxmffdks
 kind: event
 lang: en
-path: /en/events/2003/natus03/finals-gabe-walls-vs-joshua-wagener
 title: 'Finals: Gabe Walls vs. Joshua Wagener'
 published: null
 column_slug: null

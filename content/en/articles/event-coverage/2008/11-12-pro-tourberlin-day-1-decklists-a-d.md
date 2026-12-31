@@ -2,7 +2,6 @@
 id: wypjn2pd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-pro-tourberlin-day-1-decklists-a-d
 title: 'Pro Tour–Berlin Day 1 Decklists: A-D'
 published: '2008-11-12'
 column_slug: event-coverage

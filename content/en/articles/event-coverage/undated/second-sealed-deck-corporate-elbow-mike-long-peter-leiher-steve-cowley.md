@@ -2,7 +2,6 @@
 id: tm8g2tea
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/second-sealed-deck-corporate-elbow-mike-long-peter-leiher-steve-cowley
 title: 'Second Sealed Deck: Corporate Elbow (Mike Long, Peter Leiher, Steve Cowley)'
 published: null
 column_slug: event-coverage

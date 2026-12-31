@@ -2,7 +2,6 @@
 id: 3wnq489y
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-15-i-trusted-you
 title: 'Round 15: "I Trusted You!"'
 published: null
 column_slug: null

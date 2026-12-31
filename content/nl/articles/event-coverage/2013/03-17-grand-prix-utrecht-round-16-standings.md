@@ -2,7 +2,6 @@
 id: 6xtthtcx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-16-standings
 title: Grand Prix Utrecht Round 16 Standings
 published: '2013-03-17'
 column_slug: event-coverage

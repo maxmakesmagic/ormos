@@ -2,7 +2,6 @@
 id: ncvvp4f2
 kind: event
 lang: de
-path: /de/events/2013/gpvie13/grand-prix-vienna-2013-round-14-pairings
 title: Grand Prix Vienna 2013 Round 14 Pairings
 published: '2013-12-01'
 column_slug: null

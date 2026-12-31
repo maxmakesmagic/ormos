@@ -2,7 +2,6 @@
 id: ppe18b8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-going-next-level
 title: Going Next Level
 published: '2015-09-12'
 column_slug: event-coverage

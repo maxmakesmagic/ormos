@@ -2,7 +2,6 @@
 id: yjsg94kx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-terry-lau-vs-cory-bradshaw
 title: 'Round 12: Terry Lau vs. Cory Bradshaw'
 published: '2015-09-02'
 column_slug: event-coverage

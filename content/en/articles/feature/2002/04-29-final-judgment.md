@@ -2,7 +2,6 @@
 id: 6fc07hb4
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-29-final-judgment
 title: Final Judgment
 published: '2002-04-29'
 column_slug: feature

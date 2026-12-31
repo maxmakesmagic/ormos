@@ -2,7 +2,6 @@
 id: w8z3amrd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/05-20-keeping-it-simple
 title: Keeping It Simple
 published: '2002-05-20'
 column_slug: makingmagic

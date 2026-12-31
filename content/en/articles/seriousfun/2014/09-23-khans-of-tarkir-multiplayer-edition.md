@@ -2,7 +2,6 @@
 id: 32bnkcea
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/09-23-khans-of-tarkir-multiplayer-edition
 title: 'Khans of Tarkir: Multiplayer Edition'
 published: '2014-09-23'
 column_slug: seriousfun

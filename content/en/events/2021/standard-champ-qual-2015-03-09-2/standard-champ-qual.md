@@ -2,7 +2,6 @@
 id: eve445en
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-03-09-2/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-03-09'
 column_slug: null

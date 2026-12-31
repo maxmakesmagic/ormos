@@ -2,7 +2,6 @@
 id: 8nhsyr3n
 kind: event
 lang: en
-path: /en/events/2016/gppor16/semifinals-robert-santana-jund-delirium-vs-tanner-von-difloe-bant-company
 title: 'Semifinals: Robert Santana (Jund Delirium) vs. Tanner von Difloe (Bant Company)'
 published: '2016-08-14'
 column_slug: null

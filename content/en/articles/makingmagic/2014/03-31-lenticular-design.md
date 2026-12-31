@@ -2,7 +2,6 @@
 id: 8tv4f3y4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-31-lenticular-design
 title: Lenticular Design
 published: '2014-03-31'
 column_slug: makingmagic

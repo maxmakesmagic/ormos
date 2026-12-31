@@ -2,7 +2,6 @@
 id: 41nbnar4
 kind: event
 lang: en
-path: /en/events/2015/gppra15/deck-tech-mono-white-control-with-thomas-enevoldsen
 title: 'Deck Tech: Mono White Control with Thomas Enevoldsen'
 published: '2015-08-29'
 column_slug: null

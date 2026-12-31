@@ -2,7 +2,6 @@
 id: j4y5cq7f
 kind: article
 lang: en
-path: /en/articles/announcements/2023/01-19-2023-apac-league-and-the-year-of-the-rabbit
 title: 2023 APAC League and The Year of the Rabbit
 published: '2023-01-19'
 column_slug: announcements

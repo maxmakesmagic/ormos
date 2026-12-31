@@ -2,7 +2,6 @@
 id: xjsfb7cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2003-08-31'
 column_slug: event-coverage

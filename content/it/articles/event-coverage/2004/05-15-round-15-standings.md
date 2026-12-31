@@ -2,7 +2,6 @@
 id: g4pyfgv5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/05-15-round-15-standings
 title: Round 15 Standings
 published: '2004-05-15'
 column_slug: event-coverage

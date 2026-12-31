@@ -2,7 +2,6 @@
 id: pymdb16b
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/08-26-days-of-future-future-eldritch-moon
 title: 'Days of Future Future: Eldritch Moon'
 published: '2016-08-26'
 column_slug: latestdevelopments

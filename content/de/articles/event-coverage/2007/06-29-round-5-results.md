@@ -2,7 +2,6 @@
 id: z2hrcfzv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/06-29-round-5-results
 title: Round 5 Results
 published: '2007-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kzqpppgz
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/04-14-rigo-streetwise-mentor
 title: Rigo, Streetwise Mentor
 published: '2022-04-14'
 column_slug: card-preview

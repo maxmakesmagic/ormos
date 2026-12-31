@@ -2,7 +2,6 @@
 id: gcas7p73
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-alex-borteh-v-s-andrea-santin
 title: 准决赛：Alex Borteh(美国) v.s. Andrea Santin(意大利)
 published: '2000-01-01'
 column_slug: event-coverage

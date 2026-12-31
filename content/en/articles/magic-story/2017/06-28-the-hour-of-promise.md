@@ -2,7 +2,6 @@
 id: t6fbte92
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/06-28-the-hour-of-promise
 title: The Hour of Promise
 published: '2017-06-28'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: d5y12rr1
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/deck-tech-b-w-aggro-with-martin-juza
 title: 'DECK TECH: B/W AGGRO WITH MARTIN JŮZA'
 published: '2014-10-26'
 column_slug: null

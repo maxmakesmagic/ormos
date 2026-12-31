@@ -2,7 +2,6 @@
 id: h6m91k7c
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-5-standings
 title: Round 5 Standings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xnhse30h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-02-the-many-flavors-of-delver-of-secrets
 title: The Many Flavors of Delver of Secrets
 published: '2014-05-02'
 column_slug: daily-deck

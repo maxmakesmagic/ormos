@@ -2,7 +2,6 @@
 id: zdtw0qqt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/01-07-bounce-bounce-sac
 title: Bounce Bounce Sac
 published: '2015-01-07'
 column_slug: limitedinformation

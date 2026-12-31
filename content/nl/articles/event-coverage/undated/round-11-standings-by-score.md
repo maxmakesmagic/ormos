@@ -2,7 +2,6 @@
 id: 4cfc975w
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-11-standings-by-score
 title: Round 11 Standings (by Score)
 published: null
 column_slug: event-coverage

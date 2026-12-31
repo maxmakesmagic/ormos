@@ -2,7 +2,6 @@
 id: fhazndj8
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-12-from-decks-to-dice
 title: From Decks to Dice
 published: '2007-01-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e1p4fbm5
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/top-8-profiles
 title: Top 8 Profiles
 published: '2019-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j99ndjdg
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/team-cygames
 title: Team Cygames
 published: '2016-01-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zbs6pwnq
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-10-august-2015-magic-online-event-updates
 title: August 2015 Magic Online Event Updates
 published: '2015-08-10'
 column_slug: magiconline

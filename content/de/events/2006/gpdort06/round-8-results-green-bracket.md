@@ -2,7 +2,6 @@
 id: 9g2cvehf
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-8-results-green-bracket
 title: 'Round 8: Results (Green Bracket)'
 published: null
 column_slug: null

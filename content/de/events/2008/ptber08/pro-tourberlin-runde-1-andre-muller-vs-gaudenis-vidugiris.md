@@ -2,7 +2,6 @@
 id: 4ccymn89
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-runde-1-andre-muller-vs-gaudenis-vidugiris
 title: Pro Tour–Berlin Runde 1 – Andre Müller vs. Gaudenis Vidugiris
 published: null
 column_slug: null

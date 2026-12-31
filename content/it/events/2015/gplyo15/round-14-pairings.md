@@ -2,7 +2,6 @@
 id: 75v0t1hr
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-14-pairings
 title: Round 14 Pairings
 published: '2015-11-01'
 column_slug: null

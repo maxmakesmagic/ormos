@@ -2,7 +2,6 @@
 id: hmde08gm
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-ivan-floch-with-red-white-heroic
 title: 'Video Deck Tech: Ivan Floch with Red/White Heroic'
 published: '2014-05-16'
 column_slug: null

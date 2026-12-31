@@ -2,7 +2,6 @@
 id: p3tk5cky
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/04-15-some-enchanted-card-type
 title: Some Enchanted Card Type
 published: '2002-04-15'
 column_slug: makingmagic

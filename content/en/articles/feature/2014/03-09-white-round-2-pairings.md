@@ -2,7 +2,6 @@
 id: 0y5vwz44
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-2-pairings
 title: WHITE ROUND 2 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

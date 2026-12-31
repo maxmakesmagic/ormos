@@ -2,7 +2,6 @@
 id: payexa9j
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/undated/profiles-magic-pro-tour-hall-of-fame
 title: 'Profiles : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

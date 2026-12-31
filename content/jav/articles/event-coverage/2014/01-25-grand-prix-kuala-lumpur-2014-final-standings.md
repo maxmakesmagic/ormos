@@ -2,7 +2,6 @@
 id: 8m2ffcgd
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2014/01-25-grand-prix-kuala-lumpur-2014-final-standings
 title: Grand Prix Kuala Lumpur 2014 Final Standings
 published: '2014-01-25'
 column_slug: event-coverage

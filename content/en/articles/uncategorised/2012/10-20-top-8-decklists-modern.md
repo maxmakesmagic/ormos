@@ -2,7 +2,6 @@
 id: em71wm3n
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/10-20-top-8-decklists-modern
 title: Top 8 Decklists - Modern
 published: '2012-10-20'
 column_slug: uncategorised

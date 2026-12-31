@@ -2,7 +2,6 @@
 id: r3xz758y
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-04-19/standard-challenge
 title: Standard Challenge
 published: '2021-04-19'
 column_slug: null

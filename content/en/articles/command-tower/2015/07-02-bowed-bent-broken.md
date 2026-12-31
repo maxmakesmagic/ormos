@@ -2,7 +2,6 @@
 id: nwkjetc6
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/07-02-bowed-bent-broken
 title: Bowed. Bent. Broken.
 published: '2015-07-02'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: 62pqqk8f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-eleven-chris-pikula-vs-dustin-stern
 title: Feature Match Round Eleven - Chris Pikula vs. Dustin Stern
 published: null
 column_slug: event-coverage

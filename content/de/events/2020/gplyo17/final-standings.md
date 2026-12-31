@@ -2,7 +2,6 @@
 id: 8jf0ysxk
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/final-standings
 title: Final Standings
 published: '2017-11-27'
 column_slug: null

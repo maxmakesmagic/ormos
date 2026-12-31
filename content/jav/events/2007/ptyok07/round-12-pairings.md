@@ -2,7 +2,6 @@
 id: ej8fz3jb
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

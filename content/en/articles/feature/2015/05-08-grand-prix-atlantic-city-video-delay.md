@@ -2,7 +2,6 @@
 id: e53dfn0a
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-08-grand-prix-atlantic-city-video-delay
 title: Grand Prix Atlantic City Video Delay
 published: '2015-05-08'
 column_slug: feature

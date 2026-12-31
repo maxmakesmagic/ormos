@@ -2,7 +2,6 @@
 id: 2qgycbxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-2003-pro-tour-boston-final-standings
 title: 2003 Pro Tour Boston Final Standings
 published: '2003-09-14'
 column_slug: event-coverage

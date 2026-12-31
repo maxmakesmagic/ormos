@@ -2,7 +2,6 @@
 id: kb8vktkk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/03-26-nuts-bolts-10-creative-elements
 title: 'Nuts & Bolts #10: Creative Elements'
 published: '2018-03-26'
 column_slug: makingmagic

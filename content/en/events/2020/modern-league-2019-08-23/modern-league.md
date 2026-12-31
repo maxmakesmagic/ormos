@@ -2,7 +2,6 @@
 id: em8kyhjn
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2019-08-23/modern-league
 title: Modern League
 published: '2019-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kffez3tc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/10-15-faction-packed
 title: Faction Packed
 published: '2018-10-15'
 column_slug: makingmagic

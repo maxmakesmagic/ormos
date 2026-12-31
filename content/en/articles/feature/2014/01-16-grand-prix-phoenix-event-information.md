@@ -2,7 +2,6 @@
 id: 6fvmsbvk
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-phoenix-event-information
 title: Grand Prix Phoenix Event Information
 published: '2014-01-16'
 column_slug: feature

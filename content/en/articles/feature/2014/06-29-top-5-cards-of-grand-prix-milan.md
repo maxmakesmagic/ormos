@@ -2,7 +2,6 @@
 id: ardztrk0
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-top-5-cards-of-grand-prix-milan
 title: Top 5 Cards of Grand Prix Milan
 published: '2014-06-29'
 column_slug: feature

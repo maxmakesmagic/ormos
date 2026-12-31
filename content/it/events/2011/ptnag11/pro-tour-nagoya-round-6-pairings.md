@@ -2,7 +2,6 @@
 id: c5r63qw4
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-6-pairings
 title: Pro Tour Nagoya Round 6 Pairings
 published: '2011-06-09'
 column_slug: null

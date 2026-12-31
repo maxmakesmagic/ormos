@@ -2,7 +2,6 @@
 id: krkff0c5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-superstars-san-jose-california
 title: 'Scars of Mirrodin Game Day: Superstars, San Jose, California'
 published: '2010-11-01'
 column_slug: event-coverage

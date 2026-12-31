@@ -2,7 +2,6 @@
 id: qf84p0hx
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-10-01'
 column_slug: null

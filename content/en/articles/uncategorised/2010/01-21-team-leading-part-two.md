@@ -2,7 +2,6 @@
 id: agrsfy39
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/01-21-team-leading-part-two
 title: Team Leading, Part Two
 published: '2010-01-21'
 column_slug: uncategorised

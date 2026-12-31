@@ -2,7 +2,6 @@
 id: bbk7zcqb
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/13-vs-stefan-fries
 title: 'ラウンド 13: 真木孝一郎 vs. Stefan Fries'
 published: null
 column_slug: null

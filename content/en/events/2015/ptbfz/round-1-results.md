@@ -2,7 +2,6 @@
 id: wjrfvk8w
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-10-16'
 column_slug: null

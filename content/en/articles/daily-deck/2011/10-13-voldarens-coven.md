@@ -2,7 +2,6 @@
 id: tb3knb42
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-13-voldarens-coven
 title: Voldaren's Coven
 published: '2011-10-13'
 column_slug: daily-deck

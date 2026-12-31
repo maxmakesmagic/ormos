@@ -2,7 +2,6 @@
 id: 459nphrw
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-4-pairings
 title: Grand Prix Nagoya Round 4 Pairings
 published: '2012-12-08'
 column_slug: null

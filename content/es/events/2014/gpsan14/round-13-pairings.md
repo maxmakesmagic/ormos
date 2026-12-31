@@ -2,7 +2,6 @@
 id: bd63r0gm
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-11-02'
 column_slug: null

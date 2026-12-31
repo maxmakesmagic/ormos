@@ -2,7 +2,6 @@
 id: pm4p0z5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-25-round-14-pairings
 title: Round 14 Pairings
 published: '2006-06-25'
 column_slug: event-coverage

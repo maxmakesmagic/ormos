@@ -2,7 +2,6 @@
 id: s8pj7wfr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/06-18-keyword-play
 title: Keyword Play
 published: '2007-06-18'
 column_slug: makingmagic

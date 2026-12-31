@@ -2,7 +2,6 @@
 id: dkaa5sch
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/dkaa5sch
 title: マジック：ザ・ギャザリング世界選手権へようこそ！
 published: null
 column_slug: null

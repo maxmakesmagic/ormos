@@ -2,7 +2,6 @@
 id: wj1q0e9d
 kind: event
 lang: jav
-path: /jav/events/2013/gpsin13/grand-prix-singapore-round-6-results
 title: Grand Prix Singapore Round 6 Results
 published: '2013-01-12'
 column_slug: null

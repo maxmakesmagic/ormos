@@ -2,7 +2,6 @@
 id: 650m10tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bob-maher-hall-of-fame-top-players
 title: BOB MAHER - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

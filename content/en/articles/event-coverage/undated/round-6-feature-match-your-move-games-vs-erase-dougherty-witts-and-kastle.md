@@ -2,7 +2,6 @@
 id: 0v14jd2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-your-move-games-vs-erase-dougherty-witts-and-kastle
 title: 'Round 6 Feature Match: Your Move Games vs. Erase (Dougherty/Witts and Kastle/Wiegersma)'
 published: null
 column_slug: event-coverage

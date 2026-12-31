@@ -2,7 +2,6 @@
 id: 5q0edra9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-01-finals-orry-swift-white-blue-heroic-vs-ryan-scullin-mardu-midrange
 title: 'Finals: Orry Swift (White-Blue Heroic) vs. Ryan Scullin (Mardu Midrange)'
 published: '2014-12-01'
 column_slug: event-coverage

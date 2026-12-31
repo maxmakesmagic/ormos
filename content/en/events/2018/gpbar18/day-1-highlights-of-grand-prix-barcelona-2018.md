@@ -2,7 +2,6 @@
 id: 4qj0j26r
 kind: event
 lang: en
-path: /en/events/2018/gpbar18/day-1-highlights-of-grand-prix-barcelona-2018
 title: Day 1 Highlights of Grand Prix Barcelona 2018
 published: '2018-06-30'
 column_slug: null

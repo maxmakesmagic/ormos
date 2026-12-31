@@ -2,7 +2,6 @@
 id: d6m2bb9x
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

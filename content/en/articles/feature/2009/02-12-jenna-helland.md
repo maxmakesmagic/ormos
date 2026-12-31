@@ -2,7 +2,6 @@
 id: wkc083mf
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-12-jenna-helland
 title: Jenna Helland
 published: '2009-02-12'
 column_slug: feature

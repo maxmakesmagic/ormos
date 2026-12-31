@@ -2,7 +2,6 @@
 id: q72bpnt8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/07-03-magic-origins
 title: Magic Origins
 published: '2015-07-03'
 column_slug: card-image-gallery

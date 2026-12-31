@@ -2,7 +2,6 @@
 id: adj3pe60
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-30-beasts-return
 title: Beasts Return
 published: '2009-01-30'
 column_slug: daily-deck

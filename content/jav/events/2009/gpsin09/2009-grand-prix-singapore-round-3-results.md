@@ -2,7 +2,6 @@
 id: zg1m04az
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-3-results
 title: '2009 Grand Prix Singapore: Round 3 Results'
 published: '2009-03-20'
 column_slug: null

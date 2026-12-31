@@ -2,7 +2,6 @@
 id: 17hd3wke
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-30-tolaria-west
 title: Tolaria West
 published: '2007-05-30'
 column_slug: arcana

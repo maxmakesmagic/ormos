@@ -2,7 +2,6 @@
 id: 4emf5ecq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-worlds-feature-welcome-to-level-e
 title: '2008 Worlds Feature: Welcome to Level E'
 published: null
 column_slug: event-coverage

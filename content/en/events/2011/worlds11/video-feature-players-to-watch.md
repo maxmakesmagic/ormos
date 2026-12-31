@@ -2,7 +2,6 @@
 id: g87fxcry
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2011-11-17'
 column_slug: null

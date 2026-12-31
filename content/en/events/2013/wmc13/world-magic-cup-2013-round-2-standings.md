@@ -2,7 +2,6 @@
 id: 7d84qq5d
 kind: event
 lang: en
-path: /en/events/2013/wmc13/world-magic-cup-2013-round-2-standings
 title: World Magic Cup 2013 Round 2 Standings
 published: '2013-08-02'
 column_slug: null

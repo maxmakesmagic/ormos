@@ -2,7 +2,6 @@
 id: hs8pfs70
 kind: event
 lang: en
-path: /en/events/2004/gprim04/2004-grand-prix-rimini-4
 title: 2004 Grand Prix Rimini
 published: null
 column_slug: null

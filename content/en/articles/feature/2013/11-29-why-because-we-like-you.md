@@ -2,7 +2,6 @@
 id: ww1k9ejc
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-why-because-we-like-you
 title: Why? Because We Like You
 published: '2013-11-29'
 column_slug: feature

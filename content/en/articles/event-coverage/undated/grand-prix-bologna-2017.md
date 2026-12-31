@@ -2,7 +2,6 @@
 id: cbvf5pd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-bologna-2017
 title: GRAND PRIX BOLOGNA 2017
 published: null
 column_slug: event-coverage

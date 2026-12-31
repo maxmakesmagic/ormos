@@ -2,7 +2,6 @@
 id: a04z6gq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-3-results
 title: Round 3 Results
 published: '2003-05-03'
 column_slug: event-coverage

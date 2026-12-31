@@ -2,7 +2,6 @@
 id: 4dq58ztc
 kind: article
 lang: en
-path: /en/articles/card-checklists/2004/09-20-champions-of-kamigawa
 title: Champions of Kamigawa
 published: '2004-09-20'
 column_slug: card-checklists

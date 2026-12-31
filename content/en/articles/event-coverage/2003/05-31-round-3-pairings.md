@@ -2,7 +2,6 @@
 id: ma2avvz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-3-pairings
 title: Round 3 Pairings
 published: '2003-05-31'
 column_slug: event-coverage

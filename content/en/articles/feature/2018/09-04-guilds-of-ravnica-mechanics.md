@@ -2,7 +2,6 @@
 id: q30g6x90
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-04-guilds-of-ravnica-mechanics
 title: Guilds of Ravnica Mechanics
 published: '2018-09-04'
 column_slug: feature
