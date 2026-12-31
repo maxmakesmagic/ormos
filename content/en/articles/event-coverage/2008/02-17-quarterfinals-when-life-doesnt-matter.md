@@ -2,7 +2,6 @@
 id: akgxdy6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-17-quarterfinals-when-life-doesnt-matter
 title: 'Quarterfinals: When Life Doesn''t Matter'
 published: '2008-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e90qed7n
 kind: event
 lang: dan
-path: /dan/events/2007/gprich06/round-3-pairings
 title: 'Round 3: Pairings'
 published: null
 column_slug: null

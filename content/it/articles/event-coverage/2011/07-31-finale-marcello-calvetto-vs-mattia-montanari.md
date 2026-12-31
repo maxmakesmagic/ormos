@@ -2,7 +2,6 @@
 id: 6qq0276p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-finale-marcello-calvetto-vs-mattia-montanari
 title: Finale Marcello Calvetto vs. Mattia Montanari
 published: '2011-07-31'
 column_slug: event-coverage

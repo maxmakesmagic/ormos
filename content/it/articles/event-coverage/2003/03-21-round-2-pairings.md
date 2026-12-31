@@ -2,7 +2,6 @@
 id: j5vjfc4r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-2-pairings
 title: Round 2 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

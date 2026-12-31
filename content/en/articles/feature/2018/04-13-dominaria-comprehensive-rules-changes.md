@@ -2,7 +2,6 @@
 id: 2stzk47w
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-13-dominaria-comprehensive-rules-changes
 title: Dominaria Comprehensive Rules Changes
 published: '2018-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: as2m5cnn
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-17-draft-simulator-6-17-2013
 title: 'Draft Simulator: 6/17/2013'
 published: '2013-06-17'
 column_slug: feature

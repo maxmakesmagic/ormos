@@ -2,7 +2,6 @@
 id: knhst5mc
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/07-14-magic-online-bug-blog-july-14-2016
 title: Magic Online Bug Blog July 14, 2016
 published: '2016-07-14'
 column_slug: magiconline

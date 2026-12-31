@@ -2,7 +2,6 @@
 id: 0y7msh19
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-07-standard-five-color-bring-to-light
 title: Standard Five-Color Bring to Light
 published: '2015-10-07'
 column_slug: daily-deck

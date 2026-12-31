@@ -2,7 +2,6 @@
 id: 47y7ncd4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-21-round-8-pairings
 title: Round 8 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

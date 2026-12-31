@@ -2,7 +2,6 @@
 id: vs0tv39r
 kind: article
 lang: ru
-path: /ru/articles/uncategorised/2017/07-07-planeswalker
 title: Колоды Planeswalker-ов выпуска «Час Разрушения»
 published: '2017-07-07'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: wea49env
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-10-friday-nights-it-revolves
 title: 'Friday Nights: "It Revolves"'
 published: '2014-01-10'
 column_slug: feature

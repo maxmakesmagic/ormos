@@ -2,7 +2,6 @@
 id: mt40r8v1
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/photo-essay-sunday-at-the-pro-tour
 title: 'Photo Essay: Sunday at the Pro Tour'
 published: '2011-06-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aphjrjd8
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-tamiyo
 title: TAMIYO
 published: '2013-09-18'
 column_slug: feature

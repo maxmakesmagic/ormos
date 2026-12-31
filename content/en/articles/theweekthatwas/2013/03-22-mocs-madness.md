@@ -2,7 +2,6 @@
 id: 84vq09k4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/03-22-mocs-madness
 title: MOCS Madness
 published: '2013-03-22'
 column_slug: theweekthatwas

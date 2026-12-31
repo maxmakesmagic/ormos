@@ -2,7 +2,6 @@
 id: nvppkvyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-15-pairings
 title: Round 15 Pairings
 published: '2002-12-01'
 column_slug: event-coverage

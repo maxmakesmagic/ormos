@@ -2,7 +2,6 @@
 id: 4e68kdaz
 kind: event
 lang: en
-path: /en/events/2015/gputr15/blue-round-9-results
 title: BLUE ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

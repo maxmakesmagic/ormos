@@ -2,7 +2,6 @@
 id: 509shvp0
 kind: event
 lang: en
-path: /en/events/2022/sealed-dtk-block-champ-qual-2015-06-17-1/sealed-dtk-block-champ-qual
 title: Sealed DTK Block Champ Qual
 published: '2015-06-17'
 column_slug: null

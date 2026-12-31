@@ -2,7 +2,6 @@
 id: f6qncb4z
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-day-2-coverage
 title: Grand Prix Denver Day 2 Coverage
 published: '2011-02-20'
 column_slug: null

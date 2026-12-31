@@ -2,7 +2,6 @@
 id: rse0pt00
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-17-top-8-profiles-2
 title: TOP 8 PROFILES
 published: '2014-03-17'
 column_slug: feature

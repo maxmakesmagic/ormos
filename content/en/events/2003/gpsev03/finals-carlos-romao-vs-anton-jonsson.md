@@ -2,7 +2,6 @@
 id: gmt467zw
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/finals-carlos-romao-vs-anton-jonsson
 title: 'Finals: Carlos Romão vs. Anton Jonsson'
 published: null
 column_slug: null

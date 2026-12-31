@@ -2,7 +2,6 @@
 id: geyr4yc2
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-6-feature-match-gab-tsang-vs-craig-wescoe
 title: Round 6 Feature Match - Gab Tsang vs. Craig Wescoe
 published: null
 column_slug: null

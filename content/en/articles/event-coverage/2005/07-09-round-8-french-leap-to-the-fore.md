@@ -2,7 +2,6 @@
 id: epypkpa8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-8-french-leap-to-the-fore
 title: 'Round 8: French Leap to the Fore'
 published: '2005-07-09'
 column_slug: event-coverage

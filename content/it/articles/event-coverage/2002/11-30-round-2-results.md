@@ -2,7 +2,6 @@
 id: r1wedpz3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-2-results
 title: Round 2 Results
 published: '2002-11-30'
 column_slug: event-coverage

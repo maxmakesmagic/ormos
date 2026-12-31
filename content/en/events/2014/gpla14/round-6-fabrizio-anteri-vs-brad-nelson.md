@@ -2,7 +2,6 @@
 id: 8x34kmes
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-6-fabrizio-anteri-vs-brad-nelson
 title: 'ROUND 6: FABRIZIO ANTERI VS. BRAD NELSON'
 published: '2014-10-19'
 column_slug: null

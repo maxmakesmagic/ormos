@@ -2,7 +2,6 @@
 id: 51megtdh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-29-feeling-the-stangg
 title: Feeling the Stangg
 published: '2013-08-29'
 column_slug: daily-deck

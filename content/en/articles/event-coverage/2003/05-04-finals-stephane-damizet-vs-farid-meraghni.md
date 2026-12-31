@@ -2,7 +2,6 @@
 id: xjth0t3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-finals-stephane-damizet-vs-farid-meraghni
 title: 'Finals: Stéphane Damizet vs. Farid Meraghni'
 published: '2003-05-04'
 column_slug: event-coverage

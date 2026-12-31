@@ -2,7 +2,6 @@
 id: r4yd4851
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/11-11-the-meek-and-the-martyred
 title: The Meek and the Martyred
 published: '2009-11-11'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 2kymny2e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-07-ken-nagles-norritt
 title: Ken Nagle's Norritt
 published: '2015-07-07'
 column_slug: daily-deck

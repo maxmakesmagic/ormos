@@ -2,7 +2,6 @@
 id: wy9v56qz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/08-25-round-8-pairings
 title: Round 8 Pairings
 published: '2007-08-25'
 column_slug: event-coverage

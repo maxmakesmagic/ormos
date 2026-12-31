@@ -2,7 +2,6 @@
 id: 032d5ygs
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2019-11-17/vintage-challenge
 title: Vintage Challenge
 published: '2019-11-17'
 column_slug: null

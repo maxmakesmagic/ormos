@@ -2,7 +2,6 @@
 id: 7pxsse70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-round-7-pairings
 title: Round 7 Pairings
 published: '2004-05-12'
 column_slug: event-coverage

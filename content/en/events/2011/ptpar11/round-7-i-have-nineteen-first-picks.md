@@ -2,7 +2,6 @@
 id: j1n5v74w
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-7-i-have-nineteen-first-picks
 title: 'Round 7: "I Have Nineteen First Picks!"'
 published: '2011-02-10'
 column_slug: null

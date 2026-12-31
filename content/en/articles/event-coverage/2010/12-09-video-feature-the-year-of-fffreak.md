@@ -2,7 +2,6 @@
 id: d9pfz4dc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-video-feature-the-year-of-fffreak
 title: 'Video Feature: The Year of FFfreak'
 published: '2010-12-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3y1tq79f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-semifinals-results
 title: Grand Prix-Nagoya 2000 Semifinals Results
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cky6tzjf
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-07-24'
 column_slug: null

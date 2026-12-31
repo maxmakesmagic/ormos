@@ -2,7 +2,6 @@
 id: 2fjwpdx5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-quarterfinal-2-dave-shiels-vs-brock-parker
 title: QUARTERFINAL 2 - DAVE SHIELS VS. BROCK PARKER
 published: '2014-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g26pcg7w
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-6-rise-and-rise-again
 title: 'Round 6: Rise and Rise Again'
 published: '2010-05-28'
 column_slug: null

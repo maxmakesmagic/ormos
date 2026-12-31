@@ -2,7 +2,6 @@
 id: 2vjsa429
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/jon-finkel-vs-fabio-reinhardt
 title: '準々決勝: Jon Finkel vs. Fabio Reinhardt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2g7kcs8x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/04-30-stories-from-dominaria-part-3
 title: Stories from Dominaria, Part 3
 published: '2018-04-30'
 column_slug: makingmagic

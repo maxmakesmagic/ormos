@@ -2,7 +2,6 @@
 id: 20g3g82h
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-13-shadows-of-the-past-card-list-and-schedule
 title: Shadows of the Past Card List and Schedule
 published: '2023-03-13'
 column_slug: mtg-arena

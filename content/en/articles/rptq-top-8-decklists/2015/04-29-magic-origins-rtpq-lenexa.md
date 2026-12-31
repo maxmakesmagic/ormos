@@ -2,7 +2,6 @@
 id: 5t4s98dk
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-lenexa
 title: Magic Origins RTPQ Lenexa
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: yv4gqzqj
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-2-finals-will-chamberlain-vs-brock-parker
 title: 'Grinder 2 Finals: Will Chamberlain vs. BRock Parker'
 published: null
 column_slug: null

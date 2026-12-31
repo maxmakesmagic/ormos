@@ -2,7 +2,6 @@
 id: 8ad55c2v
 kind: event
 lang: dan
-path: /dan/events/2021/standard-champ-qual-2015-11-07-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-07'
 column_slug: null

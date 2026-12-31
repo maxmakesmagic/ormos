@@ -2,7 +2,6 @@
 id: h50gn0dt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/06-10-how-to-sling-the-blues
 title: How to Sling the Blues
 published: '2008-06-10'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: qzhc33gy
 kind: article
 lang: es
-path: /es/articles/makingmagic/2008/06-02-the-year-of-living-changerously
 title: El Año que vivimos en cambio
 published: '2008-06-02'
 column_slug: makingmagic

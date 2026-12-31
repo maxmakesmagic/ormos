@@ -2,7 +2,6 @@
 id: 5j07xmc9
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-24-martin-mullers-origin-story
 title: Martin Müller's Origin Story
 published: '2015-08-24'
 column_slug: feature

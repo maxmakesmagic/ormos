@@ -2,7 +2,6 @@
 id: q8sd88k7
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-30-kaladesh-rptq-decklists-amsterdam
 title: Kaladesh RPTQ Decklists Amsterdam
 published: '2016-08-30'
 column_slug: rptq-top-8-decklists

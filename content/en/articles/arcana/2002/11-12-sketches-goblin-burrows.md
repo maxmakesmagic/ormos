@@ -2,7 +2,6 @@
 id: c3ayaj6k
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-12-sketches-goblin-burrows
 title: 'Sketches: Goblin Burrows'
 published: '2002-11-12'
 column_slug: arcana

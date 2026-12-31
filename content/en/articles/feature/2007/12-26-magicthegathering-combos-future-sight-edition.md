@@ -2,7 +2,6 @@
 id: bh197ypz
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-26-magicthegathering-combos-future-sight-edition
 title: 'Magicthegathering. Combos: Future Sight Edition'
 published: '2007-12-26'
 column_slug: feature

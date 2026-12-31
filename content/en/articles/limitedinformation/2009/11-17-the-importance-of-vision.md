@@ -2,7 +2,6 @@
 id: 35fhfrgv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/11-17-the-importance-of-vision
 title: The Importance of Vision
 published: '2009-11-17'
 column_slug: limitedinformation

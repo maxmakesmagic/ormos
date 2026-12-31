@@ -2,7 +2,6 @@
 id: ndj88r9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-second-draft-pods-2
 title: Second Draft Pods
 published: '2015-09-02'
 column_slug: event-coverage

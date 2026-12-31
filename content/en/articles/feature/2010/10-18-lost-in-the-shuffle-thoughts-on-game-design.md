@@ -2,7 +2,6 @@
 id: neahgt83
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-18-lost-in-the-shuffle-thoughts-on-game-design
 title: 'Lost in the Shuffle: Thoughts on Game Design'
 published: '2010-10-18'
 column_slug: feature

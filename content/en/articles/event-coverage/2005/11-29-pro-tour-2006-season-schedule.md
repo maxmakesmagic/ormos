@@ -2,7 +2,6 @@
 id: ae9fx6y0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-pro-tour-2006-season-schedule
 title: Pro Tour 2006 Season Schedule
 published: '2005-11-29'
 column_slug: event-coverage

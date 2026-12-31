@@ -2,7 +2,6 @@
 id: aeyapzeh
 kind: deck
 lang: en
-path: /en/decks/21-23-point-modern-decklists-aeyapzeh
 title: 21-23 Point Modern Decklists
 published: 2016-02-07
 event_code: null

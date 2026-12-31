@@ -2,7 +2,6 @@
 id: dkv7yh8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-jeremy-darling-vs-kenny-hsiung
 title: 'Round 2: Jeremy Darling vs. Kenny Hsiung'
 published: '2000-01-01'
 column_slug: event-coverage

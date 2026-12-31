@@ -2,7 +2,6 @@
 id: 5pqzvd4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-preview-fantasy-pro-tour
 title: 'Video Preview: Fantasy Pro Tour'
 published: '2012-05-11'
 column_slug: event-coverage

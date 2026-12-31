@@ -2,7 +2,6 @@
 id: 4n9q9m2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-rune-horvik
 title: Rune Horvik
 published: '2002-03-05'
 column_slug: event-coverage

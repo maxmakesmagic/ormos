@@ -2,7 +2,6 @@
 id: ndvy696s
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-6-feature-match-eli-kaplan-vs-sang-ryeol-lee
 title: 'Round 6 Feature Match: Eli Kaplan vs. Sang-ryeol Lee'
 published: null
 column_slug: null

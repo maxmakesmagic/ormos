@@ -2,7 +2,6 @@
 id: sdp5yy3n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-8-standings
 title: Grand Prix Rimini Round 8 Standings
 published: '2013-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 714vbq0p
 kind: event
 lang: en
-path: /en/events/2015/wc08/a-view-of-the-worlds
 title: A View of the Worlds
 published: '2008-12-12'
 column_slug: null

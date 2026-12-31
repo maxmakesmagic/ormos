@@ -2,7 +2,6 @@
 id: zrmtrj6p
 kind: event
 lang: de
-path: /de/events/2002/ausnat02/australian-nationals-final-standings
 title: Australian Nationals Final Standings
 published: null
 column_slug: null

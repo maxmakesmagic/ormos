@@ -2,7 +2,6 @@
 id: xfw52b84
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-05-09'
 column_slug: null

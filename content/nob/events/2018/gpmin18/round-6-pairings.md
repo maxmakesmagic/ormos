@@ -2,7 +2,6 @@
 id: gt58nx1b
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-07-26'
 column_slug: null

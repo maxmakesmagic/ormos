@@ -2,7 +2,6 @@
 id: vxwznsc9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/11-02-kaladesh-remastered-kick-off
 title: Kaladesh Remastered Kick-Off
 published: '2020-11-02'
 column_slug: mtg-arena

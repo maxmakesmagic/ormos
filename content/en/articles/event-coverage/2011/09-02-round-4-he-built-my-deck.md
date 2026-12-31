@@ -2,7 +2,6 @@
 id: r9xmb48e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-round-4-he-built-my-deck
 title: 'Round 4: He Built My Deck'
 published: '2011-09-02'
 column_slug: event-coverage

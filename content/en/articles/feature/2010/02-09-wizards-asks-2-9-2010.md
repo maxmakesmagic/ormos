@@ -2,7 +2,6 @@
 id: a9b5z8ev
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-09-wizards-asks-2-9-2010
 title: 'Wizards Asks: 2/9/2010'
 published: '2010-02-09'
 column_slug: feature

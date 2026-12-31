@@ -2,7 +2,6 @@
 id: 6v0gcdjb
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-10-wallpaper-of-the-week-argothian-wurm
 title: 'Wallpaper of the Week: Argothian Wurm'
 published: '2004-12-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8q2qjhdv
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-08-12'
 column_slug: null

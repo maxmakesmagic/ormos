@@ -2,7 +2,6 @@
 id: t4bh7xnb
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-of-grand-prix-london-2016-t4bh7xnb
 title: Top 8 Decks of Grand Prix London 2016
 published: 2016-10-09
 event_code: null

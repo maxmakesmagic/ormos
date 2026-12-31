@@ -2,7 +2,6 @@
 id: dhdefc3s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-day-1-player-list
 title: Day 1 Player List
 published: '2004-06-12'
 column_slug: event-coverage

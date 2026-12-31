@@ -2,7 +2,6 @@
 id: cd51vjm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-brian-kibler-jumble-vs-gary-wise-potato-nation
 title: 'Round 1: Brian Kibler (Jumble) vs. Gary Wise (Potato Nation)'
 published: '2000-01-01'
 column_slug: event-coverage

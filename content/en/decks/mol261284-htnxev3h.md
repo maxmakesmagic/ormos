@@ -2,7 +2,6 @@
 id: htnxev3h
 kind: deck
 lang: en
-path: /en/decks/mol261284-htnxev3h
 title: Magic Online Premier Event Top 8 Decklists (mol261284)
 published: null
 event_code: null

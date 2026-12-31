@@ -2,7 +2,6 @@
 id: jfrgf433
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-18-mtg-arena-festival-in-a-box-chaos-sealed-event-returns
 title: MTG Arena Festival in a Box Chaos Sealed Event Returns
 published: '2023-12-18'
 column_slug: mtg-arena

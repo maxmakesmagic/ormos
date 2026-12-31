@@ -2,7 +2,6 @@
 id: 6g781mvm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-draft-1-report-mattias-jorstedt
 title: 'Draft 1 Report: Mattias Jorstedt'
 published: '2004-05-14'
 column_slug: event-coverage

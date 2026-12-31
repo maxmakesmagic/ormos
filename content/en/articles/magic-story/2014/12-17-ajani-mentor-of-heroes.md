@@ -2,7 +2,6 @@
 id: 624dxph7
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/12-17-ajani-mentor-of-heroes
 title: Ajani, Mentor of Heroes
 published: '2014-12-17'
 column_slug: magic-story

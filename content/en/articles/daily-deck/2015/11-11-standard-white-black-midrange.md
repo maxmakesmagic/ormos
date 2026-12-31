@@ -2,7 +2,6 @@
 id: gd1gbxgc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-11-standard-white-black-midrange
 title: Standard White-Black Midrange
 published: '2015-11-11'
 column_slug: daily-deck

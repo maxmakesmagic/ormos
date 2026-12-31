@@ -2,7 +2,6 @@
 id: fk2w8xqf
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-03-07'
 column_slug: null

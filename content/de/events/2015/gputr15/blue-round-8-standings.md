@@ -2,7 +2,6 @@
 id: c9p729h3
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-8-standings
 title: BLUE ROUND 8 STANDINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g67c9kqk
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-5-results-green-bracket
 title: Round 5 Results (Green Bracket)
 published: null
 column_slug: null

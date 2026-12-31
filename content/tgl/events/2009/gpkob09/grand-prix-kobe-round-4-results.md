@@ -2,7 +2,6 @@
 id: 5c1artce
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-4-results
 title: 'Grand-Prix Kobe: Round 4 Results'
 published: '2008-10-18'
 column_slug: null

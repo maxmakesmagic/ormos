@@ -2,7 +2,6 @@
 id: z5m8ykss
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-1-vs-3
 title: 'Round 1: 井村和夫 vs. 野瀬正博'
 published: '2000-01-01'
 column_slug: event-coverage

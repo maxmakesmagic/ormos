@@ -2,7 +2,6 @@
 id: wne3g6dw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-round-9-results
 title: Round 9 Results
 published: '2003-11-01'
 column_slug: event-coverage

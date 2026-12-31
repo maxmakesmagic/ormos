@@ -2,7 +2,6 @@
 id: dxcq3aez
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-14-magic-online-announcements-march-14-2017
 title: Magic Online Announcements March 14, 2017
 published: '2017-03-14'
 column_slug: magiconline

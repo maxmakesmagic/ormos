@@ -2,7 +2,6 @@
 id: j3e6t2g1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/12-24-a-little-help-from-my-friends
 title: A Little Help From My Friends
 published: '2013-12-24'
 column_slug: seriousfun

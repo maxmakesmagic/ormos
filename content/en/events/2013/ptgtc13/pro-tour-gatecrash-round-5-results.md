@@ -2,7 +2,6 @@
 id: qvz86e4c
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-5-results
 title: Pro Tour Gatecrash Round 5 Results
 published: '2013-02-15'
 column_slug: null

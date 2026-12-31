@@ -2,7 +2,6 @@
 id: 79vkxp2t
 kind: event
 lang: en
-path: /en/events/2003/gppit03/semifinal-draft-northern-lights-5-vs-prodigy
 title: 'Semifinal Draft: Northern Lights #5 vs. Prodigy'
 published: null
 column_slug: null

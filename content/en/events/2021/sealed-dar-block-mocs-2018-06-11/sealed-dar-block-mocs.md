@@ -2,7 +2,6 @@
 id: v3s15tj1
 kind: event
 lang: en
-path: /en/events/2021/sealed-dar-block-mocs-2018-06-11/sealed-dar-block-mocs
 title: Sealed DAR Block MOCS
 published: '2018-06-11'
 column_slug: null

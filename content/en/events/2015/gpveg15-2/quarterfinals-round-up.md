@@ -2,7 +2,6 @@
 id: 6eaqrrgn
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/quarterfinals-round-up
 title: Quarterfinals Round-Up
 published: '2015-06-01'
 column_slug: null

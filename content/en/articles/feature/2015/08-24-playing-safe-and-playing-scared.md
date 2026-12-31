@@ -2,7 +2,6 @@
 id: 4c7dgdk6
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-24-playing-safe-and-playing-scared
 title: Playing Safe and Playing Scared
 published: '2015-08-24'
 column_slug: feature

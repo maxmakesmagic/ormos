@@ -2,7 +2,6 @@
 id: rfam8hxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-all-tied-up
 title: All Tied Up
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xhym7bt4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/10-04-crowd-favorites
 title: Crowd Favorites
 published: '2002-10-04'
 column_slug: latestdevelopments

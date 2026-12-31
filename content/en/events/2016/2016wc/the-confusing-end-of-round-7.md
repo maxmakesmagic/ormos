@@ -2,7 +2,6 @@
 id: dxkepvcd
 kind: event
 lang: en
-path: /en/events/2016/2016wc/the-confusing-end-of-round-7
 title: The Confusing End of Round 7
 published: '2016-09-03'
 column_slug: null

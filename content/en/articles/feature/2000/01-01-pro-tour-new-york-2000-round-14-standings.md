@@ -2,7 +2,6 @@
 id: 00jetnq2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-14-standings
 title: Pro Tour-New York 2000 Round 14 Standings
 published: '2000-01-01'
 column_slug: feature

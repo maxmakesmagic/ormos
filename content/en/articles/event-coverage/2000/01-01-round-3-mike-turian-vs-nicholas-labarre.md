@@ -2,7 +2,6 @@
 id: xq9pmb5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-mike-turian-vs-nicholas-labarre
 title: 'Round 3: Mike Turian vs. Nicholas Labarre'
 published: '2000-01-01'
 column_slug: event-coverage

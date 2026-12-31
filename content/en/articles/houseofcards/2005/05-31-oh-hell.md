@@ -2,7 +2,6 @@
 id: hty4epee
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/05-31-oh-hell
 title: Oh, Hell
 published: '2005-05-31'
 column_slug: houseofcards

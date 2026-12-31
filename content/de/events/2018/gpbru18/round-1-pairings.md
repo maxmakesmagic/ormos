@@ -2,7 +2,6 @@
 id: 344wwt6a
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-08-10'
 column_slug: null

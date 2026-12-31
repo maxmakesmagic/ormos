@@ -2,7 +2,6 @@
 id: r59j6kbk
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-r59j6kbk
 title: Day 1 Undefeated Decklists
 published: 2015-08-30
 event_code: null

@@ -2,7 +2,6 @@
 id: jz86273s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-alan-comer-vs-steve-oms
 title: Round 6 Feature Match - Alan Comer vs. Steve OMS
 published: '2000-01-01'
 column_slug: event-coverage

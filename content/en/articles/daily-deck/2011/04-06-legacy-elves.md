@@ -2,7 +2,6 @@
 id: d9am348j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-06-legacy-elves
 title: Legacy Elves
 published: '2011-04-06'
 column_slug: daily-deck

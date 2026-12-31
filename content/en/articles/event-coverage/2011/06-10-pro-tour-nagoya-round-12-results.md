@@ -2,7 +2,6 @@
 id: t87mwx1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-12-results
 title: Pro Tour Nagoya Round 12 Results
 published: '2011-06-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ygj82y1v
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-draft-tech-white-blue-with-t-25-sam-black
 title: 'Video Draft Tech: White Blue with (T-25) Sam Black'
 published: '2013-10-12'
 column_slug: null

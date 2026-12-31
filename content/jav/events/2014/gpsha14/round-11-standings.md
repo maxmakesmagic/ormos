@@ -2,7 +2,6 @@
 id: 00kf4evr
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0nxw21f5
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-2-team-pairings
 title: Round 2 Team Pairings
 published: '2008-12-13'
 column_slug: null

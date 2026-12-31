@@ -2,7 +2,6 @@
 id: bjy62724
 kind: event
 lang: en
-path: /en/events/2006/usnat06/finals-a-champion-crowned
 title: 'Finals: A Champion Crowned'
 published: null
 column_slug: null

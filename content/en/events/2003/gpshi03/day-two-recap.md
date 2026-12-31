@@ -2,7 +2,6 @@
 id: mqk7jknr
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/day-two-recap
 title: Day Two Recap
 published: null
 column_slug: null

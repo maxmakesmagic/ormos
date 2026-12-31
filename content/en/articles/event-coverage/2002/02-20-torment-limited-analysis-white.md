@@ -2,7 +2,6 @@
 id: 77j47gad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-20-torment-limited-analysis-white
 title: 'Torment Limited Analysis: White'
 published: '2002-02-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3q7a4vh2
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-17-planar-chaos-minisite-update-3-of-3
 title: Planar Chaos Minisite Update 3 of 3
 published: '2007-01-17'
 column_slug: arcana

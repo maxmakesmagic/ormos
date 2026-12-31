@@ -2,7 +2,6 @@
 id: xh7aw7qj
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-24-grand-prix-hiroshima-byes
 title: Grand Prix Hiroshima Byes
 published: '2002-10-24'
 column_slug: feature

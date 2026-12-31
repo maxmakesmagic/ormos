@@ -2,7 +2,6 @@
 id: drk3661y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-7-pairings
 title: Round 7 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

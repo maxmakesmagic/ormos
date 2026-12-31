@@ -2,7 +2,6 @@
 id: dbep8xjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-pairings
 title: Grand Prix Lille Round 1 Pairings
 published: '2012-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 38k6hsy7
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-11-signpost-selesnya
 title: Signpost Selesnya
 published: '2020-06-11'
 column_slug: card-preview

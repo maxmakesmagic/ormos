@@ -2,7 +2,6 @@
 id: az3vgf81
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-20-digging-deeper-into-the-pro-tour-battle-for-zendikar-top-8
 title: Digging Deeper into the Pro Tour Battle for Zendikar Top 8
 published: '2015-10-20'
 column_slug: arcana

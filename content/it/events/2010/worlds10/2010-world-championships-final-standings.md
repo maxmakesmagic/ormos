@@ -2,7 +2,6 @@
 id: pw363mx8
 kind: event
 lang: it
-path: /it/events/2010/worlds10/2010-world-championships-final-standings
 title: '2010 World Championships: Final Standings'
 published: '2010-12-11'
 column_slug: null

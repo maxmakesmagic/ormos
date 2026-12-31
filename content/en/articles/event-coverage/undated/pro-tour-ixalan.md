@@ -2,7 +2,6 @@
 id: 1a3x8rv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-ixalan
 title: Pro Tour Ixalan
 published: null
 column_slug: event-coverage

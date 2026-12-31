@@ -2,7 +2,6 @@
 id: 3mxs0fkg
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

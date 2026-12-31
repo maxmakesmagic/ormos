@@ -2,7 +2,6 @@
 id: 328bx7km
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-two-round-1-standings
 title: STAGE TWO ROUND 1 STANDINGS
 published: '2016-11-19'
 column_slug: null

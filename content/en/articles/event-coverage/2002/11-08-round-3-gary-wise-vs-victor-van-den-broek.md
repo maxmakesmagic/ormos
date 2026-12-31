@@ -2,7 +2,6 @@
 id: 8jhx49he
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-3-gary-wise-vs-victor-van-den-broek
 title: 'Round 3: Gary Wise vs. Victor van den Broek'
 published: '2002-11-08'
 column_slug: event-coverage

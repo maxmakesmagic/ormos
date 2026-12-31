@@ -2,7 +2,6 @@
 id: 51wm709p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-deck-tech-polymorph-with-a-j-sacher
 title: 'Video Deck Tech: Polymorph with A.J. Sacher'
 published: '2010-12-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b7wf4f25
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/05-30-simic-to-win-it
 title: Simic to Win It
 published: '2006-05-30'
 column_slug: limitedinformation

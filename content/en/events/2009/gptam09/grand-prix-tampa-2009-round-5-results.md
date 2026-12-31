@@ -2,7 +2,6 @@
 id: xm6qtcra
 kind: event
 lang: en
-path: /en/events/2009/gptam09/grand-prix-tampa-2009-round-5-results
 title: 'Grand Prix Tampa 2009: Round 5 Results'
 published: '2009-10-24'
 column_slug: null

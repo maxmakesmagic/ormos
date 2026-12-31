@@ -2,7 +2,6 @@
 id: d5rbevjd
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-03-11'
 column_slug: null

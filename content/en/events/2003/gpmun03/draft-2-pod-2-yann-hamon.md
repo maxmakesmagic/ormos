@@ -2,7 +2,6 @@
 id: dv2t58zb
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/draft-2-pod-2-yann-hamon
 title: 'Draft 2, Pod 2: Yann Hamon'
 published: null
 column_slug: null

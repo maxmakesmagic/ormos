@@ -2,7 +2,6 @@
 id: tq2ev40h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-7-raffaele-lo-moro-vs-ed-fear
 title: 'Round 7: Raffaele Lo Moro vs. Ed Fear'
 published: '2003-05-09'
 column_slug: event-coverage

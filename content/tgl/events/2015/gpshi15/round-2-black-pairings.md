@@ -2,7 +2,6 @@
 id: 0j880she
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-2-black-pairings
 title: ROUND 2 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

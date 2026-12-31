@@ -2,7 +2,6 @@
 id: bxn3z806
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e8rb28zb
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-metalwork-colossus
 title: 'Single Card Spotlight: Metalwork Colossus'
 published: '2016-10-16'
 column_slug: null

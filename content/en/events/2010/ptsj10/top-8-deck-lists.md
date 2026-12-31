@@ -2,7 +2,6 @@
 id: 8yz7fhpn
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/top-8-deck-lists
 title: Top 8 Deck Lists
 published: '2010-05-29'
 column_slug: null

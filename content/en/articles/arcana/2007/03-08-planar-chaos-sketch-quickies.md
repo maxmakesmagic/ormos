@@ -2,7 +2,6 @@
 id: 0k2swsdz
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-08-planar-chaos-sketch-quickies
 title: Planar Chaos Sketch Quickies
 published: '2007-03-08'
 column_slug: arcana

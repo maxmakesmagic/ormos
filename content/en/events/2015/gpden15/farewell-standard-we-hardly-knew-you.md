@@ -2,7 +2,6 @@
 id: sf99q4gq
 kind: event
 lang: en
-path: /en/events/2015/gpden15/farewell-standard-we-hardly-knew-you
 title: FAREWELL STANDARD, WE HARDLY KNEW YOU
 published: '2015-01-03'
 column_slug: null

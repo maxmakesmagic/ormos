@@ -2,7 +2,6 @@
 id: 3fv7yanh
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-11-18'
 column_slug: null

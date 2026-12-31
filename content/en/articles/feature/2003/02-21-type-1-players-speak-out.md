@@ -2,7 +2,6 @@
 id: 06xr985v
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-21-type-1-players-speak-out
 title: Type 1 Players Speak Out
 published: '2003-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4m6dawhc
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2020-02-20/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-02-20'
 column_slug: null

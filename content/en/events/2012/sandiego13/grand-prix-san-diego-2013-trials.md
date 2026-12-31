@@ -2,7 +2,6 @@
 id: fabp7ezb
 kind: event
 lang: en
-path: /en/events/2012/sandiego13/grand-prix-san-diego-2013-trials
 title: Grand Prix San Diego 2013 Trials
 published: null
 column_slug: null

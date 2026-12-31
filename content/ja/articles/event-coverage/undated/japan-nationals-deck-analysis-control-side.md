@@ -2,7 +2,6 @@
 id: 1q044486
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/japan-nationals-deck-analysis-control-side
 title: Japan Nationals Deck Analysis － Control Side
 published: null
 column_slug: event-coverage

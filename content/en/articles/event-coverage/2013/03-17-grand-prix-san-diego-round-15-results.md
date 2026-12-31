@@ -2,7 +2,6 @@
 id: rsfdh8f3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-15-results
 title: Grand Prix San Diego Round 15 Results
 published: '2013-03-17'
 column_slug: event-coverage

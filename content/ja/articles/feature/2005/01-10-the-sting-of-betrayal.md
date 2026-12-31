@@ -2,7 +2,6 @@
 id: bhs617ak
 kind: article
 lang: ja
-path: /ja/articles/feature/2005/01-10-the-sting-of-betrayal
 title: 謀叛の傷跡
 published: '2005-01-10'
 column_slug: feature

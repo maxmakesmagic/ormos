@@ -2,7 +2,6 @@
 id: h2vf22nd
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-12-alpha-oops-vi
 title: Alpha "Oops…" VI
 published: '2002-09-12'
 column_slug: arcana

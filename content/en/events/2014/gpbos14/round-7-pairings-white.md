@@ -2,7 +2,6 @@
 id: d7cby05b
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-7-pairings-white
 title: ROUND 7 PAIRINGS - WHITE
 published: '2014-07-26'
 column_slug: null

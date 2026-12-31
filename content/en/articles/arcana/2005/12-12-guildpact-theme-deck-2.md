@@ -2,7 +2,6 @@
 id: pkv6n787
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-12-guildpact-theme-deck-2
 title: 'Guildpact Theme Deck #2'
 published: '2005-12-12'
 column_slug: arcana

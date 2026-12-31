@@ -2,7 +2,6 @@
 id: vqn7a33c
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-12-04'
 column_slug: null

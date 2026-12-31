@@ -2,7 +2,6 @@
 id: 4q5h1gcf
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-14-olivier-ruel-vs-christophe-haim
 title: 'Round 14: Olivier Ruel vs. Christophe Haim'
 published: null
 column_slug: null

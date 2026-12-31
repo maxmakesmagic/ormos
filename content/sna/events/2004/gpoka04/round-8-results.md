@@ -2,7 +2,6 @@
 id: 5d8rj0gf
 kind: event
 lang: sna
-path: /sna/events/2004/gpoka04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

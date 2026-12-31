@@ -2,7 +2,6 @@
 id: 1kgc0sax
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2008-12-13'
 column_slug: null

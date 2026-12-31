@@ -2,7 +2,6 @@
 id: 89d3w58v
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-12-public-events-at-2008-worlds
 title: Public Events at 2008 Worlds
 published: '2008-11-12'
 column_slug: feature

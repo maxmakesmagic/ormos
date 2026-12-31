@@ -2,7 +2,6 @@
 id: vxcfyvt6
 kind: deck
 lang: en
-path: /en/decks/top-modern-decklists-a-e-vxcfyvt6
 title: 'Top Modern Decklists: A-E'
 published: 2015-02-08
 event_code: null

@@ -2,7 +2,6 @@
 id: 3emzj3q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-round-14-results
 title: Round 14 Results
 published: '2006-11-12'
 column_slug: event-coverage

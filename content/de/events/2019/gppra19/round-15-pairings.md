@@ -2,7 +2,6 @@
 id: mmfep2e4
 kind: event
 lang: de
-path: /de/events/2019/gppra19/round-15-pairings
 title: Round 15 Pairings
 published: '2019-01-09'
 column_slug: null

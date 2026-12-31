@@ -2,7 +2,6 @@
 id: 50sjz8hd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-nicolai-herzog-vs-ladislav-zupancic
 title: 'Quarterfinals: Nicolai Herzog vs. Ladislav Zupancic'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5x54hc12
 kind: event
 lang: de
-path: /de/events/2007/yokohama07-aunz/pro-touryokohama-07-qualifiers
 title: Pro Tour–Yokohama 07 Qualifiers
 published: null
 column_slug: null

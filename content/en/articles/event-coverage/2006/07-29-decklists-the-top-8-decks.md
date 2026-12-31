@@ -2,7 +2,6 @@
 id: am4a0mt3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2006-07-29'
 column_slug: event-coverage

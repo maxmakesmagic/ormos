@@ -2,7 +2,6 @@
 id: 6fbjh1xy
 kind: event
 lang: en
-path: /en/events/2020/gpsyd19/final-standings
 title: Final Standings
 published: '2019-02-04'
 column_slug: null

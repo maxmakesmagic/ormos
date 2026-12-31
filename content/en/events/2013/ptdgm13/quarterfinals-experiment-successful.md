@@ -2,7 +2,6 @@
 id: ntgbjyta
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/quarterfinals-experiment-successful
 title: 'Quarterfinals: Experiment Successful'
 published: '2013-05-19'
 column_slug: null

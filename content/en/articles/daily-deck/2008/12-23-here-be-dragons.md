@@ -2,7 +2,6 @@
 id: d3ya76es
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-23-here-be-dragons
 title: Here Be Dragons!
 published: '2008-12-23'
 column_slug: daily-deck

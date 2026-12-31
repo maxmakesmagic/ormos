@@ -2,7 +2,6 @@
 id: fdfv1q16
 kind: event
 lang: en
-path: /en/events/2011/paris11-artists/magic-weekend-paris-2011-artists
 title: Magic Weekend Paris 2011 Artists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 30vxfhw3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-27-order-of-the-white-shield
 title: Order of the White Shield
 published: '2006-06-27'
 column_slug: arcana

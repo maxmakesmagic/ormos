@@ -2,7 +2,6 @@
 id: fr9s6q34
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-04-drakes-vs-the-aether
 title: Drakes vs. the Aether
 published: '2006-12-04'
 column_slug: arcana

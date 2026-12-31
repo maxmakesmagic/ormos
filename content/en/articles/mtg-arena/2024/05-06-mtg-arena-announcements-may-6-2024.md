@@ -2,7 +2,6 @@
 id: crph0m9p
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/05-06-mtg-arena-announcements-may-6-2024
 title: MTG Arena Announcements – May 6, 2024
 published: '2024-05-06'
 column_slug: mtg-arena

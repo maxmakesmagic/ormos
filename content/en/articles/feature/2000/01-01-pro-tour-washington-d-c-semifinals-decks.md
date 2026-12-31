@@ -2,7 +2,6 @@
 id: y2sgrybm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-semifinals-decks
 title: Pro Tour - Washington D.C.Semifinals Decks
 published: '2000-01-01'
 column_slug: feature

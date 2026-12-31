@@ -2,7 +2,6 @@
 id: 58n1g9rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-william-baby-huey-jensen-and-bob-maher-jr
 title: 'Draft 2: William "Baby Huey" Jensen and Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

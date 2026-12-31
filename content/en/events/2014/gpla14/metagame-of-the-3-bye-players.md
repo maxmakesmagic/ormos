@@ -2,7 +2,6 @@
 id: 4wq9d1k8
 kind: event
 lang: en
-path: /en/events/2014/gpla14/metagame-of-the-3-bye-players
 title: METAGAME OF THE 3-BYE PLAYERS
 published: '2014-10-18'
 column_slug: null

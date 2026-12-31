@@ -2,7 +2,6 @@
 id: h94evs3s
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-10-27/vintage-daily
 title: Vintage Daily
 published: '2014-10-27'
 column_slug: null

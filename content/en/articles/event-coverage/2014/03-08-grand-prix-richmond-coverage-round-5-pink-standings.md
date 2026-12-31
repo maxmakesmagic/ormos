@@ -2,7 +2,6 @@
 id: 2mq1zzwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-08-grand-prix-richmond-coverage-round-5-pink-standings
 title: Grand Prix Richmond Coverage Round 5 Pink Standings
 published: '2014-03-08'
 column_slug: event-coverage

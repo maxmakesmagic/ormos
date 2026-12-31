@@ -2,7 +2,6 @@
 id: stvmx0df
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-11-pairings
 title: Round 11 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

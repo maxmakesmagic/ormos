@@ -2,7 +2,6 @@
 id: eggekg3c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-4
 title: MTGO奮闘記 第4回
 published: null
 column_slug: event-coverage

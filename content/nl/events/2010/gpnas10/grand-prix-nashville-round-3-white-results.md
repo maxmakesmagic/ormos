@@ -2,7 +2,6 @@
 id: 8dq27z2p
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-3-white-results
 title: Grand Prix-Nashville Round 3 White Results
 published: '2010-11-20'
 column_slug: null

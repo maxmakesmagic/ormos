@@ -2,7 +2,6 @@
 id: pes4gc7c
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-12-seminfinals-marlon-gutierrez-orzhov-control-vs-1-ben-stark-mostly-white-orzhov
 title: 'Seminfinals: Marlon Gutierrez (Orzhov Control) vs. (1) Ben Stark (Mostly White
   Orzhov Aggro)'
 published: '2013-12-12'

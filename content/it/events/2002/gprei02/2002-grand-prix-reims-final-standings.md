@@ -2,7 +2,6 @@
 id: r32nt9m0
 kind: event
 lang: it
-path: /it/events/2002/gprei02/2002-grand-prix-reims-final-standings
 title: 2002 Grand Prix Reims Final Standings
 published: null
 column_slug: null

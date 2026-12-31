@@ -2,7 +2,6 @@
 id: sv2dx1ym
 kind: event
 lang: en
-path: /en/events/2009/usnat09/round-3-results
 title: Round 3 Results
 published: '2009-07-17'
 column_slug: null

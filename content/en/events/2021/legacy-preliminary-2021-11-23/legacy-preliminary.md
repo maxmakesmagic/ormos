@@ -2,7 +2,6 @@
 id: 17wa1t9q
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-11-23/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-11-23'
 column_slug: null

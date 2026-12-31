@@ -2,7 +2,6 @@
 id: 3bh7vm8t
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-sorin-vs-tibalt-card-set-archive-products-game-info
 title: 'DUEL DECKS: SORIN VS. TIBALT - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

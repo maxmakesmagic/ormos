@@ -2,7 +2,6 @@
 id: b7m66q74
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-22-wallpaper-of-the-week-the-unspeakable
 title: 'Wallpaper of the Week: The Unspeakable'
 published: '2004-10-22'
 column_slug: arcana

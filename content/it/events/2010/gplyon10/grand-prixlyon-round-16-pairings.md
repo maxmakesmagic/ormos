@@ -2,7 +2,6 @@
 id: cw4smxn4
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-16-pairings
 title: 'Grand Prix–Lyon: Round 16 Pairings'
 published: '2010-05-09'
 column_slug: null

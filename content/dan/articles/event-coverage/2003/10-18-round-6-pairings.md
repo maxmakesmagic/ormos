@@ -2,7 +2,6 @@
 id: q7ygj2mx
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2003/10-18-round-6-pairings
 title: Round 6 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

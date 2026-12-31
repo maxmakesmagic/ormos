@@ -2,7 +2,6 @@
 id: 7rh3r6jp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-24-looking-at-takenuma
 title: Looking at Takenuma
 published: '2012-05-24'
 column_slug: arcana

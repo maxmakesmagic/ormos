@@ -2,7 +2,6 @@
 id: kgb5829g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

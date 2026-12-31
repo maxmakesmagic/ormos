@@ -2,7 +2,6 @@
 id: wx4zfa26
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-3-pairings
 title: Round 3 Pairings
 published: '2019-01-24'
 column_slug: null

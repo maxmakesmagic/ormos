@@ -2,7 +2,6 @@
 id: 3j2ek2ny
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/10-09-just-bant-focus
 title: Just Bant Focus
 published: '2008-10-09'
 column_slug: top-decks

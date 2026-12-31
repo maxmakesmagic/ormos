@@ -2,7 +2,6 @@
 id: 5d9z2a2y
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-9-green-pairings
 title: Grand Prix Paris Round 9 Green Pairings
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6yendba1
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/06-20-magic-online-world-tour
 title: Magic Online World Tour
 published: '2003-06-20'
 column_slug: magiconline

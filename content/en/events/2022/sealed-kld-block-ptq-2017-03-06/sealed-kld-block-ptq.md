@@ -2,7 +2,6 @@
 id: hnfqvkep
 kind: event
 lang: en
-path: /en/events/2022/sealed-kld-block-ptq-2017-03-06/sealed-kld-block-ptq
 title: Sealed KLD Block PTQ
 published: '2017-03-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jd9apn7q
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/03-01-makin-copies
 title: Makin’ Copies
 published: '2006-03-01'
 column_slug: houseofcards

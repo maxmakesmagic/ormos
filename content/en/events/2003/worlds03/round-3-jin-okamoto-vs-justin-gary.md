@@ -2,7 +2,6 @@
 id: bw2xap4e
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-3-jin-okamoto-vs-justin-gary
 title: 'Round 3: Jin Okamoto vs. Justin Gary'
 published: null
 column_slug: null

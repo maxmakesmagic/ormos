@@ -2,7 +2,6 @@
 id: krbm23zn
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-2-pairings
 title: Grand Prix Prague Round 2 Pairings
 published: '2013-08-31'
 column_slug: null

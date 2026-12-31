@@ -2,7 +2,6 @@
 id: st481ead
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-barcelona-2018-2
 title: Grand Prix Barcelona 2018
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b27f3215
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-01-24'
 column_slug: null

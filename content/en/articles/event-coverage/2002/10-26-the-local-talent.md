@@ -2,7 +2,6 @@
 id: yvprmm98
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-the-local-talent
 title: The Local Talent
 published: '2002-10-26'
 column_slug: event-coverage

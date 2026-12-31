@@ -2,7 +2,6 @@
 id: 6q86pea6
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-05-24'
 column_slug: null

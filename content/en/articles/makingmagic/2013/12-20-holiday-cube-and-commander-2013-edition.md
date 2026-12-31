@@ -2,7 +2,6 @@
 id: 6cqgy5rt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-20-holiday-cube-and-commander-2013-edition
 title: Holiday Cube and Commander (2013 Edition)
 published: '2013-12-20'
 column_slug: makingmagic

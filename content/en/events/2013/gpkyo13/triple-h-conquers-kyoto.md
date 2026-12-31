@@ -2,7 +2,6 @@
 id: syt8xdzq
 kind: event
 lang: en
-path: /en/events/2013/gpkyo13/triple-h-conquers-kyoto
 title: Triple H Conquers Kyoto!
 published: '2013-11-23'
 column_slug: null

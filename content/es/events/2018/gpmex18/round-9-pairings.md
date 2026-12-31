@@ -2,7 +2,6 @@
 id: hjcq3w7y
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-10-04'
 column_slug: null

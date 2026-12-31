@@ -2,7 +2,6 @@
 id: wtqx3htp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-jay-elarar
 title: 'Top 8: Jay Elarar'
 published: '2000-01-01'
 column_slug: event-coverage

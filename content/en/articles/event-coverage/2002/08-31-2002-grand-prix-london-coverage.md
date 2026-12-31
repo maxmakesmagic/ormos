@@ -2,7 +2,6 @@
 id: pmaa050v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-2002-grand-prix-london-coverage
 title: 2002 Grand Prix London Coverage
 published: '2002-08-31'
 column_slug: event-coverage

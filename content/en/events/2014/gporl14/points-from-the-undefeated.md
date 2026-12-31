@@ -2,7 +2,6 @@
 id: 4dp4pc5d
 kind: event
 lang: en
-path: /en/events/2014/gporl14/points-from-the-undefeated
 title: POINTS FROM THE UNDEFEATED
 published: '2014-10-05'
 column_slug: null

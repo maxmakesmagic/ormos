@@ -2,7 +2,6 @@
 id: 54n2kh4a
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-14-pairings
 title: '2008 World Championships: Round 14 Pairings'
 published: null
 column_slug: null

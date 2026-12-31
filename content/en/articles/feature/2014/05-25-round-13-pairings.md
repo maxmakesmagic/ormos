@@ -2,7 +2,6 @@
 id: anp822cv
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-05-25'
 column_slug: feature

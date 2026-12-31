@@ -2,7 +2,6 @@
 id: 3z9qvdg5
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-10-modern-format-deck-construction
 title: Modern Format Deck Construction
 published: '2011-08-10'
 column_slug: feature

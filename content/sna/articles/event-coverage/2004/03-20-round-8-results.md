@@ -2,7 +2,6 @@
 id: 9g6ma8gq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-8-results
 title: Round 8 Results
 published: '2004-03-20'
 column_slug: event-coverage

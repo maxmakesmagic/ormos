@@ -2,7 +2,6 @@
 id: 75hkyx0r
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/09-18-elemental-my-dear-watson
 title: Elemental, My Dear Watson
 published: '2003-09-18'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: jyj5f13f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-how-did-they-do
 title: How did they do?
 published: '2003-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nmba0end
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-15-jump-in-packets-update-for-phyrexia-all-will-be-one
 title: 'Jump In! Packets Update for Phyrexia: All Will Be One'
 published: '2023-02-15'
 column_slug: mtg-arena

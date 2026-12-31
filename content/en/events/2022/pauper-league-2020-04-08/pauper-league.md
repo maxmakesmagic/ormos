@@ -2,7 +2,6 @@
 id: fexxzr18
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2020-04-08/pauper-league
 title: Pauper League
 published: '2020-04-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: styncdrs
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/looking-in-on-seven-video-deck-techs
 title: Looking In on Seven Video Deck Techs
 published: '2015-06-21'
 column_slug: null

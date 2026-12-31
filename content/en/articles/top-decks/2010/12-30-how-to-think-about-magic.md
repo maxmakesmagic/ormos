@@ -2,7 +2,6 @@
 id: qze911rx
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/12-30-how-to-think-about-magic
 title: How to Think About Magic
 published: '2010-12-30'
 column_slug: top-decks

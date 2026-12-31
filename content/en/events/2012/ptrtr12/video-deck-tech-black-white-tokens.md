@@ -2,7 +2,6 @@
 id: crphb8ek
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-deck-tech-black-white-tokens
 title: 'Video Deck Tech: Black-white Tokens'
 published: '2012-10-19'
 column_slug: null

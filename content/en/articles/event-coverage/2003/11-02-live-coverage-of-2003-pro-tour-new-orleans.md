@@ -2,7 +2,6 @@
 id: 4ecjs0ef
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans
 title: Live Coverage of 2003 Pro Tour New Orleans
 published: '2003-11-02'
 column_slug: event-coverage

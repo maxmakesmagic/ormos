@@ -2,7 +2,6 @@
 id: y9h0734w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-ben-rubin-usa-vs-rafaelle-lo-moro-italy
 title: 'Round 1 Feature Match: Ben Rubin (USA) vs. Rafaelle Lo Moro (Italy)'
 published: null
 column_slug: event-coverage

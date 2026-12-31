@@ -2,7 +2,6 @@
 id: 58en11xq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-dawton-possato-vs-sergio-martins
 title: 'Round 9: Dawton Possato vs. Sergio Martins'
 published: '2000-01-01'
 column_slug: feature

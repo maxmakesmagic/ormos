@@ -2,7 +2,6 @@
 id: ajw62t19
 kind: event
 lang: en
-path: /en/events/2013/gpveg13/grand-prix-las-vegas-round-12-pairings
 title: Grand Prix Las Vegas Round 12 Pairings
 published: '2013-06-23'
 column_slug: null

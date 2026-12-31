@@ -2,7 +2,6 @@
 id: zh241tb5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-19-grand-prix-denver-day-1-phyrexian-playerlist
 title: Grand Prix Denver Day 1 Phyrexian Playerlist
 published: '2011-02-19'
 column_slug: event-coverage

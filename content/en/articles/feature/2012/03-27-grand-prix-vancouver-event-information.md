@@ -2,7 +2,6 @@
 id: 6pba0ahv
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-27-grand-prix-vancouver-event-information
 title: Grand Prix Vancouver Event Information
 published: '2012-03-27'
 column_slug: feature

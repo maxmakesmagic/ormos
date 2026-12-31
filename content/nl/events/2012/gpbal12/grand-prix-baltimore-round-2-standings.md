@@ -2,7 +2,6 @@
 id: 7kjrn4cb
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-2-standings
 title: Grand Prix Baltimore Round 2 Standings
 published: '2012-02-25'
 column_slug: null

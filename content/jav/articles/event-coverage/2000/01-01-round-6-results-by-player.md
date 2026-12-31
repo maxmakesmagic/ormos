@@ -2,7 +2,6 @@
 id: m8bps1r2
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-6-results-by-player
 title: Round 6 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pz066stn
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-24-grandprix-okayama04-facts
 title: grandprix_okayama04_facts
 published: '2003-11-24'
 column_slug: feature

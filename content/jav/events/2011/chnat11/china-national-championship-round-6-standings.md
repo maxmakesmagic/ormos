@@ -2,7 +2,6 @@
 id: a7y5p6s9
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-6-standings
 title: China National Championship Round 6 Standings
 published: '2011-07-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1vs3nwx6
 kind: event
 lang: en
-path: /en/events/2003/gphir03/day-2-archetype-breakdown
 title: Day 2 Archetype Breakdown
 published: null
 column_slug: null

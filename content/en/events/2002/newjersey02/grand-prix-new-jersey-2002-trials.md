@@ -2,7 +2,6 @@
 id: ref740k2
 kind: event
 lang: en
-path: /en/events/2002/newjersey02/grand-prix-new-jersey-2002-trials
 title: Grand Prix - New Jersey 2002 Trials
 published: null
 column_slug: null

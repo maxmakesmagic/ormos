@@ -2,7 +2,6 @@
 id: fvcxv4xb
 kind: event
 lang: en
-path: /en/events/2014/moscow14/grand-prix-moscow-event-information
 title: Grand Prix Moscow Event Information
 published: null
 column_slug: null

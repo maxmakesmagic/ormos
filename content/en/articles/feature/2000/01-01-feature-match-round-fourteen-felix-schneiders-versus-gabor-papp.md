@@ -2,7 +2,6 @@
 id: 7hg7v63f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-fourteen-felix-schneiders-versus-gabor-papp
 title: Feature Match Round Fourteen - Felix Schneiders versus Gabor Papp
 published: '2000-01-01'
 column_slug: feature

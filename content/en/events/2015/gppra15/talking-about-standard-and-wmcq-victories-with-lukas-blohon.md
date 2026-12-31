@@ -2,7 +2,6 @@
 id: ward4rmk
 kind: event
 lang: en
-path: /en/events/2015/gppra15/talking-about-standard-and-wmcq-victories-with-lukas-blohon
 title: Talking about Standard and WMCQ victories with Lukas Blohon
 published: '2015-08-29'
 column_slug: null

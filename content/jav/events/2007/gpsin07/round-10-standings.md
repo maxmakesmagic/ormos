@@ -2,7 +2,6 @@
 id: a0eqptpa
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

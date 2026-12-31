@@ -2,7 +2,6 @@
 id: s79drffj
 kind: event
 lang: en
-path: /en/events/2003/wi03/standard-decklists
 title: Standard Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5zaw5y4a
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-from-the-vault-dragons
 title: 'From the Vault: Dragons'
 published: '2008-08-11'
 column_slug: feature

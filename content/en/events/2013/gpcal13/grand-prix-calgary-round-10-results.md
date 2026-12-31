@@ -2,7 +2,6 @@
 id: kn41t4b4
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-10-results
 title: Grand Prix Calgary Round 10 Results
 published: '2013-07-28'
 column_slug: null

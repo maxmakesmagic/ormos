@@ -2,7 +2,6 @@
 id: 60qq47ee
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-09-03'
 column_slug: null

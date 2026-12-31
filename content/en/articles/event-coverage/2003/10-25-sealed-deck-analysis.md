@@ -2,7 +2,6 @@
 id: 9rtkqrt7
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/10-25-sealed-deck-analysis
 title: Sealed Deck Analysis
 published: '2003-10-25'
 column_slug: event-coverage

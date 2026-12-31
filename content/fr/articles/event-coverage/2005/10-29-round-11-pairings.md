@@ -2,7 +2,6 @@
 id: 8j7y7eer
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/10-29-round-11-pairings
 title: Round 11 Pairings
 published: '2005-10-29'
 column_slug: event-coverage

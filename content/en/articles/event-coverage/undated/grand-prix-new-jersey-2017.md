@@ -2,7 +2,6 @@
 id: jh0p86jv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-new-jersey-2017
 title: GRAND PRIX NEW JERSEY 2017
 published: null
 column_slug: event-coverage

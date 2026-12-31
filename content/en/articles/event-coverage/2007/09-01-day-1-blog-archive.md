@@ -2,7 +2,6 @@
 id: qcyg8e9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-01-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2007-09-01'
 column_slug: event-coverage

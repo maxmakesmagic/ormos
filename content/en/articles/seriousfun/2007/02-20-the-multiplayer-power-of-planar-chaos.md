@@ -2,7 +2,6 @@
 id: 1z33cn7z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/02-20-the-multiplayer-power-of-planar-chaos
 title: The Multiplayer Power of Planar Chaos!
 published: '2007-02-20'
 column_slug: seriousfun

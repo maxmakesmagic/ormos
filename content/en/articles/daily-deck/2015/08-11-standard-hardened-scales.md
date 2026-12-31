@@ -2,7 +2,6 @@
 id: bbe7wnne
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-11-standard-hardened-scales
 title: Standard Hardened Scales
 published: '2015-08-11'
 column_slug: daily-deck

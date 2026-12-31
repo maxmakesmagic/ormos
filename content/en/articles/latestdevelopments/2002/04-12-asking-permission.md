@@ -2,7 +2,6 @@
 id: zb9gb56p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/04-12-asking-permission
 title: Asking Permission
 published: '2002-04-12'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: a6t6r4w4
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-12-17'
 column_slug: null

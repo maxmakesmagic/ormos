@@ -2,7 +2,6 @@
 id: ca94kcn5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-09-development-double-feature
 title: Development Double Feature
 published: '2010-04-09'
 column_slug: latestdevelopments

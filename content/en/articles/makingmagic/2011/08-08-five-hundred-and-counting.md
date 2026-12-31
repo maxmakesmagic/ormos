@@ -2,7 +2,6 @@
 id: jdqmdf4j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/08-08-five-hundred-and-counting
 title: Five Hundred and Counting
 published: '2011-08-08'
 column_slug: makingmagic

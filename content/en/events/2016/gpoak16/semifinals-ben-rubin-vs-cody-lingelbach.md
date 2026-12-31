@@ -2,7 +2,6 @@
 id: 8taxns4m
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/semifinals-ben-rubin-vs-cody-lingelbach
 title: 'Semifinals: Ben Rubin vs. Cody Lingelbach'
 published: '2016-01-10'
 column_slug: null

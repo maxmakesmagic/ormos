@@ -2,7 +2,6 @@
 id: pc75ej86
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairings
 title: Finals Pairings
 published: null
 column_slug: event-coverage

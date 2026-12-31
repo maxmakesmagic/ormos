@@ -2,7 +2,6 @@
 id: a29gbcsj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/12-19-player-of-the-month-club-2008-edition
 title: 'Player of the Month Club: 2008 Edition'
 published: '2008-12-19'
 column_slug: theweekthatwas

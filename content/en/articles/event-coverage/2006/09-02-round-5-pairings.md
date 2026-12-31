@@ -2,7 +2,6 @@
 id: 8ds0hqv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-02-round-5-pairings
 title: Round 5 Pairings
 published: '2006-09-02'
 column_slug: event-coverage

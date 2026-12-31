@@ -2,7 +2,6 @@
 id: xzpjs1bz
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-10-25'
 column_slug: null

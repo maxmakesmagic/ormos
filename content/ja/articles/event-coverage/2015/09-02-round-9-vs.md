@@ -2,7 +2,6 @@
 id: 3ntsqmj3
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-9-vs
 title: 'Round 9: 八朔人平 vs. 深田崇聖'
 published: '2015-09-02'
 column_slug: event-coverage

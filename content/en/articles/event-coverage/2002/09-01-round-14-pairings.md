@@ -2,7 +2,6 @@
 id: 83q0ha8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-14-pairings
 title: Round 14 Pairings
 published: '2002-09-01'
 column_slug: event-coverage

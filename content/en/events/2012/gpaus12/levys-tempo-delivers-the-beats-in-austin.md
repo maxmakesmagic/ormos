@@ -2,7 +2,6 @@
 id: jknp9w8s
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/levys-tempo-delivers-the-beats-in-austin
 title: Levy's Tempo Delivers the Beats in Austin
 published: '2012-01-07'
 column_slug: null

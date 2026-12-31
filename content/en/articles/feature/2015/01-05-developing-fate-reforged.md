@@ -2,7 +2,6 @@
 id: 5t3x2cj7
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-05-developing-fate-reforged
 title: Developing Fate Reforged
 published: '2015-01-05'
 column_slug: feature

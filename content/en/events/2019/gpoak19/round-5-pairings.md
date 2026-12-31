@@ -2,7 +2,6 @@
 id: 1xpzqg5k
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-5-pairings
 title: Round 5 Pairings
 published: '2019-01-03'
 column_slug: null

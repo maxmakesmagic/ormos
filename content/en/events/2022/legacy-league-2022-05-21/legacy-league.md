@@ -2,7 +2,6 @@
 id: h5pr0ra2
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-05-21/legacy-league
 title: Legacy League
 published: '2022-05-21'
 column_slug: null

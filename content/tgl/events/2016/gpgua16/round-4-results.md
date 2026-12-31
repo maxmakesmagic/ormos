@@ -2,7 +2,6 @@
 id: gj0z7gvk
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-08-22'
 column_slug: null

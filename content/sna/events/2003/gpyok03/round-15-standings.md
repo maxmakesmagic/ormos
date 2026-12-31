@@ -2,7 +2,6 @@
 id: va3h9xry
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

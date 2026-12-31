@@ -2,7 +2,6 @@
 id: ypef3pm5
 kind: event
 lang: fr
-path: /fr/events/2014/gpbar14/grand-prix-barcelona-coverage-round-9-results
 title: Grand Prix Barcelona Coverage Round 9 Results
 published: '2014-03-01'
 column_slug: null

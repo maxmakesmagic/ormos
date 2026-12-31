@@ -2,7 +2,6 @@
 id: p533x1dm
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-8-takao-higaki-vs-itaru-ishida
 title: 'Round 8: Takao Higaki vs. Itaru Ishida'
 published: null
 column_slug: null

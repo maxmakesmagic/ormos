@@ -2,7 +2,6 @@
 id: b5x2nv50
 kind: event
 lang: en
-path: /en/events/2006/stlouis06/grand-prixst-louis-2
 title: Grand Prix–St. Louis
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r0z7h94c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-19-balthor-commander
 title: Balthor Commander
 published: '2012-04-19'
 column_slug: daily-deck

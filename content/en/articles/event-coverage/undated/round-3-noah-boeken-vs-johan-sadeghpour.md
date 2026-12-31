@@ -2,7 +2,6 @@
 id: 2e5yvf7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-noah-boeken-vs-johan-sadeghpour
 title: 'Round 3: Noah Boeken vs. Johan Sadeghpour'
 published: null
 column_slug: event-coverage

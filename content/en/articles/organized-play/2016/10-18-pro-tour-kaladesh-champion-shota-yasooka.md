@@ -2,7 +2,6 @@
 id: t5w06ty0
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-18-pro-tour-kaladesh-champion-shota-yasooka
 title: Pro Tour Kaladesh Champion Shota Yasooka
 published: '2016-10-18'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 7tzd7752
 kind: event
 lang: de
-path: /de/events/2011/ptpar11/pro-tour-paris-round-7-results
 title: Pro Tour Paris Round 7 Results
 published: '2011-02-10'
 column_slug: null

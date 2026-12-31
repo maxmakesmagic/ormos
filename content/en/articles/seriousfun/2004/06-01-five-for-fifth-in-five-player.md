@@ -2,7 +2,6 @@
 id: 491cp52d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/06-01-five-for-fifth-in-five-player
 title: Five For Fifth In Five-Player
 published: '2004-06-01'
 column_slug: seriousfun

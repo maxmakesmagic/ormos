@@ -2,7 +2,6 @@
 id: efz87fht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-5-florent-jeudon-vs-pierre-b
 title: 'Round 5: Florent Jeudon vs. Pierre B.'
 published: '2003-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mw8d5m04
 kind: event
 lang: en
-path: /en/events/2007/valencia07/pro-tourvalencia-2007
 title: Pro Tour–Valencia 2007
 published: null
 column_slug: null

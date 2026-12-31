@@ -2,7 +2,6 @@
 id: 35eqtc26
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-07-hidden-ajani
 title: Hidden Ajani
 published: '2008-10-07'
 column_slug: arcana

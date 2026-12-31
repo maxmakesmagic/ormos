@@ -2,7 +2,6 @@
 id: gjvmbrk3
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-18-mirage-wurm-swaps
 title: Mirage Wurm Swaps!
 published: '2005-10-18'
 column_slug: feature

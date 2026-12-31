@@ -2,7 +2,6 @@
 id: 17pq7e42
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-01-dissension-style-guide-simic
 title: 'Dissension Style Guide: Simic'
 published: '2006-06-01'
 column_slug: arcana

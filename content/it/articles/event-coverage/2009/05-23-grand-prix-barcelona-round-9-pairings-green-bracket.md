@@ -2,7 +2,6 @@
 id: 554av79j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/05-23-grand-prix-barcelona-round-9-pairings-green-bracket
 title: 'Grand-Prix Barcelona: Round 9 Pairings (Green Bracket)'
 published: '2009-05-23'
 column_slug: event-coverage

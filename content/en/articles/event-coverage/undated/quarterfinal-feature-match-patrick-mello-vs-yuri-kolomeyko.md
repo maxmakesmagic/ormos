@@ -2,7 +2,6 @@
 id: 54mt37vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-patrick-mello-vs-yuri-kolomeyko
 title: 'Quarterfinal Feature Match: Patrick Mello vs. Yuri Kolomeyko'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p1tvz75k
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/worlds-near-and-far-away
 title: Worlds Near and Far Away
 published: '2015-06-13'
 column_slug: null

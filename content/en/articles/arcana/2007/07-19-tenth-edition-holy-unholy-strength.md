@@ -2,7 +2,6 @@
 id: dsmx0m1h
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-19-tenth-edition-holy-unholy-strength
 title: Tenth Edition Holy & Unholy Strength
 published: '2007-07-19'
 column_slug: arcana

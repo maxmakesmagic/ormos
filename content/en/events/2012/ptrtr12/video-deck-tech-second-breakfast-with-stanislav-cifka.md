@@ -2,7 +2,6 @@
 id: pg58yad8
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-deck-tech-second-breakfast-with-stanislav-cifka
 title: 'Video Deck Tech: Second Breakfast with Stanislav Cifka'
 published: '2012-10-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kjrv3x59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-16-history-in-the-making
 title: 'Round 16: History in the Making'
 published: '2005-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e6k402v5
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/12-03-the-decks-worth-caring-about
 title: The Decks Worth Caring About
 published: '2009-12-03'
 column_slug: top-decks

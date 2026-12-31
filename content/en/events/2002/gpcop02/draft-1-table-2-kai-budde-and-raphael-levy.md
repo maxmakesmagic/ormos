@@ -2,7 +2,6 @@
 id: 6p8cbf18
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/draft-1-table-2-kai-budde-and-raphael-levy
 title: 'Draft 1: Table 2 (Kai Budde and Raphael Levy)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1a96md6z
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/09-07-curse-of-stalked-prey
 title: Curse of Stalked Prey
 published: '2011-09-07'
 column_slug: buildingonabudget

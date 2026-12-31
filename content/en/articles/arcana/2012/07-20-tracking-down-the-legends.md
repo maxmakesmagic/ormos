@@ -2,7 +2,6 @@
 id: wtkjvz14
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-20-tracking-down-the-legends
 title: Tracking Down the Legends
 published: '2012-07-20'
 column_slug: arcana

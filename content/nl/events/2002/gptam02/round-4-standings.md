@@ -2,7 +2,6 @@
 id: sf1r1r1z
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

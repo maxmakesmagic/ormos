@@ -2,7 +2,6 @@
 id: 6rr0pxds
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-05-21'
 column_slug: null

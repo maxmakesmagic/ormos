@@ -2,7 +2,6 @@
 id: vgfft9ab
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-7-feature-match-10-ari-lax-chris-fennell-24-craig-wescoe-vs-jeff-liu-ben
 title: Round 7 Feature Match (10) Ari Lax, Chris Fennell, (24) Craig Wescoe vs. Jeff
   Liu, Ben Seck, Kitt Holland
 published: '2015-01-31'

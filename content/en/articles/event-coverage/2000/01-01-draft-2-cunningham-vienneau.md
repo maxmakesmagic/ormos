@@ -2,7 +2,6 @@
 id: mkhfbv3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-cunningham-vienneau
 title: 'Draft 2: Cunningham/Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

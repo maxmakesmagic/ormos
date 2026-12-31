@@ -2,7 +2,6 @@
 id: hr8rgx0g
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-17-grand-prix-welcome
 title: Grand Prix Welcome
 published: '2002-04-17'
 column_slug: feature

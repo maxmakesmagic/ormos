@@ -2,7 +2,6 @@
 id: zn85yf3f
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-11-vs-guillaume-wafo-tapa
 title: 'Round 11 : 斉藤 友晴（東京）vs. Guillaume Wafo-Tapa（フランス）'
 published: null
 column_slug: null

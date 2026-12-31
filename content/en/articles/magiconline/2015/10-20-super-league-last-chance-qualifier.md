@@ -2,7 +2,6 @@
 id: akqnz215
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-20-super-league-last-chance-qualifier
 title: Super League Last Chance Qualifier
 published: '2015-10-20'
 column_slug: magiconline

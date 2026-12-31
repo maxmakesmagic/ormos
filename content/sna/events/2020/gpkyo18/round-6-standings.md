@@ -2,7 +2,6 @@
 id: rv7twtp5
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-6-standings
 title: Round 6 Standings
 published: '2018-03-15'
 column_slug: null

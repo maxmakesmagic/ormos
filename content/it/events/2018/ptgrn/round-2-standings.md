@@ -2,7 +2,6 @@
 id: p86abeq0
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-2-standings
 title: Round 2 Standings
 published: '2018-11-07'
 column_slug: null

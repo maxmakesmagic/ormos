@@ -2,7 +2,6 @@
 id: 2fq7j7h2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-13-policy-update-for-magic-online-events
 title: Policy Update for Magic Online Events
 published: '2014-08-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: a5pcb2d5
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-gamerz-greenwood-indiana
 title: 'Worldwake Game Day: Gamerz, Greenwood, Indiana'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f3axrk1t
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/07-18-the-underdog-champion
 title: The Underdog Champion
 published: '2016-07-18'
 column_slug: magic-lifestyle

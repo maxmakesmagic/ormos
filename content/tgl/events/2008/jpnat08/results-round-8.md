@@ -2,7 +2,6 @@
 id: pynj4ap3
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/results-round-8
 title: Results Round 8
 published: '2008-09-13'
 column_slug: null

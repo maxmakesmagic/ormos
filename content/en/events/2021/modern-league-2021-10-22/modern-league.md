@@ -2,7 +2,6 @@
 id: mmet583m
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-10-22/modern-league
 title: Modern League
 published: '2021-10-22'
 column_slug: null

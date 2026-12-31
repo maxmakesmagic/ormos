@@ -2,7 +2,6 @@
 id: pm70v967
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/i-falchi-di-calvetto-ghermiscono-il-titolo
 title: I Falchi Di Calvetto Ghermiscono Il Titolo!
 published: null
 column_slug: event-coverage

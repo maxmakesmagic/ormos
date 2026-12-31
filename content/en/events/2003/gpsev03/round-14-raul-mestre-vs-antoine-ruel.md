@@ -2,7 +2,6 @@
 id: kfyrfjr4
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-14-raul-mestre-vs-antoine-ruel
 title: 'Round 14: Raul Mestre vs. Antoine Ruel'
 published: null
 column_slug: null

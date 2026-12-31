@@ -2,7 +2,6 @@
 id: 4x2jd6bb
 kind: event
 lang: ja
-path: /ja/events/2009/niigata09/4x2jd6bb
 title: グランプリ新潟トライアル大会 開催案内
 published: null
 column_slug: null

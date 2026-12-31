@@ -2,7 +2,6 @@
 id: mwmr13j8
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-4-results-blue-bracket
 title: Round 4 Results (Blue Bracket)
 published: null
 column_slug: null

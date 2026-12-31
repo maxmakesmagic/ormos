@@ -2,7 +2,6 @@
 id: jekztd3p
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/12-23-blog-like-an-atog-in-a-fog
 title: Blog like an Atog in a Fog
 published: '2003-12-23'
 column_slug: seriousfun

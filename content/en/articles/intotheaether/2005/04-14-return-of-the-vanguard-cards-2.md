@@ -2,7 +2,6 @@
 id: pxp6t8ac
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/04-14-return-of-the-vanguard-cards-2
 title: Return of the Vanguard Cards
 published: '2005-04-14'
 column_slug: intotheaether

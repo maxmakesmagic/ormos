@@ -2,7 +2,6 @@
 id: ztvnpvk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-ryan-fuller-vs-phillip-freneau
 title: 'Round 14 Feature Match: Ryan Fuller vs. Phillip Freneau'
 published: '2000-01-01'
 column_slug: event-coverage

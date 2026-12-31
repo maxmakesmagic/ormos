@@ -2,7 +2,6 @@
 id: 03k65k8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-live-coverage-of-2003-grand-prix-prague
 title: Live Coverage of 2003 Grand Prix Prague
 published: '2003-04-12'
 column_slug: event-coverage

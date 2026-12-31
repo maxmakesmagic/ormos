@@ -2,7 +2,6 @@
 id: wkr8h32t
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/the-globe-trotters-sightseeing
 title: The Globe-Trotters, Sightseeing
 published: '2016-06-05'
 column_slug: null

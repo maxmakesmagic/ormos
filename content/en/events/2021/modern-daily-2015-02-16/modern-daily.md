@@ -2,7 +2,6 @@
 id: wtaq8n9d
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-02-16/modern-daily
 title: Modern Daily
 published: '2015-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 60v3p0wg
 kind: event
 lang: swe
-path: /swe/events/2011/aunat11/australia-nationals-round-2-pairings
 title: 'Australia Nationals: Round 2 Pairings'
 published: '2011-07-22'
 column_slug: null

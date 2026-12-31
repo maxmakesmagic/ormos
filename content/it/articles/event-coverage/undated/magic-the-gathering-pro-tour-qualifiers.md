@@ -2,7 +2,6 @@
 id: mmenbvj7
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers
 title: 'Tornei di Lancio di Magic: The Gathering'
 published: null
 column_slug: event-coverage

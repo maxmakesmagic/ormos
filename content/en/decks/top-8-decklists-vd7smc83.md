@@ -2,7 +2,6 @@
 id: vd7smc83
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-vd7smc83
 title: Top 8 Decklists
 published: 2016-01-24
 event_code: null

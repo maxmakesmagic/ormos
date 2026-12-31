@@ -2,7 +2,6 @@
 id: q4nv2ye5
 kind: event
 lang: en
-path: /en/events/2003/london03/grand-prix-london
 title: Grand Prix - London
 published: '2003-04-30'
 column_slug: null

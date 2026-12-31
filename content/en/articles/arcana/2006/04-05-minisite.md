@@ -2,7 +2,6 @@
 id: w4cmtdyf
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-05-minisite
 title: Minisite
 published: '2006-04-05'
 column_slug: arcana

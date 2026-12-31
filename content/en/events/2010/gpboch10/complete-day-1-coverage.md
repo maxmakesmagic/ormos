@@ -2,7 +2,6 @@
 id: 67yev49x
 kind: event
 lang: en
-path: /en/events/2010/gpboch10/complete-day-1-coverage
 title: Complete Day 1 Coverage
 published: '2010-10-30'
 column_slug: null

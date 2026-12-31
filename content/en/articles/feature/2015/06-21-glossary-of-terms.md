@@ -2,7 +2,6 @@
 id: xd1v6zdr
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-21-glossary-of-terms
 title: Glossary of Terms
 published: '2015-06-21'
 column_slug: feature

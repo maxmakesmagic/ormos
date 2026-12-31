@@ -2,7 +2,6 @@
 id: 09kyps7c
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-round-7-pairings
 title: Round 7 Pairings
 published: '2003-08-07'
 column_slug: event-coverage

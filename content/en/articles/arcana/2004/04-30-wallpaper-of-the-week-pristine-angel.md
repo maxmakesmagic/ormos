@@ -2,7 +2,6 @@
 id: nrqg34xe
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-30-wallpaper-of-the-week-pristine-angel
 title: 'Wallpaper of the Week: Pristine Angel'
 published: '2004-04-30'
 column_slug: arcana

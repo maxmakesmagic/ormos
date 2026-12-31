@@ -2,7 +2,6 @@
 id: 0g9ay9cr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-stephen-campbell-vs-kei-ikeda
 title: 'Round 4: Stephen Campbell vs. Kei Ikeda'
 published: '2000-01-01'
 column_slug: event-coverage

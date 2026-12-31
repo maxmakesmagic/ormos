@@ -2,7 +2,6 @@
 id: ed2r9gm5
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-12-the-chosen-one
 title: The Chosen One
 published: '2014-06-12'
 column_slug: feature

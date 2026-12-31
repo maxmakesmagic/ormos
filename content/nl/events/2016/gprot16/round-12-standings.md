@@ -2,7 +2,6 @@
 id: zqb2vp0x
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-11-13'
 column_slug: null

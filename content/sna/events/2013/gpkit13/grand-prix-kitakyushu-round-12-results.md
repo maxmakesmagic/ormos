@@ -2,7 +2,6 @@
 id: 6emnsqf6
 kind: event
 lang: sna
-path: /sna/events/2013/gpkit13/grand-prix-kitakyushu-round-12-results
 title: Grand Prix Kitakyushu Round 12 Results
 published: '2013-08-25'
 column_slug: null

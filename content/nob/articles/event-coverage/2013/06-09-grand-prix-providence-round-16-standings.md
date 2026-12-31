@@ -2,7 +2,6 @@
 id: 4hqa357n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-09-grand-prix-providence-round-16-standings
 title: Grand Prix Providence Round 16 Standings
 published: '2013-06-09'
 column_slug: event-coverage

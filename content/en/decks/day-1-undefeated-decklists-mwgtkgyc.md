@@ -2,7 +2,6 @@
 id: mwgtkgyc
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-mwgtkgyc
 title: Day 1 Undefeated Decklists
 published: 2016-03-20
 event_code: null

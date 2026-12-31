@@ -2,7 +2,6 @@
 id: z2tsmrjz
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/06-05-so-it-begins
 title: So It Begins...
 published: '2008-06-05'
 column_slug: swimmingwithsharks

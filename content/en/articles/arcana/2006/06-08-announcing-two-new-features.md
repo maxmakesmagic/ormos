@@ -2,7 +2,6 @@
 id: 0g9kvc22
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-08-announcing-two-new-features
 title: Announcing Two New Features
 published: '2006-06-08'
 column_slug: arcana

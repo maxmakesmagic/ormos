@@ -2,7 +2,6 @@
 id: ac713js3
 kind: event
 lang: en
-path: /en/events/2020/gpsyd19/top-8-profiles
 title: Top 8 Profiles
 published: '2019-02-03'
 column_slug: null

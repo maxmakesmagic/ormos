@@ -2,7 +2,6 @@
 id: vy9p7jy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nakadas-orzhov-army-marches-to-victory
 title: Nakada's Orzhov Army Marches to Victory
 published: null
 column_slug: event-coverage

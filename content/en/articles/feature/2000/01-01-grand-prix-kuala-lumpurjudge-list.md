@@ -2,7 +2,6 @@
 id: 0xr3d6yf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurjudge-list
 title: Grand Prix-Kuala LumpurJudge List
 published: '2000-01-01'
 column_slug: feature

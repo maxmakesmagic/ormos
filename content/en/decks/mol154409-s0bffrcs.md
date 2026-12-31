@@ -2,7 +2,6 @@
 id: s0bffrcs
 kind: deck
 lang: en
-path: /en/decks/mol154409-s0bffrcs
 title: Magic Online Premier Event Top 8 Decklists (mol154409)
 published: null
 event_code: null

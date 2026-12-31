@@ -2,7 +2,6 @@
 id: gpqxwcgc
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/5-vs-zvi-mowshowitz
 title: 'ラウンド 5 : 藤田剛史 vs. Zvi Mowshowitz'
 published: null
 column_slug: null

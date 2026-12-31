@@ -2,7 +2,6 @@
 id: dgcfre2k
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurtop-9-16-decks
 title: Grand Prix-Kuala LumpurTop 9-16 Decks
 published: '2000-01-01'
 column_slug: feature

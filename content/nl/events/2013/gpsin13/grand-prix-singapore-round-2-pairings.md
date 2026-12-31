@@ -2,7 +2,6 @@
 id: mxwmxcvk
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-2-pairings
 title: Grand Prix Singapore Round 2 Pairings
 published: '2013-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5knrhqdd
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m3nz5zkr
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-m3nz5zkr
 title: Top 8 Decklists
 published: 2015-02-26
 event_code: null

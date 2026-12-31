@@ -2,7 +2,6 @@
 id: 8wr6kndf
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-4-results-3
 title: Round 4 Results
 published: null
 column_slug: null

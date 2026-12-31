@@ -2,7 +2,6 @@
 id: httg952p
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-30-wallpaper-of-the-week-seton-krosan-protector-2
 title: 'Wallpaper of the Week: Seton, Krosan Protector'
 published: '2004-07-30'
 column_slug: arcana

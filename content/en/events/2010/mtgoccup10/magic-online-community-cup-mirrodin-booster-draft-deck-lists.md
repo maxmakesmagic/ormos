@@ -2,7 +2,6 @@
 id: 9e6f4x82
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-mirrodin-booster-draft-deck-lists
 title: 'Magic Online Community Cup: Mirrodin Booster Draft Deck Lists'
 published: '2010-06-11'
 column_slug: null

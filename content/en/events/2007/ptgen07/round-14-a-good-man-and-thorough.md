@@ -2,7 +2,6 @@
 id: v6kcndrv
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-14-a-good-man-and-thorough
 title: 'Round 14: A Good Man, and Thorough'
 published: null
 column_slug: null

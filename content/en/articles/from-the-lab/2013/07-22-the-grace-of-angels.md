@@ -2,7 +2,6 @@
 id: 83ypytch
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/07-22-the-grace-of-angels
 title: The Grace of Angels
 published: '2013-07-22'
 column_slug: from-the-lab

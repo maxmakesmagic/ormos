@@ -2,7 +2,6 @@
 id: s6j2e6rk
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-16-results
 title: ROUND 16 RESULTS
 published: '2016-10-04'
 column_slug: null

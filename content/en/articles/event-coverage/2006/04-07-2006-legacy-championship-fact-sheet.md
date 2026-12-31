@@ -2,7 +2,6 @@
 id: dnkgtwqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-07-2006-legacy-championship-fact-sheet
 title: 2006 Legacy Championship Fact Sheet
 published: '2006-04-07'
 column_slug: event-coverage

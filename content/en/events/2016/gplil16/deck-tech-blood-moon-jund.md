@@ -2,7 +2,6 @@
 id: pmyfjkyd
 kind: event
 lang: en
-path: /en/events/2016/gplil16/deck-tech-blood-moon-jund
 title: 'Deck Tech: Blood Moon Jund'
 published: '2016-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fa6mgj6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-2-ruud-warmenhoven-vs-jesse-cornelissen
 title: 'Round 2: Ruud Warmenhoven vs Jesse Cornelissen'
 published: '2003-04-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fht8r464
 kind: event
 lang: it
-path: /it/events/2008/pthol08/final-standings
 title: Final Standings
 published: null
 column_slug: null

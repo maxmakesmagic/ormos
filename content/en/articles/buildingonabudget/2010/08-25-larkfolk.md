@@ -2,7 +2,6 @@
 id: ad83r41c
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/08-25-larkfolk
 title: Larkfolk
 published: '2010-08-25'
 column_slug: buildingonabudget

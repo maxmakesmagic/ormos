@@ -2,7 +2,6 @@
 id: eytfmvvt
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-4-pairings-3
 title: Round 4 Pairings
 published: null
 column_slug: null

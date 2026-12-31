@@ -2,7 +2,6 @@
 id: hhymrgm8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/08-21-classic-challenge-150598210
 title: 'Classic Challenge #150598210'
 published: '2010-08-21'
 column_slug: magic-online-results

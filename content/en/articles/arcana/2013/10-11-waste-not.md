@@ -2,7 +2,6 @@
 id: bggzbcnv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-11-waste-not
 title: Waste Not
 published: '2013-10-11'
 column_slug: arcana

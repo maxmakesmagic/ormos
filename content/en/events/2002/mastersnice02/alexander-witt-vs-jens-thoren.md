@@ -2,7 +2,6 @@
 id: pm8gk5m5
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/alexander-witt-vs-jens-thoren
 title: Alexander Witt vs. Jens Thoren
 published: null
 column_slug: null

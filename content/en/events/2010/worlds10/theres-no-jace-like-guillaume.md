@@ -2,7 +2,6 @@
 id: vza2zx9c
 kind: event
 lang: en
-path: /en/events/2010/worlds10/theres-no-jace-like-guillaume
 title: There's No Jace Like Guillaume
 published: '2010-12-11'
 column_slug: null

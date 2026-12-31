@@ -2,7 +2,6 @@
 id: j9hb5nee
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-2-pairings
 title: Grand Prix Kansas City Round 2 Pairings
 published: '2011-06-18'
 column_slug: null

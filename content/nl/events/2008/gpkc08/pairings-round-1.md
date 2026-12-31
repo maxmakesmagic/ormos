@@ -2,7 +2,6 @@
 id: 9vycvcvx
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/pairings-round-1
 title: Pairings Round 1
 published: '2008-10-18'
 column_slug: null

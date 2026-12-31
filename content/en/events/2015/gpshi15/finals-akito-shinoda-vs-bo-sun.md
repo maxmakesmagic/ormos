@@ -2,7 +2,6 @@
 id: 9etcdvtk
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/finals-akito-shinoda-vs-bo-sun
 title: 'FINALS: AKITO SHINODA VS. BO SUN'
 published: '2015-01-11'
 column_slug: null

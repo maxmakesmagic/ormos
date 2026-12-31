@@ -2,7 +2,6 @@
 id: a2b2ee83
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-8-green-standings
 title: Grand Prix-Florence Round 8 Green Standings
 published: '2010-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sxsac6fy
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-21-the-brothers-war-episode-3-sword-one
 title: 'The Brothers'' War | Episode 3: Sword One'
 published: '2022-10-21'
 column_slug: magic-story

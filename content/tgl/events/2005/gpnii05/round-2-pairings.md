@@ -2,7 +2,6 @@
 id: x1ak052m
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

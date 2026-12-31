@@ -2,7 +2,6 @@
 id: qh5tgb6e
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-10-a-skaab-by-any-other-flavor-text
 title: A Skaab by any Other Flavor (Text)
 published: '2015-08-10'
 column_slug: arcana

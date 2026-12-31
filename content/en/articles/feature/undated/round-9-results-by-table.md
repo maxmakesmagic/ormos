@@ -2,7 +2,6 @@
 id: 9naemadv
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-9-results-by-table
 title: Round 9 Results (by Table)
 published: null
 column_slug: feature

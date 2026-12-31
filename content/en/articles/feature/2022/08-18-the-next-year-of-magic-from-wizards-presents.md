@@ -2,7 +2,6 @@
 id: 9az8j3k4
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-18-the-next-year-of-magic-from-wizards-presents
 title: The Next Year of Magic from Wizards Presents
 published: '2022-08-18'
 column_slug: feature

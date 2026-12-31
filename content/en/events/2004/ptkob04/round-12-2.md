@@ -2,7 +2,6 @@
 id: k16f7bs4
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-12-2
 title: 'Round 12:'
 published: null
 column_slug: null

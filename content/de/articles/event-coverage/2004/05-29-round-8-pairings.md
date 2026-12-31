@@ -2,7 +2,6 @@
 id: 7a4vv90w
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/05-29-round-8-pairings
 title: Round 8 Pairings
 published: '2004-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sdhx9d22
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/grand-prix-vancouver-day-1-highlights
 title: Grand Prix Vancouver Day 1 Highlights
 published: '2017-02-18'
 column_slug: null

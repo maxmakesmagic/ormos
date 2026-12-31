@@ -2,7 +2,6 @@
 id: ytpbyd8g
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/08-22-the-island-of-lost-toys
 title: The Island of Lost Toys
 published: '2007-08-22'
 column_slug: onlinetech

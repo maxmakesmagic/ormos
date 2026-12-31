@@ -2,7 +2,6 @@
 id: zmxjjwf2
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/semifinal-eduardo-dos-santos-vieira-vs-nicolas-de-nicola
 title: 'SEMIFINAL: EDUARDO DOS SANTOS VIEIRA VS. NICOLAS DE NICOLA'
 published: '2014-11-02'
 column_slug: null

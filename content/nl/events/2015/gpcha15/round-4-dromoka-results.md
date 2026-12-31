@@ -2,7 +2,6 @@
 id: m5rs7z48
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-4-dromoka-results
 title: ROUND 4 DROMOKA RESULTS
 published: '2015-06-13'
 column_slug: null

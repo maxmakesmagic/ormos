@@ -2,7 +2,6 @@
 id: 9f6s324d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-france-nationals-round-14-pairings
 title: 'France Nationals: Round 14 Pairings'
 published: '2011-07-23'
 column_slug: event-coverage

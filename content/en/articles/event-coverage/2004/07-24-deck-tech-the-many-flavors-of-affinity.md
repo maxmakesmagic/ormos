@@ -2,7 +2,6 @@
 id: w5e6h7fv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-deck-tech-the-many-flavors-of-affinity
 title: 'Deck Tech: The Many Flavors of Affinity'
 published: '2004-07-24'
 column_slug: event-coverage

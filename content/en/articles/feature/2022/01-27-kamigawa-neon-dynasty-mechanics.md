@@ -2,7 +2,6 @@
 id: carc6hap
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-27-kamigawa-neon-dynasty-mechanics
 title: 'Kamigawa: Neon Dynasty Mechanics'
 published: '2022-01-27'
 column_slug: feature

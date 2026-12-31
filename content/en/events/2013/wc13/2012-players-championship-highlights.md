@@ -2,7 +2,6 @@
 id: 6rsn87cq
 kind: event
 lang: en
-path: /en/events/2013/wc13/2012-players-championship-highlights
 title: 2012 Players Championship Highlights
 published: '2013-07-31'
 column_slug: null

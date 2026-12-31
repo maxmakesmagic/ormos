@@ -2,7 +2,6 @@
 id: n012t4nm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-pairings-11
 title: Round 10 Pairings
 published: null
 column_slug: event-coverage

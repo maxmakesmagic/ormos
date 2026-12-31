@@ -2,7 +2,6 @@
 id: 58h00yn5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/10-26-follow-up-friday
 title: Follow-up Friday
 published: '2007-10-26'
 column_slug: theweekthatwas

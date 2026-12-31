@@ -2,7 +2,6 @@
 id: 56z47vd7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/06-09-pro-tour-nagoya-round-8-pairings
 title: Pro Tour Nagoya Round 8 Pairings
 published: '2011-06-09'
 column_slug: event-coverage

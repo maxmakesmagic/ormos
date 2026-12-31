@@ -2,7 +2,6 @@
 id: 4w5t0d2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-12-video-deck-tech-danube-blue-with-matej-zatlkaj
 title: 'Video Deck Tech: Danube Blue with Matej Zatlkaj'
 published: '2013-10-12'
 column_slug: event-coverage

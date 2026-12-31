@@ -2,7 +2,6 @@
 id: zkvppb1h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-finals-2002
 title: The Finals 2002レポート
 published: null
 column_slug: event-coverage

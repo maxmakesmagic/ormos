@@ -2,7 +2,6 @@
 id: e6xqa61s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-feature-match-round-3-mark-ziegner-vs-olle-rade
 title: 'Feature Match Round 3: Mark Ziegner vs. Olle Rade'
 published: '2003-11-22'
 column_slug: event-coverage

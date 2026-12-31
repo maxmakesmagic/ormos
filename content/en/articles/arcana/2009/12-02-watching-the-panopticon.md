@@ -2,7 +2,6 @@
 id: k378vnc0
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-02-watching-the-panopticon
 title: Watching the Panopticon
 published: '2009-12-02'
 column_slug: arcana

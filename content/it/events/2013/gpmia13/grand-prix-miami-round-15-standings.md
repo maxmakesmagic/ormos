@@ -2,7 +2,6 @@
 id: m7qbqwg8
 kind: event
 lang: it
-path: /it/events/2013/gpmia13/grand-prix-miami-round-15-standings
 title: Grand Prix Miami Round 15 Standings
 published: '2013-06-30'
 column_slug: null

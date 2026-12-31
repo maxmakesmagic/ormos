@@ -2,7 +2,6 @@
 id: 2pbs3hb0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-19-quiz-birds-in-magic
 title: 'Quiz: Birds in Magic'
 published: '2013-12-19'
 column_slug: daily-deck

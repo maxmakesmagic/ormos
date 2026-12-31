@@ -2,7 +2,6 @@
 id: 6gtq2515
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-video-deck-tech-mono-black-control-with-arjan-van-leeuwen
 title: 'Video Deck Tech: Mono-Black Control with Arjan Van Leeuwen'
 published: '2014-02-22'
 column_slug: daily-deck

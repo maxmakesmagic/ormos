@@ -2,7 +2,6 @@
 id: nn6799z8
 kind: event
 lang: en
-path: /en/events/2013/pittsburg13/grand-prix-pittsburgh-2013-trials
 title: Grand Prix Pittsburgh 2013 Trials
 published: null
 column_slug: null

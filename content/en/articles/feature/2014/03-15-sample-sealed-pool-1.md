@@ -2,7 +2,6 @@
 id: 4tbv9aap
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-sample-sealed-pool-1
 title: 'SAMPLE SEALED POOL #1'
 published: '2014-03-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rqwrehsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-19-theros-booster-box-promotion-locations
 title: Theros Booster Box Promotion Locations
 published: '2013-09-19'
 column_slug: event-coverage

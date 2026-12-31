@@ -2,7 +2,6 @@
 id: ejwj7cgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-01-round-11-results
 title: Round 11 Results
 published: '2007-04-01'
 column_slug: event-coverage

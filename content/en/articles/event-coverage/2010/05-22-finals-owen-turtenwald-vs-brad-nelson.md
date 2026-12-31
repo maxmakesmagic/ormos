@@ -2,7 +2,6 @@
 id: 3hpvyrh6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-finals-owen-turtenwald-vs-brad-nelson
 title: 'Finals: Owen Turtenwald vs Brad Nelson'
 published: '2010-05-22'
 column_slug: event-coverage

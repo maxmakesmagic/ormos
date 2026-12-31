@@ -2,7 +2,6 @@
 id: 598qk2b3
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-09-more-alpha-playtest-cards
 title: More Alpha Playtest Cards
 published: '2008-06-09'
 column_slug: arcana

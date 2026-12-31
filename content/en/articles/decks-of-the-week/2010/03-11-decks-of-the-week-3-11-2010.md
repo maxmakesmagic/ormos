@@ -2,7 +2,6 @@
 id: 2qx4fa28
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/03-11-decks-of-the-week-3-11-2010
 title: 'Decks of the Week: 3/11/2010'
 published: '2010-03-11'
 column_slug: decks-of-the-week

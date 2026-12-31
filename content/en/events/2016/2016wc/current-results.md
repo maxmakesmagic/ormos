@@ -2,7 +2,6 @@
 id: ccpqr0wv
 kind: event
 lang: en
-path: /en/events/2016/2016wc/current-results
 title: Current Results
 published: '2016-09-01'
 column_slug: null

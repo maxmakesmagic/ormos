@@ -2,7 +2,6 @@
 id: gqm0tej9
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-draft-2-china-vs-france
 title: 'Team Draft 2: China vs. France'
 published: null
 column_slug: null

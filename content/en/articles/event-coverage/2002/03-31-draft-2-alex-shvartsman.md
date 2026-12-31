@@ -2,7 +2,6 @@
 id: bkjbv7x2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-draft-2-alex-shvartsman
 title: 'Draft 2: Alex Shvartsman'
 published: '2002-03-31'
 column_slug: event-coverage

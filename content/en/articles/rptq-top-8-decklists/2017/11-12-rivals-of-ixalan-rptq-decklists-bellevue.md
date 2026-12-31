@@ -2,7 +2,6 @@
 id: r3gx9dd1
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-12-rivals-of-ixalan-rptq-decklists-bellevue
 title: Rivals of Ixalan RPTQ Decklists Bellevue
 published: '2017-11-12'
 column_slug: rptq-top-8-decklists

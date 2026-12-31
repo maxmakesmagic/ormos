@@ -2,7 +2,6 @@
 id: a3s0h6mq
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/pro-tour-philadelphia-artist-mike-sutfin
 title: Pro Tour Philadelphia Artist - Mike Sutfin
 published: null
 column_slug: null

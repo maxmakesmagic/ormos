@@ -2,7 +2,6 @@
 id: h8d3m49n
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-4-red-standings
 title: ROUND 4 RED STANDINGS
 published: '2015-08-15'
 column_slug: null

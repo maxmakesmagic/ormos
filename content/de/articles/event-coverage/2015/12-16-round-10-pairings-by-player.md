@@ -2,7 +2,6 @@
 id: gzbjn159
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-10-pairings-by-player
 title: Round 10 Pairings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

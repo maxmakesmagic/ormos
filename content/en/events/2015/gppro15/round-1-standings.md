@@ -2,7 +2,6 @@
 id: q3g93fmq
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-06-20'
 column_slug: null

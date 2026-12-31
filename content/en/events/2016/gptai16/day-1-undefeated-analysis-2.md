@@ -2,7 +2,6 @@
 id: jr06240b
 kind: event
 lang: en
-path: /en/events/2016/gptai16/day-1-undefeated-analysis-2
 title: Day 1 Undefeated Analysis
 published: '2016-06-25'
 column_slug: null

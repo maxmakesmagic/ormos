@@ -2,7 +2,6 @@
 id: z5qwegrt
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-04-wallpaper-of-the-week-strip-mine
 title: 'Wallpaper of the Week: Strip Mine'
 published: '2009-09-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: mbcsrra3
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-16-warhammer-40-000-commander-decklists
 title: Warhammer 40,000 Commander Decklists
 published: '2022-09-16'
 column_slug: announcements

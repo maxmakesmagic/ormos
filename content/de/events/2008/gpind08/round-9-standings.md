@@ -2,7 +2,6 @@
 id: j0g9ndd8
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mm21bzks
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

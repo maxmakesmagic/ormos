@@ -2,7 +2,6 @@
 id: 1swr5zs7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/09-04-blast-from-the-past
 title: Blast from the Past
 published: '2006-09-04'
 column_slug: makingmagic

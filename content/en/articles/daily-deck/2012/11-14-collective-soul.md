@@ -2,7 +2,6 @@
 id: re19pz97
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-14-collective-soul
 title: Collective Soul
 published: '2012-11-14'
 column_slug: daily-deck

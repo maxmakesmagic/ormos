@@ -2,7 +2,6 @@
 id: arw7nmsh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/08-19-the-beast
 title: The Beast
 published: '2014-08-19'
 column_slug: seriousfun

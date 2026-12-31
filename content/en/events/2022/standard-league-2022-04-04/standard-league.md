@@ -2,7 +2,6 @@
 id: jczrmchq
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-04-04/standard-league
 title: Standard League
 published: '2022-04-04'
 column_slug: null

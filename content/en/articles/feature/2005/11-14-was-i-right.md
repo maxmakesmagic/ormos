@@ -2,7 +2,6 @@
 id: s73j0wy2
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-14-was-i-right
 title: Was I Right?
 published: '2005-11-14'
 column_slug: feature

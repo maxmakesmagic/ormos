@@ -2,7 +2,6 @@
 id: jd28nrm6
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

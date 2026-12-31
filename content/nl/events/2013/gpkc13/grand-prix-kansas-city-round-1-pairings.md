@@ -2,7 +2,6 @@
 id: 7a10acz3
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-1-pairings
 title: Grand Prix Kansas City Round 1 Pairings
 published: '2013-07-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02fghphe
 kind: event
 lang: en
-path: /en/events/2019/legacy-mcq-2019-04-07/legacy-mcq
 title: Legacy MCQ
 published: '2019-04-07'
 column_slug: null

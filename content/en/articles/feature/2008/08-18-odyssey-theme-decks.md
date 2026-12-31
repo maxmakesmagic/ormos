@@ -2,7 +2,6 @@
 id: 0t1v1jzm
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-odyssey-theme-decks
 title: Odyssey Theme Decks
 published: '2008-08-18'
 column_slug: feature

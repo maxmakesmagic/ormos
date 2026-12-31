@@ -2,7 +2,6 @@
 id: ts34bt6b
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

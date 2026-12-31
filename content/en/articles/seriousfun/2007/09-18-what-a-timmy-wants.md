@@ -2,7 +2,6 @@
 id: h0k44ays
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/09-18-what-a-timmy-wants
 title: What a Timmy Wants
 published: '2007-09-18'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: q9dpxde5
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-15-results
 title: Round 15 Results
 published: '2018-07-26'
 column_slug: null

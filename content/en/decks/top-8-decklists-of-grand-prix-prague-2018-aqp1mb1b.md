@@ -2,7 +2,6 @@
 id: aqp1mb1b
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-prague-2018-aqp1mb1b
 title: Top 8 Decklists of Grand Prix Prague 2018
 published: 2018-08-26
 event_code: null

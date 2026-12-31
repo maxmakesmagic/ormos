@@ -2,7 +2,6 @@
 id: 6jjth68f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tanii-monogatari-rule-hamamatsu
 title: Tanii Monogatari Rule Hamamatsu!
 published: null
 column_slug: event-coverage

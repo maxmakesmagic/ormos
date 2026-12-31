@@ -2,7 +2,6 @@
 id: pgjpz7es
 kind: event
 lang: en
-path: /en/events/2004/gphk04/finals
 title: 'Finals:'
 published: null
 column_slug: null

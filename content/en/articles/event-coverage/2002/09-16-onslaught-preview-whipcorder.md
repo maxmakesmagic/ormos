@@ -2,7 +2,6 @@
 id: 6xv0t56s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-16-onslaught-preview-whipcorder
 title: 'Onslaught Preview: Whipcorder'
 published: '2002-09-16'
 column_slug: event-coverage

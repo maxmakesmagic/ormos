@@ -2,7 +2,6 @@
 id: fgxb7aw0
 kind: event
 lang: nob
-path: /nob/events/2010/gpnas10/grand-prix-nashville-round-10-blue-results
 title: Grand Prix-Nashville Round 10 Blue Results
 published: '2010-11-20'
 column_slug: null

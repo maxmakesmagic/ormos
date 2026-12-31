@@ -2,7 +2,6 @@
 id: f2vpszy6
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/07-27-grand-prix-calgary-round-1-pairings
 title: Grand Prix Calgary Round 1 Pairings
 published: '2013-07-27'
 column_slug: event-coverage

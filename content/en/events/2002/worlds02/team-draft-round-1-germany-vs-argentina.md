@@ -2,7 +2,6 @@
 id: qaczqm79
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-draft-round-1-germany-vs-argentina
 title: 'Team Draft Round 1: Germany vs. Argentina'
 published: null
 column_slug: null

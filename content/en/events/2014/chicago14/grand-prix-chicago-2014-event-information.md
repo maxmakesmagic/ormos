@@ -2,7 +2,6 @@
 id: ej0kdn7s
 kind: event
 lang: en
-path: /en/events/2014/chicago14/grand-prix-chicago-2014-event-information
 title: Grand Prix Chicago 2014 Event Information
 published: null
 column_slug: null

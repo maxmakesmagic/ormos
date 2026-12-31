@@ -2,7 +2,6 @@
 id: thmk3xny
 kind: deck
 lang: en
-path: /en/decks/mol575435-thmk3xny
 title: Magic Online Premier Event Top 8 Decklists (mol575435)
 published: null
 event_code: null

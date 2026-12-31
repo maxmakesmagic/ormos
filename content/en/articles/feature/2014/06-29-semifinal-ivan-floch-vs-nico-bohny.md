@@ -2,7 +2,6 @@
 id: xpxgb3hh
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-semifinal-ivan-floch-vs-nico-bohny
 title: 'Semifinal: Ivan Floch vs. Nico Bohny'
 published: '2014-06-29'
 column_slug: feature

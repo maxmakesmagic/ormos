@@ -2,7 +2,6 @@
 id: 4ztf667n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-satoshi-nakamura-vs-youichirou-yamakawa
 title: 'Round 7 Feature Match: Satoshi Nakamura vs. Youichirou Yamakawa'
 published: '2015-12-16'
 column_slug: event-coverage

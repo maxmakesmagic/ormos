@@ -2,7 +2,6 @@
 id: n62n2jky
 kind: event
 lang: en
-path: /en/events/2004/mi04/invitational-grand-prize-card-submissions
 title: Invitational Grand Prize Card Submissions
 published: null
 column_slug: null

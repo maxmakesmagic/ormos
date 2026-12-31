@@ -2,7 +2,6 @@
 id: 6tj0z2pm
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-20-masterful
 title: Masterful
 published: '2017-11-20'
 column_slug: card-preview

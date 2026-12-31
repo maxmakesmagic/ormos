@@ -2,7 +2,6 @@
 id: 1pbs6zhy
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

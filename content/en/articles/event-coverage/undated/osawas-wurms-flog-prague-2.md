@@ -2,7 +2,6 @@
 id: rbjfy4q1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/osawas-wurms-flog-prague-2
 title: Osawa’s Wurms Flog Prague
 published: null
 column_slug: event-coverage

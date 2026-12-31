@@ -2,7 +2,6 @@
 id: 6wt2n9c8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-1-pairings-blue-bracket
 title: 'Round 1: Pairings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

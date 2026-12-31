@@ -2,7 +2,6 @@
 id: h69sy9j1
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/2016-and-2017-premier-play-updates-announced-at-ptsoi
 title: 2016 and 2017 Premier Play Updates Announced at PTSOI
 published: '2016-04-24'
 column_slug: null

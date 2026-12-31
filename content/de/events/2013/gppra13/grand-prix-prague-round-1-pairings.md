@@ -2,7 +2,6 @@
 id: pp9dzc7x
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-1-pairings
 title: Grand Prix Prague Round 1 Pairings
 published: '2013-08-31'
 column_slug: null

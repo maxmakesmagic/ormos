@@ -2,7 +2,6 @@
 id: t9nndz3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dex-army-2016-17-team-series
 title: DEX ARMY | 2016-17 Team Series
 published: null
 column_slug: event-coverage

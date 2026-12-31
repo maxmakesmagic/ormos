@@ -2,7 +2,6 @@
 id: 7658sqsc
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-11-draft-bottom-set-vs-original-slackers
 title: 'Round 11 Draft: Bottom Set vs. Original Slackers'
 published: null
 column_slug: null

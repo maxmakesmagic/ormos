@@ -2,7 +2,6 @@
 id: 8qndv442
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-03-question-mark-mondays-question
 title: Question Mark - Monday's Question
 published: '2002-06-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6k7jn7a0
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-saturday-12-15-p-m
 title: Saturday, 12:15 p.m.
 published: '2014-02-08'
 column_slug: feature

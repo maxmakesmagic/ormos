@@ -2,7 +2,6 @@
 id: jh60z58q
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-pardon-the-imposition
 title: Pardon the Imposition…
 published: '2013-09-19'
 column_slug: feature

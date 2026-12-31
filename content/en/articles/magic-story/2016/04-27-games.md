@@ -2,7 +2,6 @@
 id: msgpak5p
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/04-27-games
 title: Games
 published: '2016-04-27'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 5dnxav93
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-02-07'
 column_slug: null

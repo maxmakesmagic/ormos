@@ -2,7 +2,6 @@
 id: 25kz8pka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-2-pairings
 title: Round 2 Pairings
 published: '2002-09-07'
 column_slug: event-coverage

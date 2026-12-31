@@ -2,7 +2,6 @@
 id: cdwyj0bf
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-14-world-records
 title: World Records
 published: '2011-09-14'
 column_slug: arcana

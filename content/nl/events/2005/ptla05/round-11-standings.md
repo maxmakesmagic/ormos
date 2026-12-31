@@ -2,7 +2,6 @@
 id: eftarczd
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

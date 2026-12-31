@@ -2,7 +2,6 @@
 id: d0qw5gvd
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/semfinals-morgan-douglass-vs-jeff-cunningham
 title: 'Semfinals: Morgan Douglass vs. Jeff Cunningham'
 published: null
 column_slug: null

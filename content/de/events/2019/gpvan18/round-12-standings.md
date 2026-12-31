@@ -2,7 +2,6 @@
 id: v9vskymk
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-12-standings
 title: Round 12 Standings
 published: '2018-12-28'
 column_slug: null

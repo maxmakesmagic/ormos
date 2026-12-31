@@ -2,7 +2,6 @@
 id: rqygr1jq
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-23-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-08-23'
 column_slug: feature

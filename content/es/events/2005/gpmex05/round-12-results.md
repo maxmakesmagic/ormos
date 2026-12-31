@@ -2,7 +2,6 @@
 id: fvhe7yys
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

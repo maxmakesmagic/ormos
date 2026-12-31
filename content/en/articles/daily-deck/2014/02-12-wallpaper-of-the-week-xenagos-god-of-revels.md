@@ -2,7 +2,6 @@
 id: bv94mrgq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-12-wallpaper-of-the-week-xenagos-god-of-revels
 title: 'Wallpaper of the Week: Xenagos, God of Revels'
 published: '2014-02-12'
 column_slug: daily-deck

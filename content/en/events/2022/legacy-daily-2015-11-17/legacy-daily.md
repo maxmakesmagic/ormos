@@ -2,7 +2,6 @@
 id: wt836t4j
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-11-17/legacy-daily
 title: Legacy Daily
 published: '2015-11-17'
 column_slug: null

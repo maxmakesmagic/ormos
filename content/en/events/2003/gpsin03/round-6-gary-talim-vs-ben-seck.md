@@ -2,7 +2,6 @@
 id: qsvrw143
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-6-gary-talim-vs-ben-seck
 title: 'Round 6: Gary Talim vs. Ben Seck'
 published: null
 column_slug: null

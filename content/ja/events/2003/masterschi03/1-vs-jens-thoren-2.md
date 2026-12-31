@@ -2,7 +2,6 @@
 id: 87crd5vn
 kind: event
 lang: ja
-path: /ja/events/2003/masterschi03/1-vs-jens-thoren-2
 title: 'ラウンド 1: 岡本尋 vs. Jens Thoren'
 published: null
 column_slug: null

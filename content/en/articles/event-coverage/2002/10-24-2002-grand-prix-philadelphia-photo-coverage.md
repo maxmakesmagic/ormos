@@ -2,7 +2,6 @@
 id: 9jts4pw4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-24-2002-grand-prix-philadelphia-photo-coverage
 title: 2002 Grand Prix Philadelphia Photo Coverage
 published: '2002-10-24'
 column_slug: event-coverage

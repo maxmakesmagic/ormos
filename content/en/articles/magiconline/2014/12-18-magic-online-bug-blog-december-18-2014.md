@@ -2,7 +2,6 @@
 id: m0gx0jdq
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-18-magic-online-bug-blog-december-18-2014
 title: Magic Online Bug Blog December 18, 2014
 published: '2014-12-18'
 column_slug: magiconline

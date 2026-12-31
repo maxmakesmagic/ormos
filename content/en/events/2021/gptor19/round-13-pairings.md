@@ -2,7 +2,6 @@
 id: qftkmcjq
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-13-pairings
 title: Round 13 Pairings
 published: '2019-02-07'
 column_slug: null

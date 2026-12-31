@@ -2,7 +2,6 @@
 id: 2a9y4z2t
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-29-blue-threshold
 title: Blue Threshold
 published: '2002-01-29'
 column_slug: arcana

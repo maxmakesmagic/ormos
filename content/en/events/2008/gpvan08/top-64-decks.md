@@ -2,7 +2,6 @@
 id: a744vs22
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/top-64-decks
 title: Top 64 Decks
 published: null
 column_slug: null

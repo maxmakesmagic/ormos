@@ -2,7 +2,6 @@
 id: 24c2nedg
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/24c2nedg
 title: Untitled document
 published: null
 column_slug: null

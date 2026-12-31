@@ -2,7 +2,6 @@
 id: bh3j3a9e
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-draft-2-germany-vs-the-netherlands
 title: 'Team Draft 2: Germany vs. The Netherlands'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 72jc1jg4
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-12-feature-match-josh-ravitz-vs-sean-vandover
 title: 'Round 12 Feature Match: Josh Ravitz vs. Sean Vandover'
 published: null
 column_slug: null

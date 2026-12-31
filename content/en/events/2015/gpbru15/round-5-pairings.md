@@ -2,7 +2,6 @@
 id: 425sxem7
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-11-15'
 column_slug: null

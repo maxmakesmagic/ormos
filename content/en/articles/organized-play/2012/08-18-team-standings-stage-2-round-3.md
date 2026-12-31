@@ -2,7 +2,6 @@
 id: b0v5qpsa
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-team-standings-stage-2-round-3
 title: Team Standings Stage 2 Round 3
 published: '2012-08-18'
 column_slug: organized-play

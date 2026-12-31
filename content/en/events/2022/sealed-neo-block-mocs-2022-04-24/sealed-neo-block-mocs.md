@@ -2,7 +2,6 @@
 id: jw63d0rk
 kind: event
 lang: en
-path: /en/events/2022/sealed-neo-block-mocs-2022-04-24/sealed-neo-block-mocs
 title: Sealed NEO Block MOCS
 published: '2022-04-24'
 column_slug: null

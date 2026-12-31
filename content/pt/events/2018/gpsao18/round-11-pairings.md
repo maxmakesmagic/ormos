@@ -2,7 +2,6 @@
 id: x5ef1hjb
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-07-05'
 column_slug: null

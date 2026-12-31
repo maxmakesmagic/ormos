@@ -2,7 +2,6 @@
 id: bh5dgy0a
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-17-vintage-super-league-episode-7
 title: Vintage Super League Episode 7
 published: '2015-03-17'
 column_slug: magiconline

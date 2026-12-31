@@ -2,7 +2,6 @@
 id: 8vfnzrs9
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/the-flores-file-the-dust-clears
 title: 'The Flores File: "The Dust Clears"'
 published: null
 column_slug: null

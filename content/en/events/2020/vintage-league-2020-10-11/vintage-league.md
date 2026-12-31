@@ -2,7 +2,6 @@
 id: 0mv4sap5
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-10-11/vintage-league
 title: Vintage League
 published: '2020-10-11'
 column_slug: null

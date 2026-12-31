@@ -2,7 +2,6 @@
 id: 1njzecgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-8-results
 title: Grand Prix Detroit 05 - Round 8 Results
 published: '2005-04-23'
 column_slug: event-coverage

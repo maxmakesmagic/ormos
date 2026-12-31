@@ -2,7 +2,6 @@
 id: 55ak69e8
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-11-urzas-legacy-release-events
 title: Urza's Legacy Release Events
 published: '2010-06-11'
 column_slug: magiconline

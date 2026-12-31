@@ -2,7 +2,6 @@
 id: 16skp8z5
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-4-results-blue-bracket
 title: Round 4 Results (Blue Bracket)
 published: null
 column_slug: null

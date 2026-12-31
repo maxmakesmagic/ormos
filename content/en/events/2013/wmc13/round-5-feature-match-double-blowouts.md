@@ -2,7 +2,6 @@
 id: wf3xk8y0
 kind: event
 lang: en
-path: /en/events/2013/wmc13/round-5-feature-match-double-blowouts
 title: 'Round 5 Feature Match: Double Blowouts'
 published: '2013-08-02'
 column_slug: null

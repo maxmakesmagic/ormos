@@ -2,7 +2,6 @@
 id: ge1vdbaf
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/12-24-battle-for-zendikar-story-summary
 title: Battle for Zendikar Story Summary
 published: '2015-12-24'
 column_slug: magic-story

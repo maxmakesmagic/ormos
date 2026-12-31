@@ -2,7 +2,6 @@
 id: khkv3btg
 kind: event
 lang: dan
-path: /dan/events/2015/gpveg15-2/jace-round-5-results
 title: JACE ROUND 5 RESULTS
 published: '2015-05-30'
 column_slug: null

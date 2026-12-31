@@ -2,7 +2,6 @@
 id: tv2e6zv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-10-team-standings
 title: Round 10 Team Standings
 published: '2005-12-01'
 column_slug: event-coverage

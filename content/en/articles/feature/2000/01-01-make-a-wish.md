@@ -2,7 +2,6 @@
 id: ed70vkc7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-make-a-wish
 title: Make A Wish
 published: '2000-01-01'
 column_slug: feature

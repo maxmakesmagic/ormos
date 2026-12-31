@@ -2,7 +2,6 @@
 id: 37jwpgbm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-mexico-city-2015
 title: GRAND PRIX MEXICO CITY 2015
 published: null
 column_slug: event-coverage

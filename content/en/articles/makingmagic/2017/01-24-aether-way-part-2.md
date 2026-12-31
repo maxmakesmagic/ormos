@@ -2,7 +2,6 @@
 id: zrca55x6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/01-24-aether-way-part-2
 title: Aether Way, Part 2
 published: '2017-01-24'
 column_slug: makingmagic

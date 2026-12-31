@@ -2,7 +2,6 @@
 id: fqs8r0td
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-10-results-4
 title: Round 10 Results
 published: null
 column_slug: null

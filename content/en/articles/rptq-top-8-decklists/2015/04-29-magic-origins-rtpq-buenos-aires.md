@@ -2,7 +2,6 @@
 id: m7ydsnzh
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-buenos-aires
 title: Magic Origins RTPQ Buenos Aires
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

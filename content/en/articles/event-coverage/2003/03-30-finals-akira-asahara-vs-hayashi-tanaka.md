@@ -2,7 +2,6 @@
 id: s9pfd810
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-finals-akira-asahara-vs-hayashi-tanaka
 title: 'Finals: Akira Asahara vs. Hayashi Tanaka'
 published: '2003-03-30'
 column_slug: event-coverage

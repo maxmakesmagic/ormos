@@ -2,7 +2,6 @@
 id: ggt2j7v5
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

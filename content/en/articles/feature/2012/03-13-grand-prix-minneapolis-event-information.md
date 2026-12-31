@@ -2,7 +2,6 @@
 id: cpm59av4
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-13-grand-prix-minneapolis-event-information
 title: Grand Prix Minneapolis Event Information
 published: '2012-03-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ds7j36av
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-andre-konstanczer-germany-vs-nicolas-labarre-france
 title: 'Round 9: Andre Konstanczer (Germany) vs. Nicolas Labarre (France)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: acxwtddf
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-12-draft-simulator-1-12-2009
 title: 'Draft Simulator: 1/12/2009'
 published: '2009-01-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q3cq2sn7
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

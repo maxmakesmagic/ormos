@@ -2,7 +2,6 @@
 id: dp18cw4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-cool-plays
 title: Cool Plays
 published: '2002-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6ge9t61g
 kind: deck
 lang: en
-path: /en/decks/undefeated-decks-from-gp-warsaws-first-draft-6ge9t61g
 title: Undefeated Decks from GP Warsaw's First Draft
 published: 2018-11-25
 event_code: null

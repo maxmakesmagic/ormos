@@ -2,7 +2,6 @@
 id: a1vsek7a
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-12-wizards-of-the-coast-invitational
 title: Wizards of the Coast Invitational
 published: '2003-02-12'
 column_slug: feature

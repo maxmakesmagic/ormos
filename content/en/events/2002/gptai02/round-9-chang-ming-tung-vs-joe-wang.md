@@ -2,7 +2,6 @@
 id: q9k8zh44
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-9-chang-ming-tung-vs-joe-wang
 title: 'Round 9: Chang Ming Tung vs. Joe Wang'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: apkr3ww9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-quarterfinals-hugo-araiza-vs-emanuel-duering-espanol
 title: 'Quarterfinals: Hugo Araiza vs. Emanuel Duering (Espanol)'
 published: '2015-12-16'
 column_slug: event-coverage

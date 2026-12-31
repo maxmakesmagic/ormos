@@ -2,7 +2,6 @@
 id: 4vyjm9nq
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/5-bob-maher-vs-kai-budde
 title: 'ラウンド 5: Bob Maher vs. Kai Budde'
 published: null
 column_slug: null

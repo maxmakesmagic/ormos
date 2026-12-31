@@ -2,7 +2,6 @@
 id: kaprr8y4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/10-27-grand-prix-antwerp-2013-round-14-results
 title: Grand Prix Antwerp 2013 Round 14 Results
 published: '2013-10-27'
 column_slug: event-coverage

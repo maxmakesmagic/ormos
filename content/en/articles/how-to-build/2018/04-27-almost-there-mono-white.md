@@ -2,7 +2,6 @@
 id: 8hfegf6j
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/04-27-almost-there-mono-white
 title: 'Almost There: Mono-White'
 published: '2018-04-27'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: mgpsdazn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinals-antoine-ruel-france-vs-rui-mariani-rodrigues-portugal
 title: 'Quarterfinals: Antoine Ruel (France) vs. Rui Mariani Rodrigues (Portugal)'
 published: '2015-12-16'
 column_slug: event-coverage

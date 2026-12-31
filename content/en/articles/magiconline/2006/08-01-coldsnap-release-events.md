@@ -2,7 +2,6 @@
 id: ejqadjw5
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/08-01-coldsnap-release-events
 title: Coldsnap Release Events
 published: '2006-08-01'
 column_slug: magiconline

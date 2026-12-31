@@ -2,7 +2,6 @@
 id: y802zkga
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-09-vampires
 title: Vampires
 published: '2010-11-09'
 column_slug: daily-deck

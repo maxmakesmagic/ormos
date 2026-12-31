@@ -2,7 +2,6 @@
 id: ww6wnrxz
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-4-standings
 title: Round 4 Standings
 published: '2013-11-30'
 column_slug: event-coverage

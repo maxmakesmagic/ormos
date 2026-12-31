@@ -2,7 +2,6 @@
 id: zasxmz9c
 kind: event
 lang: it
-path: /it/events/2015/gppra15/final-standings
 title: Final Standings
 published: '2015-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9j8kdfdm
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-10-28'
 column_slug: null

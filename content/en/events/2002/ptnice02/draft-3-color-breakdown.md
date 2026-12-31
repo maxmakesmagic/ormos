@@ -2,7 +2,6 @@
 id: tnmm2a96
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-3-color-breakdown
 title: Draft 3 Color Breakdown
 published: null
 column_slug: null

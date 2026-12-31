@@ -2,7 +2,6 @@
 id: zz11knsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-26-feature-match-round-4
 title: 'Feature Match: Round 4'
 published: '2005-02-26'
 column_slug: event-coverage

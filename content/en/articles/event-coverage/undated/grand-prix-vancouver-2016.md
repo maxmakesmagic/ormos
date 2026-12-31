@@ -2,7 +2,6 @@
 id: 8f3yrvye
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vancouver-2016
 title: GRAND PRIX VANCOUVER 2016
 published: null
 column_slug: event-coverage

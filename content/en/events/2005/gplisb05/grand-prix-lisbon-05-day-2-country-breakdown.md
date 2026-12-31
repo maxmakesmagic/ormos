@@ -2,7 +2,6 @@
 id: qhstc8a0
 kind: event
 lang: en
-path: /en/events/2005/gplisb05/grand-prix-lisbon-05-day-2-country-breakdown
 title: Grand Prix Lisbon 05 - Day 2 Country Breakdown
 published: null
 column_slug: null

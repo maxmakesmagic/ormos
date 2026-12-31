@@ -2,7 +2,6 @@
 id: xg0yt1fq
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-country-breakdown-day-1
 title: 'Pro Tour–Honolulu Country Breakdown: Day 1'
 published: '2009-06-05'
 column_slug: null

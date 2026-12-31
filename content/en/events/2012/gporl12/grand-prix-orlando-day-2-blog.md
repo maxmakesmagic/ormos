@@ -2,7 +2,6 @@
 id: 5hgz2heq
 kind: event
 lang: en
-path: /en/events/2012/gporl12/grand-prix-orlando-day-2-blog
 title: Grand Prix Orlando Day 2 Blog
 published: '2012-01-14'
 column_slug: null

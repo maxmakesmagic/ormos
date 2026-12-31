@@ -2,7 +2,6 @@
 id: erkrqf1j
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-2011-china-nationals-fact-sheet
 title: 2011 China Nationals Fact Sheet
 published: '2009-05-13'
 column_slug: feature

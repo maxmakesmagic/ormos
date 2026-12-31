@@ -2,7 +2,6 @@
 id: v1rv0gvw
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-3-pairings-5
 title: Round 3 Pairings
 published: null
 column_slug: null

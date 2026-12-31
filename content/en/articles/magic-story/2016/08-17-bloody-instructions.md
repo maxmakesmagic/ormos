@@ -2,7 +2,6 @@
 id: ryqr6w3a
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-17-bloody-instructions
 title: Bloody Instructions
 published: '2016-08-17'
 column_slug: magic-story

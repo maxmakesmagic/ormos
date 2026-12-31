@@ -2,7 +2,6 @@
 id: m5hf05pv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-second-draft-bram-snepvangers-and-olivier-ruel
 title: 'Second Draft: Bram Snepvangers and Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

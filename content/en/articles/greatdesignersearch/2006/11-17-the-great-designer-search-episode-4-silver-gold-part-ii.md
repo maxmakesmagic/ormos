@@ -2,7 +2,6 @@
 id: rzsp1c76
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/11-17-the-great-designer-search-episode-4-silver-gold-part-ii
 title: 'The Great Designer Search Episode #4 "Silver & Gold", Part II'
 published: '2006-11-17'
 column_slug: greatdesignersearch

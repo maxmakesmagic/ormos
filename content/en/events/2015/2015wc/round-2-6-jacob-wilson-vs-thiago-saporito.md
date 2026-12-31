@@ -2,7 +2,6 @@
 id: e04vx6gg
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-2-6-jacob-wilson-vs-thiago-saporito
 title: 'Round 2: (6) Jacob Wilson vs. Thiago Saporito'
 published: '2015-08-27'
 column_slug: null

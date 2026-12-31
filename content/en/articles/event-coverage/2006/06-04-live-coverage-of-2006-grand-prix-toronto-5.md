@@ -2,7 +2,6 @@
 id: wqre2gpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-04-live-coverage-of-2006-grand-prix-toronto-5
 title: Live Coverage of 2006 Grand Prix-Toronto
 published: '2006-06-04'
 column_slug: event-coverage

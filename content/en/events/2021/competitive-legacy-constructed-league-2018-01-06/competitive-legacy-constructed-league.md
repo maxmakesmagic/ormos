@@ -2,7 +2,6 @@
 id: phmzsfpw
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2018-01-06/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-01-06'
 column_slug: null

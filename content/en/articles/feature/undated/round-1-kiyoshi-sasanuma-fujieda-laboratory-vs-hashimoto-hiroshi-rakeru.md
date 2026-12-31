@@ -2,7 +2,6 @@
 id: 1zynej59
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-kiyoshi-sasanuma-fujieda-laboratory-vs-hashimoto-hiroshi-rakeru
 title: 'Round 1: Kiyoshi Sasanuma (Fujieda Laboratory) vs. Hashimoto Hiroshi (Rakeru)'
 published: null
 column_slug: feature

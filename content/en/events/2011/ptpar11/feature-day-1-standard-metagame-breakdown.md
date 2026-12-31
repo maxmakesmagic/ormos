@@ -2,7 +2,6 @@
 id: ecvrvz2t
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-day-1-standard-metagame-breakdown
 title: 'Feature: Day 1 Standard Metagame Breakdown'
 published: '2011-02-10'
 column_slug: null

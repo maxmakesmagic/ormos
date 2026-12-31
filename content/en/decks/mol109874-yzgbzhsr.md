@@ -2,7 +2,6 @@
 id: yzgbzhsr
 kind: deck
 lang: en
-path: /en/decks/mol109874-yzgbzhsr
 title: Magic Online Premier Event Top 8 Decklists (mol109874)
 published: null
 event_code: null

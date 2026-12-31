@@ -2,7 +2,6 @@
 id: ythvsrqd
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-04-modern-horizons-2-prerelease-primer
 title: Modern Horizons 2 Prerelease Primer
 published: '2021-06-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a5g0x04y
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/fact-sheet-grand-prix-sydney-2017
 title: FACT SHEET GRAND PRIX SYDNEY 2017
 published: null
 column_slug: null

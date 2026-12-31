@@ -2,7 +2,6 @@
 id: xkz825dg
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-11-03'
 column_slug: null

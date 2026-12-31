@@ -2,7 +2,6 @@
 id: 61kvh2qt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-17-magic-at-pax-prime
 title: Magic at PAX Prime
 published: '2011-08-17'
 column_slug: arcana

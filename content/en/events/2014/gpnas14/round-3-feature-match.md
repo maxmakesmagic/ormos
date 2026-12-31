@@ -2,7 +2,6 @@
 id: stc3semc
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-3-feature-match
 title: ROUND 3 FEATURE MATCH
 published: '2014-11-01'
 column_slug: null

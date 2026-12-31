@@ -2,7 +2,6 @@
 id: t6fpr1jq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-1-christoph-lippert
 title: 'Draft 1: Christoph Lippert'
 published: '2002-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 95ebft3h
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-15-try-out-heroes-of-dominaria-before-official-release
 title: Try Out Heroes of Dominaria Before Official Release!
 published: '2018-05-15'
 column_slug: feature

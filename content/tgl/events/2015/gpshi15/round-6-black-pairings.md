@@ -2,7 +2,6 @@
 id: mv2jbmqv
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-6-black-pairings
 title: ROUND 6 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

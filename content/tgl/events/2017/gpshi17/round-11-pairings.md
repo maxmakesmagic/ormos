@@ -2,7 +2,6 @@
 id: a5frxpvw
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rd8x1ecy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/11-07-rev-your-engine
 title: Rev Your Engine
 published: '2002-11-07'
 column_slug: houseofcards

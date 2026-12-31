@@ -2,7 +2,6 @@
 id: da23hbpc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/11-01-the-power-of-passion
 title: The Power of Passion
 published: '2010-11-01'
 column_slug: makingmagic

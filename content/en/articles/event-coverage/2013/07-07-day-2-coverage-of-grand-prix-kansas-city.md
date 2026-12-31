@@ -2,7 +2,6 @@
 id: vvq7meam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-07-day-2-coverage-of-grand-prix-kansas-city
 title: Day 2 Coverage of Grand Prix Kansas City
 published: '2013-07-07'
 column_slug: event-coverage

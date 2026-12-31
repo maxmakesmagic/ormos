@@ -2,7 +2,6 @@
 id: 7gb5kvg7
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-13-pairings
 title: Grand Prix Beijing Round 13 Pairings
 published: '2013-05-12'
 column_slug: null

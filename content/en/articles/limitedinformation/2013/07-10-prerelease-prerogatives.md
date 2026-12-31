@@ -2,7 +2,6 @@
 id: t2bpr9dh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/07-10-prerelease-prerogatives
 title: Prerelease Prerogatives
 published: '2013-07-10'
 column_slug: limitedinformation

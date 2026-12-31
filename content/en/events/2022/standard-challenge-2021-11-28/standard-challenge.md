@@ -2,7 +2,6 @@
 id: fhqzc11d
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-11-28/standard-challenge
 title: Standard Challenge
 published: '2021-11-28'
 column_slug: null

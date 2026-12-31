@@ -2,7 +2,6 @@
 id: bbay1tkw
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-4-results
 title: Round 4 Results
 published: '2018-05-04'
 column_slug: null

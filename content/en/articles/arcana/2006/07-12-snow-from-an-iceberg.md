@@ -2,7 +2,6 @@
 id: 85286ncp
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-12-snow-from-an-iceberg
 title: Snow from an Iceberg
 published: '2006-07-12'
 column_slug: arcana

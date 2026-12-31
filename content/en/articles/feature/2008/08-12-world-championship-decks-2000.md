@@ -2,7 +2,6 @@
 id: gak0a3hv
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-world-championship-decks-2000
 title: World Championship Decks 2000
 published: '2008-08-12'
 column_slug: feature

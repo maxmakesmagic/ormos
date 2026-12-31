@@ -2,7 +2,6 @@
 id: vhnc7mnf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/07-02-magic-and-poker
 title: Magic and Poker
 published: '2004-07-02'
 column_slug: latestdevelopments

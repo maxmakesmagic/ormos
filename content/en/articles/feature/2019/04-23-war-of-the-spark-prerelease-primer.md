@@ -2,7 +2,6 @@
 id: wexegt9k
 kind: article
 lang: en
-path: /en/articles/feature/2019/04-23-war-of-the-spark-prerelease-primer
 title: War of the Spark Prerelease Primer
 published: '2019-04-23'
 column_slug: feature

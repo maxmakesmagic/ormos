@@ -2,7 +2,6 @@
 id: 70t7a1z5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/08-18-gen-con
 title: Gen Con
 published: '2015-08-18'
 column_slug: seriousfun

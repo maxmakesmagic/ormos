@@ -2,7 +2,6 @@
 id: rh75y236
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-manuel-bevand-france-vs-andre-konstanczer-germany
 title: 'Round 1: Manuel Bevand (France) vs Andre Konstanczer (Germany)'
 published: '2000-01-01'
 column_slug: feature

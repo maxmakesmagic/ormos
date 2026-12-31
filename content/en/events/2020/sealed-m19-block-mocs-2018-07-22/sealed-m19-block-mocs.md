@@ -2,7 +2,6 @@
 id: 7av469j9
 kind: event
 lang: en
-path: /en/events/2020/sealed-m19-block-mocs-2018-07-22/sealed-m19-block-mocs
 title: Sealed M19 Block MOCS
 published: '2018-07-22'
 column_slug: null

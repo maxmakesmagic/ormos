@@ -2,7 +2,6 @@
 id: akhcws6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-round-6-pairings
 title: Round 6 Pairings
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s5b2qa9e
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/pro-tour-lifetime-top-8-by-player
 title: PRO TOUR LIFETIME TOP 8 BY PLAYER
 published: null
 column_slug: event-coverage

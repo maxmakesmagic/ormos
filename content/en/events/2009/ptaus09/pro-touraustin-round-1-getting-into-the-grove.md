@@ -2,7 +2,6 @@
 id: necnt34b
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-1-getting-into-the-grove
 title: 'Pro Tour–Austin Round 1: Getting into the Grove'
 published: '2009-10-16'
 column_slug: null

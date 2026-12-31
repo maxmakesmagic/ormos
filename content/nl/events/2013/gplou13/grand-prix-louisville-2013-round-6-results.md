@@ -2,7 +2,6 @@
 id: 4fbs0tyy
 kind: event
 lang: nl
-path: /nl/events/2013/gplou13/grand-prix-louisville-2013-round-6-results
 title: Grand Prix Louisville 2013 Round 6 Results
 published: '2013-10-19'
 column_slug: null

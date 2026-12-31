@@ -2,7 +2,6 @@
 id: dqdvpbrx
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-06-29'
 column_slug: null

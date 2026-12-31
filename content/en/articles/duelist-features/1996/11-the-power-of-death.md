@@ -2,7 +2,6 @@
 id: ddc24d00
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/11-the-power-of-death
 title: 'The Power of Death: Thoughts on Using Necropotence'
 published: '1996'
 column_slug: duelist-features

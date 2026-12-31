@@ -2,7 +2,6 @@
 id: wjvtrrd6
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-19-modern-masters-close-up
 title: Modern Masters Close Up
 published: '2015-05-19'
 column_slug: arcana

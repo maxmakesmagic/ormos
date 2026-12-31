@@ -2,7 +2,6 @@
 id: 5es10y9e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-player-list
 title: Player List
 published: '2000-01-01'
 column_slug: feature

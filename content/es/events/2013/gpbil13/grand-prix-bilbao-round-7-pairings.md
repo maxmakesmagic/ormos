@@ -2,7 +2,6 @@
 id: 43ffr1hb
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-7-pairings
 title: Grand Prix Bilbao Round 7 Pairings
 published: '2013-01-19'
 column_slug: null

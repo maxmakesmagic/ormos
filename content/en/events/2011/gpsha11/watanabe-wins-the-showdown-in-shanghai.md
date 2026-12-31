@@ -2,7 +2,6 @@
 id: xpzd2rj0
 kind: event
 lang: en
-path: /en/events/2011/gpsha11/watanabe-wins-the-showdown-in-shanghai
 title: Watanabe Wins the Showdown in Shanghai
 published: '2011-08-21'
 column_slug: null

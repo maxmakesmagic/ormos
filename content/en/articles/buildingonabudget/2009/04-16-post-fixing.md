@@ -2,7 +2,6 @@
 id: 4565s5rp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/04-16-post-fixing
 title: Post Fixing
 published: '2009-04-16'
 column_slug: buildingonabudget

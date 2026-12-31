@@ -2,7 +2,6 @@
 id: twvs37gy
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/feature-player-of-the-year-race-heats-up-5
 title: 'Feature: Player of the Year Race Heats Up'
 published: null
 column_slug: null

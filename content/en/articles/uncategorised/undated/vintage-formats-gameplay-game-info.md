@@ -2,7 +2,6 @@
 id: 0famgvvp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/vintage-formats-gameplay-game-info
 title: VINTAGE - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: t4phfqe5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/08-31-parlez-vous-vorthos
 title: Parlez Vous Vorthos?
 published: '2006-08-31'
 column_slug: savortheflavor

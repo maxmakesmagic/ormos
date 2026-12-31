@@ -2,7 +2,6 @@
 id: wy7frazn
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-10-dryad-militant
 title: Dryad Militant
 published: '2012-10-10'
 column_slug: wallpapers

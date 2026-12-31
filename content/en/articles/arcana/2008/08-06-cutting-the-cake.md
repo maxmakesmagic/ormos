@@ -2,7 +2,6 @@
 id: ps7bk16m
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-06-cutting-the-cake
 title: Cutting the Cake
 published: '2008-08-06'
 column_slug: arcana

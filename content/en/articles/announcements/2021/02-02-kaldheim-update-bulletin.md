@@ -2,7 +2,6 @@
 id: h30cpyr9
 kind: article
 lang: en
-path: /en/articles/announcements/2021/02-02-kaldheim-update-bulletin
 title: Kaldheim Update Bulletin
 published: '2021-02-02'
 column_slug: announcements

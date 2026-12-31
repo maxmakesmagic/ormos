@@ -2,7 +2,6 @@
 id: n7r1hhhw
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-03-my-first-grand-prix
 title: My First Grand Prix
 published: '2007-12-03'
 column_slug: feature

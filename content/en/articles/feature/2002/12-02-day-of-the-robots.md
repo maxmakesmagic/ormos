@@ -2,7 +2,6 @@
 id: n7ch32rg
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-02-day-of-the-robots
 title: Day of the Robots
 published: '2002-12-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b6xeb561
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-11-vs
 title: 'Round 11: 大礒 正嗣（広島） vs. 斎藤 友晴（東京）'
 published: null
 column_slug: null

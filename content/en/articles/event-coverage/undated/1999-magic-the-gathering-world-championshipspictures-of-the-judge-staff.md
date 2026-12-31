@@ -2,7 +2,6 @@
 id: rkewp4r3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipspictures-of-the-judge-staff
 title: '1999 Magic: The Gathering World ChampionshipsPictures of the Judge Staff'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y99wx0bg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-quarterfinals-alex-shvartsman-vs-chang-chua
 title: 'Quarterfinals: Alex Shvartsman vs. Chang Chua'
 published: '2002-03-31'
 column_slug: event-coverage

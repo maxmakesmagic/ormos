@@ -2,7 +2,6 @@
 id: 30ptemca
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-15-saturday-school-searchable-archive
 title: Saturday School Searchable Archive
 published: '2002-10-15'
 column_slug: feature

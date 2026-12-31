@@ -2,7 +2,6 @@
 id: c1xakrpg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-standings-2
 title: Round 6 Standings
 published: null
 column_slug: event-coverage

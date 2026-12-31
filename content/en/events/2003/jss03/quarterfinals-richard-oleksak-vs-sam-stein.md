@@ -2,7 +2,6 @@
 id: g90mhyts
 kind: event
 lang: en
-path: /en/events/2003/jss03/quarterfinals-richard-oleksak-vs-sam-stein
 title: 'Quarterfinals: Richard Oleksak vs. Sam Stein'
 published: null
 column_slug: null

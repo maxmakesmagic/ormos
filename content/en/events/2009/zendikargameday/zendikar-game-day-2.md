@@ -2,7 +2,6 @@
 id: t6sq9e9c
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-2
 title: Zendikar Game Day
 published: null
 column_slug: null

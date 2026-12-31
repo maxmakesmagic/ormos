@@ -2,7 +2,6 @@
 id: mkz9w2xb
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/top-5-moments
 title: TOP 5 MOMENTS
 published: '2016-12-11'
 column_slug: null

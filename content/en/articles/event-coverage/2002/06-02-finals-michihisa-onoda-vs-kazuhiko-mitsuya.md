@@ -2,7 +2,6 @@
 id: k718syc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-finals-michihisa-onoda-vs-kazuhiko-mitsuya
 title: 'Finals: Michihisa Onoda vs. Kazuhiko Mitsuya'
 published: '2002-06-02'
 column_slug: event-coverage

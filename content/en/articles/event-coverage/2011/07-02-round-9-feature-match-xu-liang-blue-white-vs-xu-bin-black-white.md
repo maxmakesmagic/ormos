@@ -2,7 +2,6 @@
 id: e1s2mnd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-02-round-9-feature-match-xu-liang-blue-white-vs-xu-bin-black-white
 title: 'Round 9: Feature Match - Xu Liang (Blue-White) vs. Xu Bin (Black-White)'
 published: '2011-07-02'
 column_slug: event-coverage

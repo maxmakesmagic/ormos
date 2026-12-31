@@ -2,7 +2,6 @@
 id: nmvgrb96
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-24-modern-mastery-part-one
 title: Modern Mastery, Part One
 published: '2013-05-24'
 column_slug: limitedinformation

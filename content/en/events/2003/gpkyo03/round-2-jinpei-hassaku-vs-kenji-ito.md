@@ -2,7 +2,6 @@
 id: dbqfe5yp
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-2-jinpei-hassaku-vs-kenji-ito
 title: 'Round 2: Jinpei Hassaku vs. Kenji Ito'
 published: null
 column_slug: null

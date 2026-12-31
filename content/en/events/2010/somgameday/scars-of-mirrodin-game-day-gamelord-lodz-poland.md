@@ -2,7 +2,6 @@
 id: rd1hcptm
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-gamelord-lodz-poland
 title: 'Scars of Mirrodin Game Day: Gamelord, Lodz, Poland'
 published: null
 column_slug: null

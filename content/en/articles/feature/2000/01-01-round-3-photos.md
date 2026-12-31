@@ -2,7 +2,6 @@
 id: zxw6gdy7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-photos
 title: Round 3 Photos
 published: '2000-01-01'
 column_slug: feature

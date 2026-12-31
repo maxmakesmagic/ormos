@@ -2,7 +2,6 @@
 id: 8j7xratn
 kind: event
 lang: en
-path: /en/events/2013/gpsyd13/grand-prix-sydney-round-11-results
 title: Grand Prix Sydney Round 11 Results
 published: '2013-01-20'
 column_slug: null

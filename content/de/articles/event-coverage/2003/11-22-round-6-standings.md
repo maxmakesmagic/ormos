@@ -2,7 +2,6 @@
 id: wex4jfzx
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-6-standings
 title: Round 6 Standings
 published: '2003-11-22'
 column_slug: event-coverage

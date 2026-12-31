@@ -2,7 +2,6 @@
 id: 4knf02ev
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/11-25-focus-on-white-blue-control
 title: Focus on White-Blue Control
 published: '2010-11-25'
 column_slug: top-decks

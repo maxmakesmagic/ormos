@@ -2,7 +2,6 @@
 id: zydtjc1m
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-09-11'
 column_slug: null

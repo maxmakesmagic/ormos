@@ -2,7 +2,6 @@
 id: 380msdmc
 kind: event
 lang: de
-path: /de/events/2014/gpbal15/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-12-13'
 column_slug: null

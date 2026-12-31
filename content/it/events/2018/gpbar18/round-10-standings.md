@@ -2,7 +2,6 @@
 id: rqdx5es0
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-10-standings
 title: Round 10 Standings
 published: '2018-06-29'
 column_slug: null

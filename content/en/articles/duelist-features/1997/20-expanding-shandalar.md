@@ -2,7 +2,6 @@
 id: 24f98b06
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/20-expanding-shandalar
 title: 'Expanding Shandalar: MicroProse Magic Kicks into High Gear'
 published: '1997'
 column_slug: duelist-features

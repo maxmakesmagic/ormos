@@ -2,7 +2,6 @@
 id: 09hq1fea
 kind: event
 lang: en
-path: /en/events/2003/ky03/metagame-breakdown-from-the-kentucky-open
 title: Metagame Breakdown from the Kentucky Open
 published: null
 column_slug: null

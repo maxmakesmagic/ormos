@@ -2,7 +2,6 @@
 id: 2cstpqr7
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xnsbwn7s
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-01-10'
 column_slug: null

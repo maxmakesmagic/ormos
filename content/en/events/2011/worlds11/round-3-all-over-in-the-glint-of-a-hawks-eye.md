@@ -2,7 +2,6 @@
 id: pyrt2rwq
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-3-all-over-in-the-glint-of-a-hawks-eye
 title: 'Round 3: All Over in the Glint of a Hawk''s Eye'
 published: '2011-11-17'
 column_slug: null

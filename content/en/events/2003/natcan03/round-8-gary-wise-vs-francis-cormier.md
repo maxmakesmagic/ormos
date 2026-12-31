@@ -2,7 +2,6 @@
 id: gt7t0sze
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-8-gary-wise-vs-francis-cormier
 title: 'Round 8: Gary Wise vs. Francis Cormier'
 published: null
 column_slug: null

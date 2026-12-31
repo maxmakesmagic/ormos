@@ -2,7 +2,6 @@
 id: zypv537x
 kind: event
 lang: en
-path: /en/articles/event-coverage/1999/06-22-grand-prix-washington-dc-1999
 title: Grand Prix Washington DC 1999
 published: '1999-06-22'
 column_slug: event-coverage

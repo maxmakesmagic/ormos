@@ -2,7 +2,6 @@
 id: 0vk3th05
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-25-pro-tour-philadelphia-prize-structure-changed
 title: Pro Tour Philadelphia Prize Structure Changed
 published: '2005-01-25'
 column_slug: arcana

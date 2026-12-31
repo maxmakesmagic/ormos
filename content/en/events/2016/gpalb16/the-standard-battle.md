@@ -2,7 +2,6 @@
 id: 2qrv1g2v
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/the-standard-battle
 title: The Standard Battle
 published: '2016-04-17'
 column_slug: null

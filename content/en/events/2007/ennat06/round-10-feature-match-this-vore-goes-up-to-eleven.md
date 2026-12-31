@@ -2,7 +2,6 @@
 id: d3pbzg0r
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-10-feature-match-this-vore-goes-up-to-eleven
 title: 'Round 10 Feature Match: This Vore Goes up to Eleven!'
 published: null
 column_slug: null

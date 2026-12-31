@@ -2,7 +2,6 @@
 id: 5wh0vy42
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/12-29-the-state-of-limited
 title: The State of Limited
 published: '2006-12-29'
 column_slug: latestdevelopments

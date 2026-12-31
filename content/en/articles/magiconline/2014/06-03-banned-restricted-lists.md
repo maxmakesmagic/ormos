@@ -2,7 +2,6 @@
 id: 9hjyw5w1
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-03-banned-restricted-lists
 title: Banned/Restricted Lists
 published: '2014-06-03'
 column_slug: magiconline

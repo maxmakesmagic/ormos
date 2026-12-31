@@ -2,7 +2,6 @@
 id: 4p62bpwj
 kind: event
 lang: en
-path: /en/events/2014/sealed-m15-block-mocs-2014-08-09-0/sealed-m15-block-mocs
 title: Sealed M15 Block MOCS
 published: '2014-08-09'
 column_slug: null

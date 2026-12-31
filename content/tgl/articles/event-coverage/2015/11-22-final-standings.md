@@ -2,7 +2,6 @@
 id: fvhh966y
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/11-22-final-standings
 title: FINAL STANDINGS
 published: '2015-11-22'
 column_slug: event-coverage

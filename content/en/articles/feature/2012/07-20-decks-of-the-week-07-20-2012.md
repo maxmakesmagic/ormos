@@ -2,7 +2,6 @@
 id: 2bw0404v
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-20-decks-of-the-week-07-20-2012
 title: 'Decks of the Week: 07/20/2012'
 published: '2012-07-20'
 column_slug: feature

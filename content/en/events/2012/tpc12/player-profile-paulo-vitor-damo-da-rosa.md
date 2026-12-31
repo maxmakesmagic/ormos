@@ -2,7 +2,6 @@
 id: jw314mb7
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-paulo-vitor-damo-da-rosa
 title: 'Player Profile: Paulo Vitor Damo da Rosa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5x2qkcme
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-08-a-fantasy-come-true
 title: A Fantasy Come True
 published: '2012-10-08'
 column_slug: makingmagic

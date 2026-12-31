@@ -2,7 +2,6 @@
 id: 81qgbvcx
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-07-04'
 column_slug: null

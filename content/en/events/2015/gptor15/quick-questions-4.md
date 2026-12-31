@@ -2,7 +2,6 @@
 id: jce9s4nc
 kind: event
 lang: en
-path: /en/events/2015/gptor15/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2015-05-03'
 column_slug: null

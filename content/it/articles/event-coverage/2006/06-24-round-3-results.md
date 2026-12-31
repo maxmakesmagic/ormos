@@ -2,7 +2,6 @@
 id: 2smvrrtv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-24-round-3-results
 title: Round 3 Results
 published: '2006-06-24'
 column_slug: event-coverage

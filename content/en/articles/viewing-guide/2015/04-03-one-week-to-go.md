@@ -2,7 +2,6 @@
 id: d8f3j7bm
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/04-03-one-week-to-go
 title: One Week to Go!
 published: '2015-04-03'
 column_slug: viewing-guide

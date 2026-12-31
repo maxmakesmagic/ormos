@@ -2,7 +2,6 @@
 id: m306rcw5
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

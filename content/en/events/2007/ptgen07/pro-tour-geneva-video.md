@@ -2,7 +2,6 @@
 id: gvzywq9s
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/pro-tour-geneva-video
 title: Pro Tour Geneva Video
 published: '2007-02-09'
 column_slug: null

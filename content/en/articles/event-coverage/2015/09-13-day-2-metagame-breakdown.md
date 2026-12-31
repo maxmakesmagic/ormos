@@ -2,7 +2,6 @@
 id: zhg6kpsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-09-13'
 column_slug: event-coverage

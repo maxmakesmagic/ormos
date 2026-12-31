@@ -2,7 +2,6 @@
 id: hc7gedet
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/06-17-moving-rptqs-approaching-and-more
 title: Moving, RPTQs Approaching, and More
 published: '2015-06-17'
 column_slug: organized-play

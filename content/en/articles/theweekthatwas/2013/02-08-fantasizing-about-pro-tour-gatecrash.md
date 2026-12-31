@@ -2,7 +2,6 @@
 id: jeh47e25
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/02-08-fantasizing-about-pro-tour-gatecrash
 title: Fantasizing About Pro Tour Gatecrash
 published: '2013-02-08'
 column_slug: theweekthatwas

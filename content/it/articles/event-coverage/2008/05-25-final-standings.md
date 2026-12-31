@@ -2,7 +2,6 @@
 id: 555ebp7d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-25-final-standings
 title: Final Standings
 published: '2008-05-25'
 column_slug: event-coverage

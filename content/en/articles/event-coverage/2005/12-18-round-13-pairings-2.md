@@ -2,7 +2,6 @@
 id: xrf1k1tn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-round-13-pairings-2
 title: Round 13 Pairings
 published: '2005-12-18'
 column_slug: event-coverage

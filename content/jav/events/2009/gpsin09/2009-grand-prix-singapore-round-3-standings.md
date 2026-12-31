@@ -2,7 +2,6 @@
 id: 3m4jwfkx
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-3-standings
 title: '2009 Grand Prix Singapore: Round 3 Standings'
 published: '2009-03-20'
 column_slug: null

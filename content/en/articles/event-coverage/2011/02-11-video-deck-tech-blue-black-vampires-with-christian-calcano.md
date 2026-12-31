@@ -2,7 +2,6 @@
 id: f2e091hq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-video-deck-tech-blue-black-vampires-with-christian-calcano
 title: 'Video Deck Tech: Blue-black Vampires with Christian Calcano'
 published: '2011-02-11'
 column_slug: event-coverage

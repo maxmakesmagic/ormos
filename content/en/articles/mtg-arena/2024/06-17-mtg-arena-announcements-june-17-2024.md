@@ -2,7 +2,6 @@
 id: v5a6haga
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/06-17-mtg-arena-announcements-june-17-2024
 title: MTG Arena Announcements – June 17, 2024
 published: '2024-06-17'
 column_slug: mtg-arena

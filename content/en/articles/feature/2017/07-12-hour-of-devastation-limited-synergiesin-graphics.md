@@ -2,7 +2,6 @@
 id: 8qdv8rn8
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-12-hour-of-devastation-limited-synergiesin-graphics
 title: Hour of Devastation Limited Synergies—In Graphics
 published: '2017-07-12'
 column_slug: feature

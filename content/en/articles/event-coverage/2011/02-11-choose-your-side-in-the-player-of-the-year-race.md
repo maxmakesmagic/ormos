@@ -2,7 +2,6 @@
 id: v95z5ksh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-choose-your-side-in-the-player-of-the-year-race
 title: Choose Your Side in the Player of the Year Race!
 published: '2011-02-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nafn6b3w
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

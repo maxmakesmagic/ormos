@@ -2,7 +2,6 @@
 id: 52pea73h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-21-the-ultimate-shiny
 title: The Ultimate Shiny
 published: '2013-11-21'
 column_slug: arcana

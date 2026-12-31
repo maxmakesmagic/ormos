@@ -2,7 +2,6 @@
 id: 45fcah9a
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/top-5-moments-of-grand-prix-washington-d-c
 title: Top 5 Moments of Grand Prix Washington, D.C.
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q45wk9bm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-sunday-2-00-p-m-the-art-of-nils-hamm
 title: Sunday, 2:00 p.m. – The Art of Nils Hamm
 published: '2011-07-17'
 column_slug: event-coverage

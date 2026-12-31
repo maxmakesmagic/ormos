@@ -2,7 +2,6 @@
 id: de00b88a
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-29-world-magic-cup-qualifer-italy
 title: World Magic Cup Qualifer Italy
 published: '2014-08-29'
 column_slug: feature

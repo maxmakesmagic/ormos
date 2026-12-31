@@ -2,7 +2,6 @@
 id: 8626203f
 kind: story
 lang: en
-path: /story/planeswalkers/rowan-kenrith
 title: Rowan Kenrith
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: 9z75kkk1
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

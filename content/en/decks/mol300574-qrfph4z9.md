@@ -2,7 +2,6 @@
 id: qrfph4z9
 kind: deck
 lang: en
-path: /en/decks/mol300574-qrfph4z9
 title: Magic Online Premier Event Top 8 Decklists (mol300574)
 published: null
 event_code: null

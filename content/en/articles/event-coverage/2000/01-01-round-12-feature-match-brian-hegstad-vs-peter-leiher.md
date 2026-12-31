@@ -2,7 +2,6 @@
 id: ghwzbc14
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-brian-hegstad-vs-peter-leiher
 title: 'Round 12 Feature Match: Brian Hegstad vs. Peter Leiher'
 published: '2000-01-01'
 column_slug: event-coverage

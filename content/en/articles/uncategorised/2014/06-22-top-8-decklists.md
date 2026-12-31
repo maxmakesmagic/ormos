@@ -2,7 +2,6 @@
 id: exes9by1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-22-top-8-decklists
 title: Top 8 Decklists
 published: '2014-06-22'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: qgy4ywbc
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/qgy4ywbc
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 32xts5pt
 kind: event
 lang: en
-path: /en/events/2016/gptai16/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2016-06-26'
 column_slug: null

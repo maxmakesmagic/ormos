@@ -2,7 +2,6 @@
 id: 15e8xbtf
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-12-mike-long-vs-bill-stead
 title: 'Round 12: Mike Long vs. Bill Stead'
 published: null
 column_slug: null

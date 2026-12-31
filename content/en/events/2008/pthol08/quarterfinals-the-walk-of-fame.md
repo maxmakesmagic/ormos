@@ -2,7 +2,6 @@
 id: vangv3q1
 kind: event
 lang: en
-path: /en/events/2008/pthol08/quarterfinals-the-walk-of-fame
 title: 'Quarterfinals: The Walk of Fame'
 published: null
 column_slug: null

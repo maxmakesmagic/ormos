@@ -2,7 +2,6 @@
 id: s4qhnrx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-day-1-recap
 title: Day 1 Recap
 published: '2003-06-20'
 column_slug: event-coverage

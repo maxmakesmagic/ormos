@@ -2,7 +2,6 @@
 id: w852mxjx
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-03-18'
 column_slug: null

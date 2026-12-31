@@ -2,7 +2,6 @@
 id: vjdp4vhd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/02-18-designing-for-simic
 title: Designing for Simic
 published: '2013-02-18'
 column_slug: makingmagic

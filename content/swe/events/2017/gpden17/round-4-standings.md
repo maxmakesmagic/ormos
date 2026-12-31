@@ -2,7 +2,6 @@
 id: 4nk333w0
 kind: event
 lang: swe
-path: /swe/events/2017/gpden17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-08-19'
 column_slug: null

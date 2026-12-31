@@ -2,7 +2,6 @@
 id: q9awj5bg
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-24-inside-the-labyrinth
 title: Inside the Labyrinth
 published: '2017-01-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hrd6tzaf
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

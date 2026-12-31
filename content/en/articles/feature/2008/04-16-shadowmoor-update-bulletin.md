@@ -2,7 +2,6 @@
 id: jxf3rsn2
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-16-shadowmoor-update-bulletin
 title: Shadowmoor Update Bulletin
 published: '2008-04-16'
 column_slug: feature

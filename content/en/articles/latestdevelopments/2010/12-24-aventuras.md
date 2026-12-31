@@ -2,7 +2,6 @@
 id: 9k2v9qw6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/12-24-aventuras
 title: Aventuras
 published: '2010-12-24'
 column_slug: latestdevelopments

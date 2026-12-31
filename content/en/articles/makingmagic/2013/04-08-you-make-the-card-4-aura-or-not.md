@@ -2,7 +2,6 @@
 id: e8f1jj9z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-08-you-make-the-card-4-aura-or-not
 title: 'You Make the Card 4: Aura or Not'
 published: '2013-04-08'
 column_slug: makingmagic

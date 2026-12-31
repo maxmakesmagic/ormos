@@ -2,7 +2,6 @@
 id: pab99jmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-7-mount-cleverest-vs-zabutan-nemonaut
 title: 'Round 7: Mount Cleverest vs. Zabutan Nemonaut'
 published: '2003-09-13'
 column_slug: event-coverage

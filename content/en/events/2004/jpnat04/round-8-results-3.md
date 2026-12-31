@@ -2,7 +2,6 @@
 id: njp3nr9g
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-8-results-3
 title: Round 8 Results
 published: null
 column_slug: null

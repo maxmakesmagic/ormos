@@ -2,7 +2,6 @@
 id: wbhf36yv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-6-john-larkin-vs-eivind-nitter
 title: 'Round 6: John Larkin vs. Eivind Nitter'
 published: '2003-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 24cytt9t
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2008-12-13'
 column_slug: null

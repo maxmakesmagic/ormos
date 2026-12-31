@@ -2,7 +2,6 @@
 id: pj3z2y48
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-19-fate-reforged-ptq-philadelphia
 title: Fate Reforged PTQ Philadelphia
 published: '2014-09-19'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: gdr8yn7v
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/07-18-ten-by-ten-by-four
 title: Ten by Ten by Four
 published: '2013-07-18'
 column_slug: top-decks

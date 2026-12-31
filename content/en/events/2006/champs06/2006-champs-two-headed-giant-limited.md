@@ -2,7 +2,6 @@
 id: cp1my5w9
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-two-headed-giant-limited
 title: '2006 Champs: Two-Headed Giant Limited'
 published: '2006-03-20'
 column_slug: null

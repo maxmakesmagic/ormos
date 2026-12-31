@@ -2,7 +2,6 @@
 id: ncaasckf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-10-pairings-2
 title: Round 10 Pairings
 published: '2002-05-12'
 column_slug: event-coverage

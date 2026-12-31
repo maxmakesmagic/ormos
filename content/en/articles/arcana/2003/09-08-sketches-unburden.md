@@ -2,7 +2,6 @@
 id: 5dt72dwy
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-08-sketches-unburden
 title: 'Sketches: Unburden'
 published: '2003-09-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8av12b6n
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9p0wccng
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-15-caw-go
 title: Caw Go
 published: '2011-02-15'
 column_slug: feature

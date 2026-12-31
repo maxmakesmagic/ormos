@@ -2,7 +2,6 @@
 id: 08dx0stk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-5-results
 title: Round 5 Results
 published: '2007-02-24'
 column_slug: event-coverage

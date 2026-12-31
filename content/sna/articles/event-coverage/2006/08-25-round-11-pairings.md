@@ -2,7 +2,6 @@
 id: j5tfzmfd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-11-pairings
 title: Round 11 Pairings
 published: '2006-08-25'
 column_slug: event-coverage

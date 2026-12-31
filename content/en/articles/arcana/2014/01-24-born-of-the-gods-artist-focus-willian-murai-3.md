@@ -2,7 +2,6 @@
 id: xkdrrhy7
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-24-born-of-the-gods-artist-focus-willian-murai-3
 title: 'Born of the Gods Artist Focus: Willian Murai'
 published: '2014-01-24'
 column_slug: arcana

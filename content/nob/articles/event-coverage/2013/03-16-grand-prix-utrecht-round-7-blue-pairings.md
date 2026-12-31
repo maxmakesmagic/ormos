@@ -2,7 +2,6 @@
 id: tjwp56n6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-7-blue-pairings
 title: Grand Prix Utrecht Round 7 Blue Pairings
 published: '2013-03-16'
 column_slug: event-coverage

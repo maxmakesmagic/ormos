@@ -2,7 +2,6 @@
 id: fj9rapwt
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

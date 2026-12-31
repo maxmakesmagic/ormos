@@ -2,7 +2,6 @@
 id: ydwscsr5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-20-the-fastest-humans
 title: The Fastest Humans
 published: '2013-02-20'
 column_slug: daily-deck

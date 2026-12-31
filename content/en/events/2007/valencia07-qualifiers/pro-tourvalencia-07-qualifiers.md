@@ -2,7 +2,6 @@
 id: 8ma7vdqx
 kind: event
 lang: en
-path: /en/events/2007/valencia07-qualifiers/pro-tourvalencia-07-qualifiers
 title: Pro Tour–Valencia 07 Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sw68pkn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-day-1-grand-prix-sao-paulo-coverage
 title: Day 1 Grand Prix São Paulo Coverage
 published: '2014-05-31'
 column_slug: event-coverage

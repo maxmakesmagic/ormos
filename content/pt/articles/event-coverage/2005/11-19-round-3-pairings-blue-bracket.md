@@ -2,7 +2,6 @@
 id: mwqpqj1a
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/11-19-round-3-pairings-blue-bracket
 title: Round 3 Pairings (Blue Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

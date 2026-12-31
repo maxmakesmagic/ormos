@@ -2,7 +2,6 @@
 id: wtke26j5
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-4-blue-results
 title: Grand Prix Paris Round 4 Blue Results
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rkxb3nrq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-30-round-7-pods
 title: Round 7 Pods
 published: '2005-11-30'
 column_slug: event-coverage

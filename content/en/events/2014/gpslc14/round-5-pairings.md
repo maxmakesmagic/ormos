@@ -2,7 +2,6 @@
 id: 27qrdhqt
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-09-06'
 column_slug: null

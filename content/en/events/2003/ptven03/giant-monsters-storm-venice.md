@@ -2,7 +2,6 @@
 id: wxnstwv3
 kind: event
 lang: en
-path: /en/events/2003/ptven03/giant-monsters-storm-venice
 title: Giant Monsters Storm Venice
 published: null
 column_slug: null

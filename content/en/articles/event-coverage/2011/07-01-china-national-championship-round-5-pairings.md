@@ -2,7 +2,6 @@
 id: d1yn28a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-5-pairings
 title: China National Championship Round 5 Pairings
 published: '2011-07-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5h88srbf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-06-intrusion
 title: Intrusion
 published: '2013-11-06'
 column_slug: arcana

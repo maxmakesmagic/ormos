@@ -2,7 +2,6 @@
 id: 4hvkg0wm
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/01-27-aggro-combo-and-control
 title: Agro, Combo et Contrôle
 published: '2007-01-27'
 column_slug: academy

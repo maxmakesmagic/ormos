@@ -2,7 +2,6 @@
 id: e8pfbehx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-decks-mirrodin-block-decklists
 title: 'Decks: Mirrodin Block Decklists'
 published: '2004-05-13'
 column_slug: event-coverage

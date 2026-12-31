@@ -2,7 +2,6 @@
 id: vpm6q4sw
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-15-results
 title: Grand Prix Bochum Round 15 Results
 published: '2012-11-18'
 column_slug: null

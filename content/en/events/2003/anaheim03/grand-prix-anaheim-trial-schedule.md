@@ -2,7 +2,6 @@
 id: 1x8z8zxz
 kind: event
 lang: en
-path: /en/events/2003/anaheim03/grand-prix-anaheim-trial-schedule
 title: Grand Prix - Anaheim Trial Schedule
 published: null
 column_slug: null

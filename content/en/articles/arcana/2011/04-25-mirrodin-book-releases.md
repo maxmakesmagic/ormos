@@ -2,7 +2,6 @@
 id: 0xmm0tbs
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-25-mirrodin-book-releases
 title: Mirrodin Book Releases
 published: '2011-04-25'
 column_slug: arcana

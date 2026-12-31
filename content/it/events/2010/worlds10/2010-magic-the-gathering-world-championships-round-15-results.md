@@ -2,7 +2,6 @@
 id: 0y8wxpzv
 kind: event
 lang: it
-path: /it/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-15-results
 title: '2010 Magic: The Gathering World Championships Round 15 Results'
 published: '2010-12-11'
 column_slug: null

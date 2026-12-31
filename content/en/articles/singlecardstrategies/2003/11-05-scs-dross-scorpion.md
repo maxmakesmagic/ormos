@@ -2,7 +2,6 @@
 id: qvqphbrq
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/11-05-scs-dross-scorpion
 title: 'SCS: Dross Scorpion'
 published: '2003-11-05'
 column_slug: singlecardstrategies

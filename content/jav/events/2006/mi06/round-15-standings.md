@@ -2,7 +2,6 @@
 id: syk98bvn
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

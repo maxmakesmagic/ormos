@@ -2,7 +2,6 @@
 id: bb1syxmk
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-6-feature-match-masaei-miyamori-v-kentaro-yuasa
 title: 'Round 6 Feature Match: Masaei Miyamori v. Kentaro Yuasa'
 published: null
 column_slug: null

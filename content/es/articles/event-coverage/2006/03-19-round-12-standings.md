@@ -2,7 +2,6 @@
 id: 8wm2k67v
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-19-round-12-standings
 title: Round 12 Standings
 published: '2006-03-19'
 column_slug: event-coverage

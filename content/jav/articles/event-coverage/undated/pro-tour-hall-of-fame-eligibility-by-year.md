@@ -2,7 +2,6 @@
 id: 703htewh
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/pro-tour-hall-of-fame-eligibility-by-year
 title: Pro Tour Hall of Fame Eligibility by Year
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5btjpqdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/akira-levels-matsuyama
 title: Akira Levels Matsuyama!
 published: null
 column_slug: event-coverage

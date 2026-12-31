@@ -2,7 +2,6 @@
 id: swydj7y0
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-round-18-tempting-fate-kenji-tsumura-jpn-vs-hannes-kerem-est
 title: '2008 WORLDS ROUND 18: TEMPTING FATE -KENJI TSUMURA (JPN) VS HANNES KEREM (EST)'
 published: '2014-12-14'
 column_slug: null

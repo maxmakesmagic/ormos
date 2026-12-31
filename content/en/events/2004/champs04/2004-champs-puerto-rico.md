@@ -2,7 +2,6 @@
 id: ad5p14r4
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-puerto-rico
 title: '2004 Champs: Puerto Rico'
 published: null
 column_slug: null

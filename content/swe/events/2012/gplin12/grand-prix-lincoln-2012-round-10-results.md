@@ -2,7 +2,6 @@
 id: m7rxwtsp
 kind: event
 lang: swe
-path: /swe/events/2012/gplin12/grand-prix-lincoln-2012-round-10-results
 title: Grand Prix Lincoln 2012 - Round 10 Results
 published: '2012-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1n708fkt
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-spain-national-championship
 title: 2011 Spain National Championship
 published: null
 column_slug: event-coverage

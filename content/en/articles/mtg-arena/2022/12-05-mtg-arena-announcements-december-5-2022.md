@@ -2,7 +2,6 @@
 id: wx268nbm
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-05-mtg-arena-announcements-december-5-2022
 title: MTG Arena Announcements, December 5, 2022
 published: '2022-12-05'
 column_slug: mtg-arena

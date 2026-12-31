@@ -2,7 +2,6 @@
 id: 9rk2js7r
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-final-standings
 title: Grand Prix Phoenix 2014 Coverage Final Standings
 published: '2014-04-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fn3fz7mt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-steve-landen-vs-dan-rodemann
 title: 'Quarterfinals: Steve Landen vs. Dan Rodemann'
 published: '2000-01-01'
 column_slug: event-coverage

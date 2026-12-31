@@ -2,7 +2,6 @@
 id: k2vwayee
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/07-07-fun-with-sakashima-saviors-league-and-jamie-wakefield
 title: Fun with Sakashima, Saviors League, and Jamie Wakefield
 published: '2005-07-07'
 column_slug: intotheaether

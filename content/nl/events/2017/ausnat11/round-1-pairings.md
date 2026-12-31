@@ -2,7 +2,6 @@
 id: kmtc5yx2
 kind: event
 lang: nl
-path: /nl/events/2017/ausnat11/round-1-pairings
 title: Round 1 Pairings
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pqkf8d79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-feature-you-make-the-ruling
 title: 'Video Feature: You Make the Ruling!'
 published: '2010-05-29'
 column_slug: event-coverage

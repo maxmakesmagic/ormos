@@ -2,7 +2,6 @@
 id: qs9memv3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-grand-prix-sydney-round-9-pairings
 title: 'Grand-Prix Sydney: Round 9 Pairings'
 published: '2010-10-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9qwvqgnx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-stephen-campbell-vs-kim-brebach
 title: Finals - Stephen Campbell vs. Kim Brebach
 published: '2000-01-01'
 column_slug: feature

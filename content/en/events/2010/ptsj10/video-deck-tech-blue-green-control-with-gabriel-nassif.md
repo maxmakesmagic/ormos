@@ -2,7 +2,6 @@
 id: n7fb4jtg
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-deck-tech-blue-green-control-with-gabriel-nassif
 title: 'Video Deck Tech: Blue-Green Control with Gabriel Nassif'
 published: '2010-05-29'
 column_slug: null

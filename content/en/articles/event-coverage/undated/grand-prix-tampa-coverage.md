@@ -2,7 +2,6 @@
 id: ma7rq3yv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-tampa-coverage
 title: Grand Prix Tampa Coverage
 published: null
 column_slug: event-coverage

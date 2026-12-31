@@ -2,7 +2,6 @@
 id: 0spdahkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-online-worlds-qualifier-tournaments
 title: Magic Online Worlds Qualifier Tournaments
 published: null
 column_slug: event-coverage

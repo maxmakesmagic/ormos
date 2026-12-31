@@ -2,7 +2,6 @@
 id: k02bq21s
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-24-2009-legacy-championship-top-8-deck-lists
 title: 2009 Legacy Championship Top 8 Deck Lists
 published: '2009-08-24'
 column_slug: feature

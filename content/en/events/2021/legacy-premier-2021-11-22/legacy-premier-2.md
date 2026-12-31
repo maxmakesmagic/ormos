@@ -2,7 +2,6 @@
 id: vhq72kbb
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2021-11-22/legacy-premier-2
 title: Legacy Premier
 published: '2021-11-22'
 column_slug: null

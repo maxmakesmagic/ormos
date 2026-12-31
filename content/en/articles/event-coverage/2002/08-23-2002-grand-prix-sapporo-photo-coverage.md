@@ -2,7 +2,6 @@
 id: 4e59zxyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-2002-grand-prix-sapporo-photo-coverage
 title: 2002 Grand Prix Sapporo Photo Coverage
 published: '2002-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fc5mzr0a
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-6-results
 title: Round 6 Results
 published: '2002-09-28'
 column_slug: event-coverage

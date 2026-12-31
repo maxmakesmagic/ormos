@@ -2,7 +2,6 @@
 id: 7xcbr24q
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/04-05-nacre-jokulhaups-laquatus
 title: na·cre, jo·kul·haups, La·qua·tus
 published: '2002-04-05'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: 1y5qejkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-9-pairings
 title: Round 9 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

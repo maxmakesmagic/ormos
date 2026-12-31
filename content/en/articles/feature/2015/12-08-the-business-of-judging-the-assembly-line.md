@@ -2,7 +2,6 @@
 id: a15jzee0
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-the-business-of-judging-the-assembly-line
 title: 'The Business of Judging: The Assembly Line'
 published: '2015-12-08'
 column_slug: feature

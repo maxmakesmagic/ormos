@@ -2,7 +2,6 @@
 id: p6ms08vs
 kind: event
 lang: nl
-path: /nl/events/2021/gpric14/grand-prix-richmond-coverage-round-1-white-pairings
 title: Grand Prix Richmond Coverage Round 1 White Pairings
 published: '2014-03-08'
 column_slug: null

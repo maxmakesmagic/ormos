@@ -2,7 +2,6 @@
 id: q3cbr09n
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-23-september-22-2014-dci-banned-restricted-list-announcement
 title: September 22, 2014, DCI Banned & Restricted List Announcement
 published: '2014-09-23'
 column_slug: feature

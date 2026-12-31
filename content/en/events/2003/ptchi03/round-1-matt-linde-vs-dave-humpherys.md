@@ -2,7 +2,6 @@
 id: x9d64q1w
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-1-matt-linde-vs-dave-humpherys
 title: 'Round 1: Matt Linde vs. Dave Humpherys'
 published: null
 column_slug: null

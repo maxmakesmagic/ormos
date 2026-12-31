@@ -2,7 +2,6 @@
 id: 7b07fzn6
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/04-08-back-to-reality
 title: Back to Reality
 published: '2004-04-08'
 column_slug: weekinreview

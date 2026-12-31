@@ -2,7 +2,6 @@
 id: c95gtfkj
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/10-01-records-are-made-to-be-broken
 title: Records Are Made to Be Broken
 published: '2005-10-01'
 column_slug: saturdayschool

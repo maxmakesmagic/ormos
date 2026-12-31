@@ -2,7 +2,6 @@
 id: pj52jqff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-dave-price-vs-eric-taylor
 title: 'Round 5: Dave Price vs. Eric Taylor'
 published: '2000-01-01'
 column_slug: event-coverage

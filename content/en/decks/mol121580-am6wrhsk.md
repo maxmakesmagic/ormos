@@ -2,7 +2,6 @@
 id: am6wrhsk
 kind: deck
 lang: en
-path: /en/decks/mol121580-am6wrhsk
 title: Magic Online Premier Event Top 8 Decklists (mol121580)
 published: null
 event_code: null

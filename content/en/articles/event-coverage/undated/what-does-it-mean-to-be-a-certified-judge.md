@@ -2,7 +2,6 @@
 id: 08417f58
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/what-does-it-mean-to-be-a-certified-judge
 title: What does it mean to be a certified judge?
 published: null
 column_slug: event-coverage

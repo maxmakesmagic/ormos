@@ -2,7 +2,6 @@
 id: wa4w3nsd
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

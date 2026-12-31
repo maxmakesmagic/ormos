@@ -2,7 +2,6 @@
 id: 3xq3qt3j
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-02-19'
 column_slug: null

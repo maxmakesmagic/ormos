@@ -2,7 +2,6 @@
 id: 02t4zrf8
 kind: event
 lang: de
-path: /de/events/2003/masterschi03/gateway-player-list
 title: Gateway Player List
 published: null
 column_slug: null

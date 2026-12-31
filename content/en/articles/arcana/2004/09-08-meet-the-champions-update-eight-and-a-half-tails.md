@@ -2,7 +2,6 @@
 id: 1f9gme3f
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-08-meet-the-champions-update-eight-and-a-half-tails
 title: 'Meet the Champions Update: Eight-and-a-Half Tails'
 published: '2004-09-08'
 column_slug: arcana

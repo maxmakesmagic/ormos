@@ -2,7 +2,6 @@
 id: x881dvn9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-11-fishless-fish
 title: Fishless Fish
 published: '2012-09-11'
 column_slug: daily-deck

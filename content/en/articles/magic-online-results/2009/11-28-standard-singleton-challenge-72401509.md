@@ -2,7 +2,6 @@
 id: dyb89hbw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-28-standard-singleton-challenge-72401509
 title: 'Standard Singleton Challenge #72401509'
 published: '2009-11-28'
 column_slug: magic-online-results

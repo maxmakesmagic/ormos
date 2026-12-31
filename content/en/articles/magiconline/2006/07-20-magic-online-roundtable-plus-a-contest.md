@@ -2,7 +2,6 @@
 id: njvf2jkf
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/07-20-magic-online-roundtable-plus-a-contest
 title: Magic Online Roundtable, plus a Contest!
 published: '2006-07-20'
 column_slug: magiconline

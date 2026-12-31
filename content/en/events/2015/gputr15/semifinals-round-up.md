@@ -2,7 +2,6 @@
 id: p1sh0h72
 kind: event
 lang: en
-path: /en/events/2015/gputr15/semifinals-round-up
 title: Semifinals round-up
 published: '2015-05-31'
 column_slug: null

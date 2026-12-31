@@ -2,7 +2,6 @@
 id: fj2tmvsh
 kind: event
 lang: dan
-path: /dan/events/2015/standard-daily-2015-05-17/standard-daily
 title: Standard Daily
 published: '2015-05-17'
 column_slug: null

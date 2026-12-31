@@ -2,7 +2,6 @@
 id: 25p4dyw1
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/campeonato-nacional-brasileiro-2011
 title: Campeonato Nacional Brasileiro 2011
 published: null
 column_slug: event-coverage

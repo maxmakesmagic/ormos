@@ -2,7 +2,6 @@
 id: r0x5jyq1
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-01-29'
 column_slug: null

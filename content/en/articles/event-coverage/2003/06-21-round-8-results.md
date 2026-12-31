@@ -2,7 +2,6 @@
 id: gewgxswq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-8-results
 title: Round 8 Results
 published: '2003-06-21'
 column_slug: event-coverage

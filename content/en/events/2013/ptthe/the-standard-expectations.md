@@ -2,7 +2,6 @@
 id: 6hmxejrr
 kind: event
 lang: en
-path: /en/events/2013/ptthe/the-standard-expectations
 title: The Standard Expectations
 published: '2013-10-10'
 column_slug: null

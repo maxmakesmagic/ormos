@@ -2,7 +2,6 @@
 id: 5an2t1wp
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-14-modern-cube-update
 title: Modern Cube Update
 published: '2020-09-14'
 column_slug: magiconline

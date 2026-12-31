@@ -2,7 +2,6 @@
 id: n02w1cjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-legacy-championship-finals-jared-kohler-merfolk-vs-reed-hartman-no-rug
 title: Legacy Championship Finals – Jared Kohler (Merfolk) vs. Reed Hartman (NO-RUG)
 published: '2011-08-06'
 column_slug: event-coverage

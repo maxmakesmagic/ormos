@@ -2,7 +2,6 @@
 id: t1tf3y94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-9-standings
 title: Round 9 Standings
 published: '2003-06-21'
 column_slug: event-coverage

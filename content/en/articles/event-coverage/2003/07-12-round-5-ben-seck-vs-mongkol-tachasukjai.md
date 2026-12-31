@@ -2,7 +2,6 @@
 id: xn99zbkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-5-ben-seck-vs-mongkol-tachasukjai
 title: 'Round 5: Ben Seck vs. Mongkol Tachasukjai'
 published: '2003-07-12'
 column_slug: event-coverage

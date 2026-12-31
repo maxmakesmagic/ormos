@@ -2,7 +2,6 @@
 id: f2gk68vg
 kind: event
 lang: en
-path: /en/events/2015/2015wc/current-results
 title: CURRENT RESULTS
 published: '2015-08-27'
 column_slug: null

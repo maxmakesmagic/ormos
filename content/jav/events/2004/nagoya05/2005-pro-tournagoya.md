@@ -2,7 +2,6 @@
 id: 1vb8ygsf
 kind: event
 lang: jav
-path: /jav/events/2004/nagoya05/2005-pro-tournagoya
 title: 2005 Pro Tour–Nagoya
 published: null
 column_slug: null

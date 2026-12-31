@@ -2,7 +2,6 @@
 id: yf07whtb
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-yf07whtb
 title: Day 1 Undefeated Decklists
 published: 2017-05-06
 event_code: null

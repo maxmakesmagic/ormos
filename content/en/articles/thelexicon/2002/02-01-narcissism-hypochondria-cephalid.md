@@ -2,7 +2,6 @@
 id: zphngvzf
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/02-01-narcissism-hypochondria-cephalid
 title: nar·cis·sism, hy·po·chon·dria, ceph·a·lid
 published: '2002-02-01'
 column_slug: thelexicon

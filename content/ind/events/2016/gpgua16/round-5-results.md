@@ -2,7 +2,6 @@
 id: aczm4n9a
 kind: event
 lang: ind
-path: /ind/events/2016/gpgua16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-08-22'
 column_slug: null

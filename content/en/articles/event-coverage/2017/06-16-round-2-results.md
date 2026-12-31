@@ -2,7 +2,6 @@
 id: 35y96v3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-round-2-results
 title: ROUND 2 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

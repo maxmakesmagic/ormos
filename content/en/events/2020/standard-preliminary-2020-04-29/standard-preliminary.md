@@ -2,7 +2,6 @@
 id: pkh89kkm
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-04-29/standard-preliminary
 title: Standard Preliminary
 published: '2020-04-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9qktm4wh
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/07-16-magic-online-announcements-july-16-2019
 title: Magic Online Announcements, July 16, 2019
 published: '2019-07-16'
 column_slug: magiconline

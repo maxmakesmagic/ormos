@@ -2,7 +2,6 @@
 id: 1nkawk8n
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

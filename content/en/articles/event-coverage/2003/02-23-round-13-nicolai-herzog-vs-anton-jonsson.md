@@ -2,7 +2,6 @@
 id: reqmmfam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-13-nicolai-herzog-vs-anton-jonsson
 title: 'Round 13: Nicolai Herzog vs. Anton Jonsson'
 published: '2003-02-23'
 column_slug: event-coverage

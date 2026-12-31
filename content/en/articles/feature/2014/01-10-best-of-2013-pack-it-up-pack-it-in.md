@@ -2,7 +2,6 @@
 id: jsm8e7sc
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-10-best-of-2013-pack-it-up-pack-it-in
 title: 'Best of 2013: Pack it Up, Pack it In'
 published: '2014-01-10'
 column_slug: feature

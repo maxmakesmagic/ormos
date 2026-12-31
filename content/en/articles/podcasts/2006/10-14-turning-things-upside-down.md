@@ -2,7 +2,6 @@
 id: ax9t964w
 kind: article
 lang: en
-path: /en/articles/podcasts/2006/10-14-turning-things-upside-down
 title: Turning Things Upside Down
 published: '2006-10-14'
 column_slug: podcasts

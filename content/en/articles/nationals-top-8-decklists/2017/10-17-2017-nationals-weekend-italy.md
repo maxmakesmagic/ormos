@@ -2,7 +2,6 @@
 id: kdd2t2ga
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-17-2017-nationals-weekend-italy
 title: 2017 Nationals Weekend Italy
 published: '2017-10-17'
 column_slug: nationals-top-8-decklists

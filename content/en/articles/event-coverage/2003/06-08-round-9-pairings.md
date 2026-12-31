@@ -2,7 +2,6 @@
 id: 6z0qsjsg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-9-pairings
 title: Round 9 Pairings
 published: '2003-06-08'
 column_slug: event-coverage

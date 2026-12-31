@@ -2,7 +2,6 @@
 id: m3tangmh
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-04-frilled-mystic
 title: Frilled Mystic
 published: '2019-01-04'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: qx771d87
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-20-scars-of-mirrodin-prerelease-primer
 title: Scars of Mirrodin Prerelease Primer
 published: '2010-09-20'
 column_slug: feature

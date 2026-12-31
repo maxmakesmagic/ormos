@@ -2,7 +2,6 @@
 id: cbsydy0a
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-5-kyle-rose-vs-kamiel-cornelissen
 title: 'Round 5: Kyle Rose vs. Kamiel Cornelissen'
 published: null
 column_slug: null

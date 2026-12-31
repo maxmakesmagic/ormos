@@ -2,7 +2,6 @@
 id: h5qyjv4e
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-4-pairings
 title: Round 4 Pairings
 published: '2003-07-12'
 column_slug: event-coverage

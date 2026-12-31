@@ -2,7 +2,6 @@
 id: vay9z8m6
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-9-pairings
 title: Grand Prix Chicago Round 9 Pairings
 published: '2012-11-10'
 column_slug: null

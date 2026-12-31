@@ -2,7 +2,6 @@
 id: haj0dwjw
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-12-standings
 title: Round 12 Standings
 published: '2018-09-07'
 column_slug: null

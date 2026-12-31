@@ -2,7 +2,6 @@
 id: hpvkwhjx
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-03-15'
 column_slug: null

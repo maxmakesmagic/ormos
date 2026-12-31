@@ -2,7 +2,6 @@
 id: whkvs22m
 kind: event
 lang: en
-path: /en/events/2008/pthol08/decklists-day-one-decklists-n-z
 title: 'Decklists: Day One Decklists, N-Z'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h5gp74ck
 kind: event
 lang: en
-path: /en/events/2002/losangeles02/grand-prix-los-angeles
 title: Grand Prix - Los Angeles
 published: null
 column_slug: null

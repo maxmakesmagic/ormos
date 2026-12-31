@@ -2,7 +2,6 @@
 id: vcz5adzx
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/04-22-unbroken-and-unbowed
 title: Unbroken and Unbowed
 published: '2015-04-22'
 column_slug: magic-story

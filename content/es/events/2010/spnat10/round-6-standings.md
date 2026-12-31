@@ -2,7 +2,6 @@
 id: 4svbht2z
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-6-standings
 title: Round 6 Standings
 published: '2010-08-07'
 column_slug: null

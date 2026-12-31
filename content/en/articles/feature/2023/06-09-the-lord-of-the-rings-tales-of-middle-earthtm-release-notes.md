@@ -2,7 +2,6 @@
 id: pdepn68m
 kind: article
 lang: en
-path: /en/articles/feature/2023/06-09-the-lord-of-the-rings-tales-of-middle-earthtm-release-notes
 title: 'The Lord of the Rings: Tales of Middle-earth™ Release Notes'
 published: '2023-06-09'
 column_slug: feature

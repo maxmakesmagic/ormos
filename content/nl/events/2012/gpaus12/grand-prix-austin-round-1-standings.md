@@ -2,7 +2,6 @@
 id: gy1a39qz
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-1-standings
 title: Grand Prix Austin Round 1 Standings
 published: '2012-01-07'
 column_slug: null

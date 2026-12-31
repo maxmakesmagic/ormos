@@ -2,7 +2,6 @@
 id: j6bf6x2j
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/the-evolution-of-a-format-some-painful-truths
 title: The Evolution of a Format, Some Painful Truths
 published: '2016-01-09'
 column_slug: null

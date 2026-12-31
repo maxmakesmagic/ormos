@@ -2,7 +2,6 @@
 id: 4ssvx8ty
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpnii09/grand-prix-niigata-2009-round-5-results
 title: 'Grand Prix Niigata 2009: Round 5 Results'
 published: null
 column_slug: null

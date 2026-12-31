@@ -2,7 +2,6 @@
 id: hw11ke33
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-10-july-magic-tournament-rules-release-notes
 title: July Magic Tournament Rules Release Notes
 published: '2017-07-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1bn63t0b
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0yjzc4gn
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

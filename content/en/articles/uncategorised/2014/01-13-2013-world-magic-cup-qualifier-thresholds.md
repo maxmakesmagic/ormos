@@ -2,7 +2,6 @@
 id: 7ev36mpm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/01-13-2013-world-magic-cup-qualifier-thresholds
 title: 2013 World Magic Cup Qualifier Thresholds
 published: '2014-01-13'
 column_slug: uncategorised

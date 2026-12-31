@@ -2,7 +2,6 @@
 id: 6db90s3v
 kind: event
 lang: en
-path: /en/events/2003/ptven03/last-chance-qualifier-metagame
 title: Last Chance Qualifier Metagame
 published: null
 column_slug: null

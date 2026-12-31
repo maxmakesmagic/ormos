@@ -2,7 +2,6 @@
 id: bgzwa71m
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-6-results
 title: Round 6 Results
 published: '2007-11-10'
 column_slug: event-coverage

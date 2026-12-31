@@ -2,7 +2,6 @@
 id: n94q5nr7
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: null
 column_slug: null

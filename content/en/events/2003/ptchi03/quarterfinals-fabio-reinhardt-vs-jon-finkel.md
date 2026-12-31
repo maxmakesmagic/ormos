@@ -2,7 +2,6 @@
 id: tvq2ffjj
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/quarterfinals-fabio-reinhardt-vs-jon-finkel
 title: 'Quarterfinals: Fabio Reinhardt vs. Jon Finkel'
 published: null
 column_slug: null

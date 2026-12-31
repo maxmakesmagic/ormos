@@ -2,7 +2,6 @@
 id: badsxzzm
 kind: event
 lang: en
-path: /en/events/2002/euro02/all-night-magic-recap-2
 title: All Night Magic Recap 2
 published: null
 column_slug: null

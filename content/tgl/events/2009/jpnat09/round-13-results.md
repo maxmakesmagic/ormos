@@ -2,7 +2,6 @@
 id: 2khb6c77
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-13-results
 title: Round 13 Results
 published: '2009-07-17'
 column_slug: null

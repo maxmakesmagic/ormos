@@ -2,7 +2,6 @@
 id: p0zpb59n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-4-feature-match-ken-ho-vs-alex-shvartsman
 title: 'Round 4 Feature Match: Ken Ho vs. Alex Shvartsman'
 published: '2003-07-12'
 column_slug: event-coverage

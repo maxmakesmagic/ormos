@@ -2,7 +2,6 @@
 id: v4g5gp3e
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-07'
 column_slug: null

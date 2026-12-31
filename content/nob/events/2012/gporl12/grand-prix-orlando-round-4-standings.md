@@ -2,7 +2,6 @@
 id: w6zz655t
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-4-standings
 title: Grand Prix Orlando Round 4 Standings
 published: '2012-01-14'
 column_slug: null

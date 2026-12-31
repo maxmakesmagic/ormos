@@ -2,7 +2,6 @@
 id: kk47sv7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-eivind-nitter
 title: 'Top 8 Profile: Eivind Nitter'
 published: '2002-05-04'
 column_slug: event-coverage

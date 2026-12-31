@@ -2,7 +2,6 @@
 id: xc5b1yh5
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

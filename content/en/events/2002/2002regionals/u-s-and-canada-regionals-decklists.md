@@ -2,7 +2,6 @@
 id: yp336nvy
 kind: event
 lang: en
-path: /en/events/2002/2002regionals/u-s-and-canada-regionals-decklists
 title: U.S. and Canada Regionals Decklists
 published: '2002-04-19'
 column_slug: null

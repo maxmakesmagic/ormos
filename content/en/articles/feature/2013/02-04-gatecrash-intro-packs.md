@@ -2,7 +2,6 @@
 id: ykp3p1bx
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-04-gatecrash-intro-packs
 title: Gatecrash Intro Packs
 published: '2013-02-04'
 column_slug: feature

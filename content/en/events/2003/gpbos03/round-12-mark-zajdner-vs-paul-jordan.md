@@ -2,7 +2,6 @@
 id: 6dh63kbz
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-12-mark-zajdner-vs-paul-jordan
 title: 'Round 12: Mark Zajdner vs. Paul Jordan'
 published: null
 column_slug: null

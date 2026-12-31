@@ -2,7 +2,6 @@
 id: r9tatvn0
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-7-black-pairings
 title: ROUND 7 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

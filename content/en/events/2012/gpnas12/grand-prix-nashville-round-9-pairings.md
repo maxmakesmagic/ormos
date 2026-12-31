@@ -2,7 +2,6 @@
 id: rdf5mtwz
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-9-pairings
 title: Grand Prix Nashville Round 9 Pairings
 published: '2012-03-17'
 column_slug: null

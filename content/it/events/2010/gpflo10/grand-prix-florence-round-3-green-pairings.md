@@ -2,7 +2,6 @@
 id: 9576y7y9
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-3-green-pairings
 title: Grand Prix-Florence Round 3 Green Pairings
 published: '2010-11-27'
 column_slug: null

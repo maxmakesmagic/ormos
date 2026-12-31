@@ -2,7 +2,6 @@
 id: gwqjsbr6
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-10-10'
 column_slug: null

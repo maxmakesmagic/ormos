@@ -2,7 +2,6 @@
 id: wgkbyg1r
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-22-double-trouble
 title: Double Trouble
 published: '2013-05-22'
 column_slug: limitedinformation

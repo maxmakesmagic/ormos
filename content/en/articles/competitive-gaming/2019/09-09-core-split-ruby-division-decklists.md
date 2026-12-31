@@ -2,7 +2,6 @@
 id: gd0qza23
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/09-09-core-split-ruby-division-decklists
 title: Core Split Ruby Division Decklists
 published: '2019-09-09'
 column_slug: competitive-gaming

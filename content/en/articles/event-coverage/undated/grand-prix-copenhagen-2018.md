@@ -2,7 +2,6 @@
 id: hpw83bhd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-copenhagen-2018
 title: Grand Prix Copenhagen 2018
 published: null
 column_slug: event-coverage

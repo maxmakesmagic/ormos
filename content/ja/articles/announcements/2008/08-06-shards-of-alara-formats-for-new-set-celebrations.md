@@ -2,7 +2,6 @@
 id: b9s5ffzd
 kind: article
 lang: ja
-path: /ja/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: アラーラの断片 新セット発売記念大会フォーマット
 published: '2008-08-06'
 column_slug: announcements

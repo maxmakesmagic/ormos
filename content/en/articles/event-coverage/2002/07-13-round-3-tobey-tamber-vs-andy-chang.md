@@ -2,7 +2,6 @@
 id: f79rrs4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-3-tobey-tamber-vs-andy-chang
 title: 'Round 3: Tobey Tamber vs. Andy Chang'
 published: '2002-07-13'
 column_slug: event-coverage

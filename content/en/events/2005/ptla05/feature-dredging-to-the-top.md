@@ -2,7 +2,6 @@
 id: xyn6n6q7
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-dredging-to-the-top
 title: 'Feature: Dredging to the Top'
 published: null
 column_slug: null

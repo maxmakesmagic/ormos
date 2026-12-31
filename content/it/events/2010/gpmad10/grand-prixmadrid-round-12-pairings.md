@@ -2,7 +2,6 @@
 id: aawy8xwz
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-12-pairings
 title: 'Grand Prix–Madrid: Round 12 Pairings'
 published: '2010-02-28'
 column_slug: null

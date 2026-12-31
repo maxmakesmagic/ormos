@@ -2,7 +2,6 @@
 id: 0pvte2kr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/02-16-25-random-things-about-magic
 title: 25 Random Things About Magic
 published: '2009-02-16'
 column_slug: makingmagic

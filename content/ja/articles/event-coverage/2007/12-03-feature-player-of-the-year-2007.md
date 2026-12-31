@@ -2,7 +2,6 @@
 id: xe5d7smr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2007/12-03-feature-player-of-the-year-2007
 title: 'Feature : Player of the Year 2007 ― 斎藤 友晴(東京)'
 published: '2007-12-03'
 column_slug: event-coverage

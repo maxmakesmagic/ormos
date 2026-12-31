@@ -2,7 +2,6 @@
 id: pqrsv1sj
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-3-standings-7
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gfkemncc
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-day-3-highlights
 title: Mythic Championship II Day 3 Highlights
 published: '2019-04-28'
 column_slug: null

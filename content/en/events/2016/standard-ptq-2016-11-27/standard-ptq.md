@@ -2,7 +2,6 @@
 id: nrbgcqhe
 kind: event
 lang: en
-path: /en/events/2016/standard-ptq-2016-11-27/standard-ptq
 title: Standard PTQ
 published: '2016-11-27'
 column_slug: null

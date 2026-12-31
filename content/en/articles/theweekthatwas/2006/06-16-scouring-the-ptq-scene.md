@@ -2,7 +2,6 @@
 id: dqvxmwrc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/06-16-scouring-the-ptq-scene
 title: Scouring the PTQ Scene
 published: '2006-06-16'
 column_slug: theweekthatwas

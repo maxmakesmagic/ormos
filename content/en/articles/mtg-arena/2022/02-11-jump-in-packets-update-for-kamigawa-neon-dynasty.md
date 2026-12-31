@@ -2,7 +2,6 @@
 id: h76tk9eq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/02-11-jump-in-packets-update-for-kamigawa-neon-dynasty
 title: 'Jump In! Packets Update for Kamigawa: Neon Dynasty'
 published: '2022-02-11'
 column_slug: mtg-arena

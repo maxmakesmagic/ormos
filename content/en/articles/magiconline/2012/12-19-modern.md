@@ -2,7 +2,6 @@
 id: 063q6hb6
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-19-modern
 title: Modern
 published: '2012-12-19'
 column_slug: magiconline

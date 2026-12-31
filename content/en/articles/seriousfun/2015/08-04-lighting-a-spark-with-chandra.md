@@ -2,7 +2,6 @@
 id: 6nnq9gf1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/08-04-lighting-a-spark-with-chandra
 title: Lighting a Spark with Chandra
 published: '2015-08-04'
 column_slug: seriousfun

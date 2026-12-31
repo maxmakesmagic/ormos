@@ -2,7 +2,6 @@
 id: x5wp9s88
 kind: event
 lang: en
-path: /en/events/2006/pthon06/feature-10-years-on-tour
 title: 'Feature: 10 Years on Tour'
 published: null
 column_slug: null

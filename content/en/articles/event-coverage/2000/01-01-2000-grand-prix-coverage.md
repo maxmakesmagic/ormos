@@ -2,7 +2,6 @@
 id: za047t3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-grand-prix-coverage
 title: 2000 Grand Prix Coverage
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z8f21w88
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2009-regional-qualifier-winners
 title: The Limits 2009 Regional Qualifier Winners
 published: null
 column_slug: event-coverage

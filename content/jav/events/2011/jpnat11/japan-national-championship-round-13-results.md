@@ -2,7 +2,6 @@
 id: 5wykh2ww
 kind: event
 lang: jav
-path: /jav/events/2011/jpnat11/japan-national-championship-round-13-results
 title: Japan National Championship Round 13 Results
 published: '2011-07-16'
 column_slug: null

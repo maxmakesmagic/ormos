@@ -2,7 +2,6 @@
 id: 0qc2b0t9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-12-grand-prix-paris-round-5-green-pairings
 title: Grand Prix Paris Round 5 Green Pairings
 published: '2011-02-12'
 column_slug: event-coverage

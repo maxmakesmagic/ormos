@@ -2,7 +2,6 @@
 id: 3ydsxk8b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999finals-recap
 title: Pro Tour-Chicago 1999Finals Recap
 published: '2000-01-01'
 column_slug: feature

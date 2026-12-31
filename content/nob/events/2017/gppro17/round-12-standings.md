@@ -2,7 +2,6 @@
 id: bmm7ezcz
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-09-30'
 column_slug: null

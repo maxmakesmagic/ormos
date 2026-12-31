@@ -2,7 +2,6 @@
 id: kt9064kk
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-1-results
 title: STAGE ONE ROUND 1 RESULTS
 published: '2015-12-13'
 column_slug: null

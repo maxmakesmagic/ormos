@@ -2,7 +2,6 @@
 id: ktcyt4j7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-15-action-packaging-2
 title: Action Packaging
 published: '2011-03-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ssjg2sa8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-final-standings-by-player
 title: Final Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

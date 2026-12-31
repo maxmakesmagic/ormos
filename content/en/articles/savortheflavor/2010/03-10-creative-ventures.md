@@ -2,7 +2,6 @@
 id: ejptzgnn
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/03-10-creative-ventures
 title: Creative Ventures
 published: '2010-03-10'
 column_slug: savortheflavor

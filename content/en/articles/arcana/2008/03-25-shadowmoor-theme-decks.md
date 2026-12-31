@@ -2,7 +2,6 @@
 id: rhv6wbgx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-25-shadowmoor-theme-decks
 title: Shadowmoor Theme Decks
 published: '2008-03-25'
 column_slug: arcana

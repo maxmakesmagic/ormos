@@ -2,7 +2,6 @@
 id: z2aqtdg6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-03-alchemy-rebalancing-for-april-4-2023
 title: Alchemy Rebalancing for April 4, 2023
 published: '2023-04-03'
 column_slug: mtg-arena

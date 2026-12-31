@@ -2,7 +2,6 @@
 id: xzn689me
 kind: event
 lang: en
-path: /en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information
 title: Pro Tour Born of the Gods Event Information
 published: null
 column_slug: null

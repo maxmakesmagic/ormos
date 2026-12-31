@@ -2,7 +2,6 @@
 id: s4frcrky
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-02-wallpaper-of-the-week-sickle-ripper
 title: 'Wallpaper of the Week: Sickle Ripper'
 published: '2008-05-02'
 column_slug: arcana

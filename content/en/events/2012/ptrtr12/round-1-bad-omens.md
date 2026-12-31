@@ -2,7 +2,6 @@
 id: hx10ecgy
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-1-bad-omens
 title: 'Round 1: Bad Omens'
 published: '2012-10-19'
 column_slug: null

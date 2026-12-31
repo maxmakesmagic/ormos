@@ -2,7 +2,6 @@
 id: 1j5ks80n
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-8-standings
 title: Grand Prix Charleston Round 8 Standings
 published: '2012-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hgz8xjwr
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-13-pods
 title: Round 13 Pods
 published: null
 column_slug: null

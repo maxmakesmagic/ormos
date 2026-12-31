@@ -2,7 +2,6 @@
 id: 55fxf6na
 kind: event
 lang: sna
-path: /sna/events/2012/gpnag12/grand-prix-nagoya-round-14-pairings
 title: Grand Prix Nagoya Round 14 Pairings
 published: '2012-12-09'
 column_slug: null

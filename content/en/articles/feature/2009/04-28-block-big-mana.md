@@ -2,7 +2,6 @@
 id: 3t2fesa3
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-28-block-big-mana
 title: Block Big Mana
 published: '2009-04-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e87ea5t7
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-8-feature-match-itaru-ishida-vs-yuusuke-sasaki
 title: 'Round 8 Feature Match: Itaru Ishida vs. Yuusuke Sasaki'
 published: null
 column_slug: null

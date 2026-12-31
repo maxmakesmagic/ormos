@@ -2,7 +2,6 @@
 id: 15rdkvtf
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-02-28/vintage-challenge
 title: Vintage Challenge
 published: '2022-02-28'
 column_slug: null

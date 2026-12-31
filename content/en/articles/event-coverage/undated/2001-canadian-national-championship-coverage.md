@@ -2,7 +2,6 @@
 id: qmx9x02t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-canadian-national-championship-coverage
 title: 2001 Canadian National Championship Coverage
 published: null
 column_slug: event-coverage

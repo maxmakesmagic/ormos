@@ -2,7 +2,6 @@
 id: qz9jadpx
 kind: event
 lang: de
-path: /de/events/2020/gpsyd19/round-4-pairings
 title: Round 4 Pairings
 published: '2019-01-31'
 column_slug: null

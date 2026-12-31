@@ -2,7 +2,6 @@
 id: 8wfpkcae
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/10-14-a-look-at-shards-sealed
 title: A Look at Shards Sealed
 published: '2008-10-14'
 column_slug: limitedinformation

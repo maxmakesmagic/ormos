@@ -2,7 +2,6 @@
 id: 6f8m1199
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-22-meet-the-smiths
 title: Meet the Smiths
 published: '2010-11-22'
 column_slug: arcana

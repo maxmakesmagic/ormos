@@ -2,7 +2,6 @@
 id: 5qd8g7x7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2018-ballot
 title: Pro Tour Hall of Fame 2018 Ballot
 published: null
 column_slug: event-coverage

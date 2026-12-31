@@ -2,7 +2,6 @@
 id: 2mwem2e7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-four-yuri-markin-versus-craig-jones
 title: Feature Match Round Four - Yuri Markin versus Craig Jones
 published: '2000-01-01'
 column_slug: feature

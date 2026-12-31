@@ -2,7 +2,6 @@
 id: 0mqzegnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-hartford-2018
 title: Grand Prix Hartford 2018
 published: null
 column_slug: event-coverage

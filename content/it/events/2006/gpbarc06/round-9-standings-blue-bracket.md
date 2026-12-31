@@ -2,7 +2,6 @@
 id: tx4mmmak
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-9-standings-blue-bracket
 title: Round 9 Standings (Blue Bracket)
 published: null
 column_slug: null

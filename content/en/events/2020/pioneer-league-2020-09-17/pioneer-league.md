@@ -2,7 +2,6 @@
 id: 5wsnvv2g
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-09-17/pioneer-league
 title: Pioneer League
 published: '2020-09-17'
 column_slug: null

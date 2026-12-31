@@ -2,7 +2,6 @@
 id: fr6rzr7v
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-02-14'
 column_slug: null

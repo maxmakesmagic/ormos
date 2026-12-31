@@ -2,7 +2,6 @@
 id: fqqv8vbs
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-11-standings-by-score-2
 title: Round 11 Standings (by Score)
 published: null
 column_slug: event-coverage

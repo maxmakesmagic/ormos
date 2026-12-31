@@ -2,7 +2,6 @@
 id: csfvmta0
 kind: event
 lang: es
-path: /es/events/2008/gpman08/round-1-pairings
 title: Round 1 Pairings
 published: '2008-08-29'
 column_slug: null

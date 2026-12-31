@@ -2,7 +2,6 @@
 id: rw7180et
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-6-results-blue-bracket
 title: Round 6 Results (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

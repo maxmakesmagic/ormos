@@ -2,7 +2,6 @@
 id: v2xh9cr1
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-2-pairings
 title: Round 2 Pairings
 published: '2010-08-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rtakwp2b
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/02-26-anax-duels-the-rageblood
 title: Anax Duels the Rageblood
 published: '2014-02-26'
 column_slug: wallpapers

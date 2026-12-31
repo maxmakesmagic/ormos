@@ -2,7 +2,6 @@
 id: paf3454j
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2023/03-06-card-list
 title: 'Magic Online Treasure Chests: March 6, 2023'
 column_slug: treasure-chests
 column: Treasure Chests

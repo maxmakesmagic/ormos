@@ -2,7 +2,6 @@
 id: 21de47xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-28-day-2-coverage-of-grand-prix-rimini
 title: Day 2 Coverage of Grand Prix Rimini
 published: '2013-07-28'
 column_slug: event-coverage

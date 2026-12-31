@@ -2,7 +2,6 @@
 id: 66vxej97
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/04-24-standard-operating-procedure
 title: Standard Operating Procedure
 published: '2008-04-24'
 column_slug: swimmingwithsharks

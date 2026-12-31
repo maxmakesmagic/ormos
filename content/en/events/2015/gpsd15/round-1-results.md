@@ -2,7 +2,6 @@
 id: thyydg15
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-08-08'
 column_slug: null

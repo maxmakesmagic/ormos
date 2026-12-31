@@ -2,7 +2,6 @@
 id: qfg876rn
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-pairings-12
 title: Round 11 Pairings
 published: null
 column_slug: null

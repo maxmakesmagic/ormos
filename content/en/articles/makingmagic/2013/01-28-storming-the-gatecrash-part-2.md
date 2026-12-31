@@ -2,7 +2,6 @@
 id: 32ker9w2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/01-28-storming-the-gatecrash-part-2
 title: Storming the Gatecrash, Part 2
 published: '2013-01-28'
 column_slug: makingmagic

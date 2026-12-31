@@ -2,7 +2,6 @@
 id: vcjpfcyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-player-profile-jelger-wiegersma
 title: 'Player Profile: Jelger Wiegersma'
 published: '2015-12-18'
 column_slug: event-coverage

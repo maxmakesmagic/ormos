@@ -2,7 +2,6 @@
 id: h3yxkktt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-quarterfinals-its-easy-being-heezy
 title: 'Quarterfinals: It''s Easy Being Heezy'
 published: '2006-03-05'
 column_slug: event-coverage

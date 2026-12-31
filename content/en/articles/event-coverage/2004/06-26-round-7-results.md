@@ -2,7 +2,6 @@
 id: pkakma3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-26-round-7-results
 title: Round 7 Results
 published: '2004-06-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rw59w6t6
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-10-results
 title: Grand Prix Antwerp 2013 Round 10 Results
 published: '2013-10-27'
 column_slug: null

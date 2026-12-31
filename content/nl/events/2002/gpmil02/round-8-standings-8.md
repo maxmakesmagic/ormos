@@ -2,7 +2,6 @@
 id: zbx4bwqw
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-8-standings-8
 title: Round 8 Standings
 published: null
 column_slug: null

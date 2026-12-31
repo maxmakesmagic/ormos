@@ -2,7 +2,6 @@
 id: tkqyza90
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

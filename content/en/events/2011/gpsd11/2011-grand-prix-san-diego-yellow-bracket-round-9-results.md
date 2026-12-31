@@ -2,7 +2,6 @@
 id: 13ysheb3
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-9-results
 title: 2011 Grand Prix San Diego Yellow Bracket Round 9 Results
 published: '2011-11-12'
 column_slug: null

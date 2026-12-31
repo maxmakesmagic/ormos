@@ -2,7 +2,6 @@
 id: p389tdwp
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

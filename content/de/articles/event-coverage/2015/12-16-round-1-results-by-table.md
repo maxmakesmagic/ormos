@@ -2,7 +2,6 @@
 id: 9vfjx1mp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-1-results-by-table
 title: Round 1 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

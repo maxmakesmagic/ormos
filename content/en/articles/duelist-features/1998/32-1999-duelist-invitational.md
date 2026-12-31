@@ -2,7 +2,6 @@
 id: 018c2dee
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/32-1999-duelist-invitational
 title: '1999 Duelist Invitational: Barcelona Bound'
 published: '1998'
 column_slug: duelist-features

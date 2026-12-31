@@ -2,7 +2,6 @@
 id: m7c69zgr
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

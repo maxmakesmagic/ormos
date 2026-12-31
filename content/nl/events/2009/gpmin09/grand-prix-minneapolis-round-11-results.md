@@ -2,7 +2,6 @@
 id: swxfh2gh
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-11-results
 title: 'Grand Prix Minneapolis: Round 11 Results'
 published: '2009-11-15'
 column_slug: null

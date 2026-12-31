@@ -2,7 +2,6 @@
 id: d9e13f8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-invitational-grand-prize-card-submissions
 title: Invitational Grand Prize Card Submissions
 published: '2004-05-12'
 column_slug: event-coverage

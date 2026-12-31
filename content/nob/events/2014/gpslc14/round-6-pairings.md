@@ -2,7 +2,6 @@
 id: 7pe36qqz
 kind: event
 lang: nob
-path: /nob/events/2014/gpslc14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-09-06'
 column_slug: null

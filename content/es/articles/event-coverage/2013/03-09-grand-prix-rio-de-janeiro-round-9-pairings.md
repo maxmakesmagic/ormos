@@ -2,7 +2,6 @@
 id: h28wxy1e
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/03-09-grand-prix-rio-de-janeiro-round-9-pairings
 title: Grand Prix Rio De Janeiro Round 9 Pairings
 published: '2013-03-09'
 column_slug: event-coverage

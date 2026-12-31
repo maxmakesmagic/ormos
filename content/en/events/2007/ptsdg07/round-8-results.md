@@ -2,7 +2,6 @@
 id: wsn4br01
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ct2w4wky
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-24-round-11-standings
 title: Round 11 Standings
 published: '2002-11-24'
 column_slug: event-coverage

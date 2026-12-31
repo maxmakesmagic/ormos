@@ -2,7 +2,6 @@
 id: scdevvtw
 kind: event
 lang: en
-path: /en/events/2015/cc15/community-cup-wizards-team
 title: 'Community Cup: Wizards Team'
 published: '2015-09-19'
 column_slug: null

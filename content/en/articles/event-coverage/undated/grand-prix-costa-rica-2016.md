@@ -2,7 +2,6 @@
 id: 8stfe647
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-costa-rica-2016
 title: GRAND PRIX COSTA RICA 2016
 published: null
 column_slug: event-coverage

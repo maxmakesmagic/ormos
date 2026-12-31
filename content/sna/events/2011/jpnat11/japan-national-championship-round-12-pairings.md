@@ -2,7 +2,6 @@
 id: t807n22x
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-12-pairings
 title: Japan National Championship Round 12 Pairings
 published: '2011-07-17'
 column_slug: null

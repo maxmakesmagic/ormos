@@ -2,7 +2,6 @@
 id: jrddqt3b
 kind: event
 lang: ind
-path: /ind/events/2013/gpvie13/grand-prix-vienna-2013-round-9-pairings
 title: Grand Prix Vienna 2013 Round 9 Pairings
 published: '2013-11-30'
 column_slug: null

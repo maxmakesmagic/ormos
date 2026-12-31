@@ -2,7 +2,6 @@
 id: f0kqb42v
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-10-for-the-sake-of-argument
 title: For The Sake of Argument
 published: '2014-01-10'
 column_slug: feature

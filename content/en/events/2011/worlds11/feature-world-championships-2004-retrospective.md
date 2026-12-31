@@ -2,7 +2,6 @@
 id: cskm29ew
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-world-championships-2004-retrospective
 title: 'Feature: World Championships 2004 Retrospective'
 published: '2011-11-17'
 column_slug: null

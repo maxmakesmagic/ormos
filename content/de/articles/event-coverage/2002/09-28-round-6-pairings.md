@@ -2,7 +2,6 @@
 id: tgvx40kw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-6-pairings
 title: Round 6 Pairings
 published: '2002-09-28'
 column_slug: event-coverage

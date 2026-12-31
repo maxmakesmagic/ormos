@@ -2,7 +2,6 @@
 id: db654ng7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-steve-omahoney-schwartz-vs-jakub-slemr-u-w-vs-u-r-b
 title: 'Round 9: Steve O''Mahoney-Schwartz vs. Jakub Slemr U/W vs. U/R/B'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x7wxyhy4
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-08-10'
 column_slug: null

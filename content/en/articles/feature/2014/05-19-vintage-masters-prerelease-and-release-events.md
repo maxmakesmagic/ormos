@@ -2,7 +2,6 @@
 id: 1dd5294w
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-19-vintage-masters-prerelease-and-release-events
 title: Vintage Masters Prerelease and Release Events
 published: '2014-05-19'
 column_slug: feature

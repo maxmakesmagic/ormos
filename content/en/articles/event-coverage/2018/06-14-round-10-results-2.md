@@ -2,7 +2,6 @@
 id: s94ym70m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-10-results-2
 title: Round 10 Results
 published: '2018-06-14'
 column_slug: event-coverage

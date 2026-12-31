@@ -2,7 +2,6 @@
 id: 9216xvbg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/2nd-draft-pod-2
 title: '2nd Draft:Pod # 2'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vdbtr8pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-11-standings
 title: Grand Prix Pittsburgh Round 11 Standings
 published: '2013-03-24'
 column_slug: event-coverage

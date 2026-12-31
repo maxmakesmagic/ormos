@@ -2,7 +2,6 @@
 id: 94rjkydq
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-8-results-temur
 title: ROUND 8 RESULTS - TEMUR
 published: '2014-10-04'
 column_slug: null

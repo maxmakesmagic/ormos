@@ -2,7 +2,6 @@
 id: cvz7fxaw
 kind: article
 lang: en
-path: /en/articles/announcements/2020/06-17-jumpstart-cards-being-replaced-in-mtg-arena
 title: Jumpstart cards being replaced in MTG Arena
 published: '2020-06-17'
 column_slug: announcements

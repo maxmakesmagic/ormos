@@ -2,7 +2,6 @@
 id: trxqfd9t
 kind: event
 lang: en
-path: /en/events/2016/ptemn/finals-19-lukas-blohon-white-black-control-vs-2-owen-turtenwald-temur-emerge
 title: 'Finals: (19) Lukas Blohon (White-Black Control) vs. (2) Owen Turtenwald (Temur
   Emerge)'
 published: '2016-08-07'

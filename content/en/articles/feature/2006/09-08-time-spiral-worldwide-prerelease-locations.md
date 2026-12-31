@@ -2,7 +2,6 @@
 id: msebm3ca
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-08-time-spiral-worldwide-prerelease-locations
 title: Time Spiral Worldwide Prerelease Locations
 published: '2006-09-08'
 column_slug: feature

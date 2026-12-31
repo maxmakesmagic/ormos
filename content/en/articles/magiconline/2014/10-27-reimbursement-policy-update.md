@@ -2,7 +2,6 @@
 id: pbp98d8w
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-27-reimbursement-policy-update
 title: Reimbursement Policy Update
 published: '2014-10-27'
 column_slug: magiconline

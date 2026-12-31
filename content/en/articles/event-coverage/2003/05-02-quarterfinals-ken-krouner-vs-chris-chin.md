@@ -2,7 +2,6 @@
 id: bns8p650
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-quarterfinals-ken-krouner-vs-chris-chin
 title: 'Quarterfinals: Ken Krouner vs Chris Chin'
 published: '2003-05-02'
 column_slug: event-coverage

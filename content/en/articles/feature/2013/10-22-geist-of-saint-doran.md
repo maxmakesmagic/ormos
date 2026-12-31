@@ -2,7 +2,6 @@
 id: 9enecj1y
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-22-geist-of-saint-doran
 title: Geist of Saint Doran
 published: '2013-10-22'
 column_slug: feature

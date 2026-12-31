@@ -2,7 +2,6 @@
 id: g599bk9d
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-11-pairings
 title: Grand Prix Manila Round 11 Pairings
 published: '2012-06-17'
 column_slug: null

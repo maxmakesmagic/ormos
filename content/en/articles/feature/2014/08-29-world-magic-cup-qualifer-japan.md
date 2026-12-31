@@ -2,7 +2,6 @@
 id: 623y5tvw
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-29-world-magic-cup-qualifer-japan
 title: World Magic Cup Qualifer Japan
 published: '2014-08-29'
 column_slug: feature

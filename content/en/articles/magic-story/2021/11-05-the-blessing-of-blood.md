@@ -2,7 +2,6 @@
 id: 5p2n2wrh
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-05-the-blessing-of-blood
 title: The Blessing of Blood
 published: '2021-11-05'
 column_slug: magic-story

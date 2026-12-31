@@ -2,7 +2,6 @@
 id: yhh6nes3
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-09-tournament-fact-sheet
 title: Tournament Fact Sheet
 published: '2006-06-09'
 column_slug: feature

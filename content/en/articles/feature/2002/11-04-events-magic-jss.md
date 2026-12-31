@@ -2,7 +2,6 @@
 id: w2zg5en1
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-04-events-magic-jss
 title: events_magic_jss
 published: '2002-11-04'
 column_slug: feature

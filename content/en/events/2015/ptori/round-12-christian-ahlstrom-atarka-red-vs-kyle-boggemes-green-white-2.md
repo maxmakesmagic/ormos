@@ -2,7 +2,6 @@
 id: em3bt4ys
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-12-christian-ahlstrom-atarka-red-vs-kyle-boggemes-green-white-2
 title: 'Round 12: Christian Ahlström (Atarka Red) vs. Kyle Boggemes (Green-White Constellation)'
 published: '2015-08-01'
 column_slug: null

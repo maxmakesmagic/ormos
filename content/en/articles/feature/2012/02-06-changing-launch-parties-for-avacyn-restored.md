@@ -2,7 +2,6 @@
 id: 141jp7ex
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-06-changing-launch-parties-for-avacyn-restored
 title: Changing Launch Parties For Avacyn Restored
 published: '2012-02-06'
 column_slug: feature

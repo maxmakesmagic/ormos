@@ -2,7 +2,6 @@
 id: 6tzjkphc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-12-pairings
 title: Round 12 Pairings
 published: '2002-08-15'
 column_slug: event-coverage

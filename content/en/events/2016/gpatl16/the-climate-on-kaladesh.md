@@ -2,7 +2,6 @@
 id: e9j4phey
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/the-climate-on-kaladesh
 title: The Climate on Kaladesh
 published: '2016-10-09'
 column_slug: null

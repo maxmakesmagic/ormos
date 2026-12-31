@@ -2,7 +2,6 @@
 id: shyt1cyn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/06-20-25-more-random-things-about-magic
 title: 25 More Random Things About Magic
 published: '2016-06-20'
 column_slug: makingmagic

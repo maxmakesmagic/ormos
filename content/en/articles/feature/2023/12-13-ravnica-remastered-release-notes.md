@@ -2,7 +2,6 @@
 id: 3dyckz06
 kind: article
 lang: en
-path: /en/articles/feature/2023/12-13-ravnica-remastered-release-notes
 title: Ravnica Remastered Release Notes
 published: '2023-12-13'
 column_slug: feature

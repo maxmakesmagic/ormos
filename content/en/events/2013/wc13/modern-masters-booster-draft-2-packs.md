@@ -2,7 +2,6 @@
 id: 282kq012
 kind: event
 lang: en
-path: /en/events/2013/wc13/modern-masters-booster-draft-2-packs
 title: 'Modern Masters Booster Draft 2: Packs'
 published: '2013-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yx1p9748
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2011-season-3
 title: Magic Online Championship Series - 2011 Season 3
 published: null
 column_slug: magic-online-results

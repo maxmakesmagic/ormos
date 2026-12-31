@@ -2,7 +2,6 @@
 id: xnkj9s22
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

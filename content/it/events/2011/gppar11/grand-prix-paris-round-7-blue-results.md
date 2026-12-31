@@ -2,7 +2,6 @@
 id: vv3wd85j
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-7-blue-results
 title: Grand Prix Paris Round 7 Blue Results
 published: '2011-02-12'
 column_slug: null

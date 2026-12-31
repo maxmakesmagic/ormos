@@ -2,7 +2,6 @@
 id: jwmbypvk
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-7-standings
 title: Round 7 Standings
 published: '2002-07-13'
 column_slug: event-coverage

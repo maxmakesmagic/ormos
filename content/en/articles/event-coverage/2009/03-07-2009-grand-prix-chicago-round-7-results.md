@@ -2,7 +2,6 @@
 id: 39vw5qwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-round-7-results
 title: '2009 Grand Prix Chicago: Round 7 Results'
 published: '2009-03-07'
 column_slug: event-coverage

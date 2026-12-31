@@ -2,7 +2,6 @@
 id: 74htyx2e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-gateway-top-8-chris-senhouse-vs-craig-wescoe
 title: 'Gateway Top 8: Chris Senhouse vs. Craig Wescoe'
 published: '2000-01-01'
 column_slug: feature

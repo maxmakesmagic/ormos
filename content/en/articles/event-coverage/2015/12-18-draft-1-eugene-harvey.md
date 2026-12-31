@@ -2,7 +2,6 @@
 id: 3p5db06v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-1-eugene-harvey
 title: 'Draft 1: Eugene Harvey'
 published: '2015-12-18'
 column_slug: event-coverage

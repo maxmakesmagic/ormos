@@ -2,7 +2,6 @@
 id: 6fjqhaev
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9m4d777b
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-new-orleans
 title: Wise Words - New Orleans
 published: '2001-11-08'
 column_slug: null

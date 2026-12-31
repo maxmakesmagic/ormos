@@ -2,7 +2,6 @@
 id: ctd3w2fk
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-7-kazuya-hirabayashi-vs-katsuhiro-mori
 title: 'Round 7: Kazuya Hirabayashi vs. Katsuhiro Mori'
 published: null
 column_slug: null

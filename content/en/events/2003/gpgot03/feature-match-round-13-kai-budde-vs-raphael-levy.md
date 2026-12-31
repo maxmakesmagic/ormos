@@ -2,7 +2,6 @@
 id: 99rw5bks
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-13-kai-budde-vs-raphael-levy
 title: 'Feature Match Round 13: Kai Budde vs. Raphael Levy'
 published: null
 column_slug: null

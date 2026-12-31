@@ -2,7 +2,6 @@
 id: 0t62q2bm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-feature-the-top-8-players
 title: 'Feature: The Top 8 Players'
 published: '2007-02-10'
 column_slug: event-coverage

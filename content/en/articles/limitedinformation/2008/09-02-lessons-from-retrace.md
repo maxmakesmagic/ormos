@@ -2,7 +2,6 @@
 id: wy5cc29k
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/09-02-lessons-from-retrace
 title: Lessons from Retrace
 published: '2008-09-02'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: s7k3v282
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/11-18-so-starstorm-is-out
 title: So, Starstorm is out...
 published: '2004-11-18'
 column_slug: theweekthatwas

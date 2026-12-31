@@ -2,7 +2,6 @@
 id: 918ghx53
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-01-magic-weekend-san-francisco-event-information
 title: Magic Weekend San Francisco Event Information
 published: '2011-11-01'
 column_slug: feature

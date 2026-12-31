@@ -2,7 +2,6 @@
 id: kxtsyw21
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-25-extended-daily-88918410
 title: 'Extended Daily #88918410'
 published: '2010-01-25'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 46twz67f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-prince-edward-island
 title: '2005 Champs Decklists: Prince Edward Island'
 published: '2005-11-05'
 column_slug: event-coverage

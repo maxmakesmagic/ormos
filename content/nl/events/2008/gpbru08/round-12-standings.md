@@ -2,7 +2,6 @@
 id: 8trertwt
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ykyz6rzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-draft-1-mattias-jorstedt
 title: 'Draft 1: Mattias Jorstedt'
 published: '2002-03-05'
 column_slug: event-coverage

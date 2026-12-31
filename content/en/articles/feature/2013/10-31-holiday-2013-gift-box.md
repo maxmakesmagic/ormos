@@ -2,7 +2,6 @@
 id: tjjjar3k
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-31-holiday-2013-gift-box
 title: Holiday 2013 Gift Box
 published: '2013-10-31'
 column_slug: feature

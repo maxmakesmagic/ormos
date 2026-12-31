@@ -2,7 +2,6 @@
 id: bapgvakp
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-3-slaughter-packed
 title: 'Round 3: Slaughter-Packed'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: awgzf2eq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-07-round-2-pairings
 title: Round 2 Pairings
 published: '2008-03-07'
 column_slug: event-coverage

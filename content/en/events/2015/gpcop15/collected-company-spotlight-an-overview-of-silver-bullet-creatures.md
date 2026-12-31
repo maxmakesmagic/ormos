@@ -2,7 +2,6 @@
 id: 0xjqnmgn
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/collected-company-spotlight-an-overview-of-silver-bullet-creatures
 title: 'Collected Company Spotlight: An Overview of Silver Bullet Creatures'
 published: '2015-06-20'
 column_slug: null

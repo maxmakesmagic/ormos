@@ -2,7 +2,6 @@
 id: ev6ymn2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-7-an-undefeated-day-on-the-line-gerard-fabiano-vs-mike-patnik
 title: 'Round 7: An Undefeated Day on the Line: Gerard Fabiano vs. Mike Patnik'
 published: '2005-08-12'
 column_slug: event-coverage

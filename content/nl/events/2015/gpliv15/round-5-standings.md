@@ -2,7 +2,6 @@
 id: 64pvxstb
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-03-07'
 column_slug: null

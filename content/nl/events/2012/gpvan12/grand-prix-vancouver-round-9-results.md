@@ -2,7 +2,6 @@
 id: zz8c4e2c
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-9-results
 title: Grand Prix Vancouver Round 9 Results
 published: '2012-06-23'
 column_slug: null

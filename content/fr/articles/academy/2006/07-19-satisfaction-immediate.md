@@ -2,7 +2,6 @@
 id: 91r6z7vm
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/07-19-satisfaction-immediate
 title: Satisfaction immédiate
 published: '2006-07-19'
 column_slug: academy

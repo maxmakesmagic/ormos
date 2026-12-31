@@ -2,7 +2,6 @@
 id: 3wardp6w
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-19-magic-the-gathering-professional-points-structure
 title: 'Magic: The Gathering Professional Points Structure'
 published: '2004-10-19'
 column_slug: feature

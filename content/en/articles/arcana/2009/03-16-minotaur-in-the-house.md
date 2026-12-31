@@ -2,7 +2,6 @@
 id: ncf1xb94
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-16-minotaur-in-the-house
 title: Minotaur in the House!
 published: '2009-03-16'
 column_slug: arcana

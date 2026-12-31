@@ -2,7 +2,6 @@
 id: nkyzf0nd
 kind: event
 lang: tgl
-path: /tgl/events/2021/gpchiba19/grand-prix-chiba-2019-final-standings
 title: Grand Prix Chiba 2019 Final Standings
 published: '2019-08-07'
 column_slug: null

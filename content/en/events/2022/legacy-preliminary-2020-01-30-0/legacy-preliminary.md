@@ -2,7 +2,6 @@
 id: y7xbzzk2
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-01-30-0/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-01-30'
 column_slug: null

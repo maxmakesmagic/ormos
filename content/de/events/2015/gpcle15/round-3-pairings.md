@@ -2,7 +2,6 @@
 id: drmwea6n
 kind: event
 lang: de
-path: /de/events/2015/gpcle15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-03-14'
 column_slug: null

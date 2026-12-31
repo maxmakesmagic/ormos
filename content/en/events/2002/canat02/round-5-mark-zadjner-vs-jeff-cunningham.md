@@ -2,7 +2,6 @@
 id: jndbd0e2
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-5-mark-zadjner-vs-jeff-cunningham
 title: 'Round 5: Mark Zadjner vs. Jeff Cunningham'
 published: null
 column_slug: null

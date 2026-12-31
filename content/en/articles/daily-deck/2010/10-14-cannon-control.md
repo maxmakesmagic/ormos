@@ -2,7 +2,6 @@
 id: eh5tgwy8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-14-cannon-control
 title: Cannon Control
 published: '2010-10-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 855wpq7v
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-855wpq7v
 title: 9th-32nd Decklists
 published: 2017-08-13
 event_code: null

@@ -2,7 +2,6 @@
 id: skm5fw5n
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-quarterfinals-bob-maher-vs-brian-kibler
 title: 'Quarterfinals: Bob Maher vs. Brian Kibler'
 published: '2016-01-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gxfvb4sx
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-04-11'
 column_slug: null

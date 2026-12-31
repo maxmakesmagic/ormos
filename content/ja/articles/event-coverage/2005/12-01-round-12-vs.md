@@ -2,7 +2,6 @@
 id: vzzzdfwm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-12-vs
 title: 'Round 12: 浅原 晃(神奈川) vs. 鍛冶 友浩(埼玉)'
 published: '2005-12-01'
 column_slug: event-coverage

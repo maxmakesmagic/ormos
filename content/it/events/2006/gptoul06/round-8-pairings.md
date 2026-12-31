@@ -2,7 +2,6 @@
 id: 0m8tg0pp
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

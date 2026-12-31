@@ -2,7 +2,6 @@
 id: gs1v45r5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-30-zero-ticket-events-on-magic-online
 title: Zero Ticket Events on Magic Online!
 published: '2014-04-30'
 column_slug: arcana

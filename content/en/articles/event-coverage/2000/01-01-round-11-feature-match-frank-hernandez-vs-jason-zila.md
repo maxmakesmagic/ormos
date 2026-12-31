@@ -2,7 +2,6 @@
 id: ey3sjbpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-frank-hernandez-vs-jason-zila
 title: 'Round 11 Feature Match: Frank Hernandez vs. Jason Zila'
 published: '2000-01-01'
 column_slug: event-coverage

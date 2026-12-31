@@ -2,7 +2,6 @@
 id: z55gx8gr
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-02-grand-prix-vancouver-2012-trials
 title: Grand Prix Vancouver 2012 Trials
 published: '2012-04-02'
 column_slug: feature

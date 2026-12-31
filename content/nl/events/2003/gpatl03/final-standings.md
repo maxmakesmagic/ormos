@@ -2,7 +2,6 @@
 id: 90h4n575
 kind: event
 lang: nl
-path: /nl/events/2003/gpatl03/final-standings
 title: Final Standings
 published: null
 column_slug: null

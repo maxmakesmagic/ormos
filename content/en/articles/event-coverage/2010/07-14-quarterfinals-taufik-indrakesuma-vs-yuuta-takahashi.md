@@ -2,7 +2,6 @@
 id: c85mxyze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-quarterfinals-taufik-indrakesuma-vs-yuuta-takahashi
 title: 'Quarterfinals: Taufik Indrakesuma vs Yuuta Takahashi'
 published: '2010-07-14'
 column_slug: event-coverage

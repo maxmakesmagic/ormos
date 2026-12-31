@@ -2,7 +2,6 @@
 id: q18spkhc
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-09-24/legacy-challenge
 title: Legacy Challenge
 published: '2018-09-24'
 column_slug: null

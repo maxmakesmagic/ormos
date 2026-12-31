@@ -2,7 +2,6 @@
 id: dw3cj20p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-video-deck-tech-jund-with-tom-dixon
 title: 'Video Deck Tech: Jund with Tom Dixon'
 published: '2011-09-03'
 column_slug: event-coverage

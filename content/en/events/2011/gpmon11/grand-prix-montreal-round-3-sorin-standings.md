@@ -2,7 +2,6 @@
 id: z2pwwevv
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-3-sorin-standings
 title: Grand Prix Montreal Round 3 "Sorin" Standings
 published: '2011-09-17'
 column_slug: null

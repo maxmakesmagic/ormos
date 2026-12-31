@@ -2,7 +2,6 @@
 id: b49kyss9
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/03-19-in-good-company
 title: In Good Company
 published: '2015-03-19'
 column_slug: perilous-research

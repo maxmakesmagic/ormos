@@ -2,7 +2,6 @@
 id: v6q2q938
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

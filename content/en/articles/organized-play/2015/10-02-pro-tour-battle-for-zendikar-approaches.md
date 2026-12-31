@@ -2,7 +2,6 @@
 id: t67pt10f
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/10-02-pro-tour-battle-for-zendikar-approaches
 title: Pro Tour Battle for Zendikar Approaches
 published: '2015-10-02'
 column_slug: organized-play

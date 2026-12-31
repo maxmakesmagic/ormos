@@ -2,7 +2,6 @@
 id: 2fkx3tvv
 kind: deck
 lang: en
-path: /en/decks/ptq-top-8-decklists-2fkx3tvv
 title: PTQ Top 8 Decklists
 published: 2017-05-07
 event_code: null

@@ -2,7 +2,6 @@
 id: 7p9zpmfb
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/pro-tourkuala-lumpur-blog
 title: Pro Tour–Kuala Lumpur Blog
 published: null
 column_slug: null

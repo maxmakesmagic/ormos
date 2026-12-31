@@ -2,7 +2,6 @@
 id: d1rahpyf
 kind: event
 lang: nl
-path: /nl/events/2007/gpams07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

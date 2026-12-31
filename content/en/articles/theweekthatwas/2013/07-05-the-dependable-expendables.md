@@ -2,7 +2,6 @@
 id: mr27fm29
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/07-05-the-dependable-expendables
 title: The Dependable Expendables
 published: '2013-07-05'
 column_slug: theweekthatwas

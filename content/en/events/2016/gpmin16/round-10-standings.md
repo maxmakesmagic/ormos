@@ -2,7 +2,6 @@
 id: e1edvp48
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-05-29'
 column_slug: null

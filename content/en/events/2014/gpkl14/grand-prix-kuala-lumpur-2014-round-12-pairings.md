@@ -2,7 +2,6 @@
 id: 1vg2gvd4
 kind: event
 lang: en
-path: /en/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-12-pairings
 title: Grand Prix Kuala Lumpur 2014 Round 12 Pairings
 published: '2014-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mcn69c9f
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-3-standings
 title: Team Round 3 Standings
 published: null
 column_slug: null

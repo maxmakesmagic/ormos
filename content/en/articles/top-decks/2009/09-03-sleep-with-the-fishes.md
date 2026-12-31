@@ -2,7 +2,6 @@
 id: 08g9s4vp
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/09-03-sleep-with-the-fishes
 title: Sleep with the Fishes
 published: '2009-09-03'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 73vrrwws
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-25-top-25-rankings-september-25-2014
 title: Top 25 Rankings, September 25, 2014
 published: '2014-09-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9jgkd14x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-semifinals-scattered-into-dust
 title: 'Semifinals: Scattered into Dust'
 published: '2006-05-07'
 column_slug: event-coverage

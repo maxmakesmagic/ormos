@@ -2,7 +2,6 @@
 id: 5x3be0j3
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-finalists-3
 title: The Great Designer Search 2 Finalists
 published: '2010-11-03'
 column_slug: greatdesignersearch2

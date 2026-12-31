@@ -2,7 +2,6 @@
 id: dbmfrkt6
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-5
 title: Results Round 5
 published: '2008-11-21'
 column_slug: null

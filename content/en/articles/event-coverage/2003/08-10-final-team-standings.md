@@ -2,7 +2,6 @@
 id: 2k7yr7e6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-final-team-standings
 title: Final Team Standings
 published: '2003-08-10'
 column_slug: event-coverage

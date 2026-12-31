@@ -2,7 +2,6 @@
 id: ey9hnmj0
 kind: event
 lang: en
-path: /en/events/2013/gpsd13/grand-prix-san-diego-round-6-pairings
 title: Grand Prix San Diego Round 6 Pairings
 published: '2013-03-16'
 column_slug: null

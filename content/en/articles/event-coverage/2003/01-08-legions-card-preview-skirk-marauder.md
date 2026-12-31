@@ -2,7 +2,6 @@
 id: ty81ddr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-08-legions-card-preview-skirk-marauder
 title: 'Legions Card Preview: Skirk Marauder'
 published: '2003-01-08'
 column_slug: event-coverage

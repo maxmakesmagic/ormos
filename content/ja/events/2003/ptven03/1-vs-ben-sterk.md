@@ -2,7 +2,6 @@
 id: aac1qwxv
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/1-vs-ben-sterk
 title: 'ラウンド 1: 藤田剛史 vs. Ben Sterk'
 published: null
 column_slug: null

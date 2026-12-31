@@ -2,7 +2,6 @@
 id: 3zr8x6pj
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-11-18'
 column_slug: null

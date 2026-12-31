@@ -2,7 +2,6 @@
 id: rg7hdb34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-6-two-masters-going-at-it
 title: 'Round 6: ''Two Masters Going At It'''
 published: '2005-10-28'
 column_slug: event-coverage

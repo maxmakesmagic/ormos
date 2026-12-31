@@ -2,7 +2,6 @@
 id: d67rq2zy
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2020-01-19/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-01-19'
 column_slug: null

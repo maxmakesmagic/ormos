@@ -2,7 +2,6 @@
 id: 5xtdy14g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/02-27-nuts-and-bolts-higher-rarities
 title: 'Nuts and Bolts: Higher Rarities'
 published: '2012-02-27'
 column_slug: makingmagic

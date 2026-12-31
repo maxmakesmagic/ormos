@@ -2,7 +2,6 @@
 id: f8dryrmc
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-modern-masters-booster-draft-1-packs
 title: 'Modern Masters Booster Draft 1: Packs'
 published: '2013-07-31'
 column_slug: feature

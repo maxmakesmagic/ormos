@@ -2,7 +2,6 @@
 id: wqvges18
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-jssers-at-nationals
 title: JSS'ers at Nationals
 published: '2003-06-27'
 column_slug: event-coverage

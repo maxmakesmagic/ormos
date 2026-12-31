@@ -2,7 +2,6 @@
 id: 7em7xxqk
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-22-grand-prix-london-event-information
 title: Grand Prix London Event Information
 published: '2011-02-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n3gpeby6
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-08-12'
 column_slug: null

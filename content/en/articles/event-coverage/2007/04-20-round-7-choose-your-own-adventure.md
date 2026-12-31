@@ -2,7 +2,6 @@
 id: x1n418rx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-7-choose-your-own-adventure
 title: 'Round 7: Choose Your Own Adventure'
 published: '2007-04-20'
 column_slug: event-coverage

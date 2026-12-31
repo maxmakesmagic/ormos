@@ -2,7 +2,6 @@
 id: kr8qrv5z
 kind: event
 lang: en
-path: /en/events/2019/pauper-challenge-2017-11-13/pauper-challenge
 title: Pauper Challenge
 published: '2017-11-13'
 column_slug: null

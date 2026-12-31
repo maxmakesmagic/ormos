@@ -2,7 +2,6 @@
 id: rpste043
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/12-02-wallpaper-of-the-week-glass-golem
 title: 'Wallpaper of the Week: Glass Golem'
 published: '2005-12-02'
 column_slug: wallpapers

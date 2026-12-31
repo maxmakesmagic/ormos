@@ -2,7 +2,6 @@
 id: 8hnb422b
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-11-feature-photo-essay-thursday-and-friday-in-pro-tour-paris
 title: 'Feature: Photo Essay - Thursday and Friday in Pro Tour Paris'
 published: '2011-02-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7t6dkbrc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/10-20-momir-basic-daily-292566211
 title: 'Momir Basic Daily #292566211'
 published: '2011-10-20'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 5b2gskf0
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2azd1yq6
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

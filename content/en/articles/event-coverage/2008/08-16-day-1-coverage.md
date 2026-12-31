@@ -2,7 +2,6 @@
 id: 4h29t9ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-day-1-coverage
 title: Day 1 Coverage
 published: '2008-08-16'
 column_slug: event-coverage

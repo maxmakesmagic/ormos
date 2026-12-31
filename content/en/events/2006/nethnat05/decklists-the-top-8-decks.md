@@ -2,7 +2,6 @@
 id: 0fn62wmt
 kind: event
 lang: en
-path: /en/events/2006/nethnat05/decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: null
 column_slug: null

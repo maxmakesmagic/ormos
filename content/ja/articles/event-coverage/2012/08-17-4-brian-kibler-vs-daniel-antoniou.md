@@ -2,7 +2,6 @@
 id: 0hfen7q5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-17-4-brian-kibler-vs-daniel-antoniou
 title: 第４回戦：アメリカ対チーム・アメリカBrian Kibler(アメリカ) vs. Daniel Antoniou(キプロス)
 published: '2012-08-17'
 column_slug: event-coverage

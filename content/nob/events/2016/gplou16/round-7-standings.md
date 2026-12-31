@@ -2,7 +2,6 @@
 id: 6mnmyhy3
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-09-10'
 column_slug: null

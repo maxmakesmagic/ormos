@@ -2,7 +2,6 @@
 id: sjnszx7q
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/04-07-little-format-that-could
 title: Little Format That Could
 published: '2005-04-07'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: dp6m5qg1
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-2-standings
 title: Round 2 Standings
 published: '2018-06-21'
 column_slug: null

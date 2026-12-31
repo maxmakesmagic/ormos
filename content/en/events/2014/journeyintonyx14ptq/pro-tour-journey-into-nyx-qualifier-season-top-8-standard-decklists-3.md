@@ -2,7 +2,6 @@
 id: hd8838t2
 kind: event
 lang: en
-path: /en/events/2014/journeyintonyx14ptq/pro-tour-journey-into-nyx-qualifier-season-top-8-standard-decklists-3
 title: 'Pro Tour Journey into Nyx Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: null

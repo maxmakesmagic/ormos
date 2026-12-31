@@ -2,7 +2,6 @@
 id: p6qm8kn0
 kind: event
 lang: de
-path: /de/events/2015/gpatc15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-05-09'
 column_slug: null

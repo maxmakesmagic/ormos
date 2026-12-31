@@ -2,7 +2,6 @@
 id: w5sgekrr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/12-02-a-planeswalkers-guide-to-zendikar-tazeem-and-merfolk
 title: 'A Planeswalker’s Guide to Zendikar: Tazeem and Merfolk'
 published: '2009-12-02'
 column_slug: savortheflavor

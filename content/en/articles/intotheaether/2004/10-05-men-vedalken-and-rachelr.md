@@ -2,7 +2,6 @@
 id: 6ghsmx21
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/10-05-men-vedalken-and-rachelr
 title: Men, Vedalken, and RachelR
 published: '2004-10-05'
 column_slug: intotheaether

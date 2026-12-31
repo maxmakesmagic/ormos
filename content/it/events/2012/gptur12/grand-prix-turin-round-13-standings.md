@@ -2,7 +2,6 @@
 id: pvsfk6hj
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-13-standings
 title: Grand Prix Turin Round 13 Standings
 published: '2012-03-31'
 column_slug: null

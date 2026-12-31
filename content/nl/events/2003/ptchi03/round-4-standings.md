@@ -2,7 +2,6 @@
 id: qj8e9a25
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

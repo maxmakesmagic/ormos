@@ -2,7 +2,6 @@
 id: rah46jnm
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-4-brian-kibbler-vs-kai-budde
 title: 'Feature Match Round 4: Brian Kibbler vs. Kai Budde'
 published: null
 column_slug: null

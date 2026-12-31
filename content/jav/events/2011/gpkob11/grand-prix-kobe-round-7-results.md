@@ -2,7 +2,6 @@
 id: pxta7htv
 kind: event
 lang: jav
-path: /jav/events/2011/gpkob11/grand-prix-kobe-round-7-results
 title: Grand Prix Kobe Round 7 Results
 published: '2011-04-23'
 column_slug: null

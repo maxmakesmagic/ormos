@@ -2,7 +2,6 @@
 id: 281k0s34
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-28-jace-vs-chandra-go-japanese
 title: Jace vs. Chandra Go Japanese
 published: '2010-06-28'
 column_slug: arcana

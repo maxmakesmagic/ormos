@@ -2,7 +2,6 @@
 id: 333dmxg9
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-10-06'
 column_slug: null

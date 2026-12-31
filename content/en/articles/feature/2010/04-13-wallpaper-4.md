@@ -2,7 +2,6 @@
 id: qsgc4h46
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-13-wallpaper-4
 title: Wallpaper 4
 published: '2010-04-13'
 column_slug: feature

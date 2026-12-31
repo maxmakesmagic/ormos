@@ -2,7 +2,6 @@
 id: 6kyvkeer
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-5-pairings
 title: Grand Prix Warsaw Round 5 Pairings
 published: '2013-08-10'
 column_slug: event-coverage

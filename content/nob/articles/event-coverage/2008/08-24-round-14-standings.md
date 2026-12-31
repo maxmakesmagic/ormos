@@ -2,7 +2,6 @@
 id: ct40dsc2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-24-round-14-standings
 title: Round 14 Standings
 published: '2008-08-24'
 column_slug: event-coverage

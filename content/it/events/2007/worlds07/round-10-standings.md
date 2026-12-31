@@ -2,7 +2,6 @@
 id: ztthv6wh
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z1ascak0
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-03-16'
 column_slug: null

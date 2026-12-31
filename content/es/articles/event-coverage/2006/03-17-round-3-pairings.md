@@ -2,7 +2,6 @@
 id: xaxgd6rz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-17-round-3-pairings
 title: Round 3 Pairings
 published: '2006-03-17'
 column_slug: event-coverage

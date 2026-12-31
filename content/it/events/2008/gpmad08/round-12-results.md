@@ -2,7 +2,6 @@
 id: dq12td0v
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

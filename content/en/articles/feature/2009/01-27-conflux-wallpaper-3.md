@@ -2,7 +2,6 @@
 id: p6m3vc9g
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-27-conflux-wallpaper-3
 title: Conflux Wallpaper 3
 published: '2009-01-27'
 column_slug: feature

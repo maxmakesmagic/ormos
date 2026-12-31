@@ -2,7 +2,6 @@
 id: xvx8vt6n
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-09-10'
 column_slug: null

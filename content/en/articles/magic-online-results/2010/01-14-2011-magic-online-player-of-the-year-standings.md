@@ -2,7 +2,6 @@
 id: 9bh11x48
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-14-2011-magic-online-player-of-the-year-standings
 title: 2011 Magic Online Player of the Year Standings
 published: '2010-01-14'
 column_slug: magic-online-results

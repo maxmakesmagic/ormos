@@ -2,7 +2,6 @@
 id: pcty1xh1
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-09-personalizing-commander-2018-natures-vengeance
 title: 'Personalizing Commander 2018: Nature''s Vengeance'
 published: '2018-08-09'
 column_slug: how-to-build

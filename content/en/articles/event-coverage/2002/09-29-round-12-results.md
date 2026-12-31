@@ -2,7 +2,6 @@
 id: d5kv5vr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-12-results
 title: Round 12 Results
 published: '2002-09-29'
 column_slug: event-coverage

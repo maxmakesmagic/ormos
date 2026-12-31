@@ -2,7 +2,6 @@
 id: 5sxnqp0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-2000-grand-prix-phoenix-byes
 title: 2000 Grand Prix Phoenix Byes
 published: '2015-12-16'
 column_slug: event-coverage

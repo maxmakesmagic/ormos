@@ -2,7 +2,6 @@
 id: k88s0mg4
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-24-enhancing-your-game
 title: Enhancing Your Game
 published: '2017-05-24'
 column_slug: feature

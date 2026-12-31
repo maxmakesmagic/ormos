@@ -2,7 +2,6 @@
 id: 94qwp1y5
 kind: event
 lang: nl
-path: /nl/events/2011/frnat11/france-nationals-round-5-results
 title: 'France Nationals: Round 5 Results'
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7r2y2v66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-11-pairings
 title: Grand Prix Warsaw Round 11 Pairings
 published: '2013-08-11'
 column_slug: event-coverage

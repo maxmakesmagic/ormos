@@ -2,7 +2,6 @@
 id: sr5g99q7
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/02-17-top-standard-decks-18-points-or-better
 title: Top Standard Decks, 18 Points or Better
 published: '2013-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cx3mz9zd
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-26-lorwyn-comprehensive-rules-changes
 title: Lorwyn Comprehensive Rules Changes
 published: '2007-09-26'
 column_slug: feature

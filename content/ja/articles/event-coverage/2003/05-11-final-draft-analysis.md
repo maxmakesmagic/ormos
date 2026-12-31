@@ -2,7 +2,6 @@
 id: 7xadbxwf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-final-draft-analysis
 title: Final Draft Analysis： 池田剛
 published: '2003-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e3z51wpb
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-16-feature-me
 title: Feature Me
 published: '2008-07-16'
 column_slug: feature

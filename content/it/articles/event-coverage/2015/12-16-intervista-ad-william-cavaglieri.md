@@ -2,7 +2,6 @@
 id: asexxtkb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-intervista-ad-william-cavaglieri
 title: Intervista ad William Cavaglieri
 published: '2015-12-16'
 column_slug: event-coverage

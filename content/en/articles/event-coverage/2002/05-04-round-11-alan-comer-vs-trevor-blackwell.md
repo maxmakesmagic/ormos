@@ -2,7 +2,6 @@
 id: a2635r1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-11-alan-comer-vs-trevor-blackwell
 title: 'Round 11: Alan Comer vs. Trevor Blackwell'
 published: '2002-05-04'
 column_slug: event-coverage

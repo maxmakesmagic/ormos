@@ -2,7 +2,6 @@
 id: 1v6gf2vh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-9-results
 title: Round 9 Results
 published: '2007-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s7bfq36s
 kind: event
 lang: en
-path: /en/events/2014/eternal13vintage/eternal-championships-2013-final-standings
 title: Eternal Championships 2013 Final Standings
 published: '2013-11-03'
 column_slug: null

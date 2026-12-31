@@ -2,7 +2,6 @@
 id: 70937w2g
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-15-lost-in-the-shuffle-gaming-rituals-and-serious-fun
 title: 'Lost in the Shuffle: Gaming Rituals and Serious Fun'
 published: '2010-11-15'
 column_slug: feature

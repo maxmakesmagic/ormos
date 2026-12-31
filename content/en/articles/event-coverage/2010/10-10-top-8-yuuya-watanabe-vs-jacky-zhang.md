@@ -2,7 +2,6 @@
 id: qxrg4805
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-top-8-yuuya-watanabe-vs-jacky-zhang
 title: 'Top 8: Yuuya Watanabe vs Jacky Zhang'
 published: '2010-10-10'
 column_slug: event-coverage

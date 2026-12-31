@@ -2,7 +2,6 @@
 id: vv1vgh0e
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-pairings-15
 title: Round 11 Pairings
 published: null
 column_slug: null

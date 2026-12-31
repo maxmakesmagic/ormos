@@ -2,7 +2,6 @@
 id: e6rpssnm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/03-31-round-6-results
 title: Round 6 Results
 published: '2007-03-31'
 column_slug: event-coverage

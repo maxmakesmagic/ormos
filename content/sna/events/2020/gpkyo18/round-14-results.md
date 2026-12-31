@@ -2,7 +2,6 @@
 id: yq8sc9tb
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-14-results
 title: Round 14 Results
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yfpn6ekw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-day-one-introduction-2
 title: 'Day One: Introduction'
 published: '2004-03-27'
 column_slug: event-coverage

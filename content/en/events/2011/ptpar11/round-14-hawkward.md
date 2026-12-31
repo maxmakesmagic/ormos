@@ -2,7 +2,6 @@
 id: 6rxz7dxv
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-14-hawkward
 title: 'Round 14: Hawkward!'
 published: '2011-02-11'
 column_slug: null

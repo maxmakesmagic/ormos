@@ -2,7 +2,6 @@
 id: nfne2ca3
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-5-pairings
 title: Grand Prix Atlantic City Round 5 Pairings
 published: '2013-01-12'
 column_slug: null

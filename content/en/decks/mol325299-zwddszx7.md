@@ -2,7 +2,6 @@
 id: zwddszx7
 kind: deck
 lang: en
-path: /en/decks/mol325299-zwddszx7
 title: Magic Online Premier Event Top 8 Decklists (mol325299)
 published: null
 event_code: null

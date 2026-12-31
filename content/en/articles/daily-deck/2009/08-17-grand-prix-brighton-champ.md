@@ -2,7 +2,6 @@
 id: zmahmjkn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-17-grand-prix-brighton-champ
 title: Grand Prix-Brighton Champ
 published: '2009-08-17'
 column_slug: daily-deck

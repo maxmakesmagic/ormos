@@ -2,7 +2,6 @@
 id: cw6c1yzg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/01-09-donations-are-required
 title: Donations are Required
 published: '2013-01-09'
 column_slug: limitedinformation

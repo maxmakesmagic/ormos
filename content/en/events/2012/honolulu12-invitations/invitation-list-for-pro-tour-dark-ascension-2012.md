@@ -2,7 +2,6 @@
 id: 2hehd0yq
 kind: event
 lang: en
-path: /en/events/2012/honolulu12-invitations/invitation-list-for-pro-tour-dark-ascension-2012
 title: Invitation List for Pro Tour Dark Ascension 2012
 published: null
 column_slug: null

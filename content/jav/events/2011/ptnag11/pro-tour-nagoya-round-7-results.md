@@ -2,7 +2,6 @@
 id: 1a42msy3
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-7-results
 title: Pro Tour Nagoya Round 7 Results
 published: '2011-06-10'
 column_slug: null

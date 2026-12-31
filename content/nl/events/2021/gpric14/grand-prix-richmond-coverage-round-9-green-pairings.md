@@ -2,7 +2,6 @@
 id: gp1rb0k0
 kind: event
 lang: nl
-path: /nl/events/2021/gpric14/grand-prix-richmond-coverage-round-9-green-pairings
 title: Grand Prix Richmond Coverage Round 9 Green Pairings
 published: '2014-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6rp9w40k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-jeremy-humphrey
 title: 'Top 8: Jeremy Humphrey'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sxs5zsh3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: '2006-02-18'
 column_slug: event-coverage

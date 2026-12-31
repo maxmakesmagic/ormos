@@ -2,7 +2,6 @@
 id: vpkne8pv
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information
 title: Grand Prix–Seattle/Tacoma Event Information
 published: '2009-04-16'
 column_slug: feature

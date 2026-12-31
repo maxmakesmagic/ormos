@@ -2,7 +2,6 @@
 id: y1bydfzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-national-team-round-4-see-you-in-the-top-4
 title: '2008 Worlds National Team Round 4: “See You in the Top 4!”'
 published: '2008-12-13'
 column_slug: event-coverage

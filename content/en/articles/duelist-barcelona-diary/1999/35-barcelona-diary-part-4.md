@@ -2,7 +2,6 @@
 id: 0a5590c4
 kind: article
 lang: en
-path: /en/articles/duelist-barcelona-diary/1999/35-barcelona-diary-part-4
 title: 'Barcelona Diary, Part 4: Ready...wrestle!'
 published: '1999'
 column_slug: duelist-barcelona-diary

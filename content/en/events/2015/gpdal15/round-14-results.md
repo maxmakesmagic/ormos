@@ -2,7 +2,6 @@
 id: 0ws050p6
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-07-26'
 column_slug: null

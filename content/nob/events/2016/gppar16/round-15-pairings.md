@@ -2,7 +2,6 @@
 id: n2rt33da
 kind: event
 lang: nob
-path: /nob/events/2016/gppar16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-03-20'
 column_slug: null

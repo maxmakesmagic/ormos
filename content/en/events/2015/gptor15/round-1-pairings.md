@@ -2,7 +2,6 @@
 id: 81qtb6xf
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-05-02'
 column_slug: null

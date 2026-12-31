@@ -2,7 +2,6 @@
 id: 57zdk3z1
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-10-19'
 column_slug: null

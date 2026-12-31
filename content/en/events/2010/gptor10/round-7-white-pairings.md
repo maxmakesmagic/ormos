@@ -2,7 +2,6 @@
 id: 4pdxfhrx
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-7-white-pairings
 title: Round 7 White Pairings
 published: '2010-10-23'
 column_slug: null

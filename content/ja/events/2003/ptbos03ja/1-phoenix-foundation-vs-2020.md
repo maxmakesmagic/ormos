@@ -2,7 +2,6 @@
 id: wneke5r6
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/1-phoenix-foundation-vs-2020
 title: 'ラウンド 1: Phoenix Foundation vs. 2020'
 published: null
 column_slug: null

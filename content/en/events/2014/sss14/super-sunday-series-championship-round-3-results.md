@@ -2,7 +2,6 @@
 id: jn6hfy04
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-3-results
 title: Super Sunday Series Championship Round 3 Results
 published: '2014-02-08'
 column_slug: null

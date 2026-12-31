@@ -2,7 +2,6 @@
 id: a4wx1ynd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-final-standings
 title: FINAL STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

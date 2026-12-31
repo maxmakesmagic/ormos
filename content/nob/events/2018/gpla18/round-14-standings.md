@@ -2,7 +2,6 @@
 id: d7a4f11p
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-14-standings
 title: Round 14 Standings
 published: '2018-08-17'
 column_slug: null

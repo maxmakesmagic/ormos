@@ -2,7 +2,6 @@
 id: p884e0s0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-nine-gabor-papp-versus-zsolt-tokoli
 title: Feature Match Round Nine - Gabor Papp versus Zsolt Tokoli
 published: '2000-01-01'
 column_slug: feature

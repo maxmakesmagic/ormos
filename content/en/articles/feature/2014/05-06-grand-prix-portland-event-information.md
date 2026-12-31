@@ -2,7 +2,6 @@
 id: 6ecdjkkg
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-06-grand-prix-portland-event-information
 title: Grand Prix Portland Event Information
 published: '2014-05-06'
 column_slug: feature

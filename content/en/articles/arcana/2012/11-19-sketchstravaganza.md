@@ -2,7 +2,6 @@
 id: h9a3ymks
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-19-sketchstravaganza
 title: Sketchstravaganza!
 published: '2012-11-19'
 column_slug: arcana

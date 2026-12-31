@@ -2,7 +2,6 @@
 id: 97wjn2r9
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-12-28'
 column_slug: null

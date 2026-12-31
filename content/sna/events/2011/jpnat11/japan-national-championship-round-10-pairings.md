@@ -2,7 +2,6 @@
 id: yw94q3cf
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-10-pairings
 title: Japan National Championship Round 10 Pairings
 published: '2011-07-17'
 column_slug: null

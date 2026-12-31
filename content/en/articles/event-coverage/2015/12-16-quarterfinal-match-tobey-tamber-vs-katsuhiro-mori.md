@@ -2,7 +2,6 @@
 id: z5ayfzy3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-match-tobey-tamber-vs-katsuhiro-mori
 title: 'Quarterfinal Match: Tobey Tamber vs. Katsuhiro Mori'
 published: '2015-12-16'
 column_slug: event-coverage

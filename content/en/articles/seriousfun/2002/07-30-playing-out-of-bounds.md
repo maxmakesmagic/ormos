@@ -2,7 +2,6 @@
 id: 3fdv3c1k
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/07-30-playing-out-of-bounds
 title: Playing Out of Bounds
 published: '2002-07-30'
 column_slug: seriousfun

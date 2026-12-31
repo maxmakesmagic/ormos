@@ -2,7 +2,6 @@
 id: cp6h5m5n
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-3-feature-match-patrick-cox-vs-11-eric-froehlich
 title: 'Round 3 Feature Match: Patrick Cox vs. (11) Eric Froehlich'
 published: '2015-02-06'
 column_slug: null

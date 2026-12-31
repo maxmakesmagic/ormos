@@ -2,7 +2,6 @@
 id: 5gt80agv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-13-pairings
 title: Round 13 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

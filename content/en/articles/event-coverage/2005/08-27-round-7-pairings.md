@@ -2,7 +2,6 @@
 id: dxpn5s9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-round-7-pairings
 title: Round 7 Pairings
 published: '2005-08-27'
 column_slug: event-coverage

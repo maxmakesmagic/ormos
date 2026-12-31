@@ -2,7 +2,6 @@
 id: 2beveq2a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-06-wise-words
 title: 'Wise Words: ピッツバーグ'
 published: '2003-08-06'
 column_slug: event-coverage

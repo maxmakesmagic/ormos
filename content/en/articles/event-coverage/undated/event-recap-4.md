@@ -2,7 +2,6 @@
 id: 54wyr2qa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-recap-4
 title: Event Recap
 published: null
 column_slug: event-coverage

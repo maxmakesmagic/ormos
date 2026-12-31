@@ -2,7 +2,6 @@
 id: 3xq32bgv
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-quaterfinals-all-or-nothing
 title: 'Quaterfinals: All-or-Nothing'
 published: '2013-08-04'
 column_slug: feature

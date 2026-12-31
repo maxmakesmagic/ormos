@@ -2,7 +2,6 @@
 id: yn3b2a9y
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-deck-tech-elves-with-pierre-canali
 title: 'Video Deck Tech: Elves! with Pierre Canali'
 published: '2010-12-10'
 column_slug: null

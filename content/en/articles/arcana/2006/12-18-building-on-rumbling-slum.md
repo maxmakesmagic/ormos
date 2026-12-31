@@ -2,7 +2,6 @@
 id: refphpwe
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-18-building-on-rumbling-slum
 title: Building on Rumbling Slum
 published: '2006-12-18'
 column_slug: arcana

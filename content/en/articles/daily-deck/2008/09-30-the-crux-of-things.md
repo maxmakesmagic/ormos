@@ -2,7 +2,6 @@
 id: gjnzt4jr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-30-the-crux-of-things
 title: The Crux of Things
 published: '2008-09-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: anv069dr
 kind: article
 lang: en
-path: /en/articles/faq/2004/01-22-darksteel-frequently-asked-questions
 title: Darksteel Frequently Asked Questions
 published: '2004-01-22'
 column_slug: faq

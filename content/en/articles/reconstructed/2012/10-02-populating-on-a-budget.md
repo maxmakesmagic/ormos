@@ -2,7 +2,6 @@
 id: nsymf44c
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/10-02-populating-on-a-budget
 title: Populating on a Budget
 published: '2012-10-02'
 column_slug: reconstructed

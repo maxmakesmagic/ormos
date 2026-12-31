@@ -2,7 +2,6 @@
 id: dm1kwt98
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-round-1-pairings
 title: Round 1 Pairings
 published: '2004-01-16'
 column_slug: event-coverage

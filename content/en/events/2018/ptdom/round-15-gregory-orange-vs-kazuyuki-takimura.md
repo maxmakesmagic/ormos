@@ -2,7 +2,6 @@
 id: mdgatzy4
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-15-gregory-orange-vs-kazuyuki-takimura
 title: 'Round 15: Gregory Orange vs. Kazuyuki Takimura'
 published: '2018-06-02'
 column_slug: null

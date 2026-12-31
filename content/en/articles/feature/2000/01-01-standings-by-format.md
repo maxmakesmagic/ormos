@@ -2,7 +2,6 @@
 id: 6byz8h6f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-standings-by-format
 title: Standings by Format
 published: '2000-01-01'
 column_slug: feature

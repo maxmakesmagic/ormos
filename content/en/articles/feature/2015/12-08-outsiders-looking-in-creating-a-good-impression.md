@@ -2,7 +2,6 @@
 id: 3vnt8a5p
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-outsiders-looking-in-creating-a-good-impression
 title: 'Outsiders Looking In: Creating a Good Impression'
 published: '2015-12-08'
 column_slug: feature

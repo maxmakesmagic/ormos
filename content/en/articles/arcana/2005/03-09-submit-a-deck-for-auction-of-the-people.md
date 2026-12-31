@@ -2,7 +2,6 @@
 id: 5szdcwj7
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-09-submit-a-deck-for-auction-of-the-people
 title: Submit a Deck for Auction of the People!
 published: '2005-03-09'
 column_slug: arcana

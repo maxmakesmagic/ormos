@@ -2,7 +2,6 @@
 id: czwzekjm
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-11-tomi-walamies-vs-diego-ostrovich
 title: 'Round 11: Tomi Walamies vs. Diego Ostrovich'
 published: null
 column_slug: null

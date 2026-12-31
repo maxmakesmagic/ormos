@@ -2,7 +2,6 @@
 id: zx8s5mec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-team-sealed-deckbuilding-with-your-move-games
 title: Team Sealed Deckbuilding with Your Move Games
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6zvepzv8
 kind: event
 lang: en
-path: /en/events/2014/ptjou14/top-block-constructed-decklists
 title: Top Block Constructed Decklists
 published: '2014-05-18'
 column_slug: null

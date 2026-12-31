@@ -2,7 +2,6 @@
 id: yjvezgmk
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-17-permission-spells
 title: Permission Spells
 published: '2015-08-17'
 column_slug: feature

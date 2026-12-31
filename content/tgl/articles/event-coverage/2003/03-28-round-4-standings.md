@@ -2,7 +2,6 @@
 id: vgaz3wjx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-4-standings
 title: Round 4 Standings
 published: '2003-03-28'
 column_slug: event-coverage

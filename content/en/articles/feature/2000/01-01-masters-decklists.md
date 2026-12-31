@@ -2,7 +2,6 @@
 id: bgz41qxm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-decklists
 title: Masters Decklists
 published: '2000-01-01'
 column_slug: feature

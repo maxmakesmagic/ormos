@@ -2,7 +2,6 @@
 id: vpx54703
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-1-pairings-green-bracket
 title: Round 1 Pairings (Green Bracket)
 published: null
 column_slug: null

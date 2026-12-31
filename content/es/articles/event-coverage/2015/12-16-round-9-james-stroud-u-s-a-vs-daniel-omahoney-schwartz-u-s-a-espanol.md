@@ -2,7 +2,6 @@
 id: a8ckbe26
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-9-james-stroud-u-s-a-vs-daniel-omahoney-schwartz-u-s-a-espanol
 title: Round 9 James Stroud (U.S.A.) vs. Daniel O'Mahoney Schwartz. (U.S.A.) (Espanol)
 published: '2015-12-16'
 column_slug: event-coverage

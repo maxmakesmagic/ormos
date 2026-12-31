@@ -2,7 +2,6 @@
 id: 7cvng5qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-sunday-8-09-p-m-where-are-they-now
 title: Sunday, 8:09 p.m. – Where Are They Now?
 published: '2010-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zv8haq5h
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/final-standings
 title: Final Standings
 published: '2017-10-29'
 column_slug: null

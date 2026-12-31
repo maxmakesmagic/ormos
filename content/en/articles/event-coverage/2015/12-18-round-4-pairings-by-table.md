@@ -2,7 +2,6 @@
 id: rwg5pwpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-pairings-by-table
 title: Round 4 Pairings by Table
 published: '2015-12-18'
 column_slug: event-coverage

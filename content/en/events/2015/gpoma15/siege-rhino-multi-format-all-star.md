@@ -2,7 +2,6 @@
 id: e7h7zv0k
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/siege-rhino-multi-format-all-star
 title: 'Siege Rhino: Multi-Format All-Star'
 published: '2015-01-10'
 column_slug: null

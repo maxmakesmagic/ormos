@@ -2,7 +2,6 @@
 id: x3cz6fmx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/05-26-what-is-flavor
 title: What Is Flavor?
 published: '2010-05-26'
 column_slug: savortheflavor

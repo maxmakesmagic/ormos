@@ -2,7 +2,6 @@
 id: awjhektx
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-8-rob-dougherty-vs-itaru-ishida
 title: 'Round 8: Rob Dougherty vs. Itaru Ishida'
 published: null
 column_slug: null

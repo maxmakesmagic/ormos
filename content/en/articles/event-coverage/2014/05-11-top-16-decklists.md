@@ -2,7 +2,6 @@
 id: 96pq0afk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-top-16-decklists
 title: Top 16 Decklists
 published: '2014-05-11'
 column_slug: event-coverage

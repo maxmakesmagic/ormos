@@ -2,7 +2,6 @@
 id: 0t26mfas
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-29-white-borders
 title: White borders?!
 published: '2002-11-29'
 column_slug: arcana

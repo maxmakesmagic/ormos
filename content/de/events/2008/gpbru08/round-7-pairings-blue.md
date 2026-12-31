@@ -2,7 +2,6 @@
 id: 42zkt9dm
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: null
 column_slug: null

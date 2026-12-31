@@ -2,7 +2,6 @@
 id: 8nec5xtw
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

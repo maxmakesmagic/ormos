@@ -2,7 +2,6 @@
 id: 8sztmxdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-31-grand-prix-melbourne-day-1-blog
 title: Grand Prix Melbourne Day 1 Blog
 published: '2012-03-31'
 column_slug: event-coverage

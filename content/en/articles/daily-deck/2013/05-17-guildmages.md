@@ -2,7 +2,6 @@
 id: wvv27tna
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-17-guildmages
 title: Guildmages
 published: '2013-05-17'
 column_slug: daily-deck

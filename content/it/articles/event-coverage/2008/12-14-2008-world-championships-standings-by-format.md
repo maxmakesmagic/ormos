@@ -2,7 +2,6 @@
 id: 8he5kkj8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-14-2008-world-championships-standings-by-format
 title: '2008 World Championships: Standings by Format'
 published: '2008-12-14'
 column_slug: event-coverage

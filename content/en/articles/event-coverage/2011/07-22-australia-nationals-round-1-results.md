@@ -2,7 +2,6 @@
 id: 5kzn8z1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-1-results
 title: 'Australia Nationals: Round 1 Results'
 published: '2011-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0d6pffxk
 kind: event
 lang: en
-path: /en/events/2014/gporl14/what-could-be-more-phun
 title: WHAT COULD BE MORE PHUN?
 published: '2014-10-05'
 column_slug: null

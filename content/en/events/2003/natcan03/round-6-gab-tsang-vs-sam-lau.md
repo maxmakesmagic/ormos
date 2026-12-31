@@ -2,7 +2,6 @@
 id: fs92yrt4
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-6-gab-tsang-vs-sam-lau
 title: 'Round 6: Gab Tsang vs. Sam Lau'
 published: null
 column_slug: null

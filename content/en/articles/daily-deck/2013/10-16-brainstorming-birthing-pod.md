@@ -2,7 +2,6 @@
 id: 29s3fs85
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-16-brainstorming-birthing-pod
 title: Brainstorming Birthing Pod
 published: '2013-10-16'
 column_slug: daily-deck

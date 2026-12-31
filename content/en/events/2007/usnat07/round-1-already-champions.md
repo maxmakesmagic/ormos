@@ -2,7 +2,6 @@
 id: 4ztcemmt
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-1-already-champions
 title: 'Round 1: Already Champions'
 published: null
 column_slug: null

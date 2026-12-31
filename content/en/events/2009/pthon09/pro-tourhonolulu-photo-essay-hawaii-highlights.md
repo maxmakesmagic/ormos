@@ -2,7 +2,6 @@
 id: fjxh72te
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-photo-essay-hawaii-highlights
 title: 'Pro Tour–Honolulu Photo Essay: Hawaii Highlights'
 published: '2009-06-05'
 column_slug: null

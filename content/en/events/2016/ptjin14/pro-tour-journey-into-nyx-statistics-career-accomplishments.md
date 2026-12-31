@@ -2,7 +2,6 @@
 id: hqvarj0f
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/pro-tour-journey-into-nyx-statistics-career-accomplishments
 title: 'Pro Tour Journey into Nyx Statistics: Career Accomplishments'
 published: '2014-05-14'
 column_slug: null

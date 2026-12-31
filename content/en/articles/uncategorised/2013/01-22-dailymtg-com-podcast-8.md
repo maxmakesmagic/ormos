@@ -2,7 +2,6 @@
 id: br8vaevm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/01-22-dailymtg-com-podcast-8
 title: 'DailyMTG.com Podcast #8'
 published: '2013-01-22'
 column_slug: uncategorised

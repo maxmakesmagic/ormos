@@ -2,7 +2,6 @@
 id: s055ejwb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-14-video-feature-preview
 title: 'Video Feature: Preview'
 published: '2013-02-14'
 column_slug: event-coverage

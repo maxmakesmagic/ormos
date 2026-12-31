@@ -2,7 +2,6 @@
 id: 5n73203x
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/02-17-talon-show
 title: Talon Show
 published: '2004-02-17'
 column_slug: seriousfun

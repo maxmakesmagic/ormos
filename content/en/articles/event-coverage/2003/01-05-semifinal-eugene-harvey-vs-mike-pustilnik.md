@@ -2,7 +2,6 @@
 id: efvvvdbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-semifinal-eugene-harvey-vs-mike-pustilnik
 title: 'Semifinal: Eugene Harvey vs. Mike Pustilnik'
 published: '2003-01-05'
 column_slug: event-coverage

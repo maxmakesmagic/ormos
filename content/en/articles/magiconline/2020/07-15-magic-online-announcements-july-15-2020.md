@@ -2,7 +2,6 @@
 id: etpgbds8
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/07-15-magic-online-announcements-july-15-2020
 title: Magic Online Announcements, July 15, 2020
 published: '2020-07-15'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: bthg6ee0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/12-18-deckbuilding-101-five-tips-for-better-deckbuilding
 title: 'Deckbuilding 101: Five Tips for Better Deckbuilding'
 published: '2006-12-18'
 column_slug: buildingonabudget

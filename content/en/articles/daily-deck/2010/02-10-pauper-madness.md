@@ -2,7 +2,6 @@
 id: 6630tjp6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-10-pauper-madness
 title: Pauper Madness
 published: '2010-02-10'
 column_slug: daily-deck

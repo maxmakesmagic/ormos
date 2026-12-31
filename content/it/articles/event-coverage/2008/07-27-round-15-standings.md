@@ -2,7 +2,6 @@
 id: xsbm7ffb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-27-round-15-standings
 title: Round 15 Standings
 published: '2008-07-27'
 column_slug: event-coverage

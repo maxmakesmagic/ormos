@@ -2,7 +2,6 @@
 id: hctye3gv
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-08-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fmf8rvv6
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-06-the-rising-tide
 title: The Rising Tide
 published: '2012-11-06'
 column_slug: feature

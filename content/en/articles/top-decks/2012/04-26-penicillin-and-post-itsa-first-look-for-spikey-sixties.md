@@ -2,7 +2,6 @@
 id: vwxf6w7h
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/04-26-penicillin-and-post-itsa-first-look-for-spikey-sixties
 title: Penicillin and Post-its—A First Look for Spikey Sixties
 published: '2012-04-26'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: ae1mfxdw
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-29-the-burden-of-a-talisman
 title: The Burden of a Talisman
 published: '2004-04-29'
 column_slug: arcana

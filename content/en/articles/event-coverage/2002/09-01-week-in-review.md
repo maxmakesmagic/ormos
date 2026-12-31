@@ -2,7 +2,6 @@
 id: zt0q9ztn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-week-in-review
 title: Week in Review
 published: '2002-09-01'
 column_slug: event-coverage

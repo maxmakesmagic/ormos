@@ -2,7 +2,6 @@
 id: 21q38c2f
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-02-nonbasic-arcana
 title: Nonbasic Arcana
 published: '2003-04-02'
 column_slug: arcana

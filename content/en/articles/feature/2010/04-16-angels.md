@@ -2,7 +2,6 @@
 id: prvgca3y
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-16-angels
 title: Angels
 published: '2010-04-16'
 column_slug: feature

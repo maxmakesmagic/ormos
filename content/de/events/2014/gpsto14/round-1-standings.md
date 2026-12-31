@@ -2,7 +2,6 @@
 id: qj1cnatc
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-10-25'
 column_slug: null

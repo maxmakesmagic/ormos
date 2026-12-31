@@ -2,7 +2,6 @@
 id: yn0mphzg
 kind: event
 lang: nob
-path: /nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-1-standings
 title: Grand Prix Salt Lake City Round 1 Standings
 published: '2012-03-31'
 column_slug: null

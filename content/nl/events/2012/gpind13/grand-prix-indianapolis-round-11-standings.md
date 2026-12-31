@@ -2,7 +2,6 @@
 id: rhhyx180
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-11-standings
 title: Grand Prix Indianapolis Round 11 Standings
 published: '2012-12-23'
 column_slug: null

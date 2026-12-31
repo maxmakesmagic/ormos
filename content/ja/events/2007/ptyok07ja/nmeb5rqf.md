@@ -2,7 +2,6 @@
 id: nmeb5rqf
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/nmeb5rqf
 title: 森 勝洋選手の資格停止について
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0rjhrhv7
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-06-17/legacy-daily
 title: Legacy Daily
 published: '2015-06-17'
 column_slug: null

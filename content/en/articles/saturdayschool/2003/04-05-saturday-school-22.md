@@ -2,7 +2,6 @@
 id: bb8wskyw
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/04-05-saturday-school-22
 title: 'Saturday School #22'
 published: '2003-04-05'
 column_slug: saturdayschool

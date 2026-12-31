@@ -2,7 +2,6 @@
 id: zsdk01q5
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-07-magic-2015-prerelease-primer
 title: Magic 2015 Prerelease Primer
 published: '2014-07-07'
 column_slug: feature

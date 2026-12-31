@@ -2,7 +2,6 @@
 id: 9w6qk5sp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-5-steve-omahoney-schwartz-vs-alex-shvartsman
 title: 'Round 5: Steve O''Mahoney-Schwartz vs. Alex Shvartsman'
 published: '2002-03-14'
 column_slug: event-coverage

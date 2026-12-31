@@ -2,7 +2,6 @@
 id: c1fcs0ch
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-final-standings
 title: Grand Prix Singapore Final Standings
 published: '2013-01-13'
 column_slug: null

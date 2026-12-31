@@ -2,7 +2,6 @@
 id: jrtnhkjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-6-standings
 title: Magic Online Championship Round 6 Standings
 published: '2013-02-22'
 column_slug: event-coverage

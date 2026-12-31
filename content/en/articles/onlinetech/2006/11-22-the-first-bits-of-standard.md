@@ -2,7 +2,6 @@
 id: t0cge14x
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/11-22-the-first-bits-of-standard
 title: The First Bits of Standard
 published: '2006-11-22'
 column_slug: onlinetech

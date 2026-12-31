@@ -2,7 +2,6 @@
 id: ws6xw16m
 kind: event
 lang: en
-path: /en/events/2013/ptthe/quarterfinals-hidden-behind-the-nightveil
 title: 'Quarterfinals: Hidden Behind the Nightveil'
 published: '2013-10-13'
 column_slug: null

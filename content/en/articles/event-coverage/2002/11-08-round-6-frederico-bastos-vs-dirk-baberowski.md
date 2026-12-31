@@ -2,7 +2,6 @@
 id: mt64te2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-6-frederico-bastos-vs-dirk-baberowski
 title: 'Round 6: Frederico Bastos vs. Dirk Baberowski'
 published: '2002-11-08'
 column_slug: event-coverage

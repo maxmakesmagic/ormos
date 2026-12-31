@@ -2,7 +2,6 @@
 id: k4s92h69
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-03-u-s-and-japan-nationals-metagame-breakdown
 title: U.S. and Japan Nationals Metagame Breakdown
 published: '2009-08-03'
 column_slug: feature

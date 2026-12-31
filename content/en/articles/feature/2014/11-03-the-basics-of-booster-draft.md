@@ -2,7 +2,6 @@
 id: 6rkhd6tv
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-03-the-basics-of-booster-draft
 title: The Basics of Booster Draft
 published: '2014-11-03'
 column_slug: feature

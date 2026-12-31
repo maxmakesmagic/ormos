@@ -2,7 +2,6 @@
 id: jnt4ssca
 kind: event
 lang: pt
-path: /pt/events/2002/boston03/2003-pro-tourboston-qualifiers
 title: 2003 Pro Tour–Boston Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fga2drx8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-5-round-6-pairings
 title: US Open 5 Round 6 Pairings
 published: '2000-01-01'
 column_slug: feature

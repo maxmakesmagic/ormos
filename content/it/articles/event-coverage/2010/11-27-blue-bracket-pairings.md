@@ -2,7 +2,6 @@
 id: g3ryv3dz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-blue-bracket-pairings
 title: Blue Bracket - Pairings
 published: '2010-11-27'
 column_slug: event-coverage

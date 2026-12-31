@@ -2,7 +2,6 @@
 id: hy5tpyxm
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-3-standings
 title: Round 3 Standings
 published: '2010-07-24'
 column_slug: null

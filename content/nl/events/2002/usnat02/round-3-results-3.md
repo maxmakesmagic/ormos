@@ -2,7 +2,6 @@
 id: qxng9wte
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-3-results-3
 title: Round 3 Results
 published: null
 column_slug: null

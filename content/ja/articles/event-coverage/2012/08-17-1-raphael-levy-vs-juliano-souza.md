@@ -2,7 +2,6 @@
 id: ztgst8ha
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-17-1-raphael-levy-vs-juliano-souza
 title: 第１回戦：歴史的第一歩Raphael Levy(フランス) vs. Juliano Souza(ブラジル)
 published: '2012-08-17'
 column_slug: event-coverage

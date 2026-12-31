@@ -2,7 +2,6 @@
 id: c4mr80at
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-29-starter-commander-decks-available-december-2-2022
 title: Starter Commander Decks Available December 2, 2022
 published: '2022-09-29'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: ppgzrz0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-feature-deck-building-with-gwalls-soaking-wet-clawing-back
 title: 'Pro Tour Atlanta Feature: Deck Building with Gwalls Soaking Wet: Clawing Back'
 published: '2005-03-11'
 column_slug: event-coverage

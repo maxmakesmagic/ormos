@@ -2,7 +2,6 @@
 id: 5aqanvbt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-feature-match-tony-tsai-vs-lauren-passmore
 title: 'Round 7 Feature Match: Tony Tsai vs. Lauren Passmore'
 published: '2015-09-02'
 column_slug: event-coverage

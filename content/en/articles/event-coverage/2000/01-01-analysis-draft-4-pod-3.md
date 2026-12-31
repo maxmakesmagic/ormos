@@ -2,7 +2,6 @@
 id: r8g90y78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-analysis-draft-4-pod-3
 title: 'Analysis: Draft 4, Pod 3'
 published: '2000-01-01'
 column_slug: event-coverage

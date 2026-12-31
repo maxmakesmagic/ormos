@@ -2,7 +2,6 @@
 id: 1fg7hbe4
 kind: event
 lang: en
-path: /en/events/2006/mi06/antoine-ruel-is-the-judges-pick
 title: Antoine Ruel is the Judges' Pick!
 published: '2006-02-24'
 column_slug: null

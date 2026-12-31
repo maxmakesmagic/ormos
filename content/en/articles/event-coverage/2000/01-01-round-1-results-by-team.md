@@ -2,7 +2,6 @@
 id: 2gsp2yyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-results-by-team
 title: Round 1 Results (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

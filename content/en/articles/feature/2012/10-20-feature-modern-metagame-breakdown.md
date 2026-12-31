@@ -2,7 +2,6 @@
 id: ydpdcw49
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-feature-modern-metagame-breakdown
 title: 'Feature: Modern Metagame Breakdown'
 published: '2012-10-20'
 column_slug: feature

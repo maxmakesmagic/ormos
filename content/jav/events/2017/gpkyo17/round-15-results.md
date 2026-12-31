@@ -2,7 +2,6 @@
 id: rp2rcny9
 kind: event
 lang: jav
-path: /jav/events/2017/gpkyo17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-07-23'
 column_slug: null

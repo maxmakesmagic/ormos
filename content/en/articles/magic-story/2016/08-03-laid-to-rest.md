@@ -2,7 +2,6 @@
 id: jy4a2mn3
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-03-laid-to-rest
 title: Laid to Rest
 published: '2016-08-03'
 column_slug: magic-story

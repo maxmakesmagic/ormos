@@ -2,7 +2,6 @@
 id: jqmsjqt7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-release-tournaments
 title: 'Magic: The Gathering Release Tournaments'
 published: null
 column_slug: event-coverage

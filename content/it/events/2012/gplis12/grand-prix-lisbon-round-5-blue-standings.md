@@ -2,7 +2,6 @@
 id: 2smfbryt
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-5-blue-standings
 title: Grand Prix Lisbon Round 5 Blue Standings
 published: '2012-12-01'
 column_slug: null

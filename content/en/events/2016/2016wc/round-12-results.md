@@ -2,7 +2,6 @@
 id: amar7jdx
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q3z384vx
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-03-grand-prix-manchester-2012-trials
 title: Grand Prix Manchester 2012 Trials
 published: '2012-01-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2b5vrsfs
 kind: event
 lang: dan
-path: /dan/events/2014/gporl14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-10-05'
 column_slug: null

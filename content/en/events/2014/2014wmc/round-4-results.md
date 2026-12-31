@@ -2,7 +2,6 @@
 id: dr3nya9h
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-12-05'
 column_slug: null

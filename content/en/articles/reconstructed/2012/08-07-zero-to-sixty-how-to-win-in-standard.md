@@ -2,7 +2,6 @@
 id: 9fd6b7y5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/08-07-zero-to-sixty-how-to-win-in-standard
 title: 'Zero to Sixty: How to Win in Standard'
 published: '2012-08-07'
 column_slug: reconstructed

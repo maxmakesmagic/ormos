@@ -2,7 +2,6 @@
 id: rtep2kyq
 kind: event
 lang: it
-path: /it/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-15-standings
 title: Pro Tour Return to Ravnica Round 15 Standings
 published: '2012-10-20'
 column_slug: null

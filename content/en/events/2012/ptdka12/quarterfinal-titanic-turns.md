@@ -2,7 +2,6 @@
 id: 0sgr7cn4
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/quarterfinal-titanic-turns
 title: Quarterfinal Titanic Turns
 published: '2012-02-12'
 column_slug: null

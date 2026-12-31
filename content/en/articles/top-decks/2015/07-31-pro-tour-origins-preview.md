@@ -2,7 +2,6 @@
 id: 6vg1rxgx
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/07-31-pro-tour-origins-preview
 title: Pro Tour Origins Preview
 published: '2015-07-31'
 column_slug: top-decks

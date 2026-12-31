@@ -2,7 +2,6 @@
 id: 26844x3w
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-14-grand-prix-guadalajara-2013-trials
 title: Grand Prix Guadalajara 2013 Trials
 published: '2012-11-14'
 column_slug: feature

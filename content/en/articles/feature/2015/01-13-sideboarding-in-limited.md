@@ -2,7 +2,6 @@
 id: e03j95k8
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-13-sideboarding-in-limited
 title: Sideboarding in Limited
 published: '2015-01-13'
 column_slug: feature

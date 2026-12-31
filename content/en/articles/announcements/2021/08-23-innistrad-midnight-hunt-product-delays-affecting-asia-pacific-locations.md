@@ -2,7 +2,6 @@
 id: 35v5vh1n
 kind: article
 lang: en
-path: /en/articles/announcements/2021/08-23-innistrad-midnight-hunt-product-delays-affecting-asia-pacific-locations
 title: 'Innistrad: Midnight Hunt Product Delays Affecting Asia-Pacific Locations'
 published: '2021-08-23'
 column_slug: announcements

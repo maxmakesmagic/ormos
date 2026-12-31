@@ -2,7 +2,6 @@
 id: bp4958vc
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/07-30-of-worlds-and-worldsouls
 title: Of Worlds and Worldsouls
 published: '2013-07-30'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 0k2cxh21
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-4-green-standings
 title: Grand Prix Paris Round 4 Green Standings
 published: '2011-02-12'
 column_slug: null

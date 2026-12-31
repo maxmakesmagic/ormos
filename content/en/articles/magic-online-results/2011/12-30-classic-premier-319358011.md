@@ -2,7 +2,6 @@
 id: bqp5vdpn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/12-30-classic-premier-319358011
 title: 'Classic Premier #319358011'
 published: '2011-12-30'
 column_slug: magic-online-results

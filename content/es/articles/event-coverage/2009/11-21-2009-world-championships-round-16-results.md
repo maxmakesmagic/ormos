@@ -2,7 +2,6 @@
 id: 34j9fzym
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-21-2009-world-championships-round-16-results
 title: '2009 World Championships: Round 16 Results'
 published: '2009-11-21'
 column_slug: event-coverage

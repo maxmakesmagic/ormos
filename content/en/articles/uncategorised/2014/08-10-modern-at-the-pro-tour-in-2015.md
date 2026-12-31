@@ -2,7 +2,6 @@
 id: 3w2z33mr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015
 title: MODERN AT THE PRO TOUR IN 2015
 published: '2014-08-10'
 column_slug: uncategorised

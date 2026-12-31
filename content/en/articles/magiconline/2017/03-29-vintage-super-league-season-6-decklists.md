@@ -2,7 +2,6 @@
 id: 5avj85vz
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-29-vintage-super-league-season-6-decklists
 title: Vintage Super League Season 6 Decklists
 published: '2017-03-29'
 column_slug: magiconline

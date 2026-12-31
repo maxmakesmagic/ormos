@@ -2,7 +2,6 @@
 id: pax0by8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-30-onslaught-archetypes-the-top-four
 title: 'Onslaught Archetypes: The Top Four'
 published: '2002-12-30'
 column_slug: event-coverage

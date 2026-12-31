@@ -2,7 +2,6 @@
 id: vp4bf72q
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

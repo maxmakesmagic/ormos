@@ -2,7 +2,6 @@
 id: hg1v8ag3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-portugal-national-championship
 title: 2011 Portugal National Championship
 published: null
 column_slug: event-coverage

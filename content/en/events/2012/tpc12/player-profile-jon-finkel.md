@@ -2,7 +2,6 @@
 id: 4716mh41
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-jon-finkel
 title: 'Player Profile: Jon Finkel'
 published: null
 column_slug: null

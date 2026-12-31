@@ -2,7 +2,6 @@
 id: 1vfkfyt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-5-alan-comer-vs-itaru-ishida
 title: 'Round 5: Alan Comer vs. Itaru Ishida'
 published: '2002-05-03'
 column_slug: event-coverage

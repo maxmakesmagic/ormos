@@ -2,7 +2,6 @@
 id: 9ne31rbd
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-ten-by-ten-by-four
 title: Ten by Ten by Four
 published: '2013-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sn3b4wps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-19-round-12-results
 title: Round 12 Results
 published: '2006-03-19'
 column_slug: event-coverage

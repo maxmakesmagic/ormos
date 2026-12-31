@@ -2,7 +2,6 @@
 id: 7hvhz29d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-james-hollister-vs-chris-pregent
 title: 'Round 9 Feature Match: James Hollister vs. Chris Pregent'
 published: '2000-01-01'
 column_slug: event-coverage

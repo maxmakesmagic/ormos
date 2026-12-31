@@ -2,7 +2,6 @@
 id: 8yxzeay2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-10-results
 title: Round 10 Results
 published: null
 column_slug: event-coverage

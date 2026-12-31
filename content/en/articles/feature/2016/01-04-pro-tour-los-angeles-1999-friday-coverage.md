@@ -2,7 +2,6 @@
 id: ws35wsqa
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-pro-tour-los-angeles-1999-friday-coverage
 title: Pro Tour-Los Angeles 1999 - Friday Coverage
 published: '2016-01-04'
 column_slug: feature

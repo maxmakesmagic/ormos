@@ -2,7 +2,6 @@
 id: em8dnhj6
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-10-magic-online-bug-blog-march-10-2016
 title: Magic Online Bug Blog March 10, 2016
 published: '2016-03-10'
 column_slug: magiconline

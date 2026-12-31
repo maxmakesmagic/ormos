@@ -2,7 +2,6 @@
 id: dsfqmswy
 kind: event
 lang: en
-path: /en/events/2002/sb20020123a/torment-faq
 title: Torment FAQ
 published: null
 column_slug: null

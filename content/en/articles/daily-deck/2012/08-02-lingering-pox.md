@@ -2,7 +2,6 @@
 id: h6xnjkph
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-02-lingering-pox
 title: Lingering Pox
 published: '2012-08-02'
 column_slug: daily-deck

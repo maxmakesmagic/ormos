@@ -2,7 +2,6 @@
 id: w6qc6qst
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-6-results-green
 title: Grand Prix Turin Round 6 Results (Green)
 published: '2012-03-31'
 column_slug: null

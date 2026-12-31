@@ -2,7 +2,6 @@
 id: s6d6n688
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-13-voldarens-coven
 title: Voldaren's Coven
 published: '2011-10-13'
 column_slug: feature

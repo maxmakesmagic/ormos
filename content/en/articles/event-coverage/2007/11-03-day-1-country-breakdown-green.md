@@ -2,7 +2,6 @@
 id: 2avy5jh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-day-1-country-breakdown-green
 title: Day 1 Country Breakdown (Green)
 published: '2007-11-03'
 column_slug: event-coverage

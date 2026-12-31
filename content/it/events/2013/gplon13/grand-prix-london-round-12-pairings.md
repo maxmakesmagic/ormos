@@ -2,7 +2,6 @@
 id: jmrhnse5
 kind: event
 lang: it
-path: /it/events/2013/gplon13/grand-prix-london-round-12-pairings
 title: Grand Prix London Round 12 Pairings
 published: '2013-02-10'
 column_slug: null

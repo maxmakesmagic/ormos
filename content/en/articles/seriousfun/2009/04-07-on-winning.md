@@ -2,7 +2,6 @@
 id: 776n2gbz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/04-07-on-winning
 title: On Winning
 published: '2009-04-07'
 column_slug: seriousfun

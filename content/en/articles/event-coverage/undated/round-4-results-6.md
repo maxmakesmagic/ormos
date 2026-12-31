@@ -2,7 +2,6 @@
 id: m9rje3ka
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-6
 title: Round 4 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 360zpbg1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/04-05-strixhaven-school-of-mages-card-image-gallery
 title: 'Strixhaven: School of Mages Card Image Gallery'
 published: '2021-04-05'
 column_slug: card-image-gallery

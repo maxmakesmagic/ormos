@@ -2,7 +2,6 @@
 id: 1h38fed0
 kind: event
 lang: swe
-path: /swe/events/2002/ausnat02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

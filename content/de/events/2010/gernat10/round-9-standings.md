@@ -2,7 +2,6 @@
 id: yjrafkw2
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-9-standings
 title: Round 9 Standings
 published: '2010-08-21'
 column_slug: null

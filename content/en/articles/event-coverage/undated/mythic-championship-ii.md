@@ -2,7 +2,6 @@
 id: frtf76tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-ii
 title: Mythic Championship II
 published: null
 column_slug: event-coverage

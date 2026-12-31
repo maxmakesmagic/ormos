@@ -2,7 +2,6 @@
 id: jp0aksb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-2-decklists
 title: Day 2 Decklists
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ekna3346
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/08-22-first-look-at-drafting-conspiracy-take-the-crown
 title: 'First Look at Drafting Conspiracy: Take the Crown'
 published: '2016-08-22'
 column_slug: how-to-play-limited

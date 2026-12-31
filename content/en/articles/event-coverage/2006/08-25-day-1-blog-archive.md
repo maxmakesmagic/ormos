@@ -2,7 +2,6 @@
 id: dtsyhse4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-25-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-08-25'
 column_slug: event-coverage

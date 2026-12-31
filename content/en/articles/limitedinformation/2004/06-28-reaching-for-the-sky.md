@@ -2,7 +2,6 @@
 id: 4e99b0jp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/06-28-reaching-for-the-sky
 title: Reaching for the Sky
 published: '2004-06-28'
 column_slug: limitedinformation

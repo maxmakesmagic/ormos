@@ -2,7 +2,6 @@
 id: 4pss1wd4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-8-pairings
 title: Round 8 Pairings
 published: '2008-06-28'
 column_slug: event-coverage

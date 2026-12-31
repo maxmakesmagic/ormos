@@ -2,7 +2,6 @@
 id: 64h2njtw
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/esther-morena-morales
 title: Esther Morena Morales
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j30fmjv2
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-07-onslaught-playtest-cards
 title: Onslaught playtest cards
 published: '2002-10-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nnykqzbv
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/semifinals-seth-manfield-red-green-werewolves-vs-allen-wu-blue-black
 title: 'Semifinals: Seth Manfield (Red-Green Werewolves) vs. Allen Wu (Blue-Black)'
 published: '2016-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h7d40p09
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/coverage
 title: COVERAGE
 published: null
 column_slug: event-coverage

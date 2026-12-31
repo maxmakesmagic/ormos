@@ -2,7 +2,6 @@
 id: tb7j5n86
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-finals-comeback-of-the-ages
 title: 'Finals: Comeback of the Ages'
 published: '2013-08-04'
 column_slug: feature

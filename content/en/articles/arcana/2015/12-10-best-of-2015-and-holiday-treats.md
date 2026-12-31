@@ -2,7 +2,6 @@
 id: ph679hjn
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-10-best-of-2015-and-holiday-treats
 title: Best of 2015 and Holiday Treats
 published: '2015-12-10'
 column_slug: arcana

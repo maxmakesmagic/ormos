@@ -2,7 +2,6 @@
 id: cvw7gza6
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-12-03'
 column_slug: null

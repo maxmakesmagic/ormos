@@ -2,7 +2,6 @@
 id: pkbp3bxa
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-02-the-long-life-of-karn-2
 title: The Long Life of Karn
 published: '2011-03-02'
 column_slug: arcana

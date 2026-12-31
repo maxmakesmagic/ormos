@@ -2,7 +2,6 @@
 id: mwfkymfk
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-vote-you-morons
 title: 'Wise Words: Vote, You Morons!'
 published: null
 column_slug: null

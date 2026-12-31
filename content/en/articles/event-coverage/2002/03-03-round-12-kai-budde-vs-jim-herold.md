@@ -2,7 +2,6 @@
 id: 12v84wx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-12-kai-budde-vs-jim-herold
 title: 'Round 12: Kai Budde vs Jim Herold'
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z92ffccq
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/finals-corey-baumeister-4-color-copy-cat-vs-ben-friedman-4-color-copy-cat
 title: 'Finals: Corey Baumeister (4-Color Copy Cat) vs. Ben Friedman (4-Color Copy
   Cat)'
 published: '2017-03-12'

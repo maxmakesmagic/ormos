@@ -2,7 +2,6 @@
 id: 94sgp2kf
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-03-29/vintage-challenge
 title: Vintage Challenge
 published: '2021-03-29'
 column_slug: null

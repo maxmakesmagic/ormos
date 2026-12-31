@@ -2,7 +2,6 @@
 id: f36qv87t
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-10-standings
 title: Magic Online Championship Round 10 Standings
 published: '2013-02-23'
 column_slug: null

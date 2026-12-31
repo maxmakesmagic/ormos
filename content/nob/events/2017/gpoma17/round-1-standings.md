@@ -2,7 +2,6 @@
 id: kkdvstey
 kind: event
 lang: nob
-path: /nob/events/2017/gpoma17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1epf8ec1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/09-19-guilds-of-ravnica
 title: Guilds of Ravnica
 published: '2018-09-19'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 7c4p56nr
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-05-21'
 column_slug: null

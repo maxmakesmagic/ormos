@@ -2,7 +2,6 @@
 id: 2prywahr
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-5-bavarian-soccer-fans-brutalize-north-american-trio
 title: 'Round 5: Bavarian Soccer Fans Brutalize North American Trio'
 published: null
 column_slug: null

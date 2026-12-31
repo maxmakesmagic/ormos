@@ -2,7 +2,6 @@
 id: kj9a0890
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-03-13/pauper-challenge
 title: Pauper Challenge
 published: '2022-03-13'
 column_slug: null

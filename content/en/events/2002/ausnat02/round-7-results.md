@@ -2,7 +2,6 @@
 id: x2360jq3
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

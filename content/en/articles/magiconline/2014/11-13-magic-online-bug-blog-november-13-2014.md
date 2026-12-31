@@ -2,7 +2,6 @@
 id: 0f4j85n2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-13-magic-online-bug-blog-november-13-2014
 title: Magic Online Bug Blog November 13, 2014
 published: '2014-11-13'
 column_slug: magiconline

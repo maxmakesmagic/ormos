@@ -2,7 +2,6 @@
 id: y71kz09b
 kind: event
 lang: en
-path: /en/events/2002/melbourne02/grand-prix-melbourne
 title: Grand Prix - Melbourne
 published: null
 column_slug: null

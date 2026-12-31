@@ -2,7 +2,6 @@
 id: f4j78gcd
 kind: event
 lang: de
-path: /de/events/2007/gpkra07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wk3pxjbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-5-mike-pustilnik-vs-ruud-warmenhoven
 title: 'Gateway Round 5: Mike Pustilnik vs. Ruud Warmenhoven'
 published: '2003-01-17'
 column_slug: event-coverage

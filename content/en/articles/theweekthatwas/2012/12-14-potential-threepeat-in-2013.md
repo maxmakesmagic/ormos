@@ -2,7 +2,6 @@
 id: g52g1nyp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/12-14-potential-threepeat-in-2013
 title: Potential Threepeat in 2013
 published: '2012-12-14'
 column_slug: theweekthatwas

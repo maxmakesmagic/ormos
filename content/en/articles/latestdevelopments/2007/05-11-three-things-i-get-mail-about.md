@@ -2,7 +2,6 @@
 id: 0ehnsj05
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/05-11-three-things-i-get-mail-about
 title: Three Things I Get Mail About
 published: '2007-05-11'
 column_slug: latestdevelopments

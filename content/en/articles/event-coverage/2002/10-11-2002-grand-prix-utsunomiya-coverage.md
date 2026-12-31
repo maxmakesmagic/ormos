@@ -2,7 +2,6 @@
 id: 1p2jz644
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-11-2002-grand-prix-utsunomiya-coverage
 title: 2002 Grand Prix Utsunomiya Coverage
 published: '2002-10-11'
 column_slug: event-coverage

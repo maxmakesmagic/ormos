@@ -2,7 +2,6 @@
 id: hezjd4a2
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-10-magic-online-magic-2013-prerelease-events
 title: Magic Online Magic 2013 Prerelease Events
 published: '2012-07-10'
 column_slug: feature

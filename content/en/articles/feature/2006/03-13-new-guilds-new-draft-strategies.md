@@ -2,7 +2,6 @@
 id: pmqyn6ax
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-13-new-guilds-new-draft-strategies
 title: New Guilds, New Draft Strategies
 published: '2006-03-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0z1qy4ej
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/2010-magic-online-player-of-the-year-standings
 title: 2010 Magic Online Player of the Year Standings
 published: null
 column_slug: magic-online-results

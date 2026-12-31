@@ -2,7 +2,6 @@
 id: 8477gyw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2012-08-30'
 column_slug: event-coverage

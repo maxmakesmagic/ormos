@@ -2,7 +2,6 @@
 id: 3ptynjp0
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

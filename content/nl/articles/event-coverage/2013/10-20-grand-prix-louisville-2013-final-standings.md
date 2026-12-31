@@ -2,7 +2,6 @@
 id: yvkpnvzk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/10-20-grand-prix-louisville-2013-final-standings
 title: Grand Prix Louisville 2013 Final Standings
 published: '2013-10-20'
 column_slug: event-coverage

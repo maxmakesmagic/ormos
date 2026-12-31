@@ -2,7 +2,6 @@
 id: 0n119kd3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/03-01-an-in-depth-look-at-the-izze-hey-look-at-that
 title: An In-depth Look At The Izze- Hey, Look At That!
 published: '2006-03-01'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 5jz3by4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-16-worldwake-game-day-chiba-shi-min-kaikan-chiba-japan
 title: 'Worldwake Game Day: Chiba Shi-min Kaikan, Chiba, Japan'
 published: '2010-03-16'
 column_slug: event-coverage

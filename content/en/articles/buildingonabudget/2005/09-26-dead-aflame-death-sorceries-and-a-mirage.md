@@ -2,7 +2,6 @@
 id: 3zre55ad
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/09-26-dead-aflame-death-sorceries-and-a-mirage
 title: 'Dead/Aflame: Death, Sorceries, and a Mirage'
 published: '2005-09-26'
 column_slug: buildingonabudget

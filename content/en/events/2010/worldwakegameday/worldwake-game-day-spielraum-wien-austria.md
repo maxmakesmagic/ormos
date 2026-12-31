@@ -2,7 +2,6 @@
 id: 45fcznsh
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-spielraum-wien-austria
 title: 'Worldwake Game Day: SpielRaum Wien, Austria'
 published: null
 column_slug: null

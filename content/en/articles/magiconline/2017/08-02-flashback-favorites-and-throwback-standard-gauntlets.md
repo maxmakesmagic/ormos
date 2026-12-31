@@ -2,7 +2,6 @@
 id: sbdwxf1m
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-02-flashback-favorites-and-throwback-standard-gauntlets
 title: Flashback Favorites and Throwback Standard Gauntlets
 published: '2017-08-02'
 column_slug: magiconline

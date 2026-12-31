@@ -2,7 +2,6 @@
 id: s5fnvzp9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/05-27-feel-the-hate
 title: Feel the Hate
 published: '2008-05-27'
 column_slug: limitedinformation

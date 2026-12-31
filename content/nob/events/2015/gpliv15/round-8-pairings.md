@@ -2,7 +2,6 @@
 id: r19f7psh
 kind: event
 lang: nob
-path: /nob/events/2015/gpliv15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-03-07'
 column_slug: null

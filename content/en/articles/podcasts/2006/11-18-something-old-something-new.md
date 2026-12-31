@@ -2,7 +2,6 @@
 id: gjrnvp74
 kind: article
 lang: en
-path: /en/articles/podcasts/2006/11-18-something-old-something-new
 title: Something Old, Something New
 published: '2006-11-18'
 column_slug: podcasts

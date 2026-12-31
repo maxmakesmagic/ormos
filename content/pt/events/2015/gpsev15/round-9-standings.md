@@ -2,7 +2,6 @@
 id: 5ks3434e
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-02-14'
 column_slug: null

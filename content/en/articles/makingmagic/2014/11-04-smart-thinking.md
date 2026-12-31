@@ -2,7 +2,6 @@
 id: 364ces6h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/11-04-smart-thinking
 title: Smart Thinking
 published: '2014-11-04'
 column_slug: makingmagic

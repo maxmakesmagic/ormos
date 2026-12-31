@@ -2,7 +2,6 @@
 id: fpp9hhsx
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-07-27'
 column_slug: null

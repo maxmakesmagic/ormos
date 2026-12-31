@@ -2,7 +2,6 @@
 id: s3t2xvd7
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-11-12/legacy-daily
 title: Legacy Daily
 published: '2014-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n30qehqn
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-15-feature-match-seconds-please
 title: 'Round 15 Feature Match: Seconds, Please'
 published: '2012-05-12'
 column_slug: null

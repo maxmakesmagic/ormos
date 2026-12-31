@@ -2,7 +2,6 @@
 id: a76zyp8x
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/quarterfinal-roundup
 title: Quarterfinal Roundup
 published: '2015-02-15'
 column_slug: null

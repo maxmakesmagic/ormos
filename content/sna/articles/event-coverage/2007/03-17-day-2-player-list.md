@@ -2,7 +2,6 @@
 id: 6gdh0cyq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-day-2-player-list
 title: Day 2 Player List
 published: '2007-03-17'
 column_slug: event-coverage

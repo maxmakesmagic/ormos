@@ -2,7 +2,6 @@
 id: a58r3098
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-20-grand-prix-hong-kong-2013-round-10-pairings
 title: Grand Prix Hong Kong 2013 Round 10 Pairings
 published: '2013-10-20'
 column_slug: event-coverage

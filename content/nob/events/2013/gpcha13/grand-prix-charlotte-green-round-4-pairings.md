@@ -2,7 +2,6 @@
 id: 7qkj7snh
 kind: event
 lang: nob
-path: /nob/events/2013/gpcha13/grand-prix-charlotte-green-round-4-pairings
 title: Grand Prix Charlotte Green Round 4 Pairings
 published: '2013-02-23'
 column_slug: null

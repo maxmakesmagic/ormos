@@ -2,7 +2,6 @@
 id: 746amwfm
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-6-feature-match
 title: ROUND 6 FEATURE MATCH
 published: '2014-10-11'
 column_slug: null

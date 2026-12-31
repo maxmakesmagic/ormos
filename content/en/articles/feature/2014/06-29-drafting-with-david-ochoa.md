@@ -2,7 +2,6 @@
 id: 19f06cs9
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-drafting-with-david-ochoa
 title: DRAFTING WITH DAVID OCHOA
 published: '2014-06-29'
 column_slug: feature

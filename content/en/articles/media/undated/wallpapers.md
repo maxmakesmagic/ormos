@@ -2,7 +2,6 @@
 id: p0v2w4m2
 kind: article
 lang: en
-path: /en/articles/media/undated/wallpapers
 title: WALLPAPERS
 published: null
 column_slug: media

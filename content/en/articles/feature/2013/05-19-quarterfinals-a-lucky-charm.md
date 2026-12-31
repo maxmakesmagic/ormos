@@ -2,7 +2,6 @@
 id: 9605g2ha
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-quarterfinals-a-lucky-charm
 title: 'Quarterfinals: A Lucky Charm'
 published: '2013-05-19'
 column_slug: feature

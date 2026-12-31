@@ -2,7 +2,6 @@
 id: 57vhp5q3
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-v-s-trey-van-cleave
 title: 第四局焦點對戰：張良（中國） v.s. Trey Van Cleave（丹麥）
 published: '2000-01-01'
 column_slug: event-coverage

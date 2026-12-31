@@ -2,7 +2,6 @@
 id: vdeydphm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-top-8-decks
 title: Top 8 Decks
 published: '2002-02-17'
 column_slug: event-coverage

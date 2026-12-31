@@ -2,7 +2,6 @@
 id: gv1m9xwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-friday-6-54-p-m-playtest-partners
 title: 'Friday, 6:54 p.m.: Playtest Partners'
 published: '2011-08-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6q6aaakr
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-saturday-extended-pro-tour-qualifier
 title: 'Public Events: Saturday Extended Pro Tour Qualifier'
 published: '2010-12-12'
 column_slug: null

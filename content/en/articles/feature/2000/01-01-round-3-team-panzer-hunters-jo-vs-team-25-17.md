@@ -2,7 +2,6 @@
 id: 1ashcerx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-team-panzer-hunters-jo-vs-team-25-17
 title: 'Round 3: Team Panzer Hunters Jo vs. Team 25:17'
 published: '2000-01-01'
 column_slug: feature

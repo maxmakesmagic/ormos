@@ -2,7 +2,6 @@
 id: hrj102w2
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-17-the-returning-legends-of-innistrad-midnight-hunt
 title: 'The Returning Legends of Innistrad: Midnight Hunt'
 published: '2021-09-17'
 column_slug: feature

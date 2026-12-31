@@ -2,7 +2,6 @@
 id: y0m07nbf
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-03-wrath-judgment-mythos
 title: Wrath. Judgment. Mythos.
 published: '2020-04-03'
 column_slug: feature

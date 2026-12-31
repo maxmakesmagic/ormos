@@ -2,7 +2,6 @@
 id: 85pw62bz
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-15-draft-strategies-4
 title: 'Draft Strategies #4'
 published: '2006-04-15'
 column_slug: olivierscorner

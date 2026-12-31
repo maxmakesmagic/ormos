@@ -2,7 +2,6 @@
 id: n2s6a90g
 kind: event
 lang: de
-path: /de/events/2012/gpind13/grand-prix-indianapolis-round-8-pairings
 title: Grand Prix Indianapolis Round 8 Pairings
 published: '2012-12-22'
 column_slug: null

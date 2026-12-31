@@ -2,7 +2,6 @@
 id: ajsn0vtk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-going-for-the-gravy-train
 title: Going for the Gravy Train
 published: '2002-05-04'
 column_slug: event-coverage

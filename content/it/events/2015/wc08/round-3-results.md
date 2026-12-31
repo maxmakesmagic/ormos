@@ -2,7 +2,6 @@
 id: p0zjb909
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-3-results
 title: ROUND 3 RESULTS
 published: '2008-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6mqspw1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-feature
 title: 'Feature:'
 published: '2004-01-24'
 column_slug: event-coverage

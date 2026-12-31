@@ -2,7 +2,6 @@
 id: w90n78b9
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

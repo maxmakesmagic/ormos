@@ -2,7 +2,6 @@
 id: f9sgfm6b
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-14-visual-spoiler
 title: Visual Spoiler
 published: '2009-08-14'
 column_slug: feature

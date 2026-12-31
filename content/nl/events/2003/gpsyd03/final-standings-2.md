@@ -2,7 +2,6 @@
 id: ag1975ws
 kind: event
 lang: nl
-path: /nl/events/2003/gpsyd03/final-standings-2
 title: Final Standings
 published: null
 column_slug: null

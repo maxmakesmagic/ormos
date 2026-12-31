@@ -2,7 +2,6 @@
 id: x2ke8j1p
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-01-28'
 column_slug: null

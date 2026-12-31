@@ -2,7 +2,6 @@
 id: 7xa29dvy
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-22'
 column_slug: null

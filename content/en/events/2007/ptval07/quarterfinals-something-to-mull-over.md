@@ -2,7 +2,6 @@
 id: n7y0gdag
 kind: event
 lang: en
-path: /en/events/2007/ptval07/quarterfinals-something-to-mull-over
 title: 'Quarterfinals: Something to Mull Over'
 published: null
 column_slug: null

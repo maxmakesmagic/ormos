@@ -2,7 +2,6 @@
 id: bt6y96rc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-11-pairings
 title: Round 11 Pairings
 published: '2002-09-28'
 column_slug: event-coverage

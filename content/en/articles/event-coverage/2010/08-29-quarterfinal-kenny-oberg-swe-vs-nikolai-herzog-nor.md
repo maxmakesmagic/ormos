@@ -2,7 +2,6 @@
 id: k282d3kk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-quarterfinal-kenny-oberg-swe-vs-nikolai-herzog-nor
 title: 'Quarterfinal: Kenny Oberg (SWE) vs. Nikolai Herzog (NOR)'
 published: '2010-08-29'
 column_slug: event-coverage

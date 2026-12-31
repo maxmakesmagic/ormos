@@ -2,7 +2,6 @@
 id: 81crt2rr
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/04-23-decks-of-the-week-4-23-2009
 title: 'Decks of the Week: 4/23/2009'
 published: '2009-04-23'
 column_slug: decks-of-the-week

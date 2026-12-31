@@ -2,7 +2,6 @@
 id: 26977js2
 kind: event
 lang: en
-path: /en/events/2011/worlds11/team-round-3-a-clean-sweep
 title: 'Team Round 3: A Clean Sweep'
 published: '2011-11-19'
 column_slug: null

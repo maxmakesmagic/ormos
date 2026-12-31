@@ -2,7 +2,6 @@
 id: tjy56708
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/02-12-the-compendium-of-casual-magic-part-2
 title: The Compendium of Casual Magic, Part 2
 published: '2013-02-12'
 column_slug: seriousfun

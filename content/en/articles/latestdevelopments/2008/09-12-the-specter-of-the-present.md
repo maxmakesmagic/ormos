@@ -2,7 +2,6 @@
 id: 467swdqd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/09-12-the-specter-of-the-present
 title: The Specter of the Present
 published: '2008-09-12'
 column_slug: latestdevelopments

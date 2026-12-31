@@ -2,7 +2,6 @@
 id: nkhj1azx
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-7-results
 title: Grand Prix Dallas Round 7 Results
 published: '2011-04-09'
 column_slug: null

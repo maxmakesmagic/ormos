@@ -2,7 +2,6 @@
 id: r328dyan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-2003-grand-prix-detroit-photo-coverage
 title: 2003 Grand Prix Detroit Photo Coverage
 published: '2003-07-12'
 column_slug: event-coverage

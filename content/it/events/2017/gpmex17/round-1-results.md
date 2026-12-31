@@ -2,7 +2,6 @@
 id: arjkc3n1
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-04-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sc84j6es
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-2-green-pairings
 title: Grand Prix Lisbon Round 2 Green Pairings
 published: '2012-12-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xdfv89sn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/09-23-tribals-in-your-court
 title: Tribal's in Your Court
 published: '2002-09-23'
 column_slug: makingmagic

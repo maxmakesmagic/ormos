@@ -2,7 +2,6 @@
 id: kdpmayzc
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-five-feature-match-jeff-zandi-vs-brian-kibler
 title: 'Round Five Feature Match: Jeff Zandi vs. Brian Kibler'
 published: null
 column_slug: null

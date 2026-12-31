@@ -2,7 +2,6 @@
 id: jj67nppk
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/02-23-fun-with-undeath
 title: Fun with Undeath
 published: '2012-02-23'
 column_slug: from-the-lab

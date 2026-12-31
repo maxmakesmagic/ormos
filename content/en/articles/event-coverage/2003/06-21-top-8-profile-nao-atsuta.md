@@ -2,7 +2,6 @@
 id: 349cpyqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-top-8-profile-nao-atsuta
 title: Top 8 Profile：Nao Atsuta
 published: '2003-06-21'
 column_slug: event-coverage

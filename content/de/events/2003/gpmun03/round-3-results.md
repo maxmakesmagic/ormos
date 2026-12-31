@@ -2,7 +2,6 @@
 id: es0h60a0
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

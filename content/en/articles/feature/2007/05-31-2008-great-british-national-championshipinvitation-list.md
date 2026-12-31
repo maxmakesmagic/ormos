@@ -2,7 +2,6 @@
 id: jz0bwz47
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-31-2008-great-british-national-championshipinvitation-list
 title: 2008 Great British National ChampionshipInvitation List
 published: '2007-05-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rqwvr726
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-20-feature
 title: 'Feature:'
 published: '2004-03-20'
 column_slug: event-coverage

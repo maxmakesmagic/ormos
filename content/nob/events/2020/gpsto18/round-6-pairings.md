@@ -2,7 +2,6 @@
 id: nj64ap0q
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-09-11'
 column_slug: null

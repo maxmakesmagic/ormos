@@ -2,7 +2,6 @@
 id: b814y4fe
 kind: article
 lang: en
-path: /en/articles/feature/2001/11-03-making-the-right-call
 title: Making the Right Call
 published: '2001-11-03'
 column_slug: feature

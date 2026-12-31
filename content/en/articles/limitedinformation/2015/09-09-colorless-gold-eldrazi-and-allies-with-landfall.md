@@ -2,7 +2,6 @@
 id: b03e9by0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/09-09-colorless-gold-eldrazi-and-allies-with-landfall
 title: Colorless Gold Eldrazi and Allies with Landfall
 published: '2015-09-09'
 column_slug: limitedinformation

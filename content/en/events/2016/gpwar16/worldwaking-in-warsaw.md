@@ -2,7 +2,6 @@
 id: et2bs3p1
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/worldwaking-in-warsaw
 title: Worldwaking in Warsaw
 published: '2016-10-29'
 column_slug: null

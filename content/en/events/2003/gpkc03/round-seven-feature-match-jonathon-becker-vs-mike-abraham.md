@@ -2,7 +2,6 @@
 id: pv9k0v8g
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-seven-feature-match-jonathon-becker-vs-mike-abraham
 title: 'Round Seven Feature Match: Jonathon Becker vs. Mike Abraham'
 published: null
 column_slug: null

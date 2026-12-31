@@ -2,7 +2,6 @@
 id: xrx9nvz3
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-13-brit-beats-the-bluffs
 title: 'Round 13: Brit Beats the Bluffs'
 published: null
 column_slug: null

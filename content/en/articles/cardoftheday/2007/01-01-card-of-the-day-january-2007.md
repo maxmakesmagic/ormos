@@ -2,7 +2,6 @@
 id: jtjc5955
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/01-01-card-of-the-day-january-2007
 title: Card of the Day - January, 2007
 published: '2007-01-01'
 column_slug: cardoftheday

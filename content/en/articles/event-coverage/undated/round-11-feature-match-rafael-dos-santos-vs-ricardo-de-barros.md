@@ -2,7 +2,6 @@
 id: 8dsd5dgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-rafael-dos-santos-vs-ricardo-de-barros
 title: 'Round 11 Feature Match: Rafael dos Santos vs. Ricardo de Barros'
 published: null
 column_slug: event-coverage

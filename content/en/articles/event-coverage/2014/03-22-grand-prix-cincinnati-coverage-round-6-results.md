@@ -2,7 +2,6 @@
 id: stsb43ev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-6-results
 title: Grand Prix Cincinnati Coverage Round 6 Results
 published: '2014-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 49k3y9ka
 kind: event
 lang: de
-path: /de/events/2009/gptam09/grand-prix-tampa-2009-round-8-standings
 title: 'Grand Prix Tampa 2009: Round 8 Standings'
 published: '2009-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 39gd34cn
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-10-01'
 column_slug: null

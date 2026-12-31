@@ -2,7 +2,6 @@
 id: y3ebfx7n
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-11-standings
 title: Grand Prix-Nashville Round 11 Standings
 published: '2010-11-20'
 column_slug: null

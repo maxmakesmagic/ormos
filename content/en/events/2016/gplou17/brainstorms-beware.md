@@ -2,7 +2,6 @@
 id: fevkfx3q
 kind: event
 lang: en
-path: /en/events/2016/gplou17/brainstorms-beware
 title: Brainstorms, Beware
 published: '2017-01-07'
 column_slug: null

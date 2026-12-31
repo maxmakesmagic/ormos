@@ -2,7 +2,6 @@
 id: j3mdjz86
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-20-new-guilds-new-draft-strategies-part-ii
 title: New Guilds, New Draft Strategies Part II
 published: '2006-03-20'
 column_slug: feature

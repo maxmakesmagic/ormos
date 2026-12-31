@@ -2,7 +2,6 @@
 id: 12vmr1g7
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-4-jin-okamoto-vs-zvi-mowshowitz
 title: 'Round 4: Jin Okamoto vs. Zvi Mowshowitz'
 published: null
 column_slug: null

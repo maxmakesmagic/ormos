@@ -2,7 +2,6 @@
 id: 5mgy7sdr
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

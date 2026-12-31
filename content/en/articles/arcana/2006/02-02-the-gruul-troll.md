@@ -2,7 +2,6 @@
 id: 3bxb1k3w
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-02-the-gruul-troll
 title: The Gruul Troll
 published: '2006-02-02'
 column_slug: arcana

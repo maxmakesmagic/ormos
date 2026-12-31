@@ -2,7 +2,6 @@
 id: af2amgk0
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

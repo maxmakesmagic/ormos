@@ -2,7 +2,6 @@
 id: wc8kq8xb
 kind: event
 lang: cat
-path: /cat/events/2021/vintage-preliminary-2021-01-13/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-01-13'
 column_slug: null

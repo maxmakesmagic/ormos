@@ -2,7 +2,6 @@
 id: ncdffq01
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qvq0q6v7
 kind: event
 lang: ru
-path: /ru/articles/event-coverage/undated/magic-the-gathering
 title: 'Квалификационные турниры Про Тур Magic: The Gathering'
 published: null
 column_slug: event-coverage

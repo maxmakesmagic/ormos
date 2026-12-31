@@ -2,7 +2,6 @@
 id: g7ney9am
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-grand-prix-melbourne-2014-round-3-standings
 title: GRAND PRIX MELBOURNE 2014 ROUND 3 STANDINGS
 published: '2014-03-02'
 column_slug: feature

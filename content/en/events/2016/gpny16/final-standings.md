@@ -2,7 +2,6 @@
 id: 3xqz7p34
 kind: event
 lang: en
-path: /en/events/2016/gpny16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4p9chk9z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/09-12-city-planning-part-ii
 title: City Planning, Part II
 published: '2005-09-12'
 column_slug: makingmagic

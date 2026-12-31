@@ -2,7 +2,6 @@
 id: ww8kffd2
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-12-13'
 column_slug: null

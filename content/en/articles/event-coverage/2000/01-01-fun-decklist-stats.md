@@ -2,7 +2,6 @@
 id: xhw9yf2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-fun-decklist-stats
 title: Fun Decklist Stats
 published: '2000-01-01'
 column_slug: event-coverage

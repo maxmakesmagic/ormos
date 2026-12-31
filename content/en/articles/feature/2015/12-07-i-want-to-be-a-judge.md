@@ -2,7 +2,6 @@
 id: z3cpa0tw
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-i-want-to-be-a-judge
 title: I want to be a Judge....
 published: '2015-12-07'
 column_slug: feature

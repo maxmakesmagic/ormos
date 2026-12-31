@@ -2,7 +2,6 @@
 id: q4hd7pfq
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-08-28'
 column_slug: null

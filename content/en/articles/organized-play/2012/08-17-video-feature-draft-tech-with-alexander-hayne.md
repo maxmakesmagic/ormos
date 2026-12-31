@@ -2,7 +2,6 @@
 id: vz7hr9wd
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-video-feature-draft-tech-with-alexander-hayne
 title: 'Video Feature: Draft Tech with Alexander Hayne'
 published: '2012-08-17'
 column_slug: organized-play

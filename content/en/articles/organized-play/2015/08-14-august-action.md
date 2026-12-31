@@ -2,7 +2,6 @@
 id: 5e9w0wd8
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/08-14-august-action
 title: August Action
 published: '2015-08-14'
 column_slug: organized-play

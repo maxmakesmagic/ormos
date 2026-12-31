@@ -2,7 +2,6 @@
 id: hrqeqa8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-quick-interview-archive
 title: Quick Interview Archive
 published: '2002-03-14'
 column_slug: event-coverage

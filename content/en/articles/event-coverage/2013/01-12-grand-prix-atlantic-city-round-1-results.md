@@ -2,7 +2,6 @@
 id: wd9jbh8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-12-grand-prix-atlantic-city-round-1-results
 title: Grand Prix Atlantic City Round 1 Results
 published: '2013-01-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: act0k2kf
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/finals-damien-bouillot-vs-christian-seibold
 title: 'Finals: Damien Bouillot vs. Christian Seibold'
 published: '2015-11-01'
 column_slug: null

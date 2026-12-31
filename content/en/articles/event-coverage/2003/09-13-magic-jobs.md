@@ -2,7 +2,6 @@
 id: m9hr13kr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-magic-jobs
 title: Magic Jobs!
 published: '2003-09-13'
 column_slug: event-coverage

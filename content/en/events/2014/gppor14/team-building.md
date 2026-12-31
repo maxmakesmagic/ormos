@@ -2,7 +2,6 @@
 id: xa7t1y62
 kind: event
 lang: en
-path: /en/events/2014/gppor14/team-building
 title: TEAM BUILDING
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k12yzsj1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/11-17-grand-prix-bochum-round-1-standings
 title: Grand Prix Bochum Round 1 Standings
 published: '2012-11-17'
 column_slug: event-coverage

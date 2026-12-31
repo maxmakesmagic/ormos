@@ -2,7 +2,6 @@
 id: ctw4xqgk
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/12-01-team-week
 title: Team Week
 published: '2015-12-01'
 column_slug: my-favorite-flavor

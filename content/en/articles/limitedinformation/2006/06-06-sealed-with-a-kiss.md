@@ -2,7 +2,6 @@
 id: a0yyw29f
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/06-06-sealed-with-a-kiss
 title: Sealed With a Kiss
 published: '2006-06-06'
 column_slug: limitedinformation

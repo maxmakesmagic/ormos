@@ -2,7 +2,6 @@
 id: a5fpks9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-saturday-12-00-p-m-anatomy-of-a-draft
 title: Saturday, 12:00 p.m. - Anatomy of a Draft
 published: '2011-08-20'
 column_slug: event-coverage

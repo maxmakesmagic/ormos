@@ -2,7 +2,6 @@
 id: hbg61aw8
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2014-11-04-0/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-04'
 column_slug: null

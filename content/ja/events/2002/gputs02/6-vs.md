@@ -2,7 +2,6 @@
 id: 80qkn5qq
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/6-vs
 title: 'ラウンド 6: 東野将幸 vs. 安藤孝太郎'
 published: null
 column_slug: null

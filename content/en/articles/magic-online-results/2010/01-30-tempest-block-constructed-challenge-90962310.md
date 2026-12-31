@@ -2,7 +2,6 @@
 id: 2420pezs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-30-tempest-block-constructed-challenge-90962310
 title: 'Tempest Block Constructed Challenge #90962310'
 published: '2010-01-30'
 column_slug: magic-online-results

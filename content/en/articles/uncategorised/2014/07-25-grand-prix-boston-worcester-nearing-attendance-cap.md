@@ -2,7 +2,6 @@
 id: b7ek10qx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-25-grand-prix-boston-worcester-nearing-attendance-cap
 title: GRAND PRIX BOSTON-WORCESTER NEARING ATTENDANCE CAP
 published: '2014-07-25'
 column_slug: uncategorised

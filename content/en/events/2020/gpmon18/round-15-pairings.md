@@ -2,7 +2,6 @@
 id: 1xejfp0h
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-10-04'
 column_slug: null

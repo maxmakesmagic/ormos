@@ -2,7 +2,6 @@
 id: srg39yyz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/03-22-a-cycling-built-for-two
 title: A Cycling Built For Two
 published: '2004-03-22'
 column_slug: makingmagic

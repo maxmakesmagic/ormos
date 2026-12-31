@@ -2,7 +2,6 @@
 id: 7gys5g03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-23-ruel-aten-capture-final-fan-votes
 title: Ruel, Aten Capture Final Fan Votes
 published: '2005-03-23'
 column_slug: event-coverage

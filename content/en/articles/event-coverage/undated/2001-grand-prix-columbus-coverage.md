@@ -2,7 +2,6 @@
 id: 8pd2zx66
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-columbus-coverage
 title: 2001 Grand Prix Columbus Coverage
 published: null
 column_slug: event-coverage

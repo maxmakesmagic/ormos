@@ -2,7 +2,6 @@
 id: n2d90by4
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 43g3n4v0
 kind: event
 lang: en
-path: /en/events/2005/leipzig05/grand-prix-leipzig
 title: Grand Prix - Leipzig
 published: null
 column_slug: null

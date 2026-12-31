@@ -2,7 +2,6 @@
 id: 69azsaq5
 kind: event
 lang: lat
-path: /lat/events/2007/worlds07/round-17-pairings
 title: Round 17 Pairings
 published: null
 column_slug: null

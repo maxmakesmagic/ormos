@@ -2,7 +2,6 @@
 id: qqyzwn8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-2004-north-american-challenge-round-5-feature-match
 title: 2004 North American Challenge Round 5 Feature Match
 published: '2004-06-10'
 column_slug: event-coverage

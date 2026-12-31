@@ -2,7 +2,6 @@
 id: 6mczw3y9
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/02-28-you-make-the-card
 title: You Make The Card
 published: '2002-02-28'
 column_slug: youmakethecard

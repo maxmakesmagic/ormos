@@ -2,7 +2,6 @@
 id: gnsjqb8h
 kind: event
 lang: en
-path: /en/events/2015/gppro15/your-fate-in-your-hands-choosing-and-tuning-a-standard-deck
 title: 'Your Fate in Your Hands: Choosing and Tuning a Standard Deck'
 published: '2015-06-20'
 column_slug: null

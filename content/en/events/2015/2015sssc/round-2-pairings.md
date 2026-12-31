@@ -2,7 +2,6 @@
 id: xcxhhjp7
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-01-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7563d4kb
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-round-12-feature-match
 title: ROUND 12 FEATURE MATCH
 published: '2014-05-31'
 column_slug: feature

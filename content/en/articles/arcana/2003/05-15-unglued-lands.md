@@ -2,7 +2,6 @@
 id: 9jnzwkxx
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-15-unglued-lands
 title: Unglued lands
 published: '2003-05-15'
 column_slug: arcana

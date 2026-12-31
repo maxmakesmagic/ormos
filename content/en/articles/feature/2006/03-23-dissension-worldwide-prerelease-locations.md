@@ -2,7 +2,6 @@
 id: qpwfx4a9
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-23-dissension-worldwide-prerelease-locations
 title: Dissension Worldwide Prerelease Locations
 published: '2006-03-23'
 column_slug: feature

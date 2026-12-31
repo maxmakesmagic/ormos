@@ -2,7 +2,6 @@
 id: 5v8b9w6w
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-25-wallpaper-of-the-week-zendikar-fat-pack
 title: 'Wallpaper of the Week: Zendikar Fat Pack'
 published: '2009-09-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8yv1x5t0
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-10-results
 title: Round 10 Results
 published: '2015-11-01'
 column_slug: null

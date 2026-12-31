@@ -2,7 +2,6 @@
 id: cbzxjb6q
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-finals-triumphant-aristocracy
 title: 'Finals: Triumphant Aristocracy'
 published: '2013-02-17'
 column_slug: feature

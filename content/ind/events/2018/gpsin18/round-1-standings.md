@@ -2,7 +2,6 @@
 id: j1zrkbgk
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-1-standings
 title: Round 1 Standings
 published: '2018-06-21'
 column_slug: null

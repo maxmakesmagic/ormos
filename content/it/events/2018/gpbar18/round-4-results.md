@@ -2,7 +2,6 @@
 id: vw5z50xr
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-4-results
 title: Round 4 Results
 published: '2018-06-29'
 column_slug: null

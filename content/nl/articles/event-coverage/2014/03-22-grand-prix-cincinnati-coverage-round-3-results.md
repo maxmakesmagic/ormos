@@ -2,7 +2,6 @@
 id: h4ejc8t4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-3-results
 title: Grand Prix Cincinnati Coverage Round 3 Results
 published: '2014-03-22'
 column_slug: event-coverage

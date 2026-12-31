@@ -2,7 +2,6 @@
 id: cf8w1av1
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/feature-2
 title: 'Feature:'
 published: null
 column_slug: null

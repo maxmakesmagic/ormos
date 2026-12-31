@@ -2,7 +2,6 @@
 id: 5rdsw2bb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-12-pairings
 title: Round 12 Pairings
 published: '2003-12-14'
 column_slug: event-coverage

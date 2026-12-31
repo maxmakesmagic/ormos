@@ -2,7 +2,6 @@
 id: 1qgdatpe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-4-mirran-standings
 title: Grand Prix Denver Round 4 Mirran Standings
 published: '2011-02-19'
 column_slug: event-coverage

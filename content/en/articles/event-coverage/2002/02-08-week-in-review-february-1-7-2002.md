@@ -2,7 +2,6 @@
 id: bwd0q28v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-08-week-in-review-february-1-7-2002
 title: 'Week In Review: February 1-7, 2002'
 published: '2002-02-08'
 column_slug: event-coverage

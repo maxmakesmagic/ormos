@@ -2,7 +2,6 @@
 id: 04zdq80t
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-2-pairings-by-player
 title: Round 2 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x12jyk64
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/07-22-grand-prix-sao-paulo-round-15-pairings
 title: Grand Prix São Paulo Round 15 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

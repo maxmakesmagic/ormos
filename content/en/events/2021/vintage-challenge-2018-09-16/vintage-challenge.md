@@ -2,7 +2,6 @@
 id: 8224x7kx
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-09-16/vintage-challenge
 title: Vintage Challenge
 published: '2018-09-16'
 column_slug: null

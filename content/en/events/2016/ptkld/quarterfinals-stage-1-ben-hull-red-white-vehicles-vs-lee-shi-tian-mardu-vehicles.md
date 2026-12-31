@@ -2,7 +2,6 @@
 id: wvz2sb71
 kind: event
 lang: en
-path: /en/events/2016/ptkld/quarterfinals-stage-1-ben-hull-red-white-vehicles-vs-lee-shi-tian-mardu-vehicles
 title: 'Quarterfinals Stage 1: Ben Hull (Red-White Vehicles) vs. Lee Shi Tian (Mardu
   Vehicles)'
 published: '2016-10-16'

@@ -2,7 +2,6 @@
 id: dc95sc1q
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2019-12-10/pioneer-challenge
 title: Pioneer Challenge
 published: '2019-12-10'
 column_slug: null

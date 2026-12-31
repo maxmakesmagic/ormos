@@ -2,7 +2,6 @@
 id: 6bwkcksq
 kind: deck
 lang: en
-path: /en/decks/mol261281-6bwkcksq
 title: Magic Online Premier Event Top 8 Decklists (mol261281)
 published: null
 event_code: null

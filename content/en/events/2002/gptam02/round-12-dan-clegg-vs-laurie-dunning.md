@@ -2,7 +2,6 @@
 id: 8h1afk6g
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-12-dan-clegg-vs-laurie-dunning
 title: 'Round 12: Dan Clegg vs. Laurie Dunning'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 86383rxp
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-10-pods
 title: Round 10 Pods
 published: null
 column_slug: null

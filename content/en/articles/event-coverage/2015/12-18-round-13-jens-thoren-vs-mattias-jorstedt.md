@@ -2,7 +2,6 @@
 id: vygaghwg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-13-jens-thoren-vs-mattias-jorstedt
 title: 'Round 13: Jens Thoren vs. Mattias Jorstedt'
 published: '2015-12-18'
 column_slug: event-coverage

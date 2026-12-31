@@ -2,7 +2,6 @@
 id: 9ey829v3
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/09-23-mirrodin-block-md5-sealed-deck-tournament-iii
 title: Mirrodin Block (MD5) Sealed Deck Tournament III
 published: '2009-09-23'
 column_slug: magiconline

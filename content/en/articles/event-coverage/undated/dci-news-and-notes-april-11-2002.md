@@ -2,7 +2,6 @@
 id: jb704nex
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dci-news-and-notes-april-11-2002
 title: DCI News and Notes - April 11, 2002
 published: null
 column_slug: event-coverage

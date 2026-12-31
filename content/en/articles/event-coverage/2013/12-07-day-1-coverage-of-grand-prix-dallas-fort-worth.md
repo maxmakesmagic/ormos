@@ -2,7 +2,6 @@
 id: t25cgqrk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-07-day-1-coverage-of-grand-prix-dallas-fort-worth
 title: Day 1 Coverage of Grand Prix Dallas Fort Worth
 published: '2013-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: paqb81yg
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-30-magic-online-bug-blog-june-30-2016
 title: Magic Online Bug Blog June 30, 2016
 published: '2016-06-30'
 column_slug: magiconline

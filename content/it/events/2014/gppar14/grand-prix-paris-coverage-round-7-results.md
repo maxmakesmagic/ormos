@@ -2,7 +2,6 @@
 id: v6a2ys6m
 kind: event
 lang: it
-path: /it/events/2014/gppar14/grand-prix-paris-coverage-round-7-results
 title: Grand Prix Paris Coverage Round 7 Results
 published: '2014-02-15'
 column_slug: null

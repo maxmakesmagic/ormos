@@ -2,7 +2,6 @@
 id: 56abwk2e
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-08-essay-what
 title: Essay What
 published: '2010-11-08'
 column_slug: greatdesignersearch2

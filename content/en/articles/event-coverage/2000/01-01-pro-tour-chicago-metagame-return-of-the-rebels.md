@@ -2,7 +2,6 @@
 id: x07jzj83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-metagame-return-of-the-rebels
 title: 'Pro Tour Chicago Metagame: Return of the Rebels'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8ct8j1k0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/09-19-the-charm-peddler
 title: The Charm Peddler
 published: '2008-09-19'
 column_slug: latestdevelopments

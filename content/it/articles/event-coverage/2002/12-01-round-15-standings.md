@@ -2,7 +2,6 @@
 id: 5twr25nn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/12-01-round-15-standings
 title: Round 15 Standings
 published: '2002-12-01'
 column_slug: event-coverage

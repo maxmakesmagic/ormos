@@ -2,7 +2,6 @@
 id: 00cppw1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-draft-1-terry-tsang
 title: 'Draft 1: Terry Tsang'
 published: '2002-02-24'
 column_slug: event-coverage

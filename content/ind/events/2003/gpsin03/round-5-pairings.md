@@ -2,7 +2,6 @@
 id: dw9npn30
 kind: event
 lang: ind
-path: /ind/events/2003/gpsin03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

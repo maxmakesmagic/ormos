@@ -2,7 +2,6 @@
 id: bq1aajca
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/09-01-triple-threat
 title: Triple Threat
 published: '2014-09-01'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 7mb8h1qf
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-18-round-6-pairings
 title: Round 6 Pairings
 published: '2006-03-18'
 column_slug: event-coverage

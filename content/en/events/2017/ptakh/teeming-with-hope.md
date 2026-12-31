@@ -2,7 +2,6 @@
 id: fhg0n3yh
 kind: event
 lang: en
-path: /en/events/2017/ptakh/teeming-with-hope
 title: Teeming with Hope
 published: '2017-05-12'
 column_slug: null

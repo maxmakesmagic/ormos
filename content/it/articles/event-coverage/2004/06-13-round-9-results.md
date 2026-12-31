@@ -2,7 +2,6 @@
 id: ybe0mvk9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-9-results
 title: Round 9 Results
 published: '2004-06-13'
 column_slug: event-coverage

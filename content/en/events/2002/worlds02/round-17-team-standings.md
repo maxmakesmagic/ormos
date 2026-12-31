@@ -2,7 +2,6 @@
 id: mm6s93cz
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-17-team-standings
 title: Round 17 Team Standings
 published: null
 column_slug: null

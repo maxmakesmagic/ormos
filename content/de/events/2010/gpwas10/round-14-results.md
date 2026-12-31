@@ -2,7 +2,6 @@
 id: qw57a745
 kind: event
 lang: de
-path: /de/events/2010/gpwas10/round-14-results
 title: Round 14 Results
 published: '2010-05-22'
 column_slug: null

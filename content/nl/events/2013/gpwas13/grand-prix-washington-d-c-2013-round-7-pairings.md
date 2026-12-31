@@ -2,7 +2,6 @@
 id: 89a8thax
 kind: event
 lang: nl
-path: /nl/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-7-pairings
 title: Grand Prix Washington D.C. 2013 Round 7 Pairings
 published: '2013-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sderdxks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-11-standings-2
 title: Round 11 Standings
 published: '2018-04-05'
 column_slug: event-coverage

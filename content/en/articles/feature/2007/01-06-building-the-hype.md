@@ -2,7 +2,6 @@
 id: p9b51m5h
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-06-building-the-hype
 title: Building the Hype
 published: '2007-01-06'
 column_slug: feature

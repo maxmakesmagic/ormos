@@ -2,7 +2,6 @@
 id: wac56hga
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-01-the-threat-to-new-alara
 title: The Threat to New Alara
 published: '2009-04-01'
 column_slug: feature

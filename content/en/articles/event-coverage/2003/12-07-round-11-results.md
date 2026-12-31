@@ -2,7 +2,6 @@
 id: 67extp9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-11-results
 title: Round 11 Results
 published: '2003-12-07'
 column_slug: event-coverage

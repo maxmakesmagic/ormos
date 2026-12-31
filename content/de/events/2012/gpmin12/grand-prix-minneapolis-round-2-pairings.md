@@ -2,7 +2,6 @@
 id: 7mg7nx86
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-2-pairings
 title: Grand Prix Minneapolis Round 2 Pairings
 published: '2012-05-19'
 column_slug: null

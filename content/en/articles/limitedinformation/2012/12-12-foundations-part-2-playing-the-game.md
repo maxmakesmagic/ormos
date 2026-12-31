@@ -2,7 +2,6 @@
 id: k3hfvmez
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/12-12-foundations-part-2-playing-the-game
 title: 'Foundations, Part 2: Playing the Game'
 published: '2012-12-12'
 column_slug: limitedinformation

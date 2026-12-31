@@ -2,7 +2,6 @@
 id: sxw11k9e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-table-1-2
 title: 'Draft 2: Table 1'
 published: null
 column_slug: event-coverage

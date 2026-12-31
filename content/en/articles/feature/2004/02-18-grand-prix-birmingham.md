@@ -2,7 +2,6 @@
 id: 20j06n9n
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-18-grand-prix-birmingham
 title: Grand Prix - Birmingham
 published: '2004-02-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ekdc71yk
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

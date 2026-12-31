@@ -2,7 +2,6 @@
 id: qhfg67x3
 kind: event
 lang: en
-path: /en/events/2014/gpott14/stage-1-round-1-team-pairings
 title: Stage 1 Round 1 Team Pairings
 published: '2013-08-02'
 column_slug: null

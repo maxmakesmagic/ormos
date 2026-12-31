@@ -2,7 +2,6 @@
 id: 9rmv780a
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-08-16'
 column_slug: null

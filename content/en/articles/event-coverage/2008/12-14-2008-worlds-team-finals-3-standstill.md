@@ -2,7 +2,6 @@
 id: n713kygw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-team-finals-3-standstill
 title: '2008 Worlds Team Finals 3: Standstill'
 published: '2008-12-14'
 column_slug: event-coverage

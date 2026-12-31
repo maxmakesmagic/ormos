@@ -2,7 +2,6 @@
 id: kachvxjh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-pairings-results-standings-rounds-11-16
 title: Pairings, Results & Standings (Rounds 11-16)
 published: '2010-11-27'
 column_slug: event-coverage

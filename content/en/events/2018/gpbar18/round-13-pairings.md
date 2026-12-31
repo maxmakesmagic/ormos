@@ -2,7 +2,6 @@
 id: e612fkbb
 kind: event
 lang: en
-path: /en/events/2018/gpbar18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-06-29'
 column_slug: null

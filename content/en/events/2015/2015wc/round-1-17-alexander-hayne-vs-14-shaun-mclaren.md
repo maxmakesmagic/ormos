@@ -2,7 +2,6 @@
 id: xbr20rhb
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-1-17-alexander-hayne-vs-14-shaun-mclaren
 title: 'Round 1: (17) Alexander Hayne vs. (14) Shaun McLaren'
 published: '2015-08-27'
 column_slug: null

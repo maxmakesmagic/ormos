@@ -2,7 +2,6 @@
 id: ehe4k75s
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-2-round-2-belarus-vs-denmark
 title: 'Stage 2, Round 2: Belarus vs. Denmark'
 published: '2015-12-12'
 column_slug: null

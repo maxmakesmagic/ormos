@@ -2,7 +2,6 @@
 id: 3efgsm6f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/06-25-how-to-win-games-and-influence-people
 title: How to Win Games and Influence People
 published: '2013-06-25'
 column_slug: seriousfun

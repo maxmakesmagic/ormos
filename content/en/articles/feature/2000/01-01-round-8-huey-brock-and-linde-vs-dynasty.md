@@ -2,7 +2,6 @@
 id: r6m2n7w3
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-huey-brock-and-linde-vs-dynasty
 title: 'Round 8: Huey, Brock, and Linde vs. Dynasty'
 published: '2000-01-01'
 column_slug: feature

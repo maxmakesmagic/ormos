@@ -2,7 +2,6 @@
 id: ex6j7zv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hiraga-makes-the-competition-disappear-in-kobe
 title: Hiraga Makes the Competition Disappear in Kobe
 published: null
 column_slug: event-coverage

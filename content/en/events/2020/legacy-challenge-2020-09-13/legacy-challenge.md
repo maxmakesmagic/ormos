@@ -2,7 +2,6 @@
 id: 6wgjqrke
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-09-13/legacy-challenge
 title: Legacy Challenge
 published: '2020-09-13'
 column_slug: null

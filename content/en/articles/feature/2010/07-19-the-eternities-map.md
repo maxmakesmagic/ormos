@@ -2,7 +2,6 @@
 id: yrpv67bx
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-19-the-eternities-map
 title: The Eternities Map
 published: '2010-07-19'
 column_slug: feature

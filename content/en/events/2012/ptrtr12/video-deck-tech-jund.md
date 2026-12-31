@@ -2,7 +2,6 @@
 id: k641cnyt
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-deck-tech-jund
 title: 'Video Deck Tech: Jund'
 published: '2012-10-19'
 column_slug: null

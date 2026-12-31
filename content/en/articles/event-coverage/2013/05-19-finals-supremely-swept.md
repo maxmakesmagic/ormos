@@ -2,7 +2,6 @@
 id: 8pxgaxtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-finals-supremely-swept
 title: 'Finals: Supremely Swept'
 published: '2013-05-19'
 column_slug: event-coverage

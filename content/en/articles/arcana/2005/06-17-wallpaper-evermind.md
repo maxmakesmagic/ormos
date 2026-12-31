@@ -2,7 +2,6 @@
 id: h61vnd0p
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-17-wallpaper-evermind
 title: 'Wallpaper: Evermind'
 published: '2005-06-17'
 column_slug: arcana

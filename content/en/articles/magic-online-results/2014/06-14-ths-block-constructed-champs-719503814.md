@@ -2,7 +2,6 @@
 id: ggnekphw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/06-14-ths-block-constructed-champs-719503814
 title: 'THS Block Constructed Champs #719503814'
 published: '2014-06-14'
 column_slug: magic-online-results

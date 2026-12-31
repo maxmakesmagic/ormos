@@ -2,7 +2,6 @@
 id: rj7s96z4
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-24-zendikar
 title: ZENDIKAR
 published: '2013-10-24'
 column_slug: feature

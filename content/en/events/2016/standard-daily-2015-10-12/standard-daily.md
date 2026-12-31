@@ -2,7 +2,6 @@
 id: 9dywfa57
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2015-10-12/standard-daily
 title: Standard Daily
 published: '2015-10-12'
 column_slug: null

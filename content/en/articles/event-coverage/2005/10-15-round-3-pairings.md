@@ -2,7 +2,6 @@
 id: 9hvewy0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-15-round-3-pairings
 title: Round 3 Pairings
 published: '2005-10-15'
 column_slug: event-coverage

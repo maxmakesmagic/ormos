@@ -2,7 +2,6 @@
 id: 0k687zyt
 kind: event
 lang: en
-path: /en/events/2008/pthol08/gindy-puts-name-in-lights
 title: Gindy Puts Name in Lights
 published: null
 column_slug: null

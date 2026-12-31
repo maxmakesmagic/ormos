@@ -2,7 +2,6 @@
 id: 4y8d14zf
 kind: event
 lang: en
-path: /en/events/2013/strasbourg13/grand-prix-strasbourg-event-information
 title: Grand Prix Strasbourg Event Information
 published: null
 column_slug: null

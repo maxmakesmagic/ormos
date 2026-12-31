@@ -2,7 +2,6 @@
 id: vnyart9n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-player-poll
 title: Player Poll
 published: '2015-09-02'
 column_slug: event-coverage

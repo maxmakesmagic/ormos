@@ -2,7 +2,6 @@
 id: apnpakc1
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-24-sketches-withered-wretch
 title: 'Sketches: Withered Wretch'
 published: '2003-02-24'
 column_slug: arcana

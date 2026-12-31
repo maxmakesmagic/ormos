@@ -2,7 +2,6 @@
 id: m9k8bs53
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/04-16-pick-a-number
 title: Pick a Number
 published: '2014-04-16'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: g3s486vh
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

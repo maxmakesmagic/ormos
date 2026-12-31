@@ -2,7 +2,6 @@
 id: 5fm1fsk7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-5-pairings
 title: Round 5 Pairings
 published: '2002-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ag3v7309
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-video-deck-tech-tezzeret-with-guillaume-matignon-2
 title: 'Video Deck Tech: Tezzeret with Guillaume Matignon'
 published: '2011-02-10'
 column_slug: event-coverage

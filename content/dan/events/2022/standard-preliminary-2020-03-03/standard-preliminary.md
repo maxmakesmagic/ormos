@@ -2,7 +2,6 @@
 id: 23zf6d9p
 kind: event
 lang: dan
-path: /dan/events/2022/standard-preliminary-2020-03-03/standard-preliminary
 title: Standard Preliminary
 published: '2020-03-03'
 column_slug: null

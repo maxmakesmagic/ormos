@@ -2,7 +2,6 @@
 id: 80h0rf2x
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test-2
 title: 'The Great Designer Search: The Test'
 published: '2006-10-09'
 column_slug: greatdesignersearch

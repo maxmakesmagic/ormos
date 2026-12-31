@@ -2,7 +2,6 @@
 id: 4dzavdav
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hf66e99w
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-04-10'
 column_slug: null

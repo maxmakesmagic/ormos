@@ -2,7 +2,6 @@
 id: v7crkvtt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

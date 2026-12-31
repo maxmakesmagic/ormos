@@ -2,7 +2,6 @@
 id: 826v0dpt
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/04-23-building-the-good-decks-3
 title: Building the Good Decks - 3
 published: '2003-04-23'
 column_slug: learningcurve

@@ -2,7 +2,6 @@
 id: dnqxn5fe
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-22-riptides-secret-experiment
 title: Riptide's Secret Experiment
 published: '2006-03-22'
 column_slug: arcana

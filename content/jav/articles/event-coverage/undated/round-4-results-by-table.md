@@ -2,7 +2,6 @@
 id: ytv8z6hz
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-4-results-by-table
 title: Round 4 Results by Table
 published: null
 column_slug: event-coverage

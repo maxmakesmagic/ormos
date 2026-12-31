@@ -2,7 +2,6 @@
 id: kt4ykfaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-us-nationals-grinder-4-decks
 title: US Nationals Grinder 4 Decks
 published: '2002-05-31'
 column_slug: event-coverage

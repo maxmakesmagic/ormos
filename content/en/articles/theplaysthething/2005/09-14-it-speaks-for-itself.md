@@ -2,7 +2,6 @@
 id: qrgn8z7t
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/09-14-it-speaks-for-itself
 title: It Speaks for Itself
 published: '2005-09-14'
 column_slug: theplaysthething

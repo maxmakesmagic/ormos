@@ -2,7 +2,6 @@
 id: brksn2dj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/magic-2010-game-day-schedule
 title: Magic 2010 Game Day Schedule
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f6ep564b
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-29-mtg-arena-state-of-the-gamejumpstart-historic-horizons
 title: 'MTG Arena: State of the Game—Jumpstart: Historic Horizons'
 published: '2021-07-29'
 column_slug: mtg-arena

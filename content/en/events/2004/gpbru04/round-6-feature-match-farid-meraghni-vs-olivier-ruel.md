@@ -2,7 +2,6 @@
 id: 8q1am91e
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-6-feature-match-farid-meraghni-vs-olivier-ruel
 title: 'Round 6 Feature Match: Farid Meraghni vs. Olivier Ruel'
 published: null
 column_slug: null

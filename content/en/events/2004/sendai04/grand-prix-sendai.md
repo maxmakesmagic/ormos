@@ -2,7 +2,6 @@
 id: se2nfxm0
 kind: event
 lang: en
-path: /en/events/2004/sendai04/grand-prix-sendai
 title: Grand Prix - Sendai
 published: null
 column_slug: null

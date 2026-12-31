@@ -2,7 +2,6 @@
 id: vrkr8n9m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/05-31-on-the-rebound
 title: On the Rebound
 published: '2010-05-31'
 column_slug: makingmagic

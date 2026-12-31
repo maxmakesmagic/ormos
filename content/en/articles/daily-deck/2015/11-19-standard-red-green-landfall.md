@@ -2,7 +2,6 @@
 id: gbbn60p1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-19-standard-red-green-landfall
 title: Standard Red-Green Landfall
 published: '2015-11-19'
 column_slug: daily-deck

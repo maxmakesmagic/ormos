@@ -2,7 +2,6 @@
 id: yw131eeh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-rio-coverage
 title: 2001 Grand Prix Rio Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c4b0a49s
 kind: event
 lang: nl
-path: /nl/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-14-standings
 title: Grand Prix Atlanta 2014 Coverage Round 14 Standings
 published: '2014-05-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fjtz3w72
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/undated/grand-prix-february-march-2004-season
 title: Grand Prix February-March 2004 Season
 published: null
 column_slug: event-coverage

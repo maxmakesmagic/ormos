@@ -2,7 +2,6 @@
 id: ds9j4424
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/10-20-preparing-for-champs
 title: Preparing for Champs
 published: '2004-10-20'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: ywn0w4ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-07-judgment-card-preview-genesis
 title: 'Judgment Card Preview: Genesis'
 published: '2002-05-07'
 column_slug: event-coverage

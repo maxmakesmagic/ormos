@@ -2,7 +2,6 @@
 id: d869g0tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-7-results
 title: Round 7 Results
 published: '2005-07-16'
 column_slug: event-coverage

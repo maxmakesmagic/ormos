@@ -2,7 +2,6 @@
 id: vc5tnbr8
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2015-06-20/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k242k29d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-michael-turian-vs-jay-elarar
 title: 'Quarterfinal Feature Match: Michael Turian vs. Jay Elarar'
 published: '2000-01-01'
 column_slug: event-coverage

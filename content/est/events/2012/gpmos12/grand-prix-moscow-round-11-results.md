@@ -2,7 +2,6 @@
 id: n51ynnaw
 kind: event
 lang: est
-path: /est/events/2012/gpmos12/grand-prix-moscow-round-11-results
 title: Grand Prix Moscow Round 11 Results
 published: '2012-09-16'
 column_slug: null

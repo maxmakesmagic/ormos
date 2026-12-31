@@ -2,7 +2,6 @@
 id: pqkpq9xy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/10-21-three-shades-of-devoid
 title: Three Shades of Devoid
 published: '2015-10-21'
 column_slug: limitedinformation

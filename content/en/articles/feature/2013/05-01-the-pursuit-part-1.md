@@ -2,7 +2,6 @@
 id: vzkxvvjm
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-01-the-pursuit-part-1
 title: The Pursuit, Part 1
 published: '2013-05-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8p8tdv9c
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/12-07-modern-heart
 title: Modern Heart
 published: '2011-12-07'
 column_slug: buildingonabudget

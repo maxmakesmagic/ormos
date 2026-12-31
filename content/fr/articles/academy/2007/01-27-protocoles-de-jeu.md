@@ -2,7 +2,6 @@
 id: spq9v5vr
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/01-27-protocoles-de-jeu
 title: Protocoles de jeu
 published: '2007-01-27'
 column_slug: academy

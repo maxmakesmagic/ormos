@@ -2,7 +2,6 @@
 id: y2rrkexa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-07-man-on-the-moon
 title: Man on the Moon
 published: '2012-12-07'
 column_slug: daily-deck

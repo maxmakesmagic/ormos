@@ -2,7 +2,6 @@
 id: zmc73jep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-mini-movies-from-grand-prix-pittsburgh-2000
 title: Mini-Movies from Grand Prix Pittsburgh 2000
 published: '2015-12-18'
 column_slug: event-coverage

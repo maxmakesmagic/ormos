@@ -2,7 +2,6 @@
 id: vezz7g3k
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/09-19-plano-united-states
 title: Plano, United States
 published: '2015-09-19'
 column_slug: 2015-wmcq-top-8-decklists

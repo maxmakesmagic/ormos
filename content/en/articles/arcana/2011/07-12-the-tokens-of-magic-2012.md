@@ -2,7 +2,6 @@
 id: 72s3mm1p
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-12-the-tokens-of-magic-2012
 title: The Tokens of Magic 2012
 published: '2011-07-12'
 column_slug: arcana

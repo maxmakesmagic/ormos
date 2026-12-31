@@ -2,7 +2,6 @@
 id: 7198ezbt
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/08-16-there-and-back-again
 title: There and Back Again
 published: '2012-08-16'
 column_slug: perilous-research

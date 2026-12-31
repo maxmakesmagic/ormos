@@ -2,7 +2,6 @@
 id: 7vdw5xdt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-michael-longs-invitational-report
 title: Michael Long's Invitational Report
 published: '2000-01-01'
 column_slug: event-coverage

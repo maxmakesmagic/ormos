@@ -2,7 +2,6 @@
 id: 1tks8bdp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/07-11-how-to-kill-what-cant-die
 title: How to Kill What Can't Die
 published: '2008-07-11'
 column_slug: latestdevelopments

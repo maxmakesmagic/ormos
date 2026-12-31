@@ -2,7 +2,6 @@
 id: bzv2hqww
 kind: event
 lang: it
-path: /it/events/2008/gppar08/pairings-round-13
 title: Pairings Round 13
 published: '2008-10-18'
 column_slug: null

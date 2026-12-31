@@ -2,7 +2,6 @@
 id: 7d84jwwp
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-4-standings-blue
 title: ROUND 4 STANDINGS - BLUE
 published: '2014-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rvhb9061
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-05-standard-abzan-constellation
 title: Standard Abzan Constellation
 published: '2015-08-05'
 column_slug: daily-deck

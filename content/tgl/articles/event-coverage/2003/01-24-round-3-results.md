@@ -2,7 +2,6 @@
 id: 72xq0nrg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-24-round-3-results
 title: Round 3 Results
 published: '2003-01-24'
 column_slug: event-coverage

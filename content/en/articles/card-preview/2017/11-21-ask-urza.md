@@ -2,7 +2,6 @@
 id: qadehy02
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-21-ask-urza
 title: Ask Urza
 published: '2017-11-21'
 column_slug: card-preview

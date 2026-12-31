@@ -2,7 +2,6 @@
 id: e6vn2wgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-01-grand-prix-atlantaday-2-coverage
 title: Grand Prix AtlantaDay 2 Coverage
 published: '2012-07-01'
 column_slug: event-coverage

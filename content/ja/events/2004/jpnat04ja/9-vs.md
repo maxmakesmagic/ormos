@@ -2,7 +2,6 @@
 id: dpw1xhnb
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/9-vs
 title: 'ラウンド 9: 藤田 憲一 vs. 中村 修平'
 published: null
 column_slug: null

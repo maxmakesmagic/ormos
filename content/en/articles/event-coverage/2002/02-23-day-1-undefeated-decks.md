@@ -2,7 +2,6 @@
 id: tv15bktw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2002-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3049xdeb
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 85r9adbf
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-03-15'
 column_slug: null

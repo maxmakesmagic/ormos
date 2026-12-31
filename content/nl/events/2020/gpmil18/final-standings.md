@@ -2,7 +2,6 @@
 id: 3dmtnjm7
 kind: event
 lang: nl
-path: /nl/events/2020/gpmil18/final-standings
 title: Final Standings
 published: '2018-11-19'
 column_slug: null

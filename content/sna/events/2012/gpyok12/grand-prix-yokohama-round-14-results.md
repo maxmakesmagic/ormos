@@ -2,7 +2,6 @@
 id: 6w8gwgex
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-14-results
 title: Grand Prix Yokohama Round 14 Results
 published: '2012-06-24'
 column_slug: null

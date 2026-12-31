@@ -2,7 +2,6 @@
 id: e0cjrp4x
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/03-09-onslaught-block-sealed-deck-tournament-v
 title: Onslaught Block Sealed Deck Tournament V
 published: '2010-03-09'
 column_slug: magiconline

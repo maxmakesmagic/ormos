@@ -2,7 +2,6 @@
 id: vgev7v3p
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/01-01-ask-wizards-january-2007
 title: Ask Wizards - January, 2007
 published: '2007-01-01'
 column_slug: askwizards

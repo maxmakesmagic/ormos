@@ -2,7 +2,6 @@
 id: mg0hetf0
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/05-05-card-list
 title: 'Magic Online Treasure Chests: May 5, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

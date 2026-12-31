@@ -2,7 +2,6 @@
 id: z32bwfq3
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-13-where-to-find-phyrexia-all-will-be-one-previews
 title: 'Where to Find Phyrexia: All Will Be One Previews'
 published: '2023-01-13'
 column_slug: feature

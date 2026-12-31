@@ -2,7 +2,6 @@
 id: qh8yr95p
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-08-12'
 column_slug: null

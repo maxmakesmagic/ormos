@@ -2,7 +2,6 @@
 id: 1wg8gqt2
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-20-i-concede
 title: I Concede
 published: '2016-10-20'
 column_slug: feature

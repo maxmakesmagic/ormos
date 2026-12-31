@@ -2,7 +2,6 @@
 id: dsrzgeqk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-6-results
 title: Pro Tour–Berlin Round 6 Results
 published: '2008-10-31'
 column_slug: event-coverage

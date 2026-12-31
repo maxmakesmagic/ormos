@@ -2,7 +2,6 @@
 id: w8c70g1p
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 54qtdt8w
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-3-standings
 title: Grand Prix Guadalajara Round 3 Standings
 published: '2013-05-25'
 column_slug: null

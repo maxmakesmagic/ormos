@@ -2,7 +2,6 @@
 id: 0kdbnraw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-pairings-round-13
 title: Pairings Round 13
 published: '2011-11-19'
 column_slug: event-coverage

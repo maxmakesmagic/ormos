@@ -2,7 +2,6 @@
 id: pmvmed3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-11-toernooicentrum-nl-faal-vs-schietkoe
 title: 'Round 11: Toernooicentrum.nl/faal vs. Schietkoe'
 published: '2004-04-18'
 column_slug: event-coverage

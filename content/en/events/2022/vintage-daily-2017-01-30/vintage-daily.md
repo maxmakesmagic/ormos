@@ -2,7 +2,6 @@
 id: p2173pn4
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-01-30/vintage-daily
 title: Vintage Daily
 published: '2017-01-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ddtdznvt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/03-19-in-traitor-we-trust
 title: In Traitor We Trust
 published: '2013-03-19'
 column_slug: seriousfun

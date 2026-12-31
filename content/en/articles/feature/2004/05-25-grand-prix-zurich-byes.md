@@ -2,7 +2,6 @@
 id: pk24d598
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-25-grand-prix-zurich-byes
 title: Grand Prix Zurich Byes
 published: '2004-05-25'
 column_slug: feature

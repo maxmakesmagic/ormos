@@ -2,7 +2,6 @@
 id: mntgknkv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2007/12-06-vs-christoph-huber
 title: '準々決勝: 大塚 高太郎(神奈川) vs. Christoph Huber(スイス)'
 published: '2007-12-06'
 column_slug: event-coverage

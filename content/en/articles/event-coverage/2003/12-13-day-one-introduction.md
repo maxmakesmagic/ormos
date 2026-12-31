@@ -2,7 +2,6 @@
 id: zyvmccb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-day-one-introduction
 title: Day One Introduction
 published: '2003-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mf18ysyj
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/draft-1-table-1-dirk-baberowski-and-jelger-wiegersma
 title: 'Draft 1: Table 1 (Dirk Baberowski and Jelger Wiegersma)'
 published: null
 column_slug: null

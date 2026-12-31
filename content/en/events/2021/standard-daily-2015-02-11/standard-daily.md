@@ -2,7 +2,6 @@
 id: zj4kdwjb
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-02-11/standard-daily
 title: Standard Daily
 published: '2015-02-11'
 column_slug: null

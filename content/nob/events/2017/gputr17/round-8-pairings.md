@@ -2,7 +2,6 @@
 id: 2wr1q5yn
 kind: event
 lang: nob
-path: /nob/events/2017/gputr17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-02-25'
 column_slug: null

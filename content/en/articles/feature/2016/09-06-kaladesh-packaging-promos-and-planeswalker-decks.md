@@ -2,7 +2,6 @@
 id: pvfr9ch0
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-06-kaladesh-packaging-promos-and-planeswalker-decks
 title: Kaladesh Packaging, Promos, and Planeswalker Decks
 published: '2016-09-06'
 column_slug: feature

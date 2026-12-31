@@ -2,7 +2,6 @@
 id: bmpt8tkr
 kind: event
 lang: fr
-path: /fr/events/2003/gpgen03/les-suisses-a-genes
 title: Les Suisses à Genes ...
 published: null
 column_slug: null

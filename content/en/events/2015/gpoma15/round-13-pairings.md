@@ -2,7 +2,6 @@
 id: eyy0qqmn
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-01-11'
 column_slug: null

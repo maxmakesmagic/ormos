@@ -2,7 +2,6 @@
 id: 4smsn273
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/11-01-round-11-standings
 title: Round 11 Standings
 published: '2003-11-01'
 column_slug: event-coverage

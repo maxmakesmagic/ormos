@@ -2,7 +2,6 @@
 id: xvkhggaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-yvind-degaard-vs-antoine-ruel
 title: 'Round 7 Feature Match: Øyvind Ødegaard vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1rzg3cqn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-02-yuuya-watanabe-sets-the-stage
 title: Yuuya Watanabe Sets the Stage
 published: '2013-01-02'
 column_slug: daily-deck

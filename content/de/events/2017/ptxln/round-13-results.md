@@ -2,7 +2,6 @@
 id: dn3y1xps
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-11-04'
 column_slug: null

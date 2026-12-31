@@ -2,7 +2,6 @@
 id: 8e8c2xg3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-02-name-those-energy-objects
 title: Name Those Energy Objects
 published: '2004-11-02'
 column_slug: arcana

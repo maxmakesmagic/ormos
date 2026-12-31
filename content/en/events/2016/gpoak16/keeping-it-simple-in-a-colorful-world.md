@@ -2,7 +2,6 @@
 id: hw3ra35d
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/keeping-it-simple-in-a-colorful-world
 title: Keeping it Simple in a Colorful World
 published: '2016-01-09'
 column_slug: null

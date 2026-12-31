@@ -2,7 +2,6 @@
 id: hb8a226p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-pairings-by-table-13
 title: Round 10 Pairings (by Table)
 published: null
 column_slug: event-coverage

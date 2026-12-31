@@ -2,7 +2,6 @@
 id: 8sa38tcg
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2020-03-16/modern-premier
 title: Modern Premier
 published: '2020-03-16'
 column_slug: null

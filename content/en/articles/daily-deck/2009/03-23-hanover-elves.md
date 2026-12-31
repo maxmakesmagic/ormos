@@ -2,7 +2,6 @@
 id: 315cfwwg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-23-hanover-elves
 title: Hanover Elves
 published: '2009-03-23'
 column_slug: daily-deck

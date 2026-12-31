@@ -2,7 +2,6 @@
 id: rd6kg4mb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-7-eugene-harvey-vs-stefan-fries
 title: 'Round 7: Eugene Harvey vs. Stefan Fries'
 published: '2003-01-17'
 column_slug: event-coverage

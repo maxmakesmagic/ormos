@@ -2,7 +2,6 @@
 id: kf60vfq7
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-04-18'
 column_slug: null

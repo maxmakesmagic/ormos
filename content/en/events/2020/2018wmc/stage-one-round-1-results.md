@@ -2,7 +2,6 @@
 id: qgg00tpe
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/stage-one-round-1-results
 title: Stage One Round 1 Results
 published: '2018-12-12'
 column_slug: null

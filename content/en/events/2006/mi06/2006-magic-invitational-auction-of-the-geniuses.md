@@ -2,7 +2,6 @@
 id: rg53aj1s
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-auction-of-the-geniuses
 title: 2006 Magic Invitational Auction of the Geniuses
 published: null
 column_slug: null

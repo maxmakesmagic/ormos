@@ -2,7 +2,6 @@
 id: tvhgaaa7
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-17-six-of-the-best-a-pro-tour-born-of-the-gods-preview
 title: 'Six of the Best: A Pro Tour Born of the Gods Preview'
 published: '2014-02-17'
 column_slug: feature

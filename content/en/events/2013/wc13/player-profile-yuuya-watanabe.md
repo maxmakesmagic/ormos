@@ -2,7 +2,6 @@
 id: 2x7nfmhy
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-yuuya-watanabe
 title: 'Player Profile: Yuuya Watanabe'
 published: null
 column_slug: null

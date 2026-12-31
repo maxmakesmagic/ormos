@@ -2,7 +2,6 @@
 id: qk4gbvaw
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/07-24-you-make-the-card-step-18
 title: You Make The Card - Step 18
 published: '2002-07-24'
 column_slug: youmakethecard

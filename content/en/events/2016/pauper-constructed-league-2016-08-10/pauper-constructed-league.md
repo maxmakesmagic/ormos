@@ -2,7 +2,6 @@
 id: ha936sre
 kind: event
 lang: en
-path: /en/events/2016/pauper-constructed-league-2016-08-10/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-08-10'
 column_slug: null

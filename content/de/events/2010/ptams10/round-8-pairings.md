@@ -2,7 +2,6 @@
 id: e980kpjs
 kind: event
 lang: de
-path: /de/events/2010/ptams10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-09-03'
 column_slug: null

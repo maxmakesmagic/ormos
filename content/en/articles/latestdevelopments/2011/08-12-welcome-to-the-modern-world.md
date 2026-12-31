@@ -2,7 +2,6 @@
 id: ymzkk0zq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/08-12-welcome-to-the-modern-world
 title: Welcome to the Modern World
 published: '2011-08-12'
 column_slug: latestdevelopments

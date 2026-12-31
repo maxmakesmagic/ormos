@@ -2,7 +2,6 @@
 id: rzvtnbf5
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-28-grand-prix-bangkok-trial-schedule
 title: Grand Prix - Bangkok Trial Schedule
 published: '2003-04-28'
 column_slug: feature

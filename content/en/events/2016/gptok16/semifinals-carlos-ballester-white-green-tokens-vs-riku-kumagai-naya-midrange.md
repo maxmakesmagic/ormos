@@ -2,7 +2,6 @@
 id: 04a8hf7e
 kind: event
 lang: en
-path: /en/events/2016/gptok16/semifinals-carlos-ballester-white-green-tokens-vs-riku-kumagai-naya-midrange
 title: 'Semifinals: Carlos Ballester (White-Green Tokens) vs. Riku Kumagai (Naya Midrange)'
 published: '2016-05-08'
 column_slug: null

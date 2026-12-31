@@ -2,7 +2,6 @@
 id: 1b7m9ch4
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-09-signing-onto-the-guildpact
 title: Signing Onto the Guildpact
 published: '2006-01-09'
 column_slug: feature

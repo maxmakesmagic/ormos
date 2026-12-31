@@ -2,7 +2,6 @@
 id: 0kw4rxgf
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-round-13-pairings
 title: Grand Prix Philadelphia Round 13 Pairings
 published: '2012-10-28'
 column_slug: null

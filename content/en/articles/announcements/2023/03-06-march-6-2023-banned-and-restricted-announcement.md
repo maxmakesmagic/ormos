@@ -2,7 +2,6 @@
 id: z1g77psq
 kind: article
 lang: en
-path: /en/articles/announcements/2023/03-06-march-6-2023-banned-and-restricted-announcement
 title: March 6, 2023 Banned and Restricted Announcement
 published: '2023-03-06'
 column_slug: announcements

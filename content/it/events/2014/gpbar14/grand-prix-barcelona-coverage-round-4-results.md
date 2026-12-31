@@ -2,7 +2,6 @@
 id: 3ey1eyf3
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-4-results
 title: Grand Prix Barcelona Coverage Round 4 Results
 published: '2014-03-01'
 column_slug: null

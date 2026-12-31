@@ -2,7 +2,6 @@
 id: ja5sqyfw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/12-08-red-letter-day
 title: Red Letter Day
 published: '2003-12-08'
 column_slug: makingmagic

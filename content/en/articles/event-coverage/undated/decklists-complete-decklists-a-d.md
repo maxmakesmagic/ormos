@@ -2,7 +2,6 @@
 id: cdetdwnt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/decklists-complete-decklists-a-d
 title: 'Decklists: Complete Decklists A - D'
 published: null
 column_slug: event-coverage

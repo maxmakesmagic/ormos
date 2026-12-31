@@ -2,7 +2,6 @@
 id: p2wmerb7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-13-giant-evolution-sketches-2
 title: Giant Evolution Sketches
 published: '2008-03-13'
 column_slug: arcana

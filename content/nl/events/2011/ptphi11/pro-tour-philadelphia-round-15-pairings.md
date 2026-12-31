@@ -2,7 +2,6 @@
 id: qwm6nd8v
 kind: event
 lang: nl
-path: /nl/events/2011/ptphi11/pro-tour-philadelphia-round-15-pairings
 title: Pro Tour Philadelphia Round 15 Pairings
 published: '2011-09-03'
 column_slug: null

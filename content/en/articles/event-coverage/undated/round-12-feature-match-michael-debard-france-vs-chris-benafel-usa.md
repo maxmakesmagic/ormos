@@ -2,7 +2,6 @@
 id: x16dxg6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-michael-debard-france-vs-chris-benafel-usa
 title: 'Round 12 Feature Match: Michael Debard (France)vs. Chris Benafel (USA)'
 published: null
 column_slug: event-coverage

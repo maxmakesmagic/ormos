@@ -2,7 +2,6 @@
 id: 8wxcj7a6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-07-arena-open-arena-cube-december-1718
 title: 'Arena Open: Arena Cube December 17–18'
 published: '2022-12-07'
 column_slug: mtg-arena

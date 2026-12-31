@@ -2,7 +2,6 @@
 id: wm7m8dzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-yamaguchi
 title: '2005 Champs Decklists: Yamaguchi'
 published: '2005-11-05'
 column_slug: event-coverage

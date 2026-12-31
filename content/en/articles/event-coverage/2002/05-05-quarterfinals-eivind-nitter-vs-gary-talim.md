@@ -2,7 +2,6 @@
 id: 27pntp75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-quarterfinals-eivind-nitter-vs-gary-talim
 title: 'Quarterfinals: Eivind Nitter vs. Gary Talim'
 published: '2002-05-05'
 column_slug: event-coverage

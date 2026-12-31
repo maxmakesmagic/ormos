@@ -2,7 +2,6 @@
 id: x26akxba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-quarterfinals-tomi-walamies-vs-mattias-jorstedt
 title: 'Quarterfinals: Tomi Walamies vs. Mattias Jorstedt'
 published: '2003-03-23'
 column_slug: event-coverage

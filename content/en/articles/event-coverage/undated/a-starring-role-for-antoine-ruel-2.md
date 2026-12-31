@@ -2,7 +2,6 @@
 id: pbk7e7p7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/a-starring-role-for-antoine-ruel-2
 title: A Starring Role for Antoine Ruel
 published: null
 column_slug: event-coverage

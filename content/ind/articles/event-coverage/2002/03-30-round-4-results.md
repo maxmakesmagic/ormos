@@ -2,7 +2,6 @@
 id: sag2tdew
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-4-results
 title: Round 4 Results
 published: '2002-03-30'
 column_slug: event-coverage

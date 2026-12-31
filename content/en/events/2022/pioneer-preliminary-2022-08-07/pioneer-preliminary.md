@@ -2,7 +2,6 @@
 id: sbj27wz0
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-08-07/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-08-07'
 column_slug: null

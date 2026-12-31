@@ -2,7 +2,6 @@
 id: knwah20n
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

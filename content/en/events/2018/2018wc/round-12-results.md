@@ -2,7 +2,6 @@
 id: qz6zx39p
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-12-results
 title: Round 12 Results
 published: '2018-09-19'
 column_slug: null

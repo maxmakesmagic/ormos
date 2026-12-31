@@ -2,7 +2,6 @@
 id: 6yqacwq4
 kind: article
 lang: en
-path: /en/articles/how-to-build/2019/08-21-personalizing-commander-2019-mystic-intellect
 title: 'Personalizing Commander 2019: Mystic Intellect'
 published: '2019-08-21'
 column_slug: how-to-build

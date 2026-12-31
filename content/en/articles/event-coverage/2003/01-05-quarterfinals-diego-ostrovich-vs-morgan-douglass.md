@@ -2,7 +2,6 @@
 id: 5fencvpn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-quarterfinals-diego-ostrovich-vs-morgan-douglass
 title: 'Quarterfinals: Diego Ostrovich vs. Morgan Douglass'
 published: '2003-01-05'
 column_slug: event-coverage

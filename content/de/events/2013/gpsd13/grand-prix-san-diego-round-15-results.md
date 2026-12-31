@@ -2,7 +2,6 @@
 id: q1xng7ee
 kind: event
 lang: de
-path: /de/events/2013/gpsd13/grand-prix-san-diego-round-15-results
 title: Grand Prix San Diego Round 15 Results
 published: '2013-03-17'
 column_slug: null

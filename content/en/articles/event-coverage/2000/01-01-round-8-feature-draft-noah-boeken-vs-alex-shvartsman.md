@@ -2,7 +2,6 @@
 id: hcd7j4mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-draft-noah-boeken-vs-alex-shvartsman
 title: 'Round 8 Feature Draft: Noah Boeken vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

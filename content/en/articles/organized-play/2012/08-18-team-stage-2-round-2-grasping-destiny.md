@@ -2,7 +2,6 @@
 id: zj8xd7hr
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-team-stage-2-round-2-grasping-destiny
 title: 'Team Stage 2 Round 2: Grasping Destiny'
 published: '2012-08-18'
 column_slug: organized-play

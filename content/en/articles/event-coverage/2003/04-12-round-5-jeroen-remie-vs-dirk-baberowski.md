@@ -2,7 +2,6 @@
 id: qv52y686
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-5-jeroen-remie-vs-dirk-baberowski
 title: 'Round 5: Jeroen Remie vs. Dirk Baberowski'
 published: '2003-04-12'
 column_slug: event-coverage

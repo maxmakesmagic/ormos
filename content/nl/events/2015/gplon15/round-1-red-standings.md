@@ -2,7 +2,6 @@
 id: axy1pt3q
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-1-red-standings
 title: ROUND 1 RED STANDINGS
 published: '2015-08-15'
 column_slug: null

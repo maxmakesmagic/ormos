@@ -2,7 +2,6 @@
 id: 7g969va5
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/patrick-chapin-vs-uri-peleg
 title: '決勝戦: Patrick Chapin(アメリカ) vs. Uri Peleg(イスラエル)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4nvbehkw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-07-burn-at-the-pro-tour
 title: Burn at the Pro Tour
 published: '2014-08-07'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z5j3fmsx
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-20-wizards-responds-to-lawsuits
 title: Wizards Responds to Lawsuits
 published: '2016-04-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nzeb66cr
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/05-06-alara-reborn-magic-online-prerelease
 title: Alara Reborn Magic Online Prerelease
 published: '2009-05-06'
 column_slug: magiconline

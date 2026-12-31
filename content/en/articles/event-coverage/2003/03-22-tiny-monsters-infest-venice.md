@@ -2,7 +2,6 @@
 id: pjwnyscb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-tiny-monsters-infest-venice
 title: Tiny Monsters Infest Venice
 published: '2003-03-22'
 column_slug: event-coverage

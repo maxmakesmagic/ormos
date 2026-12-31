@@ -2,7 +2,6 @@
 id: jdw6rt64
 kind: event
 lang: en
-path: /en/events/2012/auckland12/grand-prix-auckland-event-information
 title: Grand Prix Auckland Event Information
 published: null
 column_slug: null

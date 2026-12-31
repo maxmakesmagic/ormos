@@ -2,7 +2,6 @@
 id: 994r3zsa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-10-results
 title: Grand Prix Rimini Round 10 Results
 published: '2013-07-28'
 column_slug: event-coverage

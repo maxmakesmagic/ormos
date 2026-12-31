@@ -2,7 +2,6 @@
 id: 600xm8mx
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/final-standings
 title: Final Standings
 published: null
 column_slug: null

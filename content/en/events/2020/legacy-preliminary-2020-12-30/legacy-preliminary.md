@@ -2,7 +2,6 @@
 id: mrdmmrc3
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-12-30/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-12-30'
 column_slug: null

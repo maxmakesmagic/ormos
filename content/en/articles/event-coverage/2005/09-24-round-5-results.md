@@ -2,7 +2,6 @@
 id: zk43yp64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-24-round-5-results
 title: Round 5 Results
 published: '2005-09-24'
 column_slug: event-coverage

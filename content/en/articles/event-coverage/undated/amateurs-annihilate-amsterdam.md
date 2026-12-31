@@ -2,7 +2,6 @@
 id: qghs85p1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/amateurs-annihilate-amsterdam
 title: Amateurs Annihilate Amsterdam!
 published: null
 column_slug: event-coverage

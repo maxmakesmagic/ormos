@@ -2,7 +2,6 @@
 id: fbshqgf7
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-7-feature-match-chris-vanmeter-vs-eric-madaj
 title: ROUND 7 FEATURE MATCH - CHRIS VANMETER VS. ERIC MADAJ
 published: '2014-03-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3kht47a5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/parker-makes-proud-return-in-pittsburgh
 title: Parker Makes Proud Return in Pittsburgh
 published: null
 column_slug: event-coverage

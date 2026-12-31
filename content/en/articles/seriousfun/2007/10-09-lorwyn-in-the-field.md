@@ -2,7 +2,6 @@
 id: r4s5z9k6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/10-09-lorwyn-in-the-field
 title: Lorwyn in the Field
 published: '2007-10-09'
 column_slug: seriousfun

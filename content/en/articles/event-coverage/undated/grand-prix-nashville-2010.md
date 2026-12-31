@@ -2,7 +2,6 @@
 id: 0ert7par
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-nashville-2010
 title: Grand Prix Nashville 2010
 published: null
 column_slug: event-coverage

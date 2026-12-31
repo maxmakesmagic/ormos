@@ -2,7 +2,6 @@
 id: 5g9jca50
 kind: event
 lang: nl
-path: /nl/events/2022/standard-daily-2014-08-16/standard-daily
 title: Standard Daily
 published: '2014-08-16'
 column_slug: null

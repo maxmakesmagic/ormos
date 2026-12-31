@@ -2,7 +2,6 @@
 id: x017a408
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-ben-ronaldson-vs-michael-debard
 title: 'Round 6: Ben Ronaldson vs. Michael Debard'
 published: '2015-12-16'
 column_slug: event-coverage

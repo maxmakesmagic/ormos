@@ -2,7 +2,6 @@
 id: 6sr37400
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-18-the-most-played-cards-from-march-of-the-machine-early-access
 title: The Most Played Cards from March of the Machine Early Access
 published: '2023-04-18'
 column_slug: mtg-arena

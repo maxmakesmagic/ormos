@@ -2,7 +2,6 @@
 id: qftqzgkt
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-14-sketches-skeletal-vampire-2
 title: 'Sketches: Skeletal Vampire'
 published: '2006-02-14'
 column_slug: arcana

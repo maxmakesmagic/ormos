@@ -2,7 +2,6 @@
 id: 3pcsabpc
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-8-neil-reeves-vs-mike-turian
 title: 'Round 8: Neil Reeves vs. Mike Turian'
 published: null
 column_slug: null

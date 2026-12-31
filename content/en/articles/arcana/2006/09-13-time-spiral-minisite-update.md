@@ -2,7 +2,6 @@
 id: 5dd86e37
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-13-time-spiral-minisite-update
 title: Time Spiral Minisite Update
 published: '2006-09-13'
 column_slug: arcana

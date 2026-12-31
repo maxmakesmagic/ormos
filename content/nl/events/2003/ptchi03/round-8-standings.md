@@ -2,7 +2,6 @@
 id: 8xvhrxre
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

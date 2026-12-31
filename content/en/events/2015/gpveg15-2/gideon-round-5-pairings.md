@@ -2,7 +2,6 @@
 id: rxytk4vg
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-5-pairings
 title: GIDEON ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

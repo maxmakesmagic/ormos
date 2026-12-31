@@ -2,7 +2,6 @@
 id: 5kj5gdz8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-5-pairings
 title: Grand Prix San Diego Round 5 Pairings
 published: '2013-03-16'
 column_slug: event-coverage

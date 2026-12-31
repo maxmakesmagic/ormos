@@ -2,7 +2,6 @@
 id: h71e6tbx
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-4-standings-blue
 title: Grand Prix Leipzig 05 - Round 4 Standings (Blue)
 published: null
 column_slug: null

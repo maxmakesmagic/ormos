@@ -2,7 +2,6 @@
 id: gnp8wbh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-masayuki-higashino-vs-takao-higaki
 title: 'Round 4 Feature Match: Masayuki Higashino vs. Takao Higaki'
 published: '2000-01-01'
 column_slug: event-coverage

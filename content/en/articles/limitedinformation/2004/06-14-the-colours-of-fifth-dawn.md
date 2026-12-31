@@ -2,7 +2,6 @@
 id: zkz2yz72
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/06-14-the-colours-of-fifth-dawn
 title: The Colours of Fifth Dawn
 published: '2004-06-14'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 0qzswwk6
 kind: event
 lang: en
-path: /en/events/2007/mi07/cube-draft-card-list
 title: Cube Draft Card List
 published: null
 column_slug: null

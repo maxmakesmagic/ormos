@@ -2,7 +2,6 @@
 id: bqd5cwjq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/08-07-top-20-limited-cards
 title: Top 20 Limited Cards
 published: '2013-08-07'
 column_slug: limitedinformation

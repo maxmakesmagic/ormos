@@ -2,7 +2,6 @@
 id: 86q7719s
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-19-stealthy-zombie-and-friends
 title: Stealthy Zombie and friends
 published: '2002-09-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4fv8d5qw
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

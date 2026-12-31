@@ -2,7 +2,6 @@
 id: zg6jrx8k
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-4-running-out-of-time
 title: 'Round 4: Running Out of Time'
 published: '2013-02-15'
 column_slug: null

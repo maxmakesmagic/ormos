@@ -2,7 +2,6 @@
 id: 0q6p9r4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-round-8-round-up
 title: Round 8 Round-Up
 published: '2013-11-30'
 column_slug: event-coverage

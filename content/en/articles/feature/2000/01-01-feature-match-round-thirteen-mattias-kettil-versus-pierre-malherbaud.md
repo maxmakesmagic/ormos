@@ -2,7 +2,6 @@
 id: 3jxefdse
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-thirteen-mattias-kettil-versus-pierre-malherbaud
 title: Feature Match Round Thirteen - Mattias Kettil versus Pierre Malherbaud
 published: '2000-01-01'
 column_slug: feature

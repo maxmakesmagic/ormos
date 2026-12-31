@@ -2,7 +2,6 @@
 id: 8tzcjc6d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-12-cat-breath-of-the-infinite
 title: Cat Breath of the Infinite
 published: '2012-07-12'
 column_slug: daily-deck

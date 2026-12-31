@@ -2,7 +2,6 @@
 id: 7herfvd6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-13-brian-kiblers-caw-go
 title: Brian Kibler's Caw-Go
 published: '2010-12-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 05p0fyt8
 kind: article
 lang: en
-path: /en/articles/announcements/2021/05-17-year-of-the-ox-store-challenger-series-2021-promos
 title: Year of the Ox Store Challenger Series 2021 Promos
 published: '2021-05-17'
 column_slug: announcements

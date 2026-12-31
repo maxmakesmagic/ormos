@@ -2,7 +2,6 @@
 id: s10whq0x
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mmnndm17
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-29-blue-red-green-shaman
 title: Blue-Red-Green Shaman
 published: '2010-10-29'
 column_slug: daily-deck

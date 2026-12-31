@@ -2,7 +2,6 @@
 id: vc9jvfyn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/06-22-the-rewards-of-nonconformity
 title: The Rewards of Nonconformity
 published: '2006-06-22'
 column_slug: swimmingwithsharks

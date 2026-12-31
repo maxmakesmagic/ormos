@@ -2,7 +2,6 @@
 id: 1zhyvxg2
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-6-pairings
 title: Grand Prix Toronto 2013 Round 6 Pairings
 published: '2013-11-30'
 column_slug: null

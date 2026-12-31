@@ -2,7 +2,6 @@
 id: jvgqf1nm
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-20-grand-prix-prague-byes
 title: Grand Prix Prague Byes
 published: '2002-12-20'
 column_slug: feature

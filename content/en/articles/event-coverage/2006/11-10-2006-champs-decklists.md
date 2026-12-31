@@ -2,7 +2,6 @@
 id: 5xhas784
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-10-2006-champs-decklists
 title: 2006 Champs Decklists
 published: '2006-11-10'
 column_slug: event-coverage

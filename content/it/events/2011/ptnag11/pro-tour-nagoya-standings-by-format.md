@@ -2,7 +2,6 @@
 id: x4cxe5vk
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-standings-by-format
 title: Pro Tour Nagoya Standings by Format
 published: '2011-06-11'
 column_slug: null

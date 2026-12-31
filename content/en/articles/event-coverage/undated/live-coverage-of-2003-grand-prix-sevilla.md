@@ -2,7 +2,6 @@
 id: 4045389q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-sevilla
 title: Live Coverage of 2003 Grand Prix Sevilla
 published: null
 column_slug: event-coverage

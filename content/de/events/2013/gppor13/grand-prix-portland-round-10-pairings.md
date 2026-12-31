@@ -2,7 +2,6 @@
 id: pad5w3d7
 kind: event
 lang: de
-path: /de/events/2013/gppor13/grand-prix-portland-round-10-pairings
 title: Grand Prix Portland Round 10 Pairings
 published: '2013-05-12'
 column_slug: null

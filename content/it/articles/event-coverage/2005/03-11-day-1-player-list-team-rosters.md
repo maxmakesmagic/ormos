@@ -2,7 +2,6 @@
 id: nycz3fj6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/03-11-day-1-player-list-team-rosters
 title: Day 1 Player List / Team Rosters
 published: '2005-03-11'
 column_slug: event-coverage

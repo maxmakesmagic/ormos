@@ -2,7 +2,6 @@
 id: emqbxppx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/2nd-draft-pod-1
 title: '2nd Draft:Pod #1'
 published: null
 column_slug: event-coverage

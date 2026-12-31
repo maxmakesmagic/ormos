@@ -2,7 +2,6 @@
 id: hmcfv746
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/12-17-the-crossest-word-of-all
 title: The Crossest Word of All
 published: '2004-12-17'
 column_slug: latestdevelopments

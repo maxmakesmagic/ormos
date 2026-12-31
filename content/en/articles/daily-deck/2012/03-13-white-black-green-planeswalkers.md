@@ -2,7 +2,6 @@
 id: p0k5abbb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-13-white-black-green-planeswalkers
 title: White-Black-Green Planeswalkers
 published: '2012-03-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 0v969kex
 kind: event
 lang: en
-path: /en/events/2007/tribalwars07/tribal-wars
 title: Tribal Wars
 published: null
 column_slug: null

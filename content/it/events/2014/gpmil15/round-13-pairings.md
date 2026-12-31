@@ -2,7 +2,6 @@
 id: y2vbharm
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-12-14'
 column_slug: null

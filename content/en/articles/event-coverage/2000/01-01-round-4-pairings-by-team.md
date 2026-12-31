@@ -2,7 +2,6 @@
 id: 66n3gmgz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-pairings-by-team
 title: Round 4 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

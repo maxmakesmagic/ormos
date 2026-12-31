@@ -2,7 +2,6 @@
 id: g4m3yec0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-draft-2-frank-hernandez
 title: 'Draft 2: Frank Hernandez'
 published: '2002-02-24'
 column_slug: event-coverage

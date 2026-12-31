@@ -2,7 +2,6 @@
 id: and05h70
 kind: event
 lang: en
-path: /en/events/2008/gprim08/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2008-09-13'
 column_slug: null

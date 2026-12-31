@@ -2,7 +2,6 @@
 id: tt2eq55x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/05-04-mixed-bag-part-1
 title: Mixed Bag, Part 1
 published: '2012-05-04'
 column_slug: latestdevelopments

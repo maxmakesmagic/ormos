@@ -2,7 +2,6 @@
 id: yjpfnb5z
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/semifinals-nam-sung-wook-abzan-aggro-vs-yuuki-ichikawa-abzan-control
 title: 'Semifinals: Nam Sung Wook (Abzan Aggro) vs. Yuuki Ichikawa (Abzan Control)'
 published: '2015-05-17'
 column_slug: null

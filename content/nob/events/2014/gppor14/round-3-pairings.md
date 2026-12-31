@@ -2,7 +2,6 @@
 id: v3pnhaq9
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-08-09'
 column_slug: null

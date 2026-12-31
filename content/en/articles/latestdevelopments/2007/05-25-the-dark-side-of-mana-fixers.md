@@ -2,7 +2,6 @@
 id: mt940hca
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/05-25-the-dark-side-of-mana-fixers
 title: The Dark Side of Mana Fixers
 published: '2007-05-25'
 column_slug: latestdevelopments

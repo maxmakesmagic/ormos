@@ -2,7 +2,6 @@
 id: 15vn07af
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-15-critical-moments
 title: Critical Moments
 published: '2008-09-15'
 column_slug: feature

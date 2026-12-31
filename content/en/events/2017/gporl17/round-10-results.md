@@ -2,7 +2,6 @@
 id: 3wghxmn4
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-03-26'
 column_slug: null

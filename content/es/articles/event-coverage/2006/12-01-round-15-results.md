@@ -2,7 +2,6 @@
 id: 5gv75ff1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/12-01-round-15-results
 title: Round 15 Results
 published: '2006-12-01'
 column_slug: event-coverage

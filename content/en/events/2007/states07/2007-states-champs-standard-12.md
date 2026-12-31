@@ -2,7 +2,6 @@
 id: 2a7j6v7r
 kind: event
 lang: en
-path: /en/events/2007/states07/2007-states-champs-standard-12
 title: '2007 States / Champs: Standard'
 published: null
 column_slug: null

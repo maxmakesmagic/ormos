@@ -2,7 +2,6 @@
 id: vc5demhb
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/semifinals-2
 title: 'Semifinals:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hywvf8h3
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-5-pairings
 title: Round 5 Pairings
 published: '2019-04-24'
 column_slug: null

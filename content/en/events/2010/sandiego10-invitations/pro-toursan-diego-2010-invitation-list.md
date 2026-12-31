@@ -2,7 +2,6 @@
 id: 73nk5c54
 kind: event
 lang: en
-path: /en/events/2010/sandiego10-invitations/pro-toursan-diego-2010-invitation-list
 title: Pro Tour–San Diego 2010 Invitation List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 474hdd78
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-09-2014-world-championship-competitors-william-jensen
 title: '2014 World Championship Competitors: William Jensen'
 published: '2014-11-09'
 column_slug: feature

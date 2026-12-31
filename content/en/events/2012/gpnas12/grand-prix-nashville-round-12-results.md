@@ -2,7 +2,6 @@
 id: 89as1996
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-12-results
 title: Grand Prix Nashville Round 12 Results
 published: '2012-03-18'
 column_slug: null

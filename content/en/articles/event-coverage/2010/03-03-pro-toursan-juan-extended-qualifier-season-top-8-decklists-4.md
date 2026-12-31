@@ -2,7 +2,6 @@
 id: dmwn7mrx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-03-pro-toursan-juan-extended-qualifier-season-top-8-decklists-4
 title: 'Pro Tour–San Juan Extended Qualifier Season: Top 8 Decklists'
 published: '2010-03-03'
 column_slug: event-coverage

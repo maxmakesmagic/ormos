@@ -2,7 +2,6 @@
 id: sb4frn7j
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2013-07-31'
 column_slug: feature

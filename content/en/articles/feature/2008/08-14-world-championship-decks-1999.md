@@ -2,7 +2,6 @@
 id: w9x5qf1q
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-world-championship-decks-1999
 title: World Championship Decks 1999
 published: '2008-08-14'
 column_slug: feature

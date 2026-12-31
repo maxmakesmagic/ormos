@@ -2,7 +2,6 @@
 id: mavpa62g
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-11-zen-block-constructed-daily-110945310
 title: 'ZEN Block Constructed Daily #110945310'
 published: '2010-04-11'
 column_slug: magic-online-results

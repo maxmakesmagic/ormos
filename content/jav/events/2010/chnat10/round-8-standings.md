@@ -2,7 +2,6 @@
 id: bcgjv48a
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-8-standings
 title: Round 8 Standings
 published: '2010-08-16'
 column_slug: null

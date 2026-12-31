@@ -2,7 +2,6 @@
 id: kfs47fjn
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-10-pro-tourberlin-public-events
 title: Pro Tour–Berlin Public Events
 published: '2008-09-10'
 column_slug: feature

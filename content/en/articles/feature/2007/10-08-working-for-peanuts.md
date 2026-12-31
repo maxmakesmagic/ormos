@@ -2,7 +2,6 @@
 id: d3zgq6bw
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-08-working-for-peanuts
 title: Working for Peanuts
 published: '2007-10-08'
 column_slug: feature

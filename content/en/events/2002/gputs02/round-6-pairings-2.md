@@ -2,7 +2,6 @@
 id: 3gxrcj4z
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-6-pairings-2
 title: Round 6 Pairings
 published: null
 column_slug: null

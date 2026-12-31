@@ -2,7 +2,6 @@
 id: ha5vm7gj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/03-23-respect-for-the-streaks
 title: Respect for the Streaks
 published: '2012-03-23'
 column_slug: theweekthatwas

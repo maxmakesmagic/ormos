@@ -2,7 +2,6 @@
 id: zksb0nt6
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

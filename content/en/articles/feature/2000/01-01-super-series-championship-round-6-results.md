@@ -2,7 +2,6 @@
 id: k8fnh7k1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-round-6-results
 title: Super Series Championship Round 6 Results
 published: '2000-01-01'
 column_slug: feature

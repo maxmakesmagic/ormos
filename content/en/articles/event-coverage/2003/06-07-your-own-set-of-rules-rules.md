@@ -2,7 +2,6 @@
 id: cqeft5nx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-your-own-set-of-rules-rules
 title: Your Own Set of Rules Rules
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yp0jwddp
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-02-grand-prix-bilbao-2013-trials
 title: Grand Prix Bilbao 2013 Trials
 published: '2012-10-02'
 column_slug: feature

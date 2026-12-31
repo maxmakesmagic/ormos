@@ -2,7 +2,6 @@
 id: 59xckrgh
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-07-23'
 column_slug: null

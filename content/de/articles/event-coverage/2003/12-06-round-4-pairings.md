@@ -2,7 +2,6 @@
 id: 5zwfg1mt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-4-pairings
 title: Round 4 Pairings
 published: '2003-12-06'
 column_slug: event-coverage

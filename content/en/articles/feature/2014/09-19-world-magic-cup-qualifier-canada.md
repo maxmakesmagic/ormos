@@ -2,7 +2,6 @@
 id: 4ww1qkkj
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-19-world-magic-cup-qualifier-canada
 title: World Magic Cup Qualifier Canada
 published: '2014-09-19'
 column_slug: feature

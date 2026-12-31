@@ -2,7 +2,6 @@
 id: s6h4j39e
 kind: event
 lang: es
-path: /es/events/2007/ptval07/metajuego-en-las-primeras-mesas
 title: Metajuego en las primeras mesas
 published: null
 column_slug: null

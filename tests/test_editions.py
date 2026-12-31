@@ -170,11 +170,12 @@ def test_editions_change_around_a_cached_original(tmp_path: Path) -> None:
     """Restore the same original with and without its translation."""
     source = tmp_path / "input"
     content = source / "content"
-    content.mkdir(parents=True)
+    (content / "en").mkdir(parents=True)
+    (content / "es").mkdir()
     data = source / "data"
     data.mkdir()
-    (content / "en.md").write_text(
-        "---\nid: original\nkind: article\npath: /en/original\n---\nOriginal",
+    (content / "en/original.md").write_text(
+        "---\nid: original\nkind: article\n---\nOriginal",
         encoding="utf-8",
     )
     build = ArchiveBuilder(
@@ -182,9 +183,9 @@ def test_editions_change_around_a_cached_original(tmp_path: Path) -> None:
     )
     build.build()
     before = site_file(build.output, "/en/original").read_bytes()
-    translation = content / "es.md"
+    translation = content / "es/spanish.md"
     translation.write_text(
-        "---\nid: spanish\nkind: article\nlang: es\npath: /es/spanish\n"
+        "---\nid: spanish\nkind: article\nlang: es\n"
         "translation_of: original\n---\nTraducción",
         encoding="utf-8",
     )

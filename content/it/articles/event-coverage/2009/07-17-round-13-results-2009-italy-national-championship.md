@@ -2,7 +2,6 @@
 id: 7qw2ywvj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/07-17-round-13-results-2009-italy-national-championship
 title: Round 13 Results 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: event-coverage

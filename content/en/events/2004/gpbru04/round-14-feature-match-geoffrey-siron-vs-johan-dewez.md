@@ -2,7 +2,6 @@
 id: 3q1mkr44
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-14-feature-match-geoffrey-siron-vs-johan-dewez
 title: 'Round 14 Feature Match: Geoffrey Siron vs. Johan Dewez'
 published: null
 column_slug: null

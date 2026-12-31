@@ -2,7 +2,6 @@
 id: t21nwvwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-2-dominik-hothow-germany-and-zvi-mowshowitz-usa
 title: 'Draft 2: Dominik Hothow (Germany) and Zvi Mowshowitz (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

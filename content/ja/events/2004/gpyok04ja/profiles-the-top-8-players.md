@@ -2,7 +2,6 @@
 id: vy8hxv6y
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/profiles-the-top-8-players
 title: 'Profiles: The Top 8 Players'
 published: null
 column_slug: null

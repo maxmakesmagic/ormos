@@ -2,7 +2,6 @@
 id: x8b0rx98
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-31-round-7-results
 title: Round 7 Results
 published: '2008-05-31'
 column_slug: event-coverage

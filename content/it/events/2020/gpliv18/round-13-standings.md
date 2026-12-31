@@ -2,7 +2,6 @@
 id: djxk672n
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-13-standings
 title: Round 13 Standings
 published: '2018-12-06'
 column_slug: null

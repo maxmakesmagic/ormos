@@ -2,7 +2,6 @@
 id: n5qwy66n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-columbusround-10-standings
 title: Grand Prix ColumbusRound 10 Standings
 published: '2012-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qd4dry02
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-10-29/modern-daily
 title: Modern Daily
 published: '2014-10-29'
 column_slug: null

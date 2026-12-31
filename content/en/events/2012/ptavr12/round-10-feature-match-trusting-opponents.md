@@ -2,7 +2,6 @@
 id: 2at7rxx3
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-10-feature-match-trusting-opponents
 title: 'Round 10 Feature Match: Trusting Opponents'
 published: '2012-05-12'
 column_slug: null

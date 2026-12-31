@@ -2,7 +2,6 @@
 id: nah6188e
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/5-vs
 title: 'ラウンド 5: 田中久也vs. 石田格'
 published: null
 column_slug: null

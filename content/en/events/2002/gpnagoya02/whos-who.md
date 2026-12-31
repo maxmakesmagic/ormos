@@ -2,7 +2,6 @@
 id: 20kt72pa
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/whos-who
 title: Who's Who?
 published: null
 column_slug: null

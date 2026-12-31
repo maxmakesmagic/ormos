@@ -2,7 +2,6 @@
 id: 0y1q5f14
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/06-15-mikokoro-center-of-the-sea
 title: Mikokoro, Center of the Sea
 published: '2005-06-15'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: dysccek4
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-16-pro-tourhonolulu-in-review
 title: Pro Tour–Honolulu in Review
 published: '2009-06-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2k47fcsj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-results
 title: Round 11 Results
 published: null
 column_slug: event-coverage

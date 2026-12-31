@@ -2,7 +2,6 @@
 id: hzcy3pb9
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-6-green-results
 title: Round 6 Green Results
 published: '2010-05-22'
 column_slug: null

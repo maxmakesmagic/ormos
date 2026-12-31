@@ -2,7 +2,6 @@
 id: a7gh0ctq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/09-24-the-final-snap
 title: The Final 'Snap
 published: '2008-09-24'
 column_slug: from-the-lab

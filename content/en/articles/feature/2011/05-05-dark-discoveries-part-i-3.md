@@ -2,7 +2,6 @@
 id: p1ybkn7t
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-05-dark-discoveries-part-i-3
 title: Dark Discoveries, Part I
 published: '2011-05-05'
 column_slug: feature

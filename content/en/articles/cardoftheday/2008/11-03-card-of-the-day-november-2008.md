@@ -2,7 +2,6 @@
 id: 3qhzhdw9
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/11-03-card-of-the-day-november-2008
 title: Card of the Day - November, 2008
 published: '2008-11-03'
 column_slug: cardoftheday

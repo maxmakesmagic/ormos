@@ -2,7 +2,6 @@
 id: bp1hwz7w
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-06-05'
 column_slug: null

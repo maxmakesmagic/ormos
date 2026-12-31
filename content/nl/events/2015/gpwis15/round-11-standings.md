@@ -2,7 +2,6 @@
 id: 67rvgy3d
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-10-11'
 column_slug: null

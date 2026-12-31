@@ -2,7 +2,6 @@
 id: pddxr7ng
 kind: deck
 lang: en
-path: /en/decks/the-9-0-decklists-pddxr7ng
 title: The 9-0 Decklists
 published: 2016-08-28
 event_code: null

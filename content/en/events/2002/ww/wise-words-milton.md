@@ -2,7 +2,6 @@
 id: h389vvv5
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-milton
 title: 'Wise Words: Milton'
 published: '2003-04-18'
 column_slug: null

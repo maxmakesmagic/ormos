@@ -2,7 +2,6 @@
 id: d5q4dtpv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-grand-prix-antwerp-top-8-decks
 title: Grand Prix Antwerp Top 8 Decks
 published: '2002-03-05'
 column_slug: event-coverage

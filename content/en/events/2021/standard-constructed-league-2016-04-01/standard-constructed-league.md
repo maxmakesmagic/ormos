@@ -2,7 +2,6 @@
 id: g8dhnj3f
 kind: event
 lang: en
-path: /en/events/2021/standard-constructed-league-2016-04-01/standard-constructed-league
 title: Standard Constructed League
 published: '2016-04-01'
 column_slug: null

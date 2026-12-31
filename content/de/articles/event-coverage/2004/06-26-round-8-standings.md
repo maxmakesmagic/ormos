@@ -2,7 +2,6 @@
 id: 9zm7cr3n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-8-standings
 title: Round 8 Standings
 published: '2004-06-26'
 column_slug: event-coverage

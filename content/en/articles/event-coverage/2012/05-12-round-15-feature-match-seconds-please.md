@@ -2,7 +2,6 @@
 id: fttdvdw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-round-15-feature-match-seconds-please
 title: 'Round 15 Feature Match: Seconds, Please'
 published: '2012-05-12'
 column_slug: event-coverage

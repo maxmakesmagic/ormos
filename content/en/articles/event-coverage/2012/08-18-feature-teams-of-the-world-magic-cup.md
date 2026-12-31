@@ -2,7 +2,6 @@
 id: wqfvk7sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-feature-teams-of-the-world-magic-cup
 title: 'Feature: Teams of the World Magic Cup'
 published: '2012-08-18'
 column_slug: event-coverage

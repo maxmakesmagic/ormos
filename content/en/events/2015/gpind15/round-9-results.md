@@ -2,7 +2,6 @@
 id: rgqky2yy
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-9-results
 title: Round 9 Results
 published: '2015-10-31'
 column_slug: null

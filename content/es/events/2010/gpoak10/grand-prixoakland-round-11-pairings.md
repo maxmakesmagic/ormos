@@ -2,7 +2,6 @@
 id: 7nthspsx
 kind: event
 lang: es
-path: /es/events/2010/gpoak10/grand-prixoakland-round-11-pairings
 title: 'Grand Prix–Oakland: Round 11 Pairings'
 published: '2010-02-14'
 column_slug: null

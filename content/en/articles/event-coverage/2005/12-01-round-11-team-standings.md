@@ -2,7 +2,6 @@
 id: bd30fd9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-11-team-standings
 title: Round 11 Team Standings
 published: '2005-12-01'
 column_slug: event-coverage

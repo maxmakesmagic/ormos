@@ -2,7 +2,6 @@
 id: bjr05q4j
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-03-24/standard-league
 title: Standard League
 published: '2022-03-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 83g8vqj2
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hbx5dhrf
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/decklists-rgd-draft-4-0-decks
 title: 'Decklists: RGD Draft 4-0 Decks'
 published: null
 column_slug: null

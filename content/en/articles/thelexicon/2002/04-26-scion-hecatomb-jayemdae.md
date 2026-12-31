@@ -2,7 +2,6 @@
 id: 5ah62hq6
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/04-26-scion-hecatomb-jayemdae
 title: sci·on, hec·a·tomb, Jay·em·dae
 published: '2002-04-26'
 column_slug: thelexicon

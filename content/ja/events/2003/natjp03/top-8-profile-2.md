@@ -2,7 +2,6 @@
 id: dcmkbcqz
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-2
 title: Top 8 Profile：志木和政
 published: null
 column_slug: null

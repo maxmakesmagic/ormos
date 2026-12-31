@@ -2,7 +2,6 @@
 id: 8b9nqqe0
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

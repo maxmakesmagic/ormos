@@ -2,7 +2,6 @@
 id: 6tyddmw6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/11-26-the-warriors-call
 title: The Warrior’s Call
 published: '2004-11-26'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: kq3dtjy2
 kind: event
 lang: en
-path: /en/events/2004/gpaus04/togit-gets-legit-in-austin
 title: TOGIT Gets LEGIT in Austin!
 published: null
 column_slug: null

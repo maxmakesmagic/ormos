@@ -2,7 +2,6 @@
 id: b3404dch
 kind: event
 lang: it
-path: /it/events/2006/geneva07/pro-tourgeneva-2007
 title: Pro Tour–Ginevra 2007
 published: null
 column_slug: null

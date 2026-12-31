@@ -2,7 +2,6 @@
 id: 5qnkp8q1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-adrian-sullivan-versus-dave-humpherys
 title: 'Round 8 Feature Match: Adrian Sullivan versus Dave Humpherys'
 published: null
 column_slug: event-coverage

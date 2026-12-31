@@ -2,7 +2,6 @@
 id: 8vtg2qnj
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/day-2-top-100-archetypes
 title: Day 2 Top 100 Archetypes
 published: '2016-01-10'
 column_slug: null

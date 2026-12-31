@@ -2,7 +2,6 @@
 id: n6x0vhhh
 kind: event
 lang: pt
-path: /pt/events/2012/gpsp12/grand-prix-sao-paulo-round-13-pairings
 title: Grand Prix São Paulo Round 13 Pairings
 published: '2012-07-22'
 column_slug: null

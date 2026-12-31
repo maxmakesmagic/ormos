@@ -2,7 +2,6 @@
 id: vqvz61nt
 kind: event
 lang: jav
-path: /jav/events/2012/gpana12/grand-prix-anaheim-round-10-pairings
 title: Grand Prix Anaheim Round 10 Pairings
 published: '2012-05-27'
 column_slug: null

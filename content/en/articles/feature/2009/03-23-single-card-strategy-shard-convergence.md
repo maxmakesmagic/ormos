@@ -2,7 +2,6 @@
 id: 99jd7eat
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-23-single-card-strategy-shard-convergence
 title: 'Single Card Strategy: Shard Convergence'
 published: '2009-03-23'
 column_slug: feature

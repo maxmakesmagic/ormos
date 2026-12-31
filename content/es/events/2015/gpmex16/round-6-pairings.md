@@ -2,7 +2,6 @@
 id: nfjrsbe4
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-01-31'
 column_slug: null

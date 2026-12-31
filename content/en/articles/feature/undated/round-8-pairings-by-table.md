@@ -2,7 +2,6 @@
 id: v603sffd
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-pairings-by-table
 title: Round 8 Pairings (by Table)
 published: null
 column_slug: feature

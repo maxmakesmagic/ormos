@@ -2,7 +2,6 @@
 id: cy7xjt24
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-3-elijah-pollock-vs-eric-taylor
 title: 'Round 3: Elijah Pollock vs. Eric Taylor'
 published: null
 column_slug: null

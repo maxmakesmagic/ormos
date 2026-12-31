@@ -2,7 +2,6 @@
 id: 2hkazyn7
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-7-standings
 title: Round 7 Standings
 published: '2002-03-30'
 column_slug: event-coverage

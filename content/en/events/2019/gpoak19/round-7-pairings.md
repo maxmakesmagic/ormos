@@ -2,7 +2,6 @@
 id: cm3bp67a
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-7-pairings
 title: Round 7 Pairings
 published: '2019-01-03'
 column_slug: null

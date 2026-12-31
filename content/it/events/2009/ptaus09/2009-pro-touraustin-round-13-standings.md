@@ -2,7 +2,6 @@
 id: hrv51s1d
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-round-13-standings
 title: '2009 Pro Tour–Austin: Round 13 Standings'
 published: '2009-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 404mgg67
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-3-results-blue
 title: Round 3 Results (Blue)
 published: null
 column_slug: null

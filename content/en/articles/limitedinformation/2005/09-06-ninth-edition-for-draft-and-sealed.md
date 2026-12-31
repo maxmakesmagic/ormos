@@ -2,7 +2,6 @@
 id: t9hrcg48
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/09-06-ninth-edition-for-draft-and-sealed
 title: Ninth Edition for Draft and Sealed
 published: '2005-09-06'
 column_slug: limitedinformation

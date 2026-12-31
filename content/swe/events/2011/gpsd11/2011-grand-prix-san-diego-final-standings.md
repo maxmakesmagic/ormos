@@ -2,7 +2,6 @@
 id: 5nh3dcx0
 kind: event
 lang: swe
-path: /swe/events/2011/gpsd11/2011-grand-prix-san-diego-final-standings
 title: 2011 Grand Prix San Diego Final Standings
 published: '2011-11-13'
 column_slug: null

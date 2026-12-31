@@ -2,7 +2,6 @@
 id: a3xzv18w
 kind: deck
 lang: en
-path: /en/decks/grand-prix-houston-trial-winning-decklists-a3xzv18w
 title: Grand Prix Houston Trial-Winning Decklists
 published: 2016-02-27
 event_code: null

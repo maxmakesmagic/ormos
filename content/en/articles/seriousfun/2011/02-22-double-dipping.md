@@ -2,7 +2,6 @@
 id: a3gv36bx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/02-22-double-dipping
 title: Double Dipping
 published: '2011-02-22'
 column_slug: seriousfun

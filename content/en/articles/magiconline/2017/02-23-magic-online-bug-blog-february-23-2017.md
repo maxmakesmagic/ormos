@@ -2,7 +2,6 @@
 id: 7bpnk4wx
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-23-magic-online-bug-blog-february-23-2017
 title: Magic Online Bug Blog February 23, 2017
 published: '2017-02-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: s2sfgvt2
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-05-29'
 column_slug: null

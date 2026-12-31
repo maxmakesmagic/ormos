@@ -2,7 +2,6 @@
 id: k3ypdm2c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-1st-draft-table-1
 title: Grand Prix Copenhagen 2000 - 1st draft table 1
 published: '2000-01-01'
 column_slug: feature

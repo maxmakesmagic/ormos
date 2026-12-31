@@ -2,7 +2,6 @@
 id: 4k05t22h
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-3-brian-kibler-vs-darwin-kastle
 title: 'Round 3: Brian Kibler vs. Darwin Kastle'
 published: null
 column_slug: null

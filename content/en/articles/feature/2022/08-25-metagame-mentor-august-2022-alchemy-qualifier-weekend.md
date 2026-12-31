@@ -2,7 +2,6 @@
 id: ax25ezes
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-25-metagame-mentor-august-2022-alchemy-qualifier-weekend
 title: 'Metagame Mentor: August 2022 Alchemy Qualifier Weekend'
 published: '2022-08-25'
 column_slug: feature

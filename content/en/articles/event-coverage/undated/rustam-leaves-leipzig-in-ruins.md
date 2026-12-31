@@ -2,7 +2,6 @@
 id: q3eky3b2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rustam-leaves-leipzig-in-ruins
 title: Rustam Leaves Leipzig in Ruins!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p5cn8ymb
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-22-announcing-magic-the-gathering-commander-2013
 title: 'Announcing Magic: The Gathering Commander 2013'
 published: '2013-07-22'
 column_slug: arcana

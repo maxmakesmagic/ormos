@@ -2,7 +2,6 @@
 id: dxahy1yg
 kind: event
 lang: ja
-path: /ja/events/2002/sapporo02/grand-prix-sapporo
 title: グランプリ札幌
 published: null
 column_slug: null

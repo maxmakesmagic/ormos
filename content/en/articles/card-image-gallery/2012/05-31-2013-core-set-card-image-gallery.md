@@ -2,7 +2,6 @@
 id: mhgvd7sh
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2012/05-31-2013-core-set-card-image-gallery
 title: 2013 Core Set Card Image Gallery
 published: '2012-05-31'
 column_slug: card-image-gallery

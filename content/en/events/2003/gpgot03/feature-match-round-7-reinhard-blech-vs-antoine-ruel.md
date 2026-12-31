@@ -2,7 +2,6 @@
 id: za9f4hmd
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-7-reinhard-blech-vs-antoine-ruel
 title: 'Feature Match Round 7: Reinhard Blech vs. Antoine Ruel'
 published: null
 column_slug: null

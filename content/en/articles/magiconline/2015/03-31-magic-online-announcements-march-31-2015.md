@@ -2,7 +2,6 @@
 id: zgqnyex2
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-31-magic-online-announcements-march-31-2015
 title: Magic Online Announcements March 31, 2015
 published: '2015-03-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 5zg5cxsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-pro-tour-yokohama-blog
 title: Pro Tour Yokohama Blog
 published: '2007-04-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xevq0eyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-feature-draft-observations
 title: 'Feature: Draft Observations'
 published: '2005-07-10'
 column_slug: event-coverage

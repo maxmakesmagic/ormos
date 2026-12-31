@@ -2,7 +2,6 @@
 id: hp02hzrc
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/blog-archive-day-1
 title: 'Blog Archive: Day 1'
 published: null
 column_slug: null

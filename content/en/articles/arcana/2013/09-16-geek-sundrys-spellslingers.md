@@ -2,7 +2,6 @@
 id: dxjc3h1j
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-16-geek-sundrys-spellslingers
 title: Geek & Sundry's Spellslingers
 published: '2013-09-16'
 column_slug: arcana

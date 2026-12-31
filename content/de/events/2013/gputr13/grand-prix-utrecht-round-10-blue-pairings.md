@@ -2,7 +2,6 @@
 id: p0x3r232
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-10-blue-pairings
 title: Grand Prix Utrecht Round 10 Blue Pairings
 published: '2013-03-16'
 column_slug: null

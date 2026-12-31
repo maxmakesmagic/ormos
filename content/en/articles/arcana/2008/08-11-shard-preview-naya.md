@@ -2,7 +2,6 @@
 id: 7m3jv0tk
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-11-shard-preview-naya
 title: 'Shard Preview: Naya'
 published: '2008-08-11'
 column_slug: arcana

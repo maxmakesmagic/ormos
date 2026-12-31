@@ -2,7 +2,6 @@
 id: mvgwy1c0
 kind: event
 lang: en
-path: /en/events/2007/worlds07/national-teams
 title: National Teams
 published: null
 column_slug: null

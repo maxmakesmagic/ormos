@@ -2,7 +2,6 @@
 id: ava08a7k
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/07-04-enchantertainment
 title: Enchantertainment
 published: '2007-07-04'
 column_slug: houseofcards

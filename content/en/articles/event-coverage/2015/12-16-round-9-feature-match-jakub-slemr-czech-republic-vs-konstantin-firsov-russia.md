@@ -2,7 +2,6 @@
 id: dd7dccve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-jakub-slemr-czech-republic-vs-konstantin-firsov-russia
 title: 'Round 9 Feature Match: Jakub Slemr (Czech Republic) vs. Konstantin Firsov
   (Russia)'
 published: '2015-12-16'

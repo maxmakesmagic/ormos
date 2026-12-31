@@ -2,7 +2,6 @@
 id: wz52bymz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-a-sampling-of-extended-decks
 title: A Sampling of Extended Decks
 published: '2003-08-08'
 column_slug: event-coverage

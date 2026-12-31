@@ -2,7 +2,6 @@
 id: aem32y53
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-01-14/vintage-daily
 title: Vintage Daily
 published: '2017-01-14'
 column_slug: null

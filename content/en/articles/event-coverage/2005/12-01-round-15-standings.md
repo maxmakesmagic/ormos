@@ -2,7 +2,6 @@
 id: 43qhph7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-15-standings
 title: Round 15 Standings
 published: '2005-12-01'
 column_slug: event-coverage

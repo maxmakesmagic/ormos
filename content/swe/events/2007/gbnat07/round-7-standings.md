@@ -2,7 +2,6 @@
 id: nghbazb1
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

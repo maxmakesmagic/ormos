@@ -2,7 +2,6 @@
 id: b175wy2z
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

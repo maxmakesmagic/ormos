@@ -2,7 +2,6 @@
 id: xf1vwfpr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-8-vs-2
 title: 'Round 8: 山本 嵩大(東京) vs. 山口 聡史(愛知)'
 published: '2012-06-23'
 column_slug: event-coverage

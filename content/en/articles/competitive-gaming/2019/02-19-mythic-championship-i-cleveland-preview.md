@@ -2,7 +2,6 @@
 id: yf6s5nn1
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-19-mythic-championship-i-cleveland-preview
 title: Mythic Championship I, Cleveland Preview
 published: '2019-02-19'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: 5fjq5wfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-2011-france-national-championship-pairings-results-and-standings
 title: 2011 France National Championship - Pairings, Results, and Standings
 published: '2011-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rkvzc19v
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-14-packaging
 title: Packaging
 published: '2014-01-14'
 column_slug: arcana

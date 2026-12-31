@@ -2,7 +2,6 @@
 id: 02z3swmx
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/fact-sheet-grand-prix-beijing-2016
 title: FACT SHEET GRAND PRIX BEIJING 2016
 published: null
 column_slug: null

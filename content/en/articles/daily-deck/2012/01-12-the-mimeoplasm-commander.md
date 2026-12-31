@@ -2,7 +2,6 @@
 id: n9scgex2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-12-the-mimeoplasm-commander
 title: The Mimeoplasm Commander
 published: '2012-01-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: hdzm98rp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-last-chance-qualifier-deck-list
 title: Last Chance Qualifier Deck List
 published: '2009-07-17'
 column_slug: event-coverage

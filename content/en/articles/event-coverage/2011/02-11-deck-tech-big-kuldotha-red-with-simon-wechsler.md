@@ -2,7 +2,6 @@
 id: 8mfq667y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-deck-tech-big-kuldotha-red-with-simon-wechsler
 title: 'Deck Tech: Big Kuldotha Red with Simon Wechsler'
 published: '2011-02-11'
 column_slug: event-coverage

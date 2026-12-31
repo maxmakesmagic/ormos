@@ -2,7 +2,6 @@
 id: v606bs1g
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-11-my-name-is-not-2
 title: My name is NOT…
 published: '2014-06-11'
 column_slug: arcana

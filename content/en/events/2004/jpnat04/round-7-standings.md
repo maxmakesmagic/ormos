@@ -2,7 +2,6 @@
 id: htt60ykw
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

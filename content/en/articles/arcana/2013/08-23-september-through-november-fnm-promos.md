@@ -2,7 +2,6 @@
 id: 26yhpwt7
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-23-september-through-november-fnm-promos
 title: September through November FNM Promos
 published: '2013-08-23'
 column_slug: arcana

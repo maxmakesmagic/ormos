@@ -2,7 +2,6 @@
 id: ezr2z97k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-magic-pro-tour-hall-of-fame-event-by-event-results
 title: Magic Pro Tour Hall of Fame Event by Event Results
 published: '2013-07-27'
 column_slug: event-coverage

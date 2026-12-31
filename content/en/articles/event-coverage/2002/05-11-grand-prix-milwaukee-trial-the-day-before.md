@@ -2,7 +2,6 @@
 id: kk8q0c9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-grand-prix-milwaukee-trial-the-day-before
 title: 'Grand Prix Milwaukee Trial: The Day Before'
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8tg32c1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-metagame-madness-with-frank-karsten
 title: Metagame Madness with Frank Karsten
 published: '2010-05-29'
 column_slug: event-coverage

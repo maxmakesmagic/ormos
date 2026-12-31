@@ -2,7 +2,6 @@
 id: 0mhy38ez
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-pairings-jeskai
 title: ROUND 7 PAIRINGS - JESKAI
 published: '2014-11-16'
 column_slug: null

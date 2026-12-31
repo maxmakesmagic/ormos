@@ -2,7 +2,6 @@
 id: vwjye4ev
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-08-enter-the-eldrazi-part-1-3
 title: Enter the Eldrazi, Part 1
 published: '2010-04-08'
 column_slug: feature

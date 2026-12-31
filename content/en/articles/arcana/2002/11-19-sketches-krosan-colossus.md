@@ -2,7 +2,6 @@
 id: r94ehjt5
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-19-sketches-krosan-colossus
 title: 'Sketches: Krosan Colossus'
 published: '2002-11-19'
 column_slug: arcana

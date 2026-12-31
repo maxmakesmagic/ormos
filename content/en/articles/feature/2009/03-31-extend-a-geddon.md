@@ -2,7 +2,6 @@
 id: 5wmjn1aw
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-31-extend-a-geddon
 title: Extend-a-Geddon
 published: '2009-03-31'
 column_slug: feature

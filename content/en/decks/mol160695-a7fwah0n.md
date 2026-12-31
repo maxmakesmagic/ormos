@@ -2,7 +2,6 @@
 id: a7fwah0n
 kind: deck
 lang: en
-path: /en/decks/mol160695-a7fwah0n
 title: Magic Online Premier Event Top 8 Decklists (mol160695)
 published: null
 event_code: null

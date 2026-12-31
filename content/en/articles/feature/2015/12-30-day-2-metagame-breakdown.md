@@ -2,7 +2,6 @@
 id: xqdz4842
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-12-30'
 column_slug: feature

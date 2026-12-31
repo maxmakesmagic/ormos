@@ -2,7 +2,6 @@
 id: 8ngyz56w
 kind: article
 lang: en
-path: /en/articles/feature/2018/08-23-deck-building-with-a-brawl-commander
 title: Deck Building with a Brawl Commander
 published: '2018-08-23'
 column_slug: feature

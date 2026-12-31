@@ -2,7 +2,6 @@
 id: c97pf3n0
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-11-08'
 column_slug: null

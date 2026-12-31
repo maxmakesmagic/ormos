@@ -2,7 +2,6 @@
 id: 1b42cm2q
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-10-14'
 column_slug: null

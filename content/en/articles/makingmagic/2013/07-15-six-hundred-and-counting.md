@@ -2,7 +2,6 @@
 id: hx7566jf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-15-six-hundred-and-counting
 title: Six Hundred and Counting
 published: '2013-07-15'
 column_slug: makingmagic

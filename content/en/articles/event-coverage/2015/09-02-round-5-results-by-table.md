@@ -2,7 +2,6 @@
 id: dftsp3h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-results-by-table
 title: Round 5 Results (By Table)
 published: '2015-09-02'
 column_slug: event-coverage

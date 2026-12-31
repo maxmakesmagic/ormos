@@ -2,7 +2,6 @@
 id: tcqs50h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-biarritz-coverage
 title: 2001 Grand Prix Biarritz Coverage
 published: null
 column_slug: event-coverage

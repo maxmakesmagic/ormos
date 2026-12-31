@@ -2,7 +2,6 @@
 id: ynm4z3sr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-7-results
 title: Round 7 Results
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k924z4wd
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-17-ivory-giants-art
 title: Ivory Giant's Art
 published: '2013-06-17'
 column_slug: arcana

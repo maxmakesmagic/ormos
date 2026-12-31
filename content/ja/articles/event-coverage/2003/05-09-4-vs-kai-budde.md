@@ -2,7 +2,6 @@
 id: n302cg8d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-4-vs-kai-budde
 title: 'ラウンド 4: 大礒 正嗣 vs. Kai Budde'
 published: '2003-05-09'
 column_slug: event-coverage

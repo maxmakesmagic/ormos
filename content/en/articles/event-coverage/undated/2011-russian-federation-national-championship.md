@@ -2,7 +2,6 @@
 id: x37rvq68
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-russian-federation-national-championship
 title: 2011 Russian Federation National Championship
 published: null
 column_slug: event-coverage

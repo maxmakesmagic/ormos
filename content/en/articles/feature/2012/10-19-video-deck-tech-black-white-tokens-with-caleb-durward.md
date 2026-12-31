@@ -2,7 +2,6 @@
 id: dh0zmyqy
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-deck-tech-black-white-tokens-with-caleb-durward
 title: 'Video Deck Tech: Black-white Tokens with Caleb Durward'
 published: '2012-10-19'
 column_slug: feature

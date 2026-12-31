@@ -2,7 +2,6 @@
 id: m3htfe04
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-helsinki-top-8-decks
 title: Grand Prix-Helsinki Top 8 Decks
 published: '2015-12-16'
 column_slug: event-coverage

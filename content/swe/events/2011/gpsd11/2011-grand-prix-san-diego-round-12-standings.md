@@ -2,7 +2,6 @@
 id: tpsg9575
 kind: event
 lang: swe
-path: /swe/events/2011/gpsd11/2011-grand-prix-san-diego-round-12-standings
 title: 2011 Grand Prix San Diego Round 12 Standings
 published: '2011-11-12'
 column_slug: null

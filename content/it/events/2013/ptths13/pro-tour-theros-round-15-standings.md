@@ -2,7 +2,6 @@
 id: p0evegqg
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-round-15-standings
 title: Pro Tour Theros Round 15 Standings
 published: '2013-10-12'
 column_slug: null

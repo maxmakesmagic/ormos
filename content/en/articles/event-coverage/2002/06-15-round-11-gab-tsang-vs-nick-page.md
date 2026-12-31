@@ -2,7 +2,6 @@
 id: ygeb8ba2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-11-gab-tsang-vs-nick-page
 title: 'Round 11: Gab Tsang vs. Nick Page'
 published: '2002-06-15'
 column_slug: event-coverage

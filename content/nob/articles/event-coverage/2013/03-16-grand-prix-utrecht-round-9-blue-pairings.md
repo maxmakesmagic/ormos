@@ -2,7 +2,6 @@
 id: mqs8hnhm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-9-blue-pairings
 title: Grand Prix Utrecht Round 9 Blue Pairings
 published: '2013-03-16'
 column_slug: event-coverage

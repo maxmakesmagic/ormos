@@ -2,7 +2,6 @@
 id: acdqdc2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-pro-tour-nice-finals-eivind-nitter-vs-bram-snepvangers
 title: 'Pro Tour Nice Finals: Eivind Nitter vs. Bram Snepvangers'
 published: '2002-05-05'
 column_slug: event-coverage

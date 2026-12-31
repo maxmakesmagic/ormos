@@ -2,7 +2,6 @@
 id: 636prd76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-round-16-standings
 title: Round 16 Standings
 published: '2004-02-28'
 column_slug: event-coverage

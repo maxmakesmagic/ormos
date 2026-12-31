@@ -2,7 +2,6 @@
 id: sbbc22kr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-13-fauna-shaman
 title: Fauna Shaman
 published: '2010-07-13'
 column_slug: daily-deck

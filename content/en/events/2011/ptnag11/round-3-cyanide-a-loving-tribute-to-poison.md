@@ -2,7 +2,6 @@
 id: ferb8ytb
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-3-cyanide-a-loving-tribute-to-poison
 title: 'Round 3: Cyanide (A Loving Tribute to Poison)'
 published: '2011-06-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fk5dqamn
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-11-08-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cjz2480q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-16-cross-your-fingers-and-hope-for-tiebreaks
 title: 'Round 16: Cross Your Fingers and Hope for Tiebreaks'
 published: '2006-03-04'
 column_slug: event-coverage

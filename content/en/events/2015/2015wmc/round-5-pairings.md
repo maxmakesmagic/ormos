@@ -2,7 +2,6 @@
 id: zmztvtdq
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-12-11'
 column_slug: null

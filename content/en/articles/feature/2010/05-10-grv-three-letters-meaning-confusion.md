@@ -2,7 +2,6 @@
 id: kcjrjp1t
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-10-grv-three-letters-meaning-confusion
 title: GRV – Three Letters Meaning Confusion
 published: '2010-05-10'
 column_slug: feature

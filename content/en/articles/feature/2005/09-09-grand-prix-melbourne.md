@@ -2,7 +2,6 @@
 id: 2jc82fnh
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-09-grand-prix-melbourne
 title: Grand Prix - Melbourne
 published: '2005-09-09'
 column_slug: feature

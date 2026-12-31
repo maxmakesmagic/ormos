@@ -2,7 +2,6 @@
 id: 13rsr7ax
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3mmb972r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-21-then-we-will-fight-in-the-shade
 title: Then We Will Fight in the Shade!
 published: '2012-02-21'
 column_slug: seriousfun

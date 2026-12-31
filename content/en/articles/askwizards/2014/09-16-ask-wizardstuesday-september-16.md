@@ -2,7 +2,6 @@
 id: 6ttq27t1
 kind: article
 lang: en
-path: /en/articles/askwizards/2014/09-16-ask-wizardstuesday-september-16
 title: Ask Wizards—Tuesday, September 16
 published: '2014-09-16'
 column_slug: askwizards

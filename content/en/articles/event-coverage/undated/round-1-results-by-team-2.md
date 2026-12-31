@@ -2,7 +2,6 @@
 id: yx93j86q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-results-by-team-2
 title: Round 1 Results (by Team)
 published: null
 column_slug: event-coverage

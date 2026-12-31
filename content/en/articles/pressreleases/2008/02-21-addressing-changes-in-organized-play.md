@@ -2,7 +2,6 @@
 id: e7z050d1
 kind: article
 lang: en
-path: /en/articles/pressreleases/2008/02-21-addressing-changes-in-organized-play
 title: Addressing Changes in Organized Play
 published: '2008-02-21'
 column_slug: pressreleases

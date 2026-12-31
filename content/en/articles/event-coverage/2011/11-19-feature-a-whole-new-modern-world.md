@@ -2,7 +2,6 @@
 id: gwzbm6ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-feature-a-whole-new-modern-world
 title: 'Feature: A Whole New Modern World'
 published: '2011-11-19'
 column_slug: event-coverage

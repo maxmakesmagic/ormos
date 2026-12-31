@@ -2,7 +2,6 @@
 id: 19z7zemz
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-02-pro-tour-berlin-08-qualifiers
 title: Pro Tour Berlin '08 - Qualifiers
 published: '2008-05-02'
 column_slug: feature

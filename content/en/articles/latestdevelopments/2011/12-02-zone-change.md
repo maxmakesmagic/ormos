@@ -2,7 +2,6 @@
 id: akkac834
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/12-02-zone-change
 title: Zone Change
 published: '2011-12-02'
 column_slug: latestdevelopments

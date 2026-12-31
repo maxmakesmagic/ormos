@@ -2,7 +2,6 @@
 id: tvgr101g
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/05-25-the-prodigal-sorcerers
 title: The Prodigal Sorcerers
 published: '2016-05-25'
 column_slug: magic-story

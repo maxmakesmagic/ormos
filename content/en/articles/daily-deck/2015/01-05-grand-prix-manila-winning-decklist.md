@@ -2,7 +2,6 @@
 id: 4j4gn6ts
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-05-grand-prix-manila-winning-decklist
 title: Grand Prix Manila Winning Decklist
 published: '2015-01-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jmfv24y2
 kind: event
 lang: nob
-path: /nob/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-6-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 6 Pairings
 published: '2014-04-12'
 column_slug: null

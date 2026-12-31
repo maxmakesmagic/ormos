@@ -2,7 +2,6 @@
 id: ab198btz
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-1-results
 title: WHITE ROUND 1 RESULTS
 published: '2014-03-09'
 column_slug: feature

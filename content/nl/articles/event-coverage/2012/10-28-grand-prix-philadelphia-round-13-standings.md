@@ -2,7 +2,6 @@
 id: mrp1rngn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-13-standings
 title: Grand Prix Philadelphia Round 13 Standings
 published: '2012-10-28'
 column_slug: event-coverage

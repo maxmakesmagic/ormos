@@ -2,7 +2,6 @@
 id: tk88kpsj
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2020-11-23/standard-challenge
 title: Standard Challenge
 published: '2020-11-23'
 column_slug: null

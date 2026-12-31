@@ -2,7 +2,6 @@
 id: ne53ngrs
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

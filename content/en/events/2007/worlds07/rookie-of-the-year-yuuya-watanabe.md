@@ -2,7 +2,6 @@
 id: cgr6g7v8
 kind: event
 lang: en
-path: /en/events/2007/worlds07/rookie-of-the-year-yuuya-watanabe
 title: 'Rookie of the Year: Yuuya Watanabe'
 published: null
 column_slug: null

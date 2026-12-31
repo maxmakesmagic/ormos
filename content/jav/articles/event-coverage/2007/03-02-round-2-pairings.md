@@ -2,7 +2,6 @@
 id: nz8y7gdb
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-02-round-2-pairings
 title: Round 2 Pairings
 published: '2007-03-02'
 column_slug: event-coverage

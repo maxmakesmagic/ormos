@@ -2,7 +2,6 @@
 id: 3sbn1j5y
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-09-10'
 column_slug: null

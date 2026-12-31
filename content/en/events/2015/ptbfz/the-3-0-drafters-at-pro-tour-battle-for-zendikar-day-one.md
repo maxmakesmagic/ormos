@@ -2,7 +2,6 @@
 id: 1fve6f6f
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/the-3-0-drafters-at-pro-tour-battle-for-zendikar-day-one
 title: The 3-0 Drafters at Pro Tour Battle for Zendikar – Day One
 published: '2015-10-16'
 column_slug: null

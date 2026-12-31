@@ -2,7 +2,6 @@
 id: 9c2taeqn
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/08-10-wilds-of-eldraine-episode-3-two-great-banquets
 title: 'Wilds of Eldraine | Episode 3: Two Great Banquets'
 published: '2023-08-10'
 column_slug: magic-story

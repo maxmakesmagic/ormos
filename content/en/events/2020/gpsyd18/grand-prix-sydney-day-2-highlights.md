@@ -2,7 +2,6 @@
 id: q6dhedms
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/grand-prix-sydney-day-2-highlights
 title: Grand Prix Sydney Day 2 Highlights
 published: '2018-04-15'
 column_slug: null

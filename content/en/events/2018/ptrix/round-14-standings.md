@@ -2,7 +2,6 @@
 id: 4txnka16
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-14-standings
 title: Round 14 Standings
 published: '2018-02-03'
 column_slug: null

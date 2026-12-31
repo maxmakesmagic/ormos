@@ -2,7 +2,6 @@
 id: zjn8ap8z
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-1-standings
 title: TARMOGOYF ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

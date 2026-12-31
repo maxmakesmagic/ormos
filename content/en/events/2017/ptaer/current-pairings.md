@@ -2,7 +2,6 @@
 id: 64qa3yn1
 kind: event
 lang: en
-path: /en/events/2017/ptaer/current-pairings
 title: Current Pairings
 published: '2017-02-03'
 column_slug: null

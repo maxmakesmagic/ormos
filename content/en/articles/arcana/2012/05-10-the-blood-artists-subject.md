@@ -2,7 +2,6 @@
 id: fpm9my5w
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-10-the-blood-artists-subject
 title: The Blood Artist's Subject
 published: '2012-05-10'
 column_slug: arcana

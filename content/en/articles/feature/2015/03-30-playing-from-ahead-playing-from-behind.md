@@ -2,7 +2,6 @@
 id: 23e2ba2j
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-30-playing-from-ahead-playing-from-behind
 title: Playing From Ahead, Playing From Behind
 published: '2015-03-30'
 column_slug: feature

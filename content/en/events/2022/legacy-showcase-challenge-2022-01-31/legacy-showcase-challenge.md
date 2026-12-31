@@ -2,7 +2,6 @@
 id: jd8wec8b
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-challenge-2022-01-31/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2022-01-31'
 column_slug: null

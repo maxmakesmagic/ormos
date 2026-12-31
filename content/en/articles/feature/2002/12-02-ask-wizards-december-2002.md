@@ -2,7 +2,6 @@
 id: 31n9j3zr
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-02-ask-wizards-december-2002
 title: Ask Wizards - December, 2002
 published: '2002-12-02'
 column_slug: feature

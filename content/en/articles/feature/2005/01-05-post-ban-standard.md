@@ -2,7 +2,6 @@
 id: 72pf0pcw
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-05-post-ban-standard
 title: POST-BAN STANDARD
 published: '2005-01-05'
 column_slug: feature

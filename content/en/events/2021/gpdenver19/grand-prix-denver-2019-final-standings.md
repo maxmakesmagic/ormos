@@ -2,7 +2,6 @@
 id: 4mk06jdk
 kind: event
 lang: en
-path: /en/events/2021/gpdenver19/grand-prix-denver-2019-final-standings
 title: Grand Prix Denver 2019 Final Standings
 published: '2019-07-22'
 column_slug: null

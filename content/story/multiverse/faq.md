@@ -2,7 +2,6 @@
 id: 5041ed13
 kind: story
 lang: en
-path: /story/multiverse/faq
 title: Magic Storyline & Environment FAQ
 published: null
 authors: []

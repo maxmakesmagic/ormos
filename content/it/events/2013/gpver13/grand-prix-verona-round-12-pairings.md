@@ -2,7 +2,6 @@
 id: 4tpabf09
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-12-pairings
 title: Grand Prix Verona Round 12 Pairings
 published: '2013-03-10'
 column_slug: null

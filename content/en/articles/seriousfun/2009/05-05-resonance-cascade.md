@@ -2,7 +2,6 @@
 id: dfwe2w3c
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/05-05-resonance-cascade
 title: Resonance Cascade
 published: '2009-05-05'
 column_slug: seriousfun

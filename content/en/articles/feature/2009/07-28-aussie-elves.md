@@ -2,7 +2,6 @@
 id: v2s6jrv9
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-28-aussie-elves
 title: Aussie Elves
 published: '2009-07-28'
 column_slug: feature

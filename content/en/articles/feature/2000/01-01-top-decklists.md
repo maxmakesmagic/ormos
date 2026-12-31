@@ -2,7 +2,6 @@
 id: tc1q33kp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-top-decklists
 title: Top Decklists
 published: '2000-01-01'
 column_slug: feature

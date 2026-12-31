@@ -2,7 +2,6 @@
 id: zhn6jyjf
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/final-standings
 title: FINAL STANDINGS
 published: '2015-05-31'
 column_slug: null

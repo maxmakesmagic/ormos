@@ -2,7 +2,6 @@
 id: tmv515dh
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-round-15-standings
 title: '2009 Pro Tour–Honolulu: Round 15 Standings'
 published: '2009-06-06'
 column_slug: null

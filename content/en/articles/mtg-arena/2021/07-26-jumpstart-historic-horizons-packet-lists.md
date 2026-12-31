@@ -2,7 +2,6 @@
 id: e07xpxn4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-26-jumpstart-historic-horizons-packet-lists
 title: 'Jumpstart: Historic Horizons Packet Lists'
 published: '2021-07-26'
 column_slug: mtg-arena

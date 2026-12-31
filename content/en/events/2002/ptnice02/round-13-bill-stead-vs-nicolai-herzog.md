@@ -2,7 +2,6 @@
 id: mv8g5jth
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-13-bill-stead-vs-nicolai-herzog
 title: 'Round 13: Bill Stead vs. Nicolai Herzog'
 published: null
 column_slug: null

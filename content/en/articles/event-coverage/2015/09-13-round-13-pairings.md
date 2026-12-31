@@ -2,7 +2,6 @@
 id: 6hazgfds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-09-13'
 column_slug: event-coverage

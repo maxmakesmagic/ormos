@@ -2,7 +2,6 @@
 id: gmdnqwvq
 kind: event
 lang: fr
-path: /fr/events/2010/frnat10/parez-prevails-at-france-nationals
 title: Parez Prevails at France Nationals
 published: '2010-07-24'
 column_slug: null

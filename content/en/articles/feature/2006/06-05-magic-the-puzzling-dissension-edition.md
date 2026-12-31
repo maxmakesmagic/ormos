@@ -2,7 +2,6 @@
 id: zkh9ajdc
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-05-magic-the-puzzling-dissension-edition
 title: 'Magic: the Puzzling, Dissension Edition'
 published: '2006-06-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g4drw4by
 kind: event
 lang: en
-path: /en/events/2009/jpnat09/shuhei-rocks-japan
 title: Shuhei Rocks Japan!
 published: '2009-07-17'
 column_slug: null

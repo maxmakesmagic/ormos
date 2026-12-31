@@ -2,7 +2,6 @@
 id: d9tmkw6t
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/08-21-rarefied-air
 title: Rarefied Air
 published: '2003-08-21'
 column_slug: houseofcards

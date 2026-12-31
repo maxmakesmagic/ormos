@@ -2,7 +2,6 @@
 id: k0m9kdzn
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/results-round-11
 title: Results Round 11
 published: '2008-10-18'
 column_slug: null

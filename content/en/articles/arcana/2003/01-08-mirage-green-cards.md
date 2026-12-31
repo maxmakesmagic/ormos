@@ -2,7 +2,6 @@
 id: 8t6qm4br
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-08-mirage-green-cards
 title: Mirage green cards
 published: '2003-01-08'
 column_slug: arcana

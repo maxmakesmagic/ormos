@@ -2,7 +2,6 @@
 id: srn9s70r
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-14-pairings
 title: Grand Prix Verona Round 14 Pairings
 published: '2013-03-10'
 column_slug: null

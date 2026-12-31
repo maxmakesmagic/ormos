@@ -2,7 +2,6 @@
 id: h39b09f5
 kind: event
 lang: de
-path: /de/events/2005/usnat05/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

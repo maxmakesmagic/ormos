@@ -2,7 +2,6 @@
 id: dzfgzj75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-standings-by-score-2
 title: Round 2 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

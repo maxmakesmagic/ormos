@@ -2,7 +2,6 @@
 id: 13cbt37j
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-5-pairings
 title: 'Grand-Prix Kobe: Round 5 Pairings'
 published: '2008-10-18'
 column_slug: null

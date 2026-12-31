@@ -2,7 +2,6 @@
 id: 78a3stan
 kind: event
 lang: en
-path: /en/events/2015/gpkra2015/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2015-04-18'
 column_slug: null

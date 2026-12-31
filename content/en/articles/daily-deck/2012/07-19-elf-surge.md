@@ -2,7 +2,6 @@
 id: yrjdxn36
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-19-elf-surge
 title: Elf Surge
 published: '2012-07-19'
 column_slug: daily-deck

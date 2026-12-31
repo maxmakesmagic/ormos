@@ -2,7 +2,6 @@
 id: a9znsbts
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-05-08'
 column_slug: null

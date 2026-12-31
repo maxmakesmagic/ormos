@@ -2,7 +2,6 @@
 id: wxfvfppz
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-04-18/vintage-league
 title: Vintage League
 published: '2021-04-18'
 column_slug: null

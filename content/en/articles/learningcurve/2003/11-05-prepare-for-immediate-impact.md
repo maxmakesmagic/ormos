@@ -2,7 +2,6 @@
 id: 3jjqz28w
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/11-05-prepare-for-immediate-impact
 title: Prepare for Immediate Impact
 published: '2003-11-05'
 column_slug: learningcurve

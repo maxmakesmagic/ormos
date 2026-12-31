@@ -2,7 +2,6 @@
 id: v09h1hsc
 kind: event
 lang: de
-path: /de/events/2003/gpsyd03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

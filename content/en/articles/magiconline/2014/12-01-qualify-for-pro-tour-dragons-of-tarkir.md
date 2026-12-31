@@ -2,7 +2,6 @@
 id: 1m221y20
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-01-qualify-for-pro-tour-dragons-of-tarkir
 title: Qualify for Pro Tour Dragons of Tarkir
 published: '2014-12-01'
 column_slug: magiconline

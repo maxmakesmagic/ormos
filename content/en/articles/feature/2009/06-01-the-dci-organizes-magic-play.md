@@ -2,7 +2,6 @@
 id: tqnv5q0t
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-the-dci-organizes-magic-play
 title: The DCI Organizes Magic Play
 published: '2009-06-01'
 column_slug: feature

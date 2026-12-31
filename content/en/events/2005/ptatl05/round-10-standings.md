@@ -2,7 +2,6 @@
 id: wy987t9p
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

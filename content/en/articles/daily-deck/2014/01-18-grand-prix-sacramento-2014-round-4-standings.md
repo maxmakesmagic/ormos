@@ -2,7 +2,6 @@
 id: fky1bhxm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-18-grand-prix-sacramento-2014-round-4-standings
 title: Grand Prix Sacramento 2014 Round 4 Standings
 published: '2014-01-18'
 column_slug: daily-deck

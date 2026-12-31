@@ -2,7 +2,6 @@
 id: kh7cvzft
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-20-draft-simulator-1-20-2014
 title: 'Draft Simulator: 1/20/2014'
 published: '2014-01-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: np959y56
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-22-magic-arcana-archive
 title: Magic Arcana Archive
 published: '2009-01-22'
 column_slug: feature

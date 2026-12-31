@@ -2,7 +2,6 @@
 id: m3n3vq97
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-03-round-4-results-green
 title: Round 4 Results (Green)
 published: '2008-05-03'
 column_slug: event-coverage

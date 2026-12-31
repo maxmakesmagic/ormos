@@ -2,7 +2,6 @@
 id: ccr6a6j2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-royce-chai-vs-jun-nobushita
 title: 'Quarterfinal Feature Match: Royce Chai vs. Jun Nobushita'
 published: '2000-01-01'
 column_slug: event-coverage

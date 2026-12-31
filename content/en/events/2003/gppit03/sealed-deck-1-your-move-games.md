@@ -2,7 +2,6 @@
 id: gkrfhz61
 kind: event
 lang: en
-path: /en/events/2003/gppit03/sealed-deck-1-your-move-games
 title: 'Sealed Deck 1: Your Move Games'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 42n30qx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-country-breakdown
 title: Country Breakdown
 published: '2003-10-25'
 column_slug: event-coverage

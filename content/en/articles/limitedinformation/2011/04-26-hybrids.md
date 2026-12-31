@@ -2,7 +2,6 @@
 id: j72qk5bg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/04-26-hybrids
 title: Hybrids
 published: '2011-04-26'
 column_slug: limitedinformation

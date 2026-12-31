@@ -2,7 +2,6 @@
 id: 91d6nwgp
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-3-results-temur
 title: ROUND 3 RESULTS - TEMUR
 published: '2014-11-15'
 column_slug: null

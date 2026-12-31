@@ -2,7 +2,6 @@
 id: xdmr1vy6
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-8-standings
 title: Grand Prix Boston Round 8 Standings
 published: '2012-08-25'
 column_slug: null

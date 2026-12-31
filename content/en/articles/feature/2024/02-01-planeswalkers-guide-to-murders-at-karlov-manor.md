@@ -2,7 +2,6 @@
 id: dv9tw5sa
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-01-planeswalkers-guide-to-murders-at-karlov-manor
 title: Planeswalker's Guide to Murders at Karlov Manor
 published: '2024-02-01'
 column_slug: feature

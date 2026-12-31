@@ -2,7 +2,6 @@
 id: 2pnr9eat
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-21-initial-stages-of-madness
 title: Initial Stages of Madness
 published: '2002-01-21'
 column_slug: feature

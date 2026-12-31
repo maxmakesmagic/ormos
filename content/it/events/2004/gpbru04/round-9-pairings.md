@@ -2,7 +2,6 @@
 id: ebdhbqbr
 kind: event
 lang: it
-path: /it/events/2004/gpbru04/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

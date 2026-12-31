@@ -2,7 +2,6 @@
 id: sx2sznde
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-09-magic-online-announcements-may-9-2017
 title: Magic Online Announcements May 9, 2017
 published: '2017-05-09'
 column_slug: magiconline

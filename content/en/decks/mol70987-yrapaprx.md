@@ -2,7 +2,6 @@
 id: yrapaprx
 kind: deck
 lang: en
-path: /en/decks/mol70987-yrapaprx
 title: Magic Online Premiere Event Top 8 Decklists (mol70987)
 published: null
 event_code: null

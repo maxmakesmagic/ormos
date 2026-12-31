@@ -2,7 +2,6 @@
 id: faqv4fpw
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-08-23'
 column_slug: null

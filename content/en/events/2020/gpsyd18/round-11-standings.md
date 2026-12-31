@@ -2,7 +2,6 @@
 id: t29q8nhx
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-11-standings
 title: Round 11 Standings
 published: '2018-04-13'
 column_slug: null

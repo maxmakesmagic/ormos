@@ -2,7 +2,6 @@
 id: vwwyd6pn
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-11-12'
 column_slug: null

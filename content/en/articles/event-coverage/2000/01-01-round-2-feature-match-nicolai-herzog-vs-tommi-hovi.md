@@ -2,7 +2,6 @@
 id: fn29p4z9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-nicolai-herzog-vs-tommi-hovi
 title: 'Round 2 Feature Match: Nicolai Herzog vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

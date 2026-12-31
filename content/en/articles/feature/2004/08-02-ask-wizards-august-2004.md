@@ -2,7 +2,6 @@
 id: y3h4dz45
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-02-ask-wizards-august-2004
 title: Ask Wizards - August, 2004
 published: '2004-08-02'
 column_slug: feature

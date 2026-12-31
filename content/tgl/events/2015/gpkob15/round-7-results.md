@@ -2,7 +2,6 @@
 id: hxsqaxwx
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-11-22'
 column_slug: null

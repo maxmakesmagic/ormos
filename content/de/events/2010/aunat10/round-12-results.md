@@ -2,7 +2,6 @@
 id: 0yz7h8rp
 kind: event
 lang: de
-path: /de/events/2010/aunat10/round-12-results
 title: Round 12 Results
 published: '2010-07-23'
 column_slug: null

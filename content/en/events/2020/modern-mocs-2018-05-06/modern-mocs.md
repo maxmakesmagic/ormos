@@ -2,7 +2,6 @@
 id: xax3nszj
 kind: event
 lang: en
-path: /en/events/2020/modern-mocs-2018-05-06/modern-mocs
 title: Modern MOCS
 published: '2018-05-06'
 column_slug: null

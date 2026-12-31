@@ -2,7 +2,6 @@
 id: fj87kh95
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

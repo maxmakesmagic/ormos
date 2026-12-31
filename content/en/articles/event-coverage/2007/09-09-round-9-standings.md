@@ -2,7 +2,6 @@
 id: t18knkzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-09-round-9-standings
 title: Round 9 Standings
 published: '2007-09-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: djh8br42
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-20-sharuumbc
 title: SharuumBC
 published: '2009-02-20'
 column_slug: daily-deck

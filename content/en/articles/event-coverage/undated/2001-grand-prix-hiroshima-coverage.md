@@ -2,7 +2,6 @@
 id: sgtqngnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-hiroshima-coverage
 title: 2001 Grand Prix Hiroshima Coverage
 published: null
 column_slug: event-coverage

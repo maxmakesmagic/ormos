@@ -2,7 +2,6 @@
 id: v45kthcy
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-card-image-gallery
 title: 'D&D: Adventures in the Forgotten Realms Card Image Gallery'
 published: '2021-07-07'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 93cdsjq5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-26-round-1-results
 title: Round 1 Results
 published: '2004-02-26'
 column_slug: event-coverage

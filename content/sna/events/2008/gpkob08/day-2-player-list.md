@@ -2,7 +2,6 @@
 id: r9zsnwvh
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

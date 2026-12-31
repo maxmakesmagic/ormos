@@ -2,7 +2,6 @@
 id: gwt6s11j
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-7-feature-match-fire-beat-v-wrath-of-god
 title: 'Round 7 Feature Match: Fire Beat v. Wrath of God'
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ggxqk5m7
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-08-24'
 column_slug: null

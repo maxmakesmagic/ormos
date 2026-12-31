@@ -2,7 +2,6 @@
 id: e75t8v57
 kind: event
 lang: es
-path: /es/events/2007/worlds07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

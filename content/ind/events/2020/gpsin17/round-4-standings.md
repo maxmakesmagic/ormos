@@ -2,7 +2,6 @@
 id: zcxvbyj0
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-12-16'
 column_slug: null

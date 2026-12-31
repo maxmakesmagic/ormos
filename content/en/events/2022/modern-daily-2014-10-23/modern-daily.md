@@ -2,7 +2,6 @@
 id: stps4mtg
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-10-23/modern-daily
 title: Modern Daily
 published: '2014-10-23'
 column_slug: null

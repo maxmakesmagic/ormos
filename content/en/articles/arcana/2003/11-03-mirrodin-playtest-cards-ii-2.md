@@ -2,7 +2,6 @@
 id: xj5zgsen
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-03-mirrodin-playtest-cards-ii-2
 title: Mirrodin playtest cards II
 published: '2003-11-03'
 column_slug: arcana

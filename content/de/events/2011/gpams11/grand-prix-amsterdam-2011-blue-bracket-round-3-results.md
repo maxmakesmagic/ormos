@@ -2,7 +2,6 @@
 id: 6ygnw97d
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-blue-bracket-round-3-results
 title: Grand Prix Amsterdam 2011 Blue Bracket Round 3 Results
 published: '2011-10-15'
 column_slug: null

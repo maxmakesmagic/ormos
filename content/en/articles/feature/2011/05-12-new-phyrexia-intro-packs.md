@@ -2,7 +2,6 @@
 id: 2494cbtx
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-12-new-phyrexia-intro-packs
 title: New Phyrexia Intro Packs
 published: '2011-05-12'
 column_slug: feature

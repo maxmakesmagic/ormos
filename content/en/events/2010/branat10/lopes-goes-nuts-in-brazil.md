@@ -2,7 +2,6 @@
 id: grk2fqhr
 kind: event
 lang: en
-path: /en/events/2010/branat10/lopes-goes-nuts-in-brazil
 title: Lopes Goes Nuts in Brazil!
 published: '2010-09-19'
 column_slug: null

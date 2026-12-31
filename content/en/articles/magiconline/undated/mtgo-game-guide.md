@@ -2,7 +2,6 @@
 id: kr02m2zs
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-game-guide
 title: MTGO | Game Guide
 published: null
 column_slug: magiconline

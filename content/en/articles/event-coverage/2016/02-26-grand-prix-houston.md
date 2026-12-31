@@ -2,7 +2,6 @@
 id: t9zz93ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/02-26-grand-prix-houston
 title: Grand Prix Houston
 published: '2016-02-26'
 column_slug: event-coverage

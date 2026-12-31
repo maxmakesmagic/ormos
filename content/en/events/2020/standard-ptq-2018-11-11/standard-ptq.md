@@ -2,7 +2,6 @@
 id: b91wzm1e
 kind: event
 lang: en
-path: /en/events/2020/standard-ptq-2018-11-11/standard-ptq
 title: Standard PTQ
 published: '2018-11-11'
 column_slug: null

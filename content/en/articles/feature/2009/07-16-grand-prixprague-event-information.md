@@ -2,7 +2,6 @@
 id: c25yg40d
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-16-grand-prixprague-event-information
 title: Grand Prix–Prague Event Information
 published: '2009-07-16'
 column_slug: feature

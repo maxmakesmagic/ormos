@@ -2,7 +2,6 @@
 id: arbtx810
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/10-18-palm-tree-tag
 title: Palm Tree Tag
 published: '2005-10-18'
 column_slug: seriousfun

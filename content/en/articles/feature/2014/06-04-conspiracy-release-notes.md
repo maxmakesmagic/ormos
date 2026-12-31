@@ -2,7 +2,6 @@
 id: 339yyvzz
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-04-conspiracy-release-notes
 title: Conspiracy Release Notes
 published: '2014-06-04'
 column_slug: feature

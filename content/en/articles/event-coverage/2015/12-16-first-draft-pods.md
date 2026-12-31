@@ -2,7 +2,6 @@
 id: 16acm90a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-first-draft-pods
 title: First Draft Pods
 published: '2015-12-16'
 column_slug: event-coverage

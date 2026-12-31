@@ -2,7 +2,6 @@
 id: v4bvccd4
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/11-19-round-2-pairings-blue-bracket
 title: Round 2 Pairings (Blue Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

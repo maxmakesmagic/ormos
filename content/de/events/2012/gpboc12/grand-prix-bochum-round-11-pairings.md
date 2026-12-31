@@ -2,7 +2,6 @@
 id: c0j93dzv
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-11-pairings
 title: Grand Prix Bochum Round 11 Pairings
 published: '2012-11-18'
 column_slug: null

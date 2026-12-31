@@ -2,7 +2,6 @@
 id: q3mxsw8c
 kind: event
 lang: en
-path: /en/events/2010/ptams10/quarterfinals-relics
 title: 'Quarterfinals: Relics'
 published: '2010-09-05'
 column_slug: null

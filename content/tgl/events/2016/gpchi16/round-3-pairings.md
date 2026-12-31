@@ -2,7 +2,6 @@
 id: 1651jfx3
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-11-26'
 column_slug: null

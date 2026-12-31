@@ -2,7 +2,6 @@
 id: pqmfxjfr
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-10-11'
 column_slug: null

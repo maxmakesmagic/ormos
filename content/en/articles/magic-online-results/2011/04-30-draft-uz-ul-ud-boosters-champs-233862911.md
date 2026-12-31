@@ -2,7 +2,6 @@
 id: 870frhmd
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-30-draft-uz-ul-ud-boosters-champs-233862911
 title: 'Draft UZ UL UD Boosters Champs #233862911'
 published: '2011-04-30'
 column_slug: magic-online-results

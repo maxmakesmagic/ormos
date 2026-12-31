@@ -2,7 +2,6 @@
 id: x3ews6c2
 kind: event
 lang: en
-path: /en/events/2016/gplon16/setting-the-stage-for-kaladesh-sealed
 title: Setting the Stage for Kaladesh Sealed
 published: '2016-10-08'
 column_slug: null

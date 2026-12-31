@@ -2,7 +2,6 @@
 id: 2z7k7jvk
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-11-wallpaper-of-the-week-hearth-kami
 title: 'Wallpaper of the Week: Hearth Kami'
 published: '2005-03-11'
 column_slug: arcana

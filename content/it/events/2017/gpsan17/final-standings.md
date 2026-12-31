@@ -2,7 +2,6 @@
 id: 6vsvt4jh
 kind: event
 lang: it
-path: /it/events/2017/gpsan17/final-standings
 title: Final Standings
 published: '2017-05-22'
 column_slug: null

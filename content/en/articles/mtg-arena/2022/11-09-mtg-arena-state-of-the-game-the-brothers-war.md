@@ -2,7 +2,6 @@
 id: x52qfg0b
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-09-mtg-arena-state-of-the-game-the-brothers-war
 title: 'MTG Arena: State of the Game – The Brothers'' War'
 published: '2022-11-09'
 column_slug: mtg-arena

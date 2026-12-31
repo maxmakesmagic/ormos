@@ -2,7 +2,6 @@
 id: 3x3jesr9
 kind: event
 lang: sna
-path: /sna/events/2010/gpsen10/grand-prix-sendai-round-15-pairings
 title: Grand Prix-Sendai Round 15 Pairings
 published: '2010-06-04'
 column_slug: null

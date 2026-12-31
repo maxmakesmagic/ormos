@@ -2,7 +2,6 @@
 id: xpf42gkg
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-3-jaime-fernandez-vs-diego-ostrovich
 title: 'Round 3: Jaime Fernandez vs. Diego Ostrovich'
 published: null
 column_slug: null

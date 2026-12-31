@@ -2,7 +2,6 @@
 id: 7013zrgp
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/06-14-feast
 title: Feast
 published: '2017-06-14'
 column_slug: magic-story

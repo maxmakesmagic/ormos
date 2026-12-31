@@ -2,7 +2,6 @@
 id: whhd5dgk
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/10-20-really-really-big-news-no-bigger-than-that
 title: Really Really Big News! No, Bigger Than That
 published: '2005-10-20'
 column_slug: intotheaether

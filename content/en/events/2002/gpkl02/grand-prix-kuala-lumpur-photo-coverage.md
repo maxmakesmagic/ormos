@@ -2,7 +2,6 @@
 id: agyrdgnm
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/grand-prix-kuala-lumpur-photo-coverage
 title: Grand Prix Kuala Lumpur Photo Coverage
 published: null
 column_slug: null

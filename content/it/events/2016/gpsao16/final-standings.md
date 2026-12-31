@@ -2,7 +2,6 @@
 id: 1z56jx9n
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/final-standings
 title: FINAL STANDINGS
 published: '2016-07-04'
 column_slug: null

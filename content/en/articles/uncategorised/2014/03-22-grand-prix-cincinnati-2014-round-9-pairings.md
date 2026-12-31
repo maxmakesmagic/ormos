@@ -2,7 +2,6 @@
 id: 77k5hj1a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-22-grand-prix-cincinnati-2014-round-9-pairings
 title: GRAND PRIX CINCINNATI 2014 ROUND 9 PAIRINGS
 published: '2014-03-22'
 column_slug: uncategorised

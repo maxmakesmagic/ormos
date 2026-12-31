@@ -2,7 +2,6 @@
 id: qhajzcef
 kind: event
 lang: cym
-path: /cym/events/2004/ptsd04/qhajzcef
 title: Untitled document
 published: null
 column_slug: null

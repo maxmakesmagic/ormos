@@ -2,7 +2,6 @@
 id: 6d57v8yc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/04-04-underrated-cards-in-dark-ascension-innistrad-limited
 title: Underrated Cards in Dark Ascension-Innistrad Limited
 published: '2012-04-04'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: d3zj4nk5
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/6-vs
 title: 'ラウンド6: 佐藤 大 vs. 大塚 光太郎'
 published: null
 column_slug: null

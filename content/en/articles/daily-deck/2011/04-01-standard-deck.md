@@ -2,7 +2,6 @@
 id: 85hda6df
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-01-standard-deck
 title: Standard Deck
 published: '2011-04-01'
 column_slug: daily-deck

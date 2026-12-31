@@ -2,7 +2,6 @@
 id: h4tr9nag
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-11-04'
 column_slug: null

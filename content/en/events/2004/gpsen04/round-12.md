@@ -2,7 +2,6 @@
 id: phh65crn
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-12
 title: 'Round 12:'
 published: null
 column_slug: null

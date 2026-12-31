@@ -2,7 +2,6 @@
 id: dqvmntah
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-9-pairings
 title: Round 9 Pairings
 published: '2002-07-14'
 column_slug: event-coverage

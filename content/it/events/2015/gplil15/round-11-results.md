@@ -2,7 +2,6 @@
 id: 6yx3mxbv
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-07-05'
 column_slug: null

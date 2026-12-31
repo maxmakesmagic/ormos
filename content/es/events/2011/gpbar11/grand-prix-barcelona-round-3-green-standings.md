@@ -2,7 +2,6 @@
 id: 11x4spp5
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-3-green-standings
 title: Grand Prix Barcelona Round 3 Green Standings
 published: '2011-03-26'
 column_slug: null

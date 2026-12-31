@@ -2,7 +2,6 @@
 id: 2g7z7cm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-9-blue-results
 title: Grand Prix London Round 9 Blue Results
 published: '2011-04-29'
 column_slug: event-coverage

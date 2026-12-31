@@ -2,7 +2,6 @@
 id: wqf0mfda
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-the-teams-competition-explained
 title: 'Feature: The Teams Competition Explained'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6szgq601
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 98b95qjw
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/05-06-sweet-dreams-are-made-of-cards
 title: Sweet Dreams are Made of Cards
 published: '2014-05-06'
 column_slug: reconstructed

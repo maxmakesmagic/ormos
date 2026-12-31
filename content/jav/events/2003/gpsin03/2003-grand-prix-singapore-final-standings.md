@@ -2,7 +2,6 @@
 id: z988ztrn
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/2003-grand-prix-singapore-final-standings
 title: 2003 Grand Prix Singapore Final Standings
 published: null
 column_slug: null

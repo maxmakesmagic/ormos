@@ -2,7 +2,6 @@
 id: f7yncx9g
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p5ctcgfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-saturday-6-58-p-m-how-much-does-monstrosity-matter
 title: Saturday, 6:58 p.m - How Much Does Monstrosity Matter?
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tb9arfhc
 kind: event
 lang: de
-path: /de/events/2007/gpams07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v2kc8ctp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-13-grixis-artifact-control
 title: Grixis Artifact Control
 published: '2012-04-13'
 column_slug: daily-deck

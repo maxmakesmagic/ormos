@@ -2,7 +2,6 @@
 id: m6x7e83y
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/06-23-grand-prix-vancouverround-1-pairings
 title: Grand Prix VancouverRound 1 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

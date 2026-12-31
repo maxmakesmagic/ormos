@@ -2,7 +2,6 @@
 id: a51nrd5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-10-21-p-m-king-of-the-hill-the-middle
 title: Saturday, 10:21 p.m. – King of the Hill – The Middle
 published: '2014-05-10'
 column_slug: event-coverage

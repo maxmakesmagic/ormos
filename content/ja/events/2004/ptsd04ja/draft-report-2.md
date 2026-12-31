@@ -2,7 +2,6 @@
 id: 60vxxzxq
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/draft-report-2
 title: Draft Report：平林 和哉
 published: null
 column_slug: null

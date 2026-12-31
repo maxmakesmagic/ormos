@@ -2,7 +2,6 @@
 id: z4hnaq38
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/08-02-the-boys-of-winter
 title: The Boys of Winter
 published: '2006-08-02'
 column_slug: savortheflavor

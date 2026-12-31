@@ -2,7 +2,6 @@
 id: m00yxrsm
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-pro-tour-dominaria-m00yxrsm
 title: Top 8 Decklists of Pro Tour Dominaria
 published: 2018-06-03
 event_code: null

@@ -2,7 +2,6 @@
 id: c4kh1xnz
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-08-revealing-a-legacy
 title: Revealing a Legacy
 published: '2016-09-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xrfpkrbn
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: event-coverage

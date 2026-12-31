@@ -2,7 +2,6 @@
 id: d68jypvc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/03-01-reexamining-reprints
 title: Reexamining Reprints
 published: '2002-03-01'
 column_slug: latestdevelopments

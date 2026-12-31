@@ -2,7 +2,6 @@
 id: fvcvqth9
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/quick-questions-2-whats-your-best-sideboard-card-all-weekend
 title: 'Quick Questions 2: What''s your best sideboard card all weekend?'
 published: '2015-06-27'
 column_slug: null

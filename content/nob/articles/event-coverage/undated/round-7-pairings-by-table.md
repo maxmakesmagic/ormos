@@ -2,7 +2,6 @@
 id: 2dc0p4aj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-7-pairings-by-table
 title: Round 7 Pairings (by Table)
 published: null
 column_slug: event-coverage

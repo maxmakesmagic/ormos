@@ -2,7 +2,6 @@
 id: bsbwxkr4
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-8-results
 title: Round 8 Results
 published: '2019-01-03'
 column_slug: null

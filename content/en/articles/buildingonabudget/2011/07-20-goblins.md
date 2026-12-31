@@ -2,7 +2,6 @@
 id: 32t2q6e5
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/07-20-goblins
 title: Goblins!
 published: '2011-07-20'
 column_slug: buildingonabudget

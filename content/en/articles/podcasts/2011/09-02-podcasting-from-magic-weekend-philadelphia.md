@@ -2,7 +2,6 @@
 id: scp5fqhd
 kind: article
 lang: en
-path: /en/articles/podcasts/2011/09-02-podcasting-from-magic-weekend-philadelphia
 title: Podcasting from Magic Weekend Philadelphia
 published: '2011-09-02'
 column_slug: podcasts

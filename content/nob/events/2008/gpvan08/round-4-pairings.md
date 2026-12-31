@@ -2,7 +2,6 @@
 id: s0kd76yd
 kind: event
 lang: nob
-path: /nob/events/2008/gpvan08/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

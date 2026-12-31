@@ -2,7 +2,6 @@
 id: bta8xr1z
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-6-results
 title: Grand Prix London Round 6 Results
 published: '2013-02-09'
 column_slug: null

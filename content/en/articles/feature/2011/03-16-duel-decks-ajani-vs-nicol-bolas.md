@@ -2,7 +2,6 @@
 id: r002vkx1
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-16-duel-decks-ajani-vs-nicol-bolas
 title: 'Duel Decks: Ajani vs. Nicol Bolas'
 published: '2011-03-16'
 column_slug: feature

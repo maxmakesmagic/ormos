@@ -2,7 +2,6 @@
 id: 5ny6zx50
 kind: event
 lang: en
-path: /en/events/2017/gpric17/fact-sheet-grand-prix-richmond-2017
 title: FACT SHEET GRAND PRIX RICHMOND 2017
 published: null
 column_slug: null

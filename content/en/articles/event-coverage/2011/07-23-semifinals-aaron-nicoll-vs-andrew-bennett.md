@@ -2,7 +2,6 @@
 id: parya921
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-semifinals-aaron-nicoll-vs-andrew-bennett
 title: Semifinals – Aaron Nicoll vs. Andrew Bennett
 published: '2011-07-23'
 column_slug: event-coverage

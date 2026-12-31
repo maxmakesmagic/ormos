@@ -2,7 +2,6 @@
 id: xs2zewdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-pro-toursan-juan-day-1-country-breakdown
 title: Pro Tour–San Juan Day 1 Country Breakdown
 published: '2010-05-28'
 column_slug: event-coverage

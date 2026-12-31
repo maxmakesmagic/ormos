@@ -2,7 +2,6 @@
 id: e89fh8zb
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/semifinals-yuki-matsumoto-vs-katsuhiro-mori
 title: 'Semifinals: Yuki Matsumoto vs. Katsuhiro Mori'
 published: '2015-05-31'
 column_slug: null

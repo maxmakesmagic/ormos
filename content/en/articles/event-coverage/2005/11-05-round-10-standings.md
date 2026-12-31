@@ -2,7 +2,6 @@
 id: 670ncfe3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-round-10-standings
 title: Round 10 Standings
 published: '2005-11-05'
 column_slug: event-coverage

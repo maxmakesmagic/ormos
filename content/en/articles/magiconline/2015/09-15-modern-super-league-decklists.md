@@ -2,7 +2,6 @@
 id: 5yj27y5k
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-15-modern-super-league-decklists
 title: Modern Super League Decklists
 published: '2015-09-15'
 column_slug: magiconline

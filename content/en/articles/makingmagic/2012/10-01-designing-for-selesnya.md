@@ -2,7 +2,6 @@
 id: ggkw9b12
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-01-designing-for-selesnya
 title: Designing for Selesnya
 published: '2012-10-01'
 column_slug: makingmagic

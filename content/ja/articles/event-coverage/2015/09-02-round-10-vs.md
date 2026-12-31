@@ -2,7 +2,6 @@
 id: 4jd7r1xa
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-10-vs
 title: 'Round 10: 井村和夫 vs. 小宮忠義'
 published: '2015-09-02'
 column_slug: event-coverage

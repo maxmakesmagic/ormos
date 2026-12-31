@@ -2,7 +2,6 @@
 id: c8e0r4ax
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/09-01-the-many-decks-of-vorthos
 title: The Many Decks of Vorthos
 published: '2015-09-01'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 5e6em3g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-2013-world-championship-statistics-season-by-format
 title: '2013 World Championship Statistics: Season by Format'
 published: '2013-07-27'
 column_slug: event-coverage

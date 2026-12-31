@@ -2,7 +2,6 @@
 id: np601ycv
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/draft-1-kai-budde-and-peter-szigeti
 title: 'Draft 1: Kai Budde and Peter Szigeti'
 published: null
 column_slug: null

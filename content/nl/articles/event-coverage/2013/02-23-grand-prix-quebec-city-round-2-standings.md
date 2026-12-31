@@ -2,7 +2,6 @@
 id: d6cnye7f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/02-23-grand-prix-quebec-city-round-2-standings
 title: Grand Prix Quebec City Round 2 Standings
 published: '2013-02-23'
 column_slug: event-coverage

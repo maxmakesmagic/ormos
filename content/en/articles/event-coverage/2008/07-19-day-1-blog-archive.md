@@ -2,7 +2,6 @@
 id: f2kmm1h6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2008-07-19'
 column_slug: event-coverage

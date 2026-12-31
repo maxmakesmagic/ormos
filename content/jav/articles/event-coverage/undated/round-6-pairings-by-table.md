@@ -2,7 +2,6 @@
 id: 6mya0zt4
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-6-pairings-by-table
 title: Round 6 Pairings by Table
 published: null
 column_slug: event-coverage

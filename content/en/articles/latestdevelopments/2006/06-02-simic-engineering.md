@@ -2,7 +2,6 @@
 id: qvc0tmeg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/06-02-simic-engineering
 title: Simic Engineering
 published: '2006-06-02'
 column_slug: latestdevelopments

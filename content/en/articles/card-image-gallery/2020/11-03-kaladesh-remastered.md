@@ -2,7 +2,6 @@
 id: 9qyq1w96
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/11-03-kaladesh-remastered
 title: Kaladesh Remastered
 published: '2020-11-03'
 column_slug: card-image-gallery

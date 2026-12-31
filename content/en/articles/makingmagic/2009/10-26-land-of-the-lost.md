@@ -2,7 +2,6 @@
 id: bgq6vfyh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/10-26-land-of-the-lost
 title: Land of the Lost
 published: '2009-10-26'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: r0sacd3p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-27-from-block-to-standard
 title: From Block to Standard
 published: '2013-03-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 3a8m4y0r
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-08-pax-prime
 title: PAX Prime
 published: '2015-05-08'
 column_slug: feature

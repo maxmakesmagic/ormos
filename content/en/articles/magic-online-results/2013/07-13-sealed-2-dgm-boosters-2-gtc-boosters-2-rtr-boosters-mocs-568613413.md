@@ -2,7 +2,6 @@
 id: bz7psj66
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/07-13-sealed-2-dgm-boosters-2-gtc-boosters-2-rtr-boosters-mocs-568613413
 title: 'Sealed 2 DGM boosters, 2 GTC boosters, 2 RTR boosters MOCS #568613413'
 published: '2013-07-13'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: tw24hcm3
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-7-results
 title: Round 7 Results
 published: '2019-05-17'
 column_slug: null

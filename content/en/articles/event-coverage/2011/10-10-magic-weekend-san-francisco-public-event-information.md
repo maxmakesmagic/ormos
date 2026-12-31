@@ -2,7 +2,6 @@
 id: 9dfvw348
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-public-event-information
 title: Magic Weekend San Francisco Public Event Information
 published: '2011-10-10'
 column_slug: event-coverage

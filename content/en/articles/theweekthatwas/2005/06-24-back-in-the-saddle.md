@@ -2,7 +2,6 @@
 id: x23dkb94
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/06-24-back-in-the-saddle
 title: Back in the Saddle
 published: '2005-06-24'
 column_slug: theweekthatwas

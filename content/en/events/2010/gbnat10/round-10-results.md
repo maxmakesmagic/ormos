@@ -2,7 +2,6 @@
 id: 09vkn05f
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-10-results
 title: Round 10 Results
 published: '2010-08-21'
 column_slug: null

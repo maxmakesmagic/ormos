@@ -2,7 +2,6 @@
 id: 5e850jke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/04-21-round-16-standings
 title: Round 16 Standings
 published: '2008-04-21'
 column_slug: event-coverage

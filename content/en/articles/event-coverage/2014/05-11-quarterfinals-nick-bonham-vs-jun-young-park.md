@@ -2,7 +2,6 @@
 id: jnsxvfkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-quarterfinals-nick-bonham-vs-jun-young-park
 title: Quarterfinals – Nick Bonham vs. Jun Young Park
 published: '2014-05-11'
 column_slug: event-coverage

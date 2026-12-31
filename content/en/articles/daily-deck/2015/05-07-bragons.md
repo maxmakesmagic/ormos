@@ -2,7 +2,6 @@
 id: pvb8fgvp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-07-bragons
 title: BRagons
 published: '2015-05-07'
 column_slug: daily-deck

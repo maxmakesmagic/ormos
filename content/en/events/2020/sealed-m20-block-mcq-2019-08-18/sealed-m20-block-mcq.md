@@ -2,7 +2,6 @@
 id: svg779tp
 kind: event
 lang: en
-path: /en/events/2020/sealed-m20-block-mcq-2019-08-18/sealed-m20-block-mcq
 title: Sealed M20 Block MCQ
 published: '2019-08-18'
 column_slug: null

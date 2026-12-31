@@ -2,7 +2,6 @@
 id: 6d1xxart
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/vs-raphael-levy
 title: '準々決勝 : 齋藤 友晴（東京） vs. Raphael Levy（スウェーデン）'
 published: null
 column_slug: null

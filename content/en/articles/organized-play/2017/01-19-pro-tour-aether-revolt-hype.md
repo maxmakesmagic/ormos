@@ -2,7 +2,6 @@
 id: ysz5ep82
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/01-19-pro-tour-aether-revolt-hype
 title: Pro Tour Aether Revolt Hype
 published: '2017-01-19'
 column_slug: organized-play

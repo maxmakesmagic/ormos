@@ -2,7 +2,6 @@
 id: wv4qxy47
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-the-color-allocations
 title: 'Draft 1: The Color Allocations'
 published: null
 column_slug: event-coverage

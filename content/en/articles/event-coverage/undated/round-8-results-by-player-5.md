@@ -2,7 +2,6 @@
 id: gmk1khpb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-results-by-player-5
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

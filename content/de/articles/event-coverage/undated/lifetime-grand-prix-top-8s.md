@@ -2,7 +2,6 @@
 id: 2gz2v2t2
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/lifetime-grand-prix-top-8s
 title: Lifetime Grand Prix Top 8s
 published: null
 column_slug: event-coverage

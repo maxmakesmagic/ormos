@@ -2,7 +2,6 @@
 id: 3hjm6816
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/11-09-the-future-is-now
 title: The Future is Now
 published: '2007-11-09'
 column_slug: theweekthatwas

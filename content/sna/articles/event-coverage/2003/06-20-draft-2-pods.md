@@ -2,7 +2,6 @@
 id: 7a4wshyt
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-draft-2-pods
 title: Draft 2 Pods
 published: '2003-06-20'
 column_slug: event-coverage

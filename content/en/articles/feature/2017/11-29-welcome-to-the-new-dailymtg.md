@@ -2,7 +2,6 @@
 id: cyfttwgv
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-29-welcome-to-the-new-dailymtg
 title: Welcome to the New DailyMTG
 published: '2017-11-29'
 column_slug: feature

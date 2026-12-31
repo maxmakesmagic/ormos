@@ -2,7 +2,6 @@
 id: 8rjzhn3p
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/07-18-the-very-model-of-a-modern-modern-metagame
 title: The Very Model of a Modern Modern Metagame
 published: '2014-07-18'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: akfx9hzp
 kind: deck
 lang: en
-path: /en/decks/mol313854-akfx9hzp
 title: Magic Online Premier Event Top 8 Decklists (mol313854)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 294dyr2r
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-06-grand-prix-austin-2012-trials
 title: Grand Prix Austin 2012 Trials
 published: '2011-10-06'
 column_slug: feature

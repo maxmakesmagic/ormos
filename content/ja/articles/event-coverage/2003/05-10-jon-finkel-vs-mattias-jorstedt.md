@@ -2,7 +2,6 @@
 id: vwwrssnd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-jon-finkel-vs-mattias-jorstedt
 title: '準決勝: Jon Finkel vs. Mattias Jorstedt'
 published: '2003-05-10'
 column_slug: event-coverage

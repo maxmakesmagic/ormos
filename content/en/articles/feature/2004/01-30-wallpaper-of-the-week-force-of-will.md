@@ -2,7 +2,6 @@
 id: 3behwxpx
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-30-wallpaper-of-the-week-force-of-will
 title: 'Wallpaper of the Week: Force of Will'
 published: '2004-01-30'
 column_slug: feature

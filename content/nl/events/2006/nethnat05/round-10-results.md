@@ -2,7 +2,6 @@
 id: n7p38dpw
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

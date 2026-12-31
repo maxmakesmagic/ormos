@@ -2,7 +2,6 @@
 id: 0m8v26a3
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6cj5kmx9
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

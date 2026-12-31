@@ -2,7 +2,6 @@
 id: 6294w742
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-ronda-8-alex-shvartsman-vs-oscar-carisimo
 title: 'Ronda 8: Alex Shvartsman vs. Oscar Carisimo'
 published: '2000-01-01'
 column_slug: event-coverage

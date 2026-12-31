@@ -2,7 +2,6 @@
 id: qwx3bqwn
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/02-14-you-make-the-card-2-step-2
 title: You Make The Card 2 - Step 2
 published: '2003-02-14'
 column_slug: youmakethecard2

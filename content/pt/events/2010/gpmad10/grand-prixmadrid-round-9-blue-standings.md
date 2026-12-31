@@ -2,7 +2,6 @@
 id: tf57nefv
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-9-blue-standings
 title: 'Grand Prix–Madrid: Round 9 Blue Standings'
 published: '2010-02-27'
 column_slug: null

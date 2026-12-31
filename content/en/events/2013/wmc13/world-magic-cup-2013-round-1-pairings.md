@@ -2,7 +2,6 @@
 id: 6hcs1az7
 kind: event
 lang: en
-path: /en/events/2013/wmc13/world-magic-cup-2013-round-1-pairings
 title: World Magic Cup 2013 Round 1 Pairings
 published: '2013-08-02'
 column_slug: null

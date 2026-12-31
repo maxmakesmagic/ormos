@@ -2,7 +2,6 @@
 id: h4rjh3wk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/02-19-analogs-in-born-of-the-gods
 title: Analogs in Born of the Gods
 published: '2014-02-19'
 column_slug: limitedinformation

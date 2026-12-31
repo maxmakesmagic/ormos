@@ -2,7 +2,6 @@
 id: kw138hp6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-dan-bock-usa-vs-mattias-jorstedt-sweden
 title: 'Round 1 Feature Match: Dan Bock (USA) vs. Mattias Jorstedt (Sweden)'
 published: null
 column_slug: event-coverage

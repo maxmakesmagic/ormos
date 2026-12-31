@@ -2,7 +2,6 @@
 id: tkhrvz6t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/08-01-days-of-future-future-journey-and-m15
 title: 'Days of Future Future: Journey and M15'
 published: '2014-08-01'
 column_slug: latestdevelopments

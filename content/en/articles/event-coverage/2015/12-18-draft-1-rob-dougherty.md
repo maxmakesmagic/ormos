@@ -2,7 +2,6 @@
 id: 94zxa1vy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-1-rob-dougherty
 title: 'Draft 1: Rob Dougherty'
 published: '2015-12-18'
 column_slug: event-coverage

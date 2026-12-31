@@ -2,7 +2,6 @@
 id: 6grqxkkg
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-11-eighth-edition-rollout-torment-2
 title: Eighth Edition Rollout - Torment
 published: '2003-06-11'
 column_slug: eighthedition

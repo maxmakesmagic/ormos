@@ -2,7 +2,6 @@
 id: m7f20nk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-10-under-the-radar
 title: 'Round 10: Under the Radar'
 published: '2007-04-20'
 column_slug: event-coverage

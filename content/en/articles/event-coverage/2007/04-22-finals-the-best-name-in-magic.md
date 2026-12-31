@@ -2,7 +2,6 @@
 id: 4j55fm89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-22-finals-the-best-name-in-magic
 title: 'Finals: The Best Name in Magic'
 published: '2007-04-22'
 column_slug: event-coverage

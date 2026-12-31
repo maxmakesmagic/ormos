@@ -2,7 +2,6 @@
 id: 4gne19p5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-10-draft-simulator-3-10-2014
 title: 'Draft Simulator: 3/10/2014'
 published: '2014-03-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: vcy5q493
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-william-possato-vs-rafael-le-saux
 title: 'Round 8: William Possato vs. Rafael Le Saux'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n4v02heh
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-team-performances-on-day-one
 title: Team Performances on Day One
 published: '2013-02-16'
 column_slug: feature

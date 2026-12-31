@@ -2,7 +2,6 @@
 id: 0470t9gb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-9-zev-gurwitz-vs-justin-gary
 title: 'Round 9: Zev Gurwitz vs. Justin Gary'
 published: '2003-06-28'
 column_slug: event-coverage

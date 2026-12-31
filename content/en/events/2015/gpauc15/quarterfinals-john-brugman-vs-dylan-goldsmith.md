@@ -2,7 +2,6 @@
 id: yjx36wy2
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quarterfinals-john-brugman-vs-dylan-goldsmith
 title: 'Quarterfinals: John Brugman vs. Dylan Goldsmith'
 published: '2015-03-15'
 column_slug: null

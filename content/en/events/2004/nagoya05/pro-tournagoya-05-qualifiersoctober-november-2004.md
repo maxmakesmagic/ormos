@@ -2,7 +2,6 @@
 id: w18ett44
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/pro-tournagoya-05-qualifiersoctober-november-2004
 title: Pro Tour–Nagoya 05 QualifiersOctober-November, 2004
 published: null
 column_slug: null

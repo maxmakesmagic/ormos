@@ -2,7 +2,6 @@
 id: hsjqw879
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-salt-lake-city-2014-coverage-events
 title: GRAND PRIX SALT LAKE CITY 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

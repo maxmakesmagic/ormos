@@ -2,7 +2,6 @@
 id: 6h1wrv1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-los-angeles-2016
 title: GRAND PRIX LOS ANGELES 2016
 published: null
 column_slug: event-coverage

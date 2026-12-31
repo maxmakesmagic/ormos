@@ -2,7 +2,6 @@
 id: 8p4wxdzv
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-21-guildpact-token-art-1
 title: Guildpact Token Art 1
 published: '2006-03-21'
 column_slug: arcana

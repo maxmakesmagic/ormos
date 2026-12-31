@@ -2,7 +2,6 @@
 id: 4h3fe5b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-montreal-coverage
 title: Grand Prix Montreal Coverage
 published: null
 column_slug: event-coverage

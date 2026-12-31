@@ -2,7 +2,6 @@
 id: r7tt5act
 kind: event
 lang: swe
-path: /swe/events/2012/gpmal12/grand-prix-malmo-round-11-standings
 title: Grand Prix Malmo Round 11 Standings
 published: '2012-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n61c6srv
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2006/01-25-you-make-the-card-3-wrap-up
 title: 'You Make the Card #3 - Wrap-up'
 published: '2006-01-25'
 column_slug: youmakethecard3

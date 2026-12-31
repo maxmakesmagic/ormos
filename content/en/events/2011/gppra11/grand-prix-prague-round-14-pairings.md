@@ -2,7 +2,6 @@
 id: 0vqmf26v
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-14-pairings
 title: Grand Prix Prague Round 14 Pairings
 published: '2011-05-21'
 column_slug: null

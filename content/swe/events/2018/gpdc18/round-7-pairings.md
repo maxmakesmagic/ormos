@@ -2,7 +2,6 @@
 id: mztvyqm0
 kind: event
 lang: swe
-path: /swe/events/2018/gpdc18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-05-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pxb2pf8g
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nztvnw19
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2016/06-15-competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2016-06-15'
 column_slug: magic-online-results

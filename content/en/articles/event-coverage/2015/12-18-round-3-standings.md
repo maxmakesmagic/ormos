@@ -2,7 +2,6 @@
 id: p1wf265s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-standings
 title: Round 3 Standings
 published: '2015-12-18'
 column_slug: event-coverage

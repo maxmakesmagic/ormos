@@ -2,7 +2,6 @@
 id: ma42505t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-kyoto-day-1-recap
 title: Grand Prix Kyoto Day 1 Recap
 published: '2015-12-16'
 column_slug: event-coverage

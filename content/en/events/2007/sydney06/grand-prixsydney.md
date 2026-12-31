@@ -2,7 +2,6 @@
 id: 2y1a5yfp
 kind: event
 lang: en
-path: /en/events/2007/sydney06/grand-prixsydney
 title: Grand Prix–Sydney
 published: null
 column_slug: null

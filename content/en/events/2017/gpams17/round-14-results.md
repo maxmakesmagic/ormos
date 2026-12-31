@@ -2,7 +2,6 @@
 id: 6w270h1t
 kind: event
 lang: en
-path: /en/events/2017/gpams17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-06-04'
 column_slug: null

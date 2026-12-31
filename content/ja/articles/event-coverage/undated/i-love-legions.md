@@ -2,7 +2,6 @@
 id: 7qpw6593
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/i-love-legions
 title: Ｉ Ｌｏｖｅ Ｌｅｇｉｏｎｓ
 published: null
 column_slug: event-coverage

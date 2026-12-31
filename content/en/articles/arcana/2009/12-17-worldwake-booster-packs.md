@@ -2,7 +2,6 @@
 id: a662chag
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-17-worldwake-booster-packs
 title: Worldwake Booster Packs
 published: '2009-12-17'
 column_slug: arcana

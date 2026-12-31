@@ -2,7 +2,6 @@
 id: py81yytd
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-18-rite-of-replication
 title: Rite of Replication
 published: '2009-11-18'
 column_slug: feature

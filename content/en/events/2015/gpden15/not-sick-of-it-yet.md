@@ -2,7 +2,6 @@
 id: j19jgcz3
 kind: event
 lang: en
-path: /en/events/2015/gpden15/not-sick-of-it-yet
 title: NOT SICK OF IT YET
 published: '2015-01-04'
 column_slug: null

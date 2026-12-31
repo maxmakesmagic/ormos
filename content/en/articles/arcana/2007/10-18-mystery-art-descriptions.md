@@ -2,7 +2,6 @@
 id: ah3paway
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-18-mystery-art-descriptions
 title: Mystery Art Descriptions
 published: '2007-10-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1b92hh2s
 kind: event
 lang: en
-path: /en/events/2003/gplon03/2003-grand-prix-london-photo-coverage
 title: 2003 Grand Prix London Photo Coverage
 published: null
 column_slug: null

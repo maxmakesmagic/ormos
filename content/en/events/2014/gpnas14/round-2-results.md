@@ -2,7 +2,6 @@
 id: 6p3y4y42
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-11-01'
 column_slug: null

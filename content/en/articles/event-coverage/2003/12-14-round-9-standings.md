@@ -2,7 +2,6 @@
 id: nv8hsw0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-9-standings
 title: Round 9 Standings
 published: '2003-12-14'
 column_slug: event-coverage

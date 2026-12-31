@@ -2,7 +2,6 @@
 id: 38048kp8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-1-standings-by-player
 title: Round 1 Standings By Player
 published: '2015-12-16'
 column_slug: event-coverage

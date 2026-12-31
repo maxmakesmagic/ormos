@@ -2,7 +2,6 @@
 id: sd81bjbq
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-16-final-draft-report-analysis-and-predictions
 title: Final Draft Report：Analysis and Predictions
 published: '2004-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n7ge04hg
 kind: event
 lang: en
-path: /en/events/2014/ptm15/day-2-of-king-of-the-hill
 title: DAY 2 OF KING OF THE HILL
 published: '2014-08-03'
 column_slug: null

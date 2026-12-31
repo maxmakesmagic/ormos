@@ -2,7 +2,6 @@
 id: 0jqsv61y
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/quarterfinals-christoph-lippert-vs-raphael-levy
 title: 'Quarterfinals: Christoph Lippert vs. Raphaël Lévy'
 published: null
 column_slug: null

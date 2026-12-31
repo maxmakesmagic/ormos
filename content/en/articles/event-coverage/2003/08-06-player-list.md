@@ -2,7 +2,6 @@
 id: 5k4grttk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-player-list
 title: Player List
 published: '2003-08-06'
 column_slug: event-coverage

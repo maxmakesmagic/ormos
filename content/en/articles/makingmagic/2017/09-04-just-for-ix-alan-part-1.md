@@ -2,7 +2,6 @@
 id: 7gds1se9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/09-04-just-for-ix-alan-part-1
 title: Just for Ix(alan), Part 1
 published: '2017-09-04'
 column_slug: makingmagic

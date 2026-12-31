@@ -2,7 +2,6 @@
 id: psp93fkc
 kind: deck
 lang: en
-path: /en/decks/mol192804-psp93fkc
 title: Magic Online Premier Event Top 8 Decklists (mol192804)
 published: null
 event_code: null

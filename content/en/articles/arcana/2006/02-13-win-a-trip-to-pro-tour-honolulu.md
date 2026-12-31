@@ -2,7 +2,6 @@
 id: 3rgt6zk7
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-13-win-a-trip-to-pro-tour-honolulu
 title: Win a Trip to Pro Tour Honolulu!
 published: '2006-02-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 490tt5zx
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/des-listes-de-decks-illegales
 title: Des listes de decks illégales
 published: null
 column_slug: null

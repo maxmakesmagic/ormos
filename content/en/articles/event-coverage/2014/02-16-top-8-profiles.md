@@ -2,7 +2,6 @@
 id: 050zrtdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-top-8-profiles
 title: Top 8 Profiles
 published: '2014-02-16'
 column_slug: event-coverage

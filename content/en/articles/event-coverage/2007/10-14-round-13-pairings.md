@@ -2,7 +2,6 @@
 id: 5c1t4m21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-round-13-pairings
 title: Round 13 Pairings
 published: '2007-10-14'
 column_slug: event-coverage

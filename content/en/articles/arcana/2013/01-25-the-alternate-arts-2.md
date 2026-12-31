@@ -2,7 +2,6 @@
 id: gyp5agtf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-25-the-alternate-arts-2
 title: The Alternate Arts
 published: '2013-01-25'
 column_slug: arcana

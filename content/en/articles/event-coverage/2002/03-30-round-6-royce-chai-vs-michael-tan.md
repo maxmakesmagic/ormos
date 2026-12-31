@@ -2,7 +2,6 @@
 id: b0tzag5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-6-royce-chai-vs-michael-tan
 title: 'Round 6: Royce Chai vs. Michael Tan'
 published: '2002-03-30'
 column_slug: event-coverage

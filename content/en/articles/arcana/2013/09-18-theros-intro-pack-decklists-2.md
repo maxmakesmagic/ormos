@@ -2,7 +2,6 @@
 id: z6qcmz9m
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-18-theros-intro-pack-decklists-2
 title: Theros Intro Pack Decklists
 published: '2013-09-18'
 column_slug: arcana

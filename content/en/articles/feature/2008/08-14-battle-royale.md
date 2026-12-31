@@ -2,7 +2,6 @@
 id: yby382rb
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-battle-royale
 title: Battle Royale
 published: '2008-08-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yxthajzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-feature-magic-online-championsihp-day-two
 title: 'Video Feature: Magic Online Championsihp Day Two'
 published: '2010-12-10'
 column_slug: event-coverage

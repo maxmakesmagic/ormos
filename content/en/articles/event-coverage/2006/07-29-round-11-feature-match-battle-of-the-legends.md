@@ -2,7 +2,6 @@
 id: y60502sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-11-feature-match-battle-of-the-legends
 title: 'Round 11 Feature Match: Battle of the Legends'
 published: '2006-07-29'
 column_slug: event-coverage

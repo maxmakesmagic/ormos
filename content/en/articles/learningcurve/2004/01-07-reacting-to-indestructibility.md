@@ -2,7 +2,6 @@
 id: 76e4hs8d
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/01-07-reacting-to-indestructibility
 title: Reacting to Indestructibility
 published: '2004-01-07'
 column_slug: learningcurve

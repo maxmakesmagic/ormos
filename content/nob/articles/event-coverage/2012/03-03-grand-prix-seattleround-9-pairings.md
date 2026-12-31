@@ -2,7 +2,6 @@
 id: zzjb3ayy
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-03-grand-prix-seattleround-9-pairings
 title: Grand Prix SeattleRound 9 Pairings
 published: '2012-03-03'
 column_slug: event-coverage

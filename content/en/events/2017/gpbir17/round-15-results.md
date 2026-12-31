@@ -2,7 +2,6 @@
 id: f7bak59f
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-08-13'
 column_slug: null

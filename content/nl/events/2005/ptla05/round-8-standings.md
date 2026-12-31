@@ -2,7 +2,6 @@
 id: dma8eg7j
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

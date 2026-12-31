@@ -2,7 +2,6 @@
 id: ba2dc45c
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/01-27-worldwake-prereleases-launch-parties-delayed-in-china
 title: Worldwake Prereleases, Launch Parties Delayed in China
 published: '2010-01-27'
 column_slug: magiconline

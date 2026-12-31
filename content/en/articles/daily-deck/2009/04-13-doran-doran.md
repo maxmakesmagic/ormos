@@ -2,7 +2,6 @@
 id: 6a3zfjyh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-13-doran-doran
 title: Doran Doran
 published: '2009-04-13'
 column_slug: daily-deck

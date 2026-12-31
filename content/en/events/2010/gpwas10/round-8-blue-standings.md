@@ -2,7 +2,6 @@
 id: yekbwsg2
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-8-blue-standings
 title: Round 8 Blue Standings
 published: '2010-05-22'
 column_slug: null

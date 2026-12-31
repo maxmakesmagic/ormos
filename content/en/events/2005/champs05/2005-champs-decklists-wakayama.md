@@ -2,7 +2,6 @@
 id: ay2yrg8y
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-wakayama
 title: '2005 Champs Decklists: Wakayama'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2wtg42dq
 kind: event
 lang: nl
-path: /nl/events/2012/gptor12/grand-prix-toronto-round-1-pairings
 title: Grand Prix Toronto Round 1 Pairings
 published: '2012-12-08'
 column_slug: null

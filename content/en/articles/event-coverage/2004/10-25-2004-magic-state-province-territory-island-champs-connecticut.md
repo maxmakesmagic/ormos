@@ -2,7 +2,6 @@
 id: j7amstft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-magic-state-province-territory-island-champs-connecticut
 title: '2004 Magic State/Province/ Territory/Island Champs: Connecticut'
 published: '2004-10-25'
 column_slug: event-coverage

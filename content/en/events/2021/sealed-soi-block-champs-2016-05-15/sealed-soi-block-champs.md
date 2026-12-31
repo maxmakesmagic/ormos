@@ -2,7 +2,6 @@
 id: gnehp4xw
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champs-2016-05-15/sealed-soi-block-champs
 title: Sealed SOI Block Champs
 published: '2016-05-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0ec0gg7q
 kind: event
 lang: en
-path: /en/events/2022/competitive-commander-constructed-league-2018-05-27/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2018-05-27'
 column_slug: null

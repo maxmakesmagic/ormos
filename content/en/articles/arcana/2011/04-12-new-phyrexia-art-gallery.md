@@ -2,7 +2,6 @@
 id: 32q1cabe
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-12-new-phyrexia-art-gallery
 title: New Phyrexia Art Gallery
 published: '2011-04-12'
 column_slug: arcana

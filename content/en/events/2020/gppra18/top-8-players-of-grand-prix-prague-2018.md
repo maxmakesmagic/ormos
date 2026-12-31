@@ -2,7 +2,6 @@
 id: bgdftswr
 kind: event
 lang: en
-path: /en/events/2020/gppra18/top-8-players-of-grand-prix-prague-2018
 title: Top 8 Players of Grand Prix Prague 2018
 published: '2018-08-26'
 column_slug: null

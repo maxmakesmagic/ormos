@@ -2,7 +2,6 @@
 id: q83xv2zk
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-12-09'
 column_slug: null

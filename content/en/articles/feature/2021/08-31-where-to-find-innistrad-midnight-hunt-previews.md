@@ -2,7 +2,6 @@
 id: j4zzj3d2
 kind: article
 lang: en
-path: /en/articles/feature/2021/08-31-where-to-find-innistrad-midnight-hunt-previews
 title: 'Where to Find Innistrad: Midnight Hunt Previews'
 published: '2021-08-31'
 column_slug: feature

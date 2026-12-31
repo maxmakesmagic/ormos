@@ -2,7 +2,6 @@
 id: 2sj3g2x5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-final-match
 title: 'Final Match:'
 published: '2003-12-07'
 column_slug: event-coverage

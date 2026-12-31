@@ -2,7 +2,6 @@
 id: 1adejp3f
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-20-december-20-2010-dci-banned-restricted-list-announcement
 title: December 20 2010 DCI Banned & Restricted List Announcement
 published: '2010-12-20'
 column_slug: feature

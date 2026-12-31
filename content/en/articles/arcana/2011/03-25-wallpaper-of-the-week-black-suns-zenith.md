@@ -2,7 +2,6 @@
 id: d4k8qt3z
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-25-wallpaper-of-the-week-black-suns-zenith
 title: 'Wallpaper of the Week: Black Sun''s Zenith'
 published: '2011-03-25'
 column_slug: arcana

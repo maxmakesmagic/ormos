@@ -2,7 +2,6 @@
 id: be35s02d
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/08-06-round-8-results
 title: Round 8 Results
 published: '2005-08-06'
 column_slug: event-coverage

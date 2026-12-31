@@ -2,7 +2,6 @@
 id: gkkmq8j1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-12-price-of-progress-playing-by-the-rules-part-1
 title: 'Price of Progress: Playing by the Rules, Part 1'
 published: '2012-11-12'
 column_slug: makingmagic

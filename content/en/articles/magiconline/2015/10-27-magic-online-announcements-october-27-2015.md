@@ -2,7 +2,6 @@
 id: txz2bcpq
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-27-magic-online-announcements-october-27-2015
 title: Magic Online Announcements October 27, 2015
 published: '2015-10-27'
 column_slug: magiconline

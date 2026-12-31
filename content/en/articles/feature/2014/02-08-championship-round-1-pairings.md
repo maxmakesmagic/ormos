@@ -2,7 +2,6 @@
 id: 3vj8tr98
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-1-pairings
 title: Championship Round 1 Pairings
 published: '2014-02-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e3d07qzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-feature-match-bram-snepvangers-the-netherlands-vs-benedikt-klauser
 title: 'Finals Feature Match: Bram Snepvangers (The Netherlands) vs. Benedikt Klauser
   (Austria)'
 published: '2015-12-16'

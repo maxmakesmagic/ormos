@@ -2,7 +2,6 @@
 id: me9ye8ma
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-quarterfinal-vs-2
 title: 'Quarterfinal: 森勝洋 vs 山田屋耕平'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7j74w00b
 kind: event
 lang: en
-path: /en/events/2010/ptams10/feature-finding-the-red-deck
 title: 'Feature: Finding the Red Deck'
 published: '2010-09-04'
 column_slug: null

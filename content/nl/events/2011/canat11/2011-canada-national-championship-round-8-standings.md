@@ -2,7 +2,6 @@
 id: xhhgqq40
 kind: event
 lang: nl
-path: /nl/events/2011/canat11/2011-canada-national-championship-round-8-standings
 title: 2011 Canada National Championship - Round 8 Standings
 published: '2011-08-21'
 column_slug: null

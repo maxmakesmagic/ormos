@@ -2,7 +2,6 @@
 id: cgw8b437
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-06-18'
 column_slug: event-coverage

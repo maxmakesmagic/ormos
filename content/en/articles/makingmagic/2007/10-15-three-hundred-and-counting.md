@@ -2,7 +2,6 @@
 id: tmwtd2qa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/10-15-three-hundred-and-counting
 title: Three Hundred and Counting
 published: '2007-10-15'
 column_slug: makingmagic

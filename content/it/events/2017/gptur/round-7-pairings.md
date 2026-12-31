@@ -2,7 +2,6 @@
 id: pt2y22w0
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-09-02'
 column_slug: null

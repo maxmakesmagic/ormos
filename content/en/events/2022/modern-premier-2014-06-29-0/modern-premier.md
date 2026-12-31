@@ -2,7 +2,6 @@
 id: jmk7w38z
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2014-06-29-0/modern-premier
 title: Modern Premier
 published: '2014-06-29'
 column_slug: null

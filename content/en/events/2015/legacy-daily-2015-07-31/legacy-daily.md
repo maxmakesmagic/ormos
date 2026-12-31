@@ -2,7 +2,6 @@
 id: 02rp7qbb
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-07-31/legacy-daily
 title: Legacy Daily
 published: '2015-07-31'
 column_slug: null

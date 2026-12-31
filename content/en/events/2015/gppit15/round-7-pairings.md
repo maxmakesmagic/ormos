@@ -2,7 +2,6 @@
 id: fyzkhvsj
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-11-21'
 column_slug: null

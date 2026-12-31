@@ -2,7 +2,6 @@
 id: 2ya8ze60
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/feature
 title: 'Feature:'
 published: null
 column_slug: null

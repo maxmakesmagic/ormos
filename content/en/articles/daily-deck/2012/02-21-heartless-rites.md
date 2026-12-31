@@ -2,7 +2,6 @@
 id: 7bnty74b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-21-heartless-rites
 title: Heartless Rites
 published: '2012-02-21'
 column_slug: daily-deck

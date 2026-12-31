@@ -2,7 +2,6 @@
 id: vwca5zek
 kind: deck
 lang: en
-path: /en/decks/mol408877-vwca5zek
 title: Magic Online Premier Event Top 8 Decklists (mol408877)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: r4dqbqzd
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-12-standings
 title: Round 12 Standings
 published: '2018-08-24'
 column_slug: null

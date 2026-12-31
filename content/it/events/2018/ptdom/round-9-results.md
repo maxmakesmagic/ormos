@@ -2,7 +2,6 @@
 id: 4e11tfh8
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-9-results
 title: Round 9 Results
 published: '2018-05-30'
 column_slug: null

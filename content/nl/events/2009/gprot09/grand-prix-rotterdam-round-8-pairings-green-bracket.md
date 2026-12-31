@@ -2,7 +2,6 @@
 id: gpgjens4
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-8-pairings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 8 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

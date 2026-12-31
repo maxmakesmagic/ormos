@@ -2,7 +2,6 @@
 id: 081wbzn4
 kind: event
 lang: en
-path: /en/events/2007/yokohama07/pro-touryokohama-2007
 title: Pro Tour–Yokohama 2007
 published: null
 column_slug: null

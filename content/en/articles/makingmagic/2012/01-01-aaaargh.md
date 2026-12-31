@@ -2,7 +2,6 @@
 id: j8k9ec0s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-01-aaaargh
 title: Aaaargh!!!
 published: '2012-01-01'
 column_slug: makingmagic

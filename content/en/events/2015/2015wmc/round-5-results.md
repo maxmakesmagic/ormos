@@ -2,7 +2,6 @@
 id: 9mf8kx0m
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-12-12'
 column_slug: null

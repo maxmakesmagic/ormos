@@ -2,7 +2,6 @@
 id: svvsnzkx
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-31-buy-a-magic-the-gathering-core-game-and-get-a-free-8th-edition-booster
 title: 'Buy a Magic: The Gathering Core Game and get a free 8th Edition Booster'
 published: '2003-07-31'
 column_slug: feature

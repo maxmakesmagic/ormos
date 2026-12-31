@@ -2,7 +2,6 @@
 id: 5x3m3vy1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-13-vs-gadiel-szleifer
 title: 'Round 13: 浅原 晃(神奈川) vs. Gadiel Szleifer(アメリカ)'
 published: '2005-12-01'
 column_slug: event-coverage

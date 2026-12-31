@@ -2,7 +2,6 @@
 id: 54p1fhvk
 kind: event
 lang: es
-path: /es/articles/event-coverage/2014/03-15-grand-prix-buenos-aires-coverage-round-3-results
 title: Grand Prix Buenos Aires Coverage Round 3 Results
 published: '2014-03-15'
 column_slug: event-coverage

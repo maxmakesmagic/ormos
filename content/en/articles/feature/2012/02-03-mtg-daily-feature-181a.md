@@ -2,7 +2,6 @@
 id: rqjpgjyw
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-03-mtg-daily-feature-181a
 title: mtg_daily_feature_181a
 published: '2012-02-03'
 column_slug: feature

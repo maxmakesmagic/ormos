@@ -2,7 +2,6 @@
 id: nf5dbh24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-8-here-comes-the-land-flood-antonino-de-rosa-vs-craig-krempels
 title: 'Round 8: Here Comes the Land Flood: Antonino De Rosa vs. Craig Krempels'
 published: '2005-08-13'
 column_slug: event-coverage

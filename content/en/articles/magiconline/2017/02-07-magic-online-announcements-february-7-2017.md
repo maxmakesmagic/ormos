@@ -2,7 +2,6 @@
 id: cc42vja0
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-07-magic-online-announcements-february-7-2017
 title: Magic Online Announcements February 7, 2017
 published: '2017-02-07'
 column_slug: magiconline

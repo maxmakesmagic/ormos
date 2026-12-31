@@ -2,7 +2,6 @@
 id: q9ekv3rq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-2002-grand-prix-reims-player-list
 title: 2002 Grand Prix Reims Player List
 published: '2002-11-30'
 column_slug: event-coverage

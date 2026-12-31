@@ -2,7 +2,6 @@
 id: 4cyh592y
 kind: deck
 lang: en
-path: /en/decks/grand-prix-detroit-finals-decklists-4cyh592y
 title: Grand Prix Detroit Finals Decklists
 published: 2015-08-17
 event_code: null

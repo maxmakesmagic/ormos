@@ -2,7 +2,6 @@
 id: q5mnw58t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/10-21-original-mtenda-lion
 title: Original Mtenda Lion
 published: '2005-10-21'
 column_slug: theweekthatwas

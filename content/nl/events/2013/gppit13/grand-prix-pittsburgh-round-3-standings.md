@@ -2,7 +2,6 @@
 id: ew38sswh
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-3-standings
 title: Grand Prix Pittsburgh Round 3 Standings
 published: '2013-03-23'
 column_slug: null

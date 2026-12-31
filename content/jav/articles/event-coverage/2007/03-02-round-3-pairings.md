@@ -2,7 +2,6 @@
 id: cr1absh2
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-02-round-3-pairings
 title: Round 3 Pairings
 published: '2007-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: keg9rg38
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-01-turbo-ogre-control
 title: Turbo Ogre Control
 published: '2009-04-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 3ghzy2dy
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-three-jarron-puszet-vs-ben-seck
 title: 'Feature Match Round Three: Jarron Puszet vs Ben Seck'
 published: null
 column_slug: null

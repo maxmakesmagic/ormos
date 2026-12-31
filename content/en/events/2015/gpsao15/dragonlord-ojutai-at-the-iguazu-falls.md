@@ -2,7 +2,6 @@
 id: 4k161xqx
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/dragonlord-ojutai-at-the-iguazu-falls
 title: Dragonlord Ojutai at the Iguazu Falls
 published: '2015-05-02'
 column_slug: null

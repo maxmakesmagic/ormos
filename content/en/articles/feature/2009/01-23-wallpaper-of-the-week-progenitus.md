@@ -2,7 +2,6 @@
 id: b4qv76vx
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-23-wallpaper-of-the-week-progenitus
 title: 'Wallpaper of the Week: Progenitus'
 published: '2009-01-23'
 column_slug: feature

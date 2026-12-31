@@ -2,7 +2,6 @@
 id: 9t8btex9
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/on-the-bubble
 title: ON THE BUBBLE
 published: '2014-07-27'
 column_slug: null

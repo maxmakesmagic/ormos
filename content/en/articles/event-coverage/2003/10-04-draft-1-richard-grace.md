@@ -2,7 +2,6 @@
 id: kp8zgmge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-draft-1-richard-grace
 title: 'Draft 1: Richard Grace'
 published: '2003-10-04'
 column_slug: event-coverage

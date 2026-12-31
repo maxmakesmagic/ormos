@@ -2,7 +2,6 @@
 id: dvd2p3c1
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-8-results
 title: Round 8 Results
 published: '2018-01-25'
 column_slug: null

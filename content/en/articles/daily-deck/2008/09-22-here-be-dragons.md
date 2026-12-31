@@ -2,7 +2,6 @@
 id: xwgy33ha
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-22-here-be-dragons
 title: Here Be Dragons!
 published: '2008-09-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 7q6aqfp0
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-07-grand-prixathens
 title: Grand Prix–Athens
 published: '2006-08-07'
 column_slug: feature

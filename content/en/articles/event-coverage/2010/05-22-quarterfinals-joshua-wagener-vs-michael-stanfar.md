@@ -2,7 +2,6 @@
 id: ekhcq0vn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-quarterfinals-joshua-wagener-vs-michael-stanfar
 title: 'Quarterfinals: Joshua Wagener vs. Michael Stanfar'
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y0w7p8h9
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-06-07'
 column_slug: null

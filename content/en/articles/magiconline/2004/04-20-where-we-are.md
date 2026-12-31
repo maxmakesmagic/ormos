@@ -2,7 +2,6 @@
 id: 2qznjj5y
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/04-20-where-we-are
 title: Where We Are
 published: '2004-04-20'
 column_slug: magiconline

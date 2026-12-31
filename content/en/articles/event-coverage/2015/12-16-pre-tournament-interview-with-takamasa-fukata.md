@@ -2,7 +2,6 @@
 id: 5pwh2vv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-pre-tournament-interview-with-takamasa-fukata
 title: Pre-Tournament Interview with Takamasa Fukata
 published: '2015-12-16'
 column_slug: event-coverage

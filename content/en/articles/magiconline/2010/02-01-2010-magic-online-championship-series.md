@@ -2,7 +2,6 @@
 id: d5h0g0sk
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/02-01-2010-magic-online-championship-series
 title: 2010 Magic Online Championship Series
 published: '2010-02-01'
 column_slug: magiconline

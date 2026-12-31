@@ -2,7 +2,6 @@
 id: x2zcq2fh
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: '2011-11-17'
 column_slug: null

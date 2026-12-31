@@ -2,7 +2,6 @@
 id: nhpq70vf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-round-7-standings
 title: Round 7 Standings
 published: '2004-05-12'
 column_slug: event-coverage

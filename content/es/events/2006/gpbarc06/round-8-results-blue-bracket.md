@@ -2,7 +2,6 @@
 id: 806x3a1p
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-8-results-blue-bracket
 title: Round 8 Results (Blue Bracket)
 published: null
 column_slug: null

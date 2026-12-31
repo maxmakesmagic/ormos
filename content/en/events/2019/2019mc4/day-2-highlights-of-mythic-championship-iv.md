@@ -2,7 +2,6 @@
 id: zjahcrwc
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/day-2-highlights-of-mythic-championship-iv
 title: Day 2 Highlights of Mythic Championship IV
 published: '2019-07-27'
 column_slug: null

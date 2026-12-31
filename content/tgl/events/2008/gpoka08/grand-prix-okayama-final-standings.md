@@ -2,7 +2,6 @@
 id: 5ya372dp
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/grand-prix-okayama-final-standings
 title: Grand Prix Okayama Final Standings
 published: '2008-11-21'
 column_slug: null

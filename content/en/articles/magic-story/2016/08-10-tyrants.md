@@ -2,7 +2,6 @@
 id: xcv1dt68
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-10-tyrants
 title: Tyrants
 published: '2016-08-10'
 column_slug: magic-story

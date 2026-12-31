@@ -2,7 +2,6 @@
 id: ffjpxgg7
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-8-pairings-green-bracket
 title: 'Grand-Prix Barcelona: Round 8 Pairings (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

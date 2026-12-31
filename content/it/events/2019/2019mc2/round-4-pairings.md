@@ -2,7 +2,6 @@
 id: 96r2kbk8
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-4-pairings
 title: Round 4 Pairings
 published: '2019-04-24'
 column_slug: null

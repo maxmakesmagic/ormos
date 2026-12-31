@@ -2,7 +2,6 @@
 id: m284mete
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-11-21/legacy-daily
 title: Legacy Daily
 published: '2015-11-21'
 column_slug: null

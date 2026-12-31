@@ -2,7 +2,6 @@
 id: s301mwkp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-3-the-rock-and-his-dragoncon-vs-huey-brock-and-linde
 title: 'Round 3: The Rock and his DragonCon vs. Huey Brock and Linde'
 published: '2002-09-27'
 column_slug: event-coverage

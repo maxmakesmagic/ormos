@@ -2,7 +2,6 @@
 id: gn6hxv55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-5-pairings
 title: Round 5 Pairings
 published: '2006-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jgq00wfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-9-ed-fear-v-dave-williams
 title: 'Round 9: Ed Fear v. Dave Williams'
 published: '2002-11-24'
 column_slug: event-coverage

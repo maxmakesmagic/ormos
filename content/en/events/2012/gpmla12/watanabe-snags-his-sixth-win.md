@@ -2,7 +2,6 @@
 id: dknqqc5t
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/watanabe-snags-his-sixth-win
 title: Watanabe Snags His Sixth Win
 published: '2012-06-16'
 column_slug: null

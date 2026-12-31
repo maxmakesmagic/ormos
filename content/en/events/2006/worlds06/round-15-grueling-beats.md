@@ -2,7 +2,6 @@
 id: agr62qbt
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-15-grueling-beats
 title: 'Round 15: Grueling Beats'
 published: null
 column_slug: null

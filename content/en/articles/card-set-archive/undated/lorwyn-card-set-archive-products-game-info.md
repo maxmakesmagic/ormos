@@ -2,7 +2,6 @@
 id: 7xvqxnc5
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/lorwyn-card-set-archive-products-game-info
 title: LORWYN - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

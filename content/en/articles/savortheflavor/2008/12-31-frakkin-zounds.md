@@ -2,7 +2,6 @@
 id: hch0dcdz
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/12-31-frakkin-zounds
 title: Frakkin' Zounds
 published: '2008-12-31'
 column_slug: savortheflavor

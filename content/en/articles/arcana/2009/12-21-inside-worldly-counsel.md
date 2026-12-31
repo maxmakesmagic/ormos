@@ -2,7 +2,6 @@
 id: m9nmends
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-21-inside-worldly-counsel
 title: Inside Worldly Counsel
 published: '2009-12-21'
 column_slug: arcana

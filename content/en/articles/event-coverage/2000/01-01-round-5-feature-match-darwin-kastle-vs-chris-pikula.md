@@ -2,7 +2,6 @@
 id: crb8p28e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-darwin-kastle-vs-chris-pikula
 title: 'Round 5 Feature Match: Darwin Kastle vs. Chris Pikula'
 published: '2000-01-01'
 column_slug: event-coverage

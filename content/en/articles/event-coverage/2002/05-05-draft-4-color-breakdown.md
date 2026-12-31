@@ -2,7 +2,6 @@
 id: vdjv7bas
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-draft-4-color-breakdown
 title: Draft 4 Color Breakdown
 published: '2002-05-05'
 column_slug: event-coverage

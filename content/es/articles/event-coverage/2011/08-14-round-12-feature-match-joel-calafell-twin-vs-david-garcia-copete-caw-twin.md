@@ -2,7 +2,6 @@
 id: vxxhf29c
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-14-round-12-feature-match-joel-calafell-twin-vs-david-garcia-copete-caw-twin
 title: 'Round 12: Feature Match - Joel Calafell (Twin) vs. David García Copete (Caw-Twin)'
 published: '2011-08-14'
 column_slug: event-coverage

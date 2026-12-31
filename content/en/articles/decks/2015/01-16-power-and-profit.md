@@ -2,7 +2,6 @@
 id: ngkexxzf
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-16-power-and-profit
 title: POWER AND PROFIT
 published: '2015-01-16'
 column_slug: decks

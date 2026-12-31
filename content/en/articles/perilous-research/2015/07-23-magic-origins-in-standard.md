@@ -2,7 +2,6 @@
 id: mq4m2rh4
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/07-23-magic-origins-in-standard
 title: Magic Origins in Standard
 published: '2015-07-23'
 column_slug: perilous-research

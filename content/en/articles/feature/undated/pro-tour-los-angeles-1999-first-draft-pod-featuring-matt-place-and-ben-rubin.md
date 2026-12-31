@@ -2,7 +2,6 @@
 id: 53k1xr6k
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-1999-first-draft-pod-featuring-matt-place-and-ben-rubin
 title: 'Pro Tour-Los Angeles 1999 First Draft Pod: Featuring Matt Place and Ben Rubin'
 published: null
 column_slug: feature

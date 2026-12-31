@@ -2,7 +2,6 @@
 id: ewax854a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sao-paulo-2016
 title: GRAND PRIX SÃO PAULO 2016
 published: null
 column_slug: event-coverage

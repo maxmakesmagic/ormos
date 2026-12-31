@@ -2,7 +2,6 @@
 id: jqkka6q8
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-02-21/standard-challenge
 title: Standard Challenge
 published: '2021-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m6zvrstv
 kind: article
 lang: en
-path: /en/articles/announcements/2017/11-07-exploring-the-decklists-of-explorers-of-ixalan
 title: Exploring the Decklists of Explorers of Ixalan
 published: '2017-11-07'
 column_slug: announcements

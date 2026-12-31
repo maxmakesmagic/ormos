@@ -2,7 +2,6 @@
 id: y125jry9
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-22-on-the-mirrodin-site-october-16-22
 title: 'On the Mirrodin Site: October 16-22'
 published: '2010-10-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a8g5xzcd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gateway-vs-william-baby-huey-jensen
 title: 'Gateway 準決勝: 石田格 vs. William "Baby Huey" Jensen'
 published: null
 column_slug: event-coverage

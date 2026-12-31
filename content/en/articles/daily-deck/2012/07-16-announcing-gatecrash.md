@@ -2,7 +2,6 @@
 id: 1k8p64n8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-16-announcing-gatecrash
 title: Announcing Gatecrash
 published: '2012-07-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: mqne90xd
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/03-18-rock-the-dragons
 title: Rock the Dragons
 published: '2015-03-18'
 column_slug: organized-play

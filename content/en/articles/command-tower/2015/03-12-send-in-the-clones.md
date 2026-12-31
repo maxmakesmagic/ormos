@@ -2,7 +2,6 @@
 id: zz0wz9hp
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/03-12-send-in-the-clones
 title: Send In The Clones
 published: '2015-03-12'
 column_slug: command-tower

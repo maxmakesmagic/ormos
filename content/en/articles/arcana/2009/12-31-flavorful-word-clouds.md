@@ -2,7 +2,6 @@
 id: r1dym0ph
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-31-flavorful-word-clouds
 title: Flavorful Word Clouds
 published: '2009-12-31'
 column_slug: arcana

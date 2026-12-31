@@ -2,7 +2,6 @@
 id: 4e1y5834
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-2-christoph-lippert-vs-alexander-witt
 title: 'Round 2: Christoph Lippert vs. Alexander Witt'
 published: '2002-06-28'
 column_slug: event-coverage

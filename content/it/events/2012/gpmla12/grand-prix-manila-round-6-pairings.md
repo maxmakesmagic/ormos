@@ -2,7 +2,6 @@
 id: 4xg8vrka
 kind: event
 lang: it
-path: /it/events/2012/gpmla12/grand-prix-manila-round-6-pairings
 title: Grand Prix Manila Round 6 Pairings
 published: '2012-06-16'
 column_slug: null

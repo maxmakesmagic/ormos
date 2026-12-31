@@ -2,7 +2,6 @@
 id: g7q1dq05
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/08-25-mtg-arena-announcements-august-25-2021
 title: MTG Arena Announcements, August 25, 2021
 published: '2021-08-25'
 column_slug: mtg-arena

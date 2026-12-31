@@ -2,7 +2,6 @@
 id: t9qdmagh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-grand-prix-boston-day-2-coverage
 title: Grand Prix Boston Day 2 Coverage
 published: '2012-08-26'
 column_slug: event-coverage

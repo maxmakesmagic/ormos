@@ -2,7 +2,6 @@
 id: fg07eyx2
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/jeskai-harbinger-with-gerry-thompson
 title: Jeskai Harbinger with Gerry Thompson
 published: '2016-05-22'
 column_slug: null

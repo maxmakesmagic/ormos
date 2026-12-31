@@ -2,7 +2,6 @@
 id: qy8ks384
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-17-tomorrow-magic-the-gathering-tactics
 title: 'Tomorrow: Magic: The Gathering Tactics!'
 published: '2011-01-17'
 column_slug: arcana

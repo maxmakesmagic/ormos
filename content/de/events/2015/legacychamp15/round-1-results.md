@@ -2,7 +2,6 @@
 id: bb85zjne
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-08-22'
 column_slug: null

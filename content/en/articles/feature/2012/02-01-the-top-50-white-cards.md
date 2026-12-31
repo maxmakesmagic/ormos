@@ -2,7 +2,6 @@
 id: 33res6ss
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-the-top-50-white-cards
 title: The Top 50 White Cards
 published: '2012-02-01'
 column_slug: feature

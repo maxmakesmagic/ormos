@@ -2,7 +2,6 @@
 id: 8rycbwe1
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-2-results-white
 title: ROUND 2 RESULTS - WHITE
 published: '2014-07-26'
 column_slug: null

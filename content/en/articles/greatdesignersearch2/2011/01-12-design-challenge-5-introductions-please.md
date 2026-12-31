@@ -2,7 +2,6 @@
 id: z098hzv7
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/01-12-design-challenge-5-introductions-please
 title: 'Design Challenge #5: "Introductions Please"'
 published: '2011-01-12'
 column_slug: greatdesignersearch2

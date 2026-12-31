@@ -2,7 +2,6 @@
 id: 4vzd1f3h
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-03-18'
 column_slug: null

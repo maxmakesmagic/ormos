@@ -2,7 +2,6 @@
 id: 6mbyp015
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/semifinals-olivier-ruel-vs-jelger-wiegersma
 title: 'Semifinals: Olivier Ruel vs. Jelger Wiegersma'
 published: null
 column_slug: null

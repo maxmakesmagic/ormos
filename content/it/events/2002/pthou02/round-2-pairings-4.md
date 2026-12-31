@@ -2,7 +2,6 @@
 id: 89vaamwp
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-2-pairings-4
 title: Round 2 Pairings
 published: null
 column_slug: null

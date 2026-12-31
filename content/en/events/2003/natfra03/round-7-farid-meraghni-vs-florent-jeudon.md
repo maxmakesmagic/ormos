@@ -2,7 +2,6 @@
 id: xtmmdyyg
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-7-farid-meraghni-vs-florent-jeudon
 title: 'Round 7: Farid Meraghni vs. Florent Jeudon'
 published: null
 column_slug: null

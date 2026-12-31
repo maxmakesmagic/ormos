@@ -2,7 +2,6 @@
 id: nk36es76
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-19-kaladesh-prerelease-primer
 title: Kaladesh Prerelease Primer
 published: '2016-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b6e7nad6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/06-29-know-everything
 title: Know Everything
 published: '2012-06-29'
 column_slug: latestdevelopments

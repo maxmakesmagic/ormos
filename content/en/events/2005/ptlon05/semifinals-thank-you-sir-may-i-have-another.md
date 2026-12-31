@@ -2,7 +2,6 @@
 id: vpkzv8hv
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/semifinals-thank-you-sir-may-i-have-another
 title: 'Semifinals: Thank You, Sir…May I Have Another?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: en7v0pyk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/02-04-the-first-days-of-the-conflux
 title: The First Days of the Conflux
 published: '2009-02-04'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: ykkx46j1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-04-friday-night-countdown-pro-tour-born-of-the-gods
 title: 'Friday Night Countdown: Pro Tour Born of the Gods'
 published: '2014-03-04'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: y8ed1f6j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-semifinals-josh-wagener-vs-brad-nelson
 title: 'Semifinals: Josh Wagener vs Brad Nelson'
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t91b4j8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-chiba-shi-min-kaikan-chiba-japan
 title: 'Rise of the Eldrazi Game Day: Chiba Shi-min Kaikan, Chiba, Japan'
 published: '2010-05-26'
 column_slug: event-coverage

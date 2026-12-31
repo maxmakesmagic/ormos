@@ -2,7 +2,6 @@
 id: mrtaqyp9
 kind: event
 lang: ja
-path: /ja/events/2012/gpyok12jp/mrtaqyp9
 title: グランプリ横浜、 押し寄せるプレイヤーと会場風景
 published: null
 column_slug: null

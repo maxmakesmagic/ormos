@@ -2,7 +2,6 @@
 id: t5a8hp90
 kind: event
 lang: en
-path: /en/events/2012/sandiego13/grand-prix-san-diego-event-information
 title: Grand Prix San Diego Event Information
 published: null
 column_slug: null

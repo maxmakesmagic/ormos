@@ -2,7 +2,6 @@
 id: a88vrag1
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/green-bracket-round-8-pairings
 title: GREEN BRACKET ROUND 8 PAIRINGS
 published: '2010-11-20'
 column_slug: null

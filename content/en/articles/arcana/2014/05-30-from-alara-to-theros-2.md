@@ -2,7 +2,6 @@
 id: pkwsxyg5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-30-from-alara-to-theros-2
 title: From Alara to Theros
 published: '2014-05-30'
 column_slug: arcana

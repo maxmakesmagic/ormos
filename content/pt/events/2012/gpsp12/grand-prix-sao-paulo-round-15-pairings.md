@@ -2,7 +2,6 @@
 id: dvad19jy
 kind: event
 lang: pt
-path: /pt/events/2012/gpsp12/grand-prix-sao-paulo-round-15-pairings
 title: Grand Prix São Paulo Round 15 Pairings
 published: '2012-07-22'
 column_slug: null

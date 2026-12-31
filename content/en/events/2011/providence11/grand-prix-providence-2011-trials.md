@@ -2,7 +2,6 @@
 id: 8b2fa508
 kind: event
 lang: en
-path: /en/events/2011/providence11/grand-prix-providence-2011-trials
 title: Grand Prix Providence 2011 Trials
 published: null
 column_slug: null

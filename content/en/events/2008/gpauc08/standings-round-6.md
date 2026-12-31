@@ -2,7 +2,6 @@
 id: a20a854e
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-6
 title: Standings Round 6
 published: '2008-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5pbk6srh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-green-bracket-round-5-results
 title: Grand Prix Amsterdam 2011 Green Bracket Round 5 Results
 published: '2011-10-22'
 column_slug: event-coverage

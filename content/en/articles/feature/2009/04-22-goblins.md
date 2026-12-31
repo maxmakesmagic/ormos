@@ -2,7 +2,6 @@
 id: gzgpfc3y
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-22-goblins
 title: Goblins!
 published: '2009-04-22'
 column_slug: feature

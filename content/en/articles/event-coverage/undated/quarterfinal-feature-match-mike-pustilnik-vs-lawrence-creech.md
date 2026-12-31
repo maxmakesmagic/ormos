@@ -2,7 +2,6 @@
 id: vxcm9j0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-mike-pustilnik-vs-lawrence-creech
 title: 'Quarterfinal Feature Match: Mike Pustilnik vs. Lawrence Creech'
 published: null
 column_slug: event-coverage

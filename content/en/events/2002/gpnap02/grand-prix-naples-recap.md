@@ -2,7 +2,6 @@
 id: z7813z9n
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/grand-prix-naples-recap
 title: Grand Prix Naples Recap
 published: null
 column_slug: null

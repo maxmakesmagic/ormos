@@ -2,7 +2,6 @@
 id: j0pe5bt4
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-11-living-the-suite-life
 title: 'Round 11: Living the Suite Life'
 published: null
 column_slug: null

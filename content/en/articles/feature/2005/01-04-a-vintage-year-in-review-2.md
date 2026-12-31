@@ -2,7 +2,6 @@
 id: dfbzygvs
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-04-a-vintage-year-in-review-2
 title: A Vintage Year in Review
 published: '2005-01-04'
 column_slug: feature

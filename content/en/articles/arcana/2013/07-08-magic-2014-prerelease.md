@@ -2,7 +2,6 @@
 id: 7fewm8qm
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-08-magic-2014-prerelease
 title: Magic 2014 Prerelease!
 published: '2013-07-08'
 column_slug: arcana

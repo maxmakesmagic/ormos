@@ -2,7 +2,6 @@
 id: 8vqv2ma4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/03-20-lord-of-the-guys
 title: Lord of the Guys
 published: '2012-03-20'
 column_slug: seriousfun

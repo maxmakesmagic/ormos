@@ -2,7 +2,6 @@
 id: 6sgws3pj
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-sunday-6-15-p-m-the-pillars-of-vintage
 title: Sunday, 6:15 p.m. – The Pillars of Vintage
 published: '2013-11-03'
 column_slug: feature

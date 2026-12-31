@@ -2,7 +2,6 @@
 id: s980apy1
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-day-2-blog
 title: 2011 Spain National Championship - Day 2 Blog
 published: '2011-08-14'
 column_slug: null

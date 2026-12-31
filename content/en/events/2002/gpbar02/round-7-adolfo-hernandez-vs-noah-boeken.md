@@ -2,7 +2,6 @@
 id: p7pneete
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-7-adolfo-hernandez-vs-noah-boeken
 title: 'Round 7: Adolfo Hernandez vs. Noah Boeken'
 published: null
 column_slug: null

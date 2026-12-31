@@ -2,7 +2,6 @@
 id: dn3md309
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-10
 title: Standings Round 10
 published: '2008-09-13'
 column_slug: null

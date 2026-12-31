@@ -2,7 +2,6 @@
 id: kvndmr0v
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/highlights-from-day-1-grand-prix-montreal-2018
 title: Highlights from Day 1 Grand Prix Montreal 2018
 published: '2018-10-07'
 column_slug: null

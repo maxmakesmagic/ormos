@@ -2,7 +2,6 @@
 id: 8mfs97dk
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-18-announcing-funko-planeswalkers
 title: Announcing Funko Planeswalkers
 published: '2014-02-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4a97tctp
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-06-this-week-in-magic-history-january-31-february-6
 title: 'This Week in Magic History: January 31-February 6'
 published: '2009-02-06'
 column_slug: feature

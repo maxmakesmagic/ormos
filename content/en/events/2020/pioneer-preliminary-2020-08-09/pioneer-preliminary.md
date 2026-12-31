@@ -2,7 +2,6 @@
 id: 265npfgf
 kind: event
 lang: en
-path: /en/events/2020/pioneer-preliminary-2020-08-09/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-08-09'
 column_slug: null

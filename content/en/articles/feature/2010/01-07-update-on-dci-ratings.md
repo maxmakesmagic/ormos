@@ -2,7 +2,6 @@
 id: a3sk1q7x
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-07-update-on-dci-ratings
 title: Update on DCI Ratings
 published: '2010-01-07'
 column_slug: feature

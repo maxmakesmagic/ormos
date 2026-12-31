@@ -2,7 +2,6 @@
 id: 99y2zznw
 kind: deck
 lang: en
-path: /en/decks/9th36th-decklists-99y2zznw
 title: 9th–36th Decklists
 published: 2017-05-28
 event_code: null

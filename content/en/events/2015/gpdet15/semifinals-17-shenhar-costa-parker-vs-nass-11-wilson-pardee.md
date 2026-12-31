@@ -2,7 +2,6 @@
 id: z541na28
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/semifinals-17-shenhar-costa-parker-vs-nass-11-wilson-pardee
 title: Semifinals (17) Shenhar/Costa/Parker vs. Nass/(11) Wilson/Pardee
 published: '2015-08-17'
 column_slug: null

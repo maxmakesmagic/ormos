@@ -2,7 +2,6 @@
 id: gqa5qp2j
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nyz3htkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-results-round-11
 title: Results Round 11
 published: '2012-02-11'
 column_slug: event-coverage

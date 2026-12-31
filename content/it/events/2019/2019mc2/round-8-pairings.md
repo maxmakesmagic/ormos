@@ -2,7 +2,6 @@
 id: 7c289jny
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-8-pairings
 title: Round 8 Pairings
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0a33d88p
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

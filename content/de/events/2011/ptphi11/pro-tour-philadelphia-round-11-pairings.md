@@ -2,7 +2,6 @@
 id: 02r53a7p
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-11-pairings
 title: Pro Tour Philadelphia Round 11 Pairings
 published: '2011-09-03'
 column_slug: null

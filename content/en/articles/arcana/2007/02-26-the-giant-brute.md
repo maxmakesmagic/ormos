@@ -2,7 +2,6 @@
 id: d47jkq7s
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-26-the-giant-brute
 title: The Giant Brute
 published: '2007-02-26'
 column_slug: arcana

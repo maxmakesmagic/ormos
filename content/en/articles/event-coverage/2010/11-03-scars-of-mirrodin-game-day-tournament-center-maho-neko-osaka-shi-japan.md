@@ -2,7 +2,6 @@
 id: s6nwsb1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-tournament-center-maho-neko-osaka-shi-japan
 title: 'Scars of Mirrodin Game Day: Tournament Center Maho Neko, Osaka-shi, Japan'
 published: '2010-11-03'
 column_slug: event-coverage

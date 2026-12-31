@@ -2,7 +2,6 @@
 id: kt4sa8m6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/03-08-card-concept-who-is-this-unsung-hero
 title: 'Card Concept: "Who Is This Unsung Hero?"'
 published: '2006-03-08'
 column_slug: savortheflavor

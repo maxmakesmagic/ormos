@@ -2,7 +2,6 @@
 id: zck274dm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-29-round-4-results
 title: Round 4 Results
 published: '2004-05-29'
 column_slug: event-coverage

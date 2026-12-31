@@ -2,7 +2,6 @@
 id: 2zp5znvx
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-10-feature-match-mike-turian-vs-neil-reeves
 title: Round 10 Feature Match - Mike Turian vs. Neil Reeves
 published: null
 column_slug: null

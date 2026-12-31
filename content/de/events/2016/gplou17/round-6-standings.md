@@ -2,7 +2,6 @@
 id: n8tcrsfh
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-01-07'
 column_slug: null

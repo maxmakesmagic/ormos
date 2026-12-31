@@ -2,7 +2,6 @@
 id: ts2wb908
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-09-29/standard-daily
 title: Standard Daily
 published: '2015-09-29'
 column_slug: null

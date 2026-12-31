@@ -2,7 +2,6 @@
 id: 4twzffkb
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-13-alex-shvartsman-vs-alexander-witt
 title: 'Round 13: Alex Shvartsman vs. Alexander Witt'
 published: null
 column_slug: null

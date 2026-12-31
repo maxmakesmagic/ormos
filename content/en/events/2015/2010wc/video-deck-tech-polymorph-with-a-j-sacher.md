@@ -2,7 +2,6 @@
 id: 0mzegm11
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-deck-tech-polymorph-with-a-j-sacher
 title: 'Video Deck Tech: Polymorph with A.J. Sacher'
 published: '2010-12-11'
 column_slug: null

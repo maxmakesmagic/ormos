@@ -2,7 +2,6 @@
 id: hpahpnn3
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2024/04-05-outlaws-of-thunder-junction-art-cards
 title: Outlaws of Thunder Junction Art Cards
 published: '2024-04-05'
 column_slug: card-image-gallery

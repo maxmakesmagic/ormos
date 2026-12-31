@@ -2,7 +2,6 @@
 id: yq9brfm0
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2016-03-02/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j6t2qxwg
 kind: event
 lang: en
-path: /en/events/2014/gporl14/final-standings
 title: FINAL STANDINGS
 published: '2014-10-06'
 column_slug: null

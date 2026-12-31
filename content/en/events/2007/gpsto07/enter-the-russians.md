@@ -2,7 +2,6 @@
 id: vn9hg082
 kind: event
 lang: en
-path: /en/events/2007/gpsto07/enter-the-russians
 title: Enter the Russians
 published: null
 column_slug: null

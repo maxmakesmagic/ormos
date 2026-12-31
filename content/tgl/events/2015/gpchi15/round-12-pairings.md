@@ -2,7 +2,6 @@
 id: w0re62av
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d0vcmkak
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/05-08-spotlight-cube-series-gwen-dekkers-dekkaru-cube
 title: Spotlight Cube Series – Gwen Dekker's Dekkaru Cube
 published: '2020-05-08'
 column_slug: mtg-arena

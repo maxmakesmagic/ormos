@@ -2,7 +2,6 @@
 id: bf5y63qr
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-9-pairings
 title: Grand Prix Moscow Round 9 Pairings
 published: '2012-09-15'
 column_slug: null

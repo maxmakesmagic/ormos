@@ -2,7 +2,6 @@
 id: 1k1sm1ka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/12-09-grand-prix-milwaukee
 title: Grand Prix Milwaukee
 published: '2016-12-09'
 column_slug: event-coverage

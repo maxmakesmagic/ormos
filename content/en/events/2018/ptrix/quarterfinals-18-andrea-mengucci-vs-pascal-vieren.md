@@ -2,7 +2,6 @@
 id: vvf351gb
 kind: event
 lang: en
-path: /en/events/2018/ptrix/quarterfinals-18-andrea-mengucci-vs-pascal-vieren
 title: 'Quarterfinals: (18) Andrea Mengucci vs. Pascal Vieren'
 published: '2018-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qj0dy7m8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-07-artist-focus-noah-bradley
 title: 'Artist Focus: Noah Bradley'
 published: '2014-03-07'
 column_slug: arcana

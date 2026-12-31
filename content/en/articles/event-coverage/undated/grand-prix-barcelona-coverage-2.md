@@ -2,7 +2,6 @@
 id: xp99nebx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-barcelona-coverage-2
 title: Grand Prix Barcelona Coverage
 published: null
 column_slug: event-coverage

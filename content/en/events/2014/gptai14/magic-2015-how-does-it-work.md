@@ -2,7 +2,6 @@
 id: qrt9w97z
 kind: event
 lang: en
-path: /en/events/2014/gptai14/magic-2015-how-does-it-work
 title: Magic 2015, How Does It Work?
 published: '2014-07-27'
 column_slug: null

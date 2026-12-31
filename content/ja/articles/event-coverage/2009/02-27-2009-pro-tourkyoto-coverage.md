@@ -2,7 +2,6 @@
 id: gtfyptv7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-coverage
 title: 2009 Pro Tour–Kyoto Coverage
 published: '2009-02-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qqwmtse3
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-20-whats-a-kusite
 title: What's a Kusite?
 published: '2008-11-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6had5chp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-semifinals-thomas-kiene-vs-philip-bau
 title: Semifinals - Thomas Kiene vs Philip Bau
 published: '2010-09-12'
 column_slug: event-coverage

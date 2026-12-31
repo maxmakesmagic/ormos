@@ -2,7 +2,6 @@
 id: 8rkz6r9h
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/04-06-ill-take-that
 title: I'll Take That!
 published: '2011-04-06'
 column_slug: buildingonabudget

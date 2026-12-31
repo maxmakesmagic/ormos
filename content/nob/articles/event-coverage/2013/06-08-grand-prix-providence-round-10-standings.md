@@ -2,7 +2,6 @@
 id: h8sr7ax9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-10-standings
 title: Grand Prix Providence Round 10 Standings
 published: '2013-06-08'
 column_slug: event-coverage

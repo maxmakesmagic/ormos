@@ -2,7 +2,6 @@
 id: 3sf6st2x
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/12-05-murders-at-karlov-manor-episode-1-ghosts-of-our-past
 title: 'Murders at Karlov Manor | Episode 1: Ghosts of Our Past'
 published: '2023-12-05'
 column_slug: magic-story

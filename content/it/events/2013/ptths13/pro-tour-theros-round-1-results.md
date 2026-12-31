@@ -2,7 +2,6 @@
 id: 6tbnnhf0
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-round-1-results
 title: Pro Tour Theros Round 1 Results
 published: '2013-10-11'
 column_slug: null

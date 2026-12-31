@@ -2,7 +2,6 @@
 id: rncwwy4c
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-round-15-pairings
 title: Grand Prix Philadelphia Round 15 Pairings
 published: '2012-10-28'
 column_slug: null

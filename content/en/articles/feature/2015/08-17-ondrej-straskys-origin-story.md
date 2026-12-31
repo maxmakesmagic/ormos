@@ -2,7 +2,6 @@
 id: jxza3sdj
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-17-ondrej-straskys-origin-story
 title: Ondřej Stráský's Origin Story
 published: '2015-08-17'
 column_slug: feature

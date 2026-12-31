@@ -2,7 +2,6 @@
 id: 7y5v5mn1
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/journey-into-nyx
 title: JOURNEY INTO NYX
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: jxbawg16
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-10-that-shot-was-one-in-a-million-kid
 title: That Shot Was One in a Million Kid!
 published: '2005-08-10'
 column_slug: feature

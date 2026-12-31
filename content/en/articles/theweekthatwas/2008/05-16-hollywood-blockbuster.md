@@ -2,7 +2,6 @@
 id: 33r5mnhs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/05-16-hollywood-blockbuster
 title: Hollywood Blockbuster
 published: '2008-05-16'
 column_slug: theweekthatwas

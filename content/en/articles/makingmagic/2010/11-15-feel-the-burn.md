@@ -2,7 +2,6 @@
 id: ym4trvcz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/11-15-feel-the-burn
 title: Feel the Burn
 published: '2010-11-15'
 column_slug: makingmagic

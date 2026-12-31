@@ -2,7 +2,6 @@
 id: jedmedx9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-5-jon-finkel-vs-steve-omahoney-schwartz
 title: 'Round 5: Jon Finkel vs. Steve O''Mahoney-Schwartz'
 published: '2002-05-31'
 column_slug: event-coverage

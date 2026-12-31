@@ -2,7 +2,6 @@
 id: a8v8ecsb
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-draft-4-finland-vs-brazil
 title: 'Team Draft 4: Finland vs. Brazil'
 published: null
 column_slug: null

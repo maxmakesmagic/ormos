@@ -2,7 +2,6 @@
 id: rb4624qh
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/10-05-alchemy-dominaria-card-image-gallery
 title: 'Alchemy: Dominaria Card Image Gallery'
 published: '2022-10-05'
 column_slug: card-image-gallery

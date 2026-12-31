@@ -2,7 +2,6 @@
 id: b3dpcdpw
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-memphis-1999day-1-round-7-standings
 title: Grand Prix-Memphis 1999Day 1 Round 7 Standings
 published: '2000-01-01'
 column_slug: feature

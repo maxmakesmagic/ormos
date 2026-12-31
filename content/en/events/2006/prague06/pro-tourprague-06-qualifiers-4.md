@@ -2,7 +2,6 @@
 id: x7yexdzh
 kind: event
 lang: en
-path: /en/events/2006/prague06/pro-tourprague-06-qualifiers-4
 title: Pro Tour–Prague 06 Qualifiers
 published: null
 column_slug: null

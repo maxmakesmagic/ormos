@@ -2,7 +2,6 @@
 id: 6fjyc1s3
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-5-jeff-fung-vs-noah-boeken
 title: 'Round 5: Jeff Fung vs. Noah Boeken'
 published: null
 column_slug: null

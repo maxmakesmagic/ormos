@@ -2,7 +2,6 @@
 id: hzdshrqt
 kind: article
 lang: en
-path: /en/articles/play-design/2019/10-11-m-files-throne-of-eldraine-red-green-and-the-rest
 title: 'M-Files: Throne of Eldraine – Red, Green, and the Rest'
 published: '2019-10-11'
 column_slug: play-design

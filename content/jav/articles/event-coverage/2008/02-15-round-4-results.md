@@ -2,7 +2,6 @@
 id: bynf6zeq
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2008/02-15-round-4-results
 title: Round 4 Results
 published: '2008-02-15'
 column_slug: event-coverage

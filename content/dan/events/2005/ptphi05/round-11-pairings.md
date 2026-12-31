@@ -2,7 +2,6 @@
 id: sxm3zkyr
 kind: event
 lang: dan
-path: /dan/events/2005/ptphi05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

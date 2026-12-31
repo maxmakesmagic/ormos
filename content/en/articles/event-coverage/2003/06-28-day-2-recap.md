@@ -2,7 +2,6 @@
 id: 92maew3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-day-2-recap
 title: Day 2 Recap
 published: '2003-06-28'
 column_slug: event-coverage

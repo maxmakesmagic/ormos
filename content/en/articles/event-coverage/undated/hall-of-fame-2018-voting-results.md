@@ -2,7 +2,6 @@
 id: gnx2g5hy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2018-voting-results
 title: Hall of Fame 2018 Voting Results
 published: null
 column_slug: event-coverage

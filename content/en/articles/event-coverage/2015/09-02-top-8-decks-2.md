@@ -2,7 +2,6 @@
 id: b9tesz7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-decks-2
 title: Top 8 Decks
 published: '2015-09-02'
 column_slug: event-coverage

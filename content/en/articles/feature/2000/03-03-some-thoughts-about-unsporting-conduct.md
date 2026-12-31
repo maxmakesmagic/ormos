@@ -2,7 +2,6 @@
 id: 8yqw2tbn
 kind: article
 lang: en
-path: /en/articles/feature/2000/03-03-some-thoughts-about-unsporting-conduct
 title: Some Thoughts About Unsporting Conduct
 published: '2000-03-03'
 column_slug: feature

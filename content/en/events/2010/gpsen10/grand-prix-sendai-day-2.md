@@ -2,7 +2,6 @@
 id: wtnzznb5
 kind: event
 lang: en
-path: /en/events/2010/gpsen10/grand-prix-sendai-day-2
 title: Grand Prix-Sendai Day 2
 published: '2010-06-04'
 column_slug: null

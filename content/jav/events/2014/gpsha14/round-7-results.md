@@ -2,7 +2,6 @@
 id: rx7xxv2k
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-10-04'
 column_slug: null

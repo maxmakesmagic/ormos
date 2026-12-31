@@ -2,7 +2,6 @@
 id: rra744sa
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-7-standings-blue
 title: Round 7 Standings (Blue)
 published: null
 column_slug: null

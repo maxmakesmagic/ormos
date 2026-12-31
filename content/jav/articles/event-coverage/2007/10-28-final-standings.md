@@ -2,7 +2,6 @@
 id: 2xyrm0kd
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-28-final-standings
 title: Final Standings
 published: '2007-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dtc7dc7t
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-03-a-flavorful-guide-to-the-guilds-of-ravnica
 title: A Flavorful Guide to the Guilds of Ravnica
 published: '2018-10-03'
 column_slug: feature

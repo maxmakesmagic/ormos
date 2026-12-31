@@ -2,7 +2,6 @@
 id: jn9ew9ra
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-4-pairings
 title: Round 4 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

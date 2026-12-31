@@ -2,7 +2,6 @@
 id: cn317s9g
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-26-magic-online-bug-blog-february-26-2015
 title: Magic Online Bug Blog February 26, 2015
 published: '2015-02-26'
 column_slug: magiconline

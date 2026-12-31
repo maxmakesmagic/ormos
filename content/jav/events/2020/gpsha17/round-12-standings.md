@@ -2,7 +2,6 @@
 id: yvygdv85
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-11-12'
 column_slug: null

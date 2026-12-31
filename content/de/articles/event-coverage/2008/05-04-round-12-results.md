@@ -2,7 +2,6 @@
 id: 28mr4sgy
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-12-results
 title: Round 12 Results
 published: '2008-05-04'
 column_slug: event-coverage

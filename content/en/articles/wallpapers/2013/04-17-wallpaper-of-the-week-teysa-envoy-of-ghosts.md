@@ -2,7 +2,6 @@
 id: ay2p7n6p
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/04-17-wallpaper-of-the-week-teysa-envoy-of-ghosts
 title: 'Wallpaper of the Week: Teysa, Envoy of Ghosts'
 published: '2013-04-17'
 column_slug: wallpapers

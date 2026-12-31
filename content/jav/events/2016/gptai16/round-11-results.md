@@ -2,7 +2,6 @@
 id: 254kmb3c
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-06-26'
 column_slug: null

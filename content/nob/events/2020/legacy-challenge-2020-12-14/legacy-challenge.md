@@ -2,7 +2,6 @@
 id: ms0f040y
 kind: event
 lang: nob
-path: /nob/events/2020/legacy-challenge-2020-12-14/legacy-challenge
 title: Legacy Challenge
 published: '2020-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p0t5bww0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-16-results
 title: Grand Prix Providence Round 16 Results
 published: '2013-06-09'
 column_slug: event-coverage

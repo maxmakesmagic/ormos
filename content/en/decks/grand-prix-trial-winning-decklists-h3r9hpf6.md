@@ -2,7 +2,6 @@
 id: h3r9hpf6
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-h3r9hpf6
 title: Grand Prix Trial Winning Decklists
 published: 2016-11-26
 event_code: null

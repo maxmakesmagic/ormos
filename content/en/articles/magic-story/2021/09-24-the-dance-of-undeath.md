@@ -2,7 +2,6 @@
 id: bybmjcjy
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-24-the-dance-of-undeath
 title: The Dance of Undeath
 published: '2021-09-24'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 6epyvr3g
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trials-decklists-6epyvr3g
 title: Grand Prix Trials Decklists
 published: 2015-04-18
 event_code: null

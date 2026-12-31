@@ -2,7 +2,6 @@
 id: cq0jetec
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-tokyo-masters-coverage
 title: 2001 Tokyo Masters Coverage
 published: null
 column_slug: event-coverage

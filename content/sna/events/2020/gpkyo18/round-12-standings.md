@@ -2,7 +2,6 @@
 id: rrqcacfr
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-12-standings
 title: Round 12 Standings
 published: '2018-03-15'
 column_slug: null

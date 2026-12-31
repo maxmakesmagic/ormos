@@ -2,7 +2,6 @@
 id: dcdc5sbr
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-17-stepping-into-the-multiverse-with-magic-legends
 title: 'Stepping into the Multiverse with Magic: Legends'
 published: '2021-03-17'
 column_slug: feature

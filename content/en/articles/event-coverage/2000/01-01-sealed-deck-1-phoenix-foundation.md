@@ -2,7 +2,6 @@
 id: f1j7rcz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sealed-deck-1-phoenix-foundation
 title: 'Sealed Deck #1: Phoenix Foundation'
 published: '2000-01-01'
 column_slug: event-coverage

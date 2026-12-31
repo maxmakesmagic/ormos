@@ -2,7 +2,6 @@
 id: 31pfdpwp
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-08-choosing-your-deck
 title: Choosing Your Deck
 published: '2015-06-08'
 column_slug: feature

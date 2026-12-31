@@ -2,7 +2,6 @@
 id: ty70az72
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-05-23/modern-challenge
 title: Modern Challenge
 published: '2022-05-23'
 column_slug: null

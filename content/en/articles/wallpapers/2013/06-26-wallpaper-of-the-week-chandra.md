@@ -2,7 +2,6 @@
 id: 8e7mt8qn
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/06-26-wallpaper-of-the-week-chandra
 title: 'Wallpaper of the Week: Chandra'
 published: '2013-06-26'
 column_slug: wallpapers

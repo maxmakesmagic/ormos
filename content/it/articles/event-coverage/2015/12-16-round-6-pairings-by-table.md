@@ -2,7 +2,6 @@
 id: ysycknxk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-6-pairings-by-table
 title: Round 6 Pairings (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

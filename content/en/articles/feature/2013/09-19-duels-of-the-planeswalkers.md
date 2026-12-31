@@ -2,7 +2,6 @@
 id: ze51jy13
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-duels-of-the-planeswalkers
 title: Duels of the Planeswalkers
 published: '2013-09-19'
 column_slug: feature

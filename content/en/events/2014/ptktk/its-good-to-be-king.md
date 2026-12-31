@@ -2,7 +2,6 @@
 id: tz5dvdpw
 kind: event
 lang: en
-path: /en/events/2014/ptktk/its-good-to-be-king
 title: IT'S GOOD TO BE KING
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: maaadenk
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-31-modern-horizons-release-notes
 title: Modern Horizons Release Notes
 published: '2019-05-31'
 column_slug: feature

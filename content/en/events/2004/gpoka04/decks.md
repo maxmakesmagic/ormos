@@ -2,7 +2,6 @@
 id: 4b1648cv
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/decks
 title: 'Decks:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cbv4sr2g
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-quarterfinal-2-clyde-martin-vs-auston-tramper
 title: QUARTERFINAL 2 - CLYDE MARTIN VS. AUSTON TRAMPER
 published: '2014-03-23'
 column_slug: feature

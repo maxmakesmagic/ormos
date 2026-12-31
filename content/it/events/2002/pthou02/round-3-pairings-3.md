@@ -2,7 +2,6 @@
 id: 64vncr8r
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-3-pairings-3
 title: Round 3 Pairings
 published: null
 column_slug: null

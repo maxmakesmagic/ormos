@@ -2,7 +2,6 @@
 id: pm4d903w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-top-standard-deck-lists-one-loss-or-fewer
 title: Top Standard Deck Lists (One Loss or Fewer)
 published: '2011-08-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1t20c1kx
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-08-raising-a-new-banner
 title: Raising a New Banner
 published: '2017-10-08'
 column_slug: feature

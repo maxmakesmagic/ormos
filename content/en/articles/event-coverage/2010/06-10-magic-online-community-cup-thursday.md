@@ -2,7 +2,6 @@
 id: ngxrsxfh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-10-magic-online-community-cup-thursday
 title: 'Magic Online Community Cup: Thursday'
 published: '2010-06-10'
 column_slug: event-coverage

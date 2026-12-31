@@ -2,7 +2,6 @@
 id: dmh1bc25
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-draft-2-william-jensen-and-sim-han-how
 title: 'Draft 2: William Jensen and Sim Han How'
 published: '2002-08-15'
 column_slug: event-coverage

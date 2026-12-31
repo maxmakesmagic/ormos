@@ -2,7 +2,6 @@
 id: 030j2cpv
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-03-sketches-harabaz-druid
 title: 'Sketches: Harabaz Druid'
 published: '2010-03-03'
 column_slug: arcana

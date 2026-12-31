@@ -2,7 +2,6 @@
 id: pgg1vc67
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-8-pairings
 title: Japan National Championship Round 8 Pairings
 published: '2011-07-17'
 column_slug: null

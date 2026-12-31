@@ -2,7 +2,6 @@
 id: pv5grcc3
 kind: event
 lang: en
-path: /en/events/2004/gppari04/pinkster-pummels-paris-9
 title: Pinkster Pummels Paris!
 published: null
 column_slug: null

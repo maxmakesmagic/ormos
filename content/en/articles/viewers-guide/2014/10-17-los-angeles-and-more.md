@@ -2,7 +2,6 @@
 id: 0mh03act
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/10-17-los-angeles-and-more
 title: Los Angeles and More
 published: '2014-10-17'
 column_slug: viewers-guide

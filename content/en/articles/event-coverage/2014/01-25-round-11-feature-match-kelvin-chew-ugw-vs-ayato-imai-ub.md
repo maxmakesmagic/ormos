@@ -2,7 +2,6 @@
 id: qmfa80e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-round-11-feature-match-kelvin-chew-ugw-vs-ayato-imai-ub
 title: Round 11 Feature Match – Kelvin Chew (UGW) vs Ayato Imai (UB)
 published: '2014-01-25'
 column_slug: event-coverage

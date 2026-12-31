@@ -2,7 +2,6 @@
 id: ghh21nnj
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-6-standings
 title: Grand Prix Singapore 05 - Round 6 Standings
 published: null
 column_slug: null

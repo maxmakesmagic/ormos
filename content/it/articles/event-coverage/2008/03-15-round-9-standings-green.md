@@ -2,7 +2,6 @@
 id: yjt237p1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-9-standings-green
 title: Round 9 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b5fr84r3
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-7-matt-linde-vs-andy-wolf
 title: 'Round 7: Matt Linde vs. Andy Wolf'
 published: null
 column_slug: null

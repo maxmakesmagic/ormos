@@ -2,7 +2,6 @@
 id: 89stv4e0
 kind: story
 lang: en
-path: /story/planes/tarkirs-past
 title: TARKIR'S PAST
 published: null
 authors: []

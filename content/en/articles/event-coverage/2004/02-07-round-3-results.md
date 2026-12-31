@@ -2,7 +2,6 @@
 id: mfewtt75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-3-results
 title: Round 3 Results
 published: '2004-02-07'
 column_slug: event-coverage

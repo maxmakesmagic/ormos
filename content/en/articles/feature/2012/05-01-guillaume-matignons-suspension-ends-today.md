@@ -2,7 +2,6 @@
 id: xs6xr3sh
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-01-guillaume-matignons-suspension-ends-today
 title: Guillaume Matignon's Suspension Ends Today
 published: '2012-05-01'
 column_slug: feature

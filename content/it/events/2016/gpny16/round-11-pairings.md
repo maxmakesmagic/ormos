@@ -2,7 +2,6 @@
 id: az2b3jhm
 kind: event
 lang: it
-path: /it/events/2016/gpny16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-05-08'
 column_slug: null

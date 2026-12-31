@@ -2,7 +2,6 @@
 id: mfezbfsf
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-okayama-ken
 title: '2004 Champs: Okayama-ken'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d5avkwxc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-30-round-14-feature-match-marcello-calvetto-vs-luca-gaviglio
 title: 'Round 14: Feature Match – Marcello Calvetto vs. Luca Gaviglio'
 published: '2011-07-30'
 column_slug: event-coverage

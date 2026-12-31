@@ -2,7 +2,6 @@
 id: fetwxbcx
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-03-a-brief-history-of-the-modern-banned-list
 title: A Brief History of the Modern Banned List
 published: '2015-02-03'
 column_slug: feature

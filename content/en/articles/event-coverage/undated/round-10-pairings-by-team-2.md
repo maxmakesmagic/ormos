@@ -2,7 +2,6 @@
 id: gf961017
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-pairings-by-team-2
 title: Round 10 Pairings (by Team)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3a44zwn3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-phoenix-foundation-vs-the-brockafellers
 title: '準決勝 チームロチェスター: Phoenix Foundation vs. The Brockafellers'
 published: '2003-09-14'
 column_slug: event-coverage

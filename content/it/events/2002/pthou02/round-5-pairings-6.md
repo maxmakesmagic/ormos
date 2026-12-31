@@ -2,7 +2,6 @@
 id: rd06ga43
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-5-pairings-6
 title: Round 5 Pairings
 published: null
 column_slug: null

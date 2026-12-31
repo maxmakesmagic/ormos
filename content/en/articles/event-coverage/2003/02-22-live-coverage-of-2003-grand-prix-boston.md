@@ -2,7 +2,6 @@
 id: sys0w52w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-live-coverage-of-2003-grand-prix-boston
 title: Live Coverage of 2003 Grand Prix Boston
 published: '2003-02-22'
 column_slug: event-coverage

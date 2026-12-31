@@ -2,7 +2,6 @@
 id: 4zarax8a
 kind: event
 lang: de
-path: /de/events/2015/gpwis15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-10-10'
 column_slug: null

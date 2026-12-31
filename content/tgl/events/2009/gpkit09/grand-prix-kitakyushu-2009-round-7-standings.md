@@ -2,7 +2,6 @@
 id: 5x1x61wy
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-7-standings
 title: 'Grand Prix Kitakyushu 2009: Round 7 Standings'
 published: '2009-10-24'
 column_slug: null

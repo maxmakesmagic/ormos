@@ -2,7 +2,6 @@
 id: zzgxnb0z
 kind: event
 lang: en
-path: /en/events/2013/gpdet13/day-2-coverage-of-grand-prix-detroit
 title: Day 2 Coverage of Grand Prix Detroit
 published: '2013-09-15'
 column_slug: null

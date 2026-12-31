@@ -2,7 +2,6 @@
 id: 7z1519x8
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-5-jens-thoren-vs-carlos-romao
 title: 'Round 5: Jens Thoren vs. Carlos Romao'
 published: null
 column_slug: null

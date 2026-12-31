@@ -2,7 +2,6 @@
 id: 1zy32s49
 kind: event
 lang: en
-path: /en/events/2006/globalprix06/live-coverage-of-global-prix-2006
 title: Live Coverage of Global Prix 2006
 published: null
 column_slug: null

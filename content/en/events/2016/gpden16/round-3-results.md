@@ -2,7 +2,6 @@
 id: 2htvf4xa
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-12-03'
 column_slug: null

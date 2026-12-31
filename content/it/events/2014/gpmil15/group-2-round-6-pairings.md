@@ -2,7 +2,6 @@
 id: bebq7akv
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-6-pairings
 title: GROUP 2, ROUND 6 PAIRINGS
 published: '2014-12-13'
 column_slug: null

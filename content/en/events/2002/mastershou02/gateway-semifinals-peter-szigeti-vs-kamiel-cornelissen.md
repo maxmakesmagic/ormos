@@ -2,7 +2,6 @@
 id: zx1gdavs
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/gateway-semifinals-peter-szigeti-vs-kamiel-cornelissen
 title: 'Gateway Semifinals: Peter Szigeti vs. Kamiel Cornelissen'
 published: null
 column_slug: null

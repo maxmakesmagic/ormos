@@ -2,7 +2,6 @@
 id: pjb8105g
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2018-09-25/pauper-challenge
 title: Pauper Challenge
 published: '2018-09-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3fbsyshy
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/10-02-wallpaper-of-the-week-nylea-god-of-the-hunt
 title: 'Wallpaper of the Week: Nylea, God of the Hunt'
 published: '2013-10-02'
 column_slug: wallpapers

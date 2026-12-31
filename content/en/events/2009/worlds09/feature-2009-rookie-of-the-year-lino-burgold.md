@@ -2,7 +2,6 @@
 id: c3ms9b6r
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-2009-rookie-of-the-year-lino-burgold
 title: 'Feature: 2009 Rookie of the Year Lino Burgold'
 published: '2009-11-22'
 column_slug: null

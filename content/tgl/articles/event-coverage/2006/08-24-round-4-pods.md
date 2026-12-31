@@ -2,7 +2,6 @@
 id: yz0p6e3c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-24-round-4-pods
 title: Round 4 Pods
 published: '2006-08-24'
 column_slug: event-coverage

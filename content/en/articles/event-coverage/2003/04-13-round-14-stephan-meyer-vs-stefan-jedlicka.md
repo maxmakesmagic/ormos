@@ -2,7 +2,6 @@
 id: b15cmkk4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-14-stephan-meyer-vs-stefan-jedlicka
 title: 'Round 14: Stephan Meyer vs. Stefan Jedlicka'
 published: '2003-04-13'
 column_slug: event-coverage

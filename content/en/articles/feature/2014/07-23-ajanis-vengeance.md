@@ -2,7 +2,6 @@
 id: xeqnqpq5
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-23-ajanis-vengeance
 title: Ajani's Vengeance
 published: '2014-07-23'
 column_slug: feature

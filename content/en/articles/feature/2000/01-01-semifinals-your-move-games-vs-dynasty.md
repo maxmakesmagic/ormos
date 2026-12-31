@@ -2,7 +2,6 @@
 id: h1ccx2hz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-your-move-games-vs-dynasty
 title: 'Semifinals: Your Move Games vs. Dynasty'
 published: '2000-01-01'
 column_slug: feature

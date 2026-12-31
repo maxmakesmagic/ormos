@@ -2,7 +2,6 @@
 id: w7b6y6dd
 kind: event
 lang: en
-path: /en/events/2020/ptbrussels2020/players-tour-brussels-day-1-pioneer-metagame
 title: Players Tour Brussels Day 1 Pioneer Metagame
 published: '2020-01-31'
 column_slug: null

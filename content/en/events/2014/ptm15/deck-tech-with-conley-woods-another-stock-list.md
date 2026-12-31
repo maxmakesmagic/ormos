@@ -2,7 +2,6 @@
 id: 79sddetf
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-conley-woods-another-stock-list
 title: DECK TECH WITH CONLEY WOODS - "ANOTHER STOCK LIST"
 published: '2014-08-02'
 column_slug: null

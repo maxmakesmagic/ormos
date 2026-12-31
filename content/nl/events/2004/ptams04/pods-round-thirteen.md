@@ -2,7 +2,6 @@
 id: ndd8cafz
 kind: event
 lang: nl
-path: /nl/events/2004/ptams04/pods-round-thirteen
 title: 'Pods: Round Thirteen'
 published: null
 column_slug: null

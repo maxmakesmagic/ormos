@@ -2,7 +2,6 @@
 id: a7m1qgbc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-standings-by-score
 title: Round 11 Standings (by Score)
 published: '2000-01-01'
 column_slug: feature

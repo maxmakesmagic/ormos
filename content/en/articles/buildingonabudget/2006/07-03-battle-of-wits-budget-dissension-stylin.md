@@ -2,7 +2,6 @@
 id: 3p8aj7mp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/07-03-battle-of-wits-budget-dissension-stylin
 title: Battle of Wits, Budget Dissension Stylin’
 published: '2006-07-03'
 column_slug: buildingonabudget

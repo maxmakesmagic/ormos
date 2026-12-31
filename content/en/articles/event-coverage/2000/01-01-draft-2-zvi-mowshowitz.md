@@ -2,7 +2,6 @@
 id: qcggjd9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-zvi-mowshowitz
 title: 'Draft 2: Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

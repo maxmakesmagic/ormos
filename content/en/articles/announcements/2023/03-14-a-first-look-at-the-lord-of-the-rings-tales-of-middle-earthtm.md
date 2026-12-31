@@ -2,7 +2,6 @@
 id: hybj6pdy
 kind: article
 lang: en
-path: /en/articles/announcements/2023/03-14-a-first-look-at-the-lord-of-the-rings-tales-of-middle-earthtm
 title: 'A First Look at The Lord of the Rings: Tales of Middle-earth™'
 published: '2023-03-14'
 column_slug: announcements

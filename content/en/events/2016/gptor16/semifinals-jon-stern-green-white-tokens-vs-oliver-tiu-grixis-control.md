@@ -2,7 +2,6 @@
 id: gfxp5z5r
 kind: event
 lang: en
-path: /en/events/2016/gptor16/semifinals-jon-stern-green-white-tokens-vs-oliver-tiu-grixis-control
 title: 'Semifinals: Jon Stern (Green-White Tokens) vs. Oliver Tiu (Grixis Control)'
 published: '2016-05-02'
 column_slug: null

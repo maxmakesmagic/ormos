@@ -2,7 +2,6 @@
 id: zjntqnhd
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2008-12-13'
 column_slug: null

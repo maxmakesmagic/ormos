@@ -2,7 +2,6 @@
 id: ta049ck2
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-01-ask-wizards-november-2004
 title: Ask Wizards - November, 2004
 published: '2004-11-01'
 column_slug: feature

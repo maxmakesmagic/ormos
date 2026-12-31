@@ -2,7 +2,6 @@
 id: xemcpmzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-8
 title: Standings Round 8
 published: '2008-10-18'
 column_slug: event-coverage

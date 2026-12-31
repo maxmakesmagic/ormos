@@ -2,7 +2,6 @@
 id: tn4mv2km
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

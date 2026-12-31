@@ -2,7 +2,6 @@
 id: 4sm3y60n
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-5-vs-julien-nuijten
 title: 'Round 5 : 小室 修（東京） vs. Julien Nuijten（オランダ）'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xa3kjqj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-mike-turian-vs-david-rood
 title: Quarterfinals - Mike Turian vs. David Rood
 published: null
 column_slug: event-coverage

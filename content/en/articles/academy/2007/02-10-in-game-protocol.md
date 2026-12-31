@@ -2,7 +2,6 @@
 id: wm8qvre9
 kind: article
 lang: en
-path: /en/articles/academy/2007/02-10-in-game-protocol
 title: In-Game Protocol
 published: '2007-02-10'
 column_slug: academy

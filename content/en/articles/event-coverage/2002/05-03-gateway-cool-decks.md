@@ -2,7 +2,6 @@
 id: b3g77fmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-gateway-cool-decks
 title: Gateway Cool Decks
 published: '2002-05-03'
 column_slug: event-coverage

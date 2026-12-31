@@ -2,7 +2,6 @@
 id: yvnakvsj
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/round-9-rodrigo-lopez-vs-tomoharu-saito
 title: 'Round 9: Rodrigo Lopez vs. Tomoharu Saito'
 published: '2015-08-30'
 column_slug: null

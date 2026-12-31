@@ -2,7 +2,6 @@
 id: f0km2194
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/10-19-the-love-song-of-night-and-day
 title: The Love Song of Night and Day
 published: '2005-10-19'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: g45v7paz
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-08-bant-classic
 title: Bant Classic
 published: '2009-07-08'
 column_slug: feature

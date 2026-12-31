@@ -2,7 +2,6 @@
 id: szxkkd4j
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-04-17'
 column_slug: null

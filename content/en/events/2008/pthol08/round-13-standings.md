@@ -2,7 +2,6 @@
 id: bcj32481
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qw77gqbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-round-3-pairings
 title: Round 3 Pairings
 published: '2007-10-18'
 column_slug: event-coverage

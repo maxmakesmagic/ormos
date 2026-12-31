@@ -2,7 +2,6 @@
 id: 68155f59
 kind: article
 lang: en
-path: /en/articles/duelist-features/1994/02-emperor-rules
 title: 'Emperor Rules: A Multiplayer Magic Variant'
 published: '1994'
 column_slug: duelist-features

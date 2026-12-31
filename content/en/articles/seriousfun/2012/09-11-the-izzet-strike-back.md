@@ -2,7 +2,6 @@
 id: qxz84pn8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/09-11-the-izzet-strike-back
 title: The Izzet Strike Back
 published: '2012-09-11'
 column_slug: seriousfun

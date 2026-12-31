@@ -2,7 +2,6 @@
 id: dd5dwsaa
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2007-04-22'
 column_slug: null

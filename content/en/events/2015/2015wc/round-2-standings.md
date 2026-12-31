@@ -2,7 +2,6 @@
 id: 7ejwy1gz
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-08-27'
 column_slug: null

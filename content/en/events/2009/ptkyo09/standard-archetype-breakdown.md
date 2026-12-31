@@ -2,7 +2,6 @@
 id: f8f7c1tt
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/standard-archetype-breakdown
 title: Standard Archetype Breakdown
 published: null
 column_slug: null

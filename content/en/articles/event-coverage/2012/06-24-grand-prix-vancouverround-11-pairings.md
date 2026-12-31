@@ -2,7 +2,6 @@
 id: 34ra9fmv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-11-pairings
 title: Grand Prix VancouverRound 11 Pairings
 published: '2012-06-24'
 column_slug: event-coverage

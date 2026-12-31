@@ -2,7 +2,6 @@
 id: tr1nwv11
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-23-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-23'
 column_slug: feature

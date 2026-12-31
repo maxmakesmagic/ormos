@@ -2,7 +2,6 @@
 id: 950z59q6
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-4-standings-by-player-2
 title: Round 4 Standings (by Player)
 published: null
 column_slug: event-coverage

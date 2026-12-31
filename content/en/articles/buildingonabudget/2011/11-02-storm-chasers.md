@@ -2,7 +2,6 @@
 id: q4tzt3xw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/11-02-storm-chasers
 title: Storm Chasers
 published: '2011-11-02'
 column_slug: buildingonabudget

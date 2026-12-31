@@ -2,7 +2,6 @@
 id: 396q1ptz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/08-02-dampen-thought-lost-forgotten
 title: Dampen Thought – Lost & Forgotten?
 published: '2005-08-02'
 column_slug: limitedinformation

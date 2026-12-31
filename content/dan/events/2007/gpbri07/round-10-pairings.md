@@ -2,7 +2,6 @@
 id: kxb8w495
 kind: event
 lang: dan
-path: /dan/events/2007/gpbri07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

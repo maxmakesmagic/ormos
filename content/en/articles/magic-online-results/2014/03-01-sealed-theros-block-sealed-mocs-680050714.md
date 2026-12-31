@@ -2,7 +2,6 @@
 id: 5cxvnjr1
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/03-01-sealed-theros-block-sealed-mocs-680050714
 title: 'Sealed Theros Block Sealed MOCS #680050714'
 published: '2014-03-01'
 column_slug: magic-online-results

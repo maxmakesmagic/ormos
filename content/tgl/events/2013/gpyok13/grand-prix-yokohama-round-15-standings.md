@@ -2,7 +2,6 @@
 id: 2vcqsj0y
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-15-standings
 title: Grand Prix Yokohama Round 15 Standings
 published: '2013-03-03'
 column_slug: null

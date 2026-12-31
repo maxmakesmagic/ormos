@@ -2,7 +2,6 @@
 id: s177wz10
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-23-round-11-standings
 title: Round 11 Standings
 published: '2005-07-23'
 column_slug: event-coverage

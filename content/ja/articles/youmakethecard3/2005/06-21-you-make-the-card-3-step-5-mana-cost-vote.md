@@ -2,7 +2,6 @@
 id: 2cdavrdp
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/06-21-you-make-the-card-3-step-5-mana-cost-vote
 title: 第３回「カードを作るのは君だ！」
 published: '2005-06-21'
 column_slug: youmakethecard3

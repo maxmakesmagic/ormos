@@ -2,7 +2,6 @@
 id: wr9jrnjy
 kind: event
 lang: it
-path: /it/events/2008/itnat08/2008-italy-national-championship-2
 title: 2008 Italy National Championship
 published: null
 column_slug: null

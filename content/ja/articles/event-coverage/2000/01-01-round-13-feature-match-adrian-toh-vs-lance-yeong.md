@@ -2,7 +2,6 @@
 id: 6p19q298
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-13-feature-match-adrian-toh-vs-lance-yeong
 title: 'Round 13 Feature Match: Adrian Toh vs. Lance Yeong'
 published: '2000-01-01'
 column_slug: event-coverage

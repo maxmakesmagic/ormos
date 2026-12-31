@@ -2,7 +2,6 @@
 id: 5jnq0m0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/zhang-shreds-sydney
 title: Zhang Shreds Sydney!
 published: null
 column_slug: event-coverage

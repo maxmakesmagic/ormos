@@ -2,7 +2,6 @@
 id: 6bgbh4yr
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-draft-1-usa-vs-finland
 title: 'Team Draft 1: USA vs. Finland'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5myt1jsg
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-10-25'
 column_slug: null

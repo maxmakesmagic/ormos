@@ -2,7 +2,6 @@
 id: vgz1c1yb
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-prophecy-theme-decks
 title: Prophecy Theme Decks
 published: '2008-08-18'
 column_slug: feature

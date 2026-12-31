@@ -2,7 +2,6 @@
 id: 8yksf8x4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/10-13-building-on-a-budget-in-the-army-now
 title: Building On A Budget - In The Army Now
 published: '2003-10-13'
 column_slug: buildingonabudget

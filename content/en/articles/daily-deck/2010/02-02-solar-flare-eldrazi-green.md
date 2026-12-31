@@ -2,7 +2,6 @@
 id: aa4bpvxa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-02-solar-flare-eldrazi-green
 title: Solar Flare & Eldrazi Green
 published: '2010-02-02'
 column_slug: daily-deck

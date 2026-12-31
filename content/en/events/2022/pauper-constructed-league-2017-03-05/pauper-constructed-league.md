@@ -2,7 +2,6 @@
 id: eyeket8e
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-03-05/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-03-05'
 column_slug: null

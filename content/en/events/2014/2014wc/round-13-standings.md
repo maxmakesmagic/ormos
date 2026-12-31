@@ -2,7 +2,6 @@
 id: 17ske42b
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-12-03'
 column_slug: null

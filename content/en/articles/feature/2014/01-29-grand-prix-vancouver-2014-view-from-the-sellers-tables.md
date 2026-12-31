@@ -2,7 +2,6 @@
 id: jn0e1e9k
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-view-from-the-sellers-tables
 title: GRAND PRIX VANCOUVER 2014 - VIEW FROM THE SELLERS' TABLES
 published: '2014-01-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a97jb68c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-feature-the-gifts-that-keep-on-giving
 title: 'Feature: The Gifts that Keep on Giving'
 published: '2011-09-02'
 column_slug: event-coverage

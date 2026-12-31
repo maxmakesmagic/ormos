@@ -2,7 +2,6 @@
 id: 94rzg4rj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/08-06-predators-of-the-format
 title: Predators of the Format
 published: '2014-08-06'
 column_slug: limitedinformation

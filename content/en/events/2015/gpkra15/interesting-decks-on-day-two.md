@@ -2,7 +2,6 @@
 id: jxpfvt0x
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/interesting-decks-on-day-two
 title: Interesting Decks on Day Two
 published: '2015-04-19'
 column_slug: null

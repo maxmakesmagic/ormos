@@ -2,7 +2,6 @@
 id: gz3zcjpc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-feature-match-mike-turian-vs-mike-pustilnik
 title: Round 2 Feature Match - Mike Turian vs. Mike Pustilnik
 published: '2000-01-01'
 column_slug: feature

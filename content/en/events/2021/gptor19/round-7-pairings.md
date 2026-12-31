@@ -2,7 +2,6 @@
 id: 6aahspwe
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-7-pairings
 title: Round 7 Pairings
 published: '2019-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bq5qeqkr
 kind: event
 lang: sna
-path: /sna/events/2006/jpnat06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

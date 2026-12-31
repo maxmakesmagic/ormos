@@ -2,7 +2,6 @@
 id: 38sfw8vf
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/10-13-magic-words-part-2
 title: Magic Words, Part 2
 published: '2011-10-13'
 column_slug: from-the-lab

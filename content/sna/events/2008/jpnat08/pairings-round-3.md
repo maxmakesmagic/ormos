@@ -2,7 +2,6 @@
 id: dx9g4a9w
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-3
 title: Pairings Round 3
 published: '2008-09-13'
 column_slug: null

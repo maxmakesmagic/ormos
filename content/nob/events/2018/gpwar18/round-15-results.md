@@ -2,7 +2,6 @@
 id: 82tct0jj
 kind: event
 lang: nob
-path: /nob/events/2018/gpwar18/round-15-results
 title: Round 15 Results
 published: '2018-11-21'
 column_slug: null

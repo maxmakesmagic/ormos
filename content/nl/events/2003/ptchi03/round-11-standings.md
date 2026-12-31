@@ -2,7 +2,6 @@
 id: zrj6s493
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

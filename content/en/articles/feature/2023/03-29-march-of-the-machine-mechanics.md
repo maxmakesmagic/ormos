@@ -2,7 +2,6 @@
 id: qqvwgx35
 kind: article
 lang: en
-path: /en/articles/feature/2023/03-29-march-of-the-machine-mechanics
 title: March of the Machine Mechanics
 published: '2023-03-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: p33m7zzw
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6bnvk08y
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-31-portfolio-of-the-lotus
 title: Portfolio of the Lotus
 published: '2006-08-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gzvy4pwn
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-05-amonkhet-rptq-decklists-montreal
 title: Amonkhet RPTQ Decklists Montreal
 published: '2017-03-05'
 column_slug: rptq-top-8-decklists

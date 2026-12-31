@@ -2,7 +2,6 @@
 id: 8t5qbkqn
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/top-moments-of-grand-prix-cleveland
 title: Top Moments of Grand Prix Cleveland
 published: '2017-06-25'
 column_slug: null

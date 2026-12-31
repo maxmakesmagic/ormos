@@ -2,7 +2,6 @@
 id: ncc96c0r
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-02-journey-into-nyx-credits
 title: Journey into Nyx Credits
 published: '2014-04-02'
 column_slug: feature

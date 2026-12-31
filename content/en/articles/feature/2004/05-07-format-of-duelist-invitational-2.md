@@ -2,7 +2,6 @@
 id: jks37mtm
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-07-format-of-duelist-invitational-2
 title: Format of Duelist Invitational
 published: '2004-05-07'
 column_slug: feature

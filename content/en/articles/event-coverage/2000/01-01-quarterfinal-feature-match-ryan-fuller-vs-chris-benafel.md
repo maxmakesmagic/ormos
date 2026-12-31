@@ -2,7 +2,6 @@
 id: 70323t06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-ryan-fuller-vs-chris-benafel
 title: 'Quarterfinal Feature Match: Ryan Fuller vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

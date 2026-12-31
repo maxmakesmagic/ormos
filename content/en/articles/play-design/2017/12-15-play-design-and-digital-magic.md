@@ -2,7 +2,6 @@
 id: cnbbrpry
 kind: article
 lang: en
-path: /en/articles/play-design/2017/12-15-play-design-and-digital-magic
 title: Play Design and Digital Magic
 published: '2017-12-15'
 column_slug: play-design

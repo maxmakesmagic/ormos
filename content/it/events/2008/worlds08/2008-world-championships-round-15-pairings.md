@@ -2,7 +2,6 @@
 id: ew9fdzv1
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-15-pairings
 title: '2008 World Championships: Round 15 Pairings'
 published: null
 column_slug: null

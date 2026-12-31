@@ -2,7 +2,6 @@
 id: ffgnpz5a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-13-standings
 title: Grand Prix Rimini Round 13 Standings
 published: '2013-07-28'
 column_slug: event-coverage

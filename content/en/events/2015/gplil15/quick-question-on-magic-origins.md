@@ -2,7 +2,6 @@
 id: 4701pncq
 kind: event
 lang: en
-path: /en/events/2015/gplil15/quick-question-on-magic-origins
 title: Quick Question on Magic Origins
 published: '2015-07-04'
 column_slug: null

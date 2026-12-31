@@ -2,7 +2,6 @@
 id: f3bhwvrv
 kind: event
 lang: en
-path: /en/events/2015/gpden15/setting-the-stage
 title: SETTING THE STAGE
 published: '2015-01-03'
 column_slug: null

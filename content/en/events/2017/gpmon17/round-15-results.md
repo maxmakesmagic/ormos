@@ -2,7 +2,6 @@
 id: wdw9d21n
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-21'
 column_slug: null

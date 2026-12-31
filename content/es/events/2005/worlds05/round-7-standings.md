@@ -2,7 +2,6 @@
 id: q4vtqphz
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

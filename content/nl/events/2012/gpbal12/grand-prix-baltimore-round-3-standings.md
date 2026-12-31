@@ -2,7 +2,6 @@
 id: ntp8aqnk
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-3-standings
 title: Grand Prix Baltimore Round 3 Standings
 published: '2012-02-25'
 column_slug: null

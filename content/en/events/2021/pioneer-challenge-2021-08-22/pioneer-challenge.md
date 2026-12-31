@@ -2,7 +2,6 @@
 id: 5nsd1ydb
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-08-22/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-08-22'
 column_slug: null

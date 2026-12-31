@@ -2,7 +2,6 @@
 id: f0ad17jh
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-17-new-mtg-merch
 title: New MTG Merch!
 published: '2013-05-17'
 column_slug: arcana

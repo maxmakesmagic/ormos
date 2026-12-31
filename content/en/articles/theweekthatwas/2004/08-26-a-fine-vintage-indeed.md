@@ -2,7 +2,6 @@
 id: phs5sr0q
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/08-26-a-fine-vintage-indeed
 title: A Fine Vintage, Indeed
 published: '2004-08-26'
 column_slug: theweekthatwas

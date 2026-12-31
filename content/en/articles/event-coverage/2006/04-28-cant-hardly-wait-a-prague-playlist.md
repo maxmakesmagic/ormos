@@ -2,7 +2,6 @@
 id: nygb48ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-28-cant-hardly-wait-a-prague-playlist
 title: 'Can’t Hardly Wait: A Prague Playlist'
 published: '2006-04-28'
 column_slug: event-coverage

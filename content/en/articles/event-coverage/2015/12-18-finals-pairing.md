@@ -2,7 +2,6 @@
 id: 7etzabdn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-pairing
 title: Finals Pairing
 published: '2015-12-18'
 column_slug: event-coverage

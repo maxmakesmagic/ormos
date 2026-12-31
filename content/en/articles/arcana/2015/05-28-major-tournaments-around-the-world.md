@@ -2,7 +2,6 @@
 id: vxzzce8v
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-28-major-tournaments-around-the-world
 title: Major Tournaments Around the World
 published: '2015-05-28'
 column_slug: arcana

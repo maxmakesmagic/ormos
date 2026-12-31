@@ -2,7 +2,6 @@
 id: 1nrr6r3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-deck-tech-highlander-blue-white-combo-control-with-frank-karsten-extended
 title: 'Video Deck Tech: Highlander Blue-white Combo Control with Frank Karsten (Extended)'
 published: '2009-11-21'
 column_slug: event-coverage

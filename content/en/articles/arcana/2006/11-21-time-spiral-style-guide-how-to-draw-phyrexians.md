@@ -2,7 +2,6 @@
 id: kj4kahgx
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-21-time-spiral-style-guide-how-to-draw-phyrexians
 title: 'Time Spiral Style Guide: How to draw Phyrexians'
 published: '2006-11-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t7kkw078
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-29
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

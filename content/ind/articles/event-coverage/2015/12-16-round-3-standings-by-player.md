@@ -2,7 +2,6 @@
 id: yte7zh35
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-3-standings-by-player
 title: Round 3 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

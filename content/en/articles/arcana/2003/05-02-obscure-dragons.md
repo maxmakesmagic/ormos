@@ -2,7 +2,6 @@
 id: 7yn2hnns
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-02-obscure-dragons
 title: Obscure Dragons
 published: '2003-05-02'
 column_slug: arcana

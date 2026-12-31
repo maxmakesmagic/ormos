@@ -2,7 +2,6 @@
 id: wpadqex2
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-12-standings-by-score
 title: Round 12 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

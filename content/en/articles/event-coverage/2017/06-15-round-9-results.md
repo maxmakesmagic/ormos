@@ -2,7 +2,6 @@
 id: 964efv35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-9-results
 title: ROUND 9 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

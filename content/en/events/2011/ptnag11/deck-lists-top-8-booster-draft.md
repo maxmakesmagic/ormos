@@ -2,7 +2,6 @@
 id: d72tnws9
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/deck-lists-top-8-booster-draft
 title: 'Deck Lists: Top 8 Booster Draft'
 published: '2011-06-11'
 column_slug: null

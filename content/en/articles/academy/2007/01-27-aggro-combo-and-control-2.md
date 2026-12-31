@@ -2,7 +2,6 @@
 id: qhvc1z3t
 kind: article
 lang: en
-path: /en/articles/academy/2007/01-27-aggro-combo-and-control-2
 title: Aggro, Combo, and Control
 published: '2007-01-27'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: cjgyrv70
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-28-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-28'
 column_slug: event-coverage

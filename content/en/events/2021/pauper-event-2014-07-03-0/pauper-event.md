@@ -2,7 +2,6 @@
 id: sb6tv39j
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-03-0/pauper-event
 title: Pauper Event
 published: '2014-07-03'
 column_slug: null

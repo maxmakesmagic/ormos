@@ -2,7 +2,6 @@
 id: 9bk3g3nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-eight-tim-mckenna-vs-gary-krakower
 title: Feature Match Round Eight - Tim McKenna vs. Gary Krakower
 published: '2000-01-01'
 column_slug: event-coverage

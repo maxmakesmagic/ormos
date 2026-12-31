@@ -2,7 +2,6 @@
 id: dnz936b7
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-11-22'
 column_slug: null

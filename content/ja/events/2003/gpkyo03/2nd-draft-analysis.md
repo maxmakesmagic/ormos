@@ -2,7 +2,6 @@
 id: ckk6zqzy
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/2nd-draft-analysis
 title: '2nd Draft Analysis: 一番卓'
 published: null
 column_slug: null

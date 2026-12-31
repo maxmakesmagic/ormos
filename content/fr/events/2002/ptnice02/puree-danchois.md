@@ -2,7 +2,6 @@
 id: j9p58d60
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/puree-danchois
 title: Purée d’anchois
 published: null
 column_slug: null

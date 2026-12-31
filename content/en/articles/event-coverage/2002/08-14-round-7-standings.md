@@ -2,7 +2,6 @@
 id: ktj1n4f4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-7-standings
 title: Round 7 Standings
 published: '2002-08-14'
 column_slug: event-coverage

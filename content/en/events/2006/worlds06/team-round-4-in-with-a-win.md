@@ -2,7 +2,6 @@
 id: 49fk2rsf
 kind: event
 lang: en
-path: /en/events/2006/worlds06/team-round-4-in-with-a-win
 title: 'Team Round 4: "In With A Win!"'
 published: null
 column_slug: null

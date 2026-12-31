@@ -2,7 +2,6 @@
 id: wgbd678j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4h0m94v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-finals-arho-toikka-vs-justin-gary
 title: 'Team Finals: Arho Toikka vs. Justin Gary'
 published: '2003-08-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gv5we6ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-jund-with-martin-juza
 title: 'Video Deck Tech: Jund with Martin Juza'
 published: '2012-08-29'
 column_slug: event-coverage

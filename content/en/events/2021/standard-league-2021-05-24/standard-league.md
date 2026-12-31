@@ -2,7 +2,6 @@
 id: y5vh2htb
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-05-24/standard-league
 title: Standard League
 published: '2021-05-24'
 column_slug: null

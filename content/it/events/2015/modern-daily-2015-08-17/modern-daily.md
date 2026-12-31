@@ -2,7 +2,6 @@
 id: bsgjapdq
 kind: event
 lang: it
-path: /it/events/2015/modern-daily-2015-08-17/modern-daily
 title: Modern Daily
 published: '2015-08-17'
 column_slug: null

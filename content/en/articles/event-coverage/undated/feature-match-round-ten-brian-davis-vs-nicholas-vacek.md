@@ -2,7 +2,6 @@
 id: 01ct1eks
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-ten-brian-davis-vs-nicholas-vacek
 title: Feature Match Round Ten - Brian Davis vs Nicholas Vacek
 published: null
 column_slug: event-coverage

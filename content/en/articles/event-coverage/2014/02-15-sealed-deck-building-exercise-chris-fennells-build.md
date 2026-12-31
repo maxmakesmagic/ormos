@@ -2,7 +2,6 @@
 id: 4q2xx24v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-sealed-deck-building-exercise-chris-fennells-build
 title: Sealed Deck Building Exercise – Chris Fennell’s Build
 published: '2014-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kr2q52js
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-kazumasa-shiki
 title: 'Top 8 Profile: Kazumasa Shiki'
 published: null
 column_slug: null

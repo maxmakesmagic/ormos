@@ -2,7 +2,6 @@
 id: psdmgwc8
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/10-11-magic-online-return-to-ravnica-limited
 title: Magic Online Return to Ravnica Limited
 published: '2012-10-11'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: npyn85xe
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2006-rookie-of-the-year-standings
 title: 2006 ROOKIE OF THE YEAR STANDINGS
 published: null
 column_slug: uncategorised

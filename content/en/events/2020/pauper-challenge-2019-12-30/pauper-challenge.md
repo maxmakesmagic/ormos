@@ -2,7 +2,6 @@
 id: antd3a44
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-12-30/pauper-challenge
 title: Pauper Challenge
 published: '2019-12-30'
 column_slug: null

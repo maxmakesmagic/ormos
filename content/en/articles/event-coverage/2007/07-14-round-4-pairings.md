@@ -2,7 +2,6 @@
 id: qrdn3egj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-14-round-4-pairings
 title: Round 4 Pairings
 published: '2007-07-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aewh4nsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-shuhei-nakamura
 title: 'Player Profile: Shuhei Nakamura'
 published: '2013-07-27'
 column_slug: event-coverage

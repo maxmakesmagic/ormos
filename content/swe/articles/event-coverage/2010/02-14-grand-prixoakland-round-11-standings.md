@@ -2,7 +2,6 @@
 id: rxge78a3
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-14-grand-prixoakland-round-11-standings
 title: 'Grand Prix–Oakland: Round 11 Standings'
 published: '2010-02-14'
 column_slug: event-coverage

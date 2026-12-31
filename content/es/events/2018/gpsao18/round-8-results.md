@@ -2,7 +2,6 @@
 id: cwn8b2xa
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-8-results
 title: Round 8 Results
 published: '2018-07-05'
 column_slug: null

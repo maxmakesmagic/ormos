@@ -2,7 +2,6 @@
 id: 1s7a7h9j
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

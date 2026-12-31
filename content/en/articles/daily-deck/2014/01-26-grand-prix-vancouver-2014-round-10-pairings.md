@@ -2,7 +2,6 @@
 id: 0e9nr5ej
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-26-grand-prix-vancouver-2014-round-10-pairings
 title: Grand Prix Vancouver 2014 Round 10 Pairings
 published: '2014-01-26'
 column_slug: daily-deck

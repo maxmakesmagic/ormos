@@ -2,7 +2,6 @@
 id: 99j4paj5
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-16-unstable-mechanics
 title: Unstable Mechanics
 published: '2017-11-16'
 column_slug: card-preview

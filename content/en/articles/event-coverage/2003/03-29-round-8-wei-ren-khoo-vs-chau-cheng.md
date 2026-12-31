@@ -2,7 +2,6 @@
 id: 0aqd5cqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-8-wei-ren-khoo-vs-chau-cheng
 title: 'Round 8: Wei Ren Khoo vs. Chau Cheng'
 published: '2003-03-29'
 column_slug: event-coverage

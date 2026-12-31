@@ -2,7 +2,6 @@
 id: 19786tkh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-17-top-25-rankings-october-17-2013
 title: 'Top 25 Rankings: October 17, 2013'
 published: '2013-10-17'
 column_slug: makingmagic

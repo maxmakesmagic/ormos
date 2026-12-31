@@ -2,7 +2,6 @@
 id: w7480xnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-3-elijah-pollock-vs-eric-taylor
 title: 'Round 3: Elijah Pollock vs. Eric Taylor'
 published: '2003-02-22'
 column_slug: event-coverage

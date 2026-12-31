@@ -2,7 +2,6 @@
 id: dqg4ypyn
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-10-pairings
 title: Grand Prix Dallas Round 10 Pairings
 published: '2011-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qagryj7j
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7b3k5c69
 kind: event
 lang: en
-path: /en/events/2013/gprio13/grand-prix-rio-de-janeiro-2013-day-1-coverage
 title: Grand Prix Rio de Janeiro 2013 Day 1 Coverage
 published: '2013-03-09'
 column_slug: null

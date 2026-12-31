@@ -2,7 +2,6 @@
 id: 2fp2yqev
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-01-dark-ascension-event-decks-2
 title: Dark Ascension Event Decks
 published: '2012-02-01'
 column_slug: arcana

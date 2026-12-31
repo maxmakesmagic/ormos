@@ -2,7 +2,6 @@
 id: 5r7z0gzy
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/04-10-the-tokens-of-march-of-the-machine
 title: The Tokens of March of the Machine
 published: '2023-04-10'
 column_slug: card-preview

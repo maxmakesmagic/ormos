@@ -2,7 +2,6 @@
 id: s4jhnbhd
 kind: article
 lang: en
-path: /en/articles/level-one/2014/03-24-mana-curve
 title: Mana Curve
 published: '2014-03-24'
 column_slug: level-one

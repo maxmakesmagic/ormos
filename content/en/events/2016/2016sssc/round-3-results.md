@@ -2,7 +2,6 @@
 id: 7j7bfqba
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-01-23'
 column_slug: null

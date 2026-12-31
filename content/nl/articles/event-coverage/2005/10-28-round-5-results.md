@@ -2,7 +2,6 @@
 id: fhp7zb75
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-28-round-5-results
 title: Round 5 Results
 published: '2005-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: snskd1pf
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-11-16'
 column_slug: null

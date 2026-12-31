@@ -2,7 +2,6 @@
 id: bp3cera1
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

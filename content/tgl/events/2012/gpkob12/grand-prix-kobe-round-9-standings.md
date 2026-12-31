@@ -2,7 +2,6 @@
 id: ksetke9j
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-9-standings
 title: Grand Prix Kobe Round 9 Standings
 published: '2012-02-18'
 column_slug: null

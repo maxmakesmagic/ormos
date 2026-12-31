@@ -2,7 +2,6 @@
 id: me0r4pqe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-08-ur-delver-in-vintage
 title: UR Delver in Vintage
 published: '2015-01-08'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 3eyxw6jf
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-31-how-to-look-up-foily-flavor
 title: How to Look up Foily Flavor
 published: '2007-12-31'
 column_slug: arcana

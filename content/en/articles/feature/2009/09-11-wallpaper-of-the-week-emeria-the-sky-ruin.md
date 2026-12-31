@@ -2,7 +2,6 @@
 id: 68gfnvyx
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-11-wallpaper-of-the-week-emeria-the-sky-ruin
 title: 'Wallpaper of the Week: Emeria, the Sky Ruin'
 published: '2009-09-11'
 column_slug: feature

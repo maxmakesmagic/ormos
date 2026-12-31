@@ -2,7 +2,6 @@
 id: qh5069mw
 kind: event
 lang: en
-path: /en/events/2015/2010wc/semifinal-match-the-finite-gyre
 title: 'Semifinal Match: The Finite Gyre'
 published: '2010-12-12'
 column_slug: null

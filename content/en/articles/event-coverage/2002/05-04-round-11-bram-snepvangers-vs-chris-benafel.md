@@ -2,7 +2,6 @@
 id: sqwf2h5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-11-bram-snepvangers-vs-chris-benafel
 title: 'Round 11: Bram Snepvangers vs. Chris Benafel'
 published: '2002-05-04'
 column_slug: event-coverage

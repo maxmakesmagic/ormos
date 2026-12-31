@@ -2,7 +2,6 @@
 id: zsyj53am
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-quick-interviews-archive
 title: Quick Interviews Archive
 published: '2002-04-06'
 column_slug: event-coverage

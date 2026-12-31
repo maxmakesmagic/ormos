@@ -2,7 +2,6 @@
 id: 9qr7x3zn
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/finals-josh-utter-leyton-deaths-shadow-vs-jonathon-zaczek-merfolk
 title: 'Finals: Josh Utter-Leyton (Death’s Shadow) vs. Jonathon Zaczek (Merfolk)'
 published: '2017-02-19'
 column_slug: null

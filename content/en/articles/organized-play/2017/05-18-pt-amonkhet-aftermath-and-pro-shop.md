@@ -2,7 +2,6 @@
 id: jmzv2snv
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/05-18-pt-amonkhet-aftermath-and-pro-shop
 title: PT Amonkhet Aftermath and Pro Shop
 published: '2017-05-18'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 52wjnqr4
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-12-grand-prix-prague-venue-change
 title: Grand Prix Prague Venue Change
 published: '2016-02-12'
 column_slug: feature

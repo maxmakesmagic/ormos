@@ -2,7 +2,6 @@
 id: 9ahkzxk1
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-14-standings
 title: Grand Prix Montreal Round 14 Standings
 published: '2011-09-18'
 column_slug: null

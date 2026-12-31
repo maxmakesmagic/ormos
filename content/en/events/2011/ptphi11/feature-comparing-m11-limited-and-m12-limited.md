@@ -2,7 +2,6 @@
 id: bd6vkdks
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-comparing-m11-limited-and-m12-limited
 title: 'Feature: Comparing M11 Limited and M12 Limited'
 published: '2011-09-03'
 column_slug: null

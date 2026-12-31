@@ -2,7 +2,6 @@
 id: c5rq7sws
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-3-results
 title: Round 3 Results
 published: '2018-07-18'
 column_slug: null

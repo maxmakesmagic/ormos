@@ -2,7 +2,6 @@
 id: qc3qwq0d
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/fact-sheet-grand-prix-atlanta
 title: FACT SHEET GRAND PRIX ATLANTA
 published: null
 column_slug: null

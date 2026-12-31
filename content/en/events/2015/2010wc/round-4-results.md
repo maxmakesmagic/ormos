@@ -2,7 +2,6 @@
 id: adp7qedr
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-4-results
 title: Round 4 Results
 published: '2010-12-09'
 column_slug: null

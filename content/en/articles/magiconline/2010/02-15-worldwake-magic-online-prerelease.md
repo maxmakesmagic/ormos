@@ -2,7 +2,6 @@
 id: 4g64zdpr
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/02-15-worldwake-magic-online-prerelease
 title: Worldwake Magic Online Prerelease
 published: '2010-02-15'
 column_slug: magiconline

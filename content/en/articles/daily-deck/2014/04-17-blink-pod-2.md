@@ -2,7 +2,6 @@
 id: snvn9nn9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-17-blink-pod-2
 title: Blink Pod
 published: '2014-04-17'
 column_slug: daily-deck

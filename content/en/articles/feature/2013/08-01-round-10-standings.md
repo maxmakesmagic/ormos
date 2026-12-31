@@ -2,7 +2,6 @@
 id: x13zcfd4
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-10-standings
 title: ROUND 10 STANDINGS
 published: '2013-08-01'
 column_slug: feature

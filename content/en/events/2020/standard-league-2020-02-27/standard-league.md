@@ -2,7 +2,6 @@
 id: s331bq0b
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-02-27/standard-league
 title: Standard League
 published: '2020-02-27'
 column_slug: null

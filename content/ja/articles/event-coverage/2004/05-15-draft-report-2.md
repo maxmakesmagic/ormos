@@ -2,7 +2,6 @@
 id: k5g1bx30
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-draft-report-2
 title: Draft Report：大礒 正嗣
 published: '2004-05-15'
 column_slug: event-coverage

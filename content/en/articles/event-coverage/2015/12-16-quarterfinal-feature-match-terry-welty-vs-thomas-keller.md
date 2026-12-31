@@ -2,7 +2,6 @@
 id: pnhgv6ws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-terry-welty-vs-thomas-keller
 title: 'Quarterfinal Feature Match: Terry Welty vs. Thomas Keller'
 published: '2015-12-16'
 column_slug: event-coverage

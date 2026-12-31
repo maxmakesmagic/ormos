@@ -2,7 +2,6 @@
 id: 9za18wh6
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-31-my-evolvement-in-the-prerelease
 title: My Evolvement in the Prerelease
 published: '2013-01-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: p6e6560z
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-09-11'
 column_slug: null

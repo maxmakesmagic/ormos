@@ -2,7 +2,6 @@
 id: 7bgdaakk
 kind: event
 lang: de
-path: /de/events/2016/gpvan17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-02-18'
 column_slug: null

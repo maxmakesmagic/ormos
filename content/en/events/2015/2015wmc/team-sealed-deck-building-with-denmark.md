@@ -2,7 +2,6 @@
 id: zdvr3cgr
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/team-sealed-deck-building-with-denmark
 title: Team Sealed Deck Building with Denmark
 published: '2015-12-11'
 column_slug: null

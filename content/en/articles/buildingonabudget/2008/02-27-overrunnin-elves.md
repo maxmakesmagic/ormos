@@ -2,7 +2,6 @@
 id: 5cpqw36j
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/02-27-overrunnin-elves
 title: Overrunnin' Elves
 published: '2008-02-27'
 column_slug: buildingonabudget

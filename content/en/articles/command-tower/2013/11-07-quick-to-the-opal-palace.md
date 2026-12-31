@@ -2,7 +2,6 @@
 id: kypyvhx4
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/11-07-quick-to-the-opal-palace
 title: Quick, to the Opal Palace!
 published: '2013-11-07'
 column_slug: command-tower

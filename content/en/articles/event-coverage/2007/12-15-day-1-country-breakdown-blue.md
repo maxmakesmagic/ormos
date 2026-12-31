@@ -2,7 +2,6 @@
 id: jva61k4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-15-day-1-country-breakdown-blue
 title: Day 1 Country Breakdown (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

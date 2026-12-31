@@ -2,7 +2,6 @@
 id: yy4qx2x7
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-18-som-block-constructed-daily-228302111
 title: 'SOM Block Constructed Daily #228302111'
 published: '2011-04-18'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: b2w3vcwh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-08-sketches-goblin-charbelcher
 title: 'Sketches: Goblin Charbelcher'
 published: '2003-12-08'
 column_slug: arcana

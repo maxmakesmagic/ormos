@@ -2,7 +2,6 @@
 id: 16940n88
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/06-13-odrics-army
 title: Odric's Army
 published: '2012-06-13'
 column_slug: buildingonabudget

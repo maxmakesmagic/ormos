@@ -2,7 +2,6 @@
 id: tdnbdjfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-video-draft-tech-6-0-with-brad-nelson
 title: 'Video Draft Tech: 6-0 with Brad Nelson'
 published: '2010-09-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9pd3mcxq
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-17-zendikar-rising-art-descriptions
 title: Zendikar Rising Art Descriptions
 published: '2020-09-17'
 column_slug: feature

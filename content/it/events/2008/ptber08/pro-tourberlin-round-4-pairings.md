@@ -2,7 +2,6 @@
 id: ydh6rf4x
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-4-pairings
 title: Pro Tour–Berlin Round 4 Pairings
 published: null
 column_slug: null

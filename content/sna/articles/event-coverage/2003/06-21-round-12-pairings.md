@@ -2,7 +2,6 @@
 id: brkvnksz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-21-round-12-pairings
 title: Round 12 Pairings
 published: '2003-06-21'
 column_slug: event-coverage

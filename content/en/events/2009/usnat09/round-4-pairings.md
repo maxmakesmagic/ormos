@@ -2,7 +2,6 @@
 id: v78b0t70
 kind: event
 lang: en
-path: /en/events/2009/usnat09/round-4-pairings
 title: Round 4 Pairings
 published: '2009-07-17'
 column_slug: null

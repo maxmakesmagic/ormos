@@ -2,7 +2,6 @@
 id: 8rsawwnh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-28-black-white-goodstuff
 title: Black-White Goodstuff
 published: '2009-05-28'
 column_slug: daily-deck

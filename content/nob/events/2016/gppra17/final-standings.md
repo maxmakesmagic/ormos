@@ -2,7 +2,6 @@
 id: gd08xpez
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/final-standings
 title: FINAL STANDINGS
 published: '2017-01-29'
 column_slug: null

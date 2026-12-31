@@ -2,7 +2,6 @@
 id: 1q4xm9mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-round-7-pairings
 title: Round 7 Pairings
 published: '2004-08-14'
 column_slug: event-coverage

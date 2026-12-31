@@ -2,7 +2,6 @@
 id: 62wpjpk2
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

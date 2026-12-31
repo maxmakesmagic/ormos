@@ -2,7 +2,6 @@
 id: az2qegv3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-11-results
 title: Grand Prix YokohamaRound 11 Results
 published: '2012-06-24'
 column_slug: event-coverage

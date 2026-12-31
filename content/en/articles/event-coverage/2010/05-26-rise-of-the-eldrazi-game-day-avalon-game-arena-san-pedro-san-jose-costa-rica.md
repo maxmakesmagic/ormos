@@ -2,7 +2,6 @@
 id: 8rcxnh3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-avalon-game-arena-san-pedro-san-jose-costa-rica
 title: 'Rise of the Eldrazi Game Day: Avalon Game Arena, San Pedro San Jose, Costa
   Rica'
 published: '2010-05-26'

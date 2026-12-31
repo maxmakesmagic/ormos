@@ -2,7 +2,6 @@
 id: 0xkjcyyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsfinal-individual-standings
 title: '1999 Magic: The Gathering World ChampionshipsFinal Individual Standings'
 published: null
 column_slug: event-coverage

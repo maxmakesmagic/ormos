@@ -2,7 +2,6 @@
 id: sxa81pne
 kind: event
 lang: nob
-path: /nob/events/2014/gpnas14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-11-01'
 column_slug: null

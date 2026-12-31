@@ -2,7 +2,6 @@
 id: x10yf64v
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-8-standings
 title: Round 8 Standings
 published: '2003-12-06'
 column_slug: event-coverage

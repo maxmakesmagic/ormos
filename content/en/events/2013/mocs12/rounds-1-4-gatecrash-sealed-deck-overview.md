@@ -2,7 +2,6 @@
 id: adj5c4n6
 kind: event
 lang: en
-path: /en/events/2013/mocs12/rounds-1-4-gatecrash-sealed-deck-overview
 title: Rounds 1-4 Gatecrash Sealed Deck Overview
 published: '2013-03-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r27a2enz
 kind: event
 lang: en
-path: /en/events/2014/pauper-event-2014-11-14-1/pauper-event
 title: Pauper Event
 published: '2014-11-14'
 column_slug: null

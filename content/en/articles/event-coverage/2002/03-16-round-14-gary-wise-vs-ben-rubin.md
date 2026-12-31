@@ -2,7 +2,6 @@
 id: syym4rys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-14-gary-wise-vs-ben-rubin
 title: 'Round 14: Gary Wise vs. Ben Rubin'
 published: '2002-03-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 08ceems3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/brian-kibler-magic-pro-tour-hall-of-fame
 title: 'Brian Kibler : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

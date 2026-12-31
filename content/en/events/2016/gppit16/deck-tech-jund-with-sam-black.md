@@ -2,7 +2,6 @@
 id: jf3gfpre
 kind: event
 lang: en
-path: /en/events/2016/gppit16/deck-tech-jund-with-sam-black
 title: 'Deck Tech: Jund with Sam Black'
 published: '2016-06-25'
 column_slug: null

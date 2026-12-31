@@ -2,7 +2,6 @@
 id: 911fp4z0
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-9-standings-green
 title: Round 9 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hkm19mv6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-25-standard-singleton-challenge-162432610
 title: 'Standard Singleton Challenge #162432610'
 published: '2010-09-25'
 column_slug: magic-online-results

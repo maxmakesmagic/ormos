@@ -2,7 +2,6 @@
 id: r3wm812b
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-29-magic-online-championship-series-2010-season-7
 title: Magic Online Championship Series - 2010 Season 7
 published: '2010-07-29'
 column_slug: feature

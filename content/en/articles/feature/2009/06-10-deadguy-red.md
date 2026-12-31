@@ -2,7 +2,6 @@
 id: d1hh6eba
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-10-deadguy-red
 title: Deadguy Red
 published: '2009-06-10'
 column_slug: feature

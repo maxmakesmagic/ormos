@@ -2,7 +2,6 @@
 id: nf92ftre
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-10-pairings
 title: Round 10 Pairings
 published: '2008-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ea1rsfnk
 kind: event
 lang: fr
-path: /fr/events/2004/gpboc04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

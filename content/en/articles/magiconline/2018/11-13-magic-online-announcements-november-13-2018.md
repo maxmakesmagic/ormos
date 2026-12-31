@@ -2,7 +2,6 @@
 id: 6nv6wsz9
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/11-13-magic-online-announcements-november-13-2018
 title: Magic Online Announcements, November 13, 2018
 published: '2018-11-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: e51p3xew
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

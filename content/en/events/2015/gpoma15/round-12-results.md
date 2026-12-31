@@ -2,7 +2,6 @@
 id: c710gfdd
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-01-11'
 column_slug: null

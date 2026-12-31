@@ -2,7 +2,6 @@
 id: 1zz02e18
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-round-15-results
 title: Grand Prix Charlotte Round 15 Results
 published: '2013-02-24'
 column_slug: null

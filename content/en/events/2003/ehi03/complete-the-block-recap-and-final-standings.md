@@ -2,7 +2,6 @@
 id: w6s7ms6y
 kind: event
 lang: en
-path: /en/events/2003/ehi03/complete-the-block-recap-and-final-standings
 title: Complete the Block Recap and Final Standings
 published: null
 column_slug: null

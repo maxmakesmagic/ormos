@@ -2,7 +2,6 @@
 id: wb3jrzrb
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/final-standings
 title: Final Standings
 published: null
 column_slug: null

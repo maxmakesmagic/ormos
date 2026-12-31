@@ -2,7 +2,6 @@
 id: y67t5q4p
 kind: article
 lang: en
-path: /en/articles/announcements/2021/11-10-innistrad-crimson-vow-update-bulletin
 title: 'Innistrad: Crimson Vow Update Bulletin'
 published: '2021-11-10'
 column_slug: announcements

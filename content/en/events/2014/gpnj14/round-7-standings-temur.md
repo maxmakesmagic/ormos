@@ -2,7 +2,6 @@
 id: f8d40qez
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-standings-temur
 title: ROUND 7 STANDINGS - TEMUR
 published: '2014-11-16'
 column_slug: null

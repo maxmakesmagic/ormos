@@ -2,7 +2,6 @@
 id: 3ecad30n
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-05-02'
 column_slug: null

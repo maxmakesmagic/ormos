@@ -2,7 +2,6 @@
 id: 83js8gxe
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-12-round-13-results
 title: ROUND 13 RESULTS
 published: '2008-12-12'
 column_slug: event-coverage

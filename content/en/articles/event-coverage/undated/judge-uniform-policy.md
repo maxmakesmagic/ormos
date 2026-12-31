@@ -2,7 +2,6 @@
 id: 1mxb5f93
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/judge-uniform-policy
 title: Judge Uniform Policy
 published: null
 column_slug: event-coverage

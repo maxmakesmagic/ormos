@@ -2,7 +2,6 @@
 id: dr5xnzqs
 kind: article
 lang: en
-path: /en/articles/announcements/2022/03-31-secret-lair-wants-to-know-whats-your-sign
 title: 'Secret Lair Wants to Know: What''s Your Sign?'
 published: '2022-03-31'
 column_slug: announcements

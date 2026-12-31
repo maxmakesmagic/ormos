@@ -2,7 +2,6 @@
 id: msrm6xn3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-6-results
 title: Round 6 Results
 published: '2002-02-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rdbwqg4k
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/10-09-kicking-off-the-second-half
 title: Kicking Off the Second Half
 published: '2009-10-09'
 column_slug: theweekthatwas

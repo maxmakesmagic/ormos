@@ -2,7 +2,6 @@
 id: qqe071g9
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

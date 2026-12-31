@@ -2,7 +2,6 @@
 id: k0efe6f0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-10-results
 title: Round 10 Results
 published: '2008-08-03'
 column_slug: event-coverage

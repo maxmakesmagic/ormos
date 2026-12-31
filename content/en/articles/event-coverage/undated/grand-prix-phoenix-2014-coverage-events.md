@@ -2,7 +2,6 @@
 id: r3d71cvx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-phoenix-2014-coverage-events
 title: GRAND PRIX PHOENIX 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

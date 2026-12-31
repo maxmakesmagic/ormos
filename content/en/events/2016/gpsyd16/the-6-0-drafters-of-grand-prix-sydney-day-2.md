@@ -2,7 +2,6 @@
 id: t5hqwcwv
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/the-6-0-drafters-of-grand-prix-sydney-day-2
 title: The 6-0 Drafters of Grand Prix Sydney Day 2
 published: '2016-07-31'
 column_slug: null

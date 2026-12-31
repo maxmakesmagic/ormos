@@ -2,7 +2,6 @@
 id: zt2x27cd
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-30-outcasts-and-wantons
 title: Outcasts and Wantons
 published: '2011-11-30'
 column_slug: arcana

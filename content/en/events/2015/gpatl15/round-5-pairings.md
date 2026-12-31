@@ -2,7 +2,6 @@
 id: nwv5vsp5
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ca670yvk
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

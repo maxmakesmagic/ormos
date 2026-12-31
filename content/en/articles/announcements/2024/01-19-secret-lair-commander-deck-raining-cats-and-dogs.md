@@ -2,7 +2,6 @@
 id: 7sp235mq
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-19-secret-lair-commander-deck-raining-cats-and-dogs
 title: 'Secret Lair Commander Deck: Raining Cats and Dogs'
 published: '2024-01-19'
 column_slug: announcements

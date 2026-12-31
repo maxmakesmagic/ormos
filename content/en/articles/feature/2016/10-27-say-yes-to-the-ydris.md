@@ -2,7 +2,6 @@
 id: ygqq0ap3
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-27-say-yes-to-the-ydris
 title: Say Yes to the Ydris
 published: '2016-10-27'
 column_slug: feature

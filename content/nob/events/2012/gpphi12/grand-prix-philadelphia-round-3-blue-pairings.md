@@ -2,7 +2,6 @@
 id: 9zpw90ky
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-pairings
 title: Grand Prix Philadelphia Round 3 Blue Pairings
 published: '2012-10-27'
 column_slug: null

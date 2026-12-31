@@ -2,7 +2,6 @@
 id: eextsap2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-11-pairings
 title: Round 11 Pairings
 published: '2004-03-28'
 column_slug: event-coverage

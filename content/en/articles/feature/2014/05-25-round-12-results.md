@@ -2,7 +2,6 @@
 id: 6fdpfgzv
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-12-results
 title: ROUND 12 RESULTS
 published: '2014-05-25'
 column_slug: feature

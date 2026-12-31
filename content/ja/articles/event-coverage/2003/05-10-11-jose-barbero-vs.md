@@ -2,7 +2,6 @@
 id: h81t2nj7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-11-jose-barbero-vs
 title: 'ラウンド 11: Jose Barbero vs. 池田 剛'
 published: '2003-05-10'
 column_slug: event-coverage

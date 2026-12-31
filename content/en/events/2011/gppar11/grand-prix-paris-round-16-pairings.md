@@ -2,7 +2,6 @@
 id: aa0rv7ez
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-round-16-pairings
 title: Grand Prix Paris Round 16 Pairings
 published: '2011-02-13'
 column_slug: null

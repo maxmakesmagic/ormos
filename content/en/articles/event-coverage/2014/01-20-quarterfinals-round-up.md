@@ -2,7 +2,6 @@
 id: fe0svj98
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-quarterfinals-round-up
 title: QUARTERFINALS ROUND-UP
 published: '2014-01-20'
 column_slug: event-coverage

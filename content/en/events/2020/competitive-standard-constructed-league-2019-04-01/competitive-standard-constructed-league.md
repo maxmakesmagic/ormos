@@ -2,7 +2,6 @@
 id: gx59tvb2
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2019-04-01/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-04-01'
 column_slug: null

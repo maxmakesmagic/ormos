@@ -2,7 +2,6 @@
 id: z1j0eez3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-1-finals-bryn-kenney-vs-jon-barnes
 title: 'Grinder 1 Finals: Bryn Kenney vs. Jon Barnes'
 published: '2003-06-27'
 column_slug: event-coverage

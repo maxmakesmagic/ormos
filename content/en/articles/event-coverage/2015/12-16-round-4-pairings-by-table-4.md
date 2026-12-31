@@ -2,7 +2,6 @@
 id: hrjn658v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-pairings-by-table-4
 title: Round 4 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

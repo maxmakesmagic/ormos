@@ -2,7 +2,6 @@
 id: d02y8sc2
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-14-standings
 title: Grand Prix Mexico City Round 14 Standings
 published: '2012-03-25'
 column_slug: null

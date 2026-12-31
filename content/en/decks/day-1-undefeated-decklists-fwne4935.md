@@ -2,7 +2,6 @@
 id: fwne4935
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-fwne4935
 title: Day 1 Undefeated Decklists
 published: 2016-11-27
 event_code: null

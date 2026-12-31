@@ -2,7 +2,6 @@
 id: 4swmmf43
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kuala-lumpur-2016
 title: GRAND PRIX KUALA LUMPUR 2016
 published: null
 column_slug: event-coverage

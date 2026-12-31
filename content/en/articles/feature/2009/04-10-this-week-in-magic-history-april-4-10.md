@@ -2,7 +2,6 @@
 id: 3e7cfcxz
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-10-this-week-in-magic-history-april-4-10
 title: 'This Week in Magic History: April 4-10'
 published: '2009-04-10'
 column_slug: feature

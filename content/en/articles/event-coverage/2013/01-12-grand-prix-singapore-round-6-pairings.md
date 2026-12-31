@@ -2,7 +2,6 @@
 id: 0kmbyckv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-12-grand-prix-singapore-round-6-pairings
 title: Grand Prix Singapore Round 6 Pairings
 published: '2013-01-12'
 column_slug: event-coverage

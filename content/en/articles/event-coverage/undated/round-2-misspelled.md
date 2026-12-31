@@ -2,7 +2,6 @@
 id: 98jv8g58
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-misspelled
 title: 'Round 2: Misspelled'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 30ajm19p
 kind: event
 lang: es
-path: /es/events/2017/gpmex17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-04-08'
 column_slug: null

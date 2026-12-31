@@ -2,7 +2,6 @@
 id: ff8pt444
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-12-multiplayer-rules
 title: Multiplayer Rules
 published: '2004-07-12'
 column_slug: feature

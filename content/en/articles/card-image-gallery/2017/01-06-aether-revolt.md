@@ -2,7 +2,6 @@
 id: cqc7j7fe
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/01-06-aether-revolt
 title: Aether Revolt
 published: '2017-01-06'
 column_slug: card-image-gallery

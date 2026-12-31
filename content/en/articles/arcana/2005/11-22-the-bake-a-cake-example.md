@@ -2,7 +2,6 @@
 id: hxws37ac
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-22-the-bake-a-cake-example
 title: The Bake a Cake Example
 published: '2005-11-22'
 column_slug: arcana

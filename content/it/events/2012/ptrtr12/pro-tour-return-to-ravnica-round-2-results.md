@@ -2,7 +2,6 @@
 id: 6r9y4fex
 kind: event
 lang: it
-path: /it/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-2-results
 title: Pro Tour Return to Ravnica Round 2 Results
 published: '2012-10-19'
 column_slug: null

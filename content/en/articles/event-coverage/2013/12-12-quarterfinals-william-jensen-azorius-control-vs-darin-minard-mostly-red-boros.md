@@ -2,7 +2,6 @@
 id: 5a4jm4q9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-12-quarterfinals-william-jensen-azorius-control-vs-darin-minard-mostly-red-boros
 title: 'Quarterfinals: William Jensen (Azorius Control) vs. Darin Minard (Mostly Red
   Boros Burn)'
 published: '2013-12-12'

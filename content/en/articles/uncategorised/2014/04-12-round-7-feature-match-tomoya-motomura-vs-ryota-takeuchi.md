@@ -2,7 +2,6 @@
 id: ydgtv5td
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/04-12-round-7-feature-match-tomoya-motomura-vs-ryota-takeuchi
 title: ROUND 7 FEATURE MATCH - TOMOYA MOTOMURA VS. RYOTA TAKEUCHI
 published: '2014-04-12'
 column_slug: uncategorised

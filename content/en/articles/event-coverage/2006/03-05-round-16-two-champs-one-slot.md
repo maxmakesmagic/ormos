@@ -2,7 +2,6 @@
 id: htj90zvn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-round-16-two-champs-one-slot
 title: 'Round 16: Two Champs, One Slot'
 published: '2006-03-05'
 column_slug: event-coverage

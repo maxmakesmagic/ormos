@@ -2,7 +2,6 @@
 id: q7c6bp4r
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-03-sample-decks
 title: Sample Decks
 published: '2013-06-03'
 column_slug: feature

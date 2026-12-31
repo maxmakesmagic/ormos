@@ -2,7 +2,6 @@
 id: r2s81ykx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-bob-maher-jr-vs-jakub-slemr-czech-republic
 title: 'Round 6 Feature Match: Bob Maher, Jr. vs. Jakub Slemr (Czech Republic)'
 published: null
 column_slug: event-coverage

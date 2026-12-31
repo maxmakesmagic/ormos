@@ -2,7 +2,6 @@
 id: 7z7jycdk
 kind: event
 lang: en
-path: /en/events/2019/standard-ptq-2019-11-04/standard-ptq
 title: Standard PTQ
 published: '2019-11-04'
 column_slug: null

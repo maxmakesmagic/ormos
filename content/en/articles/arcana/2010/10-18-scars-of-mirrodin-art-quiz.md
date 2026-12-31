@@ -2,7 +2,6 @@
 id: avnhhy1y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-18-scars-of-mirrodin-art-quiz
 title: Scars of Mirrodin Art Quiz
 published: '2010-10-18'
 column_slug: arcana

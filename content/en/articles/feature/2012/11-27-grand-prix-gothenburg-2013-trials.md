@@ -2,7 +2,6 @@
 id: bcksyesa
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-27-grand-prix-gothenburg-2013-trials
 title: Grand Prix Gothenburg 2013 Trials
 published: '2012-11-27'
 column_slug: feature

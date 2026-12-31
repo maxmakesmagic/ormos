@@ -2,7 +2,6 @@
 id: pwdx4a3b
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6qpjye9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-3-blue-standings
 title: Round 3 Blue Standings
 published: '2010-07-31'
 column_slug: event-coverage

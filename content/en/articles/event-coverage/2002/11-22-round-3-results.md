@@ -2,7 +2,6 @@
 id: xzrbw1bc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-22-round-3-results
 title: Round 3 Results
 published: '2002-11-22'
 column_slug: event-coverage

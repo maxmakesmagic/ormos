@@ -2,7 +2,6 @@
 id: dzj8rvnw
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-25-grand-prix-pittsburgh-event-information
 title: Grand Prix Pittsburgh Event Information
 published: '2011-05-25'
 column_slug: feature

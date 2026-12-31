@@ -2,7 +2,6 @@
 id: kenpjzzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-grant-van-dyk-vs-andrew-monteith
 title: 'Round 11: Grant van Dyk vs. Andrew Monteith'
 published: '2000-01-01'
 column_slug: event-coverage

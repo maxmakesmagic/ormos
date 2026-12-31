@@ -2,7 +2,6 @@
 id: p8f2ycgt
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-6-pairings
 title: Grand Prix Anaheim Round 6 Pairings
 published: '2012-05-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jjkmgrkh
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/top-4-cards-of-modern-masters-weekend
 title: Top 4 Cards of Modern Masters Weekend
 published: '2015-06-01'
 column_slug: null

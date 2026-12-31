@@ -2,7 +2,6 @@
 id: fv8r0ah4
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/3-vs
 title: 'ラウンド 3: 浅原 晃 vs. 安藤 玲二'
 published: '2005-09-02'
 column_slug: null

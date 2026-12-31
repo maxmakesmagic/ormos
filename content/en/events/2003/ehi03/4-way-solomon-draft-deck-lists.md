@@ -2,7 +2,6 @@
 id: 723qh8jt
 kind: event
 lang: en
-path: /en/events/2003/ehi03/4-way-solomon-draft-deck-lists
 title: 4-way Solomon Draft Deck Lists
 published: null
 column_slug: null

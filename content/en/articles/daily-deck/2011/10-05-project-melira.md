@@ -2,7 +2,6 @@
 id: 9p7p6txa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-05-project-melira
 title: Project Melira
 published: '2011-10-05'
 column_slug: daily-deck

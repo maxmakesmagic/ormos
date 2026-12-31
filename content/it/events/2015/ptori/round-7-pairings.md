@@ -2,7 +2,6 @@
 id: 929dcsv3
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-07-31'
 column_slug: null

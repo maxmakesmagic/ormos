@@ -2,7 +2,6 @@
 id: my8a817j
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/core-set-3
 title: Core Set－帰ってきたカード達－ 第二回
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yc9g60e6
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-blue-round-9-pairings
 title: Grand Prix Charlotte Blue Round 9 Pairings
 published: '2013-02-23'
 column_slug: null

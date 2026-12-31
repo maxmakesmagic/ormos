@@ -2,7 +2,6 @@
 id: x6k573ea
 kind: article
 lang: fr
-path: /fr/articles/buildingonabudget/2007/11-14-la-milice-des-sangamis-la-session-strategique-deuxieme-partie
 title: 'La Milice des sangamis : la session stratégique (Deuxième partie)'
 published: '2007-11-14'
 column_slug: buildingonabudget

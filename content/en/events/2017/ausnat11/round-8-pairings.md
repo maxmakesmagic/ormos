@@ -2,7 +2,6 @@
 id: aenjezwp
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-8-pairings
 title: Round 8 Pairings
 published: '2011-07-23'
 column_slug: null

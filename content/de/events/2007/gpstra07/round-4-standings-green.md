@@ -2,7 +2,6 @@
 id: 1y449ts4
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-4-standings-green
 title: Round 4 Standings (Green)
 published: null
 column_slug: null

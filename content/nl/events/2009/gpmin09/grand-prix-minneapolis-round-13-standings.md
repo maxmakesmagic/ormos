@@ -2,7 +2,6 @@
 id: fng84hw0
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-13-standings
 title: 'Grand Prix Minneapolis: Round 13 Standings'
 published: '2009-11-15'
 column_slug: null

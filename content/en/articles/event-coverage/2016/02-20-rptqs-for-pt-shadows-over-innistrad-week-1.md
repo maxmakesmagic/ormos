@@ -2,7 +2,6 @@
 id: h0d451yy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/02-20-rptqs-for-pt-shadows-over-innistrad-week-1
 title: RPTQs for PT Shadows over Innistrad (Week 1)
 published: '2016-02-20'
 column_slug: event-coverage

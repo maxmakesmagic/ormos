@@ -2,7 +2,6 @@
 id: jnersqny
 kind: deck
 lang: en
-path: /en/decks/mol392174-jnersqny
 title: Magic Online Premier Event Top 8 Decklists (mol392174)
 published: null
 event_code: null

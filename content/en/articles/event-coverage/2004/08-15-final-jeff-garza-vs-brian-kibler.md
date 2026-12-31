@@ -2,7 +2,6 @@
 id: y753jc3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-final-jeff-garza-vs-brian-kibler
 title: 'Final: Jeff Garza vs. Brian Kibler'
 published: '2004-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cymhwyff
 kind: event
 lang: en
-path: /en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash
 title: Qualifiers for Pro Tour Gatecrash
 published: null
 column_slug: null

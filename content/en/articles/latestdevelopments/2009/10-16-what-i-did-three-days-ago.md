@@ -2,7 +2,6 @@
 id: e7jdnhqc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/10-16-what-i-did-three-days-ago
 title: What I Did Three Days Ago
 published: '2009-10-16'
 column_slug: latestdevelopments

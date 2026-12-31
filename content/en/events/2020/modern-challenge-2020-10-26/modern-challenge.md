@@ -2,7 +2,6 @@
 id: ndk2msx6
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-10-26/modern-challenge
 title: Modern Challenge
 published: '2020-10-26'
 column_slug: null

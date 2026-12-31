@@ -2,7 +2,6 @@
 id: y9yggksd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-24-nakamura-freezes-all-opposition
 title: Nakamura Freezes All Opposition
 published: '2006-08-24'
 column_slug: event-coverage

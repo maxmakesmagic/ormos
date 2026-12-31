@@ -2,7 +2,6 @@
 id: sr44az5e
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rt5jm5vq
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-05-magic-cruise-qualifying-season-top-8-decklists-2
 title: 'Magic Cruise Qualifying Season: Top 8 Decklists'
 published: '2008-11-05'
 column_slug: feature

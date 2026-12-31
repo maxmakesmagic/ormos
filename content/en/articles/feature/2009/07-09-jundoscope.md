@@ -2,7 +2,6 @@
 id: ps8cf6js
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-09-jundoscope
 title: Jundoscope
 published: '2009-07-09'
 column_slug: feature

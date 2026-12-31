@@ -2,7 +2,6 @@
 id: 2swc7768
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-10-tempest-playtest-cards
 title: Tempest playtest cards
 published: '2002-01-10'
 column_slug: arcana

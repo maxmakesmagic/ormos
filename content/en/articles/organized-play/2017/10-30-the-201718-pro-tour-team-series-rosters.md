@@ -2,7 +2,6 @@
 id: 5g6d75sd
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-30-the-201718-pro-tour-team-series-rosters
 title: The 2017–18 Pro Tour Team Series Rosters
 published: '2017-10-30'
 column_slug: organized-play

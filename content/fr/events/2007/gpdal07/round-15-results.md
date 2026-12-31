@@ -2,7 +2,6 @@
 id: x2k73xe6
 kind: event
 lang: fr
-path: /fr/events/2007/gpdal07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

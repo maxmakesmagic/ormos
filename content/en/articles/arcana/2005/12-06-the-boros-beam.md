@@ -2,7 +2,6 @@
 id: k31cpdya
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-06-the-boros-beam
 title: The Boros Beam
 published: '2005-12-06'
 column_slug: arcana

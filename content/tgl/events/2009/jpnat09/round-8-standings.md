@@ -2,7 +2,6 @@
 id: 9bnzd15m
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-8-standings
 title: Round 8 Standings
 published: '2009-07-18'
 column_slug: null

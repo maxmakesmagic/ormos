@@ -2,7 +2,6 @@
 id: dngmatsk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/04-09-2011-magic-online-player-of-the-year-standings
 title: 2011 Magic Online Player of the Year Standings
 published: '2009-04-09'
 column_slug: buildingonabudget

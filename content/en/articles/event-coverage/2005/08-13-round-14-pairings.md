@@ -2,7 +2,6 @@
 id: 37tb7z36
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-14-pairings
 title: Round 14 Pairings
 published: '2005-08-13'
 column_slug: event-coverage

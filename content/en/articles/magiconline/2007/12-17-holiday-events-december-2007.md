@@ -2,7 +2,6 @@
 id: 3mwecbe1
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/12-17-holiday-events-december-2007
 title: Holiday Events – December 2007
 published: '2007-12-17'
 column_slug: magiconline

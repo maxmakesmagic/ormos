@@ -2,7 +2,6 @@
 id: phc2w1a3
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2019-01-24/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-01-24'
 column_slug: null

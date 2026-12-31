@@ -2,7 +2,6 @@
 id: vb01f9zf
 kind: event
 lang: de
-path: /de/events/2017/gpden17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-08-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wfd3q7ds
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-round-15-pairings
 title: Grand Prix Amsterdam 2011 Round 15 Pairings
 published: '2011-10-22'
 column_slug: event-coverage

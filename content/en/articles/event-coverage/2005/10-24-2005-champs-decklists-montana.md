@@ -2,7 +2,6 @@
 id: ag873a8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-montana
 title: '2005 Champs Decklists: Montana'
 published: '2005-10-24'
 column_slug: event-coverage

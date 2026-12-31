@@ -2,7 +2,6 @@
 id: v58s253a
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-23-eighth-edition-box-toppers
 title: Eighth Edition box toppers
 published: '2003-07-23'
 column_slug: arcana

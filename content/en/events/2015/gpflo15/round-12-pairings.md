@@ -2,7 +2,6 @@
 id: gwsa0ddq
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-17'
 column_slug: null

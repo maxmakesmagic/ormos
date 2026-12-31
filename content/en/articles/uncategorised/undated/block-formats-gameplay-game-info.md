@@ -2,7 +2,6 @@
 id: 9wesyjcp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/block-formats-gameplay-game-info
 title: BLOCK - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

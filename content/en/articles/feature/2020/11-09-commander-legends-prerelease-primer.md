@@ -2,7 +2,6 @@
 id: jqgk1vaz
 kind: article
 lang: en
-path: /en/articles/feature/2020/11-09-commander-legends-prerelease-primer
 title: Commander Legends Prerelease Primer
 published: '2020-11-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nkwmwnkg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/patrick-chapin-hall-of-fame-top-players
 title: PATRICK CHAPIN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k9e7xj0x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/05-06-phantom-of-the-soap-opera
 title: Phantom of the Soap Opera
 published: '2002-05-06'
 column_slug: makingmagic

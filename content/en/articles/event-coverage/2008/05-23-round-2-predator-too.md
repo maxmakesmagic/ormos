@@ -2,7 +2,6 @@
 id: ynkj0y4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-2-predator-too
 title: 'Round 2: Predator, Too'
 published: '2008-05-23'
 column_slug: event-coverage

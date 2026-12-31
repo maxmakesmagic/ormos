@@ -2,7 +2,6 @@
 id: 2t44cadr
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-13-grand-prixoakland-round-6-standings
 title: 'Grand Prix–Oakland: Round 6 Standings'
 published: '2010-02-13'
 column_slug: event-coverage

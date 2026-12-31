@@ -2,7 +2,6 @@
 id: 7ww0m6nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-antoine-ruel-vs-brian-selden
 title: 'Round 13: Antoine Ruel vs. Brian Selden'
 published: '2000-01-01'
 column_slug: event-coverage

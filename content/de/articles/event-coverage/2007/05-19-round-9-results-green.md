@@ -2,7 +2,6 @@
 id: ym6r2x42
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-9-results-green
 title: Round 9 Results (Green)
 published: '2007-05-19'
 column_slug: event-coverage

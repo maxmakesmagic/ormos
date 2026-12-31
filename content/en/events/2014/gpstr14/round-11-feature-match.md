@@ -2,7 +2,6 @@
 id: 9mdyq928
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-11-feature-match
 title: ROUND 11 FEATURE MATCH
 published: '2014-11-30'
 column_slug: null

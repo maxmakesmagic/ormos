@@ -2,7 +2,6 @@
 id: 2zzam6v2
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-17-hour-of-devastation-mechanics
 title: Hour of Devastation Mechanics
 published: '2017-06-17'
 column_slug: feature

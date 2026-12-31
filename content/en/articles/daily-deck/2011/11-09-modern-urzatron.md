@@ -2,7 +2,6 @@
 id: xx887622
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-09-modern-urzatron
 title: Modern Urzatron
 published: '2011-11-09'
 column_slug: daily-deck

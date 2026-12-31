@@ -2,7 +2,6 @@
 id: g5m0vfsk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/03-08-sliver-me-timbers
 title: Sliver Me Timbers
 published: '2004-03-08'
 column_slug: makingmagic

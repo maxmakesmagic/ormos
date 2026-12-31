@@ -2,7 +2,6 @@
 id: yh3y5sff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-2-eugene-harvey-vs-brad-taulbee
 title: 'Round 2: Eugene Harvey vs. Brad Taulbee'
 published: '2003-06-27'
 column_slug: event-coverage

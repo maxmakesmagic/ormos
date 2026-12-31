@@ -2,7 +2,6 @@
 id: 9tgfk88v
 kind: event
 lang: en
-path: /en/events/2015/gputr15/catching-up-with-the-new-king-of-the-hill
 title: Catching Up with the New King of the Hill
 published: '2015-05-31'
 column_slug: null

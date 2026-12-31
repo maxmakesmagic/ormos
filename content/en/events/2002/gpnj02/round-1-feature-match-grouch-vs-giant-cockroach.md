@@ -2,7 +2,6 @@
 id: ege3x1ab
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-1-feature-match-grouch-vs-giant-cockroach
 title: 'Round 1 Feature Match: Grouch vs. Giant Cockroach'
 published: null
 column_slug: null

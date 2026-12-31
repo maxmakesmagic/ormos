@@ -2,7 +2,6 @@
 id: zgwttx3f
 kind: event
 lang: en
-path: /en/events/2017/standard-mocs-2017-06-03/standard-mocs
 title: Standard MOCS
 published: '2017-06-03'
 column_slug: null

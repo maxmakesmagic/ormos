@@ -2,7 +2,6 @@
 id: 4hzx4b1p
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/10-31-evolution-calling
 title: Evolution Calling
 published: '2002-10-31'
 column_slug: houseofcards

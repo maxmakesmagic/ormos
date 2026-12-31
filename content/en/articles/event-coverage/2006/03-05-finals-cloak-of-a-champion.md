@@ -2,7 +2,6 @@
 id: rc5a58bk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-finals-cloak-of-a-champion
 title: 'Finals: Cloak of a Champion'
 published: '2006-03-05'
 column_slug: event-coverage

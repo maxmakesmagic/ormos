@@ -2,7 +2,6 @@
 id: qp7pvm7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/know-your-role
 title: Know Your Role!
 published: null
 column_slug: event-coverage

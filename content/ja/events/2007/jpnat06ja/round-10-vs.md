@@ -2,7 +2,6 @@
 id: 498tq8w3
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-10-vs
 title: 'Round 10: 清水 直樹(神奈川) vs. 大澤 拓也(神奈川)'
 published: null
 column_slug: null

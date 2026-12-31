@@ -2,7 +2,6 @@
 id: btfagn7m
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-06-25/standard-league
 title: Standard League
 published: '2020-06-25'
 column_slug: null

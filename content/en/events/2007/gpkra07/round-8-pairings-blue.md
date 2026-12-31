@@ -2,7 +2,6 @@
 id: ack8hzpw
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-8-pairings-blue
 title: Round 8 Pairings (Blue)
 published: null
 column_slug: null

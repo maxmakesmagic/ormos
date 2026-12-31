@@ -2,7 +2,6 @@
 id: 49ktphv9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/01-19-wise-words-goodbye-2001
 title: Wise Words - Goodbye 2001!
 published: '2002-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3wb2qgkf
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-09-10'
 column_slug: null

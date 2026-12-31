@@ -2,7 +2,6 @@
 id: gc56scz5
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-2-standings
 title: Round 2 Standings
 published: '2018-07-26'
 column_slug: null

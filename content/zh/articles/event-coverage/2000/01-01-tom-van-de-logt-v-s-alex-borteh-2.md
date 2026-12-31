@@ -2,7 +2,6 @@
 id: zbg7a6h3
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-tom-van-de-logt-v-s-alex-borteh-2
 title: 冠軍決賽：Tom van de Logt（荷蘭）v.s. Alex Borteh（美國）
 published: '2000-01-01'
 column_slug: event-coverage

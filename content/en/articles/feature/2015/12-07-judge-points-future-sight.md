@@ -2,7 +2,6 @@
 id: n0gsvx35
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judge-points-future-sight
 title: 'JUDGE POINTS: Future Sight'
 published: '2015-12-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qhbq5qz3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-03-round-7-results
 title: Round 7 Results
 published: '2007-03-03'
 column_slug: event-coverage

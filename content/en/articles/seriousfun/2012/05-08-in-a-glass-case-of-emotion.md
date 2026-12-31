@@ -2,7 +2,6 @@
 id: bx3gdp0m
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/05-08-in-a-glass-case-of-emotion
 title: In a Glass Case of Emotion
 published: '2012-05-08'
 column_slug: seriousfun

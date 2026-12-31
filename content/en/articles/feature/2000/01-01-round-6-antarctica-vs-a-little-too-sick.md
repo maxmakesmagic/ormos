@@ -2,7 +2,6 @@
 id: hdknkc8t
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-antarctica-vs-a-little-too-sick
 title: 'Round 6: Antarctica vs. A Little Too Sick'
 published: '2000-01-01'
 column_slug: feature

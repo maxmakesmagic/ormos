@@ -2,7 +2,6 @@
 id: h8dn9sz0
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/05-30-eldritch-moon-rptq-decklists-littleton
 title: Eldritch Moon RPTQ Decklists Littleton
 published: '2016-05-30'
 column_slug: rptq-top-8-decklists

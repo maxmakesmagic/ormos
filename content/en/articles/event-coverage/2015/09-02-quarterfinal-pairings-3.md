@@ -2,7 +2,6 @@
 id: mfrg76k1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-pairings-3
 title: Quarterfinal Pairings
 published: '2015-09-02'
 column_slug: event-coverage

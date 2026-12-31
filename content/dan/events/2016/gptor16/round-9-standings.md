@@ -2,7 +2,6 @@
 id: 5v8akaqb
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-04-30'
 column_slug: null

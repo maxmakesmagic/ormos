@@ -2,7 +2,6 @@
 id: xzxmky7k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/11-10-grand-prix-chicago-round-1-pairings
 title: Grand Prix Chicago Round 1 Pairings
 published: '2012-11-10'
 column_slug: event-coverage

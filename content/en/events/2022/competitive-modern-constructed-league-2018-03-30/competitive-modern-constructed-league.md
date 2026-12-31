@@ -2,7 +2,6 @@
 id: 51rwn7j7
 kind: event
 lang: en
-path: /en/events/2022/competitive-modern-constructed-league-2018-03-30/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-03-30'
 column_slug: null

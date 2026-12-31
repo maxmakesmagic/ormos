@@ -2,7 +2,6 @@
 id: v4kt560b
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-3-blue-results
 title: Round 3 Blue Results
 published: '2010-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3fgs9vev
 kind: event
 lang: de
-path: /de/events/2016/gpalb16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-04-17'
 column_slug: null

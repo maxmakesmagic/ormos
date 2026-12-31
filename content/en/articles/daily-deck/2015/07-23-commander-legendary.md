@@ -2,7 +2,6 @@
 id: ac879n7q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-23-commander-legendary
 title: Commander Legendary
 published: '2015-07-23'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: brrts6tx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/02-23-steeling-the-show
 title: Steeling the Show
 published: '2011-02-23'
 column_slug: buildingonabudget

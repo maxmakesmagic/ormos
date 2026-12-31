@@ -2,7 +2,6 @@
 id: 5zn5stwv
 kind: event
 lang: en
-path: /en/events/2003/ptno03/round-7-gary-wise-vs-mike-turian
 title: 'Round 7: Gary Wise vs. Mike Turian'
 published: null
 column_slug: null

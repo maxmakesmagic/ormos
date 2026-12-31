@@ -2,7 +2,6 @@
 id: 787843r4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-9-mirran-standings
 title: Grand Prix Denver Round 9 Mirran Standings
 published: '2011-02-19'
 column_slug: event-coverage

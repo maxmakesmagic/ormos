@@ -2,7 +2,6 @@
 id: vknnk8a3
 kind: event
 lang: en
-path: /en/events/2013/gpmia13/duke-draws-blood-in-miami
 title: Duke Draws Blood in Miami
 published: '2013-06-30'
 column_slug: null

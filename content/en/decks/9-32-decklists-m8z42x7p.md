@@ -2,7 +2,6 @@
 id: m8z42x7p
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-m8z42x7p
 title: 9-32 Decklists
 published: 2017-08-20
 event_code: null

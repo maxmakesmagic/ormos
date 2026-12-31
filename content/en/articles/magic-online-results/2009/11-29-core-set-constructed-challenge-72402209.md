@@ -2,7 +2,6 @@
 id: 3bk2mpps
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-29-core-set-constructed-challenge-72402209
 title: 'Core Set Constructed Challenge #72402209'
 published: '2009-11-29'
 column_slug: magic-online-results

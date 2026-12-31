@@ -2,7 +2,6 @@
 id: 9xcsdmj2
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/04-20-a-combo-for-common-week
 title: A Combo for Common Week
 published: '2011-04-20'
 column_slug: buildingonabudget

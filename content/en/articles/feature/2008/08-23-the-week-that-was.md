@@ -2,7 +2,6 @@
 id: ddxyzfaq
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-23-the-week-that-was
 title: The Week That Was
 published: '2008-08-23'
 column_slug: feature

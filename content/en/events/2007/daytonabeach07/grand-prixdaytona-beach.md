@@ -2,7 +2,6 @@
 id: ze3e02ch
 kind: event
 lang: en
-path: /en/events/2007/daytonabeach07/grand-prixdaytona-beach
 title: Grand Prix–Daytona Beach
 published: null
 column_slug: null

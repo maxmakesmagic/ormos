@@ -2,7 +2,6 @@
 id: ezq6bppf
 kind: article
 lang: en
-path: /en/articles/announcements/2022/12-13-a-first-look-at-phyrexia-all-will-be-one
 title: 'A First Look at Phyrexia: All Will Be One'
 published: '2022-12-13'
 column_slug: announcements

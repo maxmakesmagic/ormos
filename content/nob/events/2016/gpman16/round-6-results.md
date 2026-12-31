@@ -2,7 +2,6 @@
 id: qzg6xtgh
 kind: event
 lang: nob
-path: /nob/events/2016/gpman16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-05-28'
 column_slug: null

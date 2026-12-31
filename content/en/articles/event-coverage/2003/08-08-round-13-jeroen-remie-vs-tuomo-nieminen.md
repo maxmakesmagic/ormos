@@ -2,7 +2,6 @@
 id: 6hf45a7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-13-jeroen-remie-vs-tuomo-nieminen
 title: 'Round 13: Jeroen Remie vs. Tuomo Nieminen'
 published: '2003-08-08'
 column_slug: event-coverage

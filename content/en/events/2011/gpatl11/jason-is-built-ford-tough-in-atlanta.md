@@ -2,7 +2,6 @@
 id: bdxt0jjq
 kind: event
 lang: en
-path: /en/events/2011/gpatl11/jason-is-built-ford-tough-in-atlanta
 title: Jason is Built Ford Tough in Atlanta
 published: '2011-01-23'
 column_slug: null

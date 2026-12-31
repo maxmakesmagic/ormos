@@ -2,7 +2,6 @@
 id: 45nbx727
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-5-pairings
 title: Round 5 Pairings
 published: '2002-09-27'
 column_slug: event-coverage

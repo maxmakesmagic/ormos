@@ -2,7 +2,6 @@
 id: 5rdsk68q
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/prerelease-events-types-events
 title: PRERELEASE - EVENTS TYPES - EVENTS
 published: null
 column_slug: uncategorised

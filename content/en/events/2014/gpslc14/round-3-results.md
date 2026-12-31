@@ -2,7 +2,6 @@
 id: gfeq7atk
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-09-06'
 column_slug: null

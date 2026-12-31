@@ -2,7 +2,6 @@
 id: 33s155mj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/11-11-the-ingredients-for-great-vanillas
 title: The Ingredients for Great Vanillas
 published: '2016-11-11'
 column_slug: latestdevelopments

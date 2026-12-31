@@ -2,7 +2,6 @@
 id: 1pwp6aj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-barcelona
 title: Barcelona
 published: '2002-03-23'
 column_slug: event-coverage

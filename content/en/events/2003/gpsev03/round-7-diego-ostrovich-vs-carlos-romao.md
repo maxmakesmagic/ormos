@@ -2,7 +2,6 @@
 id: 35jdnk6m
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-7-diego-ostrovich-vs-carlos-romao
 title: 'Round 7: Diego Ostrovich vs. Carlos Romão'
 published: null
 column_slug: null

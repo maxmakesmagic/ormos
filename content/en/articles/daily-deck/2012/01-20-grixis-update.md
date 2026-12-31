@@ -2,7 +2,6 @@
 id: 8fmmscxa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-20-grixis-update
 title: Grixis Update
 published: '2012-01-20'
 column_slug: daily-deck

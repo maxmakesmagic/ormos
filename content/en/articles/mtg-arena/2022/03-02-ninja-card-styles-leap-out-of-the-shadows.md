@@ -2,7 +2,6 @@
 id: d1dyjrv8
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-02-ninja-card-styles-leap-out-of-the-shadows
 title: Ninja Card Styles Leap Out of the Shadows
 published: '2022-03-02'
 column_slug: mtg-arena

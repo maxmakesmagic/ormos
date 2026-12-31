@@ -2,7 +2,6 @@
 id: g19373gq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/10-17-are-you-ready-for-some-futbol
 title: Are You Ready for some Futbol?
 published: '2008-10-17'
 column_slug: theweekthatwas

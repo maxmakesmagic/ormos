@@ -2,7 +2,6 @@
 id: ze7ecfxz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-05-drown-in-sorrow
 title: Drown in Sorrow
 published: '2014-03-05'
 column_slug: wallpapers

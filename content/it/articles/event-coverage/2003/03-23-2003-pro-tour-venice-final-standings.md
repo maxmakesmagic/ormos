@@ -2,7 +2,6 @@
 id: 207evq7p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-23-2003-pro-tour-venice-final-standings
 title: 2003 Pro Tour Venice Final Standings
 published: '2003-03-23'
 column_slug: event-coverage

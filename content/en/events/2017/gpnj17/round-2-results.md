@@ -2,7 +2,6 @@
 id: jxp0xh1b
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-03-11'
 column_slug: null

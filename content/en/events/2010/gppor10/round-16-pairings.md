@@ -2,7 +2,6 @@
 id: fj5s7m6q
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-16-pairings
 title: Round 16 Pairings
 published: '2010-09-12'
 column_slug: null

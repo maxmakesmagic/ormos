@@ -2,7 +2,6 @@
 id: n80ge8hg
 kind: event
 lang: en
-path: /en/events/2003/gpno03/day-2-decklists
 title: Day 2 Decklists
 published: null
 column_slug: null

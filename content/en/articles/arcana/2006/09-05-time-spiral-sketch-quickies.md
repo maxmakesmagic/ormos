@@ -2,7 +2,6 @@
 id: 7gd4x7dk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-05-time-spiral-sketch-quickies
 title: Time Spiral Sketch Quickies
 published: '2006-09-05'
 column_slug: arcana

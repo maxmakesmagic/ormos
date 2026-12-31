@@ -2,7 +2,6 @@
 id: vgq07zer
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/10-16-olivers-army
 title: Oliver's Army
 published: '2015-10-16'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: dffzdxpq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/05-02-masters-2-vs-nicolas-olivieri
 title: 'Masters ラウンド 2: 岡本尋 vs. Nicolas Olivieri'
 published: '2002-05-02'
 column_slug: event-coverage

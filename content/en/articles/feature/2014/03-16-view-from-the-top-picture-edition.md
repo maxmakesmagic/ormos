@@ -2,7 +2,6 @@
 id: 7tph57g0
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-view-from-the-top-picture-edition
 title: 'VIEW FROM THE TOP: PICTURE EDITION!'
 published: '2014-03-16'
 column_slug: feature

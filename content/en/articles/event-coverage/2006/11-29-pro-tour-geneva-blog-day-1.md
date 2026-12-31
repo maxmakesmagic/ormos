@@ -2,7 +2,6 @@
 id: fk1rb8zp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-pro-tour-geneva-blog-day-1
 title: Pro Tour Geneva Blog - Day 1
 published: '2006-11-29'
 column_slug: event-coverage

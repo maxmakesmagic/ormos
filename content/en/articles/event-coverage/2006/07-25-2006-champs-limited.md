@@ -2,7 +2,6 @@
 id: nxc9qby6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-25-2006-champs-limited
 title: '2006 Champs: Limited'
 published: '2006-07-25'
 column_slug: event-coverage

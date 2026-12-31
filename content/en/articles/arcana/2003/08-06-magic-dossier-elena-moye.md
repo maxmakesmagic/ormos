@@ -2,7 +2,6 @@
 id: 3hwmymz7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-06-magic-dossier-elena-moye
 title: 'Magic Dossier: Elena Moye'
 published: '2003-08-06'
 column_slug: arcana

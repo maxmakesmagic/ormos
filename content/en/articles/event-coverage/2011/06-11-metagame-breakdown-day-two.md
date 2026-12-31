@@ -2,7 +2,6 @@
 id: bkfj1bkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-metagame-breakdown-day-two
 title: 'Metagame Breakdown: Day Two'
 published: '2011-06-11'
 column_slug: event-coverage

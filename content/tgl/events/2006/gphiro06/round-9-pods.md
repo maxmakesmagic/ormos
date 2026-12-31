@@ -2,7 +2,6 @@
 id: zkd6fvnb
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

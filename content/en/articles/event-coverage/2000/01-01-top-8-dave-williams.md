@@ -2,7 +2,6 @@
 id: 0vs9td11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-dave-williams
 title: 'Top 8: Dave Williams'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9y6fry6s
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/11-06-the-return-of-wild-nacatl
 title: The Return of Wild Nacatl
 published: '2015-11-06'
 column_slug: top-decks

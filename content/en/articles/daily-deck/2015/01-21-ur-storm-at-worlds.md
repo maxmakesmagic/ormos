@@ -2,7 +2,6 @@
 id: p58sahjg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-21-ur-storm-at-worlds
 title: UR Storm at Worlds
 published: '2015-01-21'
 column_slug: daily-deck

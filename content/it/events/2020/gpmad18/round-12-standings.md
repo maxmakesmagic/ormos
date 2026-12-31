@@ -2,7 +2,6 @@
 id: j06jcy1y
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-12-standings
 title: Round 12 Standings
 published: '2018-03-08'
 column_slug: null

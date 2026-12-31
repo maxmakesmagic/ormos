@@ -2,7 +2,6 @@
 id: 0sdagtbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-by-team-round-8
 title: 'Standings by Team: Round 8'
 published: '2011-11-18'
 column_slug: event-coverage

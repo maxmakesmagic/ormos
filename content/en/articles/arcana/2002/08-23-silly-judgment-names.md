@@ -2,7 +2,6 @@
 id: 01zxp5x1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-23-silly-judgment-names
 title: Silly Judgment names
 published: '2002-08-23'
 column_slug: arcana

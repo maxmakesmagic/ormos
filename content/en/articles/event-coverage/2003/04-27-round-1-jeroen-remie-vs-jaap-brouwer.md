@@ -2,7 +2,6 @@
 id: fmqg8dj4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-1-jeroen-remie-vs-jaap-brouwer
 title: 'Round 1: Jeroen Remie vs Jaap Brouwer'
 published: '2003-04-27'
 column_slug: event-coverage

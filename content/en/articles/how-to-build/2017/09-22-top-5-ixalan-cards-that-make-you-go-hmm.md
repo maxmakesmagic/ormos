@@ -2,7 +2,6 @@
 id: fz871n2h
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/09-22-top-5-ixalan-cards-that-make-you-go-hmm
 title: Top 5 Ixalan Cards That Make You Go Hmm
 published: '2017-09-22'
 column_slug: how-to-build

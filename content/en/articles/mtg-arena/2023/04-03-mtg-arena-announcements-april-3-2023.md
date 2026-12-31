@@ -2,7 +2,6 @@
 id: q50wtbj5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-03-mtg-arena-announcements-april-3-2023
 title: MTG Arena Announcements – April 3, 2023
 published: '2023-04-03'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 8jzvh4a0
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-05-more-spiritual-combos
 title: More Spiritual Combos
 published: '2004-10-05'
 column_slug: arcana

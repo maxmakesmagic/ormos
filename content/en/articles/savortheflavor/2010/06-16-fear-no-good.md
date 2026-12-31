@@ -2,7 +2,6 @@
 id: 1px0sagz
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/06-16-fear-no-good
 title: Fear No Good
 published: '2010-06-16'
 column_slug: savortheflavor

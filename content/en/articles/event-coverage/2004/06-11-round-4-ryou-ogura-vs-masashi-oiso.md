@@ -2,7 +2,6 @@
 id: rs9grc03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-4-ryou-ogura-vs-masashi-oiso
 title: 'Round 4: Ryou Ogura vs. Masashi Oiso'
 published: '2004-06-11'
 column_slug: event-coverage

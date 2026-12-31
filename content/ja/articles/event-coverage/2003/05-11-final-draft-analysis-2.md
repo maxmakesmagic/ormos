@@ -2,7 +2,6 @@
 id: vp9n3ksx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-final-draft-analysis-2
 title: Final Draft Analysis：大礒正嗣
 published: '2003-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1y51zx20
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-1y51zx20
 title: TRIAL WINNING DECKLISTS
 published: 2014-11-22
 event_code: null

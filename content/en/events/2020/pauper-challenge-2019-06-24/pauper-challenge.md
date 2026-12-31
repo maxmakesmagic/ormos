@@ -2,7 +2,6 @@
 id: dwaj45ny
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-06-24/pauper-challenge
 title: Pauper Challenge
 published: '2019-06-24'
 column_slug: null

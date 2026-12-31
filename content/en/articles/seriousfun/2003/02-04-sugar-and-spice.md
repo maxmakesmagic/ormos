@@ -2,7 +2,6 @@
 id: fsxpaeec
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/02-04-sugar-and-spice
 title: Sugar and Spice...?
 published: '2003-02-04'
 column_slug: seriousfun

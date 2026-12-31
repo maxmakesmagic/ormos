@@ -2,7 +2,6 @@
 id: kdxag128
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-round-6-feature-match-satoshi-nakamura-v-kenichi-fujita
 title: 'Round 6 Feature Match: Satoshi Nakamura v. Kenichi Fujita'
 published: '2002-02-16'
 column_slug: event-coverage

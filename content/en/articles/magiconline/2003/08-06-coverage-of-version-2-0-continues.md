@@ -2,7 +2,6 @@
 id: vg804crr
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/08-06-coverage-of-version-2-0-continues
 title: Coverage Of Version 2.0 Continues
 published: '2003-08-06'
 column_slug: magiconline

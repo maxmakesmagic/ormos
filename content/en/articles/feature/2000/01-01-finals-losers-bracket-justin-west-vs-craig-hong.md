@@ -2,7 +2,6 @@
 id: way9jgcs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-losers-bracket-justin-west-vs-craig-hong
 title: Finals (Loser's Bracket) - Justin West vs. Craig Hong
 published: '2000-01-01'
 column_slug: feature

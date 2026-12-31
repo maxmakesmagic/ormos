@@ -2,7 +2,6 @@
 id: 0vk1sm3e
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/feature
 title: 'Feature: 歩み行く者たち'
 published: null
 column_slug: null

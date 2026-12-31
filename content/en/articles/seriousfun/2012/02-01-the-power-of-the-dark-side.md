@@ -2,7 +2,6 @@
 id: a8vcztpq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-01-the-power-of-the-dark-side
 title: The Power of the Dark Side
 published: '2012-02-01'
 column_slug: seriousfun

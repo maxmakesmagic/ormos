@@ -2,7 +2,6 @@
 id: 9axjdckh
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/05-01-card-of-the-day-may-2006
 title: Card of the Day - May, 2006
 published: '2006-05-01'
 column_slug: cardoftheday

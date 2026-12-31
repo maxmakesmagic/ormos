@@ -2,7 +2,6 @@
 id: 2hbeda4p
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-11-15'
 column_slug: null

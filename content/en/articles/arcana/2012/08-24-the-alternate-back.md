@@ -2,7 +2,6 @@
 id: 7mvnpd0w
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-24-the-alternate-back
 title: The Alternate Back
 published: '2012-08-24'
 column_slug: arcana

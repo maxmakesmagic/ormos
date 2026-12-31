@@ -2,7 +2,6 @@
 id: bydjrp6t
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-03-magic-online-may-2014-events-update
 title: Magic Online May 2014 Events Update
 published: '2014-06-03'
 column_slug: magiconline

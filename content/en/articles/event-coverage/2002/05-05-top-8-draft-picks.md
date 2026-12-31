@@ -2,7 +2,6 @@
 id: 3ccq5847
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-top-8-draft-picks
 title: Top 8 Draft Picks
 published: '2002-05-05'
 column_slug: event-coverage

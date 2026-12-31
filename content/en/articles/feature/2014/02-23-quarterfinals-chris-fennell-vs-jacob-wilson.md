@@ -2,7 +2,6 @@
 id: 979v08pg
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-quarterfinals-chris-fennell-vs-jacob-wilson
 title: 'QUARTERFINALS: CHRIS FENNELL VS. JACOB WILSON'
 published: '2014-02-23'
 column_slug: feature

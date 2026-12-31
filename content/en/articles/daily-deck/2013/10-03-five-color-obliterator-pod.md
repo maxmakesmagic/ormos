@@ -2,7 +2,6 @@
 id: mrs32mm6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-03-five-color-obliterator-pod
 title: Five-Color Obliterator Pod
 published: '2013-10-03'
 column_slug: daily-deck

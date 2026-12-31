@@ -2,7 +2,6 @@
 id: hf30a8y8
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-1-green-pairings
 title: Round 1 Green Pairings
 published: '2010-07-31'
 column_slug: null

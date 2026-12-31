@@ -2,7 +2,6 @@
 id: 9e3ex2d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-junior-super-series-coverage
 title: 2001 Junior Super Series Coverage
 published: '2000-01-01'
 column_slug: event-coverage

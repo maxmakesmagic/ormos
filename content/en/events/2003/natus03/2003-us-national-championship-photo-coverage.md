@@ -2,7 +2,6 @@
 id: bssad9xg
 kind: event
 lang: en
-path: /en/events/2003/natus03/2003-us-national-championship-photo-coverage
 title: 2003 US National Championship Photo Coverage
 published: null
 column_slug: null

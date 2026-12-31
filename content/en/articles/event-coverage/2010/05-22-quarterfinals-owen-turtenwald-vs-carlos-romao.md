@@ -2,7 +2,6 @@
 id: 54zgt6cy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-quarterfinals-owen-turtenwald-vs-carlos-romao
 title: 'Quarterfinals: Owen Turtenwald vs. Carlos Romao'
 published: '2010-05-22'
 column_slug: event-coverage

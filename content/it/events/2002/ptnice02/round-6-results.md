@@ -2,7 +2,6 @@
 id: c3ne0vc7
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

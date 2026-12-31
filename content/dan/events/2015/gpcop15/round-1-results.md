@@ -2,7 +2,6 @@
 id: dtgpv7st
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-06-20'
 column_slug: null

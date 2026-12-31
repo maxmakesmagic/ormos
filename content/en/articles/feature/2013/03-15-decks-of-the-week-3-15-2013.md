@@ -2,7 +2,6 @@
 id: 22kv4wc7
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-15-decks-of-the-week-3-15-2013
 title: 'Decks of the Week: 3/15/2013'
 published: '2013-03-15'
 column_slug: feature

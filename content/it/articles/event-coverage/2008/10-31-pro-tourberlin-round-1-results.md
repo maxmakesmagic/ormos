@@ -2,7 +2,6 @@
 id: 0v77n69v
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-1-results
 title: Pro Tour–Berlin Round 1 Results
 published: '2008-10-31'
 column_slug: event-coverage

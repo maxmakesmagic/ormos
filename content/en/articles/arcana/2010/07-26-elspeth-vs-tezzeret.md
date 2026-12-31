@@ -2,7 +2,6 @@
 id: 10mx6z7p
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-26-elspeth-vs-tezzeret
 title: Elspeth vs. Tezzeret
 published: '2010-07-26'
 column_slug: arcana

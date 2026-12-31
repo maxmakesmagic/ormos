@@ -2,7 +2,6 @@
 id: 1hgd82kp
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-13-last-second-changes
 title: Last-second changes
 published: '2003-01-13'
 column_slug: arcana

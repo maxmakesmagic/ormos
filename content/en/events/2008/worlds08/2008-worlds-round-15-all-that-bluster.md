@@ -2,7 +2,6 @@
 id: 16rvprcx
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-15-all-that-bluster
 title: '2008 Worlds Round 15: All That Bluster....'
 published: null
 column_slug: null

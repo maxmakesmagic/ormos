@@ -2,7 +2,6 @@
 id: hns36065
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-18-your-superdrop-super-invite-for-secret-lairs-second-secretversary-party
 title: Your Superdrop Super-Invite for Secret Lair's Second Secretversary Party!
 published: '2021-11-18'
 column_slug: feature

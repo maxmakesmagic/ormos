@@ -2,7 +2,6 @@
 id: 6a9ynakv
 kind: event
 lang: en
-path: /en/events/2018/pt25a/videos
 title: Videos
 published: null
 column_slug: null

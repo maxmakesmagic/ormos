@@ -2,7 +2,6 @@
 id: 5qp2n38w
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-6-results
 title: Round 6 Results
 published: '2002-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tkbtevhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-manitoba
 title: '2004 Magic State/Province/ Territory/Island Champs: Manitoba'
 published: '2004-10-24'
 column_slug: event-coverage

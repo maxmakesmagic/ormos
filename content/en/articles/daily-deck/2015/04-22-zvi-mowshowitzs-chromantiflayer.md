@@ -2,7 +2,6 @@
 id: dq6wdhga
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-22-zvi-mowshowitzs-chromantiflayer
 title: Zvi Mowshowitz’s Chromantiflayer
 published: '2015-04-22'
 column_slug: daily-deck

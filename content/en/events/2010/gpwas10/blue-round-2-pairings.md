@@ -2,7 +2,6 @@
 id: 1k3xm8jp
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/blue-round-2-pairings
 title: Blue Round 2 Pairings
 published: '2010-05-22'
 column_slug: null

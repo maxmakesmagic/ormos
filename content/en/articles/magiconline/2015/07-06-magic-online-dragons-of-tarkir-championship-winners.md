@@ -2,7 +2,6 @@
 id: cyc6q3fw
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-06-magic-online-dragons-of-tarkir-championship-winners
 title: Magic Online Dragons of Tarkir Championship Winners
 published: '2015-07-06'
 column_slug: magiconline

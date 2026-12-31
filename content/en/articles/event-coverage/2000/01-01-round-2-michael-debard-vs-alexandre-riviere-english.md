@@ -2,7 +2,6 @@
 id: 0mgc01a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-michael-debard-vs-alexandre-riviere-english
 title: Round 2 - Michael Debard vs. Alexandre Riviere(English)
 published: '2000-01-01'
 column_slug: event-coverage

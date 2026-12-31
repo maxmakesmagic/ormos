@@ -2,7 +2,6 @@
 id: w14tsdv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-feature-extended-archetype-breakdown
 title: 'Feature: Extended Archetype Breakdown'
 published: '2005-10-28'
 column_slug: event-coverage

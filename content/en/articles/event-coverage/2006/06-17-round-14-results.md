@@ -2,7 +2,6 @@
 id: jsxbjhhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-14-results
 title: Round 14 Results
 published: '2006-06-17'
 column_slug: event-coverage

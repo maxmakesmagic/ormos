@@ -2,7 +2,6 @@
 id: xqg1jvn0
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/enjoy-it-your-way
 title: Enjoy It Your Way
 published: '2016-01-31'
 column_slug: null

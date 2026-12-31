@@ -2,7 +2,6 @@
 id: yhdd9ejg
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/quick-questions-1-what-was-the-best-card-in-your-deck-on-day-1
 title: 'Quick Questions #1: What was the best card in your deck on Day 1?'
 published: '2015-10-11'
 column_slug: null

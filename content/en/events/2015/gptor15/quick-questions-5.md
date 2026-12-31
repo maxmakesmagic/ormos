@@ -2,7 +2,6 @@
 id: tcgdrc2t
 kind: event
 lang: en
-path: /en/events/2015/gptor15/quick-questions-5
 title: 'QUICK QUESTIONS #5'
 published: '2015-05-03'
 column_slug: null

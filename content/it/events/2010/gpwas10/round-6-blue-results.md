@@ -2,7 +2,6 @@
 id: mz0w6q0a
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-6-blue-results
 title: Round 6 Blue Results
 published: '2010-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t2a8hjcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-2002-european-championship-coverage
 title: 2002 European Championship Coverage
 published: '2002-06-28'
 column_slug: event-coverage

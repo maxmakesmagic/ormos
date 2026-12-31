@@ -2,7 +2,6 @@
 id: bsc8y0gx
 kind: event
 lang: en
-path: /en/events/2009/berlin08-aunz/pro-tour-berlin-qualifier-season
 title: Pro Tour Berlin Qualifier Season
 published: null
 column_slug: null

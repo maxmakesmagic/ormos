@@ -2,7 +2,6 @@
 id: 2cmh39dj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/09-02-bond-sanguine-bond
 title: Bond ... Sanguine Bond
 published: '2009-09-02'
 column_slug: buildingonabudget

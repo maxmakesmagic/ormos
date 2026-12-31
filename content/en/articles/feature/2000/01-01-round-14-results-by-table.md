@@ -2,7 +2,6 @@
 id: bs7xw52h
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-14-results-by-table
 title: Round 14 Results (by Table)
 published: '2000-01-01'
 column_slug: feature

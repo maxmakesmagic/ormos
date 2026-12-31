@@ -2,7 +2,6 @@
 id: 67p47rz4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/06-08-damia-sage-of-stone
 title: Damia, Sage of Stone
 published: '2011-06-08'
 column_slug: savortheflavor

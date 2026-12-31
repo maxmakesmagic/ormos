@@ -2,7 +2,6 @@
 id: 7s5122dd
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-7-pairings-blue-bracket
 title: 'Round 7: Pairings (Blue Bracket)'
 published: null
 column_slug: null

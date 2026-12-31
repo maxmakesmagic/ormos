@@ -2,7 +2,6 @@
 id: mbvrxwjb
 kind: deck
 lang: en
-path: /en/decks/9-64th-decklists-mbvrxwjb
 title: 9-64th Decklists
 published: 2016-12-04
 event_code: null

@@ -2,7 +2,6 @@
 id: 8t3nkhnf
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-1-results
 title: Round 1 Results
 published: '2007-03-17'
 column_slug: event-coverage

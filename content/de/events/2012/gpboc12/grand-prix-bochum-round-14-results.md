@@ -2,7 +2,6 @@
 id: b6q803f0
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-14-results
 title: Grand Prix Bochum Round 14 Results
 published: '2012-11-18'
 column_slug: null

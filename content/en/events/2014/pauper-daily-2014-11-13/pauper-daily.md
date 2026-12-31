@@ -2,7 +2,6 @@
 id: wn6215r2
 kind: event
 lang: en
-path: /en/events/2014/pauper-daily-2014-11-13/pauper-daily
 title: Pauper Daily
 published: '2014-11-13'
 column_slug: null

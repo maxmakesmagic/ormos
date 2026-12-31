@@ -2,7 +2,6 @@
 id: cvs77sdw
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/06-03-summer-is-upon-us
 title: Summer Is Upon Us
 published: '2006-06-03'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: nc1b6716
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-quarterfinals-a-lucky-charm
 title: 'Quarterfinals: A Lucky Charm'
 published: '2013-05-19'
 column_slug: event-coverage

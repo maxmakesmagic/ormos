@@ -2,7 +2,6 @@
 id: a1shtewx
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/a1shtewx
 title: '準々決勝:'
 published: null
 column_slug: null

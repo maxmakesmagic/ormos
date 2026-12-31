@@ -2,7 +2,6 @@
 id: f2wt1fg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-tomi-walamies-vs-david-humpherys
 title: 'Semifinal: Tomi Walamies vs. David Humpherys'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mpqxd4b3
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/semifinals-anton-jonsson-vs-antoine-ruel
 title: 'Semifinals: Anton Jonsson vs. Antoine Ruel'
 published: null
 column_slug: null

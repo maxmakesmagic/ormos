@@ -2,7 +2,6 @@
 id: 7xf94w3n
 kind: event
 lang: nob
-path: /nob/events/2018/gpwar18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-11-21'
 column_slug: null

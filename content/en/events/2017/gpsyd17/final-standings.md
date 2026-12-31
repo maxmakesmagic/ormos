@@ -2,7 +2,6 @@
 id: srtbpnrs
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/final-standings
 title: Final Standings
 published: '2017-06-26'
 column_slug: null

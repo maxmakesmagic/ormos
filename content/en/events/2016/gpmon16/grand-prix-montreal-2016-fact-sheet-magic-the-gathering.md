@@ -2,7 +2,6 @@
 id: n9x2cmg3
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/grand-prix-montreal-2016-fact-sheet-magic-the-gathering
 title: 'GRAND PRIX MONTREAL 2016 FACT SHEET MAGIC: THE GATHERING'
 published: null
 column_slug: null

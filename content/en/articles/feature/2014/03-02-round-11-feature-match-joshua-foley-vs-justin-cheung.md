@@ -2,7 +2,6 @@
 id: m6a0c03x
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-round-11-feature-match-joshua-foley-vs-justin-cheung
 title: ROUND 11 FEATURE MATCH - JOSHUA FOLEY VS. JUSTIN CHEUNG
 published: '2014-03-02'
 column_slug: feature

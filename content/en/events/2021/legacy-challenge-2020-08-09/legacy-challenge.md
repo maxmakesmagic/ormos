@@ -2,7 +2,6 @@
 id: 044r1zdn
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2020-08-09/legacy-challenge
 title: Legacy Challenge
 published: '2020-08-09'
 column_slug: null

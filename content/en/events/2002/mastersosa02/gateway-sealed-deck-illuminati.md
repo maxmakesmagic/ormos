@@ -2,7 +2,6 @@
 id: n85jsccw
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/gateway-sealed-deck-illuminati
 title: 'Gateway Sealed Deck: Illuminati'
 published: null
 column_slug: null

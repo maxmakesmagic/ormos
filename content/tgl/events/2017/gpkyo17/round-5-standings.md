@@ -2,7 +2,6 @@
 id: j4t4j1f3
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-07-22'
 column_slug: null

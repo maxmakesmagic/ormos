@@ -2,7 +2,6 @@
 id: gh6v5ht0
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-9-pairings
 title: Round 9 Pairings
 published: '2010-12-10'
 column_slug: null

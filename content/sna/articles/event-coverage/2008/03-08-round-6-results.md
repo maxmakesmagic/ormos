@@ -2,7 +2,6 @@
 id: 998d3fnx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-08-round-6-results
 title: Round 6 Results
 published: '2008-03-08'
 column_slug: event-coverage

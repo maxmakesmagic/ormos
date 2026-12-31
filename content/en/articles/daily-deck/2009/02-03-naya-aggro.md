@@ -2,7 +2,6 @@
 id: fh05wkqs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-03-naya-aggro
 title: Naya Aggro
 published: '2009-02-03'
 column_slug: daily-deck

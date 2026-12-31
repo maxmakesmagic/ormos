@@ -2,7 +2,6 @@
 id: jatzxzh3
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-26-friday-nights-two-in-the-queue
 title: 'Friday Nights: Two in the Queue'
 published: '2017-10-26'
 column_slug: feature

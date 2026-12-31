@@ -2,7 +2,6 @@
 id: 6tj011we
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-13-absence
 title: Absence
 published: '2013-05-13'
 column_slug: makingmagic

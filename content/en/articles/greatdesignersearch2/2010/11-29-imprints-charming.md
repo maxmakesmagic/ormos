@@ -2,7 +2,6 @@
 id: gsarq8kh
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-29-imprints-charming
 title: Imprints Charming
 published: '2010-11-29'
 column_slug: greatdesignersearch2

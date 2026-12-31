@@ -2,7 +2,6 @@
 id: 4zkeg2np
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/08-01-wallpaper-of-the-week-talrand-sky-summoner
 title: 'Wallpaper of the Week: Talrand, Sky Summoner'
 published: '2012-08-01'
 column_slug: wallpapers

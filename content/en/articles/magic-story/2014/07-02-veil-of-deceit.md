@@ -2,7 +2,6 @@
 id: kz71bjz3
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/07-02-veil-of-deceit
 title: Veil of Deceit
 published: '2014-07-02'
 column_slug: magic-story

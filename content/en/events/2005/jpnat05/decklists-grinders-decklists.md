@@ -2,7 +2,6 @@
 id: tkr27b4y
 kind: event
 lang: en
-path: /en/events/2005/jpnat05/decklists-grinders-decklists
 title: 'Decklists: Grinders Decklists'
 published: null
 column_slug: null

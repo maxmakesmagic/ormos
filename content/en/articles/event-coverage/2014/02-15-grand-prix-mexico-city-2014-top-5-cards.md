@@ -2,7 +2,6 @@
 id: zamvd8k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-grand-prix-mexico-city-2014-top-5-cards
 title: Grand Prix Mexico City 2014 - Top 5 Cards
 published: '2014-02-15'
 column_slug: event-coverage

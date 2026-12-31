@@ -2,7 +2,6 @@
 id: 0eck57j4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/02-05-the-tribe-of-the-blue-squid
 title: The Tribe of the Blue Squid
 published: '2002-02-05'
 column_slug: seriousfun

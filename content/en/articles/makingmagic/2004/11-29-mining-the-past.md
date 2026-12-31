@@ -2,7 +2,6 @@
 id: 5e5rjwwt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/11-29-mining-the-past
 title: Mining the Past
 published: '2004-11-29'
 column_slug: makingmagic

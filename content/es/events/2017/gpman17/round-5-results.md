@@ -2,7 +2,6 @@
 id: y0p0qxwy
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-06-03'
 column_slug: null

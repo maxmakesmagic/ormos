@@ -2,7 +2,6 @@
 id: gn2bjv85
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/11-04-reinforcing-the-structure
 title: Reinforcing the Structure
 published: '2005-11-04'
 column_slug: latestdevelopments

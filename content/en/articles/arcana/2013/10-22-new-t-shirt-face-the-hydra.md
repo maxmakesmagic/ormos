@@ -2,7 +2,6 @@
 id: 35735r2b
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-22-new-t-shirt-face-the-hydra
 title: 'New T-Shirt: Face the Hydra'
 published: '2013-10-22'
 column_slug: arcana

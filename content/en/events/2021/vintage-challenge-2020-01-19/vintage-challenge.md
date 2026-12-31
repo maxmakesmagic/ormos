@@ -2,7 +2,6 @@
 id: hkyryt54
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-01-19/vintage-challenge
 title: Vintage Challenge
 published: '2020-01-19'
 column_slug: null

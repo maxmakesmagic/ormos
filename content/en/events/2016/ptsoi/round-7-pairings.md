@@ -2,7 +2,6 @@
 id: c9pvxpzd
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-04-22'
 column_slug: null

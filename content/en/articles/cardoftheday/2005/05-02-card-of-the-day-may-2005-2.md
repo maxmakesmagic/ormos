@@ -2,7 +2,6 @@
 id: zgg25hg7
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2
 title: Card of the Day - May, 2005
 published: '2005-05-02'
 column_slug: cardoftheday

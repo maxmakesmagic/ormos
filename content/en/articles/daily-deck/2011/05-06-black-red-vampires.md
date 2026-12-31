@@ -2,7 +2,6 @@
 id: nmpytw87
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-06-black-red-vampires
 title: Black-Red Vampires
 published: '2011-05-06'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gsy2amwx
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-25-the-look-of-return-to-ravnica
 title: The Look of Return to Ravnica
 published: '2012-09-25'
 column_slug: feature

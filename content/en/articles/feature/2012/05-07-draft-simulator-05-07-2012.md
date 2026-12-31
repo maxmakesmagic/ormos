@@ -2,7 +2,6 @@
 id: enmh7fyc
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-07-draft-simulator-05-07-2012
 title: 'Draft Simulator: 05/07/2012'
 published: '2012-05-07'
 column_slug: feature

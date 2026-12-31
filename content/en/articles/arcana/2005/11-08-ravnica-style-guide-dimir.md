@@ -2,7 +2,6 @@
 id: jx1w3h6f
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-08-ravnica-style-guide-dimir
 title: 'Ravnica Style Guide: Dimir'
 published: '2005-11-08'
 column_slug: arcana

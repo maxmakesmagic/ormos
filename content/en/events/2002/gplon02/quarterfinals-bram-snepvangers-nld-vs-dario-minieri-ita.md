@@ -2,7 +2,6 @@
 id: wfw4ja24
 kind: event
 lang: en
-path: /en/events/2002/gplon02/quarterfinals-bram-snepvangers-nld-vs-dario-minieri-ita
 title: 'Quarterfinals: Bram Snepvangers (NLD) vs Dario Minieri (ITA)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k5qcvxkc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/01-30-the-shift-key
 title: The Shift Key
 published: '2007-01-30'
 column_slug: limitedinformation

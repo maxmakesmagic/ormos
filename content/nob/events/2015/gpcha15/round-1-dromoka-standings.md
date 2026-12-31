@@ -2,7 +2,6 @@
 id: rrg2k2gy
 kind: event
 lang: nob
-path: /nob/events/2015/gpcha15/round-1-dromoka-standings
 title: ROUND 1 DROMOKA STANDINGS
 published: '2015-06-13'
 column_slug: null

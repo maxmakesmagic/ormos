@@ -2,7 +2,6 @@
 id: fbz18hch
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-24/standard-daily
 title: Standard Daily
 published: '2016-02-24'
 column_slug: null

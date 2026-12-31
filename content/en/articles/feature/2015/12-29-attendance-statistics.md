@@ -2,7 +2,6 @@
 id: 2m8wx60d
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-attendance-statistics
 title: Attendance Statistics
 published: '2015-12-29'
 column_slug: feature

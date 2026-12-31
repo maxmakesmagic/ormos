@@ -2,7 +2,6 @@
 id: 4xwf9pdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-14-hiroto-watanabe-vs-kenichi-fujita
 title: 'Round 14: Hiroto Watanabe vs. Kenichi Fujita'
 published: '2015-09-02'
 column_slug: event-coverage

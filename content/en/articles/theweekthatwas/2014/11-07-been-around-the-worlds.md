@@ -2,7 +2,6 @@
 id: zpxd4k81
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/11-07-been-around-the-worlds
 title: Been Around the Worlds
 published: '2014-11-07'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 6h9bzdez
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/6h9bzdez
 title: ジグザグ・フォーマット
 published: null
 column_slug: null

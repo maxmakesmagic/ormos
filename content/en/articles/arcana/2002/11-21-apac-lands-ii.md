@@ -2,7 +2,6 @@
 id: 974bxs9y
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-21-apac-lands-ii
 title: APAC Lands II
 published: '2002-11-21'
 column_slug: arcana

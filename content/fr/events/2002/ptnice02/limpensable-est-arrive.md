@@ -2,7 +2,6 @@
 id: 67kg2sa5
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/limpensable-est-arrive
 title: L'impensable est arrivé!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qzxbvvh7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-14-anton-jonsson-vs-nicolai-herzog
 title: 'Round 14: Anton Jonsson vs. Nicolai Herzog'
 published: '2002-05-04'
 column_slug: event-coverage

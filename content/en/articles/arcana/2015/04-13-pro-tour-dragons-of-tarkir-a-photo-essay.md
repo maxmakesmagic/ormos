@@ -2,7 +2,6 @@
 id: 64gd9ezv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-13-pro-tour-dragons-of-tarkir-a-photo-essay
 title: Pro Tour Dragons of Tarkir - A Photo Essay
 published: '2015-04-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t4racw07
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/round-15-results
 title: Round 15 Results
 published: '2018-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xcp6rts9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-13-double-darkblastin-with-dredge
 title: Double Darkblastin' with Dredge
 published: '2005-10-13'
 column_slug: arcana

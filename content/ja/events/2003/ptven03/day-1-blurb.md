@@ -2,7 +2,6 @@
 id: 8a3bepn7
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/day-1-blurb
 title: Day 1 Blurb
 published: null
 column_slug: null

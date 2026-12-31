@@ -2,7 +2,6 @@
 id: aq1ezy33
 kind: article
 lang: en
-path: /en/articles/podcasts/2006/07-01-forecast-for-july-chilly
 title: 'Forecast for July: Chilly'
 published: '2006-07-01'
 column_slug: podcasts

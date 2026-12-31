@@ -2,7 +2,6 @@
 id: tjx5sakm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-deck-analysis-pirates
 title: Deck Analysis – Pirates
 published: '2002-08-31'
 column_slug: event-coverage

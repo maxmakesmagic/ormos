@@ -2,7 +2,6 @@
 id: 0xxtq19z
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/02-01-wallpaper-of-the-week-winnower-patrol
 title: 'Wallpaper of the Week: Winnower Patrol'
 published: '2008-02-01'
 column_slug: wallpapers

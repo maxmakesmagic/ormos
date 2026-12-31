@@ -2,7 +2,6 @@
 id: 2pdx06as
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/01-09-body-slammed
 title: Body Slammed
 published: '2007-01-09'
 column_slug: seriousfun

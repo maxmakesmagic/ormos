@@ -2,7 +2,6 @@
 id: 2sje8rap
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-8-feature-match-victor-fernando-silva-vs-joao-paulo-araujo
 title: ROUND 8 FEATURE MATCH - VICTOR FERNANDO SILVA VS. JOÃO PAULO ARAUJO
 published: '2013-12-09'
 column_slug: feature

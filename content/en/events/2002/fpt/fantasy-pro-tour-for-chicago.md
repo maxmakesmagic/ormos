@@ -2,7 +2,6 @@
 id: jfmv2gfb
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-chicago
 title: Fantasy Pro Tour for Chicago
 published: '2003-01-13'
 column_slug: null

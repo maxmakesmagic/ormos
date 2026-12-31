@@ -2,7 +2,6 @@
 id: y8hbht7s
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-10-09'
 column_slug: null

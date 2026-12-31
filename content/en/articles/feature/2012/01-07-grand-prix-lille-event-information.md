@@ -2,7 +2,6 @@
 id: 3nz6ay6d
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-07-grand-prix-lille-event-information
 title: Grand Prix Lille Event Information
 published: '2012-01-07'
 column_slug: feature

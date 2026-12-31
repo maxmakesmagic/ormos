@@ -2,7 +2,6 @@
 id: 7ew9pcmf
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-04-announcing-shadowmoor
 title: Announcing Shadowmoor
 published: '2007-10-04'
 column_slug: arcana

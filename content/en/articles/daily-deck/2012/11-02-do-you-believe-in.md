@@ -2,7 +2,6 @@
 id: 0pm134gn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-02-do-you-believe-in
 title: Do You Believe In...?
 published: '2012-11-02'
 column_slug: daily-deck

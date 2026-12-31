@@ -2,7 +2,6 @@
 id: yxxkw4dz
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-13-change-on-the-horizon
 title: Change On The Horizon
 published: '2006-09-13'
 column_slug: feature

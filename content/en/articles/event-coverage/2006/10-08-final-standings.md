@@ -2,7 +2,6 @@
 id: 16rnsssr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-08-final-standings
 title: Final Standings
 published: '2006-10-08'
 column_slug: event-coverage

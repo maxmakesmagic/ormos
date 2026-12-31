@@ -2,7 +2,6 @@
 id: pp987c37
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-04-grand-prix-pittsburgh-2013-trials
 title: Grand Prix Pittsburgh 2013 Trials
 published: '2013-02-04'
 column_slug: feature

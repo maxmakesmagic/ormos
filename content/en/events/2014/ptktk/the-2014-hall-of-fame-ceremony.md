@@ -2,7 +2,6 @@
 id: 2v4nxkfd
 kind: event
 lang: en
-path: /en/events/2014/ptktk/the-2014-hall-of-fame-ceremony
 title: THE 2014 HALL OF FAME CEREMONY
 published: '2014-10-11'
 column_slug: null

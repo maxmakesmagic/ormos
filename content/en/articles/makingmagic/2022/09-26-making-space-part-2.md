@@ -2,7 +2,6 @@
 id: nea3ghv3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/09-26-making-space-part-2
 title: Making Space, Part 2
 published: '2022-09-26'
 column_slug: makingmagic

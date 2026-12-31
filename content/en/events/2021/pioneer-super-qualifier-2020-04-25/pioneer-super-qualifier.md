@@ -2,7 +2,6 @@
 id: whx52wpj
 kind: event
 lang: en
-path: /en/events/2021/pioneer-super-qualifier-2020-04-25/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-04-25'
 column_slug: null

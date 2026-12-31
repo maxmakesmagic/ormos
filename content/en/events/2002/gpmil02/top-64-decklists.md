@@ -2,7 +2,6 @@
 id: 9y3eb85q
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/top-64-decklists
 title: Top 64 Decklists
 published: null
 column_slug: null

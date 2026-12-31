@@ -2,7 +2,6 @@
 id: xhcs9wqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-7-chris-clapton-vs-amiel-tenembaum
 title: 'Feature Match Round 7: Chris Clapton vs. Amiel Tenembaum'
 published: '2003-08-24'
 column_slug: event-coverage

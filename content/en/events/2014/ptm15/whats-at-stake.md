@@ -2,7 +2,6 @@
 id: 0ekb85pf
 kind: event
 lang: en
-path: /en/events/2014/ptm15/whats-at-stake
 title: WHAT'S AT STAKE
 published: '2014-08-01'
 column_slug: null

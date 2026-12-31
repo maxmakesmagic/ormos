@@ -2,7 +2,6 @@
 id: cgwzjcvp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-5-pairings
 title: Round 5 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

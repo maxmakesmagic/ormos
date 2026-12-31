@@ -2,7 +2,6 @@
 id: 6wcfmbjm
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/lifetime-winnings-leaders
 title: Lifetime Winnings Leaders
 published: null
 column_slug: event-coverage

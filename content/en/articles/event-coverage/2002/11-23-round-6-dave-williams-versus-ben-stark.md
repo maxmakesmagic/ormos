@@ -2,7 +2,6 @@
 id: dmqhxn31
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-6-dave-williams-versus-ben-stark
 title: 'Round 6: Dave Williams versus Ben Stark'
 published: '2002-11-23'
 column_slug: event-coverage

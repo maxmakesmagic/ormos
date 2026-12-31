@@ -2,7 +2,6 @@
 id: 5ynzq4zc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/10-24-boab-unplugged-kithkin-militia
 title: BoaB Unplugged – Kithkin Militia!
 published: '2007-10-24'
 column_slug: buildingonabudget

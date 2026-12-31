@@ -2,7 +2,6 @@
 id: m598fdsf
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-1-results-green
 title: Round 1 Results (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w2nbqn0n
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g4kz0976
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-14-round-10-results
 title: Round 10 Results
 published: '2005-05-14'
 column_slug: event-coverage

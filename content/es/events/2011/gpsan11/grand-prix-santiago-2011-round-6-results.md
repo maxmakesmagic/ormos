@@ -2,7 +2,6 @@
 id: srrngpr9
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-6-results
 title: Grand Prix Santiago 2011 Round 6 Results
 published: '2011-10-22'
 column_slug: null

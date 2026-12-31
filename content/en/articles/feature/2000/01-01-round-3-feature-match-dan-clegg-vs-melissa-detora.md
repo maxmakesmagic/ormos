@@ -2,7 +2,6 @@
 id: tb3ht514
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-feature-match-dan-clegg-vs-melissa-detora
 title: Round 3 Feature Match - Dan Clegg vs. Melissa Detora
 published: '2000-01-01'
 column_slug: feature

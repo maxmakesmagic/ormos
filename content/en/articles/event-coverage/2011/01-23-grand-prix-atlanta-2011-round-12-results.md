@@ -2,7 +2,6 @@
 id: 9jbdcyxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-12-results
 title: Grand Prix Atlanta 2011 Round 12 Results
 published: '2011-01-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sj8hs9fy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-5-standings-green
 title: Round 5 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

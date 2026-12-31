@@ -2,7 +2,6 @@
 id: kmgm8qqx
 kind: event
 lang: de
-path: /de/events/2020/gppra18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-08-24'
 column_slug: null

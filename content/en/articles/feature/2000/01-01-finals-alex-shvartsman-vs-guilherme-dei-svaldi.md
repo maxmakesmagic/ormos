@@ -2,7 +2,6 @@
 id: mqs5pngc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-alex-shvartsman-vs-guilherme-dei-svaldi
 title: 'Finals: Alex Shvartsman vs. Guilherme Dei Svaldi'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1fb8enbh
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-5-pairings
 title: Round 5 Pairings
 published: '2009-07-17'
 column_slug: null

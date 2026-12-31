@@ -2,7 +2,6 @@
 id: 4tbj6nmp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-08-magic-origins-sample-decks
 title: Magic Origins Sample Decks
 published: '2015-06-08'
 column_slug: arcana

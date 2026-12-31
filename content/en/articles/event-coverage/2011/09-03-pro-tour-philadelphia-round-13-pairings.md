@@ -2,7 +2,6 @@
 id: dzh83277
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-13-pairings
 title: Pro Tour Philadelphia Round 13 Pairings
 published: '2011-09-03'
 column_slug: event-coverage

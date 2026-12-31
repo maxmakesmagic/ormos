@@ -2,7 +2,6 @@
 id: m4c59rqy
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-forcing-your-way-through-the-maze-with-ben-stark
 title: Forcing your Way Through the Maze with Ben Stark
 published: '2013-05-18'
 column_slug: feature

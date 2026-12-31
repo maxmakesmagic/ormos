@@ -2,7 +2,6 @@
 id: nyhx8qtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-round-16-pairings
 title: Round 16 Pairings
 published: '2004-02-28'
 column_slug: event-coverage

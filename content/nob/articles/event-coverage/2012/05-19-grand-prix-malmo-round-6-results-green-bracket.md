@@ -2,7 +2,6 @@
 id: hp54vgy9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/05-19-grand-prix-malmo-round-6-results-green-bracket
 title: Grand Prix Malmo Round 6 Results Green Bracket
 published: '2012-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ya7b8scb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-4-pairings
 title: Round 4 Pairings
 published: '2003-04-12'
 column_slug: event-coverage

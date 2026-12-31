@@ -2,7 +2,6 @@
 id: 3ra7vtjx
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-13-results
 title: Round 13 Results
 published: '2015-11-01'
 column_slug: event-coverage

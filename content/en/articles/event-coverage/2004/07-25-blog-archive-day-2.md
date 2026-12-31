@@ -2,7 +2,6 @@
 id: b22h60jw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-blog-archive-day-2
 title: 'Blog Archive: Day 2'
 published: '2004-07-25'
 column_slug: event-coverage

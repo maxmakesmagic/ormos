@@ -2,7 +2,6 @@
 id: sxwnzvg6
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-5-results-2
 title: Round 5 Results
 published: null
 column_slug: null

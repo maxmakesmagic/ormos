@@ -2,7 +2,6 @@
 id: qevqr98h
 kind: event
 lang: en
-path: /en/events/2007/worlds07/top-standard-decks-3
 title: Top Standard Decks
 published: null
 column_slug: null

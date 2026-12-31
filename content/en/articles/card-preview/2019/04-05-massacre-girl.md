@@ -2,7 +2,6 @@
 id: q144tsp4
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-05-massacre-girl
 title: Massacre Girl
 published: '2019-04-05'
 column_slug: card-preview

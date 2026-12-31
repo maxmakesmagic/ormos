@@ -2,7 +2,6 @@
 id: qj1c9rz9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/09-30-a-planeswalkers-guide-to-zendikar-bala-ged-and-elves
 title: 'A Planeswalker’s Guide to Zendikar: Bala Ged and Elves'
 published: '2009-09-30'
 column_slug: savortheflavor

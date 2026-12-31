@@ -2,7 +2,6 @@
 id: ch2rwrtc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/08-17-original-spin
 title: Original Spin
 published: '2015-08-17'
 column_slug: makingmagic

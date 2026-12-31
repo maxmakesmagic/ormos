@@ -2,7 +2,6 @@
 id: 2y3qq70j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-11-dave-humpherys-vs-mike-long
 title: 'Round 11: Dave Humpherys vs. Mike Long'
 published: '2002-06-01'
 column_slug: event-coverage

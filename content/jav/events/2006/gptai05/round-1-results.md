@@ -2,7 +2,6 @@
 id: 57z5kwbp
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4cf7z8rc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/10-31-grand-prix-bochum-round-12-results
 title: 'Grand-Prix Bochum: Round 12 Results'
 published: '2010-10-31'
 column_slug: event-coverage

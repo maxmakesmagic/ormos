@@ -2,7 +2,6 @@
 id: g1n90zhz
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-of-grand-prix-liverpool-2018-g1n90zhz
 title: Top 4 Decklists of Grand Prix Liverpool 2018
 published: 2018-12-09
 event_code: null

@@ -2,7 +2,6 @@
 id: 8e75xtan
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/coveritlive-day-1-session
 title: 'CoverItLive: Day 1 Session'
 published: '2012-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bvh2rcmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-17-standings
 title: Round 17 Standings
 published: '2002-08-16'
 column_slug: event-coverage

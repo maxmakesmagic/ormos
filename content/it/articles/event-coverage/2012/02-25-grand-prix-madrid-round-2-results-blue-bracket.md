@@ -2,7 +2,6 @@
 id: v2q9v509
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/02-25-grand-prix-madrid-round-2-results-blue-bracket
 title: Grand Prix Madrid Round 2 Results Blue Bracket
 published: '2012-02-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x5y1dp3p
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-7-green-results
 title: Grand Prix Prague Round 7 Green Results
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mgkqk5kj
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-09-tibalt-the-fiend-blooded
 title: Tibalt, the Fiend-Blooded
 published: '2012-04-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3fcxgsv8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2014/05-19-conspiracy-card-image-gallery
 title: Conspiracy Card Image Gallery
 published: '2014-05-19'
 column_slug: card-image-gallery

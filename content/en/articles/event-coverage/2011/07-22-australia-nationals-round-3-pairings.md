@@ -2,7 +2,6 @@
 id: jq233rtq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-3-pairings
 title: 'Australia Nationals: Round 3 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

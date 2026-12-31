@@ -2,7 +2,6 @@
 id: js55wr8h
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/08-29-round-2-playerlist
 title: Round 2 Playerlist
 published: '2008-08-29'
 column_slug: event-coverage

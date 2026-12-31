@@ -2,7 +2,6 @@
 id: g5w63w4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-gifu-ken
 title: '2004 Champs: Gifu-ken'
 published: '2004-11-03'
 column_slug: event-coverage

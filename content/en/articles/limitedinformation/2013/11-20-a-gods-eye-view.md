@@ -2,7 +2,6 @@
 id: bsaa11dq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/11-20-a-gods-eye-view
 title: A God's Eye View
 published: '2013-11-20'
 column_slug: limitedinformation

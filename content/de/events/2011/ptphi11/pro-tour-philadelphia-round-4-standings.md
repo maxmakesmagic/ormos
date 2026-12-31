@@ -2,7 +2,6 @@
 id: 8kkm9skg
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-4-standings
 title: Pro Tour Philadelphia Round 4 Standings
 published: '2011-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kdjcxxdq
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/05-01-card-of-the-day-may-2008-2
 title: Card of the Day - May, 2008
 published: '2008-05-01'
 column_slug: cardoftheday

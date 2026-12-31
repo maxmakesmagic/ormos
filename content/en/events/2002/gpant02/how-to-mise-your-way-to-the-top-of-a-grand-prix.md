@@ -2,7 +2,6 @@
 id: jvfy18xs
 kind: event
 lang: en
-path: /en/events/2002/gpant02/how-to-mise-your-way-to-the-top-of-a-grand-prix
 title: How to Mise Your Way to the Top of a Grand Prix
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k4q0ck1h
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-2-pairings
 title: Round 2 Pairings
 published: '2003-03-28'
 column_slug: event-coverage

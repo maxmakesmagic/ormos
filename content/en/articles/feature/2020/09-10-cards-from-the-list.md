@@ -2,7 +2,6 @@
 id: ybfd8d3a
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-10-cards-from-the-list
 title: Cards from The List
 published: '2020-09-10'
 column_slug: feature

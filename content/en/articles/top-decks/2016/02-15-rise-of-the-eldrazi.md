@@ -2,7 +2,6 @@
 id: aea1tx99
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/02-15-rise-of-the-eldrazi
 title: Rise of the Eldrazi
 published: '2016-02-15'
 column_slug: top-decks

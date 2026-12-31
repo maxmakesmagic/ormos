@@ -2,7 +2,6 @@
 id: yf62z59p
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/championnat-de-france-2007
 title: Championnat de France 2007
 published: null
 column_slug: null

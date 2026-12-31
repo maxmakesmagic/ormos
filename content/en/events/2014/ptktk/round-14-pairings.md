@@ -2,7 +2,6 @@
 id: 0epttgbr
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-10-12'
 column_slug: null

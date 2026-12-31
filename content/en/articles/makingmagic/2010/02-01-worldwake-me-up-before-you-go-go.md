@@ -2,7 +2,6 @@
 id: 7y2k26p5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/02-01-worldwake-me-up-before-you-go-go
 title: Worldwake Me Up Before You Go-Go
 published: '2010-02-01'
 column_slug: makingmagic

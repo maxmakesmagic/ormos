@@ -2,7 +2,6 @@
 id: w3r1syjy
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement-2
 title: June 20 2011 DCI Banned & Restricted List Announcement
 published: '2011-06-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bswgj410
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/3rd-draft-picks
 title: 3rd Draft Picks:金子聖徳
 published: null
 column_slug: null

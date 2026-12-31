@@ -2,7 +2,6 @@
 id: wg5n9x0a
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-08-20'
 column_slug: null

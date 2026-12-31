@@ -2,7 +2,6 @@
 id: 9vpkadz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-23-round-12-pairings
 title: Round 12 Pairings
 published: '2005-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bfeqvw73
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-bfeqvw73
 title: TOP 8 DECKLISTS
 published: 2016-06-05
 event_code: null

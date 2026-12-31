@@ -2,7 +2,6 @@
 id: 2g4rw3hs
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: event-coverage

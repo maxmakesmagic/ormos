@@ -2,7 +2,6 @@
 id: t42x1ea0
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/semifinals-mark-zajdner-v-brian-kibler
 title: 'Semifinals: Mark Zajdner v. Brian Kibler'
 published: null
 column_slug: null

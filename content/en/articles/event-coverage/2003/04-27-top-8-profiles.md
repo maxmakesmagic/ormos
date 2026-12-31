@@ -2,7 +2,6 @@
 id: an89qhav
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-top-8-profiles
 title: Top 8 Profiles
 published: '2003-04-27'
 column_slug: event-coverage

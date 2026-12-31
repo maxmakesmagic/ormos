@@ -2,7 +2,6 @@
 id: g3mb42k6
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/07-10-drafting-hour-of-devastation-archetypes
 title: Drafting Hour of Devastation Archetypes
 published: '2017-07-10'
 column_slug: how-to-play-limited

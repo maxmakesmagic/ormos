@@ -2,7 +2,6 @@
 id: 9575r84a
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

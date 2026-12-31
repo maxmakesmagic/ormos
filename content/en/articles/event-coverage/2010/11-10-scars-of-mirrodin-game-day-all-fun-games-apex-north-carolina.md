@@ -2,7 +2,6 @@
 id: txe4vk7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-10-scars-of-mirrodin-game-day-all-fun-games-apex-north-carolina
 title: 'Scars of Mirrodin Game Day: All Fun & Games, Apex, North Carolina'
 published: '2010-11-10'
 column_slug: event-coverage

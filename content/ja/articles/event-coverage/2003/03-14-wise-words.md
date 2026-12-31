@@ -2,7 +2,6 @@
 id: 3an3cm7g
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-14-wise-words
 title: 'Wise Words: 先人に学べ'
 published: '2003-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: spr9y1s4
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-two-rob-lawing-vs-bryon-lyons
 title: 'Round two: Rob Lawing vs. Bryon Lyons'
 published: null
 column_slug: null

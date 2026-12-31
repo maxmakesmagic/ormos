@@ -2,7 +2,6 @@
 id: bhz4gp0r
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2020-11-22/standard-challenge
 title: Standard Challenge
 published: '2020-11-22'
 column_slug: null

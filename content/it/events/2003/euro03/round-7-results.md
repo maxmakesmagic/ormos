@@ -2,7 +2,6 @@
 id: dk23qfjt
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

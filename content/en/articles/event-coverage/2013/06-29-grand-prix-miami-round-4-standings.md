@@ -2,7 +2,6 @@
 id: ram3gw5h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-grand-prix-miami-round-4-standings
 title: Grand Prix Miami Round 4 Standings
 published: '2013-06-29'
 column_slug: event-coverage

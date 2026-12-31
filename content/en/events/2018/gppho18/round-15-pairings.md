@@ -2,7 +2,6 @@
 id: rx5jckx0
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-03-15'
 column_slug: null

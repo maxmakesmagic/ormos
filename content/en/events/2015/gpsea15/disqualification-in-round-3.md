@@ -2,7 +2,6 @@
 id: 18kjbaz7
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/disqualification-in-round-3
 title: Disqualification in Round 3
 published: '2015-11-07'
 column_slug: null

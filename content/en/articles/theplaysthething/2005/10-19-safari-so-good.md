@@ -2,7 +2,6 @@
 id: 8fpcm7yg
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/10-19-safari-so-good
 title: Safari, So Good
 published: '2005-10-19'
 column_slug: theplaysthething

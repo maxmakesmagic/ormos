@@ -2,7 +2,6 @@
 id: qcz1dvat
 kind: event
 lang: en
-path: /en/events/2005/mi05/invasion-planeshift-apocalypse-draft
 title: Invasion-Planeshift-Apocalypse Draft
 published: null
 column_slug: null

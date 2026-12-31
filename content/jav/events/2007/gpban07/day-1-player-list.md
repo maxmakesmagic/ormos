@@ -2,7 +2,6 @@
 id: cq5dj06f
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

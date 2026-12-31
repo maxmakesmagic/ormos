@@ -2,7 +2,6 @@
 id: rdac1e76
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/coverage-events
 title: COVERAGE - EVENTS
 published: null
 column_slug: uncategorised

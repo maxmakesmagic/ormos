@@ -2,7 +2,6 @@
 id: janp9rgz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-semifinals-jeff-cunningham-vs-mike-emmert
 title: 'Semifinals: Jeff Cunningham vs. Mike Emmert'
 published: '2002-02-24'
 column_slug: event-coverage

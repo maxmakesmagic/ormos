@@ -2,7 +2,6 @@
 id: mg76rs0w
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-15-standings
 title: Grand Prix London Round 15 Standings
 published: '2013-02-10'
 column_slug: null

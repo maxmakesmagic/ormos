@@ -2,7 +2,6 @@
 id: 7dkxncq2
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-2-red-results
 title: ROUND 2 RED RESULTS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q3qtppnk
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-17-grand-prix-leipzig-byes
 title: Grand Prix Leipzig Byes
 published: '2005-02-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: npdta9eb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-27-walking-the-planes-a-matter-of-taste
 title: 'Walking the Planes: A Matter of Taste'
 published: '2013-11-27'
 column_slug: makingmagic

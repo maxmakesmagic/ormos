@@ -2,7 +2,6 @@
 id: 4w1zq5v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-18-results-by-player
 title: Round 18 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

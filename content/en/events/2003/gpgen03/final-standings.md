@@ -2,7 +2,6 @@
 id: 6z60f4qd
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zectx217
 kind: event
 lang: en
-path: /en/events/2016/gpny16/white-blue-midrange-with-jacob-wilson
 title: White-Blue Midrange with Jacob Wilson
 published: '2016-05-08'
 column_slug: null

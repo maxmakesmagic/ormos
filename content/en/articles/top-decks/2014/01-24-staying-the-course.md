@@ -2,7 +2,6 @@
 id: 264ehh17
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/01-24-staying-the-course
 title: Staying the Course
 published: '2014-01-24'
 column_slug: top-decks

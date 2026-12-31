@@ -2,7 +2,6 @@
 id: fqj6txry
 kind: event
 lang: sna
-path: /sna/events/2003/gphir03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

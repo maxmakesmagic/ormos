@@ -2,7 +2,6 @@
 id: 8x4s79yt
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/final-one-titanic-conclusion
 title: Final One Titanic Conclusion
 published: '2012-02-12'
 column_slug: null

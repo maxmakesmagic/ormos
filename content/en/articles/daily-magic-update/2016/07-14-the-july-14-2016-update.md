@@ -2,7 +2,6 @@
 id: hhtjbz3c
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/07-14-the-july-14-2016-update
 title: The July 14, 2016 update
 published: '2016-07-14'
 column_slug: daily-magic-update

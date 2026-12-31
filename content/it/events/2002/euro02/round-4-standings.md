@@ -2,7 +2,6 @@
 id: p7kp4cyr
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

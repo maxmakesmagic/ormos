@@ -2,7 +2,6 @@
 id: 198c75dj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-19-slide
 title: Slide
 published: '2009-03-19'
 column_slug: daily-deck

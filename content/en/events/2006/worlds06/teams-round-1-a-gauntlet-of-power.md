@@ -2,7 +2,6 @@
 id: m23959bc
 kind: event
 lang: en
-path: /en/events/2006/worlds06/teams-round-1-a-gauntlet-of-power
 title: 'Teams Round 1: A Gauntlet of Power'
 published: null
 column_slug: null

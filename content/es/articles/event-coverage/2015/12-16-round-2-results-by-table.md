@@ -2,7 +2,6 @@
 id: g9dvgaqm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-2-results-by-table
 title: Round 2 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

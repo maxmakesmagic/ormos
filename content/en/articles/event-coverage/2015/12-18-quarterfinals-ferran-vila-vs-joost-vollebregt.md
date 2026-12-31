@@ -2,7 +2,6 @@
 id: 813ytzts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-ferran-vila-vs-joost-vollebregt
 title: 'Quarterfinals: Ferran Vila vs. Joost Vollebregt'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: az95whpc
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-26-3-steve-rubin-spins-a-green-white-yarn
 title: (3) Steve Rubin Spins a Green-White Yarn
 published: '2016-06-26'
 column_slug: event-coverage

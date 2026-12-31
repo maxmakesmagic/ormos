@@ -2,7 +2,6 @@
 id: fedvw3ph
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-18-march-18-2011-dci-banned-restricted-list-announcement
 title: March 18 2011 DCI Banned & Restricted List Announcement
 published: '2011-03-18'
 column_slug: feature

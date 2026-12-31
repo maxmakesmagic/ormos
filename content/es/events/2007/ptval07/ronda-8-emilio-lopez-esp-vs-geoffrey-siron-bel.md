@@ -2,7 +2,6 @@
 id: 088871p8
 kind: event
 lang: es
-path: /es/events/2007/ptval07/ronda-8-emilio-lopez-esp-vs-geoffrey-siron-bel
 title: 'Ronda 8: Emilio López (ESP) vs Geoffrey Siron (BEL)'
 published: null
 column_slug: null

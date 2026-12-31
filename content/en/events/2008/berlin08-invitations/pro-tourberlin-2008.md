@@ -2,7 +2,6 @@
 id: qwnqn8wf
 kind: event
 lang: en
-path: /en/events/2008/berlin08-invitations/pro-tourberlin-2008
 title: Pro Tour–Berlin 2008
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dkh02zh2
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/01-30-the-tokens-of-phyrexia-all-will-be-one
 title: 'The Tokens of Phyrexia: All Will Be One'
 published: '2023-01-30'
 column_slug: card-preview

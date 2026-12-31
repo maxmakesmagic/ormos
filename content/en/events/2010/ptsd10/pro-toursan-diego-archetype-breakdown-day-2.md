@@ -2,7 +2,6 @@
 id: bz53cd3w
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-archetype-breakdown-day-2
 title: Pro Tour–San Diego Archetype Breakdown Day 2
 published: '2010-02-20'
 column_slug: null

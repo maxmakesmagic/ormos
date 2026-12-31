@@ -2,7 +2,6 @@
 id: 2v8xjyjz
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/12-31-retaliation-of-ob-nixilis
 title: Retaliation of Ob Nixilis
 published: '2015-12-31'
 column_slug: magic-story

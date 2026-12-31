@@ -2,7 +2,6 @@
 id: d0gjhyd3
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-richard-grace-vs-andrew-varga
 title: 'Round 5: Richard Grace vs. Andrew Varga'
 published: null
 column_slug: null

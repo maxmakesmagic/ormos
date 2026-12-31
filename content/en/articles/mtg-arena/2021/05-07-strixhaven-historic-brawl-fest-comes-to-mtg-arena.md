@@ -2,7 +2,6 @@
 id: 12cy1f8c
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/05-07-strixhaven-historic-brawl-fest-comes-to-mtg-arena
 title: Strixhaven Historic Brawl Fest Comes to MTG Arena
 published: '2021-05-07'
 column_slug: mtg-arena

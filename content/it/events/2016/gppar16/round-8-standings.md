@@ -2,7 +2,6 @@
 id: 6c0fytv9
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-03-20'
 column_slug: null

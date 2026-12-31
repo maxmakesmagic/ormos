@@ -2,7 +2,6 @@
 id: 14p2rj3g
 kind: deck
 lang: en
-path: /en/decks/2009-singapore-national-championship-top-8-decks-14p2rj3g
 title: 2009 Singapore National Championship Top 8 Decks
 published: null
 event_code: null

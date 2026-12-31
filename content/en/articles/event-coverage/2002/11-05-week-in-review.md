@@ -2,7 +2,6 @@
 id: 9g2t0yqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-05-week-in-review
 title: Week in Review
 published: '2002-11-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f4jh0yt2
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-14-a-flash-bash
 title: 'Round 14: A Flash Bash'
 published: '2014-02-22'
 column_slug: null

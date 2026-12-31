@@ -2,7 +2,6 @@
 id: hwqyyze6
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-13-standings
 title: Round 13 Standings
 published: '2018-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wd187tq3
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/12-16-time-walk
 title: Time Walk
 published: '2013-12-16'
 column_slug: wallpapers

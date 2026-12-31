@@ -2,7 +2,6 @@
 id: mdd7bavz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-9-kai-budde-vs-kamiel-cornelissen
 title: 'Round 9: Kai Budde vs. Kamiel Cornelissen'
 published: '2002-03-03'
 column_slug: event-coverage

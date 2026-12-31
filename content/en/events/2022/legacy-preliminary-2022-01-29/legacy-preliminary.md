@@ -2,7 +2,6 @@
 id: 2tvezvw7
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-01-29/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-01-29'
 column_slug: null

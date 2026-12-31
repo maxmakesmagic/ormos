@@ -2,7 +2,6 @@
 id: fpsse0bb
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-12-11'
 column_slug: null

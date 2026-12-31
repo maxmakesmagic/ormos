@@ -2,7 +2,6 @@
 id: jy34nps9
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

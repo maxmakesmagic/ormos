@@ -2,7 +2,6 @@
 id: g3mstazf
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/08-13-you-make-the-card-2-step-9
 title: You Make The Card 2 - Step 9
 published: '2003-08-13'
 column_slug: youmakethecard2

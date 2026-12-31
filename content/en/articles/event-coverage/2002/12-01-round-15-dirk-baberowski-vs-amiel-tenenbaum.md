@@ -2,7 +2,6 @@
 id: 04rvhwm6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-15-dirk-baberowski-vs-amiel-tenenbaum
 title: 'Round 15: Dirk Baberowski vs. Amiel Tenenbaum'
 published: '2002-12-01'
 column_slug: event-coverage

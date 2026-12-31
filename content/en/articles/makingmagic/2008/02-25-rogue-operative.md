@@ -2,7 +2,6 @@
 id: 3zfgq48f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/02-25-rogue-operative
 title: Rogue Operative
 published: '2008-02-25'
 column_slug: makingmagic

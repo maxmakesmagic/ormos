@@ -2,7 +2,6 @@
 id: ej7b23gp
 kind: article
 lang: en
-path: /en/articles/announcements/2021/11-10-oracle-changes
 title: Oracle Changes
 published: '2021-11-10'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: azwm6m4h
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-27-dominaria-card-of-the-day-the-first-eruption
 title: 'Dominaria Card of the Day: The First Eruption'
 published: '2018-03-27'
 column_slug: card-preview

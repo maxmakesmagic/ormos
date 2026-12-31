@@ -2,7 +2,6 @@
 id: wqmaq3xp
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/fifth-dawn-impact
 title: Fifth Dawn Impact
 published: null
 column_slug: null

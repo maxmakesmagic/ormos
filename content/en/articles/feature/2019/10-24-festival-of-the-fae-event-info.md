@@ -2,7 +2,6 @@
 id: cv5sn3kq
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-24-festival-of-the-fae-event-info
 title: 'Festival of the Fae: Event Info'
 published: '2019-10-24'
 column_slug: feature

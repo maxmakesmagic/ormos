@@ -2,7 +2,6 @@
 id: tz6739pv
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-11-feature-match-mauro-capello-vs-sebastian-martinez
 title: 'ROUND 11 FEATURE MATCH: MAURO CAPELLO VS. SEBASTIAN MARTINEZ'
 published: '2014-03-16'
 column_slug: feature

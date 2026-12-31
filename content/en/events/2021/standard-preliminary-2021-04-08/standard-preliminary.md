@@ -2,7 +2,6 @@
 id: z1sm6qph
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-04-08/standard-preliminary
 title: Standard Preliminary
 published: '2021-04-08'
 column_slug: null

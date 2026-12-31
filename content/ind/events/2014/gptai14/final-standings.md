@@ -2,7 +2,6 @@
 id: k5xtds5n
 kind: event
 lang: ind
-path: /ind/events/2014/gptai14/final-standings
 title: FINAL STANDINGS
 published: '2014-07-29'
 column_slug: null

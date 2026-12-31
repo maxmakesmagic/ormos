@@ -2,7 +2,6 @@
 id: 134sgfyw
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-1-tomi-walamies-vs-joshua-wagener
 title: 'Round 1: Tomi Walamies vs. Joshua Wagener'
 published: null
 column_slug: null

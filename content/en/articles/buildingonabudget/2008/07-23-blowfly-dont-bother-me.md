@@ -2,7 +2,6 @@
 id: 1pbcf5p4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/07-23-blowfly-dont-bother-me
 title: Blowfly, Don’t Bother Me
 published: '2008-07-23'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: v24dp1e6
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-1-lets-do-the-time-warp-again
 title: 'Pro Tour–San Diego Round 1: Let''s Do the Time Warp Again'
 published: '2010-02-19'
 column_slug: null

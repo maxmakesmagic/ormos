@@ -2,7 +2,6 @@
 id: cgcb4x1p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-02-codename-of-the-game
 title: Codename of the Game
 published: '2012-03-02'
 column_slug: makingmagic

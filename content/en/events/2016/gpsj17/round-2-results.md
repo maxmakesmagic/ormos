@@ -2,7 +2,6 @@
 id: ac1k0dht
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-01-28'
 column_slug: null

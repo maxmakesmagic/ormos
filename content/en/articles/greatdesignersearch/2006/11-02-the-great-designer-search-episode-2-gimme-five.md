@@ -2,7 +2,6 @@
 id: 7h8jmxax
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five
 title: The Great Designer Search Episode 2 – “Gimme Five”
 published: '2006-11-02'
 column_slug: greatdesignersearch

@@ -2,7 +2,6 @@
 id: 8agx57f9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-02-mini-colony-michigan
 title: 'Mini-Colony: Michigan'
 published: '2002-08-02'
 column_slug: event-coverage

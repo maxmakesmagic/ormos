@@ -2,7 +2,6 @@
 id: 3f0m1ez0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/01-25-a-multikick-in-the-seat-of-the-pants
 title: A Multikick in the Seat of the Pants
 published: '2010-01-25'
 column_slug: makingmagic

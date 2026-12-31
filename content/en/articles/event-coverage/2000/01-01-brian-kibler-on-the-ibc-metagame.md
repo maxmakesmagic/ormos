@@ -2,7 +2,6 @@
 id: 23weyce3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-brian-kibler-on-the-ibc-metagame
 title: Brian Kibler on the IBC Metagame
 published: '2000-01-01'
 column_slug: event-coverage

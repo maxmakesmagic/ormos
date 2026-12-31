@@ -2,7 +2,6 @@
 id: jn8phwps
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-05-17/legacy-daily
 title: Legacy Daily
 published: '2015-05-17'
 column_slug: null

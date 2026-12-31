@@ -2,7 +2,6 @@
 id: b5c83evr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-17-planeswalker-white
 title: Planeswalker White
 published: '2008-11-17'
 column_slug: daily-deck

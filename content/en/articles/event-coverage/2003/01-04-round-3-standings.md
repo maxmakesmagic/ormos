@@ -2,7 +2,6 @@
 id: t2zcccee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-3-standings
 title: Round 3 Standings
 published: '2003-01-04'
 column_slug: event-coverage

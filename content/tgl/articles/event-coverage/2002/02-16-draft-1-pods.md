@@ -2,7 +2,6 @@
 id: 0q9j12fw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-draft-1-pods
 title: Draft 1 Pods
 published: '2002-02-16'
 column_slug: event-coverage

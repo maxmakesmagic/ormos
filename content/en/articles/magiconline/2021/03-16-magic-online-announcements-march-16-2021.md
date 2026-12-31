@@ -2,7 +2,6 @@
 id: sxketmpe
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/03-16-magic-online-announcements-march-16-2021
 title: Magic Online Announcements, March 16, 2021
 published: '2021-03-16'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: vx4h1gt4
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-24-mtgrelaunch-magazine-polls-1
 title: mtgrelaunch_magazine_polls_1
 published: '2008-07-24'
 column_slug: feature

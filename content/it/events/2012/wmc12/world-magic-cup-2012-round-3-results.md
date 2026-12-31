@@ -2,7 +2,6 @@
 id: n52wh2k7
 kind: event
 lang: it
-path: /it/events/2012/wmc12/world-magic-cup-2012-round-3-results
 title: World Magic Cup 2012 Round 3 Results
 published: '2012-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jwt2qanx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-09-black-white-tokens
 title: Black-White Tokens
 published: '2013-07-09'
 column_slug: daily-deck

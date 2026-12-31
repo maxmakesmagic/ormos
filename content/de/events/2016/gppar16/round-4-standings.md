@@ -2,7 +2,6 @@
 id: e06gyb7q
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-03-20'
 column_slug: null

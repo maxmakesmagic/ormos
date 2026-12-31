@@ -2,7 +2,6 @@
 id: 8wat9etz
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-05-announcing-magic-the-gatheringcommander-2015
 title: 'Announcing Magic: The Gathering—Commander (2015)'
 published: '2015-08-05'
 column_slug: arcana

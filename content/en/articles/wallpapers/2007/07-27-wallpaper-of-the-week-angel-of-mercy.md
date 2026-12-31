@@ -2,7 +2,6 @@
 id: 2n23ccnw
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/07-27-wallpaper-of-the-week-angel-of-mercy
 title: 'Wallpaper of the Week: Angel of Mercy'
 published: '2007-07-27'
 column_slug: wallpapers

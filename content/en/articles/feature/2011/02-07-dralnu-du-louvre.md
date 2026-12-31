@@ -2,7 +2,6 @@
 id: sw1kmwa1
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-07-dralnu-du-louvre
 title: Dralnu du Louvre
 published: '2011-02-07'
 column_slug: feature

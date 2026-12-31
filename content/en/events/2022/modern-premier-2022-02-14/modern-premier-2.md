@@ -2,7 +2,6 @@
 id: t728t43k
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2022-02-14/modern-premier-2
 title: Modern Premier
 published: '2022-02-14'
 column_slug: null

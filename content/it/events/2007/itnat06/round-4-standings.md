@@ -2,7 +2,6 @@
 id: 559ksfas
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

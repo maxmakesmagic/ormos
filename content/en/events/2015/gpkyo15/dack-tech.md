@@ -2,7 +2,6 @@
 id: j6p9dg1f
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/dack-tech
 title: '"Dack Tech"'
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y2xvhv4m
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-28-lying-to-a-judge
 title: Lying To A Judge
 published: '2006-07-28'
 column_slug: feature

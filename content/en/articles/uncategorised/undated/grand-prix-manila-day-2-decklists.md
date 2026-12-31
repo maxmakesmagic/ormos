@@ -2,7 +2,6 @@
 id: x3mdv6y6
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-manila-day-2-decklists
 title: Grand Prix Manila Day 2 Decklists
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: yd2jcs3q
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/day-2-standard-metagame-breakdown
 title: Day 2 Standard Metagame Breakdown
 published: '2015-04-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8yf4jy3s
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-mystery-sealed-the-pool
 title: 'Mystery Sealed: The Pool'
 published: '2014-06-28'
 column_slug: feature

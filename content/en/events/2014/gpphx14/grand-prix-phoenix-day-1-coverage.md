@@ -2,7 +2,6 @@
 id: 8wtt8vq5
 kind: event
 lang: en
-path: /en/events/2014/gpphx14/grand-prix-phoenix-day-1-coverage
 title: Grand Prix Phoenix Day 1 Coverage
 published: '2014-04-05'
 column_slug: null

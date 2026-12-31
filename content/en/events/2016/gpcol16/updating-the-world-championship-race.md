@@ -2,7 +2,6 @@
 id: 0mfst1sz
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/updating-the-world-championship-race
 title: Updating the World Championship Race
 published: '2016-06-12'
 column_slug: null

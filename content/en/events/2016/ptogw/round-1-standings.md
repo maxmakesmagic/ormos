@@ -2,7 +2,6 @@
 id: gcwwrvm6
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-02-05'
 column_slug: null

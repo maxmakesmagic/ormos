@@ -2,7 +2,6 @@
 id: b9va902q
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-27-comic-book-previews
 title: Comic Book Previews!
 published: '2011-10-27'
 column_slug: arcana

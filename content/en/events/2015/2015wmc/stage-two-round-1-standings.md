@@ -2,7 +2,6 @@
 id: 8s2yb5tt
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-two-round-1-standings
 title: STAGE TWO ROUND 1 STANDINGS
 published: '2015-12-13'
 column_slug: null

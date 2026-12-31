@@ -2,7 +2,6 @@
 id: 6hh78qpg
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-11-alan-comer-vs-trevor-blackwell
 title: 'Round 11: Alan Comer vs. Trevor Blackwell'
 published: null
 column_slug: null

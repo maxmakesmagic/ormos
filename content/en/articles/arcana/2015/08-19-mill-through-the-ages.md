@@ -2,7 +2,6 @@
 id: 3t0jpy3c
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-19-mill-through-the-ages
 title: Mill Through the Ages
 published: '2015-08-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3reb1y1e
 kind: event
 lang: en
-path: /en/events/2004/ptams04/ask-the-pros
 title: 'Ask The Pros:'
 published: null
 column_slug: null

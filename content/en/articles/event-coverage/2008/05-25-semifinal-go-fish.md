@@ -2,7 +2,6 @@
 id: nkqfv2xk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-semifinal-go-fish
 title: 'Semifinal: Go Fish'
 published: '2008-05-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 44g6wmn8
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-22-magic-at-nico-nico-cho-kaigi-2
 title: Magic at Nico Nico Cho Kaigi 2
 published: '2013-04-22'
 column_slug: feature

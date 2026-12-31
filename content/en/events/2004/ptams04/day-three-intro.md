@@ -2,7 +2,6 @@
 id: w78xkchw
 kind: event
 lang: en
-path: /en/events/2004/ptams04/day-three-intro
 title: 'Day Three: Intro'
 published: null
 column_slug: null

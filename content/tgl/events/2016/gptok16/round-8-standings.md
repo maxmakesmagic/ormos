@@ -2,7 +2,6 @@
 id: wfctz2aw
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s3gb9x23
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-12-changes-to-magics-competitive-season-and-event-schedule
 title: Changes to Magic's Competitive Season and Event Schedule
 published: '2020-03-12'
 column_slug: feature

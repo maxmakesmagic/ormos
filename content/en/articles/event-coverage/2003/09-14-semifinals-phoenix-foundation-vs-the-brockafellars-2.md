@@ -2,7 +2,6 @@
 id: gmavkagv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-semifinals-phoenix-foundation-vs-the-brockafellars-2
 title: 'Semifinals: Phoenix Foundation vs. The Brockafellars'
 published: '2003-09-14'
 column_slug: event-coverage

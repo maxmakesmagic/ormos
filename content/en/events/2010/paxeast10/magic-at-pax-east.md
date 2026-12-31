@@ -2,7 +2,6 @@
 id: fbp10c5q
 kind: event
 lang: en
-path: /en/events/2010/paxeast10/magic-at-pax-east
 title: Magic at PAX East
 published: '2010-03-03'
 column_slug: null

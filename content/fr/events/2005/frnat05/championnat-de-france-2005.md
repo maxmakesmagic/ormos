@@ -2,7 +2,6 @@
 id: 5rvrm1kg
 kind: event
 lang: fr
-path: /fr/events/2005/frnat05/championnat-de-france-2005
 title: Championnat de France 2005
 published: null
 column_slug: null

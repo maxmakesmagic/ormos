@@ -2,7 +2,6 @@
 id: syd649mb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2005-legacy-championship
 title: 2005 Legacy Championship
 published: null
 column_slug: event-coverage

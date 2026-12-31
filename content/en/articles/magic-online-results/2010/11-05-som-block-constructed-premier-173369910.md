@@ -2,7 +2,6 @@
 id: ar5zzpsa
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-05-som-block-constructed-premier-173369910
 title: 'SOM Block Constructed Premier #173369910'
 published: '2010-11-05'
 column_slug: magic-online-results

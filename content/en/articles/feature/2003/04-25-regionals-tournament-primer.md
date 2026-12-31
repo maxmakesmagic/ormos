@@ -2,7 +2,6 @@
 id: dq4jfj5q
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-25-regionals-tournament-primer
 title: REGIONALS - Tournament Primer
 published: '2003-04-25'
 column_slug: feature

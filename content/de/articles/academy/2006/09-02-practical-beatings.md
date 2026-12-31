@@ -2,7 +2,6 @@
 id: tpez1fge
 kind: article
 lang: de
-path: /de/articles/academy/2006/09-02-practical-beatings
 title: Angewandte Schläge
 published: '2006-09-02'
 column_slug: academy

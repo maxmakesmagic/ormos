@@ -2,7 +2,6 @@
 id: 1pew347x
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/05-29-great-designer-search-3-challenge-4
 title: 'Great Designer Search 3 – Challenge #4'
 published: '2018-05-29'
 column_slug: greatdesignersearch3

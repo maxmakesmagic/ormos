@@ -2,7 +2,6 @@
 id: djrcgtkp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-19-live-coverage-of-2004-spain-nationals
 title: Live Coverage of 2004 Spain Nationals
 published: '2004-07-19'
 column_slug: event-coverage

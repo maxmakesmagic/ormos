@@ -2,7 +2,6 @@
 id: evw8keem
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sca6xvbk
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-05-team-modern-super-league-decklists
 title: Team Modern Super League Decklists
 published: '2018-02-05'
 column_slug: magiconline

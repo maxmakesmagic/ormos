@@ -2,7 +2,6 @@
 id: 85zdg9yx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-27-bobs-and-braids
 title: Bobs and Braids
 published: '2012-07-27'
 column_slug: daily-deck

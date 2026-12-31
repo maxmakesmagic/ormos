@@ -2,7 +2,6 @@
 id: warefbvy
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-22-the-flavoracle
 title: The FlavOracle
 published: '2002-03-22'
 column_slug: feature

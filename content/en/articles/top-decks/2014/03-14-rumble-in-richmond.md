@@ -2,7 +2,6 @@
 id: 4n2c7nqe
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-14-rumble-in-richmond
 title: Rumble in Richmond
 published: '2014-03-14'
 column_slug: top-decks

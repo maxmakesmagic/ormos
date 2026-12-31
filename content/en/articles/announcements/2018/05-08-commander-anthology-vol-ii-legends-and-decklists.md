@@ -2,7 +2,6 @@
 id: 34316jv8
 kind: article
 lang: en
-path: /en/articles/announcements/2018/05-08-commander-anthology-vol-ii-legends-and-decklists
 title: Commander Anthology Vol. II Legends and Decklists
 published: '2018-05-08'
 column_slug: announcements

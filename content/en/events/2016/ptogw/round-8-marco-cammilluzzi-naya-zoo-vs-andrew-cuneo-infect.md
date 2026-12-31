@@ -2,7 +2,6 @@
 id: sasprbtf
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-8-marco-cammilluzzi-naya-zoo-vs-andrew-cuneo-infect
 title: 'Round 8: Marco Cammilluzzi (Naya Zoo) vs. Andrew Cuneo (Infect)'
 published: '2016-02-06'
 column_slug: null

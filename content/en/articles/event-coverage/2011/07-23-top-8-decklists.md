@@ -2,7 +2,6 @@
 id: 409rs3s0
 kind: article
 lang: en
-path: /en/articles/event-coverage/2011/07-23-top-8-decklists
 title: Top 8 – Decklists
 published: '2011-07-23'
 column_slug: event-coverage

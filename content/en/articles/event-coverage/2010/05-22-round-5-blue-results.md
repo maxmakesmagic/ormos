@@ -2,7 +2,6 @@
 id: 1gr03hn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-5-blue-results
 title: Round 5 Blue Results
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 20fa0efs
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2017-11-04'
 column_slug: null

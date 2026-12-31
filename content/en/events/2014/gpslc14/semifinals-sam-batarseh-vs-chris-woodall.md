@@ -2,7 +2,6 @@
 id: q13vzgwb
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/semifinals-sam-batarseh-vs-chris-woodall
 title: 'SEMIFINALS: SAM BATARSEH VS. CHRIS WOODALL'
 published: '2014-09-08'
 column_slug: null

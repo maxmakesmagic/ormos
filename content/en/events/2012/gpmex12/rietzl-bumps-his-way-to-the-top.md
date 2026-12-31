@@ -2,7 +2,6 @@
 id: 9bj6xef5
 kind: event
 lang: en
-path: /en/events/2012/gpmex12/rietzl-bumps-his-way-to-the-top
 title: Rietzl Bumps His Way to the Top
 published: '2012-03-25'
 column_slug: null

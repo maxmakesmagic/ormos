@@ -2,7 +2,6 @@
 id: 7wk3ncz8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-29-the-only-undefeated-wing-chun-yam
 title: 'THE ONLY UNDEFEATED: WING CHUN YAM'
 published: '2014-06-29'
 column_slug: uncategorised

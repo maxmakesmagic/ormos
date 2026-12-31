@@ -2,7 +2,6 @@
 id: 7awda7yh
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-05-18'
 column_slug: null

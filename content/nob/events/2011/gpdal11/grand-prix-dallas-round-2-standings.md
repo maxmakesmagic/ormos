@@ -2,7 +2,6 @@
 id: f5pe35wb
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-2-standings
 title: Grand Prix Dallas Round 2 Standings
 published: '2011-04-09'
 column_slug: null

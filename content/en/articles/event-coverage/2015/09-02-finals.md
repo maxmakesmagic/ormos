@@ -2,7 +2,6 @@
 id: 9nc86r81
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals
 title: Finals
 published: '2015-09-02'
 column_slug: event-coverage

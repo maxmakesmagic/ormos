@@ -2,7 +2,6 @@
 id: f46hnkzr
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-05-life-in-the-big-city
 title: Life in the Big City
 published: '2005-09-05'
 column_slug: feature

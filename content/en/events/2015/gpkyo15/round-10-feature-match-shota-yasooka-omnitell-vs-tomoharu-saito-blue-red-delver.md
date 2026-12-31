@@ -2,7 +2,6 @@
 id: ksk8gbwk
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/round-10-feature-match-shota-yasooka-omnitell-vs-tomoharu-saito-blue-red-delver
 title: 'Round 10 Feature Match: Shota Yasooka (OmniTell) vs Tomoharu Saito (Blue-Red
   Delver)'
 published: '2015-04-19'

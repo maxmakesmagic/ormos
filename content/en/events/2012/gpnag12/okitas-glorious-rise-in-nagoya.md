@@ -2,7 +2,6 @@
 id: y63skjej
 kind: event
 lang: en
-path: /en/events/2012/gpnag12/okitas-glorious-rise-in-nagoya
 title: Okita's Glorious Rise in Nagoya
 published: '2012-12-09'
 column_slug: null

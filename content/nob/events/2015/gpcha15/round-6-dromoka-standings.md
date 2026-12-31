@@ -2,7 +2,6 @@
 id: 6vkc7fak
 kind: event
 lang: nob
-path: /nob/events/2015/gpcha15/round-6-dromoka-standings
 title: ROUND 6 DROMOKA STANDINGS
 published: '2015-06-13'
 column_slug: null

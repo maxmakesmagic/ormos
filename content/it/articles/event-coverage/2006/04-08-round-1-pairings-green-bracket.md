@@ -2,7 +2,6 @@
 id: w43myj0v
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-1-pairings-green-bracket
 title: Round 1 Pairings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

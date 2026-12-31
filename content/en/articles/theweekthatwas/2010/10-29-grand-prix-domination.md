@@ -2,7 +2,6 @@
 id: wbwsb81e
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/10-29-grand-prix-domination
 title: Grand Prix Domination
 published: '2010-10-29'
 column_slug: theweekthatwas

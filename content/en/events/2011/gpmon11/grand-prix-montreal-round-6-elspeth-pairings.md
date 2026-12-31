@@ -2,7 +2,6 @@
 id: xe5yvhh9
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-6-elspeth-pairings
 title: Grand Prix Montreal Round 6 "Elspeth" Pairings
 published: '2011-09-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f69m9jsb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-3-pairings
 title: Grand Prix Prague 2014 Round 3 Pairings
 published: '2014-01-11'
 column_slug: event-coverage

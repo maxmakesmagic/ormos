@@ -2,7 +2,6 @@
 id: qens8fkv
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-24-magic-at-gen-con-2019
 title: Magic at Gen Con 2019
 published: '2019-07-24'
 column_slug: feature

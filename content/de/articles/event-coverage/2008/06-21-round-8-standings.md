@@ -2,7 +2,6 @@
 id: hys608rm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-21-round-8-standings
 title: Round 8 Standings
 published: '2008-06-21'
 column_slug: event-coverage

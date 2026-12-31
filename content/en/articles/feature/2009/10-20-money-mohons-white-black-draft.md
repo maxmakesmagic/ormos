@@ -2,7 +2,6 @@
 id: s7g7tbzf
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-20-money-mohons-white-black-draft
 title: Money_Mohon's White-Black Draft
 published: '2009-10-20'
 column_slug: feature

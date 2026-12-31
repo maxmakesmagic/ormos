@@ -2,7 +2,6 @@
 id: xjv9yd29
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/07-29-whats-the-big-idea
 title: What's the Big Idea?
 published: '2014-07-29'
 column_slug: seriousfun

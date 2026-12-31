@@ -2,7 +2,6 @@
 id: q5ewb6p3
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-08-29'
 column_slug: null

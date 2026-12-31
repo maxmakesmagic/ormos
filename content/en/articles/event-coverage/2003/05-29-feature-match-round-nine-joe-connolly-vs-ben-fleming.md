@@ -2,7 +2,6 @@
 id: n8gdsmh6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-nine-joe-connolly-vs-ben-fleming
 title: 'Feature Match Round Nine: Joe Connolly vs Ben Fleming'
 published: '2003-05-29'
 column_slug: event-coverage

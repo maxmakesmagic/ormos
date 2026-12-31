@@ -2,7 +2,6 @@
 id: ga9kdtn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-ten-results-auction-of-champions
 title: Round Ten Results (Auction of Champions)
 published: '2000-01-01'
 column_slug: event-coverage

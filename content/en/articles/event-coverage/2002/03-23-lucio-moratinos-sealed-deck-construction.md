@@ -2,7 +2,6 @@
 id: qmbwwa79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-lucio-moratinos-sealed-deck-construction
 title: Lucio Moratinos Sealed Deck Construction
 published: '2002-03-23'
 column_slug: event-coverage

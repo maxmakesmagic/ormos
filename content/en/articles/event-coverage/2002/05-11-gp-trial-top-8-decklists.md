@@ -2,7 +2,6 @@
 id: 0wa7na7q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-gp-trial-top-8-decklists
 title: GP Trial Top 8 Decklists
 published: '2002-05-11'
 column_slug: event-coverage

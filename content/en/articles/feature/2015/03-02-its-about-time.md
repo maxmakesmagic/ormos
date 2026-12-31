@@ -2,7 +2,6 @@
 id: tgxk40dd
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-02-its-about-time
 title: It's About Time
 published: '2015-03-02'
 column_slug: feature

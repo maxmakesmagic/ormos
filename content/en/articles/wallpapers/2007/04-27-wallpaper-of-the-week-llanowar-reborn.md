@@ -2,7 +2,6 @@
 id: 50b2e4sf
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/04-27-wallpaper-of-the-week-llanowar-reborn
 title: 'Wallpaper of the Week: Llanowar Reborn'
 published: '2007-04-27'
 column_slug: wallpapers

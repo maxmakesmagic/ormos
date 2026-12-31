@@ -2,7 +2,6 @@
 id: hyanp2ec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-08-top-8-profiles-of-grand-prix-seattle-2018-legacy
 title: Top 8 Profiles of Grand Prix Seattle 2018 (Legacy)
 published: '2018-04-08'
 column_slug: event-coverage

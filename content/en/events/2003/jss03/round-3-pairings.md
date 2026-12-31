@@ -2,7 +2,6 @@
 id: zbv5mkk8
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

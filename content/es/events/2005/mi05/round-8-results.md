@@ -2,7 +2,6 @@
 id: 9mwfba5t
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

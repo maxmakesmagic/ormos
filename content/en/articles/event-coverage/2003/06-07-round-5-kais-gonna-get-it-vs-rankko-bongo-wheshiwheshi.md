@@ -2,7 +2,6 @@
 id: rbbtd761
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-5-kais-gonna-get-it-vs-rankko-bongo-wheshiwheshi
 title: 'Round 5: Kai''s Gonna Get it! vs. Rankko Bongo Wheshiwheshi'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j69qnf3c
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-5-standings
 title: Grand Prix Oakland Round 5 Standings
 published: '2013-08-24'
 column_slug: null

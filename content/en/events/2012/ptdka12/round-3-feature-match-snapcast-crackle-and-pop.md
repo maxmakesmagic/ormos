@@ -2,7 +2,6 @@
 id: a16q6v0j
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-3-feature-match-snapcast-crackle-and-pop
 title: 'Round 3 Feature Match: Snapcast, Crackle, and Pop'
 published: '2012-02-10'
 column_slug: null

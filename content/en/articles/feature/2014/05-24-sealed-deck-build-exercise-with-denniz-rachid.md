@@ -2,7 +2,6 @@
 id: crfc4y8x
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-sealed-deck-build-exercise-with-denniz-rachid
 title: SEALED DECK BUILD EXERCISE WITH DENNIZ RACHID
 published: '2014-05-24'
 column_slug: feature

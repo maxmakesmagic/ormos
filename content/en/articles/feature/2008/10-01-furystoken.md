@@ -2,7 +2,6 @@
 id: ydsjdhpf
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-01-furystoken
 title: Furystoken
 published: '2008-10-01'
 column_slug: feature

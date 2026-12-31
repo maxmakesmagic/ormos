@@ -2,7 +2,6 @@
 id: jfh4dwrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-5-pairings
 title: Round 5 Pairings
 published: '2003-05-29'
 column_slug: event-coverage

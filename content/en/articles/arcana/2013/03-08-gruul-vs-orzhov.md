@@ -2,7 +2,6 @@
 id: t4kdhr91
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-08-gruul-vs-orzhov
 title: Gruul vs. Orzhov
 published: '2013-03-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9zkdpker
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-9zkdpker
 title: Top 8 Decks
 published: 2016-06-12
 event_code: null

@@ -2,7 +2,6 @@
 id: c22kt6v5
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-final-standings
 title: Pro Tour–San Diego Final Standings
 published: '2010-02-21'
 column_slug: null

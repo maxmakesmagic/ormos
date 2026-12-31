@@ -2,7 +2,6 @@
 id: x86sd6bm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-new-orleans
 title: Live Coverage of 2003 Pro Tour New Orleans
 published: null
 column_slug: event-coverage

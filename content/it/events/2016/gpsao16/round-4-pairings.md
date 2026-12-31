@@ -2,7 +2,6 @@
 id: 1x1mdvvj
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-07-02'
 column_slug: null

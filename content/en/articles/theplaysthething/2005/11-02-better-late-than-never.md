@@ -2,7 +2,6 @@
 id: a2py0mb9
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/11-02-better-late-than-never
 title: Better Late Than Never
 published: '2005-11-02'
 column_slug: theplaysthething

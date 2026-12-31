@@ -2,7 +2,6 @@
 id: hj8yb1wc
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-9-from-the-heart
 title: 'Round 9: From the Heart'
 published: '2011-06-11'
 column_slug: null

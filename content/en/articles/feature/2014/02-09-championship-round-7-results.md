@@ -2,7 +2,6 @@
 id: k84648sg
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-round-7-results
 title: Championship Round 7 Results
 published: '2014-02-09'
 column_slug: feature

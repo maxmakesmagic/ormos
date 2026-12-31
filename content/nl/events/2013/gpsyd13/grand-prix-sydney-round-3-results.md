@@ -2,7 +2,6 @@
 id: tfqcv2h0
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-3-results
 title: Grand Prix Sydney Round 3 Results
 published: '2013-01-19'
 column_slug: null

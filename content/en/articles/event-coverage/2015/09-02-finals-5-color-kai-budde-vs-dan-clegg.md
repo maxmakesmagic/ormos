@@ -2,7 +2,6 @@
 id: wg262fg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-5-color-kai-budde-vs-dan-clegg
 title: 'Finals (5-Color): Kai Budde vs. Dan Clegg'
 published: '2015-09-02'
 column_slug: event-coverage

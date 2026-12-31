@@ -2,7 +2,6 @@
 id: v0hm7t5d
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-6-standings
 title: Grand Prix Verona Round 6 Standings
 published: '2013-03-09'
 column_slug: null

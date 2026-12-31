@@ -2,7 +2,6 @@
 id: b6mkqqbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-1-chris-benafel-vs-albertus-law
 title: 'Round 1: Chris Benafel vs. Albertus Law'
 published: '2002-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m2pw0f9s
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/quarterfinal-round-up
 title: QUARTERFINAL ROUND-UP
 published: '2014-11-30'
 column_slug: null

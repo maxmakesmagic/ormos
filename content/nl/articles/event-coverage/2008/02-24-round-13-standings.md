@@ -2,7 +2,6 @@
 id: r4ccapd7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-24-round-13-standings
 title: Round 13 Standings
 published: '2008-02-24'
 column_slug: event-coverage

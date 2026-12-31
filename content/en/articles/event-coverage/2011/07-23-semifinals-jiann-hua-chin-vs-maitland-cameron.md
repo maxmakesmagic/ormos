@@ -2,7 +2,6 @@
 id: qgy7ayjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-semifinals-jiann-hua-chin-vs-maitland-cameron
 title: Semifinals – Jiann Hua Chin vs. Maitland Cameron
 published: '2011-07-23'
 column_slug: event-coverage

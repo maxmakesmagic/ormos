@@ -2,7 +2,6 @@
 id: c5y4rr3c
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-2-standings-blue-bracket
 title: Grand Prix Lille Round 2 Standings Blue Bracket
 published: '2012-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4brvvj3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-3-eugene-harvey-vs-chris-benafel
 title: 'Round 3: Eugene Harvey vs. Chris Benafel'
 published: '2002-05-31'
 column_slug: event-coverage

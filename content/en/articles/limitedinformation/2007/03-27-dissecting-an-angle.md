@@ -2,7 +2,6 @@
 id: 07ma55kw
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/03-27-dissecting-an-angle
 title: Dissecting an Angle
 published: '2007-03-27'
 column_slug: limitedinformation

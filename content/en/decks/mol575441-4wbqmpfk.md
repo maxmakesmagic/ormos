@@ -2,7 +2,6 @@
 id: 4wbqmpfk
 kind: deck
 lang: en
-path: /en/decks/mol575441-4wbqmpfk
 title: Magic Online Premier Event Top 8 Decklists (mol575441)
 published: null
 event_code: null

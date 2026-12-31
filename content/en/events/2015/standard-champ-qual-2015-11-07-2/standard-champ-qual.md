@@ -2,7 +2,6 @@
 id: v23gyca1
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-11-07-2/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-07'
 column_slug: null

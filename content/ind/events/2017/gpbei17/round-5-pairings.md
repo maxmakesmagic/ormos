@@ -2,7 +2,6 @@
 id: xwtzs1s1
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-05-06'
 column_slug: null

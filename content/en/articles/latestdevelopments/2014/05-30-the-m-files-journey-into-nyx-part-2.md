@@ -2,7 +2,6 @@
 id: 2dy3aagz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/05-30-the-m-files-journey-into-nyx-part-2
 title: 'The M Files: Journey into Nyx, Part 2'
 published: '2014-05-30'
 column_slug: latestdevelopments

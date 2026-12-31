@@ -2,7 +2,6 @@
 id: e4bedkdf
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/finals-brandon-nelson-vs-sam-batarseh
 title: 'FINALS: BRANDON NELSON VS. SAM BATARSEH'
 published: '2014-09-08'
 column_slug: null

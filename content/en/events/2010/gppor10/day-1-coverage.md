@@ -2,7 +2,6 @@
 id: 481fjae0
 kind: event
 lang: en
-path: /en/events/2010/gppor10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-09-11'
 column_slug: null

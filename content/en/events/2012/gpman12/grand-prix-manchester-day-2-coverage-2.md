@@ -2,7 +2,6 @@
 id: t42q5cwb
 kind: event
 lang: en
-path: /en/events/2012/gpman12/grand-prix-manchester-day-2-coverage-2
 title: Grand Prix Manchester Day 2 Coverage
 published: '2012-04-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mstjbh33
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/rookie-of-the-year-standings-2015-16
 title: 'ROOKIE OF THE YEAR STANDINGS: 2015-16'
 published: null
 column_slug: event-coverage

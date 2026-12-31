@@ -2,7 +2,6 @@
 id: 2vxh028q
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-03-13'
 column_slug: null

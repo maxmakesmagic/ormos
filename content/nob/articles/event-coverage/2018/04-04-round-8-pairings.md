@@ -2,7 +2,6 @@
 id: ndqjb7ra
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-04-round-8-pairings
 title: Round 8 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

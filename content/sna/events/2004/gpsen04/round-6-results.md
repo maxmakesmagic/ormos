@@ -2,7 +2,6 @@
 id: 25pc9vqc
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

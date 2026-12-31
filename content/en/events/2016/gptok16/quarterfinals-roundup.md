@@ -2,7 +2,6 @@
 id: xgrxq546
 kind: event
 lang: en
-path: /en/events/2016/gptok16/quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2016-05-08'
 column_slug: null

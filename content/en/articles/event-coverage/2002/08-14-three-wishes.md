@@ -2,7 +2,6 @@
 id: p89rnze8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-three-wishes
 title: Three Wishes
 published: '2002-08-14'
 column_slug: event-coverage

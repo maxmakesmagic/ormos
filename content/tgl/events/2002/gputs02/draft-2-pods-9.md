@@ -2,7 +2,6 @@
 id: tpx69sdd
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/draft-2-pods-9
 title: Draft 2 Pods
 published: null
 column_slug: null

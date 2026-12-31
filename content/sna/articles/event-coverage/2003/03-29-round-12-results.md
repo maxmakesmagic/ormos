@@ -2,7 +2,6 @@
 id: qa4ggd94
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/03-29-round-12-results
 title: Round 12 Results
 published: '2003-03-29'
 column_slug: event-coverage

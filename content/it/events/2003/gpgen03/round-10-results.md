@@ -2,7 +2,6 @@
 id: spk7xqa8
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

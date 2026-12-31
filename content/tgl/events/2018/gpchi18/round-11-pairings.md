@@ -2,7 +2,6 @@
 id: axwqdda5
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-07-18'
 column_slug: null

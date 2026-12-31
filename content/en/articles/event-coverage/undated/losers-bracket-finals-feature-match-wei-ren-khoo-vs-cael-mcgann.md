@@ -2,7 +2,6 @@
 id: a9mhndkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/losers-bracket-finals-feature-match-wei-ren-khoo-vs-cael-mcgann
 title: 'Loser''s Bracket Finals Feature Match: Wei Ren Khoo vs. Cael McGann'
 published: null
 column_slug: event-coverage

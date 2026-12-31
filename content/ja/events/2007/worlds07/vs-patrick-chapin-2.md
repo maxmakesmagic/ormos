@@ -2,7 +2,6 @@
 id: dcmk16wr
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/vs-patrick-chapin-2
 title: 準々決勝：中野 圭貴(大阪) vs Patrick Chapin(アメリカ)
 published: null
 column_slug: null

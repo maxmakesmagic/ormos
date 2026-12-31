@@ -2,7 +2,6 @@
 id: h2rccz2t
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-01-04'
 column_slug: null

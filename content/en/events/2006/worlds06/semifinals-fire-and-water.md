@@ -2,7 +2,6 @@
 id: teme7rth
 kind: event
 lang: en
-path: /en/events/2006/worlds06/semifinals-fire-and-water
 title: 'Semifinals: Fire and Water'
 published: null
 column_slug: null

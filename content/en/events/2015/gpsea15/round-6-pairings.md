@@ -2,7 +2,6 @@
 id: 6q34tcj3
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-11-08'
 column_slug: null

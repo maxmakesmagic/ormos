@@ -2,7 +2,6 @@
 id: x9cdpxz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/justin-robb-triumphant-in-brisbane
 title: Justin Robb Triumphant in Brisbane
 published: null
 column_slug: event-coverage

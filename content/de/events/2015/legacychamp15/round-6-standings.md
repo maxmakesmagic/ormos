@@ -2,7 +2,6 @@
 id: empk1q9a
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-08-22'
 column_slug: null

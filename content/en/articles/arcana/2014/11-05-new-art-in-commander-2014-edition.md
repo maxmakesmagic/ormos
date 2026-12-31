@@ -2,7 +2,6 @@
 id: q912wfsx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-05-new-art-in-commander-2014-edition
 title: New Art in Commander (2014 Edition)
 published: '2014-11-05'
 column_slug: arcana

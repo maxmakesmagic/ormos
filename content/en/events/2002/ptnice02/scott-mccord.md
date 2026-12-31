@@ -2,7 +2,6 @@
 id: yfenweep
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/scott-mccord
 title: Scott McCord
 published: null
 column_slug: null

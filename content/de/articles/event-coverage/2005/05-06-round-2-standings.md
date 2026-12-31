@@ -2,7 +2,6 @@
 id: 0ryvdtws
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/05-06-round-2-standings
 title: Round 2 Standings
 published: '2005-05-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: km31rz02
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-5-standings-3
 title: Round 5 Standings
 published: null
 column_slug: null

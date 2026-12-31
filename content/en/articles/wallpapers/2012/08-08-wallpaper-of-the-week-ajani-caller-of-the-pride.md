@@ -2,7 +2,6 @@
 id: 616vywyx
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/08-08-wallpaper-of-the-week-ajani-caller-of-the-pride
 title: 'Wallpaper of the Week: Ajani, Caller of the Pride'
 published: '2012-08-08'
 column_slug: wallpapers

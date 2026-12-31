@@ -2,7 +2,6 @@
 id: 8bmezjr9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-19-meet-the-betrayers-update-iwamori-of-the-open-fist
 title: 'Meet the Betrayers Update: Iwamori of the Open Fist'
 published: '2005-01-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jn8n1q9n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-15-pro-tour-return-to-ravnica-preview
 title: Pro Tour Return to Ravnica Preview
 published: '2012-10-15'
 column_slug: makingmagic

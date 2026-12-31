@@ -2,7 +2,6 @@
 id: 1vhf0ry6
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-round-12-standings
 title: Grand Prix Chicago Round 12 Standings
 published: '2012-11-11'
 column_slug: null

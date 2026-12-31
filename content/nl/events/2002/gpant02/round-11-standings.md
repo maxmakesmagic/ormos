@@ -2,7 +2,6 @@
 id: 3w3n4fxz
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

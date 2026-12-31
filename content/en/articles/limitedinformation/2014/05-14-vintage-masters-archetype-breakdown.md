@@ -2,7 +2,6 @@
 id: nx8kf1p5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/05-14-vintage-masters-archetype-breakdown
 title: Vintage Masters Archetype Breakdown
 published: '2014-05-14'
 column_slug: limitedinformation

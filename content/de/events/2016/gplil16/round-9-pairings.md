@@ -2,7 +2,6 @@
 id: bsk91qdw
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-08-24'
 column_slug: null

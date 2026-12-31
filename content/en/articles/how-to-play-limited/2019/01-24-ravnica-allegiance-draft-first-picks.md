@@ -2,7 +2,6 @@
 id: k4yk4mfe
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/01-24-ravnica-allegiance-draft-first-picks
 title: Ravnica Allegiance Draft First Picks
 published: '2019-01-24'
 column_slug: how-to-play-limited

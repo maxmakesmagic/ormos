@@ -2,7 +2,6 @@
 id: 0p69zdth
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-25-round-12-pairings
 title: Round 12 Pairings
 published: '2015-10-25'
 column_slug: event-coverage

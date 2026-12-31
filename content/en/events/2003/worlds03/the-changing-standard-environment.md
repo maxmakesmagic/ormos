@@ -2,7 +2,6 @@
 id: jfw8jvmk
 kind: event
 lang: en
-path: /en/events/2003/worlds03/the-changing-standard-environment
 title: The Changing Standard Environment
 published: null
 column_slug: null

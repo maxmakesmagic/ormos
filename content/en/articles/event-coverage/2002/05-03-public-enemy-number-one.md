@@ -2,7 +2,6 @@
 id: 4hrrdwpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-public-enemy-number-one
 title: Public Enemy Number One
 published: '2002-05-03'
 column_slug: event-coverage

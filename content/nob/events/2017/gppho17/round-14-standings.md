@@ -2,7 +2,6 @@
 id: dtwbhxx3
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-10-29'
 column_slug: null

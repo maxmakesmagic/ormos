@@ -2,7 +2,6 @@
 id: s5k0v238
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/10-22-grix-and-treats
 title: Grix and Treats
 published: '2008-10-22'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: nx54jenm
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-10-when-two-tribes-go-to-war
 title: 'Pro Tour–Berlin Round 10: When Two Tribes Go to War'
 published: null
 column_slug: null

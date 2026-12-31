@@ -2,7 +2,6 @@
 id: wcgvz3qv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-3-results-by-table
 title: Round 3 Results (by Table)
 published: null
 column_slug: event-coverage

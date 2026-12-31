@@ -2,7 +2,6 @@
 id: tvvmssnt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tommi-hovi-hall-of-fame-top-players
 title: TOMMI HOVI - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

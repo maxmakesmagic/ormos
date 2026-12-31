@@ -2,7 +2,6 @@
 id: dc5g8pr4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-2-standings
 title: Round 2 Standings
 published: '2018-11-28'
 column_slug: event-coverage

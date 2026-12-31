@@ -2,7 +2,6 @@
 id: ec6qfdnz
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-09-dual-lands-in-the-magic-online-cube
 title: Dual Lands in the Magic Online Cube
 published: '2012-05-09'
 column_slug: arcana

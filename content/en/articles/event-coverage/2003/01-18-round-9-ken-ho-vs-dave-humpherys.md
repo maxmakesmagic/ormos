@@ -2,7 +2,6 @@
 id: e0pkxn0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-9-ken-ho-vs-dave-humpherys
 title: 'Round 9: Ken Ho vs. Dave Humpherys'
 published: '2003-01-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 35dfqnn9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/04-10-through-a-glass-awesomely
 title: Through a Glass Awesomely
 published: '2008-04-10'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: tdnjnvp6
 kind: event
 lang: en
-path: /en/events/2015/gptor15/semifinals-mark-jacobson-bant-megamorph-vs-edgar-magalhaes-mardu-dragons
 title: Semifinals - Mark Jacobson (Bant Megamorph) vs Edgar Magalhaes (Mardu Dragons)
 published: '2015-05-03'
 column_slug: null

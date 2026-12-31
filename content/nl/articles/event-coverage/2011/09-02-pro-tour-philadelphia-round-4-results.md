@@ -2,7 +2,6 @@
 id: 3jparwm0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-4-results
 title: Pro Tour Philadelphia Round 4 Results
 published: '2011-09-02'
 column_slug: event-coverage

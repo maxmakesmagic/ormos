@@ -2,7 +2,6 @@
 id: z3xx7est
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2008-candidate-stats
 title: PRO TOUR HALL OF FAME 2008 CANDIDATE STATS
 published: null
 column_slug: event-coverage

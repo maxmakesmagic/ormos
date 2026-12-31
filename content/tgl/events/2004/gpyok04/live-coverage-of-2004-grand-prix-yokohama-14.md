@@ -2,7 +2,6 @@
 id: h52hahtt
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpyok04/live-coverage-of-2004-grand-prix-yokohama-14
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: null
 column_slug: null

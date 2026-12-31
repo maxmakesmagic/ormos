@@ -2,7 +2,6 @@
 id: 4hz8ek2h
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-judges-faq-james-lee-speaks
 title: Judges FAQ - James Lee Speaks
 published: '2015-12-08'
 column_slug: feature

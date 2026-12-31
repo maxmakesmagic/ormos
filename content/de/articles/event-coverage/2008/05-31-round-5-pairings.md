@@ -2,7 +2,6 @@
 id: 9ceywn4y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-31-round-5-pairings
 title: Round 5 Pairings
 published: '2008-05-31'
 column_slug: event-coverage

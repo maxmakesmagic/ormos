@@ -2,7 +2,6 @@
 id: r5549pmz
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-10-16'
 column_slug: null

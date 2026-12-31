@@ -2,7 +2,6 @@
 id: d27csz8b
 kind: event
 lang: en
-path: /en/events/2019/gpnj19/round-9-pairings
 title: Round 9 Pairings
 published: '2019-01-24'
 column_slug: null

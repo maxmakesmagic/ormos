@@ -2,7 +2,6 @@
 id: 1qxpjr7h
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/11-10-innistrad-crimson-vow-magic-online-edition
 title: 'Innistrad: Crimson Vow – Magic Online Edition'
 published: '2021-11-10'
 column_slug: magiconline

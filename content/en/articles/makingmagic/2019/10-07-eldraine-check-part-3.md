@@ -2,7 +2,6 @@
 id: y5j19evs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/10-07-eldraine-check-part-3
 title: Eldraine Check, Part 3
 published: '2019-10-07'
 column_slug: makingmagic

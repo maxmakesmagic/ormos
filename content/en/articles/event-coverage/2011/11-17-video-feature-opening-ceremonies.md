@@ -2,7 +2,6 @@
 id: c5bx7f9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-feature-opening-ceremonies
 title: 'Video Feature: Opening Ceremonies'
 published: '2011-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x5ardy3y
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/05-04-oh-le-negresco
 title: Oh, le Negresco !
 published: '2002-05-04'
 column_slug: event-coverage

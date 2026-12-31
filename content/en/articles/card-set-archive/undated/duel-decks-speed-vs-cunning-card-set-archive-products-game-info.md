@@ -2,7 +2,6 @@
 id: x26qp7f1
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-speed-vs-cunning-card-set-archive-products-game-info
 title: 'DUEL DECKS: SPEED VS CUNNING - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

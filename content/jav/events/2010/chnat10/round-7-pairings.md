@@ -2,7 +2,6 @@
 id: vrcrz0qq
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-7-pairings
 title: Round 7 Pairings
 published: '2010-08-14'
 column_slug: null

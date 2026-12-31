@@ -2,7 +2,6 @@
 id: ttmqsbc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-final-pairing
 title: Final Pairing
 published: '2015-12-16'
 column_slug: event-coverage

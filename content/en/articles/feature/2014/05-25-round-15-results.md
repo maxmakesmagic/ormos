@@ -2,7 +2,6 @@
 id: 52pr8583
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-15-results
 title: ROUND 15 RESULTS
 published: '2014-05-25'
 column_slug: feature

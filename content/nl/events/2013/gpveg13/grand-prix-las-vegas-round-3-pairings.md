@@ -2,7 +2,6 @@
 id: 54xwc398
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-3-pairings
 title: Grand Prix Las Vegas Round 3 Pairings
 published: '2013-06-22'
 column_slug: null

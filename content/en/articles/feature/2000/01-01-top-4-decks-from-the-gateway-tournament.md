@@ -2,7 +2,6 @@
 id: 5hsrqdb4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-top-4-decks-from-the-gateway-tournament
 title: Top 4 Decks from the Gateway Tournament
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hs2s10bm
 kind: event
 lang: sna
-path: /sna/events/2011/gphir11/grand-prix-hiroshima-2011-round-12-pairings
 title: Grand Prix Hiroshima 2011 Round 12 Pairings
 published: '2011-10-30'
 column_slug: null

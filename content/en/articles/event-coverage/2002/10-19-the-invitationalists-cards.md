@@ -2,7 +2,6 @@
 id: myncphgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-the-invitationalists-cards
 title: The Invitationalists' Cards
 published: '2002-10-19'
 column_slug: event-coverage

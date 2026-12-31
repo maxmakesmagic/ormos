@@ -2,7 +2,6 @@
 id: 4hsqab7d
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/01-06-hark-atarka
 title: Hark! Atarka!
 published: '2015-01-06'
 column_slug: reconstructed

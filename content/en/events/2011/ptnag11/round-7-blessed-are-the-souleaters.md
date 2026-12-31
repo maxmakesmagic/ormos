@@ -2,7 +2,6 @@
 id: fx20sxsr
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-7-blessed-are-the-souleaters
 title: 'Round 7: Blessed Are the Souleaters'
 published: '2011-06-10'
 column_slug: null

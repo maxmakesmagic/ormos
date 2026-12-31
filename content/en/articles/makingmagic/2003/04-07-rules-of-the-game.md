@@ -2,7 +2,6 @@
 id: kpd8ttcn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/04-07-rules-of-the-game
 title: Rules of the Game
 published: '2003-04-07'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: hpg8k4hz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-round-10-diego-ostrovich-vs-sebastian-suter
 title: 'Round 10: Diego Ostrovich vs. Sebastian Suter'
 published: '2000-01-01'
 column_slug: event-coverage

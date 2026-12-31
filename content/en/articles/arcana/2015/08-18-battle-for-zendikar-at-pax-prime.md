@@ -2,7 +2,6 @@
 id: x7jhyt5n
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-18-battle-for-zendikar-at-pax-prime
 title: Battle for Zendikar at PAX Prime!
 published: '2015-08-18'
 column_slug: arcana

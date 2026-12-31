@@ -2,7 +2,6 @@
 id: gd9pv7mn
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/1st-rochester-analysis-3rd-pod
 title: 1st Rochester Analysis:3rd Pod
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 86jwkhnz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/07-30-whats-the-problem
 title: What's the Problem?
 published: '2007-07-30'
 column_slug: makingmagic

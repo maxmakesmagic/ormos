@@ -2,7 +2,6 @@
 id: st1ea65n
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/10-10-gods-willing-theros-standard-guide
 title: Gods Willing (Theros Standard Guide)
 published: '2013-10-10'
 column_slug: perilous-research

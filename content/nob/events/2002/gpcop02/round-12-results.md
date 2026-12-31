@@ -2,7 +2,6 @@
 id: zww2wbww
 kind: event
 lang: nob
-path: /nob/events/2002/gpcop02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

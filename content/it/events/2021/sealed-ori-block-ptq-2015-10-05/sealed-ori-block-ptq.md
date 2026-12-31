@@ -2,7 +2,6 @@
 id: 3hbbknv5
 kind: event
 lang: it
-path: /it/events/2021/sealed-ori-block-ptq-2015-10-05/sealed-ori-block-ptq
 title: Sealed ORI Block PTQ
 published: '2015-10-05'
 column_slug: null

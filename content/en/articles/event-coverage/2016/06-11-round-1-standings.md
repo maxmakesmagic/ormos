@@ -2,7 +2,6 @@
 id: fn28zyb2
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-06-11'
 column_slug: event-coverage

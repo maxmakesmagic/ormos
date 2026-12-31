@@ -2,7 +2,6 @@
 id: zv0913a5
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-deck-tech-faeries-with-jonathan-randle
 title: 'Video Deck Tech: Faeries with Jonathan Randle'
 published: '2010-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zf6cacbp
 kind: event
 lang: ja
-path: /ja/events/2002/mastershou02/masters-1-vs-anton-jonsson
 title: 'Masters ラウンド 1: 岡本尋 vs. Anton Jonsson'
 published: null
 column_slug: null

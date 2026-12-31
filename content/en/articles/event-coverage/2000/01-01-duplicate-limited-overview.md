@@ -2,7 +2,6 @@
 id: e838153s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-duplicate-limited-overview
 title: Duplicate Limited Overview
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: na0tew0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-10-results
 title: Round 10 Results
 published: '2004-01-17'
 column_slug: event-coverage

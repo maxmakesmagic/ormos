@@ -2,7 +2,6 @@
 id: hhf52w56
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-mystery-sealed-build-along
 title: Mystery Sealed Build-Along
 published: '2013-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: acp62rra
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-final-standings
 title: Grand Prix Kuala Lumpur Final Standings
 published: '2012-03-25'
 column_slug: null

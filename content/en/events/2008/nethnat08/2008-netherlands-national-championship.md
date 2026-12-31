@@ -2,7 +2,6 @@
 id: 5mtfe6y6
 kind: event
 lang: en
-path: /en/events/2008/nethnat08/2008-netherlands-national-championship
 title: 2008 Netherlands National Championship
 published: null
 column_slug: null

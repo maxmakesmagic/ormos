@@ -2,7 +2,6 @@
 id: 5yk903v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-draft-1-russell-barlow
 title: 'Draft 1: Russell Barlow'
 published: '2003-10-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vzbk9g1e
 kind: event
 lang: en
-path: /en/events/2018/gpchi18/top-8-players
 title: Top 8 Players
 published: '2018-07-22'
 column_slug: null

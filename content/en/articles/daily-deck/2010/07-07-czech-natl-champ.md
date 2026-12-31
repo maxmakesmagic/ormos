@@ -2,7 +2,6 @@
 id: hf0t1arh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-07-czech-natl-champ
 title: Czech Nat’l Champ
 published: '2010-07-07'
 column_slug: daily-deck

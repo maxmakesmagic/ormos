@@ -2,7 +2,6 @@
 id: 0hn4bg0r
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-san-diego
 title: Magic Origins RTPQ San Diego
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

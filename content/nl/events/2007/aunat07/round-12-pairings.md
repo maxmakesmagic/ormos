@@ -2,7 +2,6 @@
 id: c331q4fm
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

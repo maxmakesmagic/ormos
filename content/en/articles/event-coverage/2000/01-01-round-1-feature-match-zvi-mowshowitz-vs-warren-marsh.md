@@ -2,7 +2,6 @@
 id: dy4eercy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-zvi-mowshowitz-vs-warren-marsh
 title: 'Round 1 Feature Match: Zvi Mowshowitz vs. Warren Marsh'
 published: '2000-01-01'
 column_slug: event-coverage

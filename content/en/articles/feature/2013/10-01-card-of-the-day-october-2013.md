@@ -2,7 +2,6 @@
 id: ppjty7qr
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-01-card-of-the-day-october-2013
 title: Card of the Day - October, 2013
 published: '2013-10-01'
 column_slug: feature

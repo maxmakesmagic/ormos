@@ -2,7 +2,6 @@
 id: m8ha09qf
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-04-17'
 column_slug: null

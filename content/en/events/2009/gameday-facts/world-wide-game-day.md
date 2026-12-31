@@ -2,7 +2,6 @@
 id: b90vyw9t
 kind: event
 lang: en
-path: /en/events/2009/gameday-facts/world-wide-game-day
 title: World Wide Game Day
 published: null
 column_slug: null

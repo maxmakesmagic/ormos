@@ -2,7 +2,6 @@
 id: n0grcp1g
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/deck-tech-red-green-aetherworks-marvel-with-niels-noorlander
 title: 'Deck Tech: Red-Green Aetherworks Marvel with Niels Noorlander'
 published: '2016-12-03'
 column_slug: null

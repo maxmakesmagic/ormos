@@ -2,7 +2,6 @@
 id: 084t8m6n
 kind: event
 lang: nl
-path: /nl/events/2007/frnat07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n9gk9748
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

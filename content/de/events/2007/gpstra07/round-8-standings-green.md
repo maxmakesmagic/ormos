@@ -2,7 +2,6 @@
 id: deqx6c1a
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-8-standings-green
 title: Round 8 Standings (Green)
 published: null
 column_slug: null

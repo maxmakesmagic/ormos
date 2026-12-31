@@ -2,7 +2,6 @@
 id: kf4b1b8q
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-4-results-green-bracket
 title: Round 4 Results (Green Bracket)
 published: null
 column_slug: null

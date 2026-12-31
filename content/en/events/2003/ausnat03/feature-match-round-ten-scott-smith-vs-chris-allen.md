@@ -2,7 +2,6 @@
 id: vajy6f3f
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-ten-scott-smith-vs-chris-allen
 title: 'Feature Match Round Ten: Scott Smith vs Chris Allen'
 published: null
 column_slug: null

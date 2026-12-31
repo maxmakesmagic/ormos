@@ -2,7 +2,6 @@
 id: 8bx1jrv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-team-finals-boom-boom-goes-the-dynamite
 title: 'Team Finals: Boom Boom Goes the Dynamite'
 published: '2005-12-04'
 column_slug: event-coverage

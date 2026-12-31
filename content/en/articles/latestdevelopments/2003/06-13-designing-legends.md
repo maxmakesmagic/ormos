@@ -2,7 +2,6 @@
 id: wvc8rfpd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/06-13-designing-legends
 title: Designing Legends
 published: '2003-06-13'
 column_slug: latestdevelopments

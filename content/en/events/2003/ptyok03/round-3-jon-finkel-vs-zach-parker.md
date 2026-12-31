@@ -2,7 +2,6 @@
 id: 8e9tk26w
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-3-jon-finkel-vs-zach-parker
 title: 'Round 3: Jon Finkel vs. Zach Parker'
 published: null
 column_slug: null

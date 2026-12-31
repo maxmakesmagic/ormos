@@ -2,7 +2,6 @@
 id: ww33ch7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-12-results
 title: ROUND 12 RESULTS
 published: '2015-09-13'
 column_slug: event-coverage

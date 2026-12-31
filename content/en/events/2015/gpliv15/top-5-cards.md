@@ -2,7 +2,6 @@
 id: y3kz0479
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/top-5-cards
 title: Top 5 Cards
 published: '2015-03-08'
 column_slug: null

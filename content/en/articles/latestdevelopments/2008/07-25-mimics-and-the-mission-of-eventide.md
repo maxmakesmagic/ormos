@@ -2,7 +2,6 @@
 id: d1kr0q0b
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/07-25-mimics-and-the-mission-of-eventide
 title: Mimics and the Mission of Eventide
 published: '2008-07-25'
 column_slug: latestdevelopments

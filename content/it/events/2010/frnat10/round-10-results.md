@@ -2,7 +2,6 @@
 id: b3b3mzyf
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-10-results
 title: Round 10 Results
 published: '2010-07-23'
 column_slug: null

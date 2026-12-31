@@ -2,7 +2,6 @@
 id: x6vxxsxt
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-should-level-1-judges-write-for-the-judge-site
 title: Should Level 1 Judges write for the Judge site?
 published: '2015-12-08'
 column_slug: feature

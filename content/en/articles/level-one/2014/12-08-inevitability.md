@@ -2,7 +2,6 @@
 id: yff51ynj
 kind: article
 lang: en
-path: /en/articles/level-one/2014/12-08-inevitability
 title: Inevitability
 published: '2014-12-08'
 column_slug: level-one

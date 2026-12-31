@@ -2,7 +2,6 @@
 id: 39k3g7se
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/finals-welcome-to-the-lightning-round
 title: 'Finals: Welcome to the Lightning Round'
 published: null
 column_slug: null

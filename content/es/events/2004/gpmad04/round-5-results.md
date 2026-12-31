@@ -2,7 +2,6 @@
 id: mh10a5ab
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

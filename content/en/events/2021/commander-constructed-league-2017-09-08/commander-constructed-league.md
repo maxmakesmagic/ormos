@@ -2,7 +2,6 @@
 id: eey2dehw
 kind: event
 lang: en
-path: /en/events/2021/commander-constructed-league-2017-09-08/commander-constructed-league
 title: Commander Constructed League
 published: '2017-09-08'
 column_slug: null

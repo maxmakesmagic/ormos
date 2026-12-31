@@ -2,7 +2,6 @@
 id: 28jwk9hx
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pbfxzjj2
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/2016-super-sunday-series-photo-essay
 title: 2016 Super Sunday Series Photo Essay
 published: '2016-01-24'
 column_slug: null

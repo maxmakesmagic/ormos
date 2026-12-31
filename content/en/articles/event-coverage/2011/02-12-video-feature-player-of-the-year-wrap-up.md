@@ -2,7 +2,6 @@
 id: mvt4mngn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-video-feature-player-of-the-year-wrap-up
 title: 'Video Feature: Player of the Year Wrap-up'
 published: '2011-02-12'
 column_slug: event-coverage

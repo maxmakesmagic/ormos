@@ -2,7 +2,6 @@
 id: tn05589j
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-05-11/modern-daily
 title: Modern Daily
 published: '2015-05-11'
 column_slug: null

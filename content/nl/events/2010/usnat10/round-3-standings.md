@@ -2,7 +2,6 @@
 id: zjejeen0
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-3-standings
 title: Round 3 Standings
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ag6vad9a
 kind: event
 lang: en
-path: /en/events/2012/denver13/grand-prix-denver-event-information
 title: Grand Prix Denver Event Information
 published: null
 column_slug: null

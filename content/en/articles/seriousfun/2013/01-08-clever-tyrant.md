@@ -2,7 +2,6 @@
 id: 3ntka2jc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/01-08-clever-tyrant
 title: Clever Tyrant
 published: '2013-01-08'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: v6rxt6mx
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-02-14'
 column_slug: null

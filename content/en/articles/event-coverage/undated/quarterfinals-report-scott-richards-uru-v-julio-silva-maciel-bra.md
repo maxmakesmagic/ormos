@@ -2,7 +2,6 @@
 id: av2pfk3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-report-scott-richards-uru-v-julio-silva-maciel-bra
 title: 'Quarterfinals Report: Scott Richards (URU) v. Julio Silva Maciel (BRA)'
 published: null
 column_slug: event-coverage

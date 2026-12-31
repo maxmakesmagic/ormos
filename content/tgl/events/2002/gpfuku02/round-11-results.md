@@ -2,7 +2,6 @@
 id: 9xfmp3vw
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

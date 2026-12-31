@@ -2,7 +2,6 @@
 id: d8jfh989
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-23-grand-prix-indianapolis-round-15-pairings
 title: Grand Prix Indianapolis Round 15 Pairings
 published: '2012-12-23'
 column_slug: event-coverage

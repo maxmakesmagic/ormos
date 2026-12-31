@@ -2,7 +2,6 @@
 id: d4ps7540
 kind: event
 lang: en
-path: /en/events/2003/ehi03/mq-rules
 title: MQ Rules
 published: null
 column_slug: null

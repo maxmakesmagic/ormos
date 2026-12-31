@@ -2,7 +2,6 @@
 id: qmkt3zfh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-round-2-monumental
 title: 'Round 2: Monumental'
 published: '2010-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: smbh3xrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-decklists-complete-decklists-g-l
 title: 'Decklists: Complete Decklists G-L'
 published: '2005-10-29'
 column_slug: event-coverage

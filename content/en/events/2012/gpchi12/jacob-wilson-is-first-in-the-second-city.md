@@ -2,7 +2,6 @@
 id: 26rgcvv7
 kind: event
 lang: en
-path: /en/events/2012/gpchi12/jacob-wilson-is-first-in-the-second-city
 title: Jacob Wilson is First in the Second City!
 published: '2012-11-11'
 column_slug: null

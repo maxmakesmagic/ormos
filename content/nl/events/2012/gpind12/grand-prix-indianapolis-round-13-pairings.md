@@ -2,7 +2,6 @@
 id: 3fbb4j4d
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-13-pairings
 title: Grand Prix Indianapolis Round 13 Pairings
 published: '2012-03-11'
 column_slug: null

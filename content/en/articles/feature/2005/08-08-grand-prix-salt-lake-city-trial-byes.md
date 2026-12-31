@@ -2,7 +2,6 @@
 id: t3wtbkfg
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-08-grand-prix-salt-lake-city-trial-byes
 title: Grand Prix Salt Lake City Trial Byes
 published: '2005-08-08'
 column_slug: feature

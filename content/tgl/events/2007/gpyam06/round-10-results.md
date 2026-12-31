@@ -2,7 +2,6 @@
 id: c41capk2
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

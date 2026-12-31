@@ -2,7 +2,6 @@
 id: 36z0h06a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/level-three-evaluation-guidelines
 title: Level Three Evaluation Guidelines
 published: null
 column_slug: event-coverage

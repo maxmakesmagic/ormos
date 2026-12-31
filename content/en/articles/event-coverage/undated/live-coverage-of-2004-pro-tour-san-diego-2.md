@@ -2,7 +2,6 @@
 id: kmrbk5z5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-san-diego-2
 title: Live Coverage of 2004 Pro Tour San Diego
 published: null
 column_slug: event-coverage

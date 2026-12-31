@@ -2,7 +2,6 @@
 id: emz1bby6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-09-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2006-04-09'
 column_slug: event-coverage

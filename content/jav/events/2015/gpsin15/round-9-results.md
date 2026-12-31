@@ -2,7 +2,6 @@
 id: 59gh3dmq
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-06-27'
 column_slug: null

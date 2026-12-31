@@ -2,7 +2,6 @@
 id: 07x71czs
 kind: event
 lang: nl
-path: /nl/events/2010/gpboch10/grand-prix-bochum-round-16-pairings
 title: 'Grand-Prix Bochum: Round 16 Pairings'
 published: '2010-10-31'
 column_slug: null

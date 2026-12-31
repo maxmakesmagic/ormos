@@ -2,7 +2,6 @@
 id: 0hv2tvyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-10-justin-gary-and-peak-median-finish
 title: Justin Gary and Peak Median Finish
 published: '2006-08-10'
 column_slug: event-coverage

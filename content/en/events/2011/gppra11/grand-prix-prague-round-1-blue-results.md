@@ -2,7 +2,6 @@
 id: 9d7h3c8f
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-1-blue-results
 title: Grand Prix Prague Round 1 Blue Results
 published: '2011-05-21'
 column_slug: null

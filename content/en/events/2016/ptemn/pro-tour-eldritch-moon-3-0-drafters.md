@@ -2,7 +2,6 @@
 id: 64g9cngj
 kind: event
 lang: en
-path: /en/events/2016/ptemn/pro-tour-eldritch-moon-3-0-drafters
 title: Pro Tour Eldritch Moon 3-0 Drafters
 published: '2016-08-05'
 column_slug: null

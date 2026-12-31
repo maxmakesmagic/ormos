@@ -2,7 +2,6 @@
 id: a2kn670f
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-08-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g390msrj
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-08-31/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-08-31'
 column_slug: null

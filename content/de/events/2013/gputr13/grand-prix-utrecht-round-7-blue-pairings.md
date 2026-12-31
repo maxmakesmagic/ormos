@@ -2,7 +2,6 @@
 id: 4dssx8vz
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-7-blue-pairings
 title: Grand Prix Utrecht Round 7 Blue Pairings
 published: '2013-03-16'
 column_slug: null

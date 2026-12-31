@@ -2,7 +2,6 @@
 id: j9dcpk2m
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-10
 title: 'Round 10:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7m14hfxm
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/final-standings
 title: Final Standings
 published: null
 column_slug: null

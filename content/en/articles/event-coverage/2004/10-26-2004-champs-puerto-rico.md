@@ -2,7 +2,6 @@
 id: 5nwrk1c9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-26-2004-champs-puerto-rico
 title: '2004 Champs: Puerto Rico'
 published: '2004-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kpqhyrmp
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-25-going-rogue
 title: Going Rogue
 published: '2008-02-25'
 column_slug: feature

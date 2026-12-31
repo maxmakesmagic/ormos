@@ -2,7 +2,6 @@
 id: ckd72g5a
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/finals-hugo-demers-vs-hunter-cochran
 title: 'Finals: Hugo Demers vs Hunter Cochran'
 published: '2016-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cs51a19y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-4-pairings
 title: Round 4 Pairings
 published: '2004-04-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wys4bp85
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/10-27-seeds-of-renewal
 title: Seeds of Renewal
 published: '2016-10-27'
 column_slug: card-preview

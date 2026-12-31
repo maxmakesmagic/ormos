@@ -2,7 +2,6 @@
 id: 17mgn648
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2020-01-07/modern-league
 title: Modern League
 published: '2020-01-07'
 column_slug: null

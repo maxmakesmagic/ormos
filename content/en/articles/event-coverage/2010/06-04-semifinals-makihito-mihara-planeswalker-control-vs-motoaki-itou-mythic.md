@@ -2,7 +2,6 @@
 id: j05bxhve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-semifinals-makihito-mihara-planeswalker-control-vs-motoaki-itou-mythic
 title: Semifinals - Makihito Mihara (Planeswalker Control) vs. Motoaki Itou (Mythic
   Conscription)
 published: '2010-06-04'

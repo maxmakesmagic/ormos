@@ -2,7 +2,6 @@
 id: 9vpsymwn
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-5-pairings
 title: Pro Tour Paris Round 5 Pairings
 published: '2011-02-10'
 column_slug: null

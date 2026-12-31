@@ -2,7 +2,6 @@
 id: qk4btf21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-decklists-top-standard-decklists
 title: '2008 Worlds Decklists: Top Standard Decklists'
 published: '2008-12-14'
 column_slug: event-coverage

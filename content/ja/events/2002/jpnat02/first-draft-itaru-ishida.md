@@ -2,7 +2,6 @@
 id: z2zcx6ez
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/first-draft-itaru-ishida
 title: 'First Draft: Itaru Ishida'
 published: '2002-06-01'
 column_slug: null

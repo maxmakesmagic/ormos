@@ -2,7 +2,6 @@
 id: qb7r74pd
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-1-pairings
 title: STAGE ONE ROUND 1 PAIRINGS
 published: '2015-12-13'
 column_slug: null

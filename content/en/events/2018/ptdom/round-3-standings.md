@@ -2,7 +2,6 @@
 id: q8bk3e4m
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-3-standings
 title: Round 3 Standings
 published: '2018-05-30'
 column_slug: null

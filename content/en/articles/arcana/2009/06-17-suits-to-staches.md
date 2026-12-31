@@ -2,7 +2,6 @@
 id: 70pvtqrb
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-17-suits-to-staches
 title: Suits to 'Staches
 published: '2009-06-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: xbwtgwdz
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-24-magic-online-announcements-january-24-2017
 title: Magic Online Announcements January 24, 2017
 published: '2017-01-24'
 column_slug: magiconline

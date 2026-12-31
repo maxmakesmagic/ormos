@@ -2,7 +2,6 @@
 id: b99k95kp
 kind: event
 lang: en
-path: /en/events/2016/gplil16/quick-question-cool-play
 title: 'Quick Question: Cool Play?'
 published: '2016-08-28'
 column_slug: null

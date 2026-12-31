@@ -2,7 +2,6 @@
 id: dgy6d057
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-30-announcing-conflux
 title: Announcing Conflux
 published: '2008-07-30'
 column_slug: arcana

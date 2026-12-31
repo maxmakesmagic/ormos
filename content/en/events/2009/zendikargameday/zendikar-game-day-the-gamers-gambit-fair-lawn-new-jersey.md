@@ -2,7 +2,6 @@
 id: 94vyvn5x
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-the-gamers-gambit-fair-lawn-new-jersey
 title: 'Zendikar Game Day: The Gamer''s Gambit, Fair Lawn, New Jersey'
 published: null
 column_slug: null

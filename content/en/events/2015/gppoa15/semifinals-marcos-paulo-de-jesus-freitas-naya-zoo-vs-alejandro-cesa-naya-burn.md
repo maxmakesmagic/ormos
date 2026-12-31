@@ -2,7 +2,6 @@
 id: 0bmtdnp8
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/semifinals-marcos-paulo-de-jesus-freitas-naya-zoo-vs-alejandro-cesa-naya-burn
 title: 'Semifinals: Marcos Paulo De Jesus Freitas (Naya Zoo) VS. Alejandro Cesa (Naya
   Burn)'
 published: '2015-11-01'

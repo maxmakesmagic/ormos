@@ -2,7 +2,6 @@
 id: wck2bda7
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-12-standings
 title: Round 12 Standings
 published: '2009-07-18'
 column_slug: null

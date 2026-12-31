@@ -2,7 +2,6 @@
 id: n3d4wv1m
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/10-23-you-poet-be-sure-to-write-this-down
 title: You. Poet. Be Sure To Write This Down.
 published: '2013-10-23'
 column_slug: limitedinformation

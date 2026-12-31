@@ -2,7 +2,6 @@
 id: 3cbvtsah
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-15-tenth-edition
 title: Tenth Edition
 published: '2008-08-15'
 column_slug: feature

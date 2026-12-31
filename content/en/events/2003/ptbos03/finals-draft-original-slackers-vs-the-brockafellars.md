@@ -2,7 +2,6 @@
 id: y3eaxtwx
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/finals-draft-original-slackers-vs-the-brockafellars
 title: 'Finals Draft: Original Slackers vs. The Brockafellars'
 published: null
 column_slug: null

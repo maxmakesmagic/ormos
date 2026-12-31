@@ -2,7 +2,6 @@
 id: cy5r31bn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-12-grand-prix-paris-round-3-green-results
 title: Grand Prix Paris Round 3 Green Results
 published: '2011-02-12'
 column_slug: event-coverage

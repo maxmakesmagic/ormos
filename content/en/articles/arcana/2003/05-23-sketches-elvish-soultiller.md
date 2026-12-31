@@ -2,7 +2,6 @@
 id: 9067zt3a
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-23-sketches-elvish-soultiller
 title: 'Sketches: Elvish Soultiller'
 published: '2003-05-23'
 column_slug: arcana

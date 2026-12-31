@@ -2,7 +2,6 @@
 id: cw52yk4r
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-21-january-21-2019-banned-and-restricted-announcement
 title: January 21, 2019 Banned and Restricted Announcement
 published: '2019-01-21'
 column_slug: feature

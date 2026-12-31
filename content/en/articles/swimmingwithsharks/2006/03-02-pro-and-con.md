@@ -2,7 +2,6 @@
 id: 20250s4f
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/03-02-pro-and-con
 title: Pro and Con
 published: '2006-03-02'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 1qsj8ve0
 kind: event
 lang: nob
-path: /nob/events/2016/standard-constructed-league-2016-01-23/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-23'
 column_slug: null

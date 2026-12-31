@@ -2,7 +2,6 @@
 id: 97aw08fz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-01-grand-prix-vienna-2013-round-11-pairings
 title: Grand Prix Vienna 2013 Round 11 Pairings
 published: '2013-12-01'
 column_slug: daily-deck

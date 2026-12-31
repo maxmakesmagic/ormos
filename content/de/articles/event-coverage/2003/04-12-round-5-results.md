@@ -2,7 +2,6 @@
 id: kajwzvkc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-5-results
 title: Round 5 Results
 published: '2003-04-12'
 column_slug: event-coverage

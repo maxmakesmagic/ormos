@@ -2,7 +2,6 @@
 id: xfmza6c0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-sapporo
 title: 2000 GRAND PRIX SAPPORO
 published: null
 column_slug: event-coverage

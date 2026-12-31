@@ -2,7 +2,6 @@
 id: v16bn3yz
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-18-team-standings
 title: Round 18 Team Standings
 published: null
 column_slug: null

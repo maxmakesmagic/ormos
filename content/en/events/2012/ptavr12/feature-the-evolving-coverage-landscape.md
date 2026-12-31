@@ -2,7 +2,6 @@
 id: wcskhvr8
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-the-evolving-coverage-landscape
 title: 'Feature: The Evolving Coverage Landscape'
 published: '2012-05-11'
 column_slug: null

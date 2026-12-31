@@ -2,7 +2,6 @@
 id: b7vy0azj
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-5-feature-match-yuuya-watanabe-amulet-bloom-vs-lee-shi-tian-grishoalbrand
 title: 'Round 5 Feature Match: Yuuya Watanabe (Amulet Bloom) vs. Lee Shi Tian (Grishoalbrand)'
 published: '2015-06-27'
 column_slug: null

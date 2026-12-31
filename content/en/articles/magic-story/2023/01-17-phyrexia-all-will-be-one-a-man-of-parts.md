@@ -2,7 +2,6 @@
 id: ej8ngxpz
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-17-phyrexia-all-will-be-one-a-man-of-parts
 title: 'Phyrexia: All Will Be One | A Man of Parts'
 published: '2023-01-17'
 column_slug: magic-story

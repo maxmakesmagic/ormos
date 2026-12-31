@@ -2,7 +2,6 @@
 id: 1h57gzns
 kind: event
 lang: en
-path: /en/events/2010/nashville10/grand-prixnashville-event-information
 title: Grand Prix–Nashville Event Information
 published: '2010-08-26'
 column_slug: null

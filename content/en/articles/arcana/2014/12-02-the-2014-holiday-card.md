@@ -2,7 +2,6 @@
 id: 5jz596fz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-02-the-2014-holiday-card
 title: The 2014 Holiday Card
 published: '2014-12-02'
 column_slug: arcana

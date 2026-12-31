@@ -2,7 +2,6 @@
 id: jq7na16q
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/07-16-round-3-pairings
 title: Round 3 Pairings
 published: '2005-07-16'
 column_slug: event-coverage

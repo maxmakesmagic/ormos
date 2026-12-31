@@ -2,7 +2,6 @@
 id: v5wtpwq5
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/top-standard-decks-18-points-or-better
 title: Top Standard Decks, 18 Points or Better
 published: '2013-02-17'
 column_slug: null

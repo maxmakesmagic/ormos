@@ -2,7 +2,6 @@
 id: 0dsw0nea
 kind: event
 lang: en
-path: /en/events/2008/berlin08-public/pro-tourberlin-public-events
 title: Pro Tour–Berlin Public Events
 published: null
 column_slug: null

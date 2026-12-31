@@ -2,7 +2,6 @@
 id: cb0fjtxv
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e1aykxjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-8-blue-results
 title: Grand Prix London Round 8 Blue Results
 published: '2011-04-29'
 column_slug: event-coverage

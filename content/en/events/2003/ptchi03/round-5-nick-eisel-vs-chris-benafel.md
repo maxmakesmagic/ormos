@@ -2,7 +2,6 @@
 id: qngbmt5j
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-5-nick-eisel-vs-chris-benafel
 title: 'Round 5: Nick Eisel vs. Chris Benafel'
 published: null
 column_slug: null

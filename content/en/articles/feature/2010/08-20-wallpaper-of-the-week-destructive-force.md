@@ -2,7 +2,6 @@
 id: 46py4vqs
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-20-wallpaper-of-the-week-destructive-force
 title: 'Wallpaper of the Week: Destructive Force'
 published: '2010-08-20'
 column_slug: feature

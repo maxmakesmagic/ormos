@@ -2,7 +2,6 @@
 id: vek8t034
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-22-grand-prix-manchester-round-14-pairings
 title: Grand Prix Manchester Round 14 Pairings
 published: '2012-04-22'
 column_slug: event-coverage

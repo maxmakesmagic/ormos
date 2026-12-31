@@ -2,7 +2,6 @@
 id: dy8ft9cs
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-4-tsuyoshi-fujita-vs-itaru-ishida
 title: 'Round 4: Tsuyoshi Fujita vs. Itaru Ishida'
 published: null
 column_slug: null

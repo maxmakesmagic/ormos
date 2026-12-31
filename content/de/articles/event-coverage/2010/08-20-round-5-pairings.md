@@ -2,7 +2,6 @@
 id: w8f16900
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/08-20-round-5-pairings
 title: Round 5 Pairings
 published: '2010-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6jh33394
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/05-28-state-of-the-block
 title: State of the Block
 published: '2014-05-28'
 column_slug: limitedinformation

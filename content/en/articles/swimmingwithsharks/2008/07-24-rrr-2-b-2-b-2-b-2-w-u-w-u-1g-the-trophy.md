@@ -2,7 +2,6 @@
 id: b9g0m625
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/07-24-rrr-2-b-2-b-2-b-2-w-u-w-u-1g-the-trophy
 title: RRR + (2/b)(2/b)(2/b) + 2(w/u)(w/u) + 1G = The Trophy!
 published: '2008-07-24'
 column_slug: swimmingwithsharks

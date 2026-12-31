@@ -2,7 +2,6 @@
 id: 8dtqwks9
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-01-another-novel-quiz
 title: Another Novel Quiz
 published: '2011-11-01'
 column_slug: arcana

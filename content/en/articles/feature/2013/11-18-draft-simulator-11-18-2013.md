@@ -2,7 +2,6 @@
 id: x274ywys
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-18-draft-simulator-11-18-2013
 title: 'Draft Simulator: 11/18/2013'
 published: '2013-11-18'
 column_slug: feature

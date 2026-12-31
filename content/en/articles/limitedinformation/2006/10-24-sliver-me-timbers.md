@@ -2,7 +2,6 @@
 id: 99ekhdgj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/10-24-sliver-me-timbers
 title: Sliver Me Timbers!
 published: '2006-10-24'
 column_slug: limitedinformation

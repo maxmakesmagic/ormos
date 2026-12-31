@@ -2,7 +2,6 @@
 id: v3v17zwc
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-12-standings
 title: Round 12 Standings
 published: '2018-08-17'
 column_slug: null

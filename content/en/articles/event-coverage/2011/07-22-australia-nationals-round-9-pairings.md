@@ -2,7 +2,6 @@
 id: 0dn8e86r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-9-pairings
 title: 'Australia Nationals: Round 9 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

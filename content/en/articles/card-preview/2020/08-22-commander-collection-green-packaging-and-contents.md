@@ -2,7 +2,6 @@
 id: ppz6rdq6
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/08-22-commander-collection-green-packaging-and-contents
 title: 'Commander Collection: Green Packaging and Contents'
 published: '2020-08-22'
 column_slug: card-preview

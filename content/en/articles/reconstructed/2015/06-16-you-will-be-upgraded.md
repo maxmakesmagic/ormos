@@ -2,7 +2,6 @@
 id: fbhn7ca0
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/06-16-you-will-be-upgraded
 title: You Will Be Upgraded
 published: '2015-06-16'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: tc5y16bx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-round-11-standings
 title: Round 11 Standings
 published: '2007-11-04'
 column_slug: event-coverage

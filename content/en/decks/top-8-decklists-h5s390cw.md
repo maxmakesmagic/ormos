@@ -2,7 +2,6 @@
 id: h5s390cw
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-h5s390cw
 title: TOP 8 DECKLISTS
 published: 2014-11-16
 event_code: null

@@ -2,7 +2,6 @@
 id: gs93j6bj
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-11-01'
 column_slug: null

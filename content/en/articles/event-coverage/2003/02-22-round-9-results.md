@@ -2,7 +2,6 @@
 id: a8h8m455
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-9-results
 title: Round 9 Results
 published: '2003-02-22'
 column_slug: event-coverage

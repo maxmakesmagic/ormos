@@ -2,7 +2,6 @@
 id: 3gh7wmat
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-06-11'
 column_slug: null

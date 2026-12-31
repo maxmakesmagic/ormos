@@ -2,7 +2,6 @@
 id: t3zz96eh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-10-peter-szigeti-vs-brian-kibler
 title: 'Round 10: Peter Szigeti vs. Brian Kibler'
 published: '2002-08-15'
 column_slug: event-coverage

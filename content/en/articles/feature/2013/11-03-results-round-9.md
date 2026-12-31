@@ -2,7 +2,6 @@
 id: 35pgq8sm
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-results-round-9
 title: Results Round 9
 published: '2013-11-03'
 column_slug: feature

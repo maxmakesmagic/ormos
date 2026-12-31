@@ -2,7 +2,6 @@
 id: v7wfcbsz
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-21-dueling-with-duel-decks-anthologies
 title: 'Dueling with Duel Decks: Anthologies'
 published: '2014-11-21'
 column_slug: feature

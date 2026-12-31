@@ -2,7 +2,6 @@
 id: ma3b5wqx
 kind: article
 lang: en
-path: /en/articles/magic-story/2007/02-12-torrent
 title: Torrent
 published: '2007-02-12'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 3aywrp42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-06-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2006-10-06'
 column_slug: event-coverage

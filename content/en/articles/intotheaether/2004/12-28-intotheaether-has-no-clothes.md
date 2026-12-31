@@ -2,7 +2,6 @@
 id: 2nvtmfk9
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/12-28-intotheaether-has-no-clothes
 title: IntoTheAether Has No Clothes
 published: '2004-12-28'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: r9c3gchq
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-amsterdam-r9c3gchq
 title: Top 8 Decklists of Grand Prix Amsterdam
 published: 2017-06-04
 event_code: null

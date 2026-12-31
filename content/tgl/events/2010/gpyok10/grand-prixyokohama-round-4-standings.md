@@ -2,7 +2,6 @@
 id: 4t04z33s
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-4-standings
 title: 'Grand Prix–Yokohama: Round 4 Standings'
 published: '2010-03-20'
 column_slug: null

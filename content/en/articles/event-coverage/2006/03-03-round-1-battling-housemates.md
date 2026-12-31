@@ -2,7 +2,6 @@
 id: gy2v5yyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-1-battling-housemates
 title: 'Round 1: Battling Housemates'
 published: '2006-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8yzkdtq0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-24-round-2-standings
 title: Round 2 Standings
 published: '2006-08-24'
 column_slug: event-coverage

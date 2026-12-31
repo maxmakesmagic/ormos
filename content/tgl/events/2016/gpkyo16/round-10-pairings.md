@@ -2,7 +2,6 @@
 id: 6vk2v8y6
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-09-11'
 column_slug: null

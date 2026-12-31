@@ -2,7 +2,6 @@
 id: 5cz78v9g
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/grand-prix-washington-d-c-finals-mike-hron-vs-tom-martell
 title: 'Grand Prix Washington, D.C. Finals: Mike Hron vs. Tom Martell'
 published: '2016-03-16'
 column_slug: null

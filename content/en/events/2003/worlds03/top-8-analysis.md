@@ -2,7 +2,6 @@
 id: vaxje8ma
 kind: event
 lang: en
-path: /en/events/2003/worlds03/top-8-analysis
 title: Top 8 Analysis
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kefs6yv1
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/player-list
 title: Player List
 published: null
 column_slug: null

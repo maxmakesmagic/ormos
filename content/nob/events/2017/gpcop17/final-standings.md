@@ -2,7 +2,6 @@
 id: vtxtwt50
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop17/final-standings
 title: Final Standings
 published: '2017-05-30'
 column_slug: null

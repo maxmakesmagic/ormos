@@ -2,7 +2,6 @@
 id: ztd2wkg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-4-standings
 title: Grand Prix Nashville Round 4 Standings
 published: '2012-03-17'
 column_slug: event-coverage

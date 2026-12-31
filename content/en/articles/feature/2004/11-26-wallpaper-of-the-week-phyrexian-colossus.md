@@ -2,7 +2,6 @@
 id: 2arg271d
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-26-wallpaper-of-the-week-phyrexian-colossus
 title: 'Wallpaper of the Week: Phyrexian Colossus'
 published: '2004-11-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: peh7cdx3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-4-standings
 title: Round 4 Standings
 published: '2002-08-23'
 column_slug: event-coverage

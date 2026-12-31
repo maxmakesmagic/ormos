@@ -2,7 +2,6 @@
 id: y93kfk8t
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-24-a-whirlwind-tour-of-the-archetypes-of-dominaria
 title: A Whirlwind Tour of the Archetypes of Dominaria
 published: '2018-04-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1fy41ej5
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-15-pairings
 title: Grand Prix-Manila Round 15 Pairings
 published: '2010-06-12'
 column_slug: null

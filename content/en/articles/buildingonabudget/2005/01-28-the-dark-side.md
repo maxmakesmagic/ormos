@@ -2,7 +2,6 @@
 id: kgmw6qpn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/01-28-the-dark-side
 title: The Dark Side
 published: '2005-01-28'
 column_slug: buildingonabudget

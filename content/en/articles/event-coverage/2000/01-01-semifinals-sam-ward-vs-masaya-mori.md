@@ -2,7 +2,6 @@
 id: seg3qsr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-sam-ward-vs-masaya-mori
 title: 'Semifinals: Sam Ward vs. Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

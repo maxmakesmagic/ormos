@@ -2,7 +2,6 @@
 id: 9qwfhm7a
 kind: event
 lang: en
-path: /en/events/2004/yokohama04/grand-prix-yokohama-byes
 title: Grand Prix Yokohama Byes
 published: null
 column_slug: null

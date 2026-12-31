@@ -2,7 +2,6 @@
 id: br93nnjv
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-round-13-results
 title: Grand Prix Charlotte Round 13 Results
 published: '2013-02-24'
 column_slug: null

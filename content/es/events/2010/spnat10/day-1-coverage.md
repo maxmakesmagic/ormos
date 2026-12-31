@@ -2,7 +2,6 @@
 id: r6qbeegr
 kind: event
 lang: es
-path: /es/events/2010/spnat10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-08-08'
 column_slug: null

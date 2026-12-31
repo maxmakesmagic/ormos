@@ -2,7 +2,6 @@
 id: g0vbhrqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-5-bob-maher-vs-kai-budde
 title: 'Round 5: Bob Maher vs. Kai Budde'
 published: '2003-05-09'
 column_slug: event-coverage

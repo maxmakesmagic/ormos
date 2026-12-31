@@ -2,7 +2,6 @@
 id: dek5wk89
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/prophecy-card-set-archive-products-game-info
 title: PROPHECY - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

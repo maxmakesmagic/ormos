@@ -2,7 +2,6 @@
 id: qs5znv3j
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-3-green-results
 title: ROUND 3 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

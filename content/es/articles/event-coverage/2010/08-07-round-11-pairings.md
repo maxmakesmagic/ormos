@@ -2,7 +2,6 @@
 id: jzs08f6m
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/08-07-round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-07'
 column_slug: event-coverage

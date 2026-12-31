@@ -2,7 +2,6 @@
 id: 509kat89
 kind: event
 lang: en
-path: /en/events/2013/louisville13/grand-prix-louisville-event-information
 title: Grand Prix Louisville Event Information
 published: null
 column_slug: null

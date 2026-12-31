@@ -2,7 +2,6 @@
 id: nf263qzx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-03-round-15-results
 title: Round 15 Results
 published: '2008-08-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0g0fr960
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/semifinals-clay-spicklemire-infect-vs-christopher-walton-miracles
 title: 'Semifinals: Clay Spicklemire (Infect) vs Christopher Walton (Miracles)'
 published: '2016-06-12'
 column_slug: null

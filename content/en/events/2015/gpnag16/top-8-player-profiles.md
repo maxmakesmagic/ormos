@@ -2,7 +2,6 @@
 id: wp19q016
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-01-31'
 column_slug: null

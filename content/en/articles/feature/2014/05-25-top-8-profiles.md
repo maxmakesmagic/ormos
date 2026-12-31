@@ -2,7 +2,6 @@
 id: m3tzs1ee
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-05-25'
 column_slug: feature

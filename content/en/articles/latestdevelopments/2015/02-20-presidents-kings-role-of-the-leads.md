@@ -2,7 +2,6 @@
 id: tnyk1hr5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/02-20-presidents-kings-role-of-the-leads
 title: Presidents, Kings, Role of the Leads
 published: '2015-02-20'
 column_slug: latestdevelopments

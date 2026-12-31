@@ -2,7 +2,6 @@
 id: 9x9w8hqb
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

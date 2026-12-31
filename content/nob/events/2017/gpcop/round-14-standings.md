@@ -2,7 +2,6 @@
 id: sn0avrg9
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-28'
 column_slug: null

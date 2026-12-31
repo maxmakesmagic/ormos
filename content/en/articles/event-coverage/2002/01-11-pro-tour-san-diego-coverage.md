@@ -2,7 +2,6 @@
 id: g3qmvbde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-11-pro-tour-san-diego-coverage
 title: Pro Tour San Diego Coverage
 published: '2002-01-11'
 column_slug: event-coverage

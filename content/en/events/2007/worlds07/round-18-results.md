@@ -2,7 +2,6 @@
 id: 6emz5e53
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-18-results
 title: Round 18 Results
 published: null
 column_slug: null

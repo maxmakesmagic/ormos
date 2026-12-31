@@ -2,7 +2,6 @@
 id: nwfas1v3
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/03-30-the-side-of-freedom
 title: The Side of Freedom
 published: '2022-03-30'
 column_slug: magic-story

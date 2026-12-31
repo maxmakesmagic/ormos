@@ -2,7 +2,6 @@
 id: h2r21dhj
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-01-magic-weekend-coming-in-2011
 title: Magic Weekend Coming in 2011
 published: '2010-09-01'
 column_slug: feature

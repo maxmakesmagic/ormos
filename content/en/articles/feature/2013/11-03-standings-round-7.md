@@ -2,7 +2,6 @@
 id: kqc6s5dm
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-standings-round-7
 title: Standings Round 7
 published: '2013-11-03'
 column_slug: feature

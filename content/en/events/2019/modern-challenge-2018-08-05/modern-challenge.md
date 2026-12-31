@@ -2,7 +2,6 @@
 id: 3hfn7er1
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-08-05/modern-challenge
 title: Modern Challenge
 published: '2018-08-05'
 column_slug: null

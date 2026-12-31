@@ -2,7 +2,6 @@
 id: zt3d5qt5
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2008-12-12'
 column_slug: null

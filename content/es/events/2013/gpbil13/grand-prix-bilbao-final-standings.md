@@ -2,7 +2,6 @@
 id: np20679a
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-final-standings
 title: Grand Prix Bilbao Final Standings
 published: '2013-01-20'
 column_slug: null

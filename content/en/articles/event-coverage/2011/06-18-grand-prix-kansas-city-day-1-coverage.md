@@ -2,7 +2,6 @@
 id: t5qsj29p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-18-grand-prix-kansas-city-day-1-coverage
 title: Grand Prix Kansas City Day 1 Coverage
 published: '2011-06-18'
 column_slug: event-coverage

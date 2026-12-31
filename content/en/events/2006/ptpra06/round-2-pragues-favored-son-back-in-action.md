@@ -2,7 +2,6 @@
 id: w3qn8th4
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-2-pragues-favored-son-back-in-action
 title: 'Round 2: Prague''s Favored Son Back in Action'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hht271zz
 kind: event
 lang: nl
-path: /nl/events/2014/gpsac14/grand-prix-sacramento-2014-round-1-pairings
 title: Grand Prix Sacramento 2014 Round 1 Pairings
 published: '2014-01-18'
 column_slug: null

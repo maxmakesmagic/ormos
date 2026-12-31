@@ -2,7 +2,6 @@
 id: dqtxrr7w
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-13-neon-dynasty-championship-day-two-highlights
 title: Neon Dynasty Championship Day Two Highlights
 published: '2022-03-13'
 column_slug: feature

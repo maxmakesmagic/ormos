@@ -2,7 +2,6 @@
 id: 7dsa5kpq
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-26-pro-tour-gauntlet-shadows-over-innistrad
 title: 'Pro Tour Gauntlet: Shadows over Innistrad'
 published: '2016-04-26'
 column_slug: magiconline

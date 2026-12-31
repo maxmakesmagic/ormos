@@ -2,7 +2,6 @@
 id: r7091tfe
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/10-05-comboing-off-in-standard
 title: Comboing Off in Standard
 published: '2015-10-05'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: gx55f5ks
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2qk0nftn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-11
 title: Standings Round 11
 published: '2008-10-18'
 column_slug: event-coverage

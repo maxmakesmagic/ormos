@@ -2,7 +2,6 @@
 id: h6djpwe3
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-18-how-to-develop-a-supply-of-good-local-judges
 title: How to Develop a Supply of Good Local Judges
 published: '1999-06-18'
 column_slug: feature

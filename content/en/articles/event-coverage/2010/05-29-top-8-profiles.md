@@ -2,7 +2,6 @@
 id: jjvwkp1f
 kind: article
 lang: en
-path: /en/articles/event-coverage/2010/05-29-top-8-profiles
 title: Top 8 Profiles
 published: '2010-05-29'
 column_slug: event-coverage

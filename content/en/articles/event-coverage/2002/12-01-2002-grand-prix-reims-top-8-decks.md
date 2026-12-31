@@ -2,7 +2,6 @@
 id: r7g8xtcx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-2002-grand-prix-reims-top-8-decks
 title: 2002 Grand Prix Reims Top 8 Decks
 published: '2002-12-01'
 column_slug: event-coverage

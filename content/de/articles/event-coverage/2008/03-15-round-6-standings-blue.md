@@ -2,7 +2,6 @@
 id: 0q7ee67p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-6-standings-blue
 title: Round 6 Standings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gdn97rn9
 kind: event
 lang: en
-path: /en/events/2002/sapporo02/grand-prix-sapporo
 title: Grand Prix - Sapporo
 published: null
 column_slug: null

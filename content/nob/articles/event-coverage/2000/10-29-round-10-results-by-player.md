@@ -2,7 +2,6 @@
 id: xhkybt01
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-round-10-results-by-player
 title: Round 10 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

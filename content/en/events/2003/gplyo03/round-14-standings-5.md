@@ -2,7 +2,6 @@
 id: znpst75a
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-14-standings-5
 title: Round 14 Standings
 published: null
 column_slug: null

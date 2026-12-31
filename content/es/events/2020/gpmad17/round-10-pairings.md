@@ -2,7 +2,6 @@
 id: 6hz3ypjg
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-12-10'
 column_slug: null

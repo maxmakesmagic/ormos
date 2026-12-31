@@ -2,7 +2,6 @@
 id: 4w3tjw25
 kind: event
 lang: fr
-path: /fr/events/2008/regionals08/2008-regionals
 title: 2008 Regionals
 published: null
 column_slug: null

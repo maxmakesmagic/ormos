@@ -2,7 +2,6 @@
 id: 004wkp4r
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/06-16-grand-prix-manilaround-3-results
 title: Grand Prix ManilaRound 3 Results
 published: '2012-06-16'
 column_slug: event-coverage

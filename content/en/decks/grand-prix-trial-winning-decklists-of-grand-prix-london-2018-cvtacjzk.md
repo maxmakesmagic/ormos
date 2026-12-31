@@ -2,7 +2,6 @@
 id: cvtacjzk
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-london-2018-cvtacjzk
 title: Grand Prix Trial Winning Decklists of Grand Prix London 2018
 published: 2018-01-27
 event_code: null

@@ -2,7 +2,6 @@
 id: h45q7v5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-round-3-pairings
 title: Round 3 Pairings
 published: '2005-05-17'
 column_slug: event-coverage

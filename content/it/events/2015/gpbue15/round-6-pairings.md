@@ -2,7 +2,6 @@
 id: h41w9gge
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-06-27'
 column_slug: null

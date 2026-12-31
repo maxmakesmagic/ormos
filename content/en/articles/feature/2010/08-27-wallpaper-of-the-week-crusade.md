@@ -2,7 +2,6 @@
 id: zf1bk1hs
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-27-wallpaper-of-the-week-crusade
 title: 'Wallpaper of the Week: Crusade'
 published: '2010-08-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6wm34mzc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-standings-by-team
 title: Round 8 Standings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

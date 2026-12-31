@@ -2,7 +2,6 @@
 id: vwy2zsac
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/05-26-your-magic-toolbox
 title: Your Magic Toolbox
 published: '2007-05-26'
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: exr9w8px
 kind: deck
 lang: en
-path: /en/decks/mol121575-exr9w8px
 title: Magic Online Premier Event Top 8 Decklists (mol121575)
 published: null
 event_code: null

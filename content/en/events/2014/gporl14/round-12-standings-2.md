@@ -2,7 +2,6 @@
 id: bvrsv4fn
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-12-standings-2
 title: ROUND 12 STANDINGS
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rq3ysks7
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-11-magic-online-championship-series-season-6-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 6 Last Chance Qualifiers
 published: '2009-09-11'
 column_slug: feature

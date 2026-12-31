@@ -2,7 +2,6 @@
 id: 0kpy92kh
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-01-28'
 column_slug: null

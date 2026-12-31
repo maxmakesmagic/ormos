@@ -2,7 +2,6 @@
 id: r205gx3v
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-06-26'
 column_slug: null

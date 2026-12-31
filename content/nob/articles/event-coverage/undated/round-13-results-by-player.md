@@ -2,7 +2,6 @@
 id: 5re10px8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-13-results-by-player
 title: Round 13 Results (by Player)
 published: null
 column_slug: event-coverage

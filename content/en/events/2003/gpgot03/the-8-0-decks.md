@@ -2,7 +2,6 @@
 id: veptdwtz
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/the-8-0-decks
 title: The 8-0 Decks
 published: null
 column_slug: null

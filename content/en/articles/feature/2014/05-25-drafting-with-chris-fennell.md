@@ -2,7 +2,6 @@
 id: 2v2rgzd9
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-drafting-with-chris-fennell
 title: DRAFTING WITH CHRIS FENNELL
 published: '2014-05-25'
 column_slug: feature

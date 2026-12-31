@@ -2,7 +2,6 @@
 id: pjdfc8c2
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2021-08-16/vintage-challenge
 title: Vintage Challenge
 published: '2021-08-16'
 column_slug: null

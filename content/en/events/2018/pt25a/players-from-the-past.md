@@ -2,7 +2,6 @@
 id: pxen1mqm
 kind: event
 lang: en
-path: /en/events/2018/pt25a/players-from-the-past
 title: Players from the Past
 published: '2018-08-04'
 column_slug: null

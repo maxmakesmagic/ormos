@@ -2,7 +2,6 @@
 id: ra802d9m
 kind: event
 lang: de
-path: /de/events/2013/gpkc13/grand-prix-kansas-city-round-7-results
 title: Grand Prix Kansas City Round 7 Results
 published: '2013-07-06'
 column_slug: null

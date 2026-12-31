@@ -2,7 +2,6 @@
 id: 2bqx95g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/11-15-semifinals-lukas-blohon-esper-dragons-vs-martin-muller-four-color-rally
 title: 'Semifinals: Lukas Blohon (Esper Dragons) vs. Martin Müller (Four-Color Rally)'
 published: '2015-11-15'
 column_slug: event-coverage

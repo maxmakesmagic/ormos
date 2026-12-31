@@ -2,7 +2,6 @@
 id: 8cgtwmc5
 kind: event
 lang: en
-path: /en/events/2010/brussels10/grand-prixbrussels-event-information
 title: Grand Prix–Brussels Event Information
 published: '2010-01-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1ar1c1td
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/06-12-grand-prix-manila-round-5-pairings
 title: Grand Prix-Manila Round 5 Pairings
 published: '2010-06-12'
 column_slug: event-coverage

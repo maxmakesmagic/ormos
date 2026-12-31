@@ -2,7 +2,6 @@
 id: v1rq0v77
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-31-mercadian-name-game-2
 title: Mercadian name game
 published: '2002-07-31'
 column_slug: arcana

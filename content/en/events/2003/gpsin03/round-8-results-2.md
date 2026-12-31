@@ -2,7 +2,6 @@
 id: k5ah7nxq
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-8-results-2
 title: Round 8 Results
 published: null
 column_slug: null

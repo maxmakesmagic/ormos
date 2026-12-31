@@ -2,7 +2,6 @@
 id: m57qms7y
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2020-08-16/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-08-16'
 column_slug: null

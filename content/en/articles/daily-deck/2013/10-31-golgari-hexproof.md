@@ -2,7 +2,6 @@
 id: ps9j5f00
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-31-golgari-hexproof
 title: Golgari Hexproof
 published: '2013-10-31'
 column_slug: daily-deck

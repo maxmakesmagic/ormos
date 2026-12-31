@@ -2,7 +2,6 @@
 id: 578f6226
 kind: article
 lang: en
-path: /en/articles/duelist-single-card-strategies/1998/25-contempt
 title: Contempt
 published: '1998'
 column_slug: duelist-single-card-strategies

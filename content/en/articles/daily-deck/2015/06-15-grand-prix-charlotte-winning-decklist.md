@@ -2,7 +2,6 @@
 id: jhrfy75d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-15-grand-prix-charlotte-winning-decklist
 title: Grand Prix Charlotte Winning Decklist
 published: '2015-06-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: c3p29sv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/derosa-does-it-again
 title: DeRosa Does it Again!
 published: null
 column_slug: event-coverage

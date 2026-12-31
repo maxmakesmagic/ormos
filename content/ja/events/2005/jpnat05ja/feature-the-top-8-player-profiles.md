@@ -2,7 +2,6 @@
 id: jfxck4wh
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2005-09-02'
 column_slug: null

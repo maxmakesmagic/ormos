@@ -2,7 +2,6 @@
 id: r3yzvbk6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/02-22-the-horror-of-breaking-the-rules
 title: The Horror of Breaking the Rules
 published: '2012-02-22'
 column_slug: savortheflavor

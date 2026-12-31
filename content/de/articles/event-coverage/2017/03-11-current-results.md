@@ -2,7 +2,6 @@
 id: bwep15gm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/03-11-current-results
 title: Current Results
 published: '2017-03-11'
 column_slug: event-coverage

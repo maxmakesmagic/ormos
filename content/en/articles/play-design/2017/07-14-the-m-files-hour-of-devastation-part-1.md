@@ -2,7 +2,6 @@
 id: aedqrz0z
 kind: article
 lang: en
-path: /en/articles/play-design/2017/07-14-the-m-files-hour-of-devastation-part-1
 title: 'The M-Files: Hour of Devastation, Part 1'
 published: '2017-07-14'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: wy7kq8bj
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/second-draft-tsuyoshi-ikeda
 title: 'Second Draft: Tsuyoshi Ikeda'
 published: '2002-06-01'
 column_slug: null

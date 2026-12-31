@@ -2,7 +2,6 @@
 id: xjsnv5y2
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-24-holiday-spirit
 title: Holiday Spirit
 published: '2014-12-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 25qn4aw9
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-8-results
 title: 'Grand Prix–Houston: Round 8 Results'
 published: '2010-04-03'
 column_slug: null

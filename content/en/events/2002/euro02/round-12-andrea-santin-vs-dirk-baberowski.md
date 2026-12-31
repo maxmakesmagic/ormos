@@ -2,7 +2,6 @@
 id: 15gr4a3k
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-12-andrea-santin-vs-dirk-baberowski
 title: 'Round 12: Andrea Santin vs. Dirk Baberowski'
 published: null
 column_slug: null

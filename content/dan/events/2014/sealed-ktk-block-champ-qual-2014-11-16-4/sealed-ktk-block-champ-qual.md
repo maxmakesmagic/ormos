@@ -2,7 +2,6 @@
 id: cy5n0bym
 kind: event
 lang: dan
-path: /dan/events/2014/sealed-ktk-block-champ-qual-2014-11-16-4/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2014-11-16'
 column_slug: null

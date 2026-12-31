@@ -2,7 +2,6 @@
 id: 5kb03cpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-gustavo-chapela-vs-gerardo-godinez
 title: Semifinals - Gustavo Chapela vs. Gerardo Godinez
 published: '2000-01-01'
 column_slug: event-coverage

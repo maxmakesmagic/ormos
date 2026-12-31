@@ -2,7 +2,6 @@
 id: w1t8443h
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-magic-the-gathering-downloads
 title: 'Magic: The Gathering Downloads'
 published: '2008-08-22'
 column_slug: feature

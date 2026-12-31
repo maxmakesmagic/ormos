@@ -2,7 +2,6 @@
 id: fskeb7z2
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

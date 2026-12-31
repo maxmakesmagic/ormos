@@ -2,7 +2,6 @@
 id: jwh91234
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-07-24'
 column_slug: null

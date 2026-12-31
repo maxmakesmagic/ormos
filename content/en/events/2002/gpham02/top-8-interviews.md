@@ -2,7 +2,6 @@
 id: c6x1k3jz
 kind: event
 lang: en
-path: /en/events/2002/gpham02/top-8-interviews
 title: Top 8 Interviews
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bybfyfgt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-04-grand-prix-seattleround-14-standings
 title: Grand Prix SeattleRound 14 Standings
 published: '2012-03-04'
 column_slug: event-coverage

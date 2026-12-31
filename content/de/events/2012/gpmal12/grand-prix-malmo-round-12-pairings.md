@@ -2,7 +2,6 @@
 id: jg0sf86j
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-12-pairings
 title: Grand Prix Malmo Round 12 Pairings
 published: '2012-05-20'
 column_slug: null

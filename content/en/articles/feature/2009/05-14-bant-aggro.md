@@ -2,7 +2,6 @@
 id: d24pmdw6
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-14-bant-aggro
 title: Bant Aggro
 published: '2009-05-14'
 column_slug: feature

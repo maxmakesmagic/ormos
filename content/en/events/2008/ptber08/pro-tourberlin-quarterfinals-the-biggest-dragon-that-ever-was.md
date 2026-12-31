@@ -2,7 +2,6 @@
 id: pyte8swv
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-quarterfinals-the-biggest-dragon-that-ever-was
 title: 'Pro Tour–Berlin Quarterfinals: The Biggest Dragon that Ever Was'
 published: null
 column_slug: null

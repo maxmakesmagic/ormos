@@ -2,7 +2,6 @@
 id: mat3zda5
 kind: event
 lang: jav
-path: /jav/events/2016/gpkl16/final-standings
 title: Final Standings
 published: '2016-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dm5sywjv
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-prague
 title: Magic Origins RTPQ Prague
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

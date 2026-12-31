@@ -2,7 +2,6 @@
 id: vxm9yh73
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

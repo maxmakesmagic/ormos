@@ -2,7 +2,6 @@
 id: adf23v08
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-13-standings
 title: Grand Prix Taipei Round 13 Standings
 published: '2012-11-25'
 column_slug: null

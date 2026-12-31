@@ -2,7 +2,6 @@
 id: 5r2z6kcf
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-7-morris-song-vs-nick-wong
 title: 'Round 7: Morris Song vs. Nick Wong'
 published: null
 column_slug: null

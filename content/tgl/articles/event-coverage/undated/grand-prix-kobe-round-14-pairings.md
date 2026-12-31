@@ -2,7 +2,6 @@
 id: 8amm6gnp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-14-pairings
 title: 'Grand-Prix Kobe: Round 14 Pairings'
 published: null
 column_slug: event-coverage

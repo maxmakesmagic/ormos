@@ -2,7 +2,6 @@
 id: 55gdjb2a
 kind: event
 lang: en
-path: /en/events/2019/standard-mcq-2019-03-23/standard-mcq
 title: Standard MCQ
 published: '2019-03-23'
 column_slug: null

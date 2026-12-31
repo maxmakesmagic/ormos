@@ -2,7 +2,6 @@
 id: nbc9ry89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-pairings-by-team
 title: Round 5 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

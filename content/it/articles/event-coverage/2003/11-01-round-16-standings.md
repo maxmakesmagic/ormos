@@ -2,7 +2,6 @@
 id: kz3ty083
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/11-01-round-16-standings
 title: Round 16 Standings
 published: '2003-11-01'
 column_slug: event-coverage

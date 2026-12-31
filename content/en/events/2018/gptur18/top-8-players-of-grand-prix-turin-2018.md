@@ -2,7 +2,6 @@
 id: mrkn94h7
 kind: event
 lang: en
-path: /en/events/2018/gptur18/top-8-players-of-grand-prix-turin-2018
 title: Top 8 Players of Grand Prix Turin 2018
 published: '2018-07-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tzays5e8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/04-24-hybridizing-gold
 title: Hybridizing Gold
 published: '2009-04-24'
 column_slug: latestdevelopments

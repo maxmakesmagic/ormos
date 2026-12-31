@@ -2,7 +2,6 @@
 id: 6e1m2qj2
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-6e1m2qj2
 title: TRIAL WINNING DECKLISTS
 published: 2015-03-14
 event_code: null

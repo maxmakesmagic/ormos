@@ -2,7 +2,6 @@
 id: 0maqajg4
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-1-egidio-de-gois-vs-anthony-ward
 title: 'Round 1: Egidio De Gois vs. Anthony Ward'
 published: null
 column_slug: null

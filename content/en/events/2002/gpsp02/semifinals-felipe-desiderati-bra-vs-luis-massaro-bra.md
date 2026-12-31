@@ -2,7 +2,6 @@
 id: wgkbxbmv
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/semifinals-felipe-desiderati-bra-vs-luis-massaro-bra
 title: 'Semifinals: Felipe Desiderati (BRA) vs. Luis Massaro (BRA)'
 published: null
 column_slug: null

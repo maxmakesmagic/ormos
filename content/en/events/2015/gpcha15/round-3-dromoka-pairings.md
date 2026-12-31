@@ -2,7 +2,6 @@
 id: qfydr0cv
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-3-dromoka-pairings
 title: ROUND 3 DROMOKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

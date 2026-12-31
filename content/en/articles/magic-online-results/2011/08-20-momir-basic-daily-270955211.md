@@ -2,7 +2,6 @@
 id: peayqrsk
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/08-20-momir-basic-daily-270955211
 title: 'Momir Basic Daily #270955211'
 published: '2011-08-20'
 column_slug: magic-online-results

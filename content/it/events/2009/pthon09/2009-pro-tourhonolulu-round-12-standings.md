@@ -2,7 +2,6 @@
 id: cjr4d3as
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-round-12-standings
 title: '2009 Pro Tour–Honolulu: Round 12 Standings'
 published: '2009-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y96332fm
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-10-standings-4
 title: Round 10 Standings
 published: null
 column_slug: null

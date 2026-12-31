@@ -2,7 +2,6 @@
 id: jcj1nc1s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-29-8-olivier-ruel-vs
 title: 'ラウンド 8: Olivier Ruel vs. 田村 亮'
 published: '2003-03-29'
 column_slug: event-coverage

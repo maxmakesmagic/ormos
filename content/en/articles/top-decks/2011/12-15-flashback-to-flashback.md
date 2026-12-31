@@ -2,7 +2,6 @@
 id: 1rz0pc02
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/12-15-flashback-to-flashback
 title: Flashback to Flashback
 published: '2011-12-15'
 column_slug: top-decks

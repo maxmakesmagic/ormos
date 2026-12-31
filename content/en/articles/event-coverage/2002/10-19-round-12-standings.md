@@ -2,7 +2,6 @@
 id: bs0c43dx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-12-standings
 title: Round 12 Standings
 published: '2002-10-19'
 column_slug: event-coverage

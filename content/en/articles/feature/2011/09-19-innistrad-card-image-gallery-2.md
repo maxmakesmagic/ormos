@@ -2,7 +2,6 @@
 id: bkc1pcjk
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-19-innistrad-card-image-gallery-2
 title: Innistrad Card Image Gallery
 published: '2011-09-19'
 column_slug: feature

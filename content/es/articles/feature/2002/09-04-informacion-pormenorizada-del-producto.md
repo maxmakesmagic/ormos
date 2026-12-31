@@ -2,7 +2,6 @@
 id: 62bd62h0
 kind: article
 lang: es
-path: /es/articles/feature/2002/09-04-informacion-pormenorizada-del-producto
 title: Información pormenorizada del producto
 published: '2002-09-04'
 column_slug: feature

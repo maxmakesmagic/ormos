@@ -2,7 +2,6 @@
 id: 40z394fd
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-3-standings-green
 title: Round 3 Standings (Green)
 published: null
 column_slug: null

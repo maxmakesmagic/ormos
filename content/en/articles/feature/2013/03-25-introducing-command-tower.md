@@ -2,7 +2,6 @@
 id: 9k9ssw0k
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-25-introducing-command-tower
 title: Introducing Command Tower
 published: '2013-03-25'
 column_slug: feature

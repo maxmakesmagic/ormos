@@ -2,7 +2,6 @@
 id: 51jxpy9t
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-8-atarka-standings
 title: ROUND 8 ATARKA STANDINGS
 published: '2015-06-13'
 column_slug: null

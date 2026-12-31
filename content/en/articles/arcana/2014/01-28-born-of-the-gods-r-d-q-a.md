@@ -2,7 +2,6 @@
 id: 12q8dtq4
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-28-born-of-the-gods-r-d-q-a
 title: Born of the Gods R&D Q&A
 published: '2014-01-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t6df23k7
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2016/08-23-walking-the-planes-episode-40-whats-the-play
 title: 'Walking the Planes, Episode 40: "What''s the Play?"'
 published: '2016-08-23'
 column_slug: walking-the-planes

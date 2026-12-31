@@ -2,7 +2,6 @@
 id: wxyphq5p
 kind: event
 lang: nl
-path: /nl/events/2013/gpcha13/grand-prix-charlotte-green-round-1-results
 title: Grand Prix Charlotte Green Round 1 Results
 published: '2013-02-23'
 column_slug: null

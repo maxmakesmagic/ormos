@@ -2,7 +2,6 @@
 id: tn7ymxjd
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-07-creature-lands
 title: '"Creature" Lands'
 published: '2015-09-07'
 column_slug: feature

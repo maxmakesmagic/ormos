@@ -2,7 +2,6 @@
 id: f9xr9k0x
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-17-the-secrets-of-zendikar
 title: The Secrets of Zendikar
 published: '2009-08-17'
 column_slug: feature

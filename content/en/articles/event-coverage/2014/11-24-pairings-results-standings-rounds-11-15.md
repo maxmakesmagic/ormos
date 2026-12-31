@@ -2,7 +2,6 @@
 id: 5hy1062k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-pairings-results-standings-rounds-11-15
 title: Pairings, Results & Standings (Rounds 11-15)
 published: '2014-11-24'
 column_slug: event-coverage

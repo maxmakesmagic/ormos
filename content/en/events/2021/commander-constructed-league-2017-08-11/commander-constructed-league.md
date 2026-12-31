@@ -2,7 +2,6 @@
 id: tzhv8167
 kind: event
 lang: en
-path: /en/events/2021/commander-constructed-league-2017-08-11/commander-constructed-league
 title: Commander Constructed League
 published: '2017-08-11'
 column_slug: null

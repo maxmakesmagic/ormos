@@ -2,7 +2,6 @@
 id: dn8qym08
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/australian-champ-repeats
 title: Australian Champ Repeats!
 published: null
 column_slug: event-coverage

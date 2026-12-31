@@ -2,7 +2,6 @@
 id: xwa1wfxy
 kind: event
 lang: ind
-path: /ind/events/2006/gpmani06/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

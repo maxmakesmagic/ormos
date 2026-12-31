@@ -2,7 +2,6 @@
 id: tkn20589
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/05-18-running-the-gauntlet-pro-tour-amonkhet
 title: 'Running the Gauntlet: Pro Tour Amonkhet'
 published: '2017-05-18'
 column_slug: top-decks

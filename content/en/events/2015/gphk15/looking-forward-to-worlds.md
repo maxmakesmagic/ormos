@@ -2,7 +2,6 @@
 id: db51tb88
 kind: event
 lang: en
-path: /en/events/2015/gphk15/looking-forward-to-worlds
 title: Looking Forward to Worlds
 published: '2015-08-09'
 column_slug: null

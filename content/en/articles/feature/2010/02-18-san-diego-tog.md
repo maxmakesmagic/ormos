@@ -2,7 +2,6 @@
 id: gzj8dpa0
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-18-san-diego-tog
 title: San Diego 'Tog
 published: '2010-02-18'
 column_slug: feature

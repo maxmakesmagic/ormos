@@ -2,7 +2,6 @@
 id: ecwegpz8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-24-mocs-2013-profiles-part-3
 title: MOCS 2013 Profiles,Part 3
 published: '2014-03-24'
 column_slug: makingmagic

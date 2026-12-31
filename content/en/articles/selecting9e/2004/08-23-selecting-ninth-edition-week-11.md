@@ -2,7 +2,6 @@
 id: 0pcewyxa
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/08-23-selecting-ninth-edition-week-11
 title: Selecting Ninth Edition Week 11
 published: '2004-08-23'
 column_slug: selecting9e

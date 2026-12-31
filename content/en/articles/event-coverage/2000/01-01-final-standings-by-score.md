@@ -2,7 +2,6 @@
 id: day99rge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-standings-by-score
 title: Final Standings (By Score)
 published: '2000-01-01'
 column_slug: event-coverage

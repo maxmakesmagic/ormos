@@ -2,7 +2,6 @@
 id: awfjd5cq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-05-awfjd5cq
 title: 日本昔話 前編
 published: '2002-11-05'
 column_slug: event-coverage

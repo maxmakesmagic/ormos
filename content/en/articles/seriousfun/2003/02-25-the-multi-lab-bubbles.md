@@ -2,7 +2,6 @@
 id: wr920zxx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/02-25-the-multi-lab-bubbles
 title: The Multi-Lab Bubbles!
 published: '2003-02-25'
 column_slug: seriousfun

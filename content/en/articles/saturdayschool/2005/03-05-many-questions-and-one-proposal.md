@@ -2,7 +2,6 @@
 id: rz8car4w
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/03-05-many-questions-and-one-proposal
 title: Many Questions and One Proposal
 published: '2005-03-05'
 column_slug: saturdayschool

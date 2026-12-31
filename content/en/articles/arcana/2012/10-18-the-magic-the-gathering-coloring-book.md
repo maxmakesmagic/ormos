@@ -2,7 +2,6 @@
 id: f994cjwx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-18-the-magic-the-gathering-coloring-book
 title: 'The Magic: The Gathering Coloring Book'
 published: '2012-10-18'
 column_slug: arcana

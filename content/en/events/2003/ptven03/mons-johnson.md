@@ -2,7 +2,6 @@
 id: pw931x8t
 kind: event
 lang: en
-path: /en/events/2003/ptven03/mons-johnson
 title: Mons Johnson
 published: null
 column_slug: null

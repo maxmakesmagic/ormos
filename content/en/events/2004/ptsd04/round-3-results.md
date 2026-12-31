@@ -2,7 +2,6 @@
 id: z68fjwj6
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

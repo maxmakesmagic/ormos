@@ -2,7 +2,6 @@
 id: 8k9vxryk
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-20-angel-quiz
 title: Angel Quiz
 published: '2015-08-20'
 column_slug: arcana

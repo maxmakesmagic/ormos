@@ -2,7 +2,6 @@
 id: ww98y9x6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-joost-vollebregt-vs-daniel-zink
 title: 'Quarterfinal Feature Match: Joost Vollebregt vs. Daniel Zink'
 published: null
 column_slug: event-coverage

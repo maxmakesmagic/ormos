@@ -2,7 +2,6 @@
 id: 9pdkz2kq
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/semifinals-foreign-legions
 title: 'Semifinals: Foreign Legions'
 published: '2011-06-11'
 column_slug: null

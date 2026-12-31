@@ -2,7 +2,6 @@
 id: d6g42cbh
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-02-07'
 column_slug: null

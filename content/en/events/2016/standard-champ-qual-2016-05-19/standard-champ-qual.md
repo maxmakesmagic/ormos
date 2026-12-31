@@ -2,7 +2,6 @@
 id: 6kjtffy6
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-05-19/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-19'
 column_slug: null

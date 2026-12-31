@@ -2,7 +2,6 @@
 id: hbthkwxf
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-8-put-up-your-dukes
 title: 'Round 8: Put Up Your Dukes'
 published: '2013-08-01'
 column_slug: feature

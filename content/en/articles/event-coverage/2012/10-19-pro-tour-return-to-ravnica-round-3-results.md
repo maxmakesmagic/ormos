@@ -2,7 +2,6 @@
 id: 0v3c02sq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-pro-tour-return-to-ravnica-round-3-results
 title: Pro Tour Return to Ravnica Round 3 Results
 published: '2012-10-19'
 column_slug: event-coverage

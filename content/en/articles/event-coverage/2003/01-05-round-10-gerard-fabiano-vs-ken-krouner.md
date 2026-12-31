@@ -2,7 +2,6 @@
 id: zp2hdwyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-10-gerard-fabiano-vs-ken-krouner
 title: 'Round 10: Gerard Fabiano vs. Ken Krouner'
 published: '2003-01-05'
 column_slug: event-coverage

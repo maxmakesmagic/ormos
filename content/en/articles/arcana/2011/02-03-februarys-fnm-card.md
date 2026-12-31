@@ -2,7 +2,6 @@
 id: 3b4kyhcm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-03-februarys-fnm-card
 title: February's FNM Card
 published: '2011-02-03'
 column_slug: arcana

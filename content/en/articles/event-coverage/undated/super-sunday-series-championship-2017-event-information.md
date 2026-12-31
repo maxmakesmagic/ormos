@@ -2,7 +2,6 @@
 id: gdpesa2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/super-sunday-series-championship-2017-event-information
 title: Super Sunday Series Championship 2017 Event Information
 published: null
 column_slug: event-coverage

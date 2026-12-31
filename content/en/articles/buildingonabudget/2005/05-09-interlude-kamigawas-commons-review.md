@@ -2,7 +2,6 @@
 id: 8fqxn3eh
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/05-09-interlude-kamigawas-commons-review
 title: 'Interlude: Kamigawa’s Commons Review'
 published: '2005-05-09'
 column_slug: buildingonabudget

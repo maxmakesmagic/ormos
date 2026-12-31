@@ -2,7 +2,6 @@
 id: vasr2mhn
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

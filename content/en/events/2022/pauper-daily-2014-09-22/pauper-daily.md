@@ -2,7 +2,6 @@
 id: jephvcbr
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2014-09-22/pauper-daily
 title: Pauper Daily
 published: '2014-09-22'
 column_slug: null

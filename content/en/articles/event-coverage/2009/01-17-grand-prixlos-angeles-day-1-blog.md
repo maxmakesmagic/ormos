@@ -2,7 +2,6 @@
 id: pb7nc505
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/01-17-grand-prixlos-angeles-day-1-blog
 title: 'Grand Prix–Los Angeles: Day 1 Blog'
 published: '2009-01-17'
 column_slug: event-coverage

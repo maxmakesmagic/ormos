@@ -2,7 +2,6 @@
 id: 05a7w5m5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-17-round-1-pairings
 title: Round 1 Pairings
 published: '2006-11-17'
 column_slug: event-coverage

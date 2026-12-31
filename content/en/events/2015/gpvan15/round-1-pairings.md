@@ -2,7 +2,6 @@
 id: ejq77vgw
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-02-22'
 column_slug: null

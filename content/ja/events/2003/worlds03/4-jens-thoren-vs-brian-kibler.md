@@ -2,7 +2,6 @@
 id: vh7fxbsg
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/4-jens-thoren-vs-brian-kibler
 title: 'ラウンド 4: Jens Thoren vs. Brian Kibler'
 published: null
 column_slug: null

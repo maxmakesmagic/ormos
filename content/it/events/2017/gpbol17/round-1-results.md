@@ -2,7 +2,6 @@
 id: 13vrthwv
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-06'
 column_slug: null

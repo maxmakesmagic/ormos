@@ -2,7 +2,6 @@
 id: v2ez3jcv
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-20-round-9-standings
 title: Round 9 Standings
 published: '2006-08-20'
 column_slug: event-coverage

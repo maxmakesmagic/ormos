@@ -2,7 +2,6 @@
 id: f4m4awzx
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-f4m4awzx
 title: TOP 8 DECKLISTS
 published: 2016-04-17
 event_code: null

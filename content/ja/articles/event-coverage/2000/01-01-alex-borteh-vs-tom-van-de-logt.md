@@ -2,7 +2,6 @@
 id: rb8s5tqf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-alex-borteh-vs-tom-van-de-logt
 title: '決勝戦: Alex Borteh VS Tom Van de Logt'
 published: '2000-01-01'
 column_slug: event-coverage

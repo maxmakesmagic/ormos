@@ -2,7 +2,6 @@
 id: 6j04ypcn
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-29-fallen-empires-tokens
 title: Fallen Empires Tokens
 published: '2009-04-29'
 column_slug: arcana

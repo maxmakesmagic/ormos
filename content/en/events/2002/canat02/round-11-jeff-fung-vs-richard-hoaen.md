@@ -2,7 +2,6 @@
 id: tn3t8ja2
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-11-jeff-fung-vs-richard-hoaen
 title: 'Round 11: Jeff Fung vs. Richard Hoaen'
 published: null
 column_slug: null

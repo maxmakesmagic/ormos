@@ -2,7 +2,6 @@
 id: 6gcefcar
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-13
 title: Pairings Round 13
 published: '2008-09-13'
 column_slug: null

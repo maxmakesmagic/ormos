@@ -2,7 +2,6 @@
 id: c2xmn4e3
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-1-results-temur
 title: ROUND 1 RESULTS - TEMUR
 published: '2014-10-04'
 column_slug: null

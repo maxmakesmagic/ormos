@@ -2,7 +2,6 @@
 id: dw7bmcn7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-8-sean-buckley-vs-morgan-douglass
 title: 'Round 8: Sean Buckley vs. Morgan Douglass'
 published: '2003-08-30'
 column_slug: event-coverage

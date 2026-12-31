@@ -2,7 +2,6 @@
 id: s0njbjg8
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/01-02-a-helping-hand
 title: A Helping Hand
 published: '2014-01-02'
 column_slug: command-tower

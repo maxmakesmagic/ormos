@@ -2,7 +2,6 @@
 id: sg07vfyp
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-deck-tech-rug-with-josh-utter-leyton
 title: 'Video Deck Tech: RUG with Josh Utter-Leyton'
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cvqxeah0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-2012-pro-points-standings
 title: 2011-2012 Pro Points Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6bv06mz8
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/the-hunt-for-pro-points
 title: The Hunt for Pro Points
 published: '2015-06-20'
 column_slug: null

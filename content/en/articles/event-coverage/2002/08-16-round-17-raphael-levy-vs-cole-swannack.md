@@ -2,7 +2,6 @@
 id: ewc6s5ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-17-raphael-levy-vs-cole-swannack
 title: 'Round 17: Raphael Levy vs. Cole Swannack'
 published: '2002-08-16'
 column_slug: event-coverage

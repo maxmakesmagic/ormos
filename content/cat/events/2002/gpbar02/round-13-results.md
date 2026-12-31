@@ -2,7 +2,6 @@
 id: 60p3f24a
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

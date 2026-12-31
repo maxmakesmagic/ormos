@@ -2,7 +2,6 @@
 id: cv1v2b1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-round-17-standings
 title: '2010 Magic: The Gathering World Championships Round 17 Standings'
 published: '2010-12-11'
 column_slug: event-coverage

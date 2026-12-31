@@ -2,7 +2,6 @@
 id: n54c6qer
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-30-april-2022-arena-open-historic
 title: April 2022 Arena Open – Historic
 published: '2022-03-30'
 column_slug: feature

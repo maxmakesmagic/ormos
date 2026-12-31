@@ -2,7 +2,6 @@
 id: 1kzmtn0j
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-the-joker-utrecht-netherlands
 title: 'Worldwake Game Day: The Joker, Utrecht, Netherlands'
 published: null
 column_slug: null

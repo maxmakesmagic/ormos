@@ -2,7 +2,6 @@
 id: n7p5wc8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-pairings-by-player-4
 title: Round 7 Pairings by Player
 published: '2015-12-16'
 column_slug: event-coverage

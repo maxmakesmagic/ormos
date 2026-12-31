@@ -2,7 +2,6 @@
 id: f3v5rch6
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-twelve-feature-match-aaron-estrin-vs-brian-kibler
 title: 'Round Twelve Feature Match: Aaron Estrin vs. Brian Kibler'
 published: null
 column_slug: null

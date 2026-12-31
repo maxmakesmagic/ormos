@@ -2,7 +2,6 @@
 id: mggqqrgr
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/3-vs
 title: 'ラウンド 3: 藤田 憲一 vs. 藤田 修'
 published: null
 column_slug: null

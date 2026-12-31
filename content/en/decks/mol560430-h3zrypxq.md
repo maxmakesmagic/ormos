@@ -2,7 +2,6 @@
 id: h3zrypxq
 kind: deck
 lang: en
-path: /en/decks/mol560430-h3zrypxq
 title: Magic Online Premier Event Top 8 Decklists (mol560430)
 published: null
 event_code: null

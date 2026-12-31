@@ -2,7 +2,6 @@
 id: epecr4m0
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-10-03/modern-challenge
 title: Modern Challenge
 published: '2022-10-03'
 column_slug: null

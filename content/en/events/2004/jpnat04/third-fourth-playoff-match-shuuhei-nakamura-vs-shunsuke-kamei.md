@@ -2,7 +2,6 @@
 id: h4n4aeyt
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/third-fourth-playoff-match-shuuhei-nakamura-vs-shunsuke-kamei
 title: 'Third/Fourth Playoff Match: Shuuhei Nakamura vs. Shunsuke Kamei'
 published: null
 column_slug: null

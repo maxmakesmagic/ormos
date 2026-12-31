@@ -2,7 +2,6 @@
 id: 16950bfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-20-team-standings
 title: Round 20 Team Standings
 published: '2003-08-09'
 column_slug: event-coverage

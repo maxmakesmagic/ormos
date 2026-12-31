@@ -2,7 +2,6 @@
 id: gd9a6886
 kind: event
 lang: en
-path: /en/events/2019/legacy-challenge-2019-08-26/legacy-challenge
 title: Legacy Challenge
 published: '2019-08-26'
 column_slug: null

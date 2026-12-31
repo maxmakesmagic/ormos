@@ -2,7 +2,6 @@
 id: kn2tdavs
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/theros-card-set-archive-products-game-info
 title: THEROS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: 4ma68yeb
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-11-08'
 column_slug: null

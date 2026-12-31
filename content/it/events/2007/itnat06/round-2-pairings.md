@@ -2,7 +2,6 @@
 id: mf07krgz
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

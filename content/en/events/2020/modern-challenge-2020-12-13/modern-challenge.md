@@ -2,7 +2,6 @@
 id: 13kjnbvs
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-12-13/modern-challenge
 title: Modern Challenge
 published: '2020-12-13'
 column_slug: null

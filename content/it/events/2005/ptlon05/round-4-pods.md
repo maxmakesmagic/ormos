@@ -2,7 +2,6 @@
 id: t69g5xwd
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

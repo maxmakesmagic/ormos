@@ -2,7 +2,6 @@
 id: z318s24r
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

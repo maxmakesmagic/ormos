@@ -2,7 +2,6 @@
 id: fsmryq63
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-03-runeflare-combo
 title: Runeflare Combo
 published: '2010-08-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7kqta0pg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-round-15-results
 title: ROUND 15 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jeppcf7x
 kind: event
 lang: en
-path: /en/events/2017/gpric17/top-stories-of-grand-prix-richmond
 title: Top Stories of Grand Prix Richmond
 published: '2017-05-07'
 column_slug: null

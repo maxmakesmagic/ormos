@@ -2,7 +2,6 @@
 id: zzpky8k3
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-1-results
 title: Grand Prix São Paulo Round 1 Results
 published: '2012-07-21'
 column_slug: null

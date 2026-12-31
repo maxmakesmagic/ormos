@@ -2,7 +2,6 @@
 id: gmaqqp4z
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-09-top-world-magic-cup-moments
 title: Top World Magic Cup Moments
 published: '2016-11-09'
 column_slug: organized-play

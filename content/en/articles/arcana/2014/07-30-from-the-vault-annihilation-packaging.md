@@ -2,7 +2,6 @@
 id: ca5d6hze
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-30-from-the-vault-annihilation-packaging
 title: 'From the Vault: Annihilation Packaging'
 published: '2014-07-30'
 column_slug: arcana

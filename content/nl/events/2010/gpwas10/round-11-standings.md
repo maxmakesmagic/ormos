@@ -2,7 +2,6 @@
 id: e7ekd561
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-11-standings
 title: Round 11 Standings
 published: '2010-05-22'
 column_slug: null

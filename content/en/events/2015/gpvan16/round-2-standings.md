@@ -2,7 +2,6 @@
 id: r38qsb80
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-01-30'
 column_slug: null

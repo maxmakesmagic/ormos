@@ -2,7 +2,6 @@
 id: 9an30tax
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-6-david-price-vs-darwin-kastle
 title: 'Round 6: David Price vs. Darwin Kastle'
 published: null
 column_slug: null

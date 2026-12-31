@@ -2,7 +2,6 @@
 id: 4y0j5eg0
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-21-rising-waters
 title: Rising Waters
 published: '2009-09-21'
 column_slug: feature

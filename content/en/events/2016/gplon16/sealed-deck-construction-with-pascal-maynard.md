@@ -2,7 +2,6 @@
 id: 2aj5rdyn
 kind: event
 lang: en
-path: /en/events/2016/gplon16/sealed-deck-construction-with-pascal-maynard
 title: Sealed Deck Construction with Pascal Maynard
 published: '2016-10-08'
 column_slug: null

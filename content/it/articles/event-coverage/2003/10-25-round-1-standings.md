@@ -2,7 +2,6 @@
 id: dff280aj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-1-standings
 title: Round 1 Standings
 published: '2003-10-25'
 column_slug: event-coverage

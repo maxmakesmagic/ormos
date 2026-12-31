@@ -2,7 +2,6 @@
 id: 3ezs2hn0
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/08-31-ironroot-chef-rules-and-judging
 title: Ironroot Chef Rules and Judging
 published: '2013-08-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: brp93kpk
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/10-26-swap-or-not
 title: Swap or Not?
 published: '2005-10-26'
 column_slug: theplaysthething

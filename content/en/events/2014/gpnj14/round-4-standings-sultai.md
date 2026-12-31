@@ -2,7 +2,6 @@
 id: 66t4aza4
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-4-standings-sultai
 title: ROUND 4 STANDINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

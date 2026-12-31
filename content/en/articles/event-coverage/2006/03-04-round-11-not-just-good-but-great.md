@@ -2,7 +2,6 @@
 id: war1zgc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-11-not-just-good-but-great
 title: 'Round 11: Not Just Good, but Great'
 published: '2006-03-04'
 column_slug: event-coverage

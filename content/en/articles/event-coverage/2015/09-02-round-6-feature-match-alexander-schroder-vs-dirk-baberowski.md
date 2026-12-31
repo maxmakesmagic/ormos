@@ -2,7 +2,6 @@
 id: e1fnprds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-feature-match-alexander-schroder-vs-dirk-baberowski
 title: 'Round 6 Feature Match: Alexander Schröder vs. Dirk Baberowski'
 published: '2015-09-02'
 column_slug: event-coverage

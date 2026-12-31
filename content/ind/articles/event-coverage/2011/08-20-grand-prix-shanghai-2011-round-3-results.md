@@ -2,7 +2,6 @@
 id: xpyg7xg7
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-3-results
 title: Grand Prix Shanghai 2011 - Round 3 Results
 published: '2011-08-20'
 column_slug: event-coverage

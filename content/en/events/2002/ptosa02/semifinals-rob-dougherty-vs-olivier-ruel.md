@@ -2,7 +2,6 @@
 id: 04ftawam
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/semifinals-rob-dougherty-vs-olivier-ruel
 title: 'Semifinals: Rob Dougherty vs. Olivier Ruel'
 published: null
 column_slug: null

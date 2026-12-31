@@ -2,7 +2,6 @@
 id: mrskjnfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-match-hoon-kelvin-vs-law-albertus-hui-chin
 title: 'Final Match: Hoon, Kelvin vs. Law, Albertus Hui Chin'
 published: '2000-01-01'
 column_slug: event-coverage

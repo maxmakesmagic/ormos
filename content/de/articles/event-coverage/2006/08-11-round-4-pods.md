@@ -2,7 +2,6 @@
 id: wy92eg8e
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-4-pods
 title: Round 4 Pods
 published: '2006-08-11'
 column_slug: event-coverage

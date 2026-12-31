@@ -2,7 +2,6 @@
 id: 85bafme8
 kind: article
 lang: en
-path: /en/articles/reconstructed/undated/the-order-of-the-phenax
 title: The Order of the Phenax
 published: null
 column_slug: reconstructed

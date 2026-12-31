@@ -2,7 +2,6 @@
 id: 34tatb32
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-8-pairings
 title: Grand Prix Bangkok Round 8 Pairings
 published: '2013-06-22'
 column_slug: null

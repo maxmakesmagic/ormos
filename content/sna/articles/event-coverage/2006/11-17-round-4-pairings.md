@@ -2,7 +2,6 @@
 id: ek5scv4z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-17-round-4-pairings
 title: Round 4 Pairings
 published: '2006-11-17'
 column_slug: event-coverage

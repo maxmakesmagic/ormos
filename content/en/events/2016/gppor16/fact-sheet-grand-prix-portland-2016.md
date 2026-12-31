@@ -2,7 +2,6 @@
 id: yex5txd5
 kind: event
 lang: en
-path: /en/events/2016/gppor16/fact-sheet-grand-prix-portland-2016
 title: FACT SHEET GRAND PRIX PORTLAND 2016
 published: null
 column_slug: null

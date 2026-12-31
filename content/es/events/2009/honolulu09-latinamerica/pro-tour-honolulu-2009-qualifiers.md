@@ -2,7 +2,6 @@
 id: 86hcgve6
 kind: event
 lang: es
-path: /es/events/2009/honolulu09-latinamerica/pro-tour-honolulu-2009-qualifiers
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: null
 column_slug: null

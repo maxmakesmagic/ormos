@@ -2,7 +2,6 @@
 id: 0p8d04tx
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-grand-prix-vienna-2013-trials
 title: Grand Prix Vienna 2013 Trials
 published: '2013-05-24'
 column_slug: feature

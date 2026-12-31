@@ -2,7 +2,6 @@
 id: rv33sppq
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2016-03-29/standard-daily
 title: Standard Daily
 published: '2016-03-29'
 column_slug: null

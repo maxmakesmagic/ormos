@@ -2,7 +2,6 @@
 id: dq9x0e2k
 kind: event
 lang: nob
-path: /nob/events/2003/gpgot03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

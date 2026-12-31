@@ -2,7 +2,6 @@
 id: zgdxzrtr
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-2-standings-2
 title: Round 2 Standings
 published: null
 column_slug: null

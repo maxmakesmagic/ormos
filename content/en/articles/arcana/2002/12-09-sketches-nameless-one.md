@@ -2,7 +2,6 @@
 id: 227bye94
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-09-sketches-nameless-one
 title: 'Sketches: Nameless One'
 published: '2002-12-09'
 column_slug: arcana

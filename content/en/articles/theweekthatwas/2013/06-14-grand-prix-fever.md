@@ -2,7 +2,6 @@
 id: 5n9zmy99
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/06-14-grand-prix-fever
 title: Grand Prix Fever
 published: '2013-06-14'
 column_slug: theweekthatwas

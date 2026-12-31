@@ -2,7 +2,6 @@
 id: qgd503x1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-round-4-standings
 title: Round 4 Standings
 published: '2007-07-27'
 column_slug: event-coverage

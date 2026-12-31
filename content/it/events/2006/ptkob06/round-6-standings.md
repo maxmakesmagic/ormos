@@ -2,7 +2,6 @@
 id: 1xqyww34
 kind: event
 lang: it
-path: /it/events/2006/ptkob06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

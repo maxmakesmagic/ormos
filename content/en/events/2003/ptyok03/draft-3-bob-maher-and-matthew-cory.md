@@ -2,7 +2,6 @@
 id: 4r54a9b7
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-3-bob-maher-and-matthew-cory
 title: 'Draft 3: Bob Maher and Matthew Cory'
 published: null
 column_slug: null

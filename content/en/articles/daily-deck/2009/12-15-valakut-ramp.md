@@ -2,7 +2,6 @@
 id: 0d5cmm0e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-15-valakut-ramp
 title: Valakut Ramp
 published: '2009-12-15'
 column_slug: daily-deck

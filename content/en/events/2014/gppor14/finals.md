@@ -2,7 +2,6 @@
 id: 3wz6dmt2
 kind: event
 lang: en
-path: /en/events/2014/gppor14/finals
 title: FINALS
 published: '2014-08-11'
 column_slug: null

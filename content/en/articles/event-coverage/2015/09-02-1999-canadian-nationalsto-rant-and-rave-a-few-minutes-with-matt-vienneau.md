@@ -2,7 +2,6 @@
 id: 2yq98g6r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsto-rant-and-rave-a-few-minutes-with-matt-vienneau
 title: '1999 Canadian NationalsTo Rant and Rave: A Few Minutes with Matt Vienneau'
 published: '2015-09-02'
 column_slug: event-coverage

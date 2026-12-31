@@ -2,7 +2,6 @@
 id: j83aszze
 kind: article
 lang: en
-path: /en/articles/feature/2020/12-14-creating-tyvar-kell
 title: Creating Tyvar Kell
 published: '2020-12-14'
 column_slug: feature

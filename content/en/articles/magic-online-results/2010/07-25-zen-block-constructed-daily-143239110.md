@@ -2,7 +2,6 @@
 id: gfytaph2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-25-zen-block-constructed-daily-143239110
 title: 'ZEN Block Constructed Daily #143239110'
 published: '2010-07-25'
 column_slug: magic-online-results

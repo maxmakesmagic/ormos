@@ -2,7 +2,6 @@
 id: 5p7ncdm7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/03-30-hymn-hymn-i-stomp
 title: Hymn, Hymn, I Stomp
 published: '2010-03-30'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: qwae0am9
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-05-regular-vs-competitive-a-comparison
 title: Regular Vs. Competitive – A Comparison
 published: '2008-06-05'
 column_slug: feature

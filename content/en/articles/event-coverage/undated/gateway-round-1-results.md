@@ -2,7 +2,6 @@
 id: f6pvk0me
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-1-results
 title: Gateway Round 1 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qz1wftsz
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-07-quenchable-burn
 title: Quenchable Burn
 published: '2009-12-07'
 column_slug: feature

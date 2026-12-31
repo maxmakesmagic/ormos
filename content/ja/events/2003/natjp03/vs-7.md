@@ -2,7 +2,6 @@
 id: 4351nj2f
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs-7
 title: 準々決勝：熱田 直央 vs. 前川 徹
 published: null
 column_slug: null

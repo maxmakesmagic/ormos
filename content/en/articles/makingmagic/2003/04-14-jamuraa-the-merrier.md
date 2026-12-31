@@ -2,7 +2,6 @@
 id: sanst57r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/04-14-jamuraa-the-merrier
 title: Jamuraa, the Merrier
 published: '2003-04-14'
 column_slug: makingmagic

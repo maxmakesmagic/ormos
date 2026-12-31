@@ -2,7 +2,6 @@
 id: 99cmc860
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-feature-deck-tech-wakefield-lives-on
 title: '2008 Worlds Feature: Deck Tech: Wakefield Lives On!'
 published: '2008-12-11'
 column_slug: event-coverage

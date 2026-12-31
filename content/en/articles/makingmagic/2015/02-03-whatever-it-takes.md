@@ -2,7 +2,6 @@
 id: 1yrh9tj6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/02-03-whatever-it-takes
 title: Whatever It Takes
 published: '2015-02-03'
 column_slug: makingmagic

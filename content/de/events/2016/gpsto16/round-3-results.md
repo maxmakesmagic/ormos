@@ -2,7 +2,6 @@
 id: b7z1947r
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-07-08'
 column_slug: null

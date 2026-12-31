@@ -2,7 +2,6 @@
 id: 33h0t6kc
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: null
 column_slug: null

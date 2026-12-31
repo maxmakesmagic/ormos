@@ -2,7 +2,6 @@
 id: 3jf4zq49
 kind: article
 lang: en
-path: /en/articles/feature/undated/the-brothers-war-mechanics
 title: The Brothers' War Mechanics
 published: null
 column_slug: feature

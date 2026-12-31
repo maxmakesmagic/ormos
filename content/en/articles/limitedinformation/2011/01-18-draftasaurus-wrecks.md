@@ -2,7 +2,6 @@
 id: q3xep5h2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/01-18-draftasaurus-wrecks
 title: Draftasaurus Wrecks
 published: '2011-01-18'
 column_slug: limitedinformation

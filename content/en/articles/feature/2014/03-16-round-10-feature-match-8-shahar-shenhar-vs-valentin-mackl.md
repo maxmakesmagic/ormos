@@ -2,7 +2,6 @@
 id: k86tf5sw
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-10-feature-match-8-shahar-shenhar-vs-valentin-mackl
 title: ROUND 10 FEATURE MATCH - (8) SHAHAR SHENHAR VS. VALENTIN MACKL
 published: '2014-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9fsb4hqz
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-15-grand-prixyokohama-event-information
 title: Grand Prix–Yokohama Event Information
 published: '2010-01-15'
 column_slug: feature

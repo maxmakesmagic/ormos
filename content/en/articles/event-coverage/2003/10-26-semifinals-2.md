@@ -2,7 +2,6 @@
 id: z7mwfbcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-semifinals-2
 title: 'Semifinals:'
 published: '2003-10-26'
 column_slug: event-coverage

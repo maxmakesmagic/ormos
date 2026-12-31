@@ -2,7 +2,6 @@
 id: 19wapndw
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/10-30-article-32-provision-vii-section-700-42a
 title: Article 32, Provision VII, Section 700.42a
 published: '2012-10-30'
 column_slug: reconstructed

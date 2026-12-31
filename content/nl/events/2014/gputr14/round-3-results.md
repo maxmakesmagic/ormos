@@ -2,7 +2,6 @@
 id: vg5gp2nb
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-08-09'
 column_slug: null

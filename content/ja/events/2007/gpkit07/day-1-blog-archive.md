@@ -2,7 +2,6 @@
 id: ew2jceee
 kind: event
 lang: ja
-path: /ja/events/2007/gpkit07/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

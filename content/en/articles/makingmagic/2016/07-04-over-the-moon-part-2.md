@@ -2,7 +2,6 @@
 id: 0656k9g7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/07-04-over-the-moon-part-2
 title: Over the Moon, Part 2
 published: '2016-07-04'
 column_slug: makingmagic

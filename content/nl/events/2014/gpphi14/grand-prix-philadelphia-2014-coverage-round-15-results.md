@@ -2,7 +2,6 @@
 id: w7jbah3v
 kind: event
 lang: nl
-path: /nl/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-15-results
 title: Grand Prix Philadelphia 2014 Coverage Round 15 Results
 published: '2014-04-13'
 column_slug: null

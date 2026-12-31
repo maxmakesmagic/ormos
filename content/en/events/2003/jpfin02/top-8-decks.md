@@ -2,7 +2,6 @@
 id: c4jmjr2a
 kind: event
 lang: en
-path: /en/events/2003/jpfin02/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

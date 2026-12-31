@@ -2,7 +2,6 @@
 id: x7bw1h39
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-08-05'
 column_slug: null

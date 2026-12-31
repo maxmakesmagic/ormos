@@ -2,7 +2,6 @@
 id: 4b2sdg5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-cards-submitted-by-the-invitees
 title: Cards Submitted by the Invitees
 published: '2000-01-01'
 column_slug: event-coverage

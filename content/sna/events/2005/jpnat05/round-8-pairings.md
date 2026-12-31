@@ -2,7 +2,6 @@
 id: p49j8200
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

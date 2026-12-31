@@ -2,7 +2,6 @@
 id: v0c08ha6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-manila
 title: Grand Prix-Manila
 published: null
 column_slug: event-coverage

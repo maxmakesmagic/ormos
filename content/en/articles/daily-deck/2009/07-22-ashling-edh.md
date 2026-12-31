@@ -2,7 +2,6 @@
 id: 15q11qw0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-22-ashling-edh
 title: Ashling EDH
 published: '2009-07-22'
 column_slug: daily-deck

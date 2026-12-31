@@ -2,7 +2,6 @@
 id: aqpxc5yg
 kind: event
 lang: dan
-path: /dan/events/2020/gpsc18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-01-04'
 column_slug: null

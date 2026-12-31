@@ -2,7 +2,6 @@
 id: 1pmsfgx5
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-27-grand-prix-bangkok-2013-trials
 title: Grand Prix Bangkok 2013 Trials
 published: '2012-11-27'
 column_slug: feature

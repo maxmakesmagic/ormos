@@ -2,7 +2,6 @@
 id: apyeck5r
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

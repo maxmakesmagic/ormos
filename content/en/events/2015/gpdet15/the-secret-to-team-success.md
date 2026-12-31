@@ -2,7 +2,6 @@
 id: 9xm39q9c
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/the-secret-to-team-success
 title: The Secret to Team Success
 published: '2015-08-16'
 column_slug: null

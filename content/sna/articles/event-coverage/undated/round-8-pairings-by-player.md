@@ -2,7 +2,6 @@
 id: s2dyrn2f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-8-pairings-by-player
 title: Round 8 Pairings (by Player)
 published: null
 column_slug: event-coverage

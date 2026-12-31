@@ -2,7 +2,6 @@
 id: tf94rnt4
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-05-09/vintage-challenge
 title: Vintage Challenge
 published: '2022-05-09'
 column_slug: null

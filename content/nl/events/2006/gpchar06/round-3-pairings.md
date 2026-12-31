@@ -2,7 +2,6 @@
 id: tpgcq8ph
 kind: event
 lang: nl
-path: /nl/events/2006/gpchar06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

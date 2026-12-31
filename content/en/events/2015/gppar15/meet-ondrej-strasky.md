@@ -2,7 +2,6 @@
 id: 7mqr1a14
 kind: event
 lang: en
-path: /en/events/2015/gppar15/meet-ondrej-strasky
 title: Meet Ondřej Stráský
 published: '2015-05-09'
 column_slug: null

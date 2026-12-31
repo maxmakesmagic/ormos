@@ -2,7 +2,6 @@
 id: 6vt6wwb4
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-final-standings
 title: Grand Prix Auckland 2012 Final Standings
 published: '2012-11-03'
 column_slug: null

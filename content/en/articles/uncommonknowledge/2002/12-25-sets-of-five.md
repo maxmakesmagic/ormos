@@ -2,7 +2,6 @@
 id: 93v04kcy
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/12-25-sets-of-five
 title: Sets of Five
 published: '2002-12-25'
 column_slug: uncommonknowledge

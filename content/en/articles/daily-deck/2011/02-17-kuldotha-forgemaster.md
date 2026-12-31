@@ -2,7 +2,6 @@
 id: r464bj1e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-17-kuldotha-forgemaster
 title: Kuldotha Forgemaster
 published: '2011-02-17'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 01a6vg63
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-15-pairings
 title: Grand Prix Kobe Round 15 Pairings
 published: '2011-04-24'
 column_slug: null

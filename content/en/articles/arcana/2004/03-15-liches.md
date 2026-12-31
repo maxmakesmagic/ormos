@@ -2,7 +2,6 @@
 id: vv6bk5x9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-15-liches
 title: Liches!
 published: '2004-03-15'
 column_slug: arcana

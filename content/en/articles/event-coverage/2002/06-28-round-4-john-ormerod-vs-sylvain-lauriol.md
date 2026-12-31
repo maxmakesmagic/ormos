@@ -2,7 +2,6 @@
 id: 21f9v9jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-4-john-ormerod-vs-sylvain-lauriol
 title: 'Round 4: John Ormerod vs. Sylvain Lauriol'
 published: '2002-06-28'
 column_slug: event-coverage

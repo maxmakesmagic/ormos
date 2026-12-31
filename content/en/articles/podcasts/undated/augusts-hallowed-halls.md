@@ -2,7 +2,6 @@
 id: bc3wyyb5
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/augusts-hallowed-halls
 title: August's Hallowed Halls
 published: null
 column_slug: podcasts

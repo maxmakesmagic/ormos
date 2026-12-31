@@ -2,7 +2,6 @@
 id: 84b8bw0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-12-sol-malka-vs-noah-weil
 title: 'Round 12: Sol Malka vs. Noah Weil'
 published: '2002-02-24'
 column_slug: event-coverage

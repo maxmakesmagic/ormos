@@ -2,7 +2,6 @@
 id: 3z0wjcrw
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-16-grand-prix-washington-d-c-2013-round-5-pairings
 title: Grand Prix Washington D.C. 2013 Round 5 Pairings
 published: '2013-11-16'
 column_slug: event-coverage

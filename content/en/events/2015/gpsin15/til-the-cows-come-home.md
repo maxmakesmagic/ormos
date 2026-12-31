@@ -2,7 +2,6 @@
 id: dj50dbm9
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/til-the-cows-come-home
 title: Til the Cows come Home...
 published: '2015-06-27'
 column_slug: null

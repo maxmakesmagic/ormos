@@ -2,7 +2,6 @@
 id: 36qhysw9
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-5
 title: Standings Round 5
 published: '2008-08-29'
 column_slug: null

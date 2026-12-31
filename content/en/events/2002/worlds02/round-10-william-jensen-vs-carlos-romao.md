@@ -2,7 +2,6 @@
 id: jw40cqye
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-10-william-jensen-vs-carlos-romao
 title: 'Round 10: William Jensen vs. Carlos Romao'
 published: null
 column_slug: null

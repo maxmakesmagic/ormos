@@ -2,7 +2,6 @@
 id: wmv412bj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-and-rookie-of-the-year-winners
 title: Player and Rookie of the Year Winners
 published: null
 column_slug: event-coverage

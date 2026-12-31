@@ -2,7 +2,6 @@
 id: q067bs3t
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-iv-24-27-modern-match-point-decklists-q067bs3t
 title: Mythic Championship IV 24-27 Modern Match Point Decklists
 published: 2019-07-28
 event_code: null

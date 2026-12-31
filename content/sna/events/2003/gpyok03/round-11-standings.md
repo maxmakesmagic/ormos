@@ -2,7 +2,6 @@
 id: 34b8x0k0
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dp42vrjh
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-19-duels-of-the-planeswalkers-2013-decklists-and-card-unlocks-2
 title: Duels of the Planeswalkers 2013 Decklists and Card Unlocks
 published: '2012-06-19'
 column_slug: feature

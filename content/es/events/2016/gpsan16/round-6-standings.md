@@ -2,7 +2,6 @@
 id: wse2rs27
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-10-26'
 column_slug: null

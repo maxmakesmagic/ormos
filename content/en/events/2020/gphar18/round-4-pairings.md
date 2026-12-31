@@ -2,7 +2,6 @@
 id: qv8428ae
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-04-13'
 column_slug: null

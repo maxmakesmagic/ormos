@@ -2,7 +2,6 @@
 id: qg14h34j
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-07-pax-australia-magic-panel
 title: PAX Australia Magic Panel
 published: '2014-11-07'
 column_slug: feature

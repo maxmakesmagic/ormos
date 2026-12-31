@@ -2,7 +2,6 @@
 id: qgbv8ae3
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-16-standings
 title: Grand Prix Yokohama Round 16 Standings
 published: '2012-06-24'
 column_slug: null

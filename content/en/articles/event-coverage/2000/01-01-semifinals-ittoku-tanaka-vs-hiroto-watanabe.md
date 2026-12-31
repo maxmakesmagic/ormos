@@ -2,7 +2,6 @@
 id: g7zd7whc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-ittoku-tanaka-vs-hiroto-watanabe
 title: 'Semifinals: Ittoku Tanaka vs. Hiroto Watanabe'
 published: '2000-01-01'
 column_slug: event-coverage

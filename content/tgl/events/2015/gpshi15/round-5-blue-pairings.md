@@ -2,7 +2,6 @@
 id: rdegx013
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-5-blue-pairings
 title: ROUND 5 BLUE PAIRINGS
 published: '2015-01-10'
 column_slug: null

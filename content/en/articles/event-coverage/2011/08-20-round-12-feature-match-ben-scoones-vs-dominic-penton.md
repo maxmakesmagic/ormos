@@ -2,7 +2,6 @@
 id: rz0tfrfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-12-feature-match-ben-scoones-vs-dominic-penton
 title: 'Round 12: Feature Match - Ben Scoones vs. Dominic Penton'
 published: '2011-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9v8fydxr
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/11-11-the-winter-soldiers
 title: The Winter Soldiers
 published: '2014-11-11'
 column_slug: reconstructed

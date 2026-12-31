@@ -2,7 +2,6 @@
 id: 93r8kxz6
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-day-1-coverage
 title: Grand Prix Philadelphia Day 1 Coverage
 published: '2012-10-27'
 column_slug: null

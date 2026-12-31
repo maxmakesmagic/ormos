@@ -2,7 +2,6 @@
 id: 2yg372ym
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-round-10-results
 title: Grand Prix Amsterdam 2011 Round 10 Results
 published: '2011-10-22'
 column_slug: null

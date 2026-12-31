@@ -2,7 +2,6 @@
 id: kktka0et
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-ptq-2016-05-29/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-05-29'
 column_slug: null

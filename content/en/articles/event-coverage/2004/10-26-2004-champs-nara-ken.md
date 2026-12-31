@@ -2,7 +2,6 @@
 id: 67r5geb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-26-2004-champs-nara-ken
 title: '2004 Champs: Nara-ken'
 published: '2004-10-26'
 column_slug: event-coverage

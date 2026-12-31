@@ -2,7 +2,6 @@
 id: mvsttna1
 kind: event
 lang: en
-path: /en/events/2016/gpla16/the-joy-of-modern
 title: The Joy of Modern
 published: '2016-05-21'
 column_slug: null

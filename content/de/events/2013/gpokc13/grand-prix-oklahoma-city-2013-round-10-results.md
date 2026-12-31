@@ -2,7 +2,6 @@
 id: ra2w4gjy
 kind: event
 lang: de
-path: /de/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-10-results
 title: Grand Prix Oklahoma City 2013 Round 10 Results
 published: '2013-10-06'
 column_slug: null

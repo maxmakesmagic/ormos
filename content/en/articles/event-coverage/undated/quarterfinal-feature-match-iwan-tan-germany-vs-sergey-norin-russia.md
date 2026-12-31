@@ -2,7 +2,6 @@
 id: 6hy6c3bh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-iwan-tan-germany-vs-sergey-norin-russia
 title: 'Quarterfinal Feature Match: Iwan Tan (Germany) vs. Sergey Norin (Russia)'
 published: null
 column_slug: event-coverage

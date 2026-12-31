@@ -2,7 +2,6 @@
 id: gba9m21w
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-29-tenth-edition-theme-decks
 title: Tenth Edition Theme Decks
 published: '2007-05-29'
 column_slug: arcana

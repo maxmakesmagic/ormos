@@ -2,7 +2,6 @@
 id: cw6q6rdn
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-18-the-purifying-fire
 title: The Purifying Fire
 published: '2010-04-18'
 column_slug: feature

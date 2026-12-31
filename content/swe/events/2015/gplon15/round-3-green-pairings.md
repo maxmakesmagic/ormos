@@ -2,7 +2,6 @@
 id: e3wm0n6b
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-3-green-pairings
 title: ROUND 3 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ft7fnfhf
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/09-27-magic-online-wide-beta-update
 title: Magic Online Wide Beta Update
 published: '2012-09-27'
 column_slug: magiconline

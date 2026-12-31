@@ -2,7 +2,6 @@
 id: hy3gg9ph
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

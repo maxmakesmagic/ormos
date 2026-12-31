@@ -2,7 +2,6 @@
 id: 1x6arbvv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-11-tobey-tamber-vs
 title: 'Round 11: Tobey Tamber vs. 小宮忠義'
 published: null
 column_slug: event-coverage

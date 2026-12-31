@@ -2,7 +2,6 @@
 id: c2hd02ft
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-26-the-phantoms-back
 title: The Phantom's Back
 published: '2010-10-26'
 column_slug: arcana

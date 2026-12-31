@@ -2,7 +2,6 @@
 id: 721btgmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-8-svend-geetsen-vs-gab-tsang
 title: 'Round 8: Svend Geetsen vs. Gab Tsang'
 published: '2002-11-09'
 column_slug: event-coverage

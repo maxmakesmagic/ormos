@@ -2,7 +2,6 @@
 id: gze6w596
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-27-2005-champs-decklists-minnesota
 title: '2005 Champs Decklists: Minnesota'
 published: '2005-10-27'
 column_slug: event-coverage

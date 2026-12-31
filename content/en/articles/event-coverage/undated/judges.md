@@ -2,7 +2,6 @@
 id: 0y7c9vcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/judges
 title: JUDGES
 published: null
 column_slug: event-coverage

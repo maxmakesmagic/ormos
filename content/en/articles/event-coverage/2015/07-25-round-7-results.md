@@ -2,7 +2,6 @@
 id: xvv0hhx2
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/07-25-round-7-results
 title: ROUND 7 RESULTS
 published: '2015-07-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qjewvwk7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-19-donate-illusions
 title: Donate Illusions
 published: '2009-08-19'
 column_slug: daily-deck

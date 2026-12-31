@@ -2,7 +2,6 @@
 id: hn31z9wb
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

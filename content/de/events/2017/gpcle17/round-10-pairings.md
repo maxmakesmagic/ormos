@@ -2,7 +2,6 @@
 id: byq9wsyn
 kind: event
 lang: de
-path: /de/events/2017/gpcle17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-06-25'
 column_slug: null

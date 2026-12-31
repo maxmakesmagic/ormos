@@ -2,7 +2,6 @@
 id: 65e77t60
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-video-deck-tech-sins-of-the-past-with-simon-bertiou-modern
 title: 'Video Deck Tech: Sins of the Past with Simon Bertiou (Modern)'
 published: '2011-11-19'
 column_slug: event-coverage

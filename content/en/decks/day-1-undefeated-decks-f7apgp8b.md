@@ -2,7 +2,6 @@
 id: f7apgp8b
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decks-f7apgp8b
 title: Day 1 Undefeated Decks
 published: 2017-03-12
 event_code: null

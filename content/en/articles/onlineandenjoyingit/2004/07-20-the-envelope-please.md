@@ -2,7 +2,6 @@
 id: hfw53e17
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/07-20-the-envelope-please
 title: The Envelope Please
 published: '2004-07-20'
 column_slug: onlineandenjoyingit

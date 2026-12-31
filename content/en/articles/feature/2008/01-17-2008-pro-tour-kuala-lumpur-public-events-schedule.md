@@ -2,7 +2,6 @@
 id: n0svcrte
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-17-2008-pro-tour-kuala-lumpur-public-events-schedule
 title: 2008 Pro Tour-Kuala Lumpur Public Events Schedule
 published: '2008-01-17'
 column_slug: feature

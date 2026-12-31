@@ -2,7 +2,6 @@
 id: qjzn51a6
 kind: event
 lang: en
-path: /en/events/2016/gprim16/setting-the-stage-in-rimini
 title: Setting the Stage in Rimini
 published: '2016-08-13'
 column_slug: null

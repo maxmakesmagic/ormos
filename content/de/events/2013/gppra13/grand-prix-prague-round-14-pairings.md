@@ -2,7 +2,6 @@
 id: 1exshc0t
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-14-pairings
 title: Grand Prix Prague Round 14 Pairings
 published: '2013-09-01'
 column_slug: null

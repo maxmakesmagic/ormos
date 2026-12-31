@@ -2,7 +2,6 @@
 id: a35z3ccw
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/06-29-unsung-heroes-of-the-core-set
 title: Unsung Heroes of the Core Set
 published: '2011-06-29'
 column_slug: savortheflavor

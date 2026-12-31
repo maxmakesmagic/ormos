@@ -2,7 +2,6 @@
 id: j6tsrdwj
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-3-what-do-you-think-of-what-happened-to-meandering-towershell
 title: 'Quick Question #3: What do you think of what happened to Meandering Towershell?'
 published: '2015-03-13'
 column_slug: null

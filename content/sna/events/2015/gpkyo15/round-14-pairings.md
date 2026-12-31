@@ -2,7 +2,6 @@
 id: bzm11f0d
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-04-18'
 column_slug: null

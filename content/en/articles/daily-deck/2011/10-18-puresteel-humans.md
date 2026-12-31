@@ -2,7 +2,6 @@
 id: 7wp4fc5q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-18-puresteel-humans
 title: Puresteel Humans
 published: '2011-10-18'
 column_slug: daily-deck

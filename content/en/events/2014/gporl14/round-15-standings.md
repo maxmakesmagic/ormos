@@ -2,7 +2,6 @@
 id: sx305ahp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-10-05'
 column_slug: null

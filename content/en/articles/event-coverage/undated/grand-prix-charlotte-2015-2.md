@@ -2,7 +2,6 @@
 id: qj6aehdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-charlotte-2015-2
 title: GRAND PRIX CHARLOTTE 2015
 published: null
 column_slug: event-coverage

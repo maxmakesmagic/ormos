@@ -2,7 +2,6 @@
 id: k5fb69wb
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/05-02-note-for-a-stranger
 title: Note for a Stranger
 published: '2022-05-02'
 column_slug: magic-story

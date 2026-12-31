@@ -2,7 +2,6 @@
 id: gvg4tcan
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-29-som-block-constructed-daily-233444211
 title: 'SOM Block Constructed Daily #233444211'
 published: '2011-04-29'
 column_slug: magic-online-results

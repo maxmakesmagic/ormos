@@ -2,7 +2,6 @@
 id: 4yavc3nc
 kind: event
 lang: en
-path: /en/events/2012/columbus12/grand-prix-columbus-2012-trials
 title: Grand Prix Columbus 2012 Trials
 published: null
 column_slug: null

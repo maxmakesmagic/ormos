@@ -2,7 +2,6 @@
 id: 98xj12he
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/07-01-the-deck-of-many-things
 title: The Deck of Many Things
 published: '2021-07-01'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: pypgjdsy
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-10'
 column_slug: null

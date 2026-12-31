@@ -2,7 +2,6 @@
 id: tegwkv6x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-17-black-green-discard
 title: Black-Green Discard
 published: '2009-03-17'
 column_slug: daily-deck

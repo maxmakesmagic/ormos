@@ -2,7 +2,6 @@
 id: ykxpy9gk
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-3-diego-ostrovich-vs-tomi-walamies
 title: 'Round 3: Diego Ostrovich vs. Tomi Walamies'
 published: null
 column_slug: null

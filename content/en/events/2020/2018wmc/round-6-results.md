@@ -2,7 +2,6 @@
 id: 09jze54v
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-6-results
 title: Round 6 Results
 published: '2018-12-12'
 column_slug: null

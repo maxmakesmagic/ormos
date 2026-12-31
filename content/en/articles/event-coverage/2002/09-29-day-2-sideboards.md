@@ -2,7 +2,6 @@
 id: wmeg8j77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-day-2-sideboards
 title: Day 2 Sideboards
 published: '2002-09-29'
 column_slug: event-coverage

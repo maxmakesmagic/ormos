@@ -2,7 +2,6 @@
 id: tr4pm26w
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/photo-essay-craig
 title: 'Photo Essay : Craig 天才写真館'
 published: null
 column_slug: null

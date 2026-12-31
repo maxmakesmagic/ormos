@@ -2,7 +2,6 @@
 id: 6zwqq8jg
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/12-02-votre-premiere-partie-en-paquet-scelle
 title: Votre première partie en Paquet scellé
 published: '2006-12-02'
 column_slug: academy

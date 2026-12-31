@@ -2,7 +2,6 @@
 id: b98bepce
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-14-standings
 title: Round 14 Standings
 published: '2018-01-25'
 column_slug: null

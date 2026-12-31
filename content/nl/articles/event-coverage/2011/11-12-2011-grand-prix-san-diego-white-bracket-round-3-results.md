@@ -2,7 +2,6 @@
 id: 7gfw56ag
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-white-bracket-round-3-results
 title: 2011 Grand Prix San Diego White Bracket Round 3 Results
 published: '2011-11-12'
 column_slug: event-coverage

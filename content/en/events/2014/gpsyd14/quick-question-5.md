@@ -2,7 +2,6 @@
 id: sbxxssz3
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quick-question-5
 title: 'QUICK QUESTION #5'
 published: '2014-08-23'
 column_slug: null

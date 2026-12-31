@@ -2,7 +2,6 @@
 id: 2djkvcab
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/06-07-ths-block-constructed-champs-716697914
 title: 'THS Block Constructed Champs #716697914'
 published: '2014-06-07'
 column_slug: magic-online-results

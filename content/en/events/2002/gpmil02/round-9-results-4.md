@@ -2,7 +2,6 @@
 id: azspehvc
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-9-results-4
 title: Round 9 Results
 published: null
 column_slug: null

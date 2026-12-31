@@ -2,7 +2,6 @@
 id: vstvzd4x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-1-standings
 title: Round 1 Standings
 published: '2008-08-02'
 column_slug: event-coverage

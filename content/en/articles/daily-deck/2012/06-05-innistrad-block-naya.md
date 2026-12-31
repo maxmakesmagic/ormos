@@ -2,7 +2,6 @@
 id: njfd56b3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-05-innistrad-block-naya
 title: Innistrad Block Naya
 published: '2012-06-05'
 column_slug: daily-deck

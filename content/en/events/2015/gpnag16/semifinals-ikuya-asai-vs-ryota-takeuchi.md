@@ -2,7 +2,6 @@
 id: n6bq2d2a
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/semifinals-ikuya-asai-vs-ryota-takeuchi
 title: 'Semifinals: Ikuya Asai vs. Ryota Takeuchi'
 published: '2016-01-31'
 column_slug: null

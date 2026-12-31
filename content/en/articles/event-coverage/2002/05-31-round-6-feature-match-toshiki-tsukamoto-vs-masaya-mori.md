@@ -2,7 +2,6 @@
 id: q4jawedr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-6-feature-match-toshiki-tsukamoto-vs-masaya-mori
 title: 'Round 6 Feature Match: Toshiki Tsukamoto vs. Masaya Mori'
 published: '2002-05-31'
 column_slug: event-coverage

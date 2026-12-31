@@ -2,7 +2,6 @@
 id: fwygkke4
 kind: event
 lang: en
-path: /en/events/2020/gptor18/top-moments-of-grand-prix-toronto-day-1
 title: Top Moments of Grand Prix Toronto Day 1
 published: '2018-02-11'
 column_slug: null

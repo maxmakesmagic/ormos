@@ -2,7 +2,6 @@
 id: ez7t414h
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2021-01-18/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2021-01-18'
 column_slug: null

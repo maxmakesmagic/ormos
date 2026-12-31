@@ -2,7 +2,6 @@
 id: ds1ykp2q
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-3-kai-budde-vs-ken-ho
 title: 'Round 3: Kai Budde vs. Ken Ho'
 published: null
 column_slug: null

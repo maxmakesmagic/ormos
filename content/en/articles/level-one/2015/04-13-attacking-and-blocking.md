@@ -2,7 +2,6 @@
 id: 4kwzgmcm
 kind: article
 lang: en
-path: /en/articles/level-one/2015/04-13-attacking-and-blocking
 title: Attacking and Blocking
 published: '2015-04-13'
 column_slug: level-one

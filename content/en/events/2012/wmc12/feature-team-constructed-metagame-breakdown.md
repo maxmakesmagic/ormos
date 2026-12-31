@@ -2,7 +2,6 @@
 id: 3b9qgp7t
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-team-constructed-metagame-breakdown
 title: 'Feature: Team Constructed Metagame Breakdown'
 published: '2012-08-18'
 column_slug: null

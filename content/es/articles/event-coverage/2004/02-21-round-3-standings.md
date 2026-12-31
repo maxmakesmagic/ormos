@@ -2,7 +2,6 @@
 id: nbe1psn7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-3-standings
 title: Round 3 Standings
 published: '2004-02-21'
 column_slug: event-coverage

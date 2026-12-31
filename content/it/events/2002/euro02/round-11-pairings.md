@@ -2,7 +2,6 @@
 id: dd9m2h2z
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

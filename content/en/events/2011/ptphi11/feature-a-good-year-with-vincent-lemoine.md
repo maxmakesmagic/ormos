@@ -2,7 +2,6 @@
 id: 3g597676
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-a-good-year-with-vincent-lemoine
 title: 'Feature: A Good Year with Vincent Lemoine'
 published: '2011-09-03'
 column_slug: null

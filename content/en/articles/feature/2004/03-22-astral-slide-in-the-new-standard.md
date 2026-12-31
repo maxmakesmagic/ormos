@@ -2,7 +2,6 @@
 id: 89hgag81
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-22-astral-slide-in-the-new-standard
 title: Astral Slide in the New Standard
 published: '2004-03-22'
 column_slug: feature

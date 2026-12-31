@@ -2,7 +2,6 @@
 id: vc6r14cc
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-12-dan-omahoney-schwartz-vs-jonathan-pechon
 title: 'Round 12: Dan O''Mahoney-Schwartz vs. Jonathan Pechon'
 published: '2016-01-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1nme4rw8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-20-spoilers-on-your-cell-phone
 title: Spoilers on Your Cell Phone!
 published: '2006-04-20'
 column_slug: arcana

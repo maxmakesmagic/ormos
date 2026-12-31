@@ -2,7 +2,6 @@
 id: 4mah11b4
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: null
 column_slug: null

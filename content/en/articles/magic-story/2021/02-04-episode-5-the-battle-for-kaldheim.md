@@ -2,7 +2,6 @@
 id: g190pxx4
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/02-04-episode-5-the-battle-for-kaldheim
 title: 'Episode 5: The Battle for Kaldheim'
 published: '2021-02-04'
 column_slug: magic-story

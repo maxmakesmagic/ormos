@@ -2,7 +2,6 @@
 id: gq0kg6jn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-10-magic-dossier-michael-elliott
 title: 'Magic Dossier: Michael Elliott'
 published: '2003-09-10'
 column_slug: arcana

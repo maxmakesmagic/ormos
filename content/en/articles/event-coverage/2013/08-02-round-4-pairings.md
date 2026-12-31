@@ -2,7 +2,6 @@
 id: qwxqa96d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-4-pairings
 title: Round 4 Pairings
 published: '2013-08-02'
 column_slug: event-coverage

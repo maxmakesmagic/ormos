@@ -2,7 +2,6 @@
 id: abg3sn30
 kind: event
 lang: nob
-path: /nob/events/2012/gpmal12/grand-prix-malmo-round-9-results-green-bracket
 title: Grand Prix Malmo Round 9 Results Green Bracket
 published: '2012-05-19'
 column_slug: null

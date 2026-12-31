@@ -2,7 +2,6 @@
 id: befbptf2
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-14-mirrodin-besieged-art-gallery
 title: Mirrodin Besieged Art Gallery
 published: '2010-12-14'
 column_slug: arcana

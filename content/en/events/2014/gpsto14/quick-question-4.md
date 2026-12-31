@@ -2,7 +2,6 @@
 id: 8rm94ajv
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/quick-question-4
 title: 'QUICK QUESTION #4'
 published: '2014-10-26'
 column_slug: null

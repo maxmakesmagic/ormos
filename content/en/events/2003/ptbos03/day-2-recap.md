@@ -2,7 +2,6 @@
 id: a9sa7x3h
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/day-2-recap
 title: Day 2 Recap
 published: null
 column_slug: null

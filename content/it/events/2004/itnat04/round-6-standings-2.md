@@ -2,7 +2,6 @@
 id: bb54pfkw
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-6-standings-2
 title: Round 6 Standings
 published: null
 column_slug: null

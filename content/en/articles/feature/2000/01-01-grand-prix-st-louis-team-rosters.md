@@ -2,7 +2,6 @@
 id: qg56zh0k
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-team-rosters
 title: Grand Prix St. Louis Team Rosters
 published: '2000-01-01'
 column_slug: feature

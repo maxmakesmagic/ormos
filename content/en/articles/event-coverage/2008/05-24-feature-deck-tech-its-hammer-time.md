@@ -2,7 +2,6 @@
 id: 2r8w16wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-feature-deck-tech-its-hammer-time
 title: 'Feature: Deck Tech -- It''s Hammer Time!'
 published: '2008-05-24'
 column_slug: event-coverage

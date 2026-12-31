@@ -2,7 +2,6 @@
 id: 64z969fw
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: null
 column_slug: null

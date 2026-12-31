@@ -2,7 +2,6 @@
 id: vb53ck06
 kind: event
 lang: en
-path: /en/events/2017/2017wc/treasure-red-with-donald-smith
 title: Treasure Red with Donald Smith
 published: '2017-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vpm1hay0
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/2003-grand-prix-bangkok-final-standings
 title: 2003 Grand Prix Bangkok Final Standings
 published: null
 column_slug: null

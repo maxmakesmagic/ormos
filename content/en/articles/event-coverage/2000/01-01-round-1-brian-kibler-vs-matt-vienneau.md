@@ -2,7 +2,6 @@
 id: jv8fyw2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-brian-kibler-vs-matt-vienneau
 title: 'Round 1: Brian Kibler vs. Matt Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

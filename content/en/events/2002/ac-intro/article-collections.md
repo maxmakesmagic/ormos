@@ -2,7 +2,6 @@
 id: h937vvvc
 kind: event
 lang: en
-path: /en/events/2002/ac-intro/article-collections
 title: Article Collections
 published: null
 column_slug: null

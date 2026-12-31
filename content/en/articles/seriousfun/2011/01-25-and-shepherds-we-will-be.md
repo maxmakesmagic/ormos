@@ -2,7 +2,6 @@
 id: 1ynvc3k0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/01-25-and-shepherds-we-will-be
 title: And Shepherds We Will Be
 published: '2011-01-25'
 column_slug: seriousfun

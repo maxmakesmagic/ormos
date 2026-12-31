@@ -2,7 +2,6 @@
 id: 3r2navvn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-08-2006-regionals
 title: 2006 Regionals
 published: '2006-06-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d0ama4wz
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-8-pairings
 title: Grand Prix Montreal Coverage Round 8 Pairings
 published: '2014-03-15'
 column_slug: event-coverage

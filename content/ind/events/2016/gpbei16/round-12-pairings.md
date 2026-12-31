@@ -2,7 +2,6 @@
 id: 5txfxg4s
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-04-17'
 column_slug: null

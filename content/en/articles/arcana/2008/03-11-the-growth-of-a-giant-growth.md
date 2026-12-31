@@ -2,7 +2,6 @@
 id: 7ms6vh98
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-11-the-growth-of-a-giant-growth
 title: The Growth of a Giant (Growth)
 published: '2008-03-11'
 column_slug: arcana

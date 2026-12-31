@@ -2,7 +2,6 @@
 id: s53vqbq2
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-16-get-it
 title: Get It?
 published: '2004-08-16'
 column_slug: feature

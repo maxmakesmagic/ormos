@@ -2,7 +2,6 @@
 id: nrv0e8aa
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-6-muropaganda-vs-unchain
 title: 'Round 6: Muropaganda vs. Unchain'
 published: null
 column_slug: null

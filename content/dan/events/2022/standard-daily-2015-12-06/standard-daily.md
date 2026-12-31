@@ -2,7 +2,6 @@
 id: 9b36xhts
 kind: event
 lang: dan
-path: /dan/events/2022/standard-daily-2015-12-06/standard-daily
 title: Standard Daily
 published: '2015-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2tzz05pn
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-9-black-standings
 title: ROUND 9 BLACK STANDINGS
 published: '2015-04-18'
 column_slug: null

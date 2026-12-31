@@ -2,7 +2,6 @@
 id: 8m13vymy
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/top-5-moments-of-gp-atlanta
 title: Top 5 Moments of GP Atlanta
 published: '2016-10-10'
 column_slug: null

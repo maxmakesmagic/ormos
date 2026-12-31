@@ -2,7 +2,6 @@
 id: x9hb9cjp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-27-2004-grand-prix-nagoya-round-1-results
 title: 2004 Grand Prix Nagoya Round 1 Results
 published: '2004-08-27'
 column_slug: event-coverage

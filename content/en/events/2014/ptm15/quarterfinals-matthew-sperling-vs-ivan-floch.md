@@ -2,7 +2,6 @@
 id: aw8d4hzb
 kind: event
 lang: en
-path: /en/events/2014/ptm15/quarterfinals-matthew-sperling-vs-ivan-floch
 title: 'QUARTERFINALS: MATTHEW SPERLING VS. IVAN FLOCH'
 published: '2014-08-03'
 column_slug: null

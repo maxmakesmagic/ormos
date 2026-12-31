@@ -2,7 +2,6 @@
 id: 2z6pa2fy
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-results-by-team
 title: Round 7 Results (by Team)
 published: '2000-01-01'
 column_slug: feature

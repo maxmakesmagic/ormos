@@ -2,7 +2,6 @@
 id: s0apd8kc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-18-cruxtaposition
 title: Cruxtaposition
 published: '2009-08-18'
 column_slug: daily-deck

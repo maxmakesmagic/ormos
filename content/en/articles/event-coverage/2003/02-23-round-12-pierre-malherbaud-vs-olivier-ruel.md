@@ -2,7 +2,6 @@
 id: twe1hxx0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-12-pierre-malherbaud-vs-olivier-ruel
 title: 'Round 12: Pierre Malherbaud vs. Olivier Ruel'
 published: '2003-02-23'
 column_slug: event-coverage

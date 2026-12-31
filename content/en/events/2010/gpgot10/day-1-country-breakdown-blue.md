@@ -2,7 +2,6 @@
 id: kpcvpdez
 kind: event
 lang: en
-path: /en/events/2010/gpgot10/day-1-country-breakdown-blue
 title: Day 1 Country Breakdown Blue
 published: '2010-08-28'
 column_slug: null

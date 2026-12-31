@@ -2,7 +2,6 @@
 id: a0m5bjry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-one-players-perspective
 title: 'Feature: One Player''s Perspective'
 published: '2005-10-29'
 column_slug: event-coverage

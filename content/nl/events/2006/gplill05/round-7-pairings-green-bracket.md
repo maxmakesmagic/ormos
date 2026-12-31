@@ -2,7 +2,6 @@
 id: 2cwr3c8w
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-7-pairings-green-bracket
 title: Round 7 Pairings (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dqfzvmam
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-6-results-5
 title: Round 6 Results
 published: null
 column_slug: null

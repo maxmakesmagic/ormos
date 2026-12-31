@@ -2,7 +2,6 @@
 id: 3fvam210
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/extended-metagame-breakdown
 title: Extended Metagame Breakdown
 published: null
 column_slug: null

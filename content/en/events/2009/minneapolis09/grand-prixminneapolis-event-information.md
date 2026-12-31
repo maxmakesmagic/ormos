@@ -2,7 +2,6 @@
 id: rm9zfv8g
 kind: event
 lang: en
-path: /en/events/2009/minneapolis09/grand-prixminneapolis-event-information
 title: Grand Prix–Minneapolis Event Information
 published: '2009-09-21'
 column_slug: null

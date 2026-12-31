@@ -2,7 +2,6 @@
 id: cxyv6k6b
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

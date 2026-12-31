@@ -2,7 +2,6 @@
 id: cs46er1h
 kind: deck
 lang: en
-path: /en/decks/community-cup-battle-for-zendikar-draft-decklists-cs46er1h
 title: Community Cup Battle for Zendikar Draft Decklists
 published: 2015-09-21
 event_code: null

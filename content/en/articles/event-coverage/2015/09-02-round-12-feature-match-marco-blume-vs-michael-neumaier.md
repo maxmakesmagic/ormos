@@ -2,7 +2,6 @@
 id: f1g3z9z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-feature-match-marco-blume-vs-michael-neumaier
 title: 'Round 12 Feature Match: Marco Blume vs. Michael Neumaier'
 published: '2015-09-02'
 column_slug: event-coverage

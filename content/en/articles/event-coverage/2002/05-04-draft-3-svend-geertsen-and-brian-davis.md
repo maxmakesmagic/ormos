@@ -2,7 +2,6 @@
 id: hnyvwa0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-3-svend-geertsen-and-brian-davis
 title: 'Draft 3: Svend Geertsen and Brian Davis'
 published: '2002-05-04'
 column_slug: event-coverage

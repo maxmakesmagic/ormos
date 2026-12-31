@@ -2,7 +2,6 @@
 id: eghhy4pr
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-05-look-out-a-fish
 title: Look out! A fish!
 published: '2008-02-05'
 column_slug: arcana

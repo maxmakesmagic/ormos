@@ -2,7 +2,6 @@
 id: rywvfbg6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-3-results
 title: Grand Prix Moscow 2014 Coverage Round 3 Results
 published: '2014-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: adsne0pp
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-07-2007-pro-tour-valencia-side-events-schedule
 title: 2007 Pro Tour-Valencia Side Events Schedule
 published: '2007-08-07'
 column_slug: feature

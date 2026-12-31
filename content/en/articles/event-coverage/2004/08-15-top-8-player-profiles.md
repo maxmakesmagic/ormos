@@ -2,7 +2,6 @@
 id: f54xx16w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2004-08-15'
 column_slug: event-coverage

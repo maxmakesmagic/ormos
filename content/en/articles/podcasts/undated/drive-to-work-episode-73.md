@@ -2,7 +2,6 @@
 id: acya12eb
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-73
 title: 'Drive to Work: Episode 73'
 published: null
 column_slug: podcasts

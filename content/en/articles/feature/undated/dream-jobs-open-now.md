@@ -2,7 +2,6 @@
 id: 7mccpp91
 kind: article
 lang: en
-path: /en/articles/feature/undated/dream-jobs-open-now
 title: Dream Jobs Open Now
 published: null
 column_slug: feature

@@ -47,7 +47,6 @@ def test_back_issues(tmp_path: Path) -> None:
         f"""---
 id: circles
 kind: article
-path: {ARTICLE}
 title: Circles of Protection
 published: '1994'
 duelist_issue: 1
@@ -66,7 +65,7 @@ source_aliases:
 [Contents]({ORIGIN}/Issue_1/Welcome.html)
 """,
     )
-    record = ArticleSource.read(article)
+    record = ArticleSource.read(article, content)
     assert expected_path(record) == article.relative_to(content)
     assert record.document.day is None
     assert SearchIndex.document_filters(record.document)["year"] == {"1994": "1994"}
@@ -76,7 +75,6 @@ source_aliases:
         f"""---
 id: report
 kind: article
-path: {report}
 title: A tournament report
 published: '1994'
 duelist_issue: 1

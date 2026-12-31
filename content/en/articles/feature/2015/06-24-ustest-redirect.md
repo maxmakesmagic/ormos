@@ -2,7 +2,6 @@
 id: s5sz7mkp
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-24-ustest-redirect
 title: USTest Redirect
 published: '2015-06-24'
 column_slug: feature

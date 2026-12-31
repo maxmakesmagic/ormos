@@ -2,7 +2,6 @@
 id: 13x67jpw
 kind: event
 lang: es
-path: /es/events/2002/houston02/2002-pro-tourhouston-qualifiers
 title: 2002 Pro Tour–Houston Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kcgc19jd
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2019-12-25/modern-preliminary
 title: Modern Preliminary
 published: '2019-12-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7x4g7qch
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-07-grand-prix-salt-lake-city-trials
 title: Grand Prix Salt Lake City Trials
 published: '2005-06-07'
 column_slug: feature

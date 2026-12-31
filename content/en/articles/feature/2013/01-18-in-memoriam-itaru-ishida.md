@@ -2,7 +2,6 @@
 id: 5bwhey7c
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-18-in-memoriam-itaru-ishida
 title: 'In Memoriam: Itaru Ishida'
 published: '2013-01-18'
 column_slug: feature

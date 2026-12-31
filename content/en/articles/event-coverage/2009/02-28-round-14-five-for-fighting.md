@@ -2,7 +2,6 @@
 id: wgdsznxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-28-round-14-five-for-fighting
 title: 'Round 14: Five for Fighting'
 published: '2009-02-28'
 column_slug: event-coverage

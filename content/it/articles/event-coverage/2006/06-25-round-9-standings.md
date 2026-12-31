@@ -2,7 +2,6 @@
 id: mzhswxvb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-25-round-9-standings
 title: Round 9 Standings
 published: '2006-06-25'
 column_slug: event-coverage

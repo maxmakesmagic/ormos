@@ -2,7 +2,6 @@
 id: nhmmxb48
 kind: event
 lang: en
-path: /en/events/2017/pthou/top-stories-of-pro-tour-hour-of-devastation
 title: Top Stories of Pro Tour Hour of Devastation
 published: '2017-07-30'
 column_slug: null

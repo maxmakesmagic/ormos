@@ -2,7 +2,6 @@
 id: abqpzw65
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/semifinals-italy-vs-japan
 title: 'Semifinals: Italy vs. Japan'
 published: '2017-12-03'
 column_slug: null

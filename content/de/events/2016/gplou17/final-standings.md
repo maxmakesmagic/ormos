@@ -2,7 +2,6 @@
 id: qf8qckb8
 kind: event
 lang: de
-path: /de/events/2016/gplou17/final-standings
 title: FINAL STANDINGS
 published: '2017-01-09'
 column_slug: null

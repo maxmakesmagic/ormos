@@ -2,7 +2,6 @@
 id: ewycba8y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-20-jeskai-control-in-standard
 title: Jeskai Control in Standard
 published: '2015-02-20'
 column_slug: daily-deck

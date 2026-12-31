@@ -2,7 +2,6 @@
 id: re70ky9j
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-archetype-breakdown-for-pro-tour-gatecrash
 title: Archetype Breakdown for Pro Tour Gatecrash
 published: '2013-02-17'
 column_slug: feature

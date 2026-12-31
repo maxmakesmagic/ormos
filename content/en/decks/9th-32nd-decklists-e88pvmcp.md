@@ -2,7 +2,6 @@
 id: e88pvmcp
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-e88pvmcp
 title: 9th - 32nd Decklists
 published: 2016-10-23
 event_code: null

@@ -2,7 +2,6 @@
 id: 2yne6ehs
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-07-wallpaper-of-the-week-ronom-hulk
 title: 'Wallpaper of the Week: Ronom Hulk'
 published: '2006-07-07'
 column_slug: arcana

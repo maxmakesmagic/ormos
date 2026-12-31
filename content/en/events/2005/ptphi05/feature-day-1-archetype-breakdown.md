@@ -2,7 +2,6 @@
 id: tej2ck75
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/feature-day-1-archetype-breakdown
 title: 'Feature: Day 1 Archetype Breakdown'
 published: null
 column_slug: null

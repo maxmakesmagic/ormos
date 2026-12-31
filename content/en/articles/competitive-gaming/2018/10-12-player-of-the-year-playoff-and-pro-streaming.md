@@ -2,7 +2,6 @@
 id: gr6q8xnm
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/10-12-player-of-the-year-playoff-and-pro-streaming
 title: Player of the Year Playoff and Pro Streaming!
 published: '2018-10-12'
 column_slug: competitive-gaming

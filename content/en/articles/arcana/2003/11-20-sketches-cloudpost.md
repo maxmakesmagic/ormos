@@ -2,7 +2,6 @@
 id: rt1ty6cm
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-20-sketches-cloudpost
 title: 'Sketches: Cloudpost'
 published: '2003-11-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: k22cbw22
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-29-scars-of-mirrodin-wallpapers
 title: Scars of Mirrodin Wallpapers
 published: '2011-04-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q1d9a580
 kind: event
 lang: de
-path: /de/events/2008/gernat08/pairings-round-12
 title: Pairings Round 12
 published: '2008-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7e3t8bs4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-semifinals-jens-krause-vs-kai-budde
 title: '2002 Grand Prix Copenhagen Semifinals: Jens Krause vs. Kai Budde'
 published: '2002-10-13'
 column_slug: event-coverage

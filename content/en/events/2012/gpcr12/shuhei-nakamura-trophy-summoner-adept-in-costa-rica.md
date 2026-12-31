@@ -2,7 +2,6 @@
 id: n14mwtqx
 kind: event
 lang: en
-path: /en/events/2012/gpcr12/shuhei-nakamura-trophy-summoner-adept-in-costa-rica
 title: Shuhei Nakamura, Trophy Summoner, Adept in Costa Rica!
 published: '2012-09-16'
 column_slug: null

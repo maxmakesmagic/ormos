@@ -2,7 +2,6 @@
 id: 20g502r2
 kind: event
 lang: en
-path: /en/events/2014/gptai14/quick-questions-4
 title: 'Quick Questions #4'
 published: '2014-07-27'
 column_slug: null

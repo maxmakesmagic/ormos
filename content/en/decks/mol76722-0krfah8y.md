@@ -2,7 +2,6 @@
 id: 0krfah8y
 kind: deck
 lang: en
-path: /en/decks/mol76722-0krfah8y
 title: Magic Online Premiere Event Top 8 Decklists (mol76722)
 published: null
 event_code: null

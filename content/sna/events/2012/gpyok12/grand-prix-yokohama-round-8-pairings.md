@@ -2,7 +2,6 @@
 id: t8kjjxsq
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-8-pairings
 title: Grand Prix Yokohama Round 8 Pairings
 published: '2012-06-23'
 column_slug: null

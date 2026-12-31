@@ -2,7 +2,6 @@
 id: dwb10g7d
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/clasificatorios-para-pro-tour-de-magic-the-gathering
 title: Clasificatorios para Pro Tour de Magic:The Gathering
 published: null
 column_slug: event-coverage

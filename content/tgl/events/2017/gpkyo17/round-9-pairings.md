@@ -2,7 +2,6 @@
 id: s8gv2sxe
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-07-22'
 column_slug: null

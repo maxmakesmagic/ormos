@@ -2,7 +2,6 @@
 id: c3k8k386
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-team-results-round-2-results
 title: World Championships Team Results Round 2 Results
 published: '2011-11-17'
 column_slug: null

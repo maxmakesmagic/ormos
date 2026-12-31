@@ -2,7 +2,6 @@
 id: e4tx4ceh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/04-08-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2013-04-08'
 column_slug: event-coverage

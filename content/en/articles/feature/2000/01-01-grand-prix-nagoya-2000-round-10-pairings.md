@@ -2,7 +2,6 @@
 id: dq5cbcqp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-round-10-pairings
 title: Grand Prix-Nagoya 2000 Round 10 Pairings
 published: '2000-01-01'
 column_slug: feature

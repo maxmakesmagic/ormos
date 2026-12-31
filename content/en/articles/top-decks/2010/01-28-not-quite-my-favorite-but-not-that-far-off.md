@@ -2,7 +2,6 @@
 id: xbrmtbgh
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/01-28-not-quite-my-favorite-but-not-that-far-off
 title: Not Quite My Favorite ... But Not That Far Off
 published: '2010-01-28'
 column_slug: top-decks

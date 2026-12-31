@@ -2,7 +2,6 @@
 id: c51btaxr
 kind: event
 lang: en
-path: /en/events/2016/ptemn/day-one-update-on-the-races
 title: Day One Update on the Races
 published: '2016-08-05'
 column_slug: null

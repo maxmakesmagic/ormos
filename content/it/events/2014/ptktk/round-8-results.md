@@ -2,7 +2,6 @@
 id: f40jggfb
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-10-10'
 column_slug: null

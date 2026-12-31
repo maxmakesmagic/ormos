@@ -2,7 +2,6 @@
 id: 2bdtxfr9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-10
 title: MTGO奮闘記 第10回
 published: null
 column_slug: event-coverage

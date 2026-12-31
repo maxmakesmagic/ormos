@@ -2,7 +2,6 @@
 id: 841eghre
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/08-15-the-stonekiller-part-2
 title: The Stonekiller, Part 2
 published: '2012-08-15'
 column_slug: magic-story

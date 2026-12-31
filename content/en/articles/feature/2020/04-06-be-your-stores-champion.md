@@ -2,7 +2,6 @@
 id: vfen3gb7
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-06-be-your-stores-champion
 title: Be Your Store's Champion
 published: '2020-04-06'
 column_slug: feature

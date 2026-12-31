@@ -2,7 +2,6 @@
 id: 141azw06
 kind: event
 lang: en
-path: /en/events/2006/athens06/tournament-information-side-events-entertainment-travel-information-contact
 title: Tournament Information Side Events Entertainment Travel Information Contact
   information
 published: null

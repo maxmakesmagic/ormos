@@ -2,7 +2,6 @@
 id: deh3wr2w
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/03-10-home-cold-home
 title: Home, Cold Home…
 published: '2006-03-10'
 column_slug: theweekthatwas

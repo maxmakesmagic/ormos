@@ -2,7 +2,6 @@
 id: 4ybxv4tw
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-12-results
 title: 'Grand Prix–Yokohama: Round 12 Results'
 published: '2010-03-21'
 column_slug: null

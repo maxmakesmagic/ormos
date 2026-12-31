@@ -2,7 +2,6 @@
 id: 8nsp4fge
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-1-results-blue
 title: Round 1 Results (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 28gr2tcp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/12-06-santa-boros-champion
 title: Santa, Boros Champion
 published: '2005-12-06'
 column_slug: seriousfun

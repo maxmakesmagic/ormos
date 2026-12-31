@@ -2,7 +2,6 @@
 id: vvfn1t40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-deck-tech-dirty-kitty
 title: 'Deck Tech: "Dirty Kitty"'
 published: '2006-12-01'
 column_slug: event-coverage

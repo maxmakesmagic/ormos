@@ -2,7 +2,6 @@
 id: 2gb4acdg
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-15-2011-pax-prime-magic-event-schedule
 title: 2011 PAX Prime Magic Event Schedule
 published: '2011-08-15'
 column_slug: feature

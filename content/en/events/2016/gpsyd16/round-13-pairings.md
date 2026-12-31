@@ -2,7 +2,6 @@
 id: jqa7cfzs
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-07-31'
 column_slug: null

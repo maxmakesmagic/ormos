@@ -2,7 +2,6 @@
 id: 88y29gjd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-2-vs-2
 title: 'Round 2: 村瀬浩司 vs. 中野史樹'
 published: '2000-01-01'
 column_slug: event-coverage

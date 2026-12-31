@@ -2,7 +2,6 @@
 id: sghkwyqx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/11-29-the-intricacies-of-mana
 title: The Intricacies of Mana
 published: '2005-11-29'
 column_slug: limitedinformation

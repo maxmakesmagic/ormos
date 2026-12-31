@@ -2,7 +2,6 @@
 id: qy20yq8j
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-grand-prix-melbourne-2014-round-12-pairings
 title: GRAND PRIX MELBOURNE 2014 ROUND 12 PAIRINGS
 published: '2014-03-03'
 column_slug: feature

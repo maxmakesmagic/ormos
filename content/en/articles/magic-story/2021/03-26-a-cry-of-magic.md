@@ -2,7 +2,6 @@
 id: 68xb21mr
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/03-26-a-cry-of-magic
 title: A Cry of Magic
 published: '2021-03-26'
 column_slug: magic-story

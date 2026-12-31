@@ -2,7 +2,6 @@
 id: 6gb0zvfc
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-10-05'
 column_slug: null

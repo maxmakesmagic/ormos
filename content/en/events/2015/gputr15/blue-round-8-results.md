@@ -2,7 +2,6 @@
 id: 0tnagfth
 kind: event
 lang: en
-path: /en/events/2015/gputr15/blue-round-8-results
 title: BLUE ROUND 8 RESULTS
 published: '2015-05-30'
 column_slug: null

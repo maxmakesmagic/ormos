@@ -2,7 +2,6 @@
 id: ch0m4b9d
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-08-13'
 column_slug: null

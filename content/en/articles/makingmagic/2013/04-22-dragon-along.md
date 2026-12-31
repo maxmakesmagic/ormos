@@ -2,7 +2,6 @@
 id: mqyt3xsn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-22-dragon-along
 title: Dragon Along
 published: '2013-04-22'
 column_slug: makingmagic

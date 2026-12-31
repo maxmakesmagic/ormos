@@ -2,7 +2,6 @@
 id: pdvjpq1p
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-2-results-blue
 title: Grand Prix Turin Round 2 Results (Blue)
 published: '2012-03-31'
 column_slug: null

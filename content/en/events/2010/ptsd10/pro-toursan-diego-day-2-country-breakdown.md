@@ -2,7 +2,6 @@
 id: yt2e6y46
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-day-2-country-breakdown
 title: Pro Tour–San Diego Day 2 Country Breakdown
 published: '2010-02-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aecab8q0
 kind: event
 lang: en
-path: /en/events/2010/gpoak10/grand-prixoakland-day-2-blog
 title: 'Grand Prix–Oakland: Day 2 Blog'
 published: '2010-02-14'
 column_slug: null

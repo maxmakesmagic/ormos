@@ -2,7 +2,6 @@
 id: xf912hhj
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-2-standings
 title: Round 2 Standings
 published: '2018-11-21'
 column_slug: null

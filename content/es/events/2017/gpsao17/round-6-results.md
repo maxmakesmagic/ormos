@@ -2,7 +2,6 @@
 id: pqp0hnfz
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-08-12'
 column_slug: null

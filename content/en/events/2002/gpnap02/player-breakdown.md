@@ -2,7 +2,6 @@
 id: py4cgwm6
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/player-breakdown
 title: Player Breakdown
 published: null
 column_slug: null

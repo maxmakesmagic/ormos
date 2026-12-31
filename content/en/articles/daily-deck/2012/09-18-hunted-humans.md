@@ -2,7 +2,6 @@
 id: zkcgny11
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-18-hunted-humans
 title: Hunted Humans
 published: '2012-09-18'
 column_slug: daily-deck

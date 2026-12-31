@@ -2,7 +2,6 @@
 id: b5xtmcr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-promotion
 title: Magic 2012 Buy a Box Promotion
 published: '2011-07-27'
 column_slug: event-coverage

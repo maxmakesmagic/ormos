@@ -2,7 +2,6 @@
 id: fdrp2ftd
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-11-22'
 column_slug: null

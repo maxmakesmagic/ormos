@@ -2,7 +2,6 @@
 id: 7g7yskn1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/11-01-offering-a-bribe
 title: Offering a Bribe
 published: '2002-11-01'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 396esx0p
 kind: event
 lang: de
-path: /de/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-13-standings
 title: Grand Prix Philadelphia 2014 Coverage Round 13 Standings
 published: '2014-04-13'
 column_slug: null

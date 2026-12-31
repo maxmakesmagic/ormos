@@ -2,7 +2,6 @@
 id: bhjw647w
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-3-standings
 title: 'Australia Nationals: Round 3 Standings'
 published: '2011-07-22'
 column_slug: null

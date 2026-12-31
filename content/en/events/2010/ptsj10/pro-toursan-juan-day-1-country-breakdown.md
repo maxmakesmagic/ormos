@@ -2,7 +2,6 @@
 id: rqrhwtb4
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/pro-toursan-juan-day-1-country-breakdown
 title: Pro Tour–San Juan Day 1 Country Breakdown
 published: '2010-05-28'
 column_slug: null

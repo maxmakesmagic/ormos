@@ -2,7 +2,6 @@
 id: esy93gre
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/09-07-innistrad-midnight-hunt
 title: 'Innistrad: Midnight Hunt'
 published: '2021-09-07'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 0b9g24f2
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-12-pairings
 title: 'Grand Prix Minneapolis: Round 12 Pairings'
 published: '2009-11-15'
 column_slug: null

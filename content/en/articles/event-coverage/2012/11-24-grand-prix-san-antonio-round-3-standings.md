@@ -2,7 +2,6 @@
 id: y17gc1y4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-24-grand-prix-san-antonio-round-3-standings
 title: Grand Prix San Antonio Round 3 Standings
 published: '2012-11-24'
 column_slug: event-coverage

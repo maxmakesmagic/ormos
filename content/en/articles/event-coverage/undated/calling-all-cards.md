@@ -2,7 +2,6 @@
 id: verzgj7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/calling-all-cards
 title: Calling All Cards
 published: null
 column_slug: event-coverage

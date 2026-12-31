@@ -2,7 +2,6 @@
 id: 92ccdw0g
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-12
 title: Standings Round 12
 published: '2008-09-13'
 column_slug: null

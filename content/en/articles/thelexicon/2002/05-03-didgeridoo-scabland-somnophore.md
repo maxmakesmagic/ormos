@@ -2,7 +2,6 @@
 id: nhqa9g98
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/05-03-didgeridoo-scabland-somnophore
 title: did·ger·i·doo, scab·land, som·no·phore
 published: '2002-05-03'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: h9ttw8fx
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/01-05-gds2-design-challenge-4-contestants-submissions
 title: 'GDS2 Design Challenge #4: Contestants'' Submissions'
 published: '2011-01-05'
 column_slug: greatdesignersearch2

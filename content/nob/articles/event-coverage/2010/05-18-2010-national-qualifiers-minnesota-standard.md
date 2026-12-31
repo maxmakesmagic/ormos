@@ -2,7 +2,6 @@
 id: qmkzpqzq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/05-18-2010-national-qualifiers-minnesota-standard
 title: '2010 National Qualifiers: Minnesota, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

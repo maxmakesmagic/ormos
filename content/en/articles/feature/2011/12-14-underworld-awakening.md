@@ -2,7 +2,6 @@
 id: qqbp02a7
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-14-underworld-awakening
 title: Underworld Awakening
 published: '2011-12-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 52zz61hh
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/01-26-you-pick-my-gunslinging-decks
 title: You Pick My Gunslinging Decks!
 published: '2006-01-26'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: xvg7991a
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-5-shota-yasooka-esper-dragons-vs-matt-severa-b-g-aristocrats
 title: 'Round 5: Shota Yasooka (Esper Dragons) vs. Matt Severa (B/G Aristocrats)'
 published: '2016-04-22'
 column_slug: null

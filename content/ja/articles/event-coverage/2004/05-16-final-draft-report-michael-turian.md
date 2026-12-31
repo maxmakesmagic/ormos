@@ -2,7 +2,6 @@
 id: 18q96hmj
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-16-final-draft-report-michael-turian
 title: Final Draft Report：Michael Turian
 published: '2004-05-16'
 column_slug: event-coverage

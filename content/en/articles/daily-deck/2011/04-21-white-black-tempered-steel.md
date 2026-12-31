@@ -2,7 +2,6 @@
 id: r0m1fhee
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-21-white-black-tempered-steel
 title: White-Black Tempered Steel
 published: '2011-04-21'
 column_slug: daily-deck

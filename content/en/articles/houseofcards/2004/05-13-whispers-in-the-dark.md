@@ -2,7 +2,6 @@
 id: kvw5vwja
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/05-13-whispers-in-the-dark
 title: Whispers in the Dark
 published: '2004-05-13'
 column_slug: houseofcards

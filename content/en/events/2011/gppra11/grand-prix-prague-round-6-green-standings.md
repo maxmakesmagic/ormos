@@ -2,7 +2,6 @@
 id: va4mx772
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-6-green-standings
 title: Grand Prix Prague Round 6 Green Standings
 published: '2011-05-21'
 column_slug: null

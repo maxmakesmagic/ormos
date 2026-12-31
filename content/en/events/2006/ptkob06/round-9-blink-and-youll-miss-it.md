@@ -2,7 +2,6 @@
 id: hhavppm1
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-9-blink-and-youll-miss-it
 title: 'Round 9: Blink and You''ll Miss It'
 published: null
 column_slug: null

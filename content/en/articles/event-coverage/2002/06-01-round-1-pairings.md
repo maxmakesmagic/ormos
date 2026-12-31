@@ -2,7 +2,6 @@
 id: qey07xs2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-1-pairings
 title: Round 1 Pairings
 published: '2002-06-01'
 column_slug: event-coverage

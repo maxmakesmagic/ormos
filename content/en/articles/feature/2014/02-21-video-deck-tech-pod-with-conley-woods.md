@@ -2,7 +2,6 @@
 id: ffsy3057
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-video-deck-tech-pod-with-conley-woods
 title: 'VIDEO DECK TECH: POD WITH CONLEY WOODS'
 published: '2014-02-21'
 column_slug: feature

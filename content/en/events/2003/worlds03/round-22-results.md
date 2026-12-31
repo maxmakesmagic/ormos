@@ -2,7 +2,6 @@
 id: crr16jkv
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-22-results
 title: Round 22 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 56dn622s
 kind: event
 lang: tgl
-path: /tgl/events/2002/mastersosa02/pro-tour-osaka-masters-gateway-player-list-2
 title: Pro Tour Osaka Masters Gateway Player List
 published: null
 column_slug: null

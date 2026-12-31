@@ -2,7 +2,6 @@
 id: 5033pw9g
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-6-feature-match-toshiki-tsukamoto-vs-masaya-mori
 title: 'Round 6 Feature Match: Toshiki Tsukamoto vs. Masaya Mori'
 published: '2002-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5wq1xdxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/01-18-grand-prixlos-angeles-day-2-blog
 title: 'Grand Prix–Los Angeles: Day 2 Blog'
 published: '2009-01-18'
 column_slug: event-coverage

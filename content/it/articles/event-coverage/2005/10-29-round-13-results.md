@@ -2,7 +2,6 @@
 id: vpgqt5zj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/10-29-round-13-results
 title: Round 13 Results
 published: '2005-10-29'
 column_slug: event-coverage

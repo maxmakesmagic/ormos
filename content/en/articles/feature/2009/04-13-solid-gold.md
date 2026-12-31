@@ -2,7 +2,6 @@
 id: 55drt9vp
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-13-solid-gold
 title: Solid Gold
 published: '2009-04-13'
 column_slug: feature

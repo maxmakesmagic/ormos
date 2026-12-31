@@ -2,7 +2,6 @@
 id: 34c12v5v
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/09-26-shards-knocks
 title: Shards Knocks
 published: '2008-09-26'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: znafcf2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-10-2008-grand-prixdenver-round-10-pairings
 title: 2008 Grand Prix–Denver Round 10 Pairings
 published: '2008-08-10'
 column_slug: event-coverage

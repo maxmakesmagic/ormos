@@ -2,7 +2,6 @@
 id: c3y1spey
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2018-11-10/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-11-10'
 column_slug: null

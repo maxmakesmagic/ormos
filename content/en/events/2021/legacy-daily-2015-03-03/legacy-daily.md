@@ -2,7 +2,6 @@
 id: kzpz12ch
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-03-03/legacy-daily
 title: Legacy Daily
 published: '2015-03-03'
 column_slug: null

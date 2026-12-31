@@ -2,7 +2,6 @@
 id: kgjb9ym4
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-01-the-stack-and-its-tricks
 title: The Stack and Its Tricks
 published: '2017-12-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vwz52dr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-16-2005-champs-decklists-saskatchewan
 title: '2005 Champs Decklists: Saskatchewan'
 published: '2005-11-16'
 column_slug: event-coverage

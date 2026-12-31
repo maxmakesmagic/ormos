@@ -2,7 +2,6 @@
 id: 5ncjbgd9
 kind: event
 lang: en
-path: /en/events/2017/gpshi17-2/top-stories-grand-prix-shizuoka-autumn-2017
 title: Top Stories Grand Prix Shizuoka (Autumn) 2017
 published: '2017-10-01'
 column_slug: null

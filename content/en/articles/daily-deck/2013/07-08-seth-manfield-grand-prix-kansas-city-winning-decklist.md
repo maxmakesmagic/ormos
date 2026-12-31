@@ -2,7 +2,6 @@
 id: f4s275y7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-08-seth-manfield-grand-prix-kansas-city-winning-decklist
 title: Seth Manfield Grand Prix Kansas City Winning Decklist
 published: '2013-07-08'
 column_slug: daily-deck

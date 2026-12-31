@@ -2,7 +2,6 @@
 id: m68yks5e
 kind: event
 lang: nob
-path: /nob/events/2015/gpauc15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-03-13'
 column_slug: null

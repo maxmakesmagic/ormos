@@ -2,7 +2,6 @@
 id: 5d1xpfqa
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-23-adam-rexs-nim-mural
 title: Adam Rex's Nim mural
 published: '2004-03-23'
 column_slug: arcana

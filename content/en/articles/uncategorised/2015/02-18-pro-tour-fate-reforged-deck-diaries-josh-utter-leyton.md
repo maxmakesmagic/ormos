@@ -2,7 +2,6 @@
 id: h7d44e2h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/02-18-pro-tour-fate-reforged-deck-diaries-josh-utter-leyton
 title: 'Pro Tour Fate Reforged Deck Diaries: Josh Utter-Leyton'
 published: '2015-02-18'
 column_slug: uncategorised

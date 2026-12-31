@@ -2,7 +2,6 @@
 id: qrdwxktb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-video-deck-tech-dreadstill-with-paul-cheon
 title: '2008 Worlds Video Deck Tech: Dreadstill with Paul Cheon'
 published: '2008-12-13'
 column_slug: event-coverage

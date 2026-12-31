@@ -2,7 +2,6 @@
 id: xmcdc9z9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-australian-nationals
 title: 2000 AUSTRALIAN NATIONALS
 published: null
 column_slug: event-coverage

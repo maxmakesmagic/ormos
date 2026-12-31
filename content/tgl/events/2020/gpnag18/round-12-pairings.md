@@ -2,7 +2,6 @@
 id: ptjh3p9x
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zre42yyv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/10-18-more-mirage-playtest-cards-2
 title: More Mirage playtest cards
 published: '2005-10-18'
 column_slug: limitedinformation

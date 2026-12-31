@@ -2,7 +2,6 @@
 id: tr8575az
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/04-25-systemic-thought
 title: Systemic Thought
 published: '2006-04-25'
 column_slug: theplaysthething

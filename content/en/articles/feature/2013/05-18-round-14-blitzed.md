@@ -2,7 +2,6 @@
 id: 0afz7pe2
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-14-blitzed
 title: 'Round 14: Blitzed'
 published: '2013-05-18'
 column_slug: feature

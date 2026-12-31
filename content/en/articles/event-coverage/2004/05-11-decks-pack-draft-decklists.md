@@ -2,7 +2,6 @@
 id: 9jbcmvsz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-decks-pack-draft-decklists
 title: 'Decks: Pack Draft Decklists'
 published: '2004-05-11'
 column_slug: event-coverage

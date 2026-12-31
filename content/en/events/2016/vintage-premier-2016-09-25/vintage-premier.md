@@ -2,7 +2,6 @@
 id: bzx734cs
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-09-25/vintage-premier
 title: Vintage Premier
 published: '2016-09-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6danwy3a
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/08-25-new-planeswalker-decks-and-format-on-magic-online
 title: New Planeswalker Decks and Format on Magic Online
 published: '2009-08-25'
 column_slug: magiconline

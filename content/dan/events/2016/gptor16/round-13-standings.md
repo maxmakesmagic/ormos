@@ -2,7 +2,6 @@
 id: 6zmnc4ve
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-05-01'
 column_slug: null

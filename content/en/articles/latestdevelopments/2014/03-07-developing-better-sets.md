@@ -2,7 +2,6 @@
 id: 91b3mr8v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/03-07-developing-better-sets
 title: Developing Better Sets
 published: '2014-03-07'
 column_slug: latestdevelopments

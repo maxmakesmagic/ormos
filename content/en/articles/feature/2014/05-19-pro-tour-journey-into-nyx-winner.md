@@ -2,7 +2,6 @@
 id: 8pzr6r8h
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-19-pro-tour-journey-into-nyx-winner
 title: Pro Tour Journey into Nyx Winner
 published: '2014-05-19'
 column_slug: feature

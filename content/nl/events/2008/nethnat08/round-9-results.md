@@ -2,7 +2,6 @@
 id: b9gr7v3j
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

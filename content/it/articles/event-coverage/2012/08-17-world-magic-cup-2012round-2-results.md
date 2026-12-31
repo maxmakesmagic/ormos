@@ -2,7 +2,6 @@
 id: 0ztybkhe
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/08-17-world-magic-cup-2012round-2-results
 title: World Magic Cup 2012Round 2 Results
 published: '2012-08-17'
 column_slug: event-coverage

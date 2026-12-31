@@ -2,7 +2,6 @@
 id: 53j7nvk0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-4-noah-boeken-vs-antoine-ruel
 title: 'Round 4: Noah Boeken vs. Antoine Ruel'
 published: '2002-05-03'
 column_slug: event-coverage

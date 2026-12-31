@@ -2,7 +2,6 @@
 id: 0n8659yv
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-03-20'
 column_slug: null

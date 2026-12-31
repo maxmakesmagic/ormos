@@ -2,7 +2,6 @@
 id: r3srwfh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-16-unifed-constructed-community-dominates-new-format
 title: 'Unifed Constructed: Community Dominates New Format'
 published: '2011-05-16'
 column_slug: event-coverage

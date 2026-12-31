@@ -2,7 +2,6 @@
 id: a6p4g8vq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-day-2-deck-lists
 title: Grand Prix Singapore Day 2 Deck Lists
 published: '2011-06-05'
 column_slug: event-coverage

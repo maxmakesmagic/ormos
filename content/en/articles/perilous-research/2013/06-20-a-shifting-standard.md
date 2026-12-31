@@ -2,7 +2,6 @@
 id: 6a927b0k
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/06-20-a-shifting-standard
 title: A Shifting Standard
 published: '2013-06-20'
 column_slug: perilous-research

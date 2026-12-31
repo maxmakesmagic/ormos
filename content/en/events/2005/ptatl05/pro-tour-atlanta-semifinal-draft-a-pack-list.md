@@ -2,7 +2,6 @@
 id: 25b5km4j
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-semifinal-draft-a-pack-list
 title: 'Pro Tour Atlanta: Semifinal Draft A Pack List'
 published: null
 column_slug: null

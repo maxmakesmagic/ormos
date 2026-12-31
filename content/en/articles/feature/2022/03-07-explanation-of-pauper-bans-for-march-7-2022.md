@@ -2,7 +2,6 @@
 id: jpee4f2n
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-07-explanation-of-pauper-bans-for-march-7-2022
 title: Explanation of Pauper Bans for March 7, 2022
 published: '2022-03-07'
 column_slug: feature

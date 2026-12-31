@@ -2,7 +2,6 @@
 id: aa54png7
 kind: event
 lang: en
-path: /en/events/2014/modern-premier-2014-08-05/modern-premier
 title: Modern Premier
 published: '2014-08-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bg7201wx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-pro-touramsterdam-public-events-friday-legacy-top-4-deck-lists
 title: 'Pro Tour–Amsterdam Public Events: Friday Legacy Top 4 Deck Lists'
 published: '2010-09-03'
 column_slug: event-coverage

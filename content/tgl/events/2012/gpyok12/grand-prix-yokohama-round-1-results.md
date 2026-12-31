@@ -2,7 +2,6 @@
 id: sbgd9kqe
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-1-results
 title: Grand Prix Yokohama Round 1 Results
 published: '2012-06-23'
 column_slug: null

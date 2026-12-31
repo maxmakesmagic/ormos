@@ -2,7 +2,6 @@
 id: 19qxh7zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-29-round-1-results
 title: Round 1 Results
 published: '2002-03-29'
 column_slug: event-coverage

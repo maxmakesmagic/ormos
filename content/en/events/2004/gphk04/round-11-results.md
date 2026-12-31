@@ -2,7 +2,6 @@
 id: j7vgv6w5
 kind: event
 lang: en
-path: /en/events/2004/gphk04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

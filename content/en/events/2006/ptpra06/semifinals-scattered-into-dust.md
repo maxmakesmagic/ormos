@@ -2,7 +2,6 @@
 id: q8t9ac1h
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/semifinals-scattered-into-dust
 title: 'Semifinals: Scattered into Dust'
 published: null
 column_slug: null

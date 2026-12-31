@@ -2,7 +2,6 @@
 id: 1bd22m7w
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-13-changes-to-grand-prix-buenos-aires-and-grand-prix-kuala-lumpur-2016
 title: Changes to Grand Prix Buenos Aires and Grand Prix Kuala Lumpur 2016
 published: '2015-10-13'
 column_slug: feature

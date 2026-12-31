@@ -2,7 +2,6 @@
 id: 4sva140d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-6-results
 title: 'Australia Nationals: Round 6 Results'
 published: '2011-07-22'
 column_slug: event-coverage

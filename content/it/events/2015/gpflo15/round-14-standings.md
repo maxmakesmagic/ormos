@@ -2,7 +2,6 @@
 id: rq8kafqn
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-05-17'
 column_slug: null

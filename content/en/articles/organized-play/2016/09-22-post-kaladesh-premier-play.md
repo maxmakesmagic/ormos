@@ -2,7 +2,6 @@
 id: rzd29c6f
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/09-22-post-kaladesh-premier-play
 title: Post-Kaladesh Premier Play
 published: '2016-09-22'
 column_slug: organized-play

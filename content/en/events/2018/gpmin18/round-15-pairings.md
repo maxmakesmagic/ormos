@@ -2,7 +2,6 @@
 id: jdppw14h
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pp5cay3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2002-03-03'
 column_slug: event-coverage

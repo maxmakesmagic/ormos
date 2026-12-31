@@ -2,7 +2,6 @@
 id: zapn0wz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-quarterfinals-patrick-mello-vs-pierre-malherbaud
 title: 'Quarterfinals: Patrick Mello vs. Pierre Malherbaud'
 published: '2002-04-07'
 column_slug: event-coverage

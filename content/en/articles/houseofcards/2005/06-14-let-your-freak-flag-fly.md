@@ -2,7 +2,6 @@
 id: wh6r0fe3
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/06-14-let-your-freak-flag-fly
 title: Let Your Freak Flag Fly
 published: '2005-06-14'
 column_slug: houseofcards

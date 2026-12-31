@@ -2,7 +2,6 @@
 id: rqzr64ff
 kind: event
 lang: en
-path: /en/events/2015/cc15/ironroot-chef
 title: Ironroot Chef
 published: '2015-09-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ygqcapv
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

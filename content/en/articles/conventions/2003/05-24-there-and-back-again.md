@@ -2,7 +2,6 @@
 id: 9201f83j
 kind: article
 lang: en
-path: /en/articles/conventions/2003/05-24-there-and-back-again
 title: There And Back Again
 published: '2003-05-24'
 column_slug: conventions

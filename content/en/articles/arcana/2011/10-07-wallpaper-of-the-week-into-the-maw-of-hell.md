@@ -2,7 +2,6 @@
 id: pwn3dvy9
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-07-wallpaper-of-the-week-into-the-maw-of-hell
 title: 'Wallpaper of the Week: Into the Maw of Hell'
 published: '2011-10-07'
 column_slug: arcana

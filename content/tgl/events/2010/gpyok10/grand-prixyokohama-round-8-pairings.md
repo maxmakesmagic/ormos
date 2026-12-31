@@ -2,7 +2,6 @@
 id: 70c4n7ev
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-8-pairings
 title: 'Grand Prix–Yokohama: Round 8 Pairings'
 published: '2010-03-20'
 column_slug: null

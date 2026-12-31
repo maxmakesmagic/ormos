@@ -2,7 +2,6 @@
 id: j1zdb24a
 kind: event
 lang: nl
-path: /nl/events/2015/gptor15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-05-02'
 column_slug: null

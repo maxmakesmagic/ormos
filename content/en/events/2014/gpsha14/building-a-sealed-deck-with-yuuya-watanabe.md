@@ -2,7 +2,6 @@
 id: ncfx2mcd
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/building-a-sealed-deck-with-yuuya-watanabe
 title: BUILDING A SEALED DECK WITH YUUYA WATANABE
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 604pvebn
 kind: event
 lang: es
-path: /es/events/2011/ptnag11/pro-tour-nagoya-round-5-results
 title: Pro Tour Nagoya Round 5 Results
 published: '2011-06-10'
 column_slug: null

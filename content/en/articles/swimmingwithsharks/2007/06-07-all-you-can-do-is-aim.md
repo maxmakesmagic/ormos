@@ -2,7 +2,6 @@
 id: 0h0spbsh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/06-07-all-you-can-do-is-aim
 title: All You Can Do Is Aim
 published: '2007-06-07'
 column_slug: swimmingwithsharks

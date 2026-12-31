@@ -2,7 +2,6 @@
 id: c6j5t297
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-12-pairings
 title: Round 12 Pairings
 published: '2007-07-28'
 column_slug: event-coverage

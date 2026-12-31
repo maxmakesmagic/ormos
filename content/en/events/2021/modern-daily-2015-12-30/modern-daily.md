@@ -2,7 +2,6 @@
 id: jpc96vmw
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-12-30/modern-daily
 title: Modern Daily
 published: '2015-12-30'
 column_slug: null

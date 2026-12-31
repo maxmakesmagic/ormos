@@ -2,7 +2,6 @@
 id: dh43ep1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-11-finals-mattias-jorstedt-vs-masashi-ooiso
 title: 'Finals: Mattias Jorstedt vs. Masashi Ooiso'
 published: '2003-05-11'
 column_slug: event-coverage

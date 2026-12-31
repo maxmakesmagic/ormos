@@ -2,7 +2,6 @@
 id: rtcz72tj
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-15-magic-online-bug-blog-january-15-2015
 title: Magic Online Bug Blog January 15, 2015
 published: '2015-01-15'
 column_slug: magiconline

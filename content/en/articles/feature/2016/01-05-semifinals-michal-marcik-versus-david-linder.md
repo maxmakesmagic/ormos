@@ -2,7 +2,6 @@
 id: 7e7r9s2y
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-semifinals-michal-marcik-versus-david-linder
 title: Semifinals - Michal Marcik versus David Linder
 published: '2016-01-05'
 column_slug: feature

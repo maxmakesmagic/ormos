@@ -2,7 +2,6 @@
 id: gyw04b3r
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/09-06-step-3-prophet
 title: 'Step 3: Prophet!'
 published: '2013-09-06'
 column_slug: theweekthatwas

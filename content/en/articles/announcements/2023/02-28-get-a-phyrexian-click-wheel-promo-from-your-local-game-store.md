@@ -2,7 +2,6 @@
 id: yzrsk5bg
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-28-get-a-phyrexian-click-wheel-promo-from-your-local-game-store
 title: Get a Phyrexian Click-Wheel Promo from Your Local Game Store
 published: '2023-02-28'
 column_slug: announcements

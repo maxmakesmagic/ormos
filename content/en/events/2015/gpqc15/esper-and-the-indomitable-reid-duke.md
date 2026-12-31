@@ -2,7 +2,6 @@
 id: 0e7g08n1
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/esper-and-the-indomitable-reid-duke
 title: Esper and the Indomitable Reid Duke
 published: '2015-10-25'
 column_slug: null

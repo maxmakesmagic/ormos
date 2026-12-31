@@ -2,7 +2,6 @@
 id: mmha12gp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/07-27-the-lowdown-on-legacy
 title: The Lowdown on Legacy
 published: '2007-07-27'
 column_slug: theweekthatwas

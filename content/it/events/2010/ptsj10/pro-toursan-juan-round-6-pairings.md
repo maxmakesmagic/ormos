@@ -2,7 +2,6 @@
 id: 19md558v
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-6-pairings
 title: Pro Tour–San Juan Round 6 Pairings
 published: '2010-05-28'
 column_slug: null

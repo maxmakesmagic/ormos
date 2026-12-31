@@ -2,7 +2,6 @@
 id: f60szk2x
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/vs-guillaume-wafo-tapa
 title: '決勝: 三田村 和弥（千葉） vs. Guillaume Wafo-tapa（フランス）'
 published: null
 column_slug: null

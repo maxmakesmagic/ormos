@@ -2,7 +2,6 @@
 id: n1c903mw
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-5-results
 title: Round 5 Results
 published: '2018-07-05'
 column_slug: null

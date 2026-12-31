@@ -2,7 +2,6 @@
 id: fhyae02k
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/03-22-magic-online-hosts-invasion-block-sealed-deck-tournament
 title: Magic Online hosts Invasion Block Sealed Deck Tournament
 published: '2005-03-22'
 column_slug: magiconline

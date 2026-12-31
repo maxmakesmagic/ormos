@@ -2,7 +2,6 @@
 id: 05rk446e
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-11-4-luis-scott-vargas-abzan-vs-thiago-saporito-abzan
 title: 'Round 11: (4) Luis Scott-Vargas (Abzan) vs. Thiago Saporito (Abzan)'
 published: '2016-09-03'
 column_slug: null

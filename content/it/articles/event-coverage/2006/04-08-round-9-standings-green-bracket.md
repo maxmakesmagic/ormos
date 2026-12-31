@@ -2,7 +2,6 @@
 id: 9h0nc0ay
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-9-standings-green-bracket
 title: Round 9 Standings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

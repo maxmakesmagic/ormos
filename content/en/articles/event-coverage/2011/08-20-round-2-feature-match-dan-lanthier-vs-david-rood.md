@@ -2,7 +2,6 @@
 id: kpqde8zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-2-feature-match-dan-lanthier-vs-david-rood
 title: 'Round 2: Feature Match - Dan Lanthier vs. David Rood'
 published: '2011-08-20'
 column_slug: event-coverage

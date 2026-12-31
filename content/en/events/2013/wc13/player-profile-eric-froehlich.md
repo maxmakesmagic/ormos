@@ -2,7 +2,6 @@
 id: gfxna370
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-eric-froehlich
 title: 'Player Profile: Eric Froehlich'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jc8cnv1z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-06-finals-andrew-gordon-vs-andrew-grain
 title: 'Finals: Andrew Gordon vs. Andrew Grain'
 published: '2003-10-06'
 column_slug: event-coverage

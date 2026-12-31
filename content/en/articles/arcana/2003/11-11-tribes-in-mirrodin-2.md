@@ -2,7 +2,6 @@
 id: 84a39e16
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-11-tribes-in-mirrodin-2
 title: Tribes in Mirrodin
 published: '2003-11-11'
 column_slug: arcana

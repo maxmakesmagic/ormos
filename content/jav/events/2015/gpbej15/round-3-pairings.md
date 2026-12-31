@@ -2,7 +2,6 @@
 id: 3td82phm
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-3-pairings
 title: Round 3 Pairings
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pvm333x2
 kind: event
 lang: dan
-path: /dan/events/2015/standard-daily-2015-10-22/standard-daily
 title: Standard Daily
 published: '2015-10-22'
 column_slug: null

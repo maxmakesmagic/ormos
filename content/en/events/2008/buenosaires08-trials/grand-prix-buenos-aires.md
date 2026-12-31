@@ -2,7 +2,6 @@
 id: nc6n127v
 kind: event
 lang: en
-path: /en/events/2008/buenosaires08-trials/grand-prix-buenos-aires
 title: Grand Prix – Buenos Aires
 published: null
 column_slug: null

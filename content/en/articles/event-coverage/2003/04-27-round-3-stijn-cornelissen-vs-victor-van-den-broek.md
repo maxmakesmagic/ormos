@@ -2,7 +2,6 @@
 id: 9y1mfn83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-3-stijn-cornelissen-vs-victor-van-den-broek
 title: 'Round 3: Stijn Cornelissen vs Victor van den Broek'
 published: '2003-04-27'
 column_slug: event-coverage

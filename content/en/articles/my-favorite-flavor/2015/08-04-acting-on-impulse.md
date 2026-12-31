@@ -2,7 +2,6 @@
 id: a2snyd6s
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/08-04-acting-on-impulse
 title: Acting on Impulse
 published: '2015-08-04'
 column_slug: my-favorite-flavor

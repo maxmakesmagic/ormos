@@ -2,7 +2,6 @@
 id: 51r2bet7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-round-1-bad-omens
 title: 'Round 1: Bad Omens'
 published: '2012-10-19'
 column_slug: event-coverage

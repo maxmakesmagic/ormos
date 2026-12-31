@@ -2,7 +2,6 @@
 id: vad7zwwh
 kind: event
 lang: en
-path: /en/events/2016/gppor16/heroes-villains-and-dark-horses-at-grand-prix-portland
 title: Heroes, Villains, and Dark Horses at Grand Prix Portland
 published: '2016-08-13'
 column_slug: null

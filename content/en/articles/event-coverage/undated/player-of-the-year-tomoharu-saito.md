@@ -2,7 +2,6 @@
 id: fqctwmc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-of-the-year-tomoharu-saito
 title: 'Player of the Year: Tomoharu Saito'
 published: null
 column_slug: event-coverage

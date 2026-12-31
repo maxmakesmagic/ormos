@@ -2,7 +2,6 @@
 id: 8bvhj9ts
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-30-2014-world-championship-competitors-willy-edel
 title: '2014 World Championship Competitors: Willy Edel'
 published: '2014-10-30'
 column_slug: feature

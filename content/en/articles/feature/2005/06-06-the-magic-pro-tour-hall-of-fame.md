@@ -2,7 +2,6 @@
 id: a7afg250
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-06-the-magic-pro-tour-hall-of-fame
 title: The Magic Pro Tour Hall of Fame
 published: '2005-06-06'
 column_slug: feature

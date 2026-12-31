@@ -2,7 +2,6 @@
 id: e3cvy7ky
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-commander-results
 title: 'Magic Online Community Cup: Commander Results'
 published: '2010-06-10'
 column_slug: null

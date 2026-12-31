@@ -2,7 +2,6 @@
 id: v8tq3mnz
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/the-more-things-change
 title: The More Things Change…
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jedzw5wm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/07-12-a-launchpad-for-m12-limited
 title: A Launchpad for M12 Limited
 published: '2011-07-12'
 column_slug: limitedinformation

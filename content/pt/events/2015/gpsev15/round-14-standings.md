@@ -2,7 +2,6 @@
 id: wcqpzgr1
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-02-16'
 column_slug: null

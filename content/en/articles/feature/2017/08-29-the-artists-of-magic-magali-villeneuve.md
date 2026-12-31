@@ -2,7 +2,6 @@
 id: vsgetx3b
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-29-the-artists-of-magic-magali-villeneuve
 title: 'The Artists of Magic: Magali Villeneuve'
 published: '2017-08-29'
 column_slug: feature

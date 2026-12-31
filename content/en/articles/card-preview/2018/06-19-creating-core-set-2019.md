@@ -2,7 +2,6 @@
 id: 6g2bs7p9
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-19-creating-core-set-2019
 title: Creating Core Set 2019
 published: '2018-06-19'
 column_slug: card-preview

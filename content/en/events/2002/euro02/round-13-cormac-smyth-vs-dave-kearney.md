@@ -2,7 +2,6 @@
 id: 3gc4yah5
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-13-cormac-smyth-vs-dave-kearney
 title: 'Round 13: Cormac Smyth vs. Dave Kearney'
 published: null
 column_slug: null

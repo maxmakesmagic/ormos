@@ -2,7 +2,6 @@
 id: 00xmm8nw
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-20-explanation-of-september-20-2010-b-r-changes
 title: Explanation of September 20, 2010 B&R Changes
 published: '2010-09-20'
 column_slug: feature

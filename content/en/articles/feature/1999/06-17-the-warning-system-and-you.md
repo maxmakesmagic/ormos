@@ -2,7 +2,6 @@
 id: 142gwfq2
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-17-the-warning-system-and-you
 title: The Warning System and You
 published: '1999-06-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cdkjcw79
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-duels-faq
 title: Magic Duels FAQ
 published: null
 column_slug: uncategorised

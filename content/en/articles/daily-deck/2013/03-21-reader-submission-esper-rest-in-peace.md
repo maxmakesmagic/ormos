@@ -2,7 +2,6 @@
 id: nkasq1rn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-21-reader-submission-esper-rest-in-peace
 title: 'Reader Submission: Esper Rest in Peace'
 published: '2013-03-21'
 column_slug: daily-deck

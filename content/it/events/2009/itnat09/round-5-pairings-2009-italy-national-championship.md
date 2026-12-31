@@ -2,7 +2,6 @@
 id: xn66yxyv
 kind: event
 lang: it
-path: /it/events/2009/itnat09/round-5-pairings-2009-italy-national-championship
 title: Round 5 Pairings 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ss3rdyyd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-semifinal-diego-ostrovich-vs-zvi-mowshowitz
 title: 'Semifinal: Diego Ostrovich vs. Zvi Mowshowitz'
 published: '2003-01-05'
 column_slug: event-coverage

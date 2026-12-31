@@ -2,7 +2,6 @@
 id: b590sbmq
 kind: event
 lang: en
-path: /en/events/2006/playersclub/pro-players-club-guidelines-and-procedures
 title: Pro Players Club Guidelines and Procedures
 published: null
 column_slug: null

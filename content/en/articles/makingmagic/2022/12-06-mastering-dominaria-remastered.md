@@ -2,7 +2,6 @@
 id: h6p35kjd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/12-06-mastering-dominaria-remastered
 title: Mastering Dominaria Remastered
 published: '2022-12-06'
 column_slug: makingmagic

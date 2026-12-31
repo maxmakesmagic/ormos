@@ -2,7 +2,6 @@
 id: k7epxgbj
 kind: event
 lang: en
-path: /en/events/2006/worlds06/decklists-the-top-2-team-decks
 title: 'Decklists: The Top 2 Team Decks'
 published: null
 column_slug: null

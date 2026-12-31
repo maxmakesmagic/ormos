@@ -2,7 +2,6 @@
 id: e1j02fcd
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/02-20-wallpaper-of-the-week-prerelease-promo-fathom-mage
 title: 'Wallpaper of the Week: Prerelease Promo Fathom Mage'
 published: '2013-02-20'
 column_slug: wallpapers

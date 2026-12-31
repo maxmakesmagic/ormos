@@ -2,7 +2,6 @@
 id: 1y633rnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-draft-1-pods
 title: Draft 1 Pods
 published: '2003-05-01'
 column_slug: event-coverage

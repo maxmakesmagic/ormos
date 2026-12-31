@@ -2,7 +2,6 @@
 id: 15qpjbdv
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

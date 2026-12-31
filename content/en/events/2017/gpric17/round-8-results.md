@@ -2,7 +2,6 @@
 id: xahgq9bk
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-05-06'
 column_slug: null

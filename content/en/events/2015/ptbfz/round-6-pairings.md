@@ -2,7 +2,6 @@
 id: 7v15cs9a
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-10-16'
 column_slug: null

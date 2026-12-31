@@ -2,7 +2,6 @@
 id: c3bsadkw
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-2-standings
 title: GROUP 1, ROUND 2 STANDINGS
 published: '2014-12-13'
 column_slug: null

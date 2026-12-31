@@ -2,7 +2,6 @@
 id: r5qwzk0e
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-07-five-ways-to-metagame-your-deck
 title: Five Ways to Metagame Your Deck
 published: '2014-01-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tnawexc6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-13-standard-daily-68748809
 title: 'Standard Daily #68748809'
 published: '2009-11-13'
 column_slug: magic-online-results

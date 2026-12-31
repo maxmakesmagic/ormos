@@ -2,7 +2,6 @@
 id: xjp8yc8j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/02-08-limited-pointing-ii
 title: Limited Pointing II
 published: '2002-02-08'
 column_slug: latestdevelopments

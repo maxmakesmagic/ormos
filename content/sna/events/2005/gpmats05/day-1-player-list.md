@@ -2,7 +2,6 @@
 id: dmb529my
 kind: event
 lang: sna
-path: /sna/events/2005/gpmats05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

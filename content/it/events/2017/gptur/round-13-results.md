@@ -2,7 +2,6 @@
 id: 48emmevh
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qhn5hy6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-11-andrew-grain-vs-anatoli-lightfoot
 title: 'Round 11: Andrew Grain vs Anatoli Lightfoot'
 published: '2003-10-05'
 column_slug: event-coverage

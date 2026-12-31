@@ -2,7 +2,6 @@
 id: e933fam4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/11-20-cunning-reanimator
 title: Cunning Reanimator
 published: '2008-11-20'
 column_slug: buildingonabudget

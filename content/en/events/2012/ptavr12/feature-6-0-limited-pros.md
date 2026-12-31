@@ -2,7 +2,6 @@
 id: 18k2d1ds
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-6-0-limited-pros
 title: 'Feature: 6-0 Limited Pros'
 published: '2012-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j77cns15
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-9-results
 title: Round 9 Results
 published: '2007-10-19'
 column_slug: event-coverage

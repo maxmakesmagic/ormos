@@ -2,7 +2,6 @@
 id: yg61553k
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2014-11-06-0/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1hq5q8jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-video-feature-matches-day-one-and-two
 title: 'Video Feature Matches: Day One and Two'
 published: '2012-08-17'
 column_slug: event-coverage

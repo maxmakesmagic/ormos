@@ -2,7 +2,6 @@
 id: 6hb903ap
 kind: event
 lang: es
-path: /es/events/2007/ptval07/ronda-10-makihito-mihara-jpn-vs-emilio-lopez-esp
 title: 'Ronda 10: Makihito Mihara (JPN) vs Emilio López (ESP)'
 published: null
 column_slug: null

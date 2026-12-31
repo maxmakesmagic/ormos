@@ -2,7 +2,6 @@
 id: qjk10wxf
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-2-pairings
 title: 'Grand Prix Minneapolis: Round 2 Pairings'
 published: '2009-11-14'
 column_slug: null

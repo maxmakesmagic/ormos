@@ -2,7 +2,6 @@
 id: 0j6hgg2e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/03-29-deck-swap
 title: Deck Swap
 published: '2011-03-29'
 column_slug: seriousfun

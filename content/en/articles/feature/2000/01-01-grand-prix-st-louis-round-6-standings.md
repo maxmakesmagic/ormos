@@ -2,7 +2,6 @@
 id: n79h4wtr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-6-standings
 title: Grand Prix St. Louis Round 6 Standings
 published: '2000-01-01'
 column_slug: feature

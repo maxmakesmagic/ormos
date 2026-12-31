@@ -2,7 +2,6 @@
 id: bb6bv8vt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-deck-tech-next-level-blue-with-brad-sheppard
 title: 'Deck Tech: Next Level Blue with Brad Sheppard'
 published: '2011-09-02'
 column_slug: event-coverage

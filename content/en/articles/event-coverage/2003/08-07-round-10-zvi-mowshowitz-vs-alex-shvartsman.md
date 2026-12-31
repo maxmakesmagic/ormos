@@ -2,7 +2,6 @@
 id: peayjnyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-10-zvi-mowshowitz-vs-alex-shvartsman
 title: 'Round 10: Zvi Mowshowitz vs. Alex Shvartsman'
 published: '2003-08-07'
 column_slug: event-coverage

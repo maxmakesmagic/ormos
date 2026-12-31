@@ -2,7 +2,6 @@
 id: ddhndckv
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-22-magic-online-announcements-may-22-2018
 title: Magic Online Announcements, May 22, 2018
 published: '2018-05-22'
 column_slug: magiconline

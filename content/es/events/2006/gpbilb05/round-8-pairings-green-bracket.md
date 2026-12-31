@@ -2,7 +2,6 @@
 id: 6f4gqk15
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-8-pairings-green-bracket
 title: Round 8 Pairings (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hfnhz4cm
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-21-us-nationals-2004
 title: US Nationals 2004
 published: '2004-06-21'
 column_slug: arcana

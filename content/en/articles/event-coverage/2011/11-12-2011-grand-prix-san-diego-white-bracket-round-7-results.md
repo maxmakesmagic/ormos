@@ -2,7 +2,6 @@
 id: nzhf2y50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-white-bracket-round-7-results
 title: 2011 Grand Prix San Diego White Bracket Round 7 Results
 published: '2011-11-12'
 column_slug: event-coverage

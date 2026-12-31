@@ -2,7 +2,6 @@
 id: 2qnf67dn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/10-17-delayed-imminence
 title: Delayed Imminence
 published: '2006-10-17'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: fyytackq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-brian-davis-usa-vs-darwin-kastle-usa
 title: 'Round 12 Feature Match: Brian Davis (USA) vs. Darwin Kastle (USA)'
 published: null
 column_slug: event-coverage

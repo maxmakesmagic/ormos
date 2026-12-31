@@ -2,7 +2,6 @@
 id: f8ndnk06
 kind: event
 lang: en
-path: /en/events/2018/pt25a/standard-deck-tech-reservoir-storm
 title: 'Standard Deck Tech: Reservoir Storm'
 published: '2018-08-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9s0p3pez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-decks-draften-und-spielen
 title: 'Semifinals decks: Draften Und Spielen'
 published: '2000-01-01'
 column_slug: event-coverage

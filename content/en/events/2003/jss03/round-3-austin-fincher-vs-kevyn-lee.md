@@ -2,7 +2,6 @@
 id: 1xwdt4h0
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-3-austin-fincher-vs-kevyn-lee
 title: 'Round 3: Austin Fincher vs. Kevyn Lee'
 published: null
 column_slug: null

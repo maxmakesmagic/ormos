@@ -2,7 +2,6 @@
 id: 6rh8cqe8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-13-8-0-players-of-grand-prix-birmingham-standard
 title: 8-0 Players of Grand Prix Birmingham (Standard)
 published: '2018-05-13'
 column_slug: event-coverage

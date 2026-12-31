@@ -2,7 +2,6 @@
 id: 5styywnr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-9-roc-herms-vs
 title: 'ラウンド 9: Roc Herms vs. 吉川祐輔'
 published: '2003-05-09'
 column_slug: event-coverage

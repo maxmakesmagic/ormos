@@ -2,7 +2,6 @@
 id: r07k2xhv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/03-29-in-the-strixhaven-part-1
 title: In the Strixhaven, Part 1
 published: '2021-03-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 43r6735n
 kind: event
 lang: en
-path: /en/events/2015/gpind15/day-2-archetype-breakdown
 title: Day 2 Archetype Breakdown
 published: '2015-11-01'
 column_slug: null

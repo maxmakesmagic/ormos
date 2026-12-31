@@ -2,7 +2,6 @@
 id: dhfcd39g
 kind: article
 lang: en
-path: /en/articles/announcements/2024/03-27-where-to-play-outlaws-of-thunder-junction-for-fun-and-promo-cards
 title: Where to Play Outlaws of Thunder Junction for Fun and Promo Cards
 published: '2024-03-27'
 column_slug: announcements

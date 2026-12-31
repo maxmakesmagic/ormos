@@ -2,7 +2,6 @@
 id: 3c9fck11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-top-8-profile-ken-krouner
 title: 'Top 8 Profile: Ken Krouner'
 published: '2002-08-17'
 column_slug: event-coverage

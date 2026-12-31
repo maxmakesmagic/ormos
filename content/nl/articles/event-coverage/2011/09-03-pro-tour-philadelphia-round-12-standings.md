@@ -2,7 +2,6 @@
 id: rgkemj38
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-12-standings
 title: Pro Tour Philadelphia Round 12 Standings
 published: '2011-09-03'
 column_slug: event-coverage

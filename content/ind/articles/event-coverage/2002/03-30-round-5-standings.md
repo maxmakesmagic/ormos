@@ -2,7 +2,6 @@
 id: zd9cr7ex
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-5-standings
 title: Round 5 Standings
 published: '2002-03-30'
 column_slug: event-coverage

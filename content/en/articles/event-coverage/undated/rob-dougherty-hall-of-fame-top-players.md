@@ -2,7 +2,6 @@
 id: 03dax9ar
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rob-dougherty-hall-of-fame-top-players
 title: ROB DOUGHERTY - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

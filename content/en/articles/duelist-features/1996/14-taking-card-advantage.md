@@ -2,7 +2,6 @@
 id: 0884e95f
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/14-taking-card-advantage
 title: 'Taking Card Advantage: Moving Past the Luck of the Draw'
 published: '1996'
 column_slug: duelist-features

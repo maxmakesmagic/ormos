@@ -2,7 +2,6 @@
 id: tk9xd8x0
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/quick-question-1-who-coaches-which-format-and-why
 title: 'Quick Question #1: Who coaches which format and why?'
 published: '2015-12-12'
 column_slug: null

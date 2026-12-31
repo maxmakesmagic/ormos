@@ -2,7 +2,6 @@
 id: th1vecbz
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/10-19-magic-online-announcements-october-19-2021
 title: Magic Online Announcements, October 19, 2021
 published: '2021-10-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 9wgbmqsx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-13-standard-jeskai-mentor
 title: Standard Jeskai Mentor
 published: '2015-11-13'
 column_slug: daily-deck

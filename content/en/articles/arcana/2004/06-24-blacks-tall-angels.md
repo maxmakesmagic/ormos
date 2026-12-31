@@ -2,7 +2,6 @@
 id: 4pgvr9ak
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-24-blacks-tall-angels
 title: Black's Tall Angels
 published: '2004-06-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: m6yfbpm8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/10-18-elegance-58
 title: Elegance
 published: '2004-10-18'
 column_slug: makingmagic

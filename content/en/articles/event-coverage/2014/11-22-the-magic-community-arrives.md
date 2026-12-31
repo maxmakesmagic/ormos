@@ -2,7 +2,6 @@
 id: nnh0fg4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-22-the-magic-community-arrives
 title: THE MAGIC COMMUNITY ARRIVES
 published: '2014-11-22'
 column_slug: event-coverage

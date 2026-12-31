@@ -2,7 +2,6 @@
 id: mp23s1ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-11-nicolai-herzog-vs-olle-rade
 title: 'Round 11: Nicolai Herzog vs. Olle Råde'
 published: '2002-06-29'
 column_slug: event-coverage

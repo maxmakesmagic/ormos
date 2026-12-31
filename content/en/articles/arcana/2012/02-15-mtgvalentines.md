@@ -2,7 +2,6 @@
 id: 2gywxhgc
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-15-mtgvalentines
 title: '#mtgvalentines'
 published: '2012-02-15'
 column_slug: arcana

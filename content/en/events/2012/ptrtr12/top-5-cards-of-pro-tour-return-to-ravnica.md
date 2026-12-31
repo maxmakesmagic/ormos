@@ -2,7 +2,6 @@
 id: 1twxskg3
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/top-5-cards-of-pro-tour-return-to-ravnica
 title: Top 5 Cards of Pro Tour Return to Ravnica
 published: '2012-10-21'
 column_slug: null

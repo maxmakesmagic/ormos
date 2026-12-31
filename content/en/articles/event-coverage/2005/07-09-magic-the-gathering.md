@@ -2,7 +2,6 @@
 id: 8b1wgp74
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2005-07-09'
 column_slug: event-coverage

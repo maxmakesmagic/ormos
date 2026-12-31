@@ -2,7 +2,6 @@
 id: 56fas05q
 kind: deck
 lang: en
-path: /en/decks/5th16th-decklists-of-grand-prix-madrid-2018-56fas05q
 title: 5th–16th Decklists of Grand Prix Madrid 2018
 published: 2018-03-11
 event_code: null

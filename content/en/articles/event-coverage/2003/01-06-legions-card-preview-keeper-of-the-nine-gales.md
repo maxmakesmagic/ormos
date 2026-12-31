@@ -2,7 +2,6 @@
 id: v2zv2nrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-06-legions-card-preview-keeper-of-the-nine-gales
 title: 'Legions Card Preview: Keeper of the Nine Gales'
 published: '2003-01-06'
 column_slug: event-coverage

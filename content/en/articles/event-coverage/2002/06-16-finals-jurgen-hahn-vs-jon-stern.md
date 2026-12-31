@@ -2,7 +2,6 @@
 id: 4eg87xtf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-finals-jurgen-hahn-vs-jon-stern
 title: 'Finals: Jurgen Hahn vs. Jon Stern'
 published: '2002-06-16'
 column_slug: event-coverage

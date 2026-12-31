@@ -2,7 +2,6 @@
 id: f5tz8k8n
 kind: event
 lang: fr
-path: /fr/events/2008/gpba08/quart-de-finale-olivier-ruel-vs-adrien-degaspare
 title: 'Quart de finale: Olivier Ruel vs Adrien Degaspare'
 published: null
 column_slug: null

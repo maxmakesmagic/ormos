@@ -2,7 +2,6 @@
 id: kxhp7505
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/07-01-legacy-spotlight-403062112
 title: 'Legacy Spotlight #403062112'
 published: '2012-07-01'
 column_slug: magic-online-results

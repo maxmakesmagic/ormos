@@ -2,7 +2,6 @@
 id: xg3dbzx7
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-deck-tech-tezzeret-with-guillaume-matignon
 title: 'Video Deck Tech: Tezzeret with Guillaume Matignon'
 published: '2011-02-10'
 column_slug: null

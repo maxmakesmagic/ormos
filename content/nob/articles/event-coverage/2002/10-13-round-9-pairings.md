@@ -2,7 +2,6 @@
 id: kt068vhe
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-9-pairings
 title: Round 9 Pairings
 published: '2002-10-13'
 column_slug: event-coverage

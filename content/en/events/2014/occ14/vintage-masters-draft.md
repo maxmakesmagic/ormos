@@ -2,7 +2,6 @@
 id: 0mpkjfm9
 kind: event
 lang: en
-path: /en/events/2014/occ14/vintage-masters-draft
 title: VINTAGE MASTERS DRAFT
 published: '2014-09-12'
 column_slug: null

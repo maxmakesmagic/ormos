@@ -2,7 +2,6 @@
 id: v5bea2q4
 kind: event
 lang: en
-path: /en/events/2003/gppit03/finals-draft-illuminati-vs-prodigy
 title: 'Finals Draft: Illuminati vs. Prodigy'
 published: null
 column_slug: null

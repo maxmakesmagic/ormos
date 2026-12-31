@@ -2,7 +2,6 @@
 id: zhf9heam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-third-fourth-playoff-match-shuuhei-nakamura-vs-shunsuke-kamei
 title: 'Third/Fourth Playoff Match: Shuuhei Nakamura vs. Shunsuke Kamei'
 published: '2004-06-12'
 column_slug: event-coverage

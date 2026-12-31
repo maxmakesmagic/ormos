@@ -2,7 +2,6 @@
 id: fd7p24xe
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

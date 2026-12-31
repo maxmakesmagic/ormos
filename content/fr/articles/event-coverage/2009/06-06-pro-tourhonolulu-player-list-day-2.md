@@ -2,7 +2,6 @@
 id: dp23k7t0
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2009/06-06-pro-tourhonolulu-player-list-day-2
 title: 'Pro Tour–Honolulu Player List: Day 2'
 published: '2009-06-06'
 column_slug: event-coverage

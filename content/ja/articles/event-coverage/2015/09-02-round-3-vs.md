@@ -2,7 +2,6 @@
 id: wjc6gzc2
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-3-vs
 title: 'Round 3: 堂山剛志 vs. 長尾計'
 published: '2015-09-02'
 column_slug: event-coverage

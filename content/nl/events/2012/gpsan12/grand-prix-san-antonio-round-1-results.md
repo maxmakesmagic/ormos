@@ -2,7 +2,6 @@
 id: gh3pscyz
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-1-results
 title: Grand Prix San Antonio Round 1 Results
 published: '2012-11-24'
 column_slug: null

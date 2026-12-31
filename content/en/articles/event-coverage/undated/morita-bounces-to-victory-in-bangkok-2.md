@@ -2,7 +2,6 @@
 id: 4vg5jrat
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/morita-bounces-to-victory-in-bangkok-2
 title: Morita Bounces to Victory in Bangkok!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2rjh1sc3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-17-pro-tour-san-diego-and-the-magic-invitational
 title: Pro Tour - San Diego and the Magic Invitational
 published: '2004-05-17'
 column_slug: arcana

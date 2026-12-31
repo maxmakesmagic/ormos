@@ -2,7 +2,6 @@
 id: vx170f05
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-10-18'
 column_slug: null

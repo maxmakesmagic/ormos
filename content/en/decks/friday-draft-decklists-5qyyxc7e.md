@@ -2,7 +2,6 @@
 id: 5qyyxc7e
 kind: deck
 lang: en
-path: /en/decks/friday-draft-decklists-5qyyxc7e
 title: Friday Draft Decklists
 published: 2018-03-02
 event_code: null

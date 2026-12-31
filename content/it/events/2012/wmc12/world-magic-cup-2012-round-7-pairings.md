@@ -2,7 +2,6 @@
 id: wqamyx8e
 kind: event
 lang: it
-path: /it/events/2012/wmc12/world-magic-cup-2012-round-7-pairings
 title: World Magic Cup 2012 Round 7 Pairings
 published: '2012-08-17'
 column_slug: null

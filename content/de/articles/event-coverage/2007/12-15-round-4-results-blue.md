@@ -2,7 +2,6 @@
 id: nvv31pbs
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-4-results-blue
 title: Round 4 Results (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

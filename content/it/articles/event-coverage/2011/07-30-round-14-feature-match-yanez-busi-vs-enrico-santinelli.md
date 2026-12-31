@@ -2,7 +2,6 @@
 id: szh1sx91
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-30-round-14-feature-match-yanez-busi-vs-enrico-santinelli
 title: 'Round 14: Feature Match – Yanez Busi vs. Enrico Santinelli'
 published: '2011-07-30'
 column_slug: event-coverage

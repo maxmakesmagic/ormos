@@ -2,7 +2,6 @@
 id: 0f88sfj4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/10-09-crashing-in
 title: Crashing In
 published: '2008-10-09'
 column_slug: buildingonabudget

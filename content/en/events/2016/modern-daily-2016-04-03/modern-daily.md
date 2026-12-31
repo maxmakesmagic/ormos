@@ -2,7 +2,6 @@
 id: qbewv68s
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-04-03/modern-daily
 title: Modern Daily
 published: '2016-04-03'
 column_slug: null

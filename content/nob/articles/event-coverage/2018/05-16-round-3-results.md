@@ -2,7 +2,6 @@
 id: 78k7484x
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/05-16-round-3-results
 title: Round 3 Results
 published: '2018-05-16'
 column_slug: event-coverage

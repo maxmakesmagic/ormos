@@ -2,7 +2,6 @@
 id: x4xk81fz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/05-30-sealed-2-ths-boosters-2-bng-boosters-2-jou-boosters-champs-714322014
 title: 'Sealed 2 THS boosters, 2 BNG boosters, 2 JOU boosters Champs #714322014'
 published: '2014-05-30'
 column_slug: magic-online-results

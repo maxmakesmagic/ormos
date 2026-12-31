@@ -2,7 +2,6 @@
 id: 7xag3n82
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-25-worldwake-tokens
 title: Worldwake Tokens
 published: '2010-01-25'
 column_slug: arcana

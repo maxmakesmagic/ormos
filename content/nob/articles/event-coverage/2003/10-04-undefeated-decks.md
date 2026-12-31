@@ -2,7 +2,6 @@
 id: 82smhq1c
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-04-undefeated-decks
 title: Undefeated Decks
 published: '2003-10-04'
 column_slug: event-coverage

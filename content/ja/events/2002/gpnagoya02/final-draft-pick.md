@@ -2,7 +2,6 @@
 id: 3y825qjh
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/final-draft-pick
 title: Final Draft Pick
 published: null
 column_slug: null

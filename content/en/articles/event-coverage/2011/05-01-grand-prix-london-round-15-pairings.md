@@ -2,7 +2,6 @@
 id: 9ccfj2d4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-15-pairings
 title: Grand Prix London Round 15 Pairings
 published: '2011-05-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g9n4e94y
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-26-stronghold-precon-project
 title: Stronghold Precon Project
 published: '2009-02-26'
 column_slug: arcana

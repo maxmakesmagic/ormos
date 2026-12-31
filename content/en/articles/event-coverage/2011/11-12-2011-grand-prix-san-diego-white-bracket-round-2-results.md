@@ -2,7 +2,6 @@
 id: 7vza75as
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-white-bracket-round-2-results
 title: 2011 Grand Prix San Diego White Bracket Round 2 Results
 published: '2011-11-12'
 column_slug: event-coverage

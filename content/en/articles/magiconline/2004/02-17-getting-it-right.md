@@ -2,7 +2,6 @@
 id: agj83kv5
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/02-17-getting-it-right
 title: Getting it Right
 published: '2004-02-17'
 column_slug: magiconline

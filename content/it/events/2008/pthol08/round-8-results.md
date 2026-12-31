@@ -2,7 +2,6 @@
 id: jywjs7pn
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

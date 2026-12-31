@@ -2,7 +2,6 @@
 id: r1kf84vp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/05-16-taking-aim-at-tempo
 title: Taking Aim at Tempo
 published: '2006-05-16'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: bh6rb48a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-5-feature-match-mike-emmert-crossroad-games-standish-me-vs-mike-mcgee
 title: 'Round 5 Feature Match: Mike Emmert (Crossroad Games, Standish. ME) vs. Mike
   McGee (TOGIT, NJ)'
 published: '2003-07-18'

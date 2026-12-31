@@ -2,7 +2,6 @@
 id: fwgeyr0e
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-5-standings
 title: Round 5 Standings
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hcc0ae7r
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-30-april-through-june-fnm-promo-update
 title: April through June FNM Promo Update
 published: '2015-03-30'
 column_slug: arcana

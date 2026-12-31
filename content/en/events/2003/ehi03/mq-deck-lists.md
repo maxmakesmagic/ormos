@@ -2,7 +2,6 @@
 id: cwp335jn
 kind: event
 lang: en
-path: /en/events/2003/ehi03/mq-deck-lists
 title: MQ Deck Lists
 published: null
 column_slug: null

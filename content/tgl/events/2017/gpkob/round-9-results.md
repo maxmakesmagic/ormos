@@ -2,7 +2,6 @@
 id: pmb2x5yg
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-05-27'
 column_slug: null

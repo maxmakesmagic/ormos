@@ -2,7 +2,6 @@
 id: kc2xew88
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/04-01-card-of-the-day-april-2009
 title: Card of the Day - April, 2009
 published: '2009-04-01'
 column_slug: cardoftheday

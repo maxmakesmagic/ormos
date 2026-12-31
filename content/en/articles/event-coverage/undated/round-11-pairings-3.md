@@ -2,7 +2,6 @@
 id: 6qt8440f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-pairings-3
 title: Round 11 Pairings
 published: null
 column_slug: event-coverage

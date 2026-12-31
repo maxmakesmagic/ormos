@@ -2,7 +2,6 @@
 id: v4pg6svd
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2019-05-22/vintage-challenge
 title: Vintage Challenge
 published: '2019-05-22'
 column_slug: null

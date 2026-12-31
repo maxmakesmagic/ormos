@@ -2,7 +2,6 @@
 id: 8zzpkbxb
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/the-story-of-darian-and-andrew-rangitsch
 title: The Story of Darian and Andrew Rangitsch
 published: '2016-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z6e0t88z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-feature-your-move-games-vs-car-acrobatic-team
 title: 'Draft 4 Feature: Your Move Games vs. Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

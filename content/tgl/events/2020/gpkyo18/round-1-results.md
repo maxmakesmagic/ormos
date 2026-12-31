@@ -2,7 +2,6 @@
 id: fpx3y3rf
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-1-results
 title: Round 1 Results
 published: '2018-03-15'
 column_slug: null

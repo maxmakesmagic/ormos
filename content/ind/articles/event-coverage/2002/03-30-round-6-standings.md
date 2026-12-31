@@ -2,7 +2,6 @@
 id: vp5e57vg
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-6-standings
 title: Round 6 Standings
 published: '2002-03-30'
 column_slug: event-coverage

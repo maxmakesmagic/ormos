@@ -2,7 +2,6 @@
 id: 71hv6ax4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/01-31-building-blocks-with-torment
 title: Building Blocks with Torment
 published: '2002-01-31'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 6834qp4k
 kind: event
 lang: swe
-path: /swe/events/2006/gpsyd06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

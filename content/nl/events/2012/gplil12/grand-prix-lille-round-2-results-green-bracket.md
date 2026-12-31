@@ -2,7 +2,6 @@
 id: 4fhs97j9
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-2-results-green-bracket
 title: Grand Prix Lille Round 2 Results Green Bracket
 published: '2012-03-03'
 column_slug: null

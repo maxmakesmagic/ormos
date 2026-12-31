@@ -2,7 +2,6 @@
 id: sp16q8av
 kind: article
 lang: en
-path: /en/articles/decks/2015/03-08-daniel-oppliger-grand-prix-liverpool-2014-top-8
 title: DANIEL OPPLIGER - GRAND PRIX LIVERPOOL 2014 TOP 8
 published: '2015-03-08'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: vbyqbej1
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-03-05/modern-constructed-league
 title: Modern Constructed League
 published: '2016-03-05'
 column_slug: null

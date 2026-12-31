@@ -2,7 +2,6 @@
 id: bnd5cwad
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/05-03-the-geists-of-christmas-past-and-present
 title: The Geists of Christmas Past and Present
 published: '2012-05-03'
 column_slug: top-decks

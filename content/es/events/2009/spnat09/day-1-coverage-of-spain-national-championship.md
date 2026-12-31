@@ -2,7 +2,6 @@
 id: 399ga86g
 kind: event
 lang: es
-path: /es/events/2009/spnat09/day-1-coverage-of-spain-national-championship
 title: Day 1 Coverage of Spain National Championship
 published: '2009-07-17'
 column_slug: null

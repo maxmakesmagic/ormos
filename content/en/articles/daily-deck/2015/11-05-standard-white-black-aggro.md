@@ -2,7 +2,6 @@
 id: pms0xwgp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-05-standard-white-black-aggro
 title: Standard White-Black Aggro
 published: '2015-11-05'
 column_slug: daily-deck

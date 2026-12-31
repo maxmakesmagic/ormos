@@ -2,7 +2,6 @@
 id: h82q889b
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-6-andrew-lai-vs-ben-seck
 title: 'Round 6: Andrew Lai vs. Ben Seck'
 published: null
 column_slug: null

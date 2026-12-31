@@ -2,7 +2,6 @@
 id: aex3svxk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-27-a-dramatic-entrance
 title: A Dramatic Entrance
 published: '2009-02-27'
 column_slug: daily-deck

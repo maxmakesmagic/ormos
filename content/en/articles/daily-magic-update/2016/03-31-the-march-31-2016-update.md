@@ -2,7 +2,6 @@
 id: m3ygpyg4
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-31-the-march-31-2016-update
 title: The March 31, 2016 Update
 published: '2016-03-31'
 column_slug: daily-magic-update

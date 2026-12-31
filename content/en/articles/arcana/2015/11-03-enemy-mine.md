@@ -2,7 +2,6 @@
 id: g37f38gy
 kind: article
 lang: en
-path: /en/articles/arcana/2015/11-03-enemy-mine
 title: Enemy Mine
 published: '2015-11-03'
 column_slug: arcana

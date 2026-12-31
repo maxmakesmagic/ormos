@@ -2,7 +2,6 @@
 id: j5hjq9sa
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/03-13-the-yang-of-timmy
 title: The Yang of Timmy
 published: '2009-03-13'
 column_slug: latestdevelopments

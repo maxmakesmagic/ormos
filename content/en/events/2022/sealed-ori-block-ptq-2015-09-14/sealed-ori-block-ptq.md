@@ -2,7 +2,6 @@
 id: xq5saws5
 kind: event
 lang: en
-path: /en/events/2022/sealed-ori-block-ptq-2015-09-14/sealed-ori-block-ptq
 title: Sealed ORI Block PTQ
 published: '2015-09-14'
 column_slug: null

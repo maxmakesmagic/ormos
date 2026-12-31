@@ -2,7 +2,6 @@
 id: eap85nar
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-top-8-team-constructed-decks
 title: TOP 8 TEAM CONSTRUCTED DECKS
 published: '2012-08-18'
 column_slug: organized-play

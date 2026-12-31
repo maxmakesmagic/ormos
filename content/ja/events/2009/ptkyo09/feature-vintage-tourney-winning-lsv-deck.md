@@ -2,7 +2,6 @@
 id: m9g6w39b
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/feature-vintage-tourney-winning-lsv-deck
 title: 'Feature: Vintage Tourney Winning "LSV" Deck'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rm0vqs3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-3-standings
 title: Round 3 Standings
 published: '2002-06-14'
 column_slug: event-coverage

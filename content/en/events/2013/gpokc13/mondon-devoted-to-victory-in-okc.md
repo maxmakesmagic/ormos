@@ -2,7 +2,6 @@
 id: j380dyks
 kind: event
 lang: en
-path: /en/events/2013/gpokc13/mondon-devoted-to-victory-in-okc
 title: Mondon Devoted to Victory in OKC
 published: '2013-10-05'
 column_slug: null

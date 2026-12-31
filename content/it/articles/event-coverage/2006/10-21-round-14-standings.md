@@ -2,7 +2,6 @@
 id: 97cfczrm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-21-round-14-standings
 title: Round 14 Standings
 published: '2006-10-21'
 column_slug: event-coverage

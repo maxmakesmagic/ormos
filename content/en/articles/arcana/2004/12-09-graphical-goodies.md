@@ -2,7 +2,6 @@
 id: 7p2ppsb8
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-09-graphical-goodies
 title: Graphical Goodies
 published: '2004-12-09'
 column_slug: arcana

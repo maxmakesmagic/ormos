@@ -2,7 +2,6 @@
 id: xjg8j7y6
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/quick-questions-2-whats-your-favorite-uncommon-in-fate-reforged-limited
 title: 'QUICK QUESTIONS #2 - “What’s your favorite uncommon in Fate Reforged Limited?”'
 published: '2015-01-31'
 column_slug: null

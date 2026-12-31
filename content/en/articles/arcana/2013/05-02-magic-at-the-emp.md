@@ -2,7 +2,6 @@
 id: scn28nm3
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-02-magic-at-the-emp
 title: Magic at the EMP
 published: '2013-05-02'
 column_slug: arcana

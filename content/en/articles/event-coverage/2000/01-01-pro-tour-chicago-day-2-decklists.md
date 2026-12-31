@@ -2,7 +2,6 @@
 id: vkhnb4c8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-day-2-decklists
 title: Pro Tour Chicago Day 2 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

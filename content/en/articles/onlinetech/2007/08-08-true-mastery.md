@@ -2,7 +2,6 @@
 id: 13nvb4bj
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/08-08-true-mastery
 title: True Mastery
 published: '2007-08-08'
 column_slug: onlinetech

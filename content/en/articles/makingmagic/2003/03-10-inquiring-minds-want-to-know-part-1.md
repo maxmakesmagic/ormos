@@ -2,7 +2,6 @@
 id: znjxw76n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/03-10-inquiring-minds-want-to-know-part-1
 title: Inquiring Minds Want to Know, Part 1
 published: '2003-03-10'
 column_slug: makingmagic

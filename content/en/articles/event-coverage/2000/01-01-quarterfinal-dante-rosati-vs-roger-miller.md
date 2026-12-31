@@ -2,7 +2,6 @@
 id: kg3ewr3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-dante-rosati-vs-roger-miller
 title: 'Quarterfinal: Dante Rosati vs. Roger Miller'
 published: '2000-01-01'
 column_slug: event-coverage

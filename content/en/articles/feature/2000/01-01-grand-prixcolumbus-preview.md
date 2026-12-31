@@ -2,7 +2,6 @@
 id: x0ygkwh6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prixcolumbus-preview
 title: "Grand Prix\x96Columbus Preview"
 published: '2000-01-01'
 column_slug: feature

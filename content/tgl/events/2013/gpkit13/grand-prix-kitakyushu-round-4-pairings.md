@@ -2,7 +2,6 @@
 id: ss4t7znc
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-4-pairings
 title: Grand Prix Kitakyushu Round 4 Pairings
 published: '2013-08-24'
 column_slug: null

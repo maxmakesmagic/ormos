@@ -2,7 +2,6 @@
 id: 2emgmwqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-11-results
 title: 'Grand-Prix Hanover: Round 11 Results'
 published: '2009-02-21'
 column_slug: event-coverage

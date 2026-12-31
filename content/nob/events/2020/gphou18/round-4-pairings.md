@@ -2,7 +2,6 @@
 id: rz1t2cz4
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-01-25'
 column_slug: null

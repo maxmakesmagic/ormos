@@ -2,7 +2,6 @@
 id: rpz2cq89
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-9-black-standings
 title: Grand Prix Paris Round 9 Black Standings
 published: '2011-02-12'
 column_slug: null

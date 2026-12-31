@@ -2,7 +2,6 @@
 id: 1wyw7fzn
 kind: event
 lang: en
-path: /en/events/2011/gpkan11/lsv-vapor-snags-a-trophy-in-kansas-city
 title: LSV Vapor Snags a Trophy in Kansas City
 published: '2011-06-19'
 column_slug: null

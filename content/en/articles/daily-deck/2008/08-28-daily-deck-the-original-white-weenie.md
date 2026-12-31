@@ -2,7 +2,6 @@
 id: 0y8k36g4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/08-28-daily-deck-the-original-white-weenie
 title: 'Daily Deck: The Original White Weenie'
 published: '2008-08-28'
 column_slug: daily-deck

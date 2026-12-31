@@ -2,7 +2,6 @@
 id: c50japbd
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-28-vote-for-the-best-prerelease
 title: Vote for the Best Prerelease
 published: '2016-09-28'
 column_slug: feature

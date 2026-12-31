@@ -2,7 +2,6 @@
 id: 7v59y7k0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-12-pairings
 title: 'Round 12: Pairings'
 published: '2006-02-19'
 column_slug: event-coverage

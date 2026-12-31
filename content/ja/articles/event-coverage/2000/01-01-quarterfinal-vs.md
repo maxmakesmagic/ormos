@@ -2,7 +2,6 @@
 id: ej30znxw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-quarterfinal-vs
 title: 'Quarterfinal: 安藤玲二 vs. 塩津龍馬'
 published: '2000-01-01'
 column_slug: event-coverage

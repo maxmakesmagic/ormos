@@ -2,7 +2,6 @@
 id: 9bstazff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-round-2-the-netherlands-vs-germany
 title: 'Team Round 2: The Netherlands vs. Germany'
 published: '2002-08-16'
 column_slug: event-coverage

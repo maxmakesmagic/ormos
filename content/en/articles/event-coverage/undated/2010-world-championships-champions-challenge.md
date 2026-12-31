@@ -2,7 +2,6 @@
 id: r5gt6v84
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-world-championships-champions-challenge
 title: 2010 World Championships Champions Challenge
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: weekae3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-pro-tour-return-to-ravnica-round-13-standings
 title: Pro Tour Return to Ravnica Round 13 Standings
 published: '2012-10-20'
 column_slug: event-coverage

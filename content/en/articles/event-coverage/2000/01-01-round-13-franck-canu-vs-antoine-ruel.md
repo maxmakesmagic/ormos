@@ -2,7 +2,6 @@
 id: vr1deh1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-franck-canu-vs-antoine-ruel
 title: 'Round 13: Franck Canu vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

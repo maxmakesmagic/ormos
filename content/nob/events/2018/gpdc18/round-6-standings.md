@@ -2,7 +2,6 @@
 id: kqkcc732
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-6-standings
 title: Round 6 Standings
 published: '2018-05-24'
 column_slug: null

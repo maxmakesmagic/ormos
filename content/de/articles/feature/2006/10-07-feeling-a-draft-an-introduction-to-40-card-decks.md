@@ -2,7 +2,6 @@
 id: c2m57nxj
 kind: article
 lang: de
-path: /de/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks
 title: 'Einen Zug spüren: Eine Einführung in 40-Karten Decks'
 published: '2006-10-07'
 column_slug: feature

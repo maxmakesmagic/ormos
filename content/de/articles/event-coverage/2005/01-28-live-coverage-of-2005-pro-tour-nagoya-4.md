@@ -2,7 +2,6 @@
 id: 4sezdbx4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-4
 title: Live Coverage of 2005 Pro Tour Nagoya
 published: '2005-01-28'
 column_slug: event-coverage

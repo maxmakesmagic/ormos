@@ -2,7 +2,6 @@
 id: 0at9cg1h
 kind: event
 lang: sna
-path: /sna/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-11-pairings
 title: 'Grand Prix Kitakyushu 2009: Round 11 Pairings'
 published: '2009-10-24'
 column_slug: null

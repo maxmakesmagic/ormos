@@ -2,7 +2,6 @@
 id: 2q6ppa9p
 kind: event
 lang: pl
-path: /pl/articles/event-coverage/2007/11-03-round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

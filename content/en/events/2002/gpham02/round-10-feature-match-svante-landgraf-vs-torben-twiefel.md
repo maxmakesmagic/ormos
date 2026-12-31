@@ -2,7 +2,6 @@
 id: qe4zzsd8
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-10-feature-match-svante-landgraf-vs-torben-twiefel
 title: 'Round 10 Feature Match: Svante Landgraf vs Torben Twiefel'
 published: null
 column_slug: null

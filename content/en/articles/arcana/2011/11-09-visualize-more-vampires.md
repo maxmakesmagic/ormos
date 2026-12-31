@@ -2,7 +2,6 @@
 id: 7s8tzsaq
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-09-visualize-more-vampires
 title: Visualize More Vampires
 published: '2011-11-09'
 column_slug: arcana

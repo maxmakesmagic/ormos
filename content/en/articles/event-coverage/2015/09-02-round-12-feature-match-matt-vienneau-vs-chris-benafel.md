@@ -2,7 +2,6 @@
 id: 0zznvseg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-feature-match-matt-vienneau-vs-chris-benafel
 title: 'Round 12 Feature Match: Matt Vienneau vs. Chris Benafel'
 published: '2015-09-02'
 column_slug: event-coverage

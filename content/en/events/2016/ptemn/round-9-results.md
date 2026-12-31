@@ -2,7 +2,6 @@
 id: hfh2ynzn
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-08-06'
 column_slug: null

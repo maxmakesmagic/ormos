@@ -2,7 +2,6 @@
 id: 5kq8zj9t
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-05-23'
 column_slug: null

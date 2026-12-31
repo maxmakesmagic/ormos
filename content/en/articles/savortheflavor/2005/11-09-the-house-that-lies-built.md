@@ -2,7 +2,6 @@
 id: 0fx71qws
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/11-09-the-house-that-lies-built
 title: The House That Lies Built
 published: '2005-11-09'
 column_slug: savortheflavor

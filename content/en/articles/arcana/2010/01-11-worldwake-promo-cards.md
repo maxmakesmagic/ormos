@@ -2,7 +2,6 @@
 id: db9w1k3n
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-11-worldwake-promo-cards
 title: Worldwake Promo Cards
 published: '2010-01-11'
 column_slug: arcana

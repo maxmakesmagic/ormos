@@ -2,7 +2,6 @@
 id: 5cc9ftwr
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-03-15'
 column_slug: null

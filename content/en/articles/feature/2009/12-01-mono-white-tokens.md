@@ -2,7 +2,6 @@
 id: rnmtg2m5
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-01-mono-white-tokens
 title: Mono-White Tokens
 published: '2009-12-01'
 column_slug: feature

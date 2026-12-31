@@ -2,7 +2,6 @@
 id: d8jksf92
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-04-playtest-slivers
 title: Playtest Slivers
 published: '2003-04-04'
 column_slug: arcana

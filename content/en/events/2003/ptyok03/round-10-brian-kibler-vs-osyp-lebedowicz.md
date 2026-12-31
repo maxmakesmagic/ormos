@@ -2,7 +2,6 @@
 id: w7cjz29y
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-10-brian-kibler-vs-osyp-lebedowicz
 title: 'Round 10: Brian Kibler vs. Osyp Lebedowicz'
 published: null
 column_slug: null

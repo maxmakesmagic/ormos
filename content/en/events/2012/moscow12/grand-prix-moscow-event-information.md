@@ -2,7 +2,6 @@
 id: k8m9jmjr
 kind: event
 lang: en
-path: /en/events/2012/moscow12/grand-prix-moscow-event-information
 title: Grand Prix Moscow Event Information
 published: null
 column_slug: null

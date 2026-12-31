@@ -2,7 +2,6 @@
 id: 7hn8vk8z
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-7-explosive-endings
 title: 'Round 7: Explosive Endings'
 published: null
 column_slug: null

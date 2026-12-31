@@ -2,7 +2,6 @@
 id: 5sv7k5dv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-4-standings
 title: Grand Prix Rimini Round 4 Standings
 published: '2013-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6y3ddjt1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/world-championship-deck-analysis-its-a-quicktime
 title: World Championship Deck Analysis - It's a Quicktime
 published: null
 column_slug: event-coverage

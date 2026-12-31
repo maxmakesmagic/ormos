@@ -2,7 +2,6 @@
 id: j3h8r234
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-05-modern-metagame-overview-and-analysis
 title: Modern Metagame Overview and Analysis
 published: '2013-08-05'
 column_slug: feature

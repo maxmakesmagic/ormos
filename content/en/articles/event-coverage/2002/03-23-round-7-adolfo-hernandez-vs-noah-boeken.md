@@ -2,7 +2,6 @@
 id: 86my8965
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-7-adolfo-hernandez-vs-noah-boeken
 title: 'Round 7: Adolfo Hernandez vs. Noah Boeken'
 published: '2002-03-23'
 column_slug: event-coverage

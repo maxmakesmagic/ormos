@@ -2,7 +2,6 @@
 id: 376ad1gc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/08-07-top-5-world-championship-storylines
 title: Top 5 World Championship Storylines
 published: '2015-08-07'
 column_slug: theweekthatwas

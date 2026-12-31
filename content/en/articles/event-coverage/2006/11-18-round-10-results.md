@@ -2,7 +2,6 @@
 id: drg75ekt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-18-round-10-results
 title: Round 10 Results
 published: '2006-11-18'
 column_slug: event-coverage

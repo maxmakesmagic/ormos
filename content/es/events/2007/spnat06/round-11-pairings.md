@@ -2,7 +2,6 @@
 id: n7q4cwvs
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

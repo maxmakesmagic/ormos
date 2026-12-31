@@ -2,7 +2,6 @@
 id: 9gg8ktag
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-5-pairings-by-player
 title: Round 5 Pairings by Player
 published: null
 column_slug: event-coverage

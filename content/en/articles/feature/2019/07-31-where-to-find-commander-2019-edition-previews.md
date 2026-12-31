@@ -2,7 +2,6 @@
 id: cv91f8ys
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-31-where-to-find-commander-2019-edition-previews
 title: Where to Find Commander (2019 Edition) Previews
 published: '2019-07-31'
 column_slug: feature

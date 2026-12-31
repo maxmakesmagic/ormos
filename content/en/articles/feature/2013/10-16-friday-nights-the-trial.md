@@ -2,7 +2,6 @@
 id: 02c4g5r1
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-16-friday-nights-the-trial
 title: 'Friday Nights: "The Trial"'
 published: '2013-10-16'
 column_slug: feature

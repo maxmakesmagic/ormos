@@ -2,7 +2,6 @@
 id: r6gan27w
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-09-som-block-constructed-daily-195394511
 title: 'SOM Block Constructed Daily #195394511'
 published: '2011-01-09'
 column_slug: magic-online-results

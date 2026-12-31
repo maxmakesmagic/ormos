@@ -2,7 +2,6 @@
 id: ks0fm7af
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-3-pairings
 title: BLUE ROUND 3 PAIRINGS
 published: '2015-05-30'
 column_slug: null

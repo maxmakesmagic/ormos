@@ -2,7 +2,6 @@
 id: v3cjhyw2
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-1-pairings
 title: Grand Prix São Paulo Round 1 Pairings
 published: '2012-07-21'
 column_slug: null

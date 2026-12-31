@@ -2,7 +2,6 @@
 id: t1fbjgdj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-top-16-standard-decklists
 title: Top 16 Standard Decklists
 published: '2013-08-03'
 column_slug: event-coverage

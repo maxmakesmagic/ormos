@@ -2,7 +2,6 @@
 id: mtf50g8b
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-12-14'
 column_slug: null

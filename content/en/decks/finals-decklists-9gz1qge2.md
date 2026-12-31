@@ -2,7 +2,6 @@
 id: 9gz1qge2
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-9gz1qge2
 title: Finals Decklists
 published: 2017-06-25
 event_code: null

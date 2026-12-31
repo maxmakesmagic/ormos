@@ -2,7 +2,6 @@
 id: yn78e2kw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-feature-match-tony-dobson-england-vs-gab-tsang-canada
 title: 'Gateway Feature Match: Tony Dobson (England) vs. Gab Tsang (Canada)'
 published: null
 column_slug: event-coverage

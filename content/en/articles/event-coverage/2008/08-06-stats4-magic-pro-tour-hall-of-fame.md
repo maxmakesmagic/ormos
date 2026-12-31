@@ -2,7 +2,6 @@
 id: mkfzhh00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-06-stats4-magic-pro-tour-hall-of-fame
 title: 'Stats4 : Magic Pro Tour Hall of Fame'
 published: '2008-08-06'
 column_slug: event-coverage

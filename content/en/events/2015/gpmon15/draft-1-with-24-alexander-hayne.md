@@ -2,7 +2,6 @@
 id: a56wm7h2
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/draft-1-with-24-alexander-hayne
 title: Draft 1 with (24) Alexander Hayne
 published: '2015-07-05'
 column_slug: null

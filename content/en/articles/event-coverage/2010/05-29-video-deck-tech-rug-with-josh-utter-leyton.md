@@ -2,7 +2,6 @@
 id: t206pn0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-deck-tech-rug-with-josh-utter-leyton
 title: 'Video Deck Tech: RUG with Josh Utter-Leyton'
 published: '2010-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z2y0w1w5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/05-06-round-13-results
 title: Round 13 Results
 published: '2007-05-06'
 column_slug: event-coverage

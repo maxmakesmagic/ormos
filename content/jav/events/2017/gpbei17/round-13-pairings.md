@@ -2,7 +2,6 @@
 id: 2y53nskd
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-05-07'
 column_slug: null

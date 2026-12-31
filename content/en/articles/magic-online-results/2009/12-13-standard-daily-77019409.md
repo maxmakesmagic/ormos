@@ -2,7 +2,6 @@
 id: jfcpzphz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-13-standard-daily-77019409
 title: 'Standard Daily #77019409'
 published: '2009-12-13'
 column_slug: magic-online-results

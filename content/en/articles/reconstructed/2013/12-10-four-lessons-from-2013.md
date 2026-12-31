@@ -2,7 +2,6 @@
 id: eqg208pv
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/12-10-four-lessons-from-2013
 title: Four Lessons From 2013
 published: '2013-12-10'
 column_slug: reconstructed

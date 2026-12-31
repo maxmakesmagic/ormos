@@ -2,7 +2,6 @@
 id: d1pe606b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-decklists-the-top-decks-of-day-1
 title: 'Decklists: The Top Decks of Day 1'
 published: '2004-06-27'
 column_slug: event-coverage

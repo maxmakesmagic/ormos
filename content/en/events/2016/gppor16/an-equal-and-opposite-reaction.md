@@ -2,7 +2,6 @@
 id: g2779art
 kind: event
 lang: en
-path: /en/events/2016/gppor16/an-equal-and-opposite-reaction
 title: An Equal and Opposite Reaction
 published: '2016-08-13'
 column_slug: null

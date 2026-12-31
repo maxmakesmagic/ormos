@@ -2,7 +2,6 @@
 id: 27cqp9ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-eivind-nitter-vs-stephan-meyer
 title: 'Finals: Eivind Nitter vs. Stephan Meyer'
 published: null
 column_slug: event-coverage

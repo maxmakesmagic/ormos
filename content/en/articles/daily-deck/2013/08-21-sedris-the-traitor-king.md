@@ -2,7 +2,6 @@
 id: 43ag0tr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-21-sedris-the-traitor-king
 title: Sedris, the Traitor King
 published: '2013-08-21'
 column_slug: daily-deck

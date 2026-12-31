@@ -2,7 +2,6 @@
 id: gfcwnvj6
 kind: article
 lang: fr
-path: /fr/articles/feature/2006/09-04-le-temps-ou-sa-spirale-est-de-mon-cote
 title: Le temps (ou sa Spirale) est de mon côté.
 published: '2006-09-04'
 column_slug: feature

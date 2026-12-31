@@ -2,7 +2,6 @@
 id: 24vjkw7v
 kind: event
 lang: nob
-path: /nob/events/2014/gpsto14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-10-25'
 column_slug: null

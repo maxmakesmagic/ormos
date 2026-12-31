@@ -2,7 +2,6 @@
 id: kd83n8d0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/conflagreece-2016-17-team-series
 title: Conflagreece | 2016-17 Team Series
 published: null
 column_slug: event-coverage

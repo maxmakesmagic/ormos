@@ -2,7 +2,6 @@
 id: gjptcace
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/11-25-battle-for-zendikar-sealed-deck
 title: Battle for Zendikar Sealed Deck
 published: '2015-11-25'
 column_slug: limitedinformation

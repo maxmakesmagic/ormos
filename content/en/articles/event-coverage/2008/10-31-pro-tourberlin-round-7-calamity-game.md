@@ -2,7 +2,6 @@
 id: xeg9jpvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-7-calamity-game
 title: 'Pro Tour–Berlin Round 7: Calamity Game'
 published: '2008-10-31'
 column_slug: event-coverage

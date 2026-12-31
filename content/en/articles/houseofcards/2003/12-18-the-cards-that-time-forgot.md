@@ -2,7 +2,6 @@
 id: 00ge2s2k
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/12-18-the-cards-that-time-forgot
 title: The Cards That Time Forgot
 published: '2003-12-18'
 column_slug: houseofcards

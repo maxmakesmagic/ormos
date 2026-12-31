@@ -2,7 +2,6 @@
 id: 22s4w6wk
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2020-06-08/standard-league
 title: Standard League
 published: '2020-06-08'
 column_slug: null

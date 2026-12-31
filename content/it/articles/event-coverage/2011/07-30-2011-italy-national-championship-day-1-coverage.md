@@ -2,7 +2,6 @@
 id: n307fnyh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-30-2011-italy-national-championship-day-1-coverage
 title: 2011 Italy National Championship - Day 1 Coverage
 published: '2011-07-30'
 column_slug: event-coverage

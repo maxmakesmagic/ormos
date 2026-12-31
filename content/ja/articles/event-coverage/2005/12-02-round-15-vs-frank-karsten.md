@@ -2,7 +2,6 @@
 id: r81jen8n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-round-15-vs-frank-karsten
 title: 'Round 15: 森 勝洋(東京) vs. Frank Karsten(オランダ)'
 published: '2005-12-02'
 column_slug: event-coverage

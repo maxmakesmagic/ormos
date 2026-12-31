@@ -2,7 +2,6 @@
 id: psnt826g
 kind: event
 lang: en
-path: /en/events/2017/gpkob17/grand-prix-kobe-2017-fact-sheet
 title: GRAND PRIX KOBE 2017 FACT SHEET
 published: null
 column_slug: null

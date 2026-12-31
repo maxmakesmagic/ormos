@@ -2,7 +2,6 @@
 id: rj5yssef
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-2
 title: 'Feature: 日本勢、二日目総括'
 published: null
 column_slug: null

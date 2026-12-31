@@ -2,7 +2,6 @@
 id: jtdgvv6v
 kind: article
 lang: en
-path: /en/articles/academy/2007/06-23-metagame-workshop
 title: Metagame Workshop
 published: '2007-06-23'
 column_slug: academy

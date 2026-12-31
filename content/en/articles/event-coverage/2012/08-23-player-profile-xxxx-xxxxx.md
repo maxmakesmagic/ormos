@@ -2,7 +2,6 @@
 id: srgyyzw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-23-player-profile-xxxx-xxxxx
 title: 'Player Profile: XXXX XxXXX'
 published: '2012-08-23'
 column_slug: event-coverage

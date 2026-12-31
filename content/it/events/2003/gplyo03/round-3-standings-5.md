@@ -2,7 +2,6 @@
 id: jbw6ysw9
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-3-standings-5
 title: Round 3 Standings
 published: null
 column_slug: null

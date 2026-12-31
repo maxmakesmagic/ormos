@@ -2,7 +2,6 @@
 id: pnrqjqfe
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-12-pairings
 title: Round 12 Pairings
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6xanf35a
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/07-22-tenth-edition-off-sale-july-29th
 title: Tenth Edition Off Sale July 29th!
 published: '2009-07-22'
 column_slug: magiconline

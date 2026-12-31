@@ -2,7 +2,6 @@
 id: xrkay54v
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/looking-in-on-nine-deck-tech-videos
 title: Looking In on Nine Deck Tech Videos
 published: '2015-11-15'
 column_slug: null

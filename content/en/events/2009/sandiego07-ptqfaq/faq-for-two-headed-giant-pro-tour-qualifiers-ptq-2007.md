@@ -2,7 +2,6 @@
 id: n4mkw1nd
 kind: event
 lang: en
-path: /en/events/2009/sandiego07-ptqfaq/faq-for-two-headed-giant-pro-tour-qualifiers-ptq-2007
 title: FAQ for Two-Headed Giant Pro Tour Qualifiers (PTQ) 2007
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: npkpv250
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-quarterfinal-gadiel-szleifer-vs-jeff-novekoff-2-500-tide-turns-quickly
 title: 'Quarterfinal: Gadiel Szleifer vs. Jeff Novekoff ($2,500): Tide Turns Quickly'
 published: '2005-05-08'
 column_slug: event-coverage

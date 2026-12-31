@@ -2,7 +2,6 @@
 id: hts8gg4n
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

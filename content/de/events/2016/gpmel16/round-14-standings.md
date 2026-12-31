@@ -2,7 +2,6 @@
 id: ab26aa58
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-03-07'
 column_slug: null

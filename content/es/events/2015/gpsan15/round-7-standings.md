@@ -2,7 +2,6 @@
 id: 8vq7gckn
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-08-29'
 column_slug: null

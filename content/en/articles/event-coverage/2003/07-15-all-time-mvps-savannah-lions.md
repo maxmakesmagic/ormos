@@ -2,7 +2,6 @@
 id: 3jeg16ga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-15-all-time-mvps-savannah-lions
 title: 'All-Time MVPs: Savannah Lions'
 published: '2003-07-15'
 column_slug: event-coverage

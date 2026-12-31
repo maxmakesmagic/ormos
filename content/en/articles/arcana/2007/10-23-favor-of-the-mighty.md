@@ -2,7 +2,6 @@
 id: 2f7z17yt
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-23-favor-of-the-mighty
 title: Favor of the Mighty
 published: '2007-10-23'
 column_slug: arcana

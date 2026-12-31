@@ -2,7 +2,6 @@
 id: 3tytd6dp
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/final-standings
 title: Final Standings
 published: '2017-08-28'
 column_slug: null

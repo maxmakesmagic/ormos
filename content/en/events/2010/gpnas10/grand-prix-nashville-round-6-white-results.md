@@ -2,7 +2,6 @@
 id: a1xg2etr
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-6-white-results
 title: Grand Prix-Nashville Round 6 White Results
 published: '2010-11-20'
 column_slug: null

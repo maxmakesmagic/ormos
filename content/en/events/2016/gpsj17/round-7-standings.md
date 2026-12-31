@@ -2,7 +2,6 @@
 id: a40rj4f5
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-01-28'
 column_slug: null

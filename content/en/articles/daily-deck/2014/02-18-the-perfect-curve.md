@@ -2,7 +2,6 @@
 id: bajfhh77
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-18-the-perfect-curve
 title: The Perfect Curve
 published: '2014-02-18'
 column_slug: daily-deck

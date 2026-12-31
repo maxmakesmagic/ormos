@@ -2,7 +2,6 @@
 id: y24macyv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-03-day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-09-03'
 column_slug: event-coverage

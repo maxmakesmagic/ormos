@@ -2,7 +2,6 @@
 id: yy52n22v
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-07-11/legacy-league
 title: Legacy League
 published: '2020-07-11'
 column_slug: null

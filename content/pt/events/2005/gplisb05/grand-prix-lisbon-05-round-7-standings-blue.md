@@ -2,7 +2,6 @@
 id: h2zg2bnf
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-7-standings-blue
 title: Grand Prix Lisbon 05 - Round 7 Standings (Blue)
 published: null
 column_slug: null

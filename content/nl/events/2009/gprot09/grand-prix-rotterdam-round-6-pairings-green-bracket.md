@@ -2,7 +2,6 @@
 id: 5axv3q57
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-6-pairings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 6 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

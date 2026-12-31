@@ -2,7 +2,6 @@
 id: 1w38dryx
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/09-01-the-end-of-time
 title: The End of Time
 published: '2004-09-01'
 column_slug: swimmingwithsharks

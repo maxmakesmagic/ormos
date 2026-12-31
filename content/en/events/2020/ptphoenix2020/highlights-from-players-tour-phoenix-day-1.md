@@ -2,7 +2,6 @@
 id: r9chvwef
 kind: event
 lang: en
-path: /en/events/2020/ptphoenix2020/highlights-from-players-tour-phoenix-day-1
 title: Highlights from Players Tour Phoenix Day 1
 published: '2020-02-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nkezdyhq
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/12-15-the-december-14-2016-update
 title: The December 14, 2016 Update
 published: '2016-12-15'
 column_slug: daily-magic-update

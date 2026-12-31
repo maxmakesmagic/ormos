@@ -2,7 +2,6 @@
 id: 3ndc5smf
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-03-ninth-edition-threaten-art
 title: Ninth Edition Threaten Art
 published: '2004-11-03'
 column_slug: arcana

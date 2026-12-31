@@ -2,7 +2,6 @@
 id: 1bda96ja
 kind: event
 lang: en
-path: /en/events/2017/ptxln/quarterfinals-christian-hauck-vs-john-rolf
 title: 'Quarterfinals: Christian Hauck vs. John Rolf'
 published: '2017-11-05'
 column_slug: null

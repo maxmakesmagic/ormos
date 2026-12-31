@@ -2,7 +2,6 @@
 id: dw8dpjv2
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-29-magic-in-the-news
 title: Magic in the News
 published: '2014-07-29'
 column_slug: arcana

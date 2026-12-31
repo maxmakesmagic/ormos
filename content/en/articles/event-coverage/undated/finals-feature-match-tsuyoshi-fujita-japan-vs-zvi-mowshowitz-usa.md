@@ -2,7 +2,6 @@
 id: h4251tz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-feature-match-tsuyoshi-fujita-japan-vs-zvi-mowshowitz-usa
 title: 'Finals Feature Match: Tsuyoshi Fujita (Japan) vs. Zvi Mowshowitz (USA)'
 published: null
 column_slug: event-coverage

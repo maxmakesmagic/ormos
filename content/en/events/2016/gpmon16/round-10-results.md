@@ -2,7 +2,6 @@
 id: g53yd035
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-07-31'
 column_slug: null

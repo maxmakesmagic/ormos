@@ -2,7 +2,6 @@
 id: 3wh14y8a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-04-furnace-celebration
 title: Furnace Celebration
 published: '2011-03-04'
 column_slug: daily-deck

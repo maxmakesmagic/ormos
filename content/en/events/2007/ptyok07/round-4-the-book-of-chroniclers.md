@@ -2,7 +2,6 @@
 id: dz94s7tf
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-4-the-book-of-chroniclers
 title: 'Round 4: The Book of Chroniclers'
 published: null
 column_slug: null

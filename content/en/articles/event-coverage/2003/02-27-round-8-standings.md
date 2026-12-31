@@ -2,7 +2,6 @@
 id: x7ft17zc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-27-round-8-standings
 title: Round 8 Standings
 published: '2003-02-27'
 column_slug: event-coverage

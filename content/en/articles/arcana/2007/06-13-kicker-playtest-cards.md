@@ -2,7 +2,6 @@
 id: py5jdhwy
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-13-kicker-playtest-cards
 title: Kicker Playtest Cards
 published: '2007-06-13'
 column_slug: arcana

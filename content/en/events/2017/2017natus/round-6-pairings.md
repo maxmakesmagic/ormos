@@ -2,7 +2,6 @@
 id: xyppv8wq
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-10-14'
 column_slug: null

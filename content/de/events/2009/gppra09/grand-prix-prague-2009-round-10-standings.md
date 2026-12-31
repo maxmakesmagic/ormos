@@ -2,7 +2,6 @@
 id: bf0g9sxv
 kind: event
 lang: de
-path: /de/events/2009/gppra09/grand-prix-prague-2009-round-10-standings
 title: 'Grand Prix Prague 2009: Round 10 Standings'
 published: '2009-09-06'
 column_slug: null

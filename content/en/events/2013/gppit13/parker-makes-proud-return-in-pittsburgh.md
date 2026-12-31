@@ -2,7 +2,6 @@
 id: qtfz37hs
 kind: event
 lang: en
-path: /en/events/2013/gppit13/parker-makes-proud-return-in-pittsburgh
 title: Parker Makes Proud Return in Pittsburgh
 published: '2013-03-24'
 column_slug: null

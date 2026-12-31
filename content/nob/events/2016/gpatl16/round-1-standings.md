@@ -2,7 +2,6 @@
 id: qwmp5sqe
 kind: event
 lang: nob
-path: /nob/events/2016/gpatl16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-10-08'
 column_slug: null

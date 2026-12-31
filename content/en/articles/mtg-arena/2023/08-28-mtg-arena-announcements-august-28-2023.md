@@ -2,7 +2,6 @@
 id: 1c36rhy8
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-28-mtg-arena-announcements-august-28-2023
 title: MTG Arena Announcements – August 28, 2023
 published: '2023-08-28'
 column_slug: mtg-arena

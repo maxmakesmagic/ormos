@@ -2,7 +2,6 @@
 id: ptnys394
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-16-friday-nights-grand-prix-calgary
 title: 'Friday Nights: Grand Prix Calgary'
 published: '2013-08-16'
 column_slug: feature

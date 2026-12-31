@@ -2,7 +2,6 @@
 id: 9k4rn5rn
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-1-pairings-by-table
 title: Round 1 Pairings (by Table)
 published: '2015-12-30'
 column_slug: feature

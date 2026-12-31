@@ -2,7 +2,6 @@
 id: dxnhyk0f
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-h/hawaii-regionals
 title: Hawaii Regionals
 published: null
 column_slug: null

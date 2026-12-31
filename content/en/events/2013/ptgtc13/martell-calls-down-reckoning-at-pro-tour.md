@@ -2,7 +2,6 @@
 id: sd7s2tn3
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour
 title: Martell Calls Down Reckoning at Pro Tour
 published: '2013-02-17'
 column_slug: null

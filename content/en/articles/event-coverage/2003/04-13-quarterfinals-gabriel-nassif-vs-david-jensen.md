@@ -2,7 +2,6 @@
 id: mpsasy9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-quarterfinals-gabriel-nassif-vs-david-jensen
 title: 'Quarterfinals: Gabriel Nassif vs. David Jensen'
 published: '2003-04-13'
 column_slug: event-coverage

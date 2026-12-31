@@ -2,7 +2,6 @@
 id: 3fe4dhcj
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-5-pairings
 title: Round 5 Pairings
 published: '2015-10-31'
 column_slug: null

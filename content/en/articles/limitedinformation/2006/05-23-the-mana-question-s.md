@@ -2,7 +2,6 @@
 id: 9czbgqv4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/05-23-the-mana-question-s
 title: The Mana Question(s)
 published: '2006-05-23'
 column_slug: limitedinformation

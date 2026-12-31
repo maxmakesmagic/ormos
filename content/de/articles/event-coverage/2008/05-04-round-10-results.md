@@ -2,7 +2,6 @@
 id: hezfdpr8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-10-results
 title: Round 10 Results
 published: '2008-05-04'
 column_slug: event-coverage

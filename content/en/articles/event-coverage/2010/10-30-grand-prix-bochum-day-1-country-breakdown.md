@@ -2,7 +2,6 @@
 id: 1be7h5g2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-grand-prix-bochum-day-1-country-breakdown
 title: 'Grand-Prix Bochum: Day 1 Country Breakdown'
 published: '2010-10-30'
 column_slug: event-coverage

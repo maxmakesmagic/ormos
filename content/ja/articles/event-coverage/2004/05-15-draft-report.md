@@ -2,7 +2,6 @@
 id: 4z6e32rj
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-draft-report
 title: Draft Report：平林 和哉
 published: '2004-05-15'
 column_slug: event-coverage

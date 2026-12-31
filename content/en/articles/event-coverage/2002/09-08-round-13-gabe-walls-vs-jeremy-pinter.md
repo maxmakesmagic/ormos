@@ -2,7 +2,6 @@
 id: 44hyshkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-13-gabe-walls-vs-jeremy-pinter
 title: 'Round 13: Gabe Walls vs. Jeremy Pinter'
 published: '2002-09-08'
 column_slug: event-coverage

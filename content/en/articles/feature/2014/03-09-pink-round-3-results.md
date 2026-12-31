@@ -2,7 +2,6 @@
 id: npdcsccv
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-3-results
 title: PINK ROUND 3 RESULTS
 published: '2014-03-09'
 column_slug: feature

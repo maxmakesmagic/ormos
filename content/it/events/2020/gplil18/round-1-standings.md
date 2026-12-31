@@ -2,7 +2,6 @@
 id: h71t69se
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-1-standings
 title: Round 1 Standings
 published: '2018-10-25'
 column_slug: null

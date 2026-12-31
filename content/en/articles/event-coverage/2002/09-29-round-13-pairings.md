@@ -2,7 +2,6 @@
 id: rn4wh9mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-13-pairings
 title: Round 13 Pairings
 published: '2002-09-29'
 column_slug: event-coverage

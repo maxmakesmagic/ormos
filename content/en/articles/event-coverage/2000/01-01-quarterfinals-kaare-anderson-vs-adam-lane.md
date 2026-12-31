@@ -2,7 +2,6 @@
 id: 601fpbv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-kaare-anderson-vs-adam-lane
 title: Quarterfinals - Kaare Anderson vs. Adam Lane
 published: '2000-01-01'
 column_slug: event-coverage

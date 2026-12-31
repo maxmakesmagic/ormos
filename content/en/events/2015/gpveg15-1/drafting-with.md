@@ -2,7 +2,6 @@
 id: nysa2c70
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/drafting-with
 title: Drafting with…
 published: '2015-05-31'
 column_slug: null

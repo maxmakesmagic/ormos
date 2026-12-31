@@ -2,7 +2,6 @@
 id: da0z0bxd
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/reacting-in-modern
 title: Reacting in Modern
 published: '2015-02-21'
 column_slug: null

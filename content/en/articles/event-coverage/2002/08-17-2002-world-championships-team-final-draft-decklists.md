@@ -2,7 +2,6 @@
 id: j6yfwswe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-2002-world-championships-team-final-draft-decklists
 title: 2002 World Championships Team Final Draft Decklists
 published: '2002-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t1dg5g3x
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-6-results-sultai
 title: ROUND 6 RESULTS - SULTAI
 published: '2014-11-16'
 column_slug: null

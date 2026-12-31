@@ -2,7 +2,6 @@
 id: k2kyd23v
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/quick-questions-1-origin-story
 title: 'Quick Questions #1 – Origin Story'
 published: '2015-01-31'
 column_slug: null

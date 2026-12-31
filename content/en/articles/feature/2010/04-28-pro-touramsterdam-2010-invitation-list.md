@@ -2,7 +2,6 @@
 id: p7wnqje9
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-28-pro-touramsterdam-2010-invitation-list
 title: Pro Tour–Amsterdam 2010 Invitation List
 published: '2010-04-28'
 column_slug: feature

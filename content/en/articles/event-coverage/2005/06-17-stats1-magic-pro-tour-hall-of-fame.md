@@ -2,7 +2,6 @@
 id: nghch5ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-17-stats1-magic-pro-tour-hall-of-fame
 title: 'Stats1 : Magic Pro Tour Hall of Fame'
 published: '2005-06-17'
 column_slug: event-coverage

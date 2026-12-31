@@ -2,7 +2,6 @@
 id: pv6j7fey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-4-florent-jeudon-vs-raphael-gennari
 title: 'Round 4: Florent Jeudon vs. Raphaël Gennari'
 published: '2002-03-23'
 column_slug: event-coverage

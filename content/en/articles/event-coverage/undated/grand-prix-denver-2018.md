@@ -2,7 +2,6 @@
 id: m21vhak6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-denver-2018
 title: Grand Prix Denver 2018
 published: null
 column_slug: event-coverage

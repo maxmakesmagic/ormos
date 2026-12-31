@@ -2,7 +2,6 @@
 id: f22050vr
 kind: event
 lang: it
-path: /it/events/2020/ptbrussels2020/players-tour-brussels-2020-points-by-format
 title: Players Tour Brussels 2020 Points by Format
 published: '2020-02-02'
 column_slug: null

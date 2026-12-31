@@ -2,7 +2,6 @@
 id: 9emvh753
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-26-dragons-maze-prerelease
 title: Dragon's Maze Prerelease
 published: '2013-03-26'
 column_slug: arcana

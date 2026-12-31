@@ -2,7 +2,6 @@
 id: 0f5sxb1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/eureka-2016-17-team-series
 title: Eureka | 2016-17 Team Series
 published: null
 column_slug: event-coverage

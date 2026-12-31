@@ -2,7 +2,6 @@
 id: 30j26v8b
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-02-gatecrash-promo-cards
 title: Gatecrash Promo Cards
 published: '2013-01-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wj1a8jvn
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-7-pairings
 title: Grand Prix Singapore 05 - Round 7 Pairings
 published: '2005-03-19'
 column_slug: event-coverage

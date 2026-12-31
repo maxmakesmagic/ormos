@@ -2,7 +2,6 @@
 id: k3847bb5
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/quarterfinals-erik-peters-birthing-pod-vs-stephen-berrios-blue-red-delver
 title: Quarterfinals Erik Peters (Birthing Pod) vs. Stephen Berrios (Blue-Red Delver)
 published: '2015-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ephj7xvs
 kind: event
 lang: en
-path: /en/events/2020/modern-premier-2020-04-22-0/modern-premier
 title: Modern Premier
 published: '2020-04-22'
 column_slug: null

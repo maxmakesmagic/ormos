@@ -2,7 +2,6 @@
 id: zzhmhh5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-antoine-ruel-vs-jan-tomcani
 title: 'Round 10 Feature Match: Antoine Ruel vs. Jan Tomcani'
 published: '2000-01-01'
 column_slug: event-coverage

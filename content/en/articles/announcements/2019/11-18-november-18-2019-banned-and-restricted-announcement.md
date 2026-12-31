@@ -2,7 +2,6 @@
 id: bgjfx4zd
 kind: article
 lang: en
-path: /en/articles/announcements/2019/11-18-november-18-2019-banned-and-restricted-announcement
 title: November 18, 2019 Banned and Restricted Announcement
 published: '2019-11-18'
 column_slug: announcements

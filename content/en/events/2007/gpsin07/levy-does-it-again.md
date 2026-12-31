@@ -2,7 +2,6 @@
 id: 4a40eaxk
 kind: event
 lang: en
-path: /en/events/2007/gpsin07/levy-does-it-again
 title: Levy Does it Again!
 published: null
 column_slug: null

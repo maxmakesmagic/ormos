@@ -2,7 +2,6 @@
 id: wvt4zmje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results
 title: Fantasy Pro Tour Worlds Results
 published: '2003-08-13'
 column_slug: event-coverage

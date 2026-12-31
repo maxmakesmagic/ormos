@@ -2,7 +2,6 @@
 id: zky06a7b
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/1st-ferenetic-efreet-vs-s-s-d
 title: 1st ドラフト:Ferenetic Efreet vs S.S.D
 published: null
 column_slug: null

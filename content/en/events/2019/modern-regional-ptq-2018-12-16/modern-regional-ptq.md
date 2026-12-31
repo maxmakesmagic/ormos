@@ -2,7 +2,6 @@
 id: hyrwmt6z
 kind: event
 lang: en
-path: /en/events/2019/modern-regional-ptq-2018-12-16/modern-regional-ptq
 title: Modern Regional PTQ
 published: '2018-12-16'
 column_slug: null

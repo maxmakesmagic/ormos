@@ -2,7 +2,6 @@
 id: bgthc1nj
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

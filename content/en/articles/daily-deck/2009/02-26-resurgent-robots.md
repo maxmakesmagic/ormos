@@ -2,7 +2,6 @@
 id: j5k8zj7b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-26-resurgent-robots
 title: Resurgent Robots
 published: '2009-02-26'
 column_slug: daily-deck

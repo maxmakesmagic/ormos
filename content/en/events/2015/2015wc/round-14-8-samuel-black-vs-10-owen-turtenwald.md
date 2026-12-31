@@ -2,7 +2,6 @@
 id: z1rk1jyv
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-14-8-samuel-black-vs-10-owen-turtenwald
 title: 'Round 14: (8) Samuel Black vs. (10) Owen Turtenwald'
 published: '2015-08-29'
 column_slug: null

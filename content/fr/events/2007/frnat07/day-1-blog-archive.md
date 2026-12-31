@@ -2,7 +2,6 @@
 id: nx7arw9z
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

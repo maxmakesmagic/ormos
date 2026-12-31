@@ -2,7 +2,6 @@
 id: erx0v1an
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-30-wallpaper-of-the-week-serras-boon
 title: 'Wallpaper of the Week: Serra''s Boon'
 published: '2007-03-30'
 column_slug: arcana

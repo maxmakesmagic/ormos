@@ -2,7 +2,6 @@
 id: thk3q63c
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

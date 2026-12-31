@@ -2,7 +2,6 @@
 id: dcyeby2z
 kind: deck
 lang: en
-path: /en/decks/mol300585-dcyeby2z
 title: Magic Online Premier Event Top 8 Decklists (mol300585)
 published: null
 event_code: null

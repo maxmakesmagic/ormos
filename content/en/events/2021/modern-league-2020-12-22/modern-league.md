@@ -2,7 +2,6 @@
 id: sfsqm5wq
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2020-12-22/modern-league
 title: Modern League
 published: '2020-12-22'
 column_slug: null

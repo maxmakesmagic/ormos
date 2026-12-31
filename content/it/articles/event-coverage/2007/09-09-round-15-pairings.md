@@ -2,7 +2,6 @@
 id: rbtpxz86
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-round-15-pairings
 title: Round 15 Pairings
 published: '2007-09-09'
 column_slug: event-coverage

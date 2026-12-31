@@ -2,7 +2,6 @@
 id: d2a45g1v
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-24-grand-prix-genova-byes
 title: Grand Prix Genova Byes
 published: '2003-06-24'
 column_slug: feature

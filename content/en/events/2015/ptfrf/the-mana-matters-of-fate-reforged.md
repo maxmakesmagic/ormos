@@ -2,7 +2,6 @@
 id: 7gydtgyx
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/the-mana-matters-of-fate-reforged
 title: The Mana Matters of Fate Reforged
 published: '2015-02-07'
 column_slug: null

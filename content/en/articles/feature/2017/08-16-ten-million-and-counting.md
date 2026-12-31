@@ -2,7 +2,6 @@
 id: nmw7af89
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-16-ten-million-and-counting
 title: Ten Million and Counting
 published: '2017-08-16'
 column_slug: feature

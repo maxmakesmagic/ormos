@@ -2,7 +2,6 @@
 id: 0adx0n1x
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/04-29-green-light
 title: Green Light
 published: '2010-04-29'
 column_slug: from-the-lab

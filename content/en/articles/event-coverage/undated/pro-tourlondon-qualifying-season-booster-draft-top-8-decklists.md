@@ -2,7 +2,6 @@
 id: pee7wj4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourlondon-qualifying-season-booster-draft-top-8-decklists
 title: 'Pro Tour–London Qualifying Season: Booster Draft Top 8 Decklists'
 published: null
 column_slug: event-coverage

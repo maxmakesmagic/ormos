@@ -2,7 +2,6 @@
 id: aky4fky8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/04-03-causing-a-ruckus
 title: Causing a Ruckus
 published: '2007-04-03'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 1gp9pv6n
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-the-magic-game-show
 title: 'Feature: The Magic Game Show'
 published: '2010-12-11'
 column_slug: null

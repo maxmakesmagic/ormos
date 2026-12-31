@@ -2,7 +2,6 @@
 id: tz2d4e1t
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-day-one-player-list
 title: '2009 Pro Tour–Kyoto: Day One Player List'
 published: '2009-02-27'
 column_slug: null

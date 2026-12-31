@@ -2,7 +2,6 @@
 id: zcet51tb
 kind: deck
 lang: en
-path: /en/decks/mol603343-zcet51tb
 title: Magic Online Premier Event Top 8 Decklists (mol603343)
 published: null
 event_code: null

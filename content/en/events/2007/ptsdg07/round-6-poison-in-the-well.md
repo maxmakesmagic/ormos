@@ -2,7 +2,6 @@
 id: d3atxg6w
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-6-poison-in-the-well
 title: 'Round 6: Poison in the Well'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2cz043jk
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-8-black-results
 title: Grand Prix Nagoya 2014 Coverage Round 8 Black Results
 published: '2014-04-12'
 column_slug: event-coverage

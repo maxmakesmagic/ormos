@@ -2,7 +2,6 @@
 id: z7t24dnd
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-05-07'
 column_slug: null

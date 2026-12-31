@@ -2,7 +2,6 @@
 id: t1k48432
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-6-itaru-ishida-vs-tsuyoshi-fujita
 title: 'Round 6: Itaru Ishida vs. Tsuyoshi Fujita'
 published: '2001-12-15'
 column_slug: event-coverage

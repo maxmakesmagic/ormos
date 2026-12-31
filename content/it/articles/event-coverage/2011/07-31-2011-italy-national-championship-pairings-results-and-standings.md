@@ -2,7 +2,6 @@
 id: 1dcqtk07
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-2011-italy-national-championship-pairings-results-and-standings
 title: 2011 Italy National Championship - Pairings, Results, and Standings
 published: '2011-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3h7sc27e
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-11-justin-gary-vs-joshua-wagener
 title: 'Round 11: Justin Gary vs. Joshua Wagener'
 published: null
 column_slug: null

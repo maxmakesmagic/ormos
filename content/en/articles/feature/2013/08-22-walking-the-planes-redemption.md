@@ -2,7 +2,6 @@
 id: xfhven4m
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-22-walking-the-planes-redemption
 title: 'Walking the Planes: Redemption'
 published: '2013-08-22'
 column_slug: feature

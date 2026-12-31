@@ -2,7 +2,6 @@
 id: fb20y2sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-28-grand-prix-pittsburgh-2011-round-15-pairings
 title: Grand Prix Pittsburgh 2011 - Round 15 Pairings
 published: '2011-08-28'
 column_slug: event-coverage

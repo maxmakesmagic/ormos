@@ -2,7 +2,6 @@
 id: yetpd0vm
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-19-magic-online-bug-blog-february-19-2015
 title: Magic Online Bug Blog February 19, 2015
 published: '2015-02-19'
 column_slug: magiconline

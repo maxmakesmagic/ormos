@@ -2,7 +2,6 @@
 id: gbh875nx
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/05-15-round-13-pods
 title: Round 13 Pods
 published: '2004-05-15'
 column_slug: event-coverage

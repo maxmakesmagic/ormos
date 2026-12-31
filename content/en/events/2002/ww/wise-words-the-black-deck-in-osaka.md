@@ -2,7 +2,6 @@
 id: z6ke4n10
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-the-black-deck-in-osaka
 title: Wise Words - The Black Deck in Osaka
 published: '2002-04-02'
 column_slug: null

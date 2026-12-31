@@ -2,7 +2,6 @@
 id: r7cjzdrk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-teams-round-1-a-gauntlet-of-power
 title: 'Teams Round 1: A Gauntlet of Power'
 published: '2006-12-02'
 column_slug: event-coverage

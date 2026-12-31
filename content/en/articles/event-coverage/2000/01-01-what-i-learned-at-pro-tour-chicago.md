@@ -2,7 +2,6 @@
 id: jzz2an13
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-what-i-learned-at-pro-tour-chicago
 title: What I Learned at Pro Tour Chicago
 published: '2000-01-01'
 column_slug: event-coverage

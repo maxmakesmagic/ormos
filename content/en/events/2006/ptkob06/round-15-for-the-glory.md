@@ -2,7 +2,6 @@
 id: y0eavmpp
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-15-for-the-glory
 title: 'Round 15: For the Glory'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: je64davg
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-08-05'
 column_slug: null

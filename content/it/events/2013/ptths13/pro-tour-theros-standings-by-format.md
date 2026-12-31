@@ -2,7 +2,6 @@
 id: fknr6zqs
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-standings-by-format
 title: Pro Tour Theros Standings by Format
 published: '2013-10-13'
 column_slug: null

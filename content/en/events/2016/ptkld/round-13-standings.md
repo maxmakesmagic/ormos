@@ -2,7 +2,6 @@
 id: dyg5pw6s
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-10-15'
 column_slug: null

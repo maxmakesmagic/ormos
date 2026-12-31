@@ -2,7 +2,6 @@
 id: tnwaacj3
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-21-did-your-store-do-this-for-prerelease
 title: Did Your Store Do This for Prerelease?
 published: '2015-10-21'
 column_slug: feature

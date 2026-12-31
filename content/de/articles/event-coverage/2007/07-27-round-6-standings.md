@@ -2,7 +2,6 @@
 id: t83txc9x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-round-6-standings
 title: Round 6 Standings
 published: '2007-07-27'
 column_slug: event-coverage

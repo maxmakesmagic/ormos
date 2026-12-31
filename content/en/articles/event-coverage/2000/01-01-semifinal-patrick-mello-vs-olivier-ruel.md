@@ -2,7 +2,6 @@
 id: zmq0kkx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-patrick-mello-vs-olivier-ruel
 title: 'Semifinal: Patrick Mello vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

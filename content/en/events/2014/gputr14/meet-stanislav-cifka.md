@@ -2,7 +2,6 @@
 id: xg61gqhk
 kind: event
 lang: en
-path: /en/events/2014/gputr14/meet-stanislav-cifka
 title: MEET STANISLAV CIFKA
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rbvb4nqa
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9fdk4v04
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-1-vs
 title: 'Round 1: 渡辺浩志 VS 山部一美'
 published: '2015-09-02'
 column_slug: event-coverage

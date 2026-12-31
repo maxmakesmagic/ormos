@@ -2,7 +2,6 @@
 id: y9e2cf0e
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-6-standings
 title: 'Grand Prix Minneapolis: Round 6 Standings'
 published: '2009-11-14'
 column_slug: null

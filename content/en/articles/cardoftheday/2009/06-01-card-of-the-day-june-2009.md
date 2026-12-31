@@ -2,7 +2,6 @@
 id: hzbwb3ry
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/06-01-card-of-the-day-june-2009
 title: Card of the Day - June, 2009
 published: '2009-06-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: htc45p42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-14-teruya-kakumae-vs-akihiro-takakuwa
 title: 'Round 14: Teruya Kakumae vs. Akihiro Takakuwa'
 published: '2004-06-12'
 column_slug: event-coverage

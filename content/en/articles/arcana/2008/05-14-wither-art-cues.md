@@ -2,7 +2,6 @@
 id: csexazkx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-14-wither-art-cues
 title: Wither Art Cues
 published: '2008-05-14'
 column_slug: arcana

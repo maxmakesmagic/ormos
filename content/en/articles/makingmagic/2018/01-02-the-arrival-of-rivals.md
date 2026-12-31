@@ -2,7 +2,6 @@
 id: y9n705s2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/01-02-the-arrival-of-rivals
 title: The Arrival of Rivals
 published: '2018-01-02'
 column_slug: makingmagic

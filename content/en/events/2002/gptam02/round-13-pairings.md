@@ -2,7 +2,6 @@
 id: bj7x3pgf
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tt4jf43n
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/white-black-control-with-brad-nelson
 title: White-Black Control with Brad Nelson
 published: '2016-05-28'
 column_slug: null

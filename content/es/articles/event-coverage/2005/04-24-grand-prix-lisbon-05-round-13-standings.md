@@ -2,7 +2,6 @@
 id: 2119vp9h
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-round-13-standings
 title: Grand Prix Lisbon 05 - Round 13 Standings
 published: '2005-04-24'
 column_slug: event-coverage

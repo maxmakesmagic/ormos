@@ -2,7 +2,6 @@
 id: 20z71mps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-9-results-by-table
 title: Round 9 Results (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d1nrxamc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-six-pierre-malherbaud-versus-yuri-kolomeyko
 title: Feature Match Round Six - Pierre Malherbaud versus Yuri Kolomeyko
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wrp3t6h3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/11-03-wwhat-are-you-doing
 title: WWhat Are You Doing?
 published: '2009-11-03'
 column_slug: limitedinformation

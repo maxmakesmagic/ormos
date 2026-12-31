@@ -2,7 +2,6 @@
 id: 3yefsfgy
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/07-12-as-the-pendulum-swings
 title: As The Pendulum Swings
 published: '2012-07-12'
 column_slug: perilous-research

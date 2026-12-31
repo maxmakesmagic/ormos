@@ -2,7 +2,6 @@
 id: zce09yb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-dave-williams-vs-ernesto-mingorance
 title: 'Round 13 Feature Match: Dave Williams vs. Ernesto Mingorance'
 published: null
 column_slug: event-coverage

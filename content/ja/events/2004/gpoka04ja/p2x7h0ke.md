@@ -2,7 +2,6 @@
 id: p2x7h0ke
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/p2x7h0ke
 title: '準々決勝:'
 published: null
 column_slug: null

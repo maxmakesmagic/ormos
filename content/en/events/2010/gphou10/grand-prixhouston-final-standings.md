@@ -2,7 +2,6 @@
 id: 9n10jc77
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-final-standings
 title: 'Grand Prix–Houston: Final Standings'
 published: '2010-04-04'
 column_slug: null

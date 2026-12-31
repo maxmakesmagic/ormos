@@ -2,7 +2,6 @@
 id: 5rqp29q6
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-post-cards-from-paris
 title: 'Feature: (Post)Cards from Paris'
 published: '2011-02-13'
 column_slug: null

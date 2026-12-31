@@ -2,7 +2,6 @@
 id: pd4rdjn0
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-universal-comics-canton-ohio
 title: 'Rise of the Eldrazi Game Day: Universal Comics, Canton, Ohio'
 published: null
 column_slug: null

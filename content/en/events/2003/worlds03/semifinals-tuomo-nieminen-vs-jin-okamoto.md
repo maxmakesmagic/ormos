@@ -2,7 +2,6 @@
 id: vqnxggre
 kind: event
 lang: en
-path: /en/events/2003/worlds03/semifinals-tuomo-nieminen-vs-jin-okamoto
 title: 'Semifinals: Tuomo Nieminen vs. Jin Okamoto'
 published: null
 column_slug: null

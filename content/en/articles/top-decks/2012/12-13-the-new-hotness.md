@@ -2,7 +2,6 @@
 id: c3wqpk38
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/12-13-the-new-hotness
 title: The New Hotness
 published: '2012-12-13'
 column_slug: top-decks

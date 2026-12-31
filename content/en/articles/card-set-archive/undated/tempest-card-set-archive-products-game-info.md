@@ -2,7 +2,6 @@
 id: jrac5628
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/tempest-card-set-archive-products-game-info
 title: TEMPEST - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

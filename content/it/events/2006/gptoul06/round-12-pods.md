@@ -2,7 +2,6 @@
 id: 7bw7gwxp
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9p7raexh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/04-28-three-days-to-go
 title: Three Days to Go
 published: '2004-04-28'
 column_slug: swimmingwithsharks

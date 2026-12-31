@@ -2,7 +2,6 @@
 id: gq5damt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-19-swimming-to-venice-week-two
 title: 'Swimming to Venice: Week Two'
 published: '2002-12-19'
 column_slug: event-coverage

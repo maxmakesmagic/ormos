@@ -2,7 +2,6 @@
 id: rmhrcw6m
 kind: event
 lang: en
-path: /en/events/2002/nec02/semifinals-rich-douglas-vs-kush-patel
 title: 'Semifinals: Rich Douglas vs. Kush Patel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a2wnjm43
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-4-pairings
 title: Round 4 Pairings
 published: '2005-03-11'
 column_slug: event-coverage

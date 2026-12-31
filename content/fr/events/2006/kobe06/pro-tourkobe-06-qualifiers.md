@@ -2,7 +2,6 @@
 id: 5n7d17g0
 kind: event
 lang: fr
-path: /fr/events/2006/kobe06/pro-tourkobe-06-qualifiers
 title: Pro Tour–Kobe 06 Qualifiers
 published: null
 column_slug: null

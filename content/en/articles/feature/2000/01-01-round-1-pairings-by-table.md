@@ -2,7 +2,6 @@
 id: w9jhved1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-pairings-by-table
 title: Round 1 Pairings (by Table)
 published: '2000-01-01'
 column_slug: feature

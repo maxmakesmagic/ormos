@@ -2,7 +2,6 @@
 id: yw5gtq1t
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-grand-prix-melbourne-2014-round-14-results
 title: GRAND PRIX MELBOURNE 2014 ROUND 14 RESULTS
 published: '2014-03-03'
 column_slug: feature

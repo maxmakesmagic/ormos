@@ -2,7 +2,6 @@
 id: 5jwpk2fs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/10-04-champions-sealed-deck-primer
 title: Champions Sealed Deck Primer
 published: '2004-10-04'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 51jrsv9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-eugene-harvey-vs-brad-swan
 title: 'Semifinals: Eugene Harvey vs. Brad Swan'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0a0j3t4c
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/04-13-success-criteria
 title: Success Criteria
 published: '2004-04-13'
 column_slug: inside-magic-online

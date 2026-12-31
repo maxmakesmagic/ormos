@@ -2,7 +2,6 @@
 id: cwh4zy1y
 kind: event
 lang: en
-path: /en/events/2012/lisbon12/grand-prix-lisbon-event-information
 title: Grand Prix Lisbon Event Information
 published: null
 column_slug: null

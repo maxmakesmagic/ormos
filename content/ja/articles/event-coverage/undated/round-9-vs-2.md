@@ -2,7 +2,6 @@
 id: vvjytxa1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-9-vs-2
 title: 'Round 9: 塩津龍馬 vs. 鈴木慧'
 published: null
 column_slug: event-coverage

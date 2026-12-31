@@ -2,7 +2,6 @@
 id: smhdpnj0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-1-results
 title: Round 1 Results
 published: '2004-03-19'
 column_slug: event-coverage

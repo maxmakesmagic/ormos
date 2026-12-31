@@ -2,7 +2,6 @@
 id: az9p557d
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-10-yuichi-ito-vs-shuuhei-nakamura
 title: 'Round 10: Yuichi Ito vs. Shuuhei Nakamura'
 published: null
 column_slug: null

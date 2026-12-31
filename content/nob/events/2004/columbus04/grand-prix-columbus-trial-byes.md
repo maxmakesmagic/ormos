@@ -2,7 +2,6 @@
 id: c32e2a6c
 kind: event
 lang: nob
-path: /nob/events/2004/columbus04/grand-prix-columbus-trial-byes
 title: Grand Prix - Columbus Trial Byes
 published: null
 column_slug: null

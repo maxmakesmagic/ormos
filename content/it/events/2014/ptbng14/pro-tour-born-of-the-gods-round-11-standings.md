@@ -2,7 +2,6 @@
 id: t0m3rn2f
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-11-standings
 title: Pro Tour Born of the Gods Round 11 Standings
 published: '2014-02-22'
 column_slug: null

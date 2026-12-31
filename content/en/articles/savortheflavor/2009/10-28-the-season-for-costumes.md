@@ -2,7 +2,6 @@
 id: bbdm7b74
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/10-28-the-season-for-costumes
 title: The Season for Costumes
 published: '2009-10-28'
 column_slug: savortheflavor

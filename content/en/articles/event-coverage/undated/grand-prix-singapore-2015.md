@@ -2,7 +2,6 @@
 id: bqm94wv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-singapore-2015
 title: GRAND PRIX SINGAPORE 2015
 published: null
 column_slug: event-coverage

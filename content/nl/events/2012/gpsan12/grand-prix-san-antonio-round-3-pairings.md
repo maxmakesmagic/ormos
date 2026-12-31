@@ -2,7 +2,6 @@
 id: vdp1vqef
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-3-pairings
 title: Grand Prix San Antonio Round 3 Pairings
 published: '2012-11-24'
 column_slug: null

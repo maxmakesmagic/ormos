@@ -2,7 +2,6 @@
 id: 5m3nrkqk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/07-22-the-m-files-eldritch-moon-part-1
 title: 'The M-Files: Eldritch Moon, Part 1'
 published: '2016-07-22'
 column_slug: latestdevelopments

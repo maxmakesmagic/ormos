@@ -2,7 +2,6 @@
 id: 0vrfbkxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-zvi-mowshowitz-vs-dan-omahoney-schwartz
 title: 'Round 9 Feature Match: Zvi Mowshowitz vs. Dan O''Mahoney Schwartz'
 published: null
 column_slug: event-coverage

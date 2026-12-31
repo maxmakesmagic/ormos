@@ -2,7 +2,6 @@
 id: s2g0yr8q
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 84dgyn75
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

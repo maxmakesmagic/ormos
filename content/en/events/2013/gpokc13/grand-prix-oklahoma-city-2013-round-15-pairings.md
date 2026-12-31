@@ -2,7 +2,6 @@
 id: d541a0qs
 kind: event
 lang: en
-path: /en/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-15-pairings
 title: Grand Prix Oklahoma City 2013 Round 15 Pairings
 published: '2013-10-06'
 column_slug: null

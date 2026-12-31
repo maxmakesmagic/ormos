@@ -2,7 +2,6 @@
 id: k7fcapn6
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-3-results-by-table-2
 title: Round 3 Results (by Table)
 published: null
 column_slug: event-coverage

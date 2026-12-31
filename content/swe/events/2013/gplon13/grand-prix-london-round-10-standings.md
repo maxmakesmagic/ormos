@@ -2,7 +2,6 @@
 id: bfyy528m
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-10-standings
 title: Grand Prix London Round 10 Standings
 published: '2013-02-09'
 column_slug: null

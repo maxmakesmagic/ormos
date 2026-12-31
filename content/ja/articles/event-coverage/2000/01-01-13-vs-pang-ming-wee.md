@@ -2,7 +2,6 @@
 id: 9b2aqrqk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-13-vs-pang-ming-wee
 title: 'ラウンド 13: 岡本尋 vs. Pang Ming Wee'
 published: '2000-01-01'
 column_slug: event-coverage

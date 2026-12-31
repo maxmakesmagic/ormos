@@ -2,7 +2,6 @@
 id: 79283rgg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-31-fallen-empires-tokens
 title: Fallen Empires tokens
 published: '2002-05-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2sds946b
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-ptq-2016-06-26/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wykws5bq
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-15-results
 title: Round 15 Results
 published: '2018-11-15'
 column_slug: null

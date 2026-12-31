@@ -2,7 +2,6 @@
 id: v7k3m99s
 kind: event
 lang: nob
-path: /nob/events/2015/legacy-daily-2015-02-23-0/legacy-daily
 title: Legacy Daily
 published: '2015-02-23'
 column_slug: null

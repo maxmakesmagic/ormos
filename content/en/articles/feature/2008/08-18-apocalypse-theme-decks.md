@@ -2,7 +2,6 @@
 id: 3ap27752
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-apocalypse-theme-decks
 title: Apocalypse Theme Decks
 published: '2008-08-18'
 column_slug: feature

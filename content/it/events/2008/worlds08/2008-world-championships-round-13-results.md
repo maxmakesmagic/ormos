@@ -2,7 +2,6 @@
 id: 5fvh1zq6
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-13-results
 title: '2008 World Championships: Round 13 Results'
 published: null
 column_slug: null

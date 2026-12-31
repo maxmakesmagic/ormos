@@ -2,7 +2,6 @@
 id: 4fgebmrs
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-03-grand-prix-salt-lake-city-2014-trials
 title: Grand Prix Salt Lake City 2014 Trials
 published: '2014-04-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 65f4t7m5
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ybhq4nc8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-day-3-country-breakdown
 title: Day 3 Country Breakdown
 published: '2005-12-01'
 column_slug: event-coverage

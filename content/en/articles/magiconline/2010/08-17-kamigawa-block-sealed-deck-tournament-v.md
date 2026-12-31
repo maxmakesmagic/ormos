@@ -2,7 +2,6 @@
 id: b57jakdc
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/08-17-kamigawa-block-sealed-deck-tournament-v
 title: Kamigawa Block Sealed Deck Tournament V
 published: '2010-08-17'
 column_slug: magiconline

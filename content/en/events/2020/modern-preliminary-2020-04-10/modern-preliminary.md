@@ -2,7 +2,6 @@
 id: n962tr6p
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-04-10/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-10'
 column_slug: null

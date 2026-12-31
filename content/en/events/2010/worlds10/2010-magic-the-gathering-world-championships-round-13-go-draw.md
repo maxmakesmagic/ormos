@@ -2,7 +2,6 @@
 id: 5fbrf8vz
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-13-go-draw
 title: '2010 Magic: The Gathering World Championships Round 13: Go, Draw'
 published: '2010-12-11'
 column_slug: null

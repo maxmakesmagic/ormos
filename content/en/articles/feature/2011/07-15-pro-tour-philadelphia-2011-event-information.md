@@ -2,7 +2,6 @@
 id: 6ac7zcsn
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-15-pro-tour-philadelphia-2011-event-information
 title: Pro Tour Philadelphia 2011 Event Information
 published: '2011-07-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 147vcvsm
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/round-11-pairings-by-player
 title: Round 11 Pairings (by Player)
 published: null
 column_slug: event-coverage

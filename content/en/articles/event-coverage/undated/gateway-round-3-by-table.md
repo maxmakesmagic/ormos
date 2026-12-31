@@ -2,7 +2,6 @@
 id: ac6j33g2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-3-by-table
 title: Gateway Round 3 (By Table)
 published: null
 column_slug: event-coverage

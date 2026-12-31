@@ -2,7 +2,6 @@
 id: fpqvdj99
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/07-08-the-colors-of-magic
 title: The Colors of Magic
 published: '2008-07-08'
 column_slug: seriousfun

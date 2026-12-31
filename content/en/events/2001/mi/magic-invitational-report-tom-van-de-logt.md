@@ -2,7 +2,6 @@
 id: b4n8pcgh
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-tom-van-de-logt
 title: 'Magic Invitational Report: Tom van de Logt'
 published: '2001-10-19'
 column_slug: null

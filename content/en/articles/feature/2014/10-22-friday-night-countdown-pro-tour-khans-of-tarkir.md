@@ -2,7 +2,6 @@
 id: vcjpzg7b
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-22-friday-night-countdown-pro-tour-khans-of-tarkir
 title: 'Friday Night Countdown: Pro Tour Khans of Tarkir'
 published: '2014-10-22'
 column_slug: feature

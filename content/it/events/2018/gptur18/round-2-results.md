@@ -2,7 +2,6 @@
 id: 6asecbav
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-2-results
 title: Round 2 Results
 published: '2018-07-26'
 column_slug: null

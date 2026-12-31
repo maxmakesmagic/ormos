@@ -2,7 +2,6 @@
 id: pw3zj9qd
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/a-fixture-of-the-grand-prix-fixtures
 title: A Fixture of the Grand Prix Fixtures
 published: '2016-07-30'
 column_slug: null

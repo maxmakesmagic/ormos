@@ -2,7 +2,6 @@
 id: f9mmnedz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-09-grand-prix-richmond-coverage-round-10-results
 title: Grand Prix Richmond Coverage Round 10 Results
 published: '2014-03-09'
 column_slug: daily-deck

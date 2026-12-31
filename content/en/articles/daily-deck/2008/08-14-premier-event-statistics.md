@@ -2,7 +2,6 @@
 id: jsj8z69j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/08-14-premier-event-statistics
 title: Premier Event Statistics
 published: '2008-08-14'
 column_slug: daily-deck

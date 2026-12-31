@@ -2,7 +2,6 @@
 id: cntx81cb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-08-standard-daily-92781110
 title: 'Standard Daily #92781110'
 published: '2010-02-08'
 column_slug: magic-online-results

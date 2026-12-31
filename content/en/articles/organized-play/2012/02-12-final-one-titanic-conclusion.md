@@ -2,7 +2,6 @@
 id: xr7t2c51
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-12-final-one-titanic-conclusion
 title: 'Final: One Titanic Conclusion'
 published: '2012-02-12'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: gbektq29
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-17-snow-place-like-gnome
 title: Snow Place Like Gnome
 published: '2008-09-17'
 column_slug: daily-deck

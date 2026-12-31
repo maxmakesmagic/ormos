@@ -2,7 +2,6 @@
 id: vnsdrqgc
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-10-results-2
 title: ROUND 10 RESULTS
 published: '2017-02-12'
 column_slug: null

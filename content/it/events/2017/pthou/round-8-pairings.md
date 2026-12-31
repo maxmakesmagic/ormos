@@ -2,7 +2,6 @@
 id: cszypev7
 kind: event
 lang: it
-path: /it/events/2017/pthou/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-07-28'
 column_slug: null

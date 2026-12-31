@@ -2,7 +2,6 @@
 id: kffjgd10
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2026/12-07-card-list
 title: 'Magic Online Treasure Chests: December 7, 2026'
 column_slug: treasure-chests
 column: Treasure Chests

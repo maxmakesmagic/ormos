@@ -2,7 +2,6 @@
 id: 9337rcdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-public-events-thursday-ptq-scars-of
 title: '2010 Magic: The Gathering World Championships Public Events: Thursday PTQ,
   Scars of Mirrodin Booster Draft Top 8'
 published: '2010-12-11'

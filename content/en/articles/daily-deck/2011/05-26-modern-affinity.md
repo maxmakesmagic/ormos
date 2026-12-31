@@ -2,7 +2,6 @@
 id: n3tgaq1e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-26-modern-affinity
 title: Modern Affinity
 published: '2011-05-26'
 column_slug: daily-deck

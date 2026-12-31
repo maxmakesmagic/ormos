@@ -2,7 +2,6 @@
 id: mpfz80a6
 kind: event
 lang: en
-path: /en/events/2011/canat11/anderson-reigns-in-the-great-white-north
 title: Anderson Reigns in the Great White North!
 published: '2011-08-21'
 column_slug: null

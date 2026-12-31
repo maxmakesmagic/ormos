@@ -2,7 +2,6 @@
 id: zgzxtat2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grandy-prix-sydney-recap
 title: Grandy Prix Sydney Recap
 published: '2015-12-16'
 column_slug: event-coverage

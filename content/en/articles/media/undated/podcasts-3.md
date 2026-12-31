@@ -2,7 +2,6 @@
 id: stvzqrwp
 kind: article
 lang: en
-path: /en/articles/media/undated/podcasts-3
 title: PODCASTS
 published: null
 column_slug: media

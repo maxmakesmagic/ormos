@@ -2,7 +2,6 @@
 id: ydxcgexn
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/05-26-challenge-accepted
 title: Challenge Accepted!
 published: '2021-05-26'
 column_slug: card-preview

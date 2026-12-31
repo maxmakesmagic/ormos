@@ -2,7 +2,6 @@
 id: pqs15q9a
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/02-03-modern-sultai-swings
 title: Modern Sultai Swings
 published: '2015-02-03'
 column_slug: reconstructed

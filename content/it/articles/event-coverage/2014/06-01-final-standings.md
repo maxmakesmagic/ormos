@@ -2,7 +2,6 @@
 id: vbwbr45a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/06-01-final-standings
 title: Final Standings
 published: '2014-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: svmak55q
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-08-21/vintage-daily
 title: Vintage Daily
 published: '2015-08-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fq01bmrw
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-13-results
 title: 'Grand-Prix Barcelona: Round 13 Results'
 published: '2009-05-23'
 column_slug: null

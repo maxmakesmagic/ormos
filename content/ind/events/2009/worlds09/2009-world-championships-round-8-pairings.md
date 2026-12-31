@@ -2,7 +2,6 @@
 id: bp0k3fyw
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-8-pairings
 title: '2009 World Championships: Round 8 Pairings'
 published: '2009-11-20'
 column_slug: null

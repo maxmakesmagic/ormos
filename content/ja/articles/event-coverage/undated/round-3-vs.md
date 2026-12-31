@@ -2,7 +2,6 @@
 id: svtwh16d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-3-vs
 title: 'Round 3: 堂山剛志 vs. 能西圭一郎'
 published: null
 column_slug: event-coverage

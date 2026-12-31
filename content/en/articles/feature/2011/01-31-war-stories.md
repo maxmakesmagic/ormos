@@ -2,7 +2,6 @@
 id: z2ns801a
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-31-war-stories
 title: War Stories
 published: '2011-01-31'
 column_slug: feature

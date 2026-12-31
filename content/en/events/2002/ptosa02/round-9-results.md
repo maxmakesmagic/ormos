@@ -2,7 +2,6 @@
 id: k9g5z33f
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

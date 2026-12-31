@@ -2,7 +2,6 @@
 id: by4cr9yt
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

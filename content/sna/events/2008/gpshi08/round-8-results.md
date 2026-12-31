@@ -2,7 +2,6 @@
 id: 5rh533zd
 kind: event
 lang: sna
-path: /sna/events/2008/gpshi08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

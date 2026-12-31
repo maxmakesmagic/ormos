@@ -2,7 +2,6 @@
 id: chh3w320
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/07-16-japan-national-championship-round-13-results
 title: Japan National Championship Round 13 Results
 published: '2011-07-16'
 column_slug: event-coverage

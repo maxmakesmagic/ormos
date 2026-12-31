@@ -2,7 +2,6 @@
 id: 437v54p3
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-4-pairings
 title: Round 4 Pairings
 published: '2018-05-30'
 column_slug: null

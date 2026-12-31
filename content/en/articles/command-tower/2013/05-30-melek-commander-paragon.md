@@ -2,7 +2,6 @@
 id: 1qgc04xx
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/05-30-melek-commander-paragon
 title: Melek, Commander Paragon
 published: '2013-05-30'
 column_slug: command-tower

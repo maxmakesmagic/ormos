@@ -2,7 +2,6 @@
 id: a9b56pqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-05-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2008-09-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jfddxe8m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-pairings-results-standings-rounds-10-17
 title: Pairings, Results & Standings (Rounds 10-17)
 published: '2010-05-22'
 column_slug: event-coverage

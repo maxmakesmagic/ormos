@@ -2,7 +2,6 @@
 id: as1w3xte
 kind: event
 lang: en
-path: /en/events/2012/gpcol12/grand-prix-columbus-round-11-results
 title: Grand Prix Columbus Round 11 Results
 published: '2012-07-22'
 column_slug: null

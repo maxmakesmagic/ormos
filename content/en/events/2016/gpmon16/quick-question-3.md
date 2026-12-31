@@ -2,7 +2,6 @@
 id: 2a9qz510
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/quick-question-3
 title: Quick Question 3
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zje70p99
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-06-01'
 column_slug: null

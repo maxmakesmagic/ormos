@@ -2,7 +2,6 @@
 id: kg3n9gfg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-14-round-12-pods
 title: Round 12 Pods
 published: '2005-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c8dts17j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-alexander-witt-vs-jens-thoren
 title: Alexander Witt vs. Jens Thoren
 published: '2002-05-03'
 column_slug: event-coverage

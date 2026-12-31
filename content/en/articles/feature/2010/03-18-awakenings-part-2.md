@@ -2,7 +2,6 @@
 id: amq1rcdf
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-18-awakenings-part-2
 title: Awakenings, Part 2
 published: '2010-03-18'
 column_slug: feature

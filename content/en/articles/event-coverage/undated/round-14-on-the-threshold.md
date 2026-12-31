@@ -2,7 +2,6 @@
 id: p9er1f3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-on-the-threshold
 title: 'Round 14: On the Threshold'
 published: null
 column_slug: event-coverage

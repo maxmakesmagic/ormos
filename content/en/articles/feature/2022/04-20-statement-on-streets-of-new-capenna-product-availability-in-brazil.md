@@ -2,7 +2,6 @@
 id: 64j8qs8k
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-20-statement-on-streets-of-new-capenna-product-availability-in-brazil
 title: Statement on Streets of New Capenna Product Availability in Brazil
 published: '2022-04-20'
 column_slug: feature

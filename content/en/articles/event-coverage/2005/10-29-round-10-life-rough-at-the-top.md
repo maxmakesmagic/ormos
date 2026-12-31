@@ -2,7 +2,6 @@
 id: dq06r2js
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-10-life-rough-at-the-top
 title: 'Round 10: Life Rough at the Top'
 published: '2005-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 74pkq5p9
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

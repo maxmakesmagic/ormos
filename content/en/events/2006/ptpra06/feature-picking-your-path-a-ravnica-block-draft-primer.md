@@ -2,7 +2,6 @@
 id: 6sr76yb5
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/feature-picking-your-path-a-ravnica-block-draft-primer
 title: 'Feature: Picking Your Path: A Ravnica Block Draft Primer'
 published: null
 column_slug: null

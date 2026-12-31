@@ -2,7 +2,6 @@
 id: 6k0c2mcv
 kind: event
 lang: de
-path: /de/events/2009/gppra09/grand-prix-prague-2009-round-8-results-green-bracket
 title: 'Grand Prix Prague 2009: Round 8 Results, Green Bracket'
 published: '2009-09-05'
 column_slug: null

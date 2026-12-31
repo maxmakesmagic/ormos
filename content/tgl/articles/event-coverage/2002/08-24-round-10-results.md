@@ -2,7 +2,6 @@
 id: 632wf840
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-10-results
 title: Round 10 Results
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2pyatm89
 kind: event
 lang: en
-path: /en/events/2002/gpant02/draft-1-jelger-wiegersma-and-jan-doise
 title: 'Draft 1: Jelger Wiegersma and Jan Doise'
 published: null
 column_slug: null

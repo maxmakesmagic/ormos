@@ -2,7 +2,6 @@
 id: tyjsswk4
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2020-08-10/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2020-08-10'
 column_slug: null

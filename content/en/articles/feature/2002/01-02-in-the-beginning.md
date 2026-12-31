@@ -2,7 +2,6 @@
 id: 6qqf2eq7
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-02-in-the-beginning
 title: '"In the Beginning..."'
 published: '2002-01-02'
 column_slug: feature

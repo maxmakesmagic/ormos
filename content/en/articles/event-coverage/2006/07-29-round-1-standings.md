@@ -2,7 +2,6 @@
 id: 441ahm9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-1-standings
 title: Round 1 Standings
 published: '2006-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1v7rzme9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/11-03-all-in-fect
 title: All-In-Fect
 published: '2010-11-03'
 column_slug: buildingonabudget

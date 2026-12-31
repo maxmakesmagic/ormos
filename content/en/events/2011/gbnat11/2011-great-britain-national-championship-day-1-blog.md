@@ -2,7 +2,6 @@
 id: npmk47d0
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-day-1-blog
 title: 2011 Great Britain National Championship - Day 1 Blog
 published: '2011-08-19'
 column_slug: null

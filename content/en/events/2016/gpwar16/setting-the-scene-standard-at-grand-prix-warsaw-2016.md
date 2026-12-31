@@ -2,7 +2,6 @@
 id: gdmr25tc
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/setting-the-scene-standard-at-grand-prix-warsaw-2016
 title: Setting the Scene – Standard at Grand Prix Warsaw 2016
 published: '2016-10-29'
 column_slug: null

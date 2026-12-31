@@ -2,7 +2,6 @@
 id: 48c2e7z1
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/modern-metagame-breakdown
 title: Modern Metagame Breakdown
 published: '2017-01-07'
 column_slug: null

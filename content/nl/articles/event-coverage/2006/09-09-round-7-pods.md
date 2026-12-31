@@ -2,7 +2,6 @@
 id: thhwc7tk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-7-pods
 title: Round 7 Pods
 published: '2006-09-09'
 column_slug: event-coverage

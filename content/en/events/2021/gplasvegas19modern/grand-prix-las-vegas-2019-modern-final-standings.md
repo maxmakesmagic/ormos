@@ -2,7 +2,6 @@
 id: dvswx60v
 kind: event
 lang: en
-path: /en/events/2021/gplasvegas19modern/grand-prix-las-vegas-2019-modern-final-standings
 title: Grand Prix Las Vegas 2019 Modern Final Standings
 published: '2019-08-28'
 column_slug: null

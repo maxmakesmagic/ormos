@@ -2,7 +2,6 @@
 id: ga29zev1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-07-pro-tour-gatecrash-statistics-vs-pro-tour-field
 title: 'Pro Tour Gatecrash Statistics: Vs. Pro Tour Field'
 published: '2013-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sj4m6bgr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-quarterfinal-dominic-penton-vs-eduardo-sajgalik
 title: Quarterfinal - Dominic Penton vs. Eduardo Sajgalik
 published: '2011-08-21'
 column_slug: event-coverage

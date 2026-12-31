@@ -2,7 +2,6 @@
 id: qz7400bw
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/drafting-boros-with-paul-rietzl
 title: Drafting Boros with Paul Rietzl
 published: '2013-02-15'
 column_slug: null

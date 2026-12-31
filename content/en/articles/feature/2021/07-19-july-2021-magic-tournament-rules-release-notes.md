@@ -2,7 +2,6 @@
 id: hfh7y4f8
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-19-july-2021-magic-tournament-rules-release-notes
 title: July 2021 Magic Tournament Rules Release Notes
 published: '2021-07-19'
 column_slug: feature

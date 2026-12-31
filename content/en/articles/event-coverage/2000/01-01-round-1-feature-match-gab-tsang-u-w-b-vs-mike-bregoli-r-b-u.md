@@ -2,7 +2,6 @@
 id: 46nn75sc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-gab-tsang-u-w-b-vs-mike-bregoli-r-b-u
 title: 'Round 1 Feature Match: Gab Tsang (U/W/b) vs. Mike Bregoli (R/B/u)'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1brmns7d
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-03-24'
 column_slug: feature

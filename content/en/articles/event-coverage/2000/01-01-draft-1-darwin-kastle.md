@@ -2,7 +2,6 @@
 id: x6gvjzzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-darwin-kastle
 title: 'Draft 1: Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

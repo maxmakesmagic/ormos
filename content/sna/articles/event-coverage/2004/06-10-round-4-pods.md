@@ -2,7 +2,6 @@
 id: 6mp6rzgw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-4-pods
 title: Round 4 Pods
 published: '2004-06-10'
 column_slug: event-coverage

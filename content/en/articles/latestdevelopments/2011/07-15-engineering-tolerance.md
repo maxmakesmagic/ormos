@@ -2,7 +2,6 @@
 id: 16v9n4sg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/07-15-engineering-tolerance
 title: Engineering Tolerance
 published: '2011-07-15'
 column_slug: latestdevelopments

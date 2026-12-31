@@ -2,7 +2,6 @@
 id: cw6ryz4p
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/2008-great-britain-national-championship
 title: 2008 Great Britain National Championship
 published: null
 column_slug: null

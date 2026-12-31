@@ -2,7 +2,6 @@
 id: tkr3v9mc
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-22-some-background-thoughts-on-2-0
 title: Some Background Thoughts On 2.0
 published: '2003-07-22'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: nb4we7em
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/02-19-grand-prix-kobe-round-10-results
 title: Grand Prix Kobe Round 10 Results
 published: '2012-02-19'
 column_slug: event-coverage

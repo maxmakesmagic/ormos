@@ -2,7 +2,6 @@
 id: 5kywvx9k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-14-results
 title: Round 14 Results
 published: '2004-03-28'
 column_slug: event-coverage

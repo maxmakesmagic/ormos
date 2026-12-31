@@ -2,7 +2,6 @@
 id: 43n7ah77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-9-noah-boeken-vs-arjan-van-leeuwen
 title: 'Round 9: Noah Boeken vs. Arjan Van Leeuwen'
 published: '2002-03-24'
 column_slug: event-coverage

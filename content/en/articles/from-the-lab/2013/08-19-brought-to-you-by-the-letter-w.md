@@ -2,7 +2,6 @@
 id: vdk9qmb1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/08-19-brought-to-you-by-the-letter-w
 title: Brought to you by the Letter W
 published: '2013-08-19'
 column_slug: from-the-lab

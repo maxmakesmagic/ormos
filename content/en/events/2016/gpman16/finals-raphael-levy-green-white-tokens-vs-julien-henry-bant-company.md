@@ -2,7 +2,6 @@
 id: 32ze36dz
 kind: event
 lang: en
-path: /en/events/2016/gpman16/finals-raphael-levy-green-white-tokens-vs-julien-henry-bant-company
 title: 'Finals: Raphaël Lévy (Green-White Tokens) vs. Julien Henry (Bant Company)'
 published: '2016-05-29'
 column_slug: null

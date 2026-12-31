@@ -2,7 +2,6 @@
 id: 45h1epeh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1
 title: Something Wicked This Way Comes, Part 1
 published: '2010-09-05'
 column_slug: makingmagic

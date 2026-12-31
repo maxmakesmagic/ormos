@@ -2,7 +2,6 @@
 id: h6yhfvd6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-tzu-ching-kuo
 title: 'Player Profile: Tzu-Ching Kuo'
 published: '2012-08-26'
 column_slug: event-coverage

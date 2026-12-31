@@ -2,7 +2,6 @@
 id: 6qwgf1r2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-end-of-2001
 title: 'Week In Review: End of 2001'
 published: null
 column_slug: event-coverage

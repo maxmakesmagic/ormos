@@ -2,7 +2,6 @@
 id: eva2fgc9
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-4-results-blue
 title: Round 4 Results (Blue)
 published: null
 column_slug: null

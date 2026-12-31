@@ -2,7 +2,6 @@
 id: 8vd3rrgt
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/06-08-magic-online-announcements-june-8-2021
 title: Magic Online Announcements, June 8, 2021
 published: '2021-06-08'
 column_slug: magiconline

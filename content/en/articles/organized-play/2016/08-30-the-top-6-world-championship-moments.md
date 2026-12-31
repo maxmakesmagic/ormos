@@ -2,7 +2,6 @@
 id: 1wd2x3jz
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/08-30-the-top-6-world-championship-moments
 title: The Top 6 World Championship Moments
 published: '2016-08-30'
 column_slug: organized-play

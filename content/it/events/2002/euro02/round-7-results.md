@@ -2,7 +2,6 @@
 id: tavrjb4q
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

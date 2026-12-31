@@ -2,7 +2,6 @@
 id: 46gcgag1
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-6-pairings
 title: Grand Prix Kobe Round 6 Pairings
 published: '2011-04-23'
 column_slug: null

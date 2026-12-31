@@ -2,7 +2,6 @@
 id: x2gs8k1m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/07-31-odds-ends-hour-of-devastation-part-2
 title: 'Odds & Ends: Hour of Devastation, Part 2'
 published: '2017-07-31'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: dvs6w49y
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-16-freshmaker
 title: Freshmaker
 published: '2011-06-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cshmnm7r
 kind: event
 lang: en
-path: /en/events/2017/pthou/standard-master-last-leg-and-winners-interview
 title: Standard Master Last Leg, and Winner's Interview
 published: '2017-07-29'
 column_slug: null

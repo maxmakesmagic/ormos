@@ -2,7 +2,6 @@
 id: j0att2yt
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-09-wallpapers
 title: Wallpapers
 published: '2012-04-09'
 column_slug: feature

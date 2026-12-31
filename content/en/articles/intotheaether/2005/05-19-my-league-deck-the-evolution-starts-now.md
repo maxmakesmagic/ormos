@@ -2,7 +2,6 @@
 id: b9r5eper
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/05-19-my-league-deck-the-evolution-starts-now
 title: My League Deck, the Evolution Starts Now!
 published: '2005-05-19'
 column_slug: intotheaether

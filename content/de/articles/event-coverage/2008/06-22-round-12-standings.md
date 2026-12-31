@@ -2,7 +2,6 @@
 id: 78bt8e15
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-22-round-12-standings
 title: Round 12 Standings
 published: '2008-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4f9sm0xm
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/06-07-somebody-elses-toys
 title: Somebody Else's Toys
 published: '2012-06-07'
 column_slug: top-decks

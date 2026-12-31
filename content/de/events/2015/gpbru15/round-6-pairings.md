@@ -2,7 +2,6 @@
 id: ag774qh2
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rr780av7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/07-31-round-4-green-pairings
 title: Round 4 Green Pairings
 published: '2010-07-31'
 column_slug: event-coverage

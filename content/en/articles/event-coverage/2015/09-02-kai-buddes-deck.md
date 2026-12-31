@@ -2,7 +2,6 @@
 id: w7nykxaa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-kai-buddes-deck
 title: Kai Budde's Deck
 published: '2015-09-02'
 column_slug: event-coverage

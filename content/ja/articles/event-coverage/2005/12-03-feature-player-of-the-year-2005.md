@@ -2,7 +2,6 @@
 id: jqvp1mp6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-feature-player-of-the-year-2005
 title: 'Feature: Player of the Year 2005 津村 健志(広島)'
 published: '2005-12-03'
 column_slug: event-coverage

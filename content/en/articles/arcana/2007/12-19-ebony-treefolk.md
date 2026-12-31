@@ -2,7 +2,6 @@
 id: 57yv19w2
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-19-ebony-treefolk
 title: Ebony Treefolk
 published: '2007-12-19'
 column_slug: arcana

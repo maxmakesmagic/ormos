@@ -2,7 +2,6 @@
 id: c6y0q0y8
 kind: event
 lang: en
-path: /en/events/2016/gprim16/round-13-when-worlds-competitors-collide
 title: 'Round 13: When Worlds (Competitors) Collide'
 published: '2016-08-14'
 column_slug: null

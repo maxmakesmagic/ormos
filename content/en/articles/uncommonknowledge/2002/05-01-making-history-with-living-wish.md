@@ -2,7 +2,6 @@
 id: w4e9ww8s
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/05-01-making-history-with-living-wish
 title: Making History with Living Wish
 published: '2002-05-01'
 column_slug: uncommonknowledge

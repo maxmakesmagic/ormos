@@ -2,7 +2,6 @@
 id: 44bh8bzp
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-08-23'
 column_slug: null

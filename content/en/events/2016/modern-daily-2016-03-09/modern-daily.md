@@ -2,7 +2,6 @@
 id: brzxar5d
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-03-09/modern-daily
 title: Modern Daily
 published: '2016-03-09'
 column_slug: null

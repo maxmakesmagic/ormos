@@ -2,7 +2,6 @@
 id: 7kdfz09k
 kind: event
 lang: en
-path: /en/events/2006/canat06/canada-champion-crowned
 title: Canada Champion Crowned
 published: null
 column_slug: null

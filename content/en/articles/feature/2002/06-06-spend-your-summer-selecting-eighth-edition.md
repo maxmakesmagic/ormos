@@ -2,7 +2,6 @@
 id: eckvnxbf
 kind: article
 lang: en
-path: /en/articles/feature/2002/06-06-spend-your-summer-selecting-eighth-edition
 title: Spend Your Summer Selecting Eighth Edition
 published: '2002-06-06'
 column_slug: feature

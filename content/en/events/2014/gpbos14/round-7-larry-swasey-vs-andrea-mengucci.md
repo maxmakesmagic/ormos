@@ -2,7 +2,6 @@
 id: 623cya4t
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-7-larry-swasey-vs-andrea-mengucci
 title: 'ROUND 7: LARRY SWASEY VS. ANDREA MENGUCCI'
 published: '2014-07-27'
 column_slug: null

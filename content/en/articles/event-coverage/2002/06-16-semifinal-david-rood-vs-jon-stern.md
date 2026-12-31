@@ -2,7 +2,6 @@
 id: j8w9vx49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-semifinal-david-rood-vs-jon-stern
 title: 'Semifinal: David Rood vs. Jon Stern'
 published: '2002-06-16'
 column_slug: event-coverage

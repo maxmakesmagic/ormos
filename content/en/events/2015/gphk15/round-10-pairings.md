@@ -2,7 +2,6 @@
 id: nw5pnt40
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-10'
 column_slug: null

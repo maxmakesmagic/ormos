@@ -2,7 +2,6 @@
 id: se3mzacj
 kind: event
 lang: tgl
-path: /tgl/events/2021/gpnagoya19/grand-prix-nagoya-2019-final-standings
 title: Grand Prix Nagoya 2019 Final Standings
 published: '2019-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aenr916q
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-5-pairings-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 5 Pairings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: event-coverage

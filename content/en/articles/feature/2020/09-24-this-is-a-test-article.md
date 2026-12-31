@@ -2,7 +2,6 @@
 id: 258tcswk
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-24-this-is-a-test-article
 title: This is a Test Article
 published: '2020-09-24'
 column_slug: feature

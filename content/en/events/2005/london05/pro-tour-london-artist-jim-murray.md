@@ -2,7 +2,6 @@
 id: bq8geren
 kind: event
 lang: en
-path: /en/events/2005/london05/pro-tour-london-artist-jim-murray
 title: Pro Tour London Artist - Jim Murray
 published: null
 column_slug: null

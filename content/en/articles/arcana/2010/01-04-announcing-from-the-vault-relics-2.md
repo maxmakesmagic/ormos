@@ -2,7 +2,6 @@
 id: pchfcjd3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2
 title: 'Announcing From the Vault: Relics'
 published: '2010-01-04'
 column_slug: arcana

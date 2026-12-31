@@ -2,7 +2,6 @@
 id: kczt0cnf
 kind: event
 lang: en
-path: /en/events/2010/paris11ptq/pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-33
 title: 'Pro Tour–Paris Qualifier Season: Top 8 Booster Draft Deck Lists'
 published: null
 column_slug: null

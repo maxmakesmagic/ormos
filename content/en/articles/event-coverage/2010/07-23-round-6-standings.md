@@ -2,7 +2,6 @@
 id: pkhvym6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-6-standings
 title: Round 6 Standings
 published: '2010-07-23'
 column_slug: event-coverage

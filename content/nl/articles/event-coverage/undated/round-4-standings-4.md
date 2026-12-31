@@ -2,7 +2,6 @@
 id: t50ex8en
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-4-standings-4
 title: Round 4 Standings
 published: null
 column_slug: event-coverage

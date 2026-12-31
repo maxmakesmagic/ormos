@@ -2,7 +2,6 @@
 id: 1vveehj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-1-tii-iii-iii-ime-is-on-my-side
 title: 'Round 1: Tii-iii-iii-ime... Is on my Side...'
 published: '2007-10-13'
 column_slug: event-coverage

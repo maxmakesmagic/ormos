@@ -2,7 +2,6 @@
 id: 57fzzn7j
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/06-25-golden-rules
 title: Golden Rules
 published: '2009-06-25'
 column_slug: from-the-lab

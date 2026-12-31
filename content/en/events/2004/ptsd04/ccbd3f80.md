@@ -2,7 +2,6 @@
 id: ccbd3f80
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/ccbd3f80
 title: Untitled document
 published: null
 column_slug: null

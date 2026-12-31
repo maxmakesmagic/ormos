@@ -2,7 +2,6 @@
 id: kq8n7zfp
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/07-24-round-2-results
 title: Round 2 Results
 published: '2010-07-24'
 column_slug: event-coverage

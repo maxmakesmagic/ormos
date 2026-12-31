@@ -2,7 +2,6 @@
 id: tjwytef7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/world-championship-deck-analysis-resistance-to-rapidity
 title: World Championship Deck Analysis - Resistance to Rapidity
 published: null
 column_slug: event-coverage

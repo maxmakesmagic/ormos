@@ -2,7 +2,6 @@
 id: jxb2q81c
 kind: event
 lang: de
-path: /de/events/2008/gpphi08/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

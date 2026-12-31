@@ -2,7 +2,6 @@
 id: f0cfybj1
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

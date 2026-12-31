@@ -2,7 +2,6 @@
 id: d88530dp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-sam-lount-vs-terry-tsang
 title: 'Quarterfinals: Sam Lount vs. Terry Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p2fqyw33
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/07-25-x-appeal
 title: X Appeal
 published: '2007-07-25'
 column_slug: houseofcards

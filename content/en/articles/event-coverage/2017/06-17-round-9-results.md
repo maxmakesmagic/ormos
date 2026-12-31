@@ -2,7 +2,6 @@
 id: dz6njwmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-9-results
 title: ROUND 9 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2ndhwcpx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-14-pairings
 title: Round 14 Pairings
 published: '2002-05-12'
 column_slug: event-coverage

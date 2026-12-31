@@ -2,7 +2,6 @@
 id: eww96ecs
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/04-24-referential-treatment
 title: Referential Treatment
 published: '2002-04-24'
 column_slug: uncommonknowledge

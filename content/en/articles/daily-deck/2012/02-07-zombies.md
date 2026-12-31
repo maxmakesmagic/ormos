@@ -2,7 +2,6 @@
 id: 4qvxg3j1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-07-zombies
 title: Zombies!
 published: '2012-02-07'
 column_slug: daily-deck

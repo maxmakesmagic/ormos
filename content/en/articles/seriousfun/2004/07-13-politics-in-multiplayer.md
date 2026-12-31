@@ -2,7 +2,6 @@
 id: 95yfajhe
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/07-13-politics-in-multiplayer
 title: Politics In Multiplayer!
 published: '2004-07-13'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: z6h09kde
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-28-the-top-50-artifacts-of-all-time
 title: The Top 50 Artifacts of All Time
 published: '2005-02-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rycdp44y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-4-pairings-blue-bracket
 title: Round 4 Pairings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1xja2q5h
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-1-vs
 title: 'Round 1: 森田 雅彦(大阪) vs. 鍛冶 友浩(埼玉)'
 published: null
 column_slug: null

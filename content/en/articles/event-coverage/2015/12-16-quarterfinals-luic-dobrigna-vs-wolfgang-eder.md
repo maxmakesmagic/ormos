@@ -2,7 +2,6 @@
 id: y2mremfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinals-luic-dobrigna-vs-wolfgang-eder
 title: 'Quarterfinals: Luic Dobrigna vs. Wolfgang Eder'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qz9dgjp9
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-standings-round-6
 title: 'Blue Bracket: Standings Round 6'
 published: '2008-10-18'
 column_slug: null

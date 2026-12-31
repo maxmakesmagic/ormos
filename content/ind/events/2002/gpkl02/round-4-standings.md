@@ -2,7 +2,6 @@
 id: 2hcc8wm9
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

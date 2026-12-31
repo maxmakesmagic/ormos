@@ -2,7 +2,6 @@
 id: r8znkn05
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-29-the-magic-is-back
 title: The Magic Is Back
 published: '2009-06-29'
 column_slug: feature

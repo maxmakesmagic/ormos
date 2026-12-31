@@ -2,7 +2,6 @@
 id: nm3yz3bb
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-nm3yz3bb
 title: Day 1 Undefeated Decklists
 published: 2015-03-08
 event_code: null

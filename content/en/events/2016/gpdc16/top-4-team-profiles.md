@@ -2,7 +2,6 @@
 id: 6ykadj6h
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/top-4-team-profiles
 title: TOP 4 TEAM PROFILES
 published: '2016-03-13'
 column_slug: null

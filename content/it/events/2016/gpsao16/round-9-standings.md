@@ -2,7 +2,6 @@
 id: 48hewxxs
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-07-02'
 column_slug: null

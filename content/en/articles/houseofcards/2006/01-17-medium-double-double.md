@@ -2,7 +2,6 @@
 id: yynznns9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/01-17-medium-double-double
 title: Medium Double-Double
 published: '2006-01-17'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: yt9f4f04
 kind: event
 lang: en
-path: /en/events/2002/mi02/onslaught-rochester-draft-decks
 title: Onslaught Rochester Draft Decks
 published: null
 column_slug: null

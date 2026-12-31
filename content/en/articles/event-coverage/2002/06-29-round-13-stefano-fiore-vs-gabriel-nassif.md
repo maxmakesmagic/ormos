@@ -2,7 +2,6 @@
 id: r0rrvr4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-13-stefano-fiore-vs-gabriel-nassif
 title: 'Round 13: Stefano Fiore vs. Gabriel Nassif'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2nsv50pp
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-02-adventures-in-the-forgotten-realms-mechanics
 title: Adventures in the Forgotten Realms Mechanics
 published: '2021-07-02'
 column_slug: feature

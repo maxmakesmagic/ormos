@@ -2,7 +2,6 @@
 id: 4xhbvxma
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/09-06-online-rotations
 title: Online Rotations
 published: '2002-09-06'
 column_slug: latestdevelopments

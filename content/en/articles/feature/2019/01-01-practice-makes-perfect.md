@@ -2,7 +2,6 @@
 id: 7jrvwhkw
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-01-practice-makes-perfect
 title: Practice Makes Perfect
 published: '2019-01-01'
 column_slug: feature

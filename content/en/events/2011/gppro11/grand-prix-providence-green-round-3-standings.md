@@ -2,7 +2,6 @@
 id: dk7t9fc3
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-3-standings
 title: Grand Prix Providence Green Round 3 Standings
 published: '2011-05-28'
 column_slug: null

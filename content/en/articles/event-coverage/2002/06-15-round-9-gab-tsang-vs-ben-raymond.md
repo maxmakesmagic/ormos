@@ -2,7 +2,6 @@
 id: zhvtnzjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-9-gab-tsang-vs-ben-raymond
 title: 'Round 9: Gab Tsang vs. Ben Raymond'
 published: '2002-06-15'
 column_slug: event-coverage

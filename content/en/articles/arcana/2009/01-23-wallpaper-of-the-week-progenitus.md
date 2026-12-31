@@ -2,7 +2,6 @@
 id: 6f3f2zv4
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-23-wallpaper-of-the-week-progenitus
 title: 'Wallpaper of the Week: Progenitus'
 published: '2009-01-23'
 column_slug: arcana

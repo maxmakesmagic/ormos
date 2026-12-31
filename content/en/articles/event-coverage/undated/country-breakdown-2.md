@@ -2,7 +2,6 @@
 id: a7acx83t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/country-breakdown-2
 title: Country Breakdown
 published: null
 column_slug: event-coverage

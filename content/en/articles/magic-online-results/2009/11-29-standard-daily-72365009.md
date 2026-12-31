@@ -2,7 +2,6 @@
 id: n960pwps
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-29-standard-daily-72365009
 title: 'Standard Daily #72365009'
 published: '2009-11-29'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: wwt4knva
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-27-standard-premier-535244213
 title: 'Standard Premier #535244213'
 published: '2013-04-27'
 column_slug: magic-online-results

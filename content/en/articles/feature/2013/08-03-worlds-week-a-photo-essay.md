@@ -2,7 +2,6 @@
 id: tbzhs0zg
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-worlds-week-a-photo-essay
 title: Worlds Week - A Photo Essay
 published: '2013-08-03'
 column_slug: feature

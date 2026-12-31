@@ -2,7 +2,6 @@
 id: 29jjjcre
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-5-jeff-gerstl-vs-david-rood
 title: 'Round 5: Jeff Gerstl vs. David Rood'
 published: null
 column_slug: null

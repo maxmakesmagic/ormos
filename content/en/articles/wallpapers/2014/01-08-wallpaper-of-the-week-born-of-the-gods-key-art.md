@@ -2,7 +2,6 @@
 id: 66sd3yzs
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/01-08-wallpaper-of-the-week-born-of-the-gods-key-art
 title: 'Wallpaper of the Week: Born of the Gods Key Art'
 published: '2014-01-08'
 column_slug: wallpapers

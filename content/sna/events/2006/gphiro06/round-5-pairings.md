@@ -2,7 +2,6 @@
 id: ae96j17a
 kind: event
 lang: sna
-path: /sna/events/2006/gphiro06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

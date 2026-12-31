@@ -2,7 +2,6 @@
 id: pr2grfzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-draft-raphael-levy
 title: 'Top 8 Draft: Raphaël Lévy'
 published: '2015-09-02'
 column_slug: event-coverage

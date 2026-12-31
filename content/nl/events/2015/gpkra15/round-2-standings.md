@@ -2,7 +2,6 @@
 id: 3b53pss6
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-04-18'
 column_slug: null

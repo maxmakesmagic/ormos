@@ -2,7 +2,6 @@
 id: bk8xavag
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/10-28-days-of-future-future-kaladesh
 title: 'Days of Future Future: Kaladesh'
 published: '2016-10-28'
 column_slug: latestdevelopments

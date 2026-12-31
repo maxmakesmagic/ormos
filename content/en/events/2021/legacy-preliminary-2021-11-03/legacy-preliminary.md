@@ -2,7 +2,6 @@
 id: wmshz2j9
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-11-03/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-11-03'
 column_slug: null

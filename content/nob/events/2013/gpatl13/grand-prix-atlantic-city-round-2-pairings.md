@@ -2,7 +2,6 @@
 id: b3w39sg7
 kind: event
 lang: nob
-path: /nob/events/2013/gpatl13/grand-prix-atlantic-city-round-2-pairings
 title: Grand Prix Atlantic City Round 2 Pairings
 published: '2013-01-12'
 column_slug: null

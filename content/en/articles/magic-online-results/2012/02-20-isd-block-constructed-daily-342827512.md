@@ -2,7 +2,6 @@
 id: tenhgag1
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/02-20-isd-block-constructed-daily-342827512
 title: 'ISD Block Constructed Daily #342827512'
 published: '2012-02-20'
 column_slug: magic-online-results

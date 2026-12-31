@@ -2,7 +2,6 @@
 id: w9wpekec
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/finals-pressure-and-skill
 title: 'Finals: Pressure and Skill'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d3brbrhp
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-white-dragon-linda-a-velha-portugal
 title: 'Rise of the Eldrazi Game Day: White Dragon, Linda a Velha, Portugal'
 published: null
 column_slug: null

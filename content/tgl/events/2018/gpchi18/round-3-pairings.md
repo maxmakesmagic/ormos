@@ -2,7 +2,6 @@
 id: 1ak7919n
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-07-18'
 column_slug: null

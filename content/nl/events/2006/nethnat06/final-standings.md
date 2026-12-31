@@ -2,7 +2,6 @@
 id: r4apdzfq
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/final-standings
 title: Final Standings
 published: null
 column_slug: null

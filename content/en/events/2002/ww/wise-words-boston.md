@@ -2,7 +2,6 @@
 id: dxf2bxx9
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-boston
 title: Wise Words - Boston
 published: '2002-10-04'
 column_slug: null

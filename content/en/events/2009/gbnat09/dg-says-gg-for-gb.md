@@ -2,7 +2,6 @@
 id: dv98ps7n
 kind: event
 lang: en
-path: /en/events/2009/gbnat09/dg-says-gg-for-gb
 title: DG says GG for GB
 published: '2009-08-06'
 column_slug: null

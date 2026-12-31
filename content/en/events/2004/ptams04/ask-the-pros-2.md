@@ -2,7 +2,6 @@
 id: 8p01g2ea
 kind: event
 lang: en
-path: /en/events/2004/ptams04/ask-the-pros-2
 title: 'Ask The Pros:'
 published: null
 column_slug: null

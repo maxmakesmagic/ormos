@@ -2,7 +2,6 @@
 id: ntmd9red
 kind: event
 lang: en
-path: /en/events/2009/sandiego10ptq/pro-toursan-diego-qualifying-season-top-8-decklists-41
 title: 'Pro Tour–San Diego Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

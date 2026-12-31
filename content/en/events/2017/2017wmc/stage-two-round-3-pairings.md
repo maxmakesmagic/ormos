@@ -2,7 +2,6 @@
 id: 1jr879de
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-3-pairings
 title: Stage Two Round 3 Pairings
 published: '2017-12-02'
 column_slug: null

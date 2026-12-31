@@ -2,7 +2,6 @@
 id: ddpfaft9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-9-pairings-2
 title: Round 9 Pairings
 published: '2006-03-26'
 column_slug: event-coverage

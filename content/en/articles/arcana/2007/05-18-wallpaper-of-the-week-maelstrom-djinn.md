@@ -2,7 +2,6 @@
 id: 8bx8kdtd
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-18-wallpaper-of-the-week-maelstrom-djinn
 title: 'Wallpaper of the Week: Maelstrom Djinn'
 published: '2007-05-18'
 column_slug: arcana

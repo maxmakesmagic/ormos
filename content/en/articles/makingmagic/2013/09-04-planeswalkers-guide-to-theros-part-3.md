@@ -2,7 +2,6 @@
 id: ny2afjpd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-04-planeswalkers-guide-to-theros-part-3
 title: Planeswalker's Guide to Theros, Part 3
 published: '2013-09-04'
 column_slug: makingmagic

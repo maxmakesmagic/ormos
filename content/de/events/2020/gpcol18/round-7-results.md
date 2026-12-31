@@ -2,7 +2,6 @@
 id: tnwga5jr
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-7-results
 title: Round 7 Results
 published: '2018-04-24'
 column_slug: null

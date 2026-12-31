@@ -2,7 +2,6 @@
 id: 55d0x4p0
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/12-08-quiet-moments
 title: Quiet Moments
 published: '2016-12-08'
 column_slug: magic-story

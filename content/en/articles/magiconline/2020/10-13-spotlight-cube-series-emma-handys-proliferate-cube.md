@@ -2,7 +2,6 @@
 id: 2fptss3b
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/10-13-spotlight-cube-series-emma-handys-proliferate-cube
 title: Spotlight Cube Series – Emma Handy's Proliferate Cube
 published: '2020-10-13'
 column_slug: magiconline

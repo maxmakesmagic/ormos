@@ -2,7 +2,6 @@
 id: 51dtfbyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-latin-america-championship-standard-deck-analysis
 title: Latin America Championship Standard Deck Analysis
 published: '2000-01-01'
 column_slug: event-coverage

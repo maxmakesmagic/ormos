@@ -2,7 +2,6 @@
 id: 61zbxva8
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-10-15/standard-preliminary
 title: Standard Preliminary
 published: '2021-10-15'
 column_slug: null

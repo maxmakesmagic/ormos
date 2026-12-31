@@ -2,7 +2,6 @@
 id: xxrr4kpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-ben-ronaldson-england-vs-martin-zuercher-switzerland
 title: 'Quarterfinal Feature Match: Ben Ronaldson (England) vs. Martin Zuercher (Switzerland)'
 published: '2015-12-16'
 column_slug: event-coverage

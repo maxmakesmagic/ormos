@@ -2,7 +2,6 @@
 id: 15xa592e
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

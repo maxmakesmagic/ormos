@@ -2,7 +2,6 @@
 id: zd2aax64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-grand-prix-bochum-round-9-blue-pairings
 title: 'Grand-Prix Bochum: Round 9 Blue Pairings'
 published: '2010-10-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vxw7fq5a
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-21-banned-restricted-icons-2
 title: Banned/Restricted Icons
 published: '2010-12-21'
 column_slug: arcana

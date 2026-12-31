@@ -2,7 +2,6 @@
 id: wyf8fwns
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-401-games-toronto-ontario
 title: 'Rise of the Eldrazi Game Day: 401 Games, Toronto, Ontario'
 published: null
 column_slug: null

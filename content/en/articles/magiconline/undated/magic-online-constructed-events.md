@@ -2,7 +2,6 @@
 id: qz109m25
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-constructed-events
 title: Magic Online Constructed Events
 published: null
 column_slug: magiconline

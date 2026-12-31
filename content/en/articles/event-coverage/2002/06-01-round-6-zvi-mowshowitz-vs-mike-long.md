@@ -2,7 +2,6 @@
 id: y6bsy6jh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-6-zvi-mowshowitz-vs-mike-long
 title: 'Round 6: Zvi Mowshowitz vs. Mike Long'
 published: '2002-06-01'
 column_slug: event-coverage

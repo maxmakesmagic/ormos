@@ -2,7 +2,6 @@
 id: cedxmz60
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-11-results-3
 title: Round 11 Results
 published: null
 column_slug: null

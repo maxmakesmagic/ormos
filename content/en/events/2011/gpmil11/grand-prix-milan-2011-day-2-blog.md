@@ -2,7 +2,6 @@
 id: 8bvx4gmt
 kind: event
 lang: en
-path: /en/events/2011/gpmil11/grand-prix-milan-2011-day-2-blog
 title: Grand Prix Milan 2011 Day 2 Blog
 published: '2011-10-09'
 column_slug: null

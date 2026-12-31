@@ -2,7 +2,6 @@
 id: k5d02ke2
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/gateway-round-5-frank-karsten-vs-alexander-witt
 title: 'Gateway Round 5: Frank Karsten vs. Alexander Witt'
 published: null
 column_slug: null

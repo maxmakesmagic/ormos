@@ -2,7 +2,6 @@
 id: 96fdfh2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-11-zendikar-game-day-avalon-game-arena-san-pedro-san-jose-costa-rica
 title: 'Zendikar Game Day: Avalon Game Arena, San Pedro San Jose, Costa Rica'
 published: '2009-11-11'
 column_slug: event-coverage

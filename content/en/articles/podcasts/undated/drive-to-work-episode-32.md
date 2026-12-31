@@ -2,7 +2,6 @@
 id: nn0fmxhx
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-32
 title: 'Drive to Work: Episode 32'
 published: null
 column_slug: podcasts

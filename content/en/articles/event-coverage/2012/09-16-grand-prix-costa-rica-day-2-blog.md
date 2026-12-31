@@ -2,7 +2,6 @@
 id: 7nyk4cr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-day-2-blog
 title: Grand Prix Costa Rica Day 2 Blog
 published: '2012-09-16'
 column_slug: event-coverage

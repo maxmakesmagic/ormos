@@ -2,7 +2,6 @@
 id: wefzmqe1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/masters-series-coverage-new-york-2000
 title: 'MASTERS SERIES COVERAGE: NEW YORK 2000'
 published: null
 column_slug: event-coverage

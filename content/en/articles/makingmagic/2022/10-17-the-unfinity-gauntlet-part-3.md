@@ -2,7 +2,6 @@
 id: 7bnxjpsm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/10-17-the-unfinity-gauntlet-part-3
 title: The Unfinity Gauntlet, Part 3
 published: '2022-10-17'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 6ex2852h
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/07-02-captain-kurkesh
 title: Captain Kurkesh
 published: '2014-07-02'
 column_slug: from-the-lab

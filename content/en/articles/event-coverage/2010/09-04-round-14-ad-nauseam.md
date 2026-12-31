@@ -2,7 +2,6 @@
 id: qca6p311
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-14-ad-nauseam
 title: 'Round 14: Ad Nauseam...'
 published: '2010-09-04'
 column_slug: event-coverage

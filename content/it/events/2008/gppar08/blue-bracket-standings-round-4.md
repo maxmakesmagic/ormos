@@ -2,7 +2,6 @@
 id: f8h2fgq1
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-standings-round-4
 title: 'Blue Bracket: Standings Round 4'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jxm3dk78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-10-bottom-set-vs-watch-out-for-timberwatch
 title: 'Round 10: Bottom Set vs. Watch Out for Timberwatch'
 published: '2003-09-13'
 column_slug: event-coverage

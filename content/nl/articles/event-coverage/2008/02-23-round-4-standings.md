@@ -2,7 +2,6 @@
 id: f7eee2fn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-4-standings
 title: Round 4 Standings
 published: '2008-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hy2vtxns
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-9-atarka-results
 title: ROUND 9 ATARKA RESULTS
 published: '2015-06-13'
 column_slug: null

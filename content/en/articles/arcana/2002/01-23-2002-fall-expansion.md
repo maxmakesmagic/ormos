@@ -2,7 +2,6 @@
 id: m43gp9d2
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-23-2002-fall-expansion
 title: 2002 Fall Expansion
 published: '2002-01-23'
 column_slug: arcana

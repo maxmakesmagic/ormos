@@ -2,7 +2,6 @@
 id: zzvs8xh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-new-york-city-2016
 title: GRAND PRIX NEW YORK CITY 2016
 published: null
 column_slug: event-coverage

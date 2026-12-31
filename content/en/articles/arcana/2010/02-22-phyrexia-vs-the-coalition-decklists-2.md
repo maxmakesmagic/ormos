@@ -2,7 +2,6 @@
 id: 9nmwd5zw
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-22-phyrexia-vs-the-coalition-decklists-2
 title: Phyrexia vs. The Coalition Decklists
 published: '2010-02-22'
 column_slug: arcana

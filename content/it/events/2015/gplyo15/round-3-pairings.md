@@ -2,7 +2,6 @@
 id: a4cw86q7
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-3-pairings
 title: Round 3 Pairings
 published: '2015-10-31'
 column_slug: null

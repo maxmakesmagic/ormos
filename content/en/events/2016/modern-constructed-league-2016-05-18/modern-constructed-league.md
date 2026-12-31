@@ -2,7 +2,6 @@
 id: 6gysx7dt
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-05-18/modern-constructed-league
 title: Modern Constructed League
 published: '2016-05-17'
 column_slug: null

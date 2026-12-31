@@ -2,7 +2,6 @@
 id: cb17q7ea
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

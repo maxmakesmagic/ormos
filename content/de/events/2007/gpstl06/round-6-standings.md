@@ -2,7 +2,6 @@
 id: 4378cn53
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

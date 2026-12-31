@@ -2,7 +2,6 @@
 id: mv6v4145
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-12-grand-prix-paris-round-9-green-standings
 title: Grand Prix Paris Round 9 Green Standings
 published: '2011-02-12'
 column_slug: event-coverage

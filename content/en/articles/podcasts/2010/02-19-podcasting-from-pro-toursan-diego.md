@@ -2,7 +2,6 @@
 id: rngh4sje
 kind: article
 lang: en
-path: /en/articles/podcasts/2010/02-19-podcasting-from-pro-toursan-diego
 title: Podcasting from Pro Tour–San Diego
 published: '2010-02-19'
 column_slug: podcasts

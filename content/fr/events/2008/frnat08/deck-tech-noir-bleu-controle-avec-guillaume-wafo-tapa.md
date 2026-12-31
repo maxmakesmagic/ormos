@@ -2,7 +2,6 @@
 id: 88a67yqz
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/deck-tech-noir-bleu-controle-avec-guillaume-wafo-tapa
 title: 'Deck Tech: Noir Bleu Contrôle avec Guillaume Wafo-Tapa'
 published: null
 column_slug: null

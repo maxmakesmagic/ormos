@@ -2,7 +2,6 @@
 id: 5820w8gh
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/02-19-grand-prix-lincoln-2012-final-standings
 title: Grand Prix Lincoln 2012 - Final Standings
 published: '2012-02-19'
 column_slug: event-coverage

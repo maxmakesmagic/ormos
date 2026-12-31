@@ -2,7 +2,6 @@
 id: emkk07zb
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-15-pairings
 title: Grand Prix Toronto Round 15 Pairings
 published: '2012-12-08'
 column_slug: null

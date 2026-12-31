@@ -2,7 +2,6 @@
 id: 2c8wmqse
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

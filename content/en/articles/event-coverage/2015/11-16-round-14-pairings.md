@@ -2,7 +2,6 @@
 id: rbrmvam1
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-16-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-11-16'
 column_slug: event-coverage

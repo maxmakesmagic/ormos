@@ -2,7 +2,6 @@
 id: 3qcatdq6
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

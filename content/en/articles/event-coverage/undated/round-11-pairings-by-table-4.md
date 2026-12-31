@@ -2,7 +2,6 @@
 id: 3mepg9gx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-pairings-by-table-4
 title: Round 11 Pairings (by Table)
 published: null
 column_slug: event-coverage

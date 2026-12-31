@@ -2,7 +2,6 @@
 id: q1wv6dnv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-round-8-results
 title: Round 8 Results
 published: '2008-07-19'
 column_slug: event-coverage

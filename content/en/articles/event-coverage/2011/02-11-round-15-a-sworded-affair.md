@@ -2,7 +2,6 @@
 id: k5wagb51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-round-15-a-sworded-affair
 title: 'Round 15: A Sworded Affair'
 published: '2011-02-11'
 column_slug: event-coverage

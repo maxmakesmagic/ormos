@@ -2,7 +2,6 @@
 id: aks5sdkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-richard-osterburg-vs-dominik-hothow
 title: 'Quarterfinal Feature Match: Richard Osterburg vs. Dominik Hothow'
 published: '2015-12-16'
 column_slug: event-coverage

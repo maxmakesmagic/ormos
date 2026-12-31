@@ -2,7 +2,6 @@
 id: wf2hda7j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/12-05-developing-devotion
 title: Developing Devotion
 published: '2013-12-05'
 column_slug: latestdevelopments

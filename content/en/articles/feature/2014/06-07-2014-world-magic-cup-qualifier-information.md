@@ -2,7 +2,6 @@
 id: 2xpp1j40
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-07-2014-world-magic-cup-qualifier-information
 title: 2014 WORLD MAGIC CUP QUALIFIER INFORMATION
 published: '2014-06-07'
 column_slug: feature

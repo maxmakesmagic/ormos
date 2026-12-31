@@ -2,7 +2,6 @@
 id: 30s62y3w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-21-walking-the-planes-too-old-for-this
 title: 'Walking the Planes: Too Old For This'
 published: '2013-06-21'
 column_slug: daily-deck

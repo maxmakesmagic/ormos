@@ -2,7 +2,6 @@
 id: ntbxa0k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-day-1-of-grand-prix-tampa
 title: Day 1 of Grand Prix Tampa
 published: '2002-02-23'
 column_slug: event-coverage

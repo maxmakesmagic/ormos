@@ -2,7 +2,6 @@
 id: 4415faz2
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/06-01-card-of-the-day-june-2006
 title: Card of the Day - June, 2006
 published: '2006-06-01'
 column_slug: cardoftheday

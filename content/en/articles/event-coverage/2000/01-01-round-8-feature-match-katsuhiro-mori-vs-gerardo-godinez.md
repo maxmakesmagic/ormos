@@ -2,7 +2,6 @@
 id: t8y6p9x7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-katsuhiro-mori-vs-gerardo-godinez
 title: 'Round 8 Feature Match: Katsuhiro Mori vs. Gerardo Godinez'
 published: '2000-01-01'
 column_slug: event-coverage

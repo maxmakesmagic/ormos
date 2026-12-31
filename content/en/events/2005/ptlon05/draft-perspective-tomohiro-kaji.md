@@ -2,7 +2,6 @@
 id: 6fh42f2r
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/draft-perspective-tomohiro-kaji
 title: 'Draft Perspective: Tomohiro Kaji'
 published: null
 column_slug: null

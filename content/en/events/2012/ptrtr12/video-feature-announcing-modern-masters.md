@@ -2,7 +2,6 @@
 id: qjkfddpg
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-announcing-modern-masters
 title: 'Video Feature: Announcing Modern Masters'
 published: '2012-10-20'
 column_slug: null

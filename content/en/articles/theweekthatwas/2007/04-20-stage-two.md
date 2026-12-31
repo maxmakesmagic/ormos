@@ -2,7 +2,6 @@
 id: qdz68c1c
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/04-20-stage-two
 title: Stage Two
 published: '2007-04-20'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 3cqbcm08
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-18-magic-online-troubleshooting-page
 title: Magic Online Troubleshooting Page
 published: '2003-02-18'
 column_slug: magiconline

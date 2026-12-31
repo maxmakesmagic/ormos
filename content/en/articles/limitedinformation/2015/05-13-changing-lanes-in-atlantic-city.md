@@ -2,7 +2,6 @@
 id: 2ryv5bh1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/05-13-changing-lanes-in-atlantic-city
 title: Changing Lanes in Atlantic City
 published: '2015-05-13'
 column_slug: limitedinformation

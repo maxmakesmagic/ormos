@@ -2,7 +2,6 @@
 id: e7sgnjss
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/quarterfinals-denmark-vs-serbia
 title: 'QUARTERFINALS: DENMARK VS. SERBIA'
 published: '2014-12-07'
 column_slug: null

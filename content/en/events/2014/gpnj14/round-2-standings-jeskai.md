@@ -2,7 +2,6 @@
 id: 6g8fz1fh
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-2-standings-jeskai
 title: ROUND 2 STANDINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kz561vvh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/05-03-feature-match-1-vs
 title: 'Feature Match ラウンド 1: 中村聡 vs. 石田格'
 published: '2002-05-03'
 column_slug: event-coverage

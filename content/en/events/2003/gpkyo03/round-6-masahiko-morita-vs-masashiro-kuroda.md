@@ -2,7 +2,6 @@
 id: zqbkzcrv
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-6-masahiko-morita-vs-masashiro-kuroda
 title: 'Round 6: Masahiko Morita vs. Masashiro Kuroda'
 published: null
 column_slug: null

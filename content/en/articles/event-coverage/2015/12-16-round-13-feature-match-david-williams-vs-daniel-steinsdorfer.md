@@ -2,7 +2,6 @@
 id: 4x9k90z8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-david-williams-vs-daniel-steinsdorfer
 title: 'Round 13 Feature Match: David Williams vs. Daniel Steinsdorfer'
 published: '2015-12-16'
 column_slug: event-coverage

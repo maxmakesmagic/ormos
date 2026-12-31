@@ -2,7 +2,6 @@
 id: dv8gzbka
 kind: event
 lang: en
-path: /en/events/2011/nagoya11-invitations/invitation-list-for-pro-tour-nagoya-2011
 title: Invitation List for Pro Tour Nagoya 2011
 published: null
 column_slug: null

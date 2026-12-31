@@ -2,7 +2,6 @@
 id: ktzf742c
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-27-genju-of-the-realm-2
 title: Genju of the Realm
 published: '2005-01-27'
 column_slug: arcana

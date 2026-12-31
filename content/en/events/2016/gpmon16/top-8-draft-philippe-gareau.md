@@ -2,7 +2,6 @@
 id: kgs1v9kt
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/top-8-draft-philippe-gareau
 title: 'Top 8 Draft: Philippe Gareau'
 published: '2016-08-01'
 column_slug: null

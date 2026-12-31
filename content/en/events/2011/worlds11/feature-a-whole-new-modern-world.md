@@ -2,7 +2,6 @@
 id: e4x0m3fx
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-a-whole-new-modern-world
 title: 'Feature: A Whole New Modern World'
 published: '2011-11-19'
 column_slug: null

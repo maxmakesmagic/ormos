@@ -2,7 +2,6 @@
 id: wysnzphg
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-11-asphodel
 title: Asphodel
 published: '2013-12-11'
 column_slug: feature

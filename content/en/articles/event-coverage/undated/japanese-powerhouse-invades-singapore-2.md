@@ -2,7 +2,6 @@
 id: bqyxnk1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/japanese-powerhouse-invades-singapore-2
 title: Japanese Powerhouse Invades Singapore!
 published: null
 column_slug: event-coverage

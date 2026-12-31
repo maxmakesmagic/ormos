@@ -2,7 +2,6 @@
 id: 8qym75t5
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-20-collectors-edition
 title: Collectors' Edition
 published: '2003-06-20'
 column_slug: arcana

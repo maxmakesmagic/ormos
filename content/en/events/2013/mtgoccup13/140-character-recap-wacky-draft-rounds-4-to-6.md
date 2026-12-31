@@ -2,7 +2,6 @@
 id: v18hmt5p
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/140-character-recap-wacky-draft-rounds-4-to-6
 title: '140 Character Recap: Wacky Draft Rounds 4 to 6'
 published: '2012-08-30'
 column_slug: null

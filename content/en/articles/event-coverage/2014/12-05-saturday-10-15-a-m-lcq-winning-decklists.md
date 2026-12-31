@@ -2,7 +2,6 @@
 id: 3e5hes9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-05-saturday-10-15-a-m-lcq-winning-decklists
 title: Saturday, 10:15 a.m. - LCQ Winning Decklists
 published: '2014-12-05'
 column_slug: event-coverage

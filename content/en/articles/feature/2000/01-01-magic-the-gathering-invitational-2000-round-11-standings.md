@@ -2,7 +2,6 @@
 id: w5xstj8b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000-round-11-standings
 title: 'Magic: The Gathering Invitational 2000 Round 11 Standings'
 published: '2000-01-01'
 column_slug: feature

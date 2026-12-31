@@ -2,7 +2,6 @@
 id: g9v7xb0e
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/pro-tour-dragons-of-tarkir-standard-metagame-breakdown
 title: Pro Tour Dragons of Tarkir Standard Metagame Breakdown
 published: '2015-04-10'
 column_slug: null

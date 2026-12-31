@@ -2,7 +2,6 @@
 id: b184e6zv
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-through-the-breach-with-antonio-fedon
 title: 'Video Deck Tech: Through the Breach with Antonio Fedon'
 published: '2011-09-03'
 column_slug: null

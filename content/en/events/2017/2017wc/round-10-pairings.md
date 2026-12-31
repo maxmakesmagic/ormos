@@ -2,7 +2,6 @@
 id: wqv3mrp0
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-10-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4fzfbtb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-2008-germany-nationals-day-1-blog
 title: 2008 Germany Nationals Day 1 Blog
 published: '2008-08-29'
 column_slug: event-coverage

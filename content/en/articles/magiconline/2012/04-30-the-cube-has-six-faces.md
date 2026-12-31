@@ -2,7 +2,6 @@
 id: 9ctf9412
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/04-30-the-cube-has-six-faces
 title: The Cube Has Six Faces
 published: '2012-04-30'
 column_slug: magiconline

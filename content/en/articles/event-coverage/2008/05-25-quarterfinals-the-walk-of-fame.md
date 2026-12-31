@@ -2,7 +2,6 @@
 id: qmmjp8zc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-quarterfinals-the-walk-of-fame
 title: 'Quarterfinals: The Walk of Fame'
 published: '2008-05-25'
 column_slug: event-coverage

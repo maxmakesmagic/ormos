@@ -2,7 +2,6 @@
 id: h432n60f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-table-12
 title: Round 13 Results (by Table)
 published: null
 column_slug: event-coverage

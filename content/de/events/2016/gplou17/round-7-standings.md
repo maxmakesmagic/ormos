@@ -2,7 +2,6 @@
 id: ck0syvqy
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ffk3gf67
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-12-10'
 column_slug: null

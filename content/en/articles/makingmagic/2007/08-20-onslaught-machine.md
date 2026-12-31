@@ -2,7 +2,6 @@
 id: c5kqt70v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/08-20-onslaught-machine
 title: Onslaught Machine
 published: '2007-08-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: cwrfbf4m
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-2-meloku-never-had-it-so-good
 title: 'Pro Tour–Austin Round 2: Meloku Never Had It So Good'
 published: '2009-10-16'
 column_slug: null

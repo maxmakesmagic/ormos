@@ -2,7 +2,6 @@
 id: 5z8azqy0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/12-17-insights-from-the-inbox
 title: Insights from the Inbox
 published: '2008-12-17'
 column_slug: savortheflavor

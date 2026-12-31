@@ -2,7 +2,6 @@
 id: v2f6cw2x
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-4-team-results
 title: ROUND 4 TEAM RESULTS
 published: '2008-12-12'
 column_slug: null

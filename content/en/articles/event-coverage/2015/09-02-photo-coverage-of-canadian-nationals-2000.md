@@ -2,7 +2,6 @@
 id: zmjhjnwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-photo-coverage-of-canadian-nationals-2000
 title: Photo Coverage of Canadian Nationals 2000
 published: '2015-09-02'
 column_slug: event-coverage

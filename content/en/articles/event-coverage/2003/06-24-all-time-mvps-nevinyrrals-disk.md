@@ -2,7 +2,6 @@
 id: 8n35jhy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-24-all-time-mvps-nevinyrrals-disk
 title: 'All-Time MVPs: Nevinyrral’s Disk'
 published: '2003-06-24'
 column_slug: event-coverage

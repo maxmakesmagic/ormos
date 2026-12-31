@@ -2,7 +2,6 @@
 id: a9qx6y73
 kind: event
 lang: en
-path: /en/events/2015/wc08/photo-essay-national-teams
 title: 'Photo Essay: National Teams'
 published: '2008-12-12'
 column_slug: null

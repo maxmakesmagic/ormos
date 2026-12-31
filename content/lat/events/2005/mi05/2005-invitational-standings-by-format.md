@@ -2,7 +2,6 @@
 id: r08m8kmw
 kind: event
 lang: lat
-path: /lat/events/2005/mi05/2005-invitational-standings-by-format
 title: 2005 Invitational Standings by Format
 published: null
 column_slug: null

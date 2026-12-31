@@ -2,7 +2,6 @@
 id: r84bwxbp
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-final-standings
 title: Grand Prix Oklahoma City 2013 Final Standings
 published: '2013-10-06'
 column_slug: null

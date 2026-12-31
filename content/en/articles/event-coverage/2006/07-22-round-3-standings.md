@@ -2,7 +2,6 @@
 id: bgb00ta3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-22-round-3-standings
 title: Round 3 Standings
 published: '2006-07-22'
 column_slug: event-coverage

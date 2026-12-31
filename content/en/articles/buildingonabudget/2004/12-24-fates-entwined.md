@@ -2,7 +2,6 @@
 id: 7gjb6dbp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/12-24-fates-entwined
 title: Fates Entwined
 published: '2004-12-24'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: mc218szv
 kind: event
 lang: en
-path: /en/events/2021/competitive-vintage-constructed-league-2018-11-11/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-11-11'
 column_slug: null

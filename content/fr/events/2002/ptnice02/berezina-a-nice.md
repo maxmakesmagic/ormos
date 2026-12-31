@@ -2,7 +2,6 @@
 id: k6hgb8wj
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/berezina-a-nice
 title: Berezina à Nice
 published: null
 column_slug: null

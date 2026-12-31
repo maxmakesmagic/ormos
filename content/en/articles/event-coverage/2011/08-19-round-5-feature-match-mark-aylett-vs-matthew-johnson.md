@@ -2,7 +2,6 @@
 id: vr9b9qrk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-round-5-feature-match-mark-aylett-vs-matthew-johnson
 title: 'Round 5: Feature Match - Mark Aylett vs. Matthew Johnson'
 published: '2011-08-19'
 column_slug: event-coverage

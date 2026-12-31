@@ -2,7 +2,6 @@
 id: gsr2kn2x
 kind: event
 lang: en
-path: /en/events/2019/2019mc5/mythic-championship-v-metagame-breakdown
 title: Mythic Championship V Metagame Breakdown
 published: '2019-10-11'
 column_slug: null

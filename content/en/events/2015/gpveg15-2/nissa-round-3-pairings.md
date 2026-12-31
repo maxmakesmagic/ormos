@@ -2,7 +2,6 @@
 id: 7fc97bnr
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-3-pairings
 title: NISSA ROUND 3 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4w11qp3s
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ydn4dkj5
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-gary-wise-2
 title: 'Magic Invitational Report: Gary Wise'
 published: '2001-10-23'
 column_slug: null

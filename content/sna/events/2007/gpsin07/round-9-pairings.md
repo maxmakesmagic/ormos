@@ -2,7 +2,6 @@
 id: v2m048ny
 kind: event
 lang: sna
-path: /sna/events/2007/gpsin07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

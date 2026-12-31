@@ -2,7 +2,6 @@
 id: p2bnvvqz
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

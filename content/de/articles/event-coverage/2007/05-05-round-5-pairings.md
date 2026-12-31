@@ -2,7 +2,6 @@
 id: 7y4v95tp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-05-round-5-pairings
 title: Round 5 Pairings
 published: '2007-05-05'
 column_slug: event-coverage

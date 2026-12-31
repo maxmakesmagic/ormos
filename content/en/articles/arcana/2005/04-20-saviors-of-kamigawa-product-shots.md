@@ -2,7 +2,6 @@
 id: 5z8htjc6
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-20-saviors-of-kamigawa-product-shots
 title: Saviors of Kamigawa Product Shots
 published: '2005-04-20'
 column_slug: arcana

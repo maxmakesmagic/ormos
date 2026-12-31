@@ -2,7 +2,6 @@
 id: 3tcabhvk
 kind: event
 lang: en
-path: /en/events/2011/pittsburgh11/grand-prix-pittsburgh-2011-trials
 title: Grand Prix Pittsburgh 2011 Trials
 published: null
 column_slug: null

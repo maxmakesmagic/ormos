@@ -2,7 +2,6 @@
 id: 53jwck1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-10-scars-of-mirrodin-game-day-cfc-revolucion-monterrey-mexico
 title: 'Scars of Mirrodin Game Day: CFC Revolucion, Monterrey, Mexico'
 published: '2010-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 30s8b3b1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-30s8b3b1
 title: Top 8 Decklists
 published: 2017-06-17
 event_code: null

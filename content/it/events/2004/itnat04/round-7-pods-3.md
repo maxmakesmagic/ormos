@@ -2,7 +2,6 @@
 id: dtyw9kb0
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-pods-3
 title: Round 7 Pods
 published: null
 column_slug: null

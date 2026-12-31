@@ -2,7 +2,6 @@
 id: csh3kh2g
 kind: event
 lang: en
-path: /en/events/2017/commander-1-v-1-challenge-2017-08-06/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2017-08-06'
 column_slug: null

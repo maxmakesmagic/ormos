@@ -2,7 +2,6 @@
 id: 8fdsv1yb
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-08-01'
 column_slug: null

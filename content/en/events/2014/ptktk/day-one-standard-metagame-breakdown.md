@@ -2,7 +2,6 @@
 id: 8kajv25q
 kind: event
 lang: en
-path: /en/events/2014/ptktk/day-one-standard-metagame-breakdown
 title: DAY ONE STANDARD METAGAME BREAKDOWN
 published: '2014-10-11'
 column_slug: null

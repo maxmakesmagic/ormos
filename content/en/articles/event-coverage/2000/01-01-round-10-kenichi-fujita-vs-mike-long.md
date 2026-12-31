@@ -2,7 +2,6 @@
 id: mz260c4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-kenichi-fujita-vs-mike-long
 title: 'Round 10: Kenichi Fujita vs. Mike Long'
 published: '2000-01-01'
 column_slug: event-coverage

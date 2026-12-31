@@ -2,7 +2,6 @@
 id: fgb2c79m
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/02-21-night-of-the-rarely-good
 title: Night of the Rarely Good
 published: '2008-02-21'
 column_slug: houseofcards

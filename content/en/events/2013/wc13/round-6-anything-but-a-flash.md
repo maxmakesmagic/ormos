@@ -2,7 +2,6 @@
 id: 1vzsqpqp
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-6-anything-but-a-flash
 title: 'Round 6: Anything But a Flash'
 published: '2013-07-31'
 column_slug: null

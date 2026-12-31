@@ -2,7 +2,6 @@
 id: kd9a0d6f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-28-affinity-at-gp-omaha
 title: Affinity at GP Omaha
 published: '2015-01-28'
 column_slug: daily-deck

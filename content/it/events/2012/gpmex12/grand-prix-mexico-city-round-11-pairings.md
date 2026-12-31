@@ -2,7 +2,6 @@
 id: zemqah1w
 kind: event
 lang: it
-path: /it/events/2012/gpmex12/grand-prix-mexico-city-round-11-pairings
 title: Grand Prix Mexico City Round 11 Pairings
 published: '2012-03-25'
 column_slug: null

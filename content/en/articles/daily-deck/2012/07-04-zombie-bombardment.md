@@ -2,7 +2,6 @@
 id: e1kpce3z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-04-zombie-bombardment
 title: Zombie Bombardment
 published: '2012-07-04'
 column_slug: daily-deck

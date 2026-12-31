@@ -2,7 +2,6 @@
 id: 46gc2j4x
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-11-zendikar-rising-magic-online-edition
 title: 'Zendikar Rising: Magic Online Edition'
 published: '2020-09-11'
 column_slug: magiconline

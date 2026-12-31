@@ -2,7 +2,6 @@
 id: dp6x0jn1
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-09-07'
 column_slug: null

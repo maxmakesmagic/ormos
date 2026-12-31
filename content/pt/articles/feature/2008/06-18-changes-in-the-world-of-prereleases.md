@@ -2,7 +2,6 @@
 id: 695ms35m
 kind: article
 lang: pt
-path: /pt/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: Mudanças no mundo dos Pré-lançamentos
 published: '2008-06-18'
 column_slug: feature

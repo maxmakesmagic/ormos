@@ -2,7 +2,6 @@
 id: grhj84tv
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/dci
 title: DCI 認定トーナメントに出よう：第四回
 published: '2003-10-02'
 column_slug: null

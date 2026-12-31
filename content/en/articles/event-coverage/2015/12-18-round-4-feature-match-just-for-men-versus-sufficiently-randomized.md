@@ -2,7 +2,6 @@
 id: 8h5sykne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-feature-match-just-for-men-versus-sufficiently-randomized
 title: Round 4 Feature Match - Just For Men versus Sufficiently Randomized
 published: '2015-12-18'
 column_slug: event-coverage

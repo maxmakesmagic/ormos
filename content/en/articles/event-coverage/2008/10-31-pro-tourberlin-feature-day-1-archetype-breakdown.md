@@ -2,7 +2,6 @@
 id: r56jwa30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-feature-day-1-archetype-breakdown
 title: 'Pro Tour–Berlin Feature: Day 1 Archetype Breakdown'
 published: '2008-10-31'
 column_slug: event-coverage

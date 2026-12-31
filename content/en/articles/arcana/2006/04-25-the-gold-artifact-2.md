@@ -2,7 +2,6 @@
 id: hxfma2r8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-25-the-gold-artifact-2
 title: The Gold Artifact
 published: '2006-04-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qa9ehkk5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-do-you-have-to-declare-a-scoop-phase
 title: 'Round 7: Do You Have to Declare a Scoop Phase?'
 published: null
 column_slug: event-coverage

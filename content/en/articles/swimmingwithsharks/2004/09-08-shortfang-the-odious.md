@@ -2,7 +2,6 @@
 id: rcap1v8m
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/09-08-shortfang-the-odious
 title: Shortfang the Odious
 published: '2004-09-08'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: q90qf32h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-grand-prix-sendai-day-1
 title: Grand Prix-Sendai Day 1
 published: '2010-06-04'
 column_slug: event-coverage

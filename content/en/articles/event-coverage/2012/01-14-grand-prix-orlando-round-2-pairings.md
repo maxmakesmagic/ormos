@@ -2,7 +2,6 @@
 id: ryk8pk7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-2-pairings
 title: Grand Prix Orlando Round 2 Pairings
 published: '2012-01-14'
 column_slug: event-coverage

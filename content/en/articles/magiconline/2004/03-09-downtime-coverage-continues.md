@@ -2,7 +2,6 @@
 id: cama6x3e
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-09-downtime-coverage-continues
 title: Downtime Coverage Continues
 published: '2004-03-09'
 column_slug: magiconline

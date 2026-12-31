@@ -2,7 +2,6 @@
 id: 0cc52phc
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cq30zhr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-01-march-2006-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'March 2006 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2006-03-01'
 column_slug: event-coverage

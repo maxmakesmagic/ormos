@@ -2,7 +2,6 @@
 id: kstfc9xt
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-5-results-blue-bracket
 title: Grand Prix Lille Round 5 Results Blue Bracket
 published: '2012-03-03'
 column_slug: null

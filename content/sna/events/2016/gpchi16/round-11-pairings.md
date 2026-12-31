@@ -2,7 +2,6 @@
 id: hdct05bd
 kind: event
 lang: sna
-path: /sna/events/2016/gpchi16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j4nq4am3
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/07-01-card-of-the-day-july-2005-2
 title: Card of the Day - July, 2005
 published: '2005-07-01'
 column_slug: cardoftheday

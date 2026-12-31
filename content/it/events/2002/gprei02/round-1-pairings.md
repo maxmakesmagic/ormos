@@ -2,7 +2,6 @@
 id: reh8fd2a
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

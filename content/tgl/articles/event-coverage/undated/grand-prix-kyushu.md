@@ -2,7 +2,6 @@
 id: zck0hjtk
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kyushu
 title: Grand Prix Kyushu
 published: null
 column_slug: event-coverage

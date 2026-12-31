@@ -2,7 +2,6 @@
 id: cdv88hzd
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-12-04'
 column_slug: null

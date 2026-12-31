@@ -2,7 +2,6 @@
 id: r0cmr524
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/10-04-magic-30th-anniversary-edition-card-image-gallery
 title: Magic 30th Anniversary Edition Card Image Gallery
 published: '2022-10-04'
 column_slug: card-image-gallery

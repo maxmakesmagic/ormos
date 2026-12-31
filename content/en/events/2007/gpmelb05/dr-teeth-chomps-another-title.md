@@ -2,7 +2,6 @@
 id: 6tr556zb
 kind: event
 lang: en
-path: /en/events/2007/gpmelb05/dr-teeth-chomps-another-title
 title: Dr. Teeth Chomps Another Title!
 published: null
 column_slug: null

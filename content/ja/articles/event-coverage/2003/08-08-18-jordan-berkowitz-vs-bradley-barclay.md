@@ -2,7 +2,6 @@
 id: jvnd0zv0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-08-18-jordan-berkowitz-vs-bradley-barclay
 title: 'ラウンド 18: Jordan Berkowitz vs. Bradley Barclay'
 published: '2003-08-08'
 column_slug: event-coverage

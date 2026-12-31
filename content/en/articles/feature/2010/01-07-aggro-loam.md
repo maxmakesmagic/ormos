@@ -2,7 +2,6 @@
 id: fxqaqqwn
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-07-aggro-loam
 title: Aggro Loam
 published: '2010-01-07'
 column_slug: feature

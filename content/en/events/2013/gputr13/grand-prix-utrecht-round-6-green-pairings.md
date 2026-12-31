@@ -2,7 +2,6 @@
 id: 3zqrrcjh
 kind: event
 lang: en
-path: /en/events/2013/gputr13/grand-prix-utrecht-round-6-green-pairings
 title: Grand Prix Utrecht Round 6 Green Pairings
 published: '2013-03-16'
 column_slug: null

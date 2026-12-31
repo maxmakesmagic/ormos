@@ -2,7 +2,6 @@
 id: 24ybvc7a
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-7-results-blue
 title: Round 7 Results (Blue)
 published: null
 column_slug: null

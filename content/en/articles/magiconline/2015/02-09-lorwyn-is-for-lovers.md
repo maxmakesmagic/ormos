@@ -2,7 +2,6 @@
 id: 3d610sjr
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-09-lorwyn-is-for-lovers
 title: Lorwyn is for Lovers
 published: '2015-02-09'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3nns9mhh
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-09-why-is-just-rolling-a-die-so-bad
 title: Why is "Just Rolling a Die" So Bad?
 published: '2007-07-09'
 column_slug: feature

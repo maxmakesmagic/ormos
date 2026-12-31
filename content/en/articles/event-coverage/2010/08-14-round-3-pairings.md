@@ -2,7 +2,6 @@
 id: v7xgrz3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-3-pairings
 title: Round 3 Pairings
 published: '2010-08-14'
 column_slug: event-coverage

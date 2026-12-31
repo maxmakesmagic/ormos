@@ -2,7 +2,6 @@
 id: 7f8ey3hp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-05-teysa-tokens
 title: Teysa Tokens
 published: '2012-07-05'
 column_slug: daily-deck

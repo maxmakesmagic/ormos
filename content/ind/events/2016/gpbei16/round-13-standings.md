@@ -2,7 +2,6 @@
 id: n4pmc6y4
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-04-17'
 column_slug: null

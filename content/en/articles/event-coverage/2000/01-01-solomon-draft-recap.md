@@ -2,7 +2,6 @@
 id: nr61ehp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-solomon-draft-recap
 title: Solomon Draft Recap
 published: '2000-01-01'
 column_slug: event-coverage

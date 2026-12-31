@@ -2,7 +2,6 @@
 id: 0a5rv67v
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-12-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8vx9bd7g
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/2002-grand-prix-copenhagen-draft-2-table-4-antoine-ruel-and-eivind-nitter
 title: '2002 Grand Prix Copenhagen Draft 2: Table 4 (Antoine Ruel and Eivind Nitter)'
 published: null
 column_slug: null

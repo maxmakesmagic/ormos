@@ -2,7 +2,6 @@
 id: 85t4a9s6
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-15-color-wheel-violations
 title: Color wheel violations
 published: '2004-01-15'
 column_slug: arcana

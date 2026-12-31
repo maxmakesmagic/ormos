@@ -2,7 +2,6 @@
 id: q0j8skxb
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-16-lorwyn-to-shadowmoor-giants
 title: 'Lorwyn to Shadowmoor : Giants'
 published: '2008-06-16'
 column_slug: arcana

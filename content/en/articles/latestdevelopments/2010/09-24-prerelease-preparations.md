@@ -2,7 +2,6 @@
 id: fye7k1s6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/09-24-prerelease-preparations
 title: Prerelease Preparations
 published: '2010-09-24'
 column_slug: latestdevelopments

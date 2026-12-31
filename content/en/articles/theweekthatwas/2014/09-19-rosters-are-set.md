@@ -2,7 +2,6 @@
 id: zj4r0dmz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/09-19-rosters-are-set
 title: Rosters are Set
 published: '2014-09-19'
 column_slug: theweekthatwas

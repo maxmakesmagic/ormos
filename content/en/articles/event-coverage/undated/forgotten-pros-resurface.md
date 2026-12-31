@@ -2,7 +2,6 @@
 id: 86mv2cnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/forgotten-pros-resurface
 title: Forgotten Pros Resurface!
 published: null
 column_slug: event-coverage

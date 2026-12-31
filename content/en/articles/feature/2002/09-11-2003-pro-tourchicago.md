@@ -2,7 +2,6 @@
 id: 6wzcbvms
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-11-2003-pro-tourchicago
 title: 2003 Pro Tour–Chicago
 published: '2002-09-11'
 column_slug: feature

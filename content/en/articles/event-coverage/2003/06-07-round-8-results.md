@@ -2,7 +2,6 @@
 id: yky9wf6m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-8-results
 title: Round 8 Results
 published: '2003-06-07'
 column_slug: event-coverage

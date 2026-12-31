@@ -2,7 +2,6 @@
 id: wdvatt4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-canada-nationals-top-8-decks
 title: Canada Nationals Top 8 Decks
 published: '2002-06-15'
 column_slug: event-coverage

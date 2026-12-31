@@ -2,7 +2,6 @@
 id: q4wydxgt
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-14-david-weitz-vs-brian-kibler
 title: 'Round 14: David Weitz vs. Brian Kibler'
 published: null
 column_slug: null

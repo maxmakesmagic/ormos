@@ -2,7 +2,6 @@
 id: rtkqnsy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-quick-questions-1-what-common-and-uncommon-do-you-most-want-to-open-in-theros
 title: 'Quick Questions #1 - What common and uncommon do you most want to open in
   Theros Sealed, and has your preference changed at all since the start of the format?'
 published: '2014-01-19'

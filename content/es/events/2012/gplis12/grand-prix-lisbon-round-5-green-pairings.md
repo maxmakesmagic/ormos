@@ -2,7 +2,6 @@
 id: jrz7yqzk
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-5-green-pairings
 title: Grand Prix Lisbon Round 5 Green Pairings
 published: '2012-12-01'
 column_slug: null

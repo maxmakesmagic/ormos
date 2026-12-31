@@ -2,7 +2,6 @@
 id: 3a13v5j1
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/11-01-a-little-bit-of-everything
 title: A Little Bit of Everything...
 published: '2006-11-01'
 column_slug: onlinetech

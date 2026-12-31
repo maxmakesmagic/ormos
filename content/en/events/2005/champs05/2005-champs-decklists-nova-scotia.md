@@ -2,7 +2,6 @@
 id: w90tkjh5
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-nova-scotia
 title: '2005 Champs Decklists: Nova Scotia'
 published: null
 column_slug: null

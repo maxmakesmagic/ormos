@@ -2,7 +2,6 @@
 id: 2w0v5j00
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/oliver-is-the-modern-master-in-las-vegas
 title: Oliver is the Modern Master in Las Vegas
 published: null
 column_slug: event-coverage

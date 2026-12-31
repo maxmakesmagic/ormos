@@ -2,7 +2,6 @@
 id: nvmv1jnc
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/03-01-time-spiral-remastered
 title: Time Spiral Remastered
 published: '2021-03-01'
 column_slug: card-image-gallery

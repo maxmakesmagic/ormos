@@ -2,7 +2,6 @@
 id: 91ty70kf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-03-mono-red-from-pro-tour-journey-into-nyx
 title: Mono-Red from Pro Tour Journey into Nyx
 published: '2014-10-03'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: svgkd7yr
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-07-puzzle-not
 title: Puzzle Not
 published: '2016-09-07'
 column_slug: feature

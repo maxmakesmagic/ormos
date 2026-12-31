@@ -2,7 +2,6 @@
 id: 4x074nzy
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

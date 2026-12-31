@@ -2,7 +2,6 @@
 id: wz7rbrcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-10-pairings
 title: Grand Prix Taipei Round 10 Pairings
 published: '2012-11-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eqahj1fw
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-planeswalkers-to-pro-tours
 title: 'Feature: Planeswalkers to Pro Tours'
 published: '2011-06-12'
 column_slug: null

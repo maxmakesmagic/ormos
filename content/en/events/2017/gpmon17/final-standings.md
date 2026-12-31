@@ -2,7 +2,6 @@
 id: e61s9zmd
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/final-standings
 title: Final Standings
 published: '2017-05-22'
 column_slug: null

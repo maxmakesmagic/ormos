@@ -2,7 +2,6 @@
 id: e13g6fzc
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-1-japans-finest
 title: 'Round 1: Japan''s Finest'
 published: null
 column_slug: null

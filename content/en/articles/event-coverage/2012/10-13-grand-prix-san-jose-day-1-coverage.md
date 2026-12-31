@@ -2,7 +2,6 @@
 id: 544sf88g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-13-grand-prix-san-jose-day-1-coverage
 title: Grand Prix San Jose Day 1 Coverage
 published: '2012-10-13'
 column_slug: event-coverage

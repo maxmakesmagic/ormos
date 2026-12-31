@@ -2,7 +2,6 @@
 id: kqyrhqdn
 kind: event
 lang: de
-path: /de/events/2016/ptemn/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-08-05'
 column_slug: null

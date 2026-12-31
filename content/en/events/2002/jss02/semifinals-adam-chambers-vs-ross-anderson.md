@@ -2,7 +2,6 @@
 id: 43bt26jv
 kind: event
 lang: en
-path: /en/events/2002/jss02/semifinals-adam-chambers-vs-ross-anderson
 title: 'Semifinals: Adam Chambers vs. Ross Anderson'
 published: null
 column_slug: null

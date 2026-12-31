@@ -2,7 +2,6 @@
 id: r894057q
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-12-standings
 title: Round 12 Standings
 published: '2003-04-27'
 column_slug: event-coverage

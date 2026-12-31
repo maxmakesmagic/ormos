@@ -2,7 +2,6 @@
 id: 0aep1ds8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-standings
 title: Round 11 Standings
 published: '2015-09-02'
 column_slug: event-coverage

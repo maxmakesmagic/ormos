@@ -2,7 +2,6 @@
 id: 5fpd80mr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/07-07-target-face
 title: 'Target: Face'
 published: '2010-07-07'
 column_slug: savortheflavor

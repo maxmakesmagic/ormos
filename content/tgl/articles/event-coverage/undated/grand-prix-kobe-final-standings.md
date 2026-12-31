@@ -2,7 +2,6 @@
 id: m58kjfh4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-final-standings
 title: 'Grand-Prix Kobe: Final Standings'
 published: null
 column_slug: event-coverage

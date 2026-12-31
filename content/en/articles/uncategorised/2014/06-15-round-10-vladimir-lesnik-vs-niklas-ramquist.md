@@ -2,7 +2,6 @@
 id: d016ehfv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-round-10-vladimir-lesnik-vs-niklas-ramquist
 title: 'ROUND 10: VLADIMIR LESNIK VS. NIKLAS RAMQUIST'
 published: '2014-06-15'
 column_slug: uncategorised

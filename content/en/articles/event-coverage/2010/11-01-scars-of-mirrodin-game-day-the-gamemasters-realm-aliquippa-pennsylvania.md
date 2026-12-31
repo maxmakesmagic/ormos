@@ -2,7 +2,6 @@
 id: kgvbarrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-the-gamemasters-realm-aliquippa-pennsylvania
 title: 'Scars of Mirrodin Game Day: The Gamemasters Realm, Aliquippa, Pennsylvania'
 published: '2010-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j63xqyfk
 kind: event
 lang: de
-path: /de/events/2007/gpday07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

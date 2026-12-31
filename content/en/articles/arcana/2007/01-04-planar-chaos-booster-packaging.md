@@ -2,7 +2,6 @@
 id: 04ncxnkh
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-04-planar-chaos-booster-packaging
 title: Planar Chaos Booster Packaging
 published: '2007-01-04'
 column_slug: arcana

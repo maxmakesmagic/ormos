@@ -2,7 +2,6 @@
 id: 6j0qk533
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-10
 title: Results Round 10
 published: '2008-11-27'
 column_slug: null

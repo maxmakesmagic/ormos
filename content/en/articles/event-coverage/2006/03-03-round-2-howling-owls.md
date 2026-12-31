@@ -2,7 +2,6 @@
 id: de30gdq5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-2-howling-owls
 title: 'Round 2: Howling Owls'
 published: '2006-03-03'
 column_slug: event-coverage

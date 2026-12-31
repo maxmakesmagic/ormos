@@ -2,7 +2,6 @@
 id: savyknnj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-13-results-2
 title: Round 13 Results
 published: '2003-07-13'
 column_slug: event-coverage

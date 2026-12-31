@@ -2,7 +2,6 @@
 id: n6rysgj7
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-05-01'
 column_slug: null

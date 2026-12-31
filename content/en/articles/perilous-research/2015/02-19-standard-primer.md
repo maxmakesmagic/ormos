@@ -2,7 +2,6 @@
 id: 043pxvsg
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/02-19-standard-primer
 title: Standard Primer
 published: '2015-02-19'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 5ssnk1b5
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

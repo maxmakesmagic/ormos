@@ -2,7 +2,6 @@
 id: fqygjy31
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-top-8-decklists
 title: 'Grand Prix–Houston: Top 8 Decklists'
 published: '2010-04-04'
 column_slug: null

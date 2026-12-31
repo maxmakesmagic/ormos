@@ -2,7 +2,6 @@
 id: 7g8e7j62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-round-12-owened
 title: 'Round 12: Owened!'
 published: '2011-02-11'
 column_slug: event-coverage

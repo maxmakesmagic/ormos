@@ -2,7 +2,6 @@
 id: 9bxjzz3p
 kind: event
 lang: en
-path: /en/events/2020/gppra18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-08-24'
 column_slug: null

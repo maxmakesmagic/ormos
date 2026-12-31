@@ -2,7 +2,6 @@
 id: d4z2rq13
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ve9y2hzx
 kind: event
 lang: en
-path: /en/events/2003/ptven03/semifinals-william-jensen-vs-osyp-lebedowicz
 title: 'Semifinals: William Jensen vs. Osyp Lebedowicz'
 published: null
 column_slug: null

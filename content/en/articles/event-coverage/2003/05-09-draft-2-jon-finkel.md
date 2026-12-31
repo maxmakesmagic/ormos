@@ -2,7 +2,6 @@
 id: f2tgsmzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-draft-2-jon-finkel
 title: 'Draft 2: Jon Finkel'
 published: '2003-05-09'
 column_slug: event-coverage

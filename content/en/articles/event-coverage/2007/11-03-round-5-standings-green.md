@@ -2,7 +2,6 @@
 id: n8qqc68h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-5-standings-green
 title: Round 5 Standings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1qzn2yw6
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-09-a-planeswalkers-guide-to-zendikar
 title: A Planeswalker's Guide to Zendikar
 published: '2009-08-09'
 column_slug: feature

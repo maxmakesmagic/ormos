@@ -2,7 +2,6 @@
 id: x7fn6vp9
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-08-16'
 column_slug: null

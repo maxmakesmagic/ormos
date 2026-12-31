@@ -2,7 +2,6 @@
 id: p45a7p72
 kind: event
 lang: en
-path: /en/events/2007/mi07/cube-draft-decklists
 title: Cube Draft Decklists
 published: null
 column_slug: null

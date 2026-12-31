@@ -2,7 +2,6 @@
 id: 4xscxqwb
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

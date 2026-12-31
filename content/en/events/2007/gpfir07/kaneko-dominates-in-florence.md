@@ -2,7 +2,6 @@
 id: 4vd7f7jr
 kind: event
 lang: en
-path: /en/events/2007/gpfir07/kaneko-dominates-in-florence
 title: Kaneko Dominates in Florence!
 published: null
 column_slug: null

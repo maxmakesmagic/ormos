@@ -2,7 +2,6 @@
 id: a3k2kdvt
 kind: event
 lang: en
-path: /en/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-15-results
 title: Grand Prix Kuala Lumpur 2014 Round 15 Results
 published: '2014-01-25'
 column_slug: null

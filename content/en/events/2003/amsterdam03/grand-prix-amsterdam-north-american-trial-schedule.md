@@ -2,7 +2,6 @@
 id: jqyvah3p
 kind: event
 lang: en
-path: /en/events/2003/amsterdam03/grand-prix-amsterdam-north-american-trial-schedule
 title: Grand Prix - Amsterdam North American Trial Schedule
 published: null
 column_slug: null

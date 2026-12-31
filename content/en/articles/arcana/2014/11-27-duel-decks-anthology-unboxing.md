@@ -2,7 +2,6 @@
 id: zfkwsaxv
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-27-duel-decks-anthology-unboxing
 title: 'Duel Decks: Anthology Unboxing'
 published: '2014-11-27'
 column_slug: arcana

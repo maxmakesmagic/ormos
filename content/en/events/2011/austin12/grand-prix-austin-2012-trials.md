@@ -2,7 +2,6 @@
 id: yme0gksz
 kind: event
 lang: en
-path: /en/events/2011/austin12/grand-prix-austin-2012-trials
 title: Grand Prix Austin 2012 Trials
 published: null
 column_slug: null

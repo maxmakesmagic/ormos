@@ -2,7 +2,6 @@
 id: g787xfcf
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/2010ballot-magic-pro-tour-hall-of-fame
 title: '2010ballot : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

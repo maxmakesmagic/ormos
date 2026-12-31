@@ -2,7 +2,6 @@
 id: 6cfn6s3b
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-08-09'
 column_slug: null

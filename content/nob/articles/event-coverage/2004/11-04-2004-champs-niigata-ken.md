@@ -2,7 +2,6 @@
 id: 1gyn884r
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/11-04-2004-champs-niigata-ken
 title: '2004 Champs: Niigata-ken'
 published: '2004-11-04'
 column_slug: event-coverage

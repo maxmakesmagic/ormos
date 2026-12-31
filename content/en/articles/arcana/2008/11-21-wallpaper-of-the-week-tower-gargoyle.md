@@ -2,7 +2,6 @@
 id: sjg9nq0p
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-21-wallpaper-of-the-week-tower-gargoyle
 title: 'Wallpaper of the Week: Tower Gargoyle'
 published: '2008-11-21'
 column_slug: arcana

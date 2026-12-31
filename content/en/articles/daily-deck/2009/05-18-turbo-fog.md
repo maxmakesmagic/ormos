@@ -2,7 +2,6 @@
 id: 35418dys
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-18-turbo-fog
 title: Turbo Fog
 published: '2009-05-18'
 column_slug: daily-deck

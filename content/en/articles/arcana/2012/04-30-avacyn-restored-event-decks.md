@@ -2,7 +2,6 @@
 id: x3bc7b2x
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-30-avacyn-restored-event-decks
 title: Avacyn Restored Event Decks
 published: '2012-04-30'
 column_slug: arcana

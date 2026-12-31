@@ -2,7 +2,6 @@
 id: m82mshw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-5-results
 title: Round 5 Results
 published: '2006-04-08'
 column_slug: event-coverage

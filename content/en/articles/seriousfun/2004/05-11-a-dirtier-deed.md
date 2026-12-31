@@ -2,7 +2,6 @@
 id: q6a24ndz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/05-11-a-dirtier-deed
 title: A Dirtier Deed?
 published: '2004-05-11'
 column_slug: seriousfun

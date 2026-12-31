@@ -2,7 +2,6 @@
 id: 8exh9d5b
 kind: event
 lang: en
-path: /en/events/2004/yokohama04/grand-prix-yokohama
 title: Grand Prix - Yokohama
 published: null
 column_slug: null

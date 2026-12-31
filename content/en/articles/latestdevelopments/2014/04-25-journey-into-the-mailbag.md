@@ -2,7 +2,6 @@
 id: jj2ba98r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/04-25-journey-into-the-mailbag
 title: Journey into the Mailbag
 published: '2014-04-25'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: kd609saw
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

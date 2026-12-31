@@ -2,7 +2,6 @@
 id: 8s83sqhh
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-1-pairings
 title: TARMOGOYF ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

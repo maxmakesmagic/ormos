@@ -2,7 +2,6 @@
 id: psrh2p79
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-14-pairings-by-player
 title: Round 14 Pairings (by Player)
 published: null
 column_slug: event-coverage

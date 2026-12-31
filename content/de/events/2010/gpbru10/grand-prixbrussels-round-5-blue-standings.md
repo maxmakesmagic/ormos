@@ -2,7 +2,6 @@
 id: amdz5yte
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-5-blue-standings
 title: 'Grand Prix–Brussels: Round 5 Blue Standings'
 published: '2010-03-27'
 column_slug: null

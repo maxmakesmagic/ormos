@@ -2,7 +2,6 @@
 id: swnj8597
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-15-results
 title: Round 15 Results
 published: '2002-08-16'
 column_slug: event-coverage

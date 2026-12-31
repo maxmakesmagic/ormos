@@ -2,7 +2,6 @@
 id: 8r6bs20w
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/03-30-strixhaven-mastery-details
 title: Strixhaven Mastery Details
 published: '2021-03-30'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 5r6bk9rb
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xd81ppcw
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-24-the-lost-caverns-of-ixalan-mechanics
 title: The Lost Caverns of Ixalan Mechanics
 published: '2023-10-24'
 column_slug: feature

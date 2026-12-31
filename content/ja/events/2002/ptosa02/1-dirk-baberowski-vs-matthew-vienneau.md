@@ -2,7 +2,6 @@
 id: 0scs7385
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/1-dirk-baberowski-vs-matthew-vienneau
 title: 'ラウンド 1: Dirk Baberowski vs. Matthew Vienneau'
 published: null
 column_slug: null

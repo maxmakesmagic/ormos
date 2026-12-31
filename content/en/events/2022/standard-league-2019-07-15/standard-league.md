@@ -2,7 +2,6 @@
 id: 172gsx4b
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2019-07-15/standard-league
 title: Standard League
 published: '2019-07-15'
 column_slug: null

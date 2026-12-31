@@ -2,7 +2,6 @@
 id: 4n5960zj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-akira-wakuri-vs-yuta-wada
 title: 'Round 1: Akira Wakuri vs. Yuta Wada'
 published: '2015-09-02'
 column_slug: event-coverage

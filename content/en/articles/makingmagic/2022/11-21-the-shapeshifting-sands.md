@@ -2,7 +2,6 @@
 id: gep967xx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/11-21-the-shapeshifting-sands
 title: The Shapeshifting Sands
 published: '2022-11-21'
 column_slug: makingmagic

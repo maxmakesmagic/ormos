@@ -2,7 +2,6 @@
 id: x0eqdw0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-round-1-a-boros-beatdown
 title: 'Round 1: A Boros Beatdown'
 published: '2014-05-16'
 column_slug: event-coverage

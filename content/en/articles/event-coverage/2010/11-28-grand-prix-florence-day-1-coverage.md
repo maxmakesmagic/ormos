@@ -2,7 +2,6 @@
 id: cw0t5jjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-grand-prix-florence-day-1-coverage
 title: Grand Prix-Florence Day 1 Coverage
 published: '2010-11-28'
 column_slug: event-coverage

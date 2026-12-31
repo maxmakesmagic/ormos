@@ -2,7 +2,6 @@
 id: 7qhy7pb9
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/torment
 title: TORMENT
 published: null
 column_slug: uncategorised

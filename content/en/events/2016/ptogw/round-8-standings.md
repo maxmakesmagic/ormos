@@ -2,7 +2,6 @@
 id: wmaj2tm8
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-02-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rj33z3wd
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-10-feature-match-racing-the-pack
 title: 'Round 10 Feature Match: Racing the Pack'
 published: '2012-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g39v4fsc
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-statistics-lifetime-by-format
 title: 'Pro Tour Born of the Gods Statistics: Lifetime by Format'
 published: null
 column_slug: null

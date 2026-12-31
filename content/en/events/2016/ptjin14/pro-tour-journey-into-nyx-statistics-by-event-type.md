@@ -2,7 +2,6 @@
 id: dqezhbaq
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/pro-tour-journey-into-nyx-statistics-by-event-type
 title: 'Pro Tour Journey into Nyx Statistics: By Event Type'
 published: '2014-05-14'
 column_slug: null

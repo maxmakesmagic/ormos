@@ -2,7 +2,6 @@
 id: xhxmjmdh
 kind: event
 lang: ja
-path: /ja/events/2002/mastershou02/gateway-4-vs-mattias-waglin
 title: 'Gateway ラウンド 4: 石田格 vs. Mattias Waglin'
 published: null
 column_slug: null

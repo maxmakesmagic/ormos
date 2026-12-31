@@ -2,7 +2,6 @@
 id: jtn13fa9
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

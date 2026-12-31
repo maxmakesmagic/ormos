@@ -2,7 +2,6 @@
 id: qe5pf38x
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-5-standings
 title: KIKI-JIKI ROUND 5 STANDINGS
 published: '2015-05-30'
 column_slug: null

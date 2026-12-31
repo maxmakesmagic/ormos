@@ -2,7 +2,6 @@
 id: j07fgex1
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-03-07'
 column_slug: null

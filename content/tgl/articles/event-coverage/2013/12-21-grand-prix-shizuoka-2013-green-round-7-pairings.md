@@ -2,7 +2,6 @@
 id: kvjfx99s
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-green-round-7-pairings
 title: Grand Prix Shizuoka 2013 Green Round 7 Pairings
 published: '2013-12-21'
 column_slug: event-coverage

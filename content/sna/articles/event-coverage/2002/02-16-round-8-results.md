@@ -2,7 +2,6 @@
 id: n0t6xh7r
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-16-round-8-results
 title: Round 8 Results
 published: '2002-02-16'
 column_slug: event-coverage

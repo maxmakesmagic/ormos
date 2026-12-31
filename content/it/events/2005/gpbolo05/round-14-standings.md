@@ -2,7 +2,6 @@
 id: bwhb98gx
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

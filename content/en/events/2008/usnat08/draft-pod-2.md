@@ -2,7 +2,6 @@
 id: cbv2fete
 kind: event
 lang: en
-path: /en/events/2008/usnat08/draft-pod-2
 title: Draft Pod 2
 published: null
 column_slug: null

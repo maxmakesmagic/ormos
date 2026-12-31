@@ -2,7 +2,6 @@
 id: vpvx4srr
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-semifinals-taking-on-goliath
 title: 'Semifinals: Taking on Goliath'
 published: '2013-08-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1bhe95jk
 kind: event
 lang: en
-path: /en/events/2021/modern-ptq-2019-11-18/modern-ptq
 title: Modern PTQ
 published: '2019-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 81s0zj5s
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-27-prereleasing-in-paris
 title: Prereleasing in Paris
 published: '2006-04-27'
 column_slug: olivierscorner

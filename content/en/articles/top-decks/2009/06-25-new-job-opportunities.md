@@ -2,7 +2,6 @@
 id: 9bn4jhg6
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/06-25-new-job-opportunities
 title: New Job Opportunities
 published: '2009-06-25'
 column_slug: top-decks

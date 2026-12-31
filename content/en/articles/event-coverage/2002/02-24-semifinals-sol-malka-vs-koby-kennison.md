@@ -2,7 +2,6 @@
 id: neg7anr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-semifinals-sol-malka-vs-koby-kennison
 title: 'Semifinals: Sol Malka vs. Koby Kennison'
 published: '2002-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hzt6dxhj
 kind: event
 lang: sna
-path: /sna/events/2003/gpban03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

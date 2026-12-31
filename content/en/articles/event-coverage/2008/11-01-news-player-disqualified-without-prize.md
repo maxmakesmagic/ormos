@@ -2,7 +2,6 @@
 id: dteqn17z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-news-player-disqualified-without-prize
 title: 'News: Player Disqualified without Prize'
 published: '2008-11-01'
 column_slug: event-coverage

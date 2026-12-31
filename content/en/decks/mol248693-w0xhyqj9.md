@@ -2,7 +2,6 @@
 id: w0xhyqj9
 kind: deck
 lang: en
-path: /en/decks/mol248693-w0xhyqj9
 title: Magic Online Premier Event Top 8 Decklists (mol248693)
 published: null
 event_code: null

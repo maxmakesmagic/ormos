@@ -2,7 +2,6 @@
 id: n8kywe6z
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-22-gds2-episode-4-trading-places
 title: 'GDS2. Episode #4: "Trading Places"'
 published: '2010-12-22'
 column_slug: greatdesignersearch2

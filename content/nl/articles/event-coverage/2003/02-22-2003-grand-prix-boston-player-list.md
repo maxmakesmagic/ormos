@@ -2,7 +2,6 @@
 id: kjgej6rj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/02-22-2003-grand-prix-boston-player-list
 title: 2003 Grand Prix Boston Player List
 published: '2003-02-22'
 column_slug: event-coverage

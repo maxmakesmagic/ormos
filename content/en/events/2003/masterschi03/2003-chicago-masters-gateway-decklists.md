@@ -2,7 +2,6 @@
 id: nq71nceg
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/2003-chicago-masters-gateway-decklists
 title: 2003 Chicago Masters Gateway Decklists
 published: null
 column_slug: null

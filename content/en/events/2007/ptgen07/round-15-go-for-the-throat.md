@@ -2,7 +2,6 @@
 id: jvrsr173
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-15-go-for-the-throat
 title: 'Round 15: Go for the Throat!'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n9v8bn5g
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-03-12'
 column_slug: null

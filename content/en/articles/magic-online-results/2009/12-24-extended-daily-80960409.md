@@ -2,7 +2,6 @@
 id: rb75ycya
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-24-extended-daily-80960409
 title: 'Extended Daily #80960409'
 published: '2009-12-24'
 column_slug: magic-online-results

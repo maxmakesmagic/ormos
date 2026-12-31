@@ -2,7 +2,6 @@
 id: 56nd2fez
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/05-10-grand-prix-warsaw-2014-coverage-round-5-pairings
 title: Grand Prix Warsaw 2014 Coverage Round 5 Pairings
 published: '2014-05-10'
 column_slug: event-coverage

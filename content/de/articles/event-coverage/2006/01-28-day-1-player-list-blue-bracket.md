@@ -2,7 +2,6 @@
 id: zfc2v90c
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/01-28-day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: '2006-01-28'
 column_slug: event-coverage

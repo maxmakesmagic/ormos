@@ -2,7 +2,6 @@
 id: jkpesed5
 kind: article
 lang: en
-path: /en/articles/academy/2007/08-04-lessons-learned
 title: Lessons Learned
 published: '2007-08-04'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: b59dfr70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-standings-by-player
 title: Round 10 Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

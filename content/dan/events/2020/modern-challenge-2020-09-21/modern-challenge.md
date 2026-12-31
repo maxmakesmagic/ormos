@@ -2,7 +2,6 @@
 id: q38fk42z
 kind: event
 lang: dan
-path: /dan/events/2020/modern-challenge-2020-09-21/modern-challenge
 title: Modern Challenge
 published: '2020-09-21'
 column_slug: null

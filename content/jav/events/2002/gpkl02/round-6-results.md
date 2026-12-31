@@ -2,7 +2,6 @@
 id: 6qwwrrtn
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

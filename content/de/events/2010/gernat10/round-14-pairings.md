@@ -2,7 +2,6 @@
 id: n5d8yh46
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-08-21'
 column_slug: null

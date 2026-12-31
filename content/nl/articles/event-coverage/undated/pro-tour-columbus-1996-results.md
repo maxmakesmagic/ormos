@@ -2,7 +2,6 @@
 id: ffkv7g7y
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/pro-tour-columbus-1996-results
 title: Pro Tour Columbus 1996 Results
 published: null
 column_slug: event-coverage

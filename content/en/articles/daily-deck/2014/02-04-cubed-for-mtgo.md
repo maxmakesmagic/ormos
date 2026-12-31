@@ -2,7 +2,6 @@
 id: 26z6h4rx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-04-cubed-for-mtgo
 title: Cubed for MTGO
 published: '2014-02-04'
 column_slug: daily-deck

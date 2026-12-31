@@ -2,7 +2,6 @@
 id: dckhqgxh
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-21-prerelease-card
 title: Prerelease Card!
 published: '2008-08-21'
 column_slug: arcana

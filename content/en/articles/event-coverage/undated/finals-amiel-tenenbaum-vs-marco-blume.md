@@ -2,7 +2,6 @@
 id: jqtzfg19
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-amiel-tenenbaum-vs-marco-blume
 title: 'Finals: Amiel Tenenbaum vs. Marco Blume'
 published: null
 column_slug: event-coverage

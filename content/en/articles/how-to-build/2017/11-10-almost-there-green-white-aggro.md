@@ -2,7 +2,6 @@
 id: kbfajg5p
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/11-10-almost-there-green-white-aggro
 title: 'Almost There: Green-White Aggro'
 published: '2017-11-10'
 column_slug: how-to-build

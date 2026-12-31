@@ -2,7 +2,6 @@
 id: w810vvzy
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-king-of-cards-auckland-new-zealand
 title: 'Scars of Mirrodin Game Day: King of Cards, Auckland, New Zealand'
 published: null
 column_slug: null

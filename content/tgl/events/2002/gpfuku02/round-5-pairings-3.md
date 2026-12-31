@@ -2,7 +2,6 @@
 id: 88h3cyks
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-5-pairings-3
 title: Round 5 Pairings
 published: null
 column_slug: null

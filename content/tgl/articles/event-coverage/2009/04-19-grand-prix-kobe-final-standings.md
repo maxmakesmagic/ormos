@@ -2,7 +2,6 @@
 id: cwhdfc5j
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-19-grand-prix-kobe-final-standings
 title: 'Grand-Prix Kobe: Final Standings'
 published: '2009-04-19'
 column_slug: event-coverage

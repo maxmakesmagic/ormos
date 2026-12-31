@@ -2,7 +2,6 @@
 id: zb5k01dq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-02-pro-tourberlin-qualifying-season-top-8-decklists-2
 title: 'Pro Tour–Berlin Qualifying Season: Top 8 Decklists'
 published: '2008-06-02'
 column_slug: event-coverage

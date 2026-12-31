@@ -2,7 +2,6 @@
 id: kj0tk2c9
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/top-5-cards
 title: Top 5 Cards
 published: '2015-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j1czh181
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-universal-comics-canton-ohio
 title: 'Worldwake Game Day: Universal Comics, Canton, Ohio'
 published: '2010-03-08'
 column_slug: event-coverage

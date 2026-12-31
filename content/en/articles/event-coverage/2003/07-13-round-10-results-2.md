@@ -2,7 +2,6 @@
 id: q28hb7fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-10-results-2
 title: Round 10 Results
 published: '2003-07-13'
 column_slug: event-coverage

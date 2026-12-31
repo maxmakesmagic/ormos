@@ -2,7 +2,6 @@
 id: zt8s83ft
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/12-27-standard-showdown-metagame-breakdown
 title: Standard Showdown Metagame Breakdown
 published: '2016-12-27'
 column_slug: top-decks

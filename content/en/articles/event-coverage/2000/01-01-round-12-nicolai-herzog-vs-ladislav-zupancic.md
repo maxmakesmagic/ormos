@@ -2,7 +2,6 @@
 id: 0wdhtvvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-nicolai-herzog-vs-ladislav-zupancic
 title: 'Round 12: Nicolai Herzog vs. Ladislav Zupancic'
 published: '2000-01-01'
 column_slug: event-coverage

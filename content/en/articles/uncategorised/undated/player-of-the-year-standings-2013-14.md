@@ -2,7 +2,6 @@
 id: hqahsatn
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/player-of-the-year-standings-2013-14
 title: 'Player of the Year Standings: 2013-14'
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: ra7vtq67
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-sabado-7-22-entrevistas-cortas-primera-entrega
 title: Sábado, 7:22 - Entrevistas cortas, primera entrega
 published: '2011-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nzetj13t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-16-forging-armor
 title: Forging Armor
 published: '2013-05-16'
 column_slug: daily-deck

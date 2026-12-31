@@ -2,7 +2,6 @@
 id: xh3fq4jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-jens-thoren-vs-yuri-kolomeyko
 title: 'Round 10: Jens Thorén vs. Yuri Kolomeyko'
 published: null
 column_slug: event-coverage

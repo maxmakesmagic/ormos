@@ -2,7 +2,6 @@
 id: tzm8xh0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-who-is-who-in-latin-american-magic
 title: Who is Who in Latin American Magic
 published: '2002-07-13'
 column_slug: event-coverage

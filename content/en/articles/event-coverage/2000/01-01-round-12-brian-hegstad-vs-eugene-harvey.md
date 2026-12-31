@@ -2,7 +2,6 @@
 id: pmpzm75c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-brian-hegstad-vs-eugene-harvey
 title: 'Round 12: Brian Hegstad vs. Eugene Harvey'
 published: '2000-01-01'
 column_slug: event-coverage

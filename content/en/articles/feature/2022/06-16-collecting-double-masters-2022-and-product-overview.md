@@ -2,7 +2,6 @@
 id: 0k15er42
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-16-collecting-double-masters-2022-and-product-overview
 title: Collecting Double Masters 2022 and Product Overview
 published: '2022-06-16'
 column_slug: feature

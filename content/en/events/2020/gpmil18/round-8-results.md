@@ -2,7 +2,6 @@
 id: 1bg9m0e9
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-8-results
 title: Round 8 Results
 published: '2018-11-15'
 column_slug: null

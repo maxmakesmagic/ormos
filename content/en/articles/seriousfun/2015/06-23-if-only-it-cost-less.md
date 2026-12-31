@@ -2,7 +2,6 @@
 id: nkz1a9jm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/06-23-if-only-it-cost-less
 title: If Only it Cost Less
 published: '2015-06-23'
 column_slug: seriousfun

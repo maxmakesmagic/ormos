@@ -2,7 +2,6 @@
 id: w9ezww9m
 kind: event
 lang: en
-path: /en/events/2002/qmark/w9ezww9m
 title: Untitled document
 published: null
 column_slug: null

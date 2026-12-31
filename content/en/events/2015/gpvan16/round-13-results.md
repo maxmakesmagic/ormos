@@ -2,7 +2,6 @@
 id: mgq1deep
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-01-31'
 column_slug: null

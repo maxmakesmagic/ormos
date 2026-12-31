@@ -2,7 +2,6 @@
 id: 244qgfs7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/decks-krumbled-by-ichorid
 title: Decks Krumb'led by Ichorid
 published: null
 column_slug: event-coverage

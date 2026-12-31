@@ -2,7 +2,6 @@
 id: 5csphsvh
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-03-28/standard-challenge
 title: Standard Challenge
 published: '2021-03-28'
 column_slug: null

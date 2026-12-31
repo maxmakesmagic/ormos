@@ -2,7 +2,6 @@
 id: sbp55636
 kind: event
 lang: en
-path: /en/events/2005/la05/pro-tour-tm-los-angeles-05-qualifiers-2
 title: Pro Tour TM –Los Angeles 05 Qualifiers
 published: null
 column_slug: null

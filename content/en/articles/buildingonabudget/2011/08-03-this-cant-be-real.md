@@ -2,7 +2,6 @@
 id: a36s8tre
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/08-03-this-cant-be-real
 title: This Can't Be Real
 published: '2011-08-03'
 column_slug: buildingonabudget

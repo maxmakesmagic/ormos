@@ -2,7 +2,6 @@
 id: 47ww4s18
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-pairings-3
 title: Round 7 Pairings
 published: null
 column_slug: event-coverage

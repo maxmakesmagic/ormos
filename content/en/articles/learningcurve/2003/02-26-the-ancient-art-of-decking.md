@@ -2,7 +2,6 @@
 id: 0ed9jyet
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/02-26-the-ancient-art-of-decking
 title: The Ancient Art of Decking
 published: '2003-02-26'
 column_slug: learningcurve

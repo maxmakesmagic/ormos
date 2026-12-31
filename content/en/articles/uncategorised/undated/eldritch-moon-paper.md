@@ -2,7 +2,6 @@
 id: ek06qj92
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eldritch-moon-paper
 title: Eldritch Moon Paper
 published: null
 column_slug: uncategorised

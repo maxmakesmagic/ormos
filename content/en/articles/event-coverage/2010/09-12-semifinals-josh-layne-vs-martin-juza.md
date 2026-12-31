@@ -2,7 +2,6 @@
 id: 6r9gv56e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-semifinals-josh-layne-vs-martin-juza
 title: Semifinals - Josh Layne vs Martin Juza
 published: '2010-09-12'
 column_slug: event-coverage

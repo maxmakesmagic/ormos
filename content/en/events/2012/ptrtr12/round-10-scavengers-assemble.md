@@ -2,7 +2,6 @@
 id: 6520jwzx
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-10-scavengers-assemble
 title: 'Round 10: Scavengers, Assemble!'
 published: '2012-10-20'
 column_slug: null

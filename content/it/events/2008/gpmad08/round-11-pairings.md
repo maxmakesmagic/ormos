@@ -2,7 +2,6 @@
 id: j4y8exbh
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

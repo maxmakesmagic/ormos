@@ -2,7 +2,6 @@
 id: bwen0dnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-quarterfinals-kai-budde-vs-jens-thoren
 title: 'Quarterfinals: Kai Budde vs. Jens Thorén'
 published: '2002-10-13'
 column_slug: event-coverage

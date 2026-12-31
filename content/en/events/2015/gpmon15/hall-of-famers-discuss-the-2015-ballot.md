@@ -2,7 +2,6 @@
 id: 708zya4v
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/hall-of-famers-discuss-the-2015-ballot
 title: Hall of Famers Discuss the 2015 Ballot
 published: '2015-07-04'
 column_slug: null

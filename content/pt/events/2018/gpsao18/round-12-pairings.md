@@ -2,7 +2,6 @@
 id: t4snbxm2
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-07-05'
 column_slug: null

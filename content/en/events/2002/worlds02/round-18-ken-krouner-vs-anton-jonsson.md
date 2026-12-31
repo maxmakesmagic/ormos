@@ -2,7 +2,6 @@
 id: r16yegk8
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-18-ken-krouner-vs-anton-jonsson
 title: 'Round 18: Ken Krouner vs. Anton Jonsson'
 published: null
 column_slug: null

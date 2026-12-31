@@ -2,7 +2,6 @@
 id: 3c2fg2cd
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/finals-draft-illuminati-vs-the-jokas
 title: 'Finals Draft: Illuminati vs. The Jokas'
 published: null
 column_slug: null

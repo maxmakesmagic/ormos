@@ -2,7 +2,6 @@
 id: ndq5v68k
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-day-four-wrap-up
 title: 'Video: Day Four Wrap-up'
 published: '2009-11-22'
 column_slug: null

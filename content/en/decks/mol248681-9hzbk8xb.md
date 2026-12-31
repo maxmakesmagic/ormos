@@ -2,7 +2,6 @@
 id: 9hzbk8xb
 kind: deck
 lang: en
-path: /en/decks/mol248681-9hzbk8xb
 title: Magic Online Premier Event Top 8 Decklists (mol248681)
 published: null
 event_code: null

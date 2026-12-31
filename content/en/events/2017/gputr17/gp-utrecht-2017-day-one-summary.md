@@ -2,7 +2,6 @@
 id: syvmve2x
 kind: event
 lang: en
-path: /en/events/2017/gputr17/gp-utrecht-2017-day-one-summary
 title: GP Utrecht 2017 Day One Summary
 published: '2017-02-25'
 column_slug: null

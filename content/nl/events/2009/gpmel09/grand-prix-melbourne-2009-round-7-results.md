@@ -2,7 +2,6 @@
 id: wsrevkz2
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-7-results
 title: 'Grand Prix Melbourne 2009: Round 7 Results'
 published: '2009-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: maeb9qpq
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-10-26'
 column_slug: null

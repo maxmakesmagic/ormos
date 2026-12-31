@@ -2,7 +2,6 @@
 id: tkj89c1s
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-27-ravnica-style-guide-golgari
 title: 'Ravnica Style Guide: Golgari'
 published: '2005-10-27'
 column_slug: arcana

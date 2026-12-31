@@ -2,7 +2,6 @@
 id: 9w038w9z
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-08-join-the-commander-clash-march-of-the-machine-local-game-store-event-june-24
 title: 'Join the Commander Clash: March of the Machine Local Game Store Event, June
   2–4'
 published: '2023-05-08'

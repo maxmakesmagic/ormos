@@ -2,7 +2,6 @@
 id: v53hxypp
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-01-19/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-19'
 column_slug: null

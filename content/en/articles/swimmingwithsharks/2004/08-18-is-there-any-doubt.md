@@ -2,7 +2,6 @@
 id: k14aafxk
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/08-18-is-there-any-doubt
 title: Is There Any Doubt?
 published: '2004-08-18'
 column_slug: swimmingwithsharks

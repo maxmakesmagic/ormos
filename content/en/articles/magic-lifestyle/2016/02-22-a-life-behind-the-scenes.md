@@ -2,7 +2,6 @@
 id: 67n3srfd
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-22-a-life-behind-the-scenes
 title: A Life Behind the Scenes
 published: '2016-02-22'
 column_slug: magic-lifestyle

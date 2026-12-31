@@ -2,7 +2,6 @@
 id: 6pyhgm9w
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-19-dragons-of-tarkir-ptq-johnson-city
 title: Dragons of Tarkir PTQ Johnson City
 published: '2015-02-19'
 column_slug: ptq-top-8-decklists

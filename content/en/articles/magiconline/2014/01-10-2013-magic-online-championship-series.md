@@ -2,7 +2,6 @@
 id: t8cdertq
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/01-10-2013-magic-online-championship-series
 title: 2013 Magic Online Championship Series
 published: '2014-01-10'
 column_slug: magiconline

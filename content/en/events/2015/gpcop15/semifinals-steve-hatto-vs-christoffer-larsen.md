@@ -2,7 +2,6 @@
 id: v4d4sa8y
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/semifinals-steve-hatto-vs-christoffer-larsen
 title: 'Semifinals: Steve Hatto vs. Christoffer Larsen'
 published: '2015-06-21'
 column_slug: null

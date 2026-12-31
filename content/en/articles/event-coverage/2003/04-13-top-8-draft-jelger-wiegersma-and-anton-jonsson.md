@@ -2,7 +2,6 @@
 id: qcd5f2rh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-top-8-draft-jelger-wiegersma-and-anton-jonsson
 title: 'Top 8 Draft: Jelger Wiegersma and Anton Jonsson'
 published: '2003-04-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nqkqp5y4
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-11-21'
 column_slug: null

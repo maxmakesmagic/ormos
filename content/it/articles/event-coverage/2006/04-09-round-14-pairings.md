@@ -2,7 +2,6 @@
 id: 0rb07ha2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-14-pairings
 title: Round 14 Pairings
 published: '2006-04-09'
 column_slug: event-coverage

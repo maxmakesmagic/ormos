@@ -2,7 +2,6 @@
 id: jy7s6jjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-11-olivier-ruel-vs-noah-boeken
 title: 'Round 11: Olivier Ruel vs. Noah Boeken'
 published: '2002-03-24'
 column_slug: event-coverage

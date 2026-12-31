@@ -2,7 +2,6 @@
 id: 8q7d7y1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-15-results
 title: Round 15 Results
 published: '2003-02-23'
 column_slug: event-coverage

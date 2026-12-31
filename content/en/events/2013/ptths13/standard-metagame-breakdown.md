@@ -2,7 +2,6 @@
 id: df0hfeed
 kind: event
 lang: en
-path: /en/events/2013/ptths13/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2013-10-11'
 column_slug: null

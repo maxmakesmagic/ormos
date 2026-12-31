@@ -2,7 +2,6 @@
 id: 31135bnd
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2017-07-10/pauper-challenge
 title: Pauper Challenge
 published: '2017-07-10'
 column_slug: null

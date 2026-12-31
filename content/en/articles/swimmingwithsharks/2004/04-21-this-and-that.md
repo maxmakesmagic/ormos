@@ -2,7 +2,6 @@
 id: yvdykhhe
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/04-21-this-and-that
 title: This and That
 published: '2004-04-21'
 column_slug: swimmingwithsharks

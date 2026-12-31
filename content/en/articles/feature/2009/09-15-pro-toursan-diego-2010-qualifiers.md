@@ -2,7 +2,6 @@
 id: 9zba8qdx
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-15-pro-toursan-diego-2010-qualifiers
 title: Pro Tour–San Diego 2010 Qualifiers
 published: '2009-09-15'
 column_slug: feature

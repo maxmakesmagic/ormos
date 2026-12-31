@@ -2,7 +2,6 @@
 id: qjx1wdwg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/08-24-tinkerers-questions-for-champions
 title: Tinkerers’ Questions For Champions
 published: '2004-08-24'
 column_slug: seriousfun

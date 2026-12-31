@@ -2,7 +2,6 @@
 id: 3dg5rbqg
 kind: event
 lang: en
-path: /en/events/2002/gpant02/welcome-to-the-warehouse
 title: Welcome to the Warehouse
 published: null
 column_slug: null

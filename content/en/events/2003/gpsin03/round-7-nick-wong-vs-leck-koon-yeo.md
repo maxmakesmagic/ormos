@@ -2,7 +2,6 @@
 id: cz6fjc4m
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-7-nick-wong-vs-leck-koon-yeo
 title: 'Round 7: Nick Wong vs. Leck Koon Yeo'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xazc0fsj
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-multiple-choice-test-answers
 title: The Great Designer Search Multiple Choice Test Answers
 published: '2013-12-03'
 column_slug: greatdesignersearch

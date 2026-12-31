@@ -2,7 +2,6 @@
 id: pzsztvhe
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-31-som-block-constructed-daily-202273611
 title: 'SOM Block Constructed Daily #202273611'
 published: '2011-01-31'
 column_slug: magic-online-results

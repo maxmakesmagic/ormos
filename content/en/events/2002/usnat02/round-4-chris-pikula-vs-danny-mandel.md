@@ -2,7 +2,6 @@
 id: f81kvg43
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-4-chris-pikula-vs-danny-mandel
 title: 'Round 4: Chris Pikula vs. Danny Mandel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eyx7j43s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/10-26-scratching-the-surface-of-pro-tour-return-to-ravnica
 title: Scratching the Surface of Pro Tour Return to Ravnica
 published: '2012-10-26'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 0v8tthpa
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-17-slider-ravnica
 title: Slider Ravnica
 published: '2008-07-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5jj908dv
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2020-02-24/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-02-24'
 column_slug: null

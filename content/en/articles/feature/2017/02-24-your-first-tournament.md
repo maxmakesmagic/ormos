@@ -2,7 +2,6 @@
 id: 7yfxas5e
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-24-your-first-tournament
 title: Your First Tournament
 published: '2017-02-24'
 column_slug: feature

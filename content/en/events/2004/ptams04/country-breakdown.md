@@ -2,7 +2,6 @@
 id: ehznfdcf
 kind: event
 lang: en
-path: /en/events/2004/ptams04/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

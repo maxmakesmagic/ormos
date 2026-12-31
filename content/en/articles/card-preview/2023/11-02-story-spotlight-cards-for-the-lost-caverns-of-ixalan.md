@@ -2,7 +2,6 @@
 id: akhnnc93
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/11-02-story-spotlight-cards-for-the-lost-caverns-of-ixalan
 title: Story Spotlight Cards for The Lost Caverns of Ixalan
 published: '2023-11-02'
 column_slug: card-preview

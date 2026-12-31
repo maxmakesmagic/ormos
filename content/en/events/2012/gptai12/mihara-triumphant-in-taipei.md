@@ -2,7 +2,6 @@
 id: d670emz5
 kind: event
 lang: en
-path: /en/events/2012/gptai12/mihara-triumphant-in-taipei
 title: Mihara Triumphant in Taipei
 published: '2012-11-25'
 column_slug: null

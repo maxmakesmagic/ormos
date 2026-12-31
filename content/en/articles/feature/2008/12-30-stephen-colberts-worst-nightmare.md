@@ -2,7 +2,6 @@
 id: ncwv5mgx
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-30-stephen-colberts-worst-nightmare
 title: Stephen Colbert’s Worst Nightmare
 published: '2008-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t9359tt7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2002-06-29'
 column_slug: event-coverage

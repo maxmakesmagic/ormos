@@ -2,7 +2,6 @@
 id: nbn86e08
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/01-20-quest-ce-quon-appelle-les-formats
 title: Qu'est-ce qu'on appelle les formats ?
 published: '2007-01-20'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: 8n15fryz
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-6-white-pairings
 title: ROUND 6 WHITE PAIRINGS
 published: '2014-11-29'
 column_slug: null

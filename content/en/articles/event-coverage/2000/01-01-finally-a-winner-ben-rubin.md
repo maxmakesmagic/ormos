@@ -2,7 +2,6 @@
 id: nczzacgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finally-a-winner-ben-rubin
 title: 'Finally a Winner: Ben Rubin'
 published: '2000-01-01'
 column_slug: event-coverage

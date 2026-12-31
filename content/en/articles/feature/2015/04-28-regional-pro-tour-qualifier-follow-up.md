@@ -2,7 +2,6 @@
 id: tvynpnzq
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-28-regional-pro-tour-qualifier-follow-up
 title: Regional Pro Tour Qualifier Follow-Up
 published: '2015-04-28'
 column_slug: feature

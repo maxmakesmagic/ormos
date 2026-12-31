@@ -2,7 +2,6 @@
 id: 2b87kw16
 kind: event
 lang: en
-path: /en/events/2017/2017wc/final-standings
 title: Final Standings
 published: '2017-10-08'
 column_slug: null

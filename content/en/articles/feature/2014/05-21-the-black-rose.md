@@ -2,7 +2,6 @@
 id: 8cs7635z
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-21-the-black-rose
 title: The Black Rose
 published: '2014-05-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fccaw0ag
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-7-results-blue
 title: Grand Prix Lisbon 05 - Round 7 Results (Blue)
 published: null
 column_slug: null

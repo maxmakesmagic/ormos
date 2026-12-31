@@ -2,7 +2,6 @@
 id: r6er5r5q
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/04-27-porcelain-perfection
 title: Porcelain Perfection
 published: '2011-04-27'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: wd2vwmfy
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-10-draft-simulator-2-10-2014
 title: 'Draft Simulator: 2/10/2014'
 published: '2014-02-10'
 column_slug: feature

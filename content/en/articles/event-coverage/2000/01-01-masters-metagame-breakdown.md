@@ -2,7 +2,6 @@
 id: 9e3essz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-masters-metagame-breakdown
 title: Masters Metagame Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

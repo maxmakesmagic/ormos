@@ -2,7 +2,6 @@
 id: skdca7f1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/12-27-advanced-concepts
 title: Advanced Concepts
 published: '2005-12-27'
 column_slug: limitedinformation

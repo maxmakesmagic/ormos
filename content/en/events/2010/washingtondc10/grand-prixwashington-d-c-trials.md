@@ -2,7 +2,6 @@
 id: aamcjgwd
 kind: event
 lang: en
-path: /en/events/2010/washingtondc10/grand-prixwashington-d-c-trials
 title: Grand Prix–Washington D.C. Trials
 published: null
 column_slug: null

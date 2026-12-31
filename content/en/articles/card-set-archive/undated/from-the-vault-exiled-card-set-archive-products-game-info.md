@@ -2,7 +2,6 @@
 id: 6nask4ry
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/from-the-vault-exiled-card-set-archive-products-game-info
 title: 'FROM THE VAULT: EXILED - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

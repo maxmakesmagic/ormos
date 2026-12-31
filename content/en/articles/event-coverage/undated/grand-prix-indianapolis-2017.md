@@ -2,7 +2,6 @@
 id: 82y3b8sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-indianapolis-2017
 title: Grand Prix Indianapolis 2017
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8txayg5c
 kind: event
 lang: en
-path: /en/events/2003/worlds03/some-representative-decklists
 title: Some Representative Decklists
 published: null
 column_slug: null

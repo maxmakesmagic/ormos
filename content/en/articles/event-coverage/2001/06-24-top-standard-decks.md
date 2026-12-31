@@ -2,7 +2,6 @@
 id: mwy6egk6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/06-24-top-standard-decks
 title: Top Standard Decks
 published: '2001-06-24'
 column_slug: event-coverage

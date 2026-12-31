@@ -2,7 +2,6 @@
 id: dm2ckmyf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/01-18-lingering-souls
 title: Lingering Souls
 published: '2012-01-18'
 column_slug: buildingonabudget

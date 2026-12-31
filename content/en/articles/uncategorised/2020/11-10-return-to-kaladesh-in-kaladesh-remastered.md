@@ -2,7 +2,6 @@
 id: ct9bhpxz
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/11-10-return-to-kaladesh-in-kaladesh-remastered
 title: Return to Kaladesh in Kaladesh Remastered
 published: '2020-11-10'
 column_slug: uncategorised

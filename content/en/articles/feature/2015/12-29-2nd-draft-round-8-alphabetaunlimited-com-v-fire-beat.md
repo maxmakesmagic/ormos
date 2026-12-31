@@ -2,7 +2,6 @@
 id: dtpgzr9e
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-2nd-draft-round-8-alphabetaunlimited-com-v-fire-beat
 title: '2nd Draft (Round 8): AlphaBetaUnlimited.com v. Fire Beat'
 published: '2015-12-29'
 column_slug: feature

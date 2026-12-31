@@ -2,7 +2,6 @@
 id: f6qb5p5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-there-are-always-more-goblins
 title: There Are Always More Goblins
 published: '2010-09-04'
 column_slug: event-coverage

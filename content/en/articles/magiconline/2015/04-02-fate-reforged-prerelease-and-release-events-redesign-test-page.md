@@ -2,7 +2,6 @@
 id: hnbjc8cx
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-02-fate-reforged-prerelease-and-release-events-redesign-test-page
 title: Fate Reforged Prerelease and Release Events Redesign Test Page
 published: '2015-04-02'
 column_slug: magiconline

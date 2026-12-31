@@ -2,7 +2,6 @@
 id: ah95jbrw
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-27-magic-online-championship-player-profiles-part-1
 title: 'Magic Online Championship Player Profiles: Part 1'
 published: '2015-04-27'
 column_slug: magiconline

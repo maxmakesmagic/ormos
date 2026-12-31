@@ -2,7 +2,6 @@
 id: 90ycpkgp
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

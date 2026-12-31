@@ -2,7 +2,6 @@
 id: c226yvt0
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ee6sdp97
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-michael-pustilnik
 title: 'Top 8: Michael Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

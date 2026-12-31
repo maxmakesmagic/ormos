@@ -2,7 +2,6 @@
 id: 1cp8es03
 kind: event
 lang: en
-path: /en/events/2013/gpsnt13/day-1-coverage-of-grand-prix-santiago
 title: Day 1 Coverage of Grand Prix Santiago
 published: '2013-11-03'
 column_slug: null

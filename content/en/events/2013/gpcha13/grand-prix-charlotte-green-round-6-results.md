@@ -2,7 +2,6 @@
 id: 1e51h5km
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-green-round-6-results
 title: Grand Prix Charlotte Green Round 6 Results
 published: '2013-02-23'
 column_slug: null

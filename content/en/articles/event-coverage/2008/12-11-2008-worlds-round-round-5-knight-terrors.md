@@ -2,7 +2,6 @@
 id: abj86hdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-round-round-5-knight-terrors
 title: '2008 Worlds Round Round 5: Knight Terrors'
 published: '2008-12-11'
 column_slug: event-coverage

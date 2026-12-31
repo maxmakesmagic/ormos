@@ -2,7 +2,6 @@
 id: n2ze1asx
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-07-perspectives-of-a-writing-grunt
 title: Perspectives of a Writing Grunt
 published: '2004-06-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w3217xce
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/1st-draft-picks-hatman-is-back
 title: 1st Draft Picks:Hatman is Back !
 published: null
 column_slug: null

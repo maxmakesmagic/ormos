@@ -2,7 +2,6 @@
 id: 8nq0nfy1
 kind: article
 lang: en
-path: /en/articles/level-one/2014/10-10-the-basics-of-card-advantage
 title: The Basics of Card Advantage
 published: '2014-10-10'
 column_slug: level-one

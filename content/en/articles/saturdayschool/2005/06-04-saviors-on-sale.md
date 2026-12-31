@@ -2,7 +2,6 @@
 id: kqyhpfmy
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/06-04-saviors-on-sale
 title: Saviors on Sale
 published: '2005-06-04'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: ph6k2c7h
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-29-wallpaper-of-the-week-naya-battlemage
 title: 'Wallpaper of the Week: Naya Battlemage'
 published: '2009-05-29'
 column_slug: feature

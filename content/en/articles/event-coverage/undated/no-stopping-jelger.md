@@ -2,7 +2,6 @@
 id: zk76s0r1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/no-stopping-jelger
 title: No Stopping Jelger!
 published: null
 column_slug: event-coverage

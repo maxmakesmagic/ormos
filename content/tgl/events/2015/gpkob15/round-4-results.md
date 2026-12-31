@@ -2,7 +2,6 @@
 id: mee6mp4a
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-11-22'
 column_slug: null

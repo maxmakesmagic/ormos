@@ -2,7 +2,6 @@
 id: t4cdh29y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-16-magic-online-community-cup-thursday
 title: 'Magic Online Community Cup: Thursday'
 published: '2011-06-16'
 column_slug: event-coverage

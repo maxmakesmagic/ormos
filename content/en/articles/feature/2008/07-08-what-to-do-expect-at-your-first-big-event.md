@@ -2,7 +2,6 @@
 id: s157acgg
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-08-what-to-do-expect-at-your-first-big-event
 title: What to Do & Expect at Your First Big Event
 published: '2008-07-08'
 column_slug: feature

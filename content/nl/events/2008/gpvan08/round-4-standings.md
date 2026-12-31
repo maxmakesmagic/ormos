@@ -2,7 +2,6 @@
 id: m5m8ry1d
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

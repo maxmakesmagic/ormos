@@ -2,7 +2,6 @@
 id: 3b42txtg
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/final-standings
 title: Final Standings
 published: '2015-03-09'
 column_slug: null

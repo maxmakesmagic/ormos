@@ -2,7 +2,6 @@
 id: e0jzk48q
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-10-pairings-5
 title: Round 10 Pairings
 published: null
 column_slug: null

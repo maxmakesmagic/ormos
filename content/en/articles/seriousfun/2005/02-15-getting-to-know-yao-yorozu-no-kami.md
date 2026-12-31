@@ -2,7 +2,6 @@
 id: ybea88jd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/02-15-getting-to-know-yao-yorozu-no-kami
 title: Getting To Know Yao-Yorozu-No-Kami
 published: '2005-02-15'
 column_slug: seriousfun

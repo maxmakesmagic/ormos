@@ -2,7 +2,6 @@
 id: 63a3p843
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-5-results
 title: Grand Prix Kobe Round 5 Results
 published: '2011-04-23'
 column_slug: null

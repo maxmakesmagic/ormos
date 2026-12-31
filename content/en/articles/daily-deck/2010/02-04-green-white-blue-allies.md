@@ -2,7 +2,6 @@
 id: epctq633
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-04-green-white-blue-allies
 title: Green-White-Blue Allies
 published: '2010-02-04'
 column_slug: daily-deck

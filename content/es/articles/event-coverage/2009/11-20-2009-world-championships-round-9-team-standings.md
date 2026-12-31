@@ -2,7 +2,6 @@
 id: 6r09sf1q
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-20-2009-world-championships-round-9-team-standings
 title: '2009 World Championships: Round 9 Team Standings'
 published: '2009-11-20'
 column_slug: event-coverage

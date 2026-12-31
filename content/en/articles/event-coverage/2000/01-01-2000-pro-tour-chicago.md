@@ -2,7 +2,6 @@
 id: rtrcpzk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-pro-tour-chicago
 title: 2000 Pro Tour Chicago
 published: '2000-01-01'
 column_slug: event-coverage

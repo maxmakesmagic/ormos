@@ -2,7 +2,6 @@
 id: z8g4dp85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-sealed-deck-analysis-rickard-osterberg
 title: 'Sealed Deck Analysis: Rickard Österberg'
 published: '2003-11-22'
 column_slug: event-coverage

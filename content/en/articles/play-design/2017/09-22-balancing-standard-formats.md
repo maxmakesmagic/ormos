@@ -2,7 +2,6 @@
 id: gxg23xyt
 kind: article
 lang: en
-path: /en/articles/play-design/2017/09-22-balancing-standard-formats
 title: Balancing Standard Formats
 published: '2017-09-22'
 column_slug: play-design

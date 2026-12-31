@@ -2,7 +2,6 @@
 id: mkrz55ad
 kind: event
 lang: en
-path: /en/events/2003/wi03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

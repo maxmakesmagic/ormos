@@ -2,7 +2,6 @@
 id: 5tgtyzw2
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-9-feature-match-masayuki-higashino-v-ken-kiyota
 title: 'Round 9 Feature Match: Masayuki Higashino v. Ken Kiyota'
 published: null
 column_slug: null

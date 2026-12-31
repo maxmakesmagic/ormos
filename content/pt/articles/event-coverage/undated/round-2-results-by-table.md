@@ -2,7 +2,6 @@
 id: 24wfgt63
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-2-results-by-table
 title: Round 2 Results (by Table)
 published: null
 column_slug: event-coverage

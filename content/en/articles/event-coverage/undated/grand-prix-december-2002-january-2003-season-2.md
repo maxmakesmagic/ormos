@@ -2,7 +2,6 @@
 id: w7ztx0r7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-december-2002-january-2003-season-2
 title: Grand Prix December 2002/January 2003 Season
 published: null
 column_slug: event-coverage

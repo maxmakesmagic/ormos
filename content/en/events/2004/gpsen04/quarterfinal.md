@@ -2,7 +2,6 @@
 id: x0dsf24a
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/quarterfinal
 title: 'Quarterfinal:'
 published: null
 column_slug: null

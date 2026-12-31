@@ -2,7 +2,6 @@
 id: dvnkfag0
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-20-too-cool-for-rules
 title: Too Cool for Rules
 published: '2006-09-20'
 column_slug: feature

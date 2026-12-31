@@ -2,7 +2,6 @@
 id: v3ghrnf6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/09-11-wallpaper-of-the-week-vanquish-the-foul
 title: 'Wallpaper of the Week: Vanquish the Foul'
 published: '2013-09-11'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 5nnnqq0d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-29-grand-prix-calgary-winning-decklist
 title: Grand Prix Calgary Winning Decklist
 published: '2013-07-29'
 column_slug: daily-deck

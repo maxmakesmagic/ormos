@@ -2,7 +2,6 @@
 id: 37z7hh1k
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-3
 title: 'Draft Report : 第3ドラフト―森 勝洋／津村 健志'
 published: null
 column_slug: null

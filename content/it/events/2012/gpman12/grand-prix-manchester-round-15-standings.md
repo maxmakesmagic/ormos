@@ -2,7 +2,6 @@
 id: v0hwd3a6
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-15-standings
 title: Grand Prix Manchester Round 15 Standings
 published: '2012-04-22'
 column_slug: null

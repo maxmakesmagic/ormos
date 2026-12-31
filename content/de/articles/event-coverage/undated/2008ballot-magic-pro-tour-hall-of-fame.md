@@ -2,7 +2,6 @@
 id: p5as5g4j
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/2008ballot-magic-pro-tour-hall-of-fame
 title: '2008ballot : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

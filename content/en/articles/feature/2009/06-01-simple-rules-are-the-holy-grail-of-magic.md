@@ -2,7 +2,6 @@
 id: pa5ew012
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-simple-rules-are-the-holy-grail-of-magic
 title: Simple Rules are the Holy Grail of Magic
 published: '2009-06-01'
 column_slug: feature

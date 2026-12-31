@@ -2,7 +2,6 @@
 id: hh7xzsgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-team-finals-mark-ziegner-germany-vs-andrew-ranks-united-states
 title: 'Team Finals: Mark Ziegner (Germany) vs. Andrew Ranks (United States)'
 published: '2002-08-18'
 column_slug: event-coverage

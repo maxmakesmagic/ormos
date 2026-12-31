@@ -2,7 +2,6 @@
 id: kx9gpt2g
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-top-16-decklists
 title: TOP 16 DECKLISTS
 published: '2014-06-01'
 column_slug: feature

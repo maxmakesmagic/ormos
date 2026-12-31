@@ -2,7 +2,6 @@
 id: m63adm72
 kind: event
 lang: en
-path: /en/events/2003/worlds03/2003-world-championships-webcast
 title: 2003 World Championships Webcast
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b3sre8pz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/02-12-living-in-a-wrath-of-godless-world
 title: Living in a (Wrath of) Godless World
 published: '2008-02-12'
 column_slug: seriousfun

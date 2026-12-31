@@ -2,7 +2,6 @@
 id: h1ccz9rg
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-27-unstoppable-force-evades-immovable-object
 title: Unstoppable Force Evades Immovable Object
 published: '2005-06-27'
 column_slug: feature

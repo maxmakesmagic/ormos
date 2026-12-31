@@ -2,7 +2,6 @@
 id: ce3ktqqr
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-draft-tech-mill-yourself-with-gerry-thompson
 title: 'Video Draft Tech: Mill Yourself with Gerry Thompson'
 published: '2011-11-18'
 column_slug: null

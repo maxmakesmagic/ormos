@@ -2,7 +2,6 @@
 id: 8qxksebp
 kind: event
 lang: it
-path: /it/events/2009/frnat09/final-standings-2009-france-national-championship
 title: Final Standings 2009 France National Championship
 published: '2009-07-25'
 column_slug: null

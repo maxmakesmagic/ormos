@@ -2,7 +2,6 @@
 id: 7wej7jwe
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-23-ask-wizards-twitter-edition
 title: 'Ask Wizards: Twitter Edition'
 published: '2009-02-23'
 column_slug: arcana

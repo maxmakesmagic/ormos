@@ -2,7 +2,6 @@
 id: xat655vh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-09-12'
 column_slug: event-coverage

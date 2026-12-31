@@ -2,7 +2,6 @@
 id: 683cx772
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-13-five-teams-share-one-fate
 title: Five Teams Share One Fate
 published: '2008-10-13'
 column_slug: feature

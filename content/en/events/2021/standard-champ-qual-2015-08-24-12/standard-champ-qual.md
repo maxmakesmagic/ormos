@@ -2,7 +2,6 @@
 id: z7dzfqgj
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-08-24-12/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-08-24'
 column_slug: null

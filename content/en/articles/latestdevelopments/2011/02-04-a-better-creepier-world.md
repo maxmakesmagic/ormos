@@ -2,7 +2,6 @@
 id: v0fqgrsh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/02-04-a-better-creepier-world
 title: A Better, Creepier World
 published: '2011-02-04'
 column_slug: latestdevelopments

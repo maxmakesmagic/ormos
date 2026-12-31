@@ -2,7 +2,6 @@
 id: xe2crjk1
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

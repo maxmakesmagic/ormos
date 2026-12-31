@@ -2,7 +2,6 @@
 id: zmrsy8zc
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-twelve-feature-match
 title: 'Round Twelve Feature Match:'
 published: null
 column_slug: null

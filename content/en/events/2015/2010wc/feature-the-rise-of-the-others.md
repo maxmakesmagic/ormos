@@ -2,7 +2,6 @@
 id: 191eh1vd
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-the-rise-of-the-others
 title: 'Feature: The Rise of the “Others”'
 published: '2010-12-09'
 column_slug: null

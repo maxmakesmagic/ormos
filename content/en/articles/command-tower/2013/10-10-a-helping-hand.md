@@ -2,7 +2,6 @@
 id: k300zzba
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/10-10-a-helping-hand
 title: A Helping Hand
 published: '2013-10-10'
 column_slug: command-tower

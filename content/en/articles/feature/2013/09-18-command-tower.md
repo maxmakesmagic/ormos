@@ -2,7 +2,6 @@
 id: 7zhv7wb1
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-command-tower
 title: COMMAND TOWER
 published: '2013-09-18'
 column_slug: feature

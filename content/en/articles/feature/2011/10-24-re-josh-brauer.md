@@ -2,7 +2,6 @@
 id: r6cjrns4
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-24-re-josh-brauer
 title: 'Re: Josh Brauer'
 published: '2011-10-24'
 column_slug: feature

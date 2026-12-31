@@ -2,7 +2,6 @@
 id: 2y0fkx3z
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-deck-tech-tricked-out-white-weenie-with-craig-wescoe
 title: 'Video Deck Tech: Tricked-out White Weenie with Craig Wescoe'
 published: '2010-02-20'
 column_slug: null

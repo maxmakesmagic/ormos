@@ -2,7 +2,6 @@
 id: p7e48z7d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/04-29-obliterate
 title: Obliterate!
 published: '2011-04-29'
 column_slug: latestdevelopments

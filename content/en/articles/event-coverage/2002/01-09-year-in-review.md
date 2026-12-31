@@ -2,7 +2,6 @@
 id: 7t19e8rx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-09-year-in-review
 title: Year In Review
 published: '2002-01-09'
 column_slug: event-coverage

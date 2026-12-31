@@ -2,7 +2,6 @@
 id: 5m9er9dh
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-15-grand-prix-richmond-byes
 title: Grand Prix Richmond Byes
 published: '2005-12-15'
 column_slug: feature

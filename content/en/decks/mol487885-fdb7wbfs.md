@@ -2,7 +2,6 @@
 id: fdb7wbfs
 kind: deck
 lang: en
-path: /en/decks/mol487885-fdb7wbfs
 title: Magic Online Premier Event Top 8 Decklists (mol487885)
 published: null
 event_code: null

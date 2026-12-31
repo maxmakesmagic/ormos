@@ -2,7 +2,6 @@
 id: c80tstdt
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/11-07-kickin-it-old-school
 title: Kickin' It Old School
 published: '2013-11-07'
 column_slug: perilous-research

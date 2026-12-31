@@ -2,7 +2,6 @@
 id: cpg44sdd
 kind: deck
 lang: en
-path: /en/decks/mol496273-cpg44sdd
 title: Magic Online Premier Event Top 8 Decklists (mol496273)
 published: null
 event_code: null

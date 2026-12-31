@@ -2,7 +2,6 @@
 id: 6x8a3848
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-7-mike-major-vs-oliver-schneider
 title: 'Round 7: Mike Major vs Oliver Schneider'
 published: null
 column_slug: null

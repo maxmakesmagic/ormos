@@ -2,7 +2,6 @@
 id: gp614vjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/04-27-grand-prix-washington-dc-97
 title: Grand Prix Washington DC 97
 published: '1997-04-27'
 column_slug: event-coverage

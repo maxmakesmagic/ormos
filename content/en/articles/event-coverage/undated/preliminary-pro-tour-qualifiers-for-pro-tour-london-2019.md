@@ -2,7 +2,6 @@
 id: tg92fca9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-london-2019
 title: Preliminary Pro Tour Qualifiers for Pro Tour London 2019
 published: null
 column_slug: event-coverage

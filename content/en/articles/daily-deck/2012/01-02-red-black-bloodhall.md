@@ -2,7 +2,6 @@
 id: qm4ncqes
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-02-red-black-bloodhall
 title: Red-Black Bloodhall
 published: '2012-01-02'
 column_slug: daily-deck

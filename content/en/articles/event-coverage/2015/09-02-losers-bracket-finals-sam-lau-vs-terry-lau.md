@@ -2,7 +2,6 @@
 id: m1601jhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-losers-bracket-finals-sam-lau-vs-terry-lau
 title: 'Losers'' Bracket Finals: Sam Lau vs. Terry Lau'
 published: '2015-09-02'
 column_slug: event-coverage

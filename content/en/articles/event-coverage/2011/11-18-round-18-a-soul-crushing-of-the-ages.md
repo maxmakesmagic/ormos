@@ -2,7 +2,6 @@
 id: jcs9k5yq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-round-18-a-soul-crushing-of-the-ages
 title: 'Round 18: A Soul Crushing Of The Ages'
 published: '2011-11-18'
 column_slug: event-coverage

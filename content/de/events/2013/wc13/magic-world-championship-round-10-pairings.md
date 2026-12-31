@@ -2,7 +2,6 @@
 id: 99tbnh3k
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-10-pairings
 title: Magic World Championship Round 10 Pairings
 published: '2013-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ncqqz94x
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/2009-magic-online-player-of-the-year-standings-5
 title: 2009 Magic Online Player of the Year Standings
 published: null
 column_slug: magic-online-results

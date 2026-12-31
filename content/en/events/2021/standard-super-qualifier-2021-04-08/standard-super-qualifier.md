@@ -2,7 +2,6 @@
 id: 3x5gzsy1
 kind: event
 lang: en
-path: /en/events/2021/standard-super-qualifier-2021-04-08/standard-super-qualifier
 title: Standard Super Qualifier
 published: '2021-04-08'
 column_slug: null

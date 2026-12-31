@@ -2,7 +2,6 @@
 id: be91ncxk
 kind: event
 lang: tgl
-path: /tgl/events/2006/manila06/grand-prix-manila
 title: Grand Prix - Manila
 published: null
 column_slug: null

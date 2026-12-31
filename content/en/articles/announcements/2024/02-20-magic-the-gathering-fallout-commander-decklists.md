@@ -2,7 +2,6 @@
 id: gnmqmhmj
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-20-magic-the-gathering-fallout-commander-decklists
 title: 'Magic: The Gathering® – Fallout® Commander Decklists'
 published: '2024-02-20'
 column_slug: announcements

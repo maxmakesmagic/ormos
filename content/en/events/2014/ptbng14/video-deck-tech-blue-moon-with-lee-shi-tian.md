@@ -2,7 +2,6 @@
 id: vg6mbyn7
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/video-deck-tech-blue-moon-with-lee-shi-tian
 title: 'Video Deck Tech: Blue Moon with Lee Shi Tian'
 published: '2014-02-22'
 column_slug: null

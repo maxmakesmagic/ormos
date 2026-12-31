@@ -2,7 +2,6 @@
 id: m2ytwkhh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-28-enchantments-everywhere
 title: Enchantments Everywhere
 published: '2014-05-28'
 column_slug: daily-deck

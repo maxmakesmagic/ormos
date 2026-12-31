@@ -2,7 +2,6 @@
 id: ns7z1hg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-berkshire
 title: '2004 Champs: Berkshire'
 published: '2004-11-03'
 column_slug: event-coverage

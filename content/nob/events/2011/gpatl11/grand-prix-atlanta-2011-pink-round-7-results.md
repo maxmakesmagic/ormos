@@ -2,7 +2,6 @@
 id: hed0xscf
 kind: event
 lang: nob
-path: /nob/events/2011/gpatl11/grand-prix-atlanta-2011-pink-round-7-results
 title: Grand Prix Atlanta 2011 Pink Round 7 Results
 published: '2011-01-22'
 column_slug: null

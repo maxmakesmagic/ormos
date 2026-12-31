@@ -2,7 +2,6 @@
 id: xwv5pzxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-31-global-prix-2006-fact-sheet
 title: Global Prix 2006 Fact Sheet
 published: '2006-03-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yrh80ebp
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/07-17-day-1-coverage-of-spain-national-championship
 title: Day 1 Coverage of Spain National Championship
 published: '2009-07-17'
 column_slug: event-coverage

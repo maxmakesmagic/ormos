@@ -2,7 +2,6 @@
 id: yy3cp7dp
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/results-round-7
 title: Results Round 7
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xbbf9qnr
 kind: event
 lang: nob
-path: /nob/events/2021/pauper-event-2014-08-20/pauper-event
 title: Pauper Event
 published: '2014-08-20'
 column_slug: null

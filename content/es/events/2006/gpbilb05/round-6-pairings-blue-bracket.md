@@ -2,7 +2,6 @@
 id: b729wcqy
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-6-pairings-blue-bracket
 title: Round 6 Pairings (Blue Bracket)
 published: null
 column_slug: null

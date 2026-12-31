@@ -2,7 +2,6 @@
 id: k4jv7814
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-10-26'
 column_slug: null

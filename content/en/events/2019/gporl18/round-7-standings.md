@@ -2,7 +2,6 @@
 id: xd2t1dj6
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-7-standings
 title: Round 7 Standings
 published: '2018-08-10'
 column_slug: null

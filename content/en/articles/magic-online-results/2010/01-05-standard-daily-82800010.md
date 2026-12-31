@@ -2,7 +2,6 @@
 id: b750kdf2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-05-standard-daily-82800010
 title: 'Standard Daily #82800010'
 published: '2010-01-05'
 column_slug: magic-online-results

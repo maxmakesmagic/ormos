@@ -2,7 +2,6 @@
 id: t9qy3bnq
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

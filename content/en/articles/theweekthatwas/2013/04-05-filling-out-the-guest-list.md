@@ -2,7 +2,6 @@
 id: cjgrcm0x
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/04-05-filling-out-the-guest-list
 title: Filling Out The Guest List
 published: '2013-04-05'
 column_slug: theweekthatwas

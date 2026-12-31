@@ -2,7 +2,6 @@
 id: cpaptf36
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-07-kamigawa-block-vignette-roundup
 title: Kamigawa Block Vignette Roundup
 published: '2005-06-07'
 column_slug: arcana

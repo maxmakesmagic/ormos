@@ -2,7 +2,6 @@
 id: 9akrde9c
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-9-standings
 title: 'Round 9: Standings'
 published: null
 column_slug: null

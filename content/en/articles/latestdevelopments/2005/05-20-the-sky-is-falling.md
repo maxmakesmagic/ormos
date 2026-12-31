@@ -2,7 +2,6 @@
 id: 9akkefv8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/05-20-the-sky-is-falling
 title: The Sky Is Falling
 published: '2005-05-20'
 column_slug: latestdevelopments

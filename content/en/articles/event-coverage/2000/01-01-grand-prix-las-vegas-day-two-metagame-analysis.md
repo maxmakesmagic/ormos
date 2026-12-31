@@ -2,7 +2,6 @@
 id: 6xppcjnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-las-vegas-day-two-metagame-analysis
 title: Grand Prix Las Vegas Day Two Metagame Analysis
 published: '2000-01-01'
 column_slug: event-coverage

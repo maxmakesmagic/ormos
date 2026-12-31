@@ -2,7 +2,6 @@
 id: 9s1n5rzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-7-results
 title: Round 7 Results
 published: '2003-09-13'
 column_slug: event-coverage

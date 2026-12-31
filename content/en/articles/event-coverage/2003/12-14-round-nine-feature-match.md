@@ -2,7 +2,6 @@
 id: 7ek8hzcc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-nine-feature-match
 title: 'Round Nine Feature Match:'
 published: '2003-12-14'
 column_slug: event-coverage

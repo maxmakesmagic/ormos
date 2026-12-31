@@ -2,7 +2,6 @@
 id: 6a250nza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-finals-justin-gary-vs-robert-dougherty
 title: 'Finals: Justin Gary vs. Robert Dougherty'
 published: '2002-11-10'
 column_slug: event-coverage

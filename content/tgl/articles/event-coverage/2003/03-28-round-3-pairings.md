@@ -2,7 +2,6 @@
 id: rs7tnc7a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-3-pairings
 title: Round 3 Pairings
 published: '2003-03-28'
 column_slug: event-coverage

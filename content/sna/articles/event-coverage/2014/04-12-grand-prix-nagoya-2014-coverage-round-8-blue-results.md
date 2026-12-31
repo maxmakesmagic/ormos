@@ -2,7 +2,6 @@
 id: yaad845v
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-8-blue-results
 title: Grand Prix Nagoya 2014 Coverage Round 8 Blue Results
 published: '2014-04-12'
 column_slug: event-coverage

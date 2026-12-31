@@ -2,7 +2,6 @@
 id: ecqezz40
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-26-my-colors-my-guild-my-hat
 title: My Colors, My Guild, My Hat
 published: '2012-11-26'
 column_slug: arcana

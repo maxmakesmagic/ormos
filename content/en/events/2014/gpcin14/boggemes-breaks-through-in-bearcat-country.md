@@ -2,7 +2,6 @@
 id: dz6bhaz6
 kind: event
 lang: en
-path: /en/events/2014/gpcin14/boggemes-breaks-through-in-bearcat-country
 title: Boggemes Breaks Through in Bearcat Country
 published: '2014-03-23'
 column_slug: null

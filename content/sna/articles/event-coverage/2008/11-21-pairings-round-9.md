@@ -2,7 +2,6 @@
 id: x5jzawvt
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-9
 title: Pairings Round 9
 published: '2008-11-21'
 column_slug: event-coverage

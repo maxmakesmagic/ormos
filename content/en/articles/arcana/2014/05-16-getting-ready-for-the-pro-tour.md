@@ -2,7 +2,6 @@
 id: 13esmjzq
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-16-getting-ready-for-the-pro-tour
 title: Getting Ready for the Pro Tour
 published: '2014-05-16'
 column_slug: arcana

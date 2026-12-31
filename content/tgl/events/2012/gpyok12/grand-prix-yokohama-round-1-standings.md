@@ -2,7 +2,6 @@
 id: bx4mx1kj
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-1-standings
 title: Grand Prix Yokohama Round 1 Standings
 published: '2012-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3rsj645n
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/01-09-wallpaper-of-the-week-domri-rade
 title: 'Wallpaper of the Week: Domri Rade'
 published: '2013-01-09'
 column_slug: wallpapers

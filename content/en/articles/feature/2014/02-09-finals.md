@@ -2,7 +2,6 @@
 id: 83h83r4y
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-finals
 title: Finals
 published: '2014-02-09'
 column_slug: feature

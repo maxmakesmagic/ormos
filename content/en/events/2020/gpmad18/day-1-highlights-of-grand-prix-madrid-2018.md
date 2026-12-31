@@ -2,7 +2,6 @@
 id: y2qtgx02
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/day-1-highlights-of-grand-prix-madrid-2018
 title: Day 1 Highlights of Grand Prix Madrid 2018
 published: '2018-03-10'
 column_slug: null

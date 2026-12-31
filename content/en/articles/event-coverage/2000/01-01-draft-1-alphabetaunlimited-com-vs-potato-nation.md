@@ -2,7 +2,6 @@
 id: t3mbd2ch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-alphabetaunlimited-com-vs-potato-nation
 title: 'Draft 1: AlphaBetaUnlimited.com vs. Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

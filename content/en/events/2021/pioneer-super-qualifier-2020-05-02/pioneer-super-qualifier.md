@@ -2,7 +2,6 @@
 id: kg66dfqt
 kind: event
 lang: en
-path: /en/events/2021/pioneer-super-qualifier-2020-05-02/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-05-02'
 column_slug: null

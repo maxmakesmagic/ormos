@@ -2,7 +2,6 @@
 id: gh3r5dpf
 kind: event
 lang: en
-path: /en/events/2015/2010wc/national-team-photos
 title: National Team Photos
 published: '2010-12-12'
 column_slug: null

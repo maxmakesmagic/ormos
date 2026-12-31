@@ -2,7 +2,6 @@
 id: nc1n7542
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2020-12-07/standard-league
 title: Standard League
 published: '2020-12-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5bxsj518
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-11-mayhem-mana-and-monsters
 title: 'Round 11: Mayhem, Mana, and Monsters'
 published: '2014-05-17'
 column_slug: event-coverage

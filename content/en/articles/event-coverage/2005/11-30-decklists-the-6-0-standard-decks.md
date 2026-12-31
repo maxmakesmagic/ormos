@@ -2,7 +2,6 @@
 id: yqkymhdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-decklists-the-6-0-standard-decks
 title: 'Decklists: The 6-0 Standard Decks'
 published: '2005-11-30'
 column_slug: event-coverage

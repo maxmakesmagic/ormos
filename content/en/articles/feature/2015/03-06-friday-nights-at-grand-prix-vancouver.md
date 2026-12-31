@@ -2,7 +2,6 @@
 id: jb3ra8kn
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-06-friday-nights-at-grand-prix-vancouver
 title: Friday Nights at Grand Prix Vancouver
 published: '2015-03-06'
 column_slug: feature

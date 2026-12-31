@@ -2,7 +2,6 @@
 id: h56ax8ax
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/11-11-legendary-cube-with-adam-prosak
 title: Legendary Cube with Adam Prosak
 published: '2015-11-11'
 column_slug: limitedinformation

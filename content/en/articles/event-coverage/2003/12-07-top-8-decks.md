@@ -2,7 +2,6 @@
 id: k5rd9sjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-top-8-decks
 title: Top 8 Decks
 published: '2003-12-07'
 column_slug: event-coverage

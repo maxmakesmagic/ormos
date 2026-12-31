@@ -2,7 +2,6 @@
 id: ntm8kkr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-day-2-decklists
 title: Day 2 Decklists
 published: '2003-01-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k9wq1t54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-postcards-from-seattle-wish-i-was-there
 title: 'Postcards from Seattle: Wish I Was There'
 published: '2012-08-31'
 column_slug: event-coverage

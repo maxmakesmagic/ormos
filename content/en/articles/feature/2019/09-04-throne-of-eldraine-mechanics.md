@@ -2,7 +2,6 @@
 id: kxv6nfj8
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-04-throne-of-eldraine-mechanics
 title: Throne of Eldraine Mechanics
 published: '2019-09-04'
 column_slug: feature

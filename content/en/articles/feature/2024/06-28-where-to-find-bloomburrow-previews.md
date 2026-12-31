@@ -2,7 +2,6 @@
 id: 347b7y5e
 kind: article
 lang: en
-path: /en/articles/feature/2024/06-28-where-to-find-bloomburrow-previews
 title: Where to Find Bloomburrow Previews
 published: '2024-06-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t7ng5sap
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-27-vengeant-this
 title: Vengeant THIS!
 published: '2008-10-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: c343a7w4
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-8-pairings
 title: Round 8 Pairings
 published: '2002-06-01'
 column_slug: null

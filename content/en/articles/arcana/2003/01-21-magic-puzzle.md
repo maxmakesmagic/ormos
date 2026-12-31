@@ -2,7 +2,6 @@
 id: 5gqv1s45
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-21-magic-puzzle
 title: Magic Puzzle
 published: '2003-01-21'
 column_slug: arcana

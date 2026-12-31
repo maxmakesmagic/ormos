@@ -2,7 +2,6 @@
 id: zpzk4sdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/justin-gary-and-peak-median-finish
 title: Justin Gary and Peak Median Finish
 published: null
 column_slug: event-coverage

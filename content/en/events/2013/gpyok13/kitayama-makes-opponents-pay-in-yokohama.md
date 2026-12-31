@@ -2,7 +2,6 @@
 id: 67bavx7x
 kind: event
 lang: en
-path: /en/events/2013/gpyok13/kitayama-makes-opponents-pay-in-yokohama
 title: Kitayama Makes Opponents Pay in Yokohama!
 published: '2013-03-03'
 column_slug: null

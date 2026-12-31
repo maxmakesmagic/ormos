@@ -2,7 +2,6 @@
 id: byn2f00y
 kind: event
 lang: en
-path: /en/events/2003/ptno03/chaining-goblins
 title: Chaining Goblins
 published: null
 column_slug: null

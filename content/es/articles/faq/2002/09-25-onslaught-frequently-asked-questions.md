@@ -2,7 +2,6 @@
 id: 49ah6rtn
 kind: article
 lang: es
-path: /es/articles/faq/2002/09-25-onslaught-frequently-asked-questions
 title: Preguntas Frecuentes de Embestida
 published: '2002-09-25'
 column_slug: faq

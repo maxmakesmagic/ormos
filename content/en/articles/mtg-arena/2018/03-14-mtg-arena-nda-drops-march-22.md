@@ -2,7 +2,6 @@
 id: m640a0ne
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/03-14-mtg-arena-nda-drops-march-22
 title: MTG Arena NDA Drops March 22
 published: '2018-03-14'
 column_slug: mtg-arena

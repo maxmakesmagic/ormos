@@ -2,7 +2,6 @@
 id: aetypa8v
 kind: event
 lang: en
-path: /en/events/2014/2014wc/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2014-12-03'
 column_slug: null

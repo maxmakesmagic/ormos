@@ -2,7 +2,6 @@
 id: 7f1v0rec
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-12-03'
 column_slug: null

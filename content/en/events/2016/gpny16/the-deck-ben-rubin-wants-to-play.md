@@ -2,7 +2,6 @@
 id: qn8xjyh2
 kind: event
 lang: en
-path: /en/events/2016/gpny16/the-deck-ben-rubin-wants-to-play
 title: The Deck Ben Rubin Wants To Play
 published: '2016-05-08'
 column_slug: null

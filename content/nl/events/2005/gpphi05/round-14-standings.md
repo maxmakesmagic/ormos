@@ -2,7 +2,6 @@
 id: f9mkae12
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

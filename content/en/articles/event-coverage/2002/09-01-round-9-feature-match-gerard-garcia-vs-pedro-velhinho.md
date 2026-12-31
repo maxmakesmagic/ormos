@@ -2,7 +2,6 @@
 id: 81ydbcr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-9-feature-match-gerard-garcia-vs-pedro-velhinho
 title: 'Round 9 Feature Match: Gérard Garcia vs Pedro Velhinho'
 published: '2002-09-01'
 column_slug: event-coverage

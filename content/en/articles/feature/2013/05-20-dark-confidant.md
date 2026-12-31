@@ -2,7 +2,6 @@
 id: 27jq17jn
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-20-dark-confidant
 title: Dark Confidant
 published: '2013-05-20'
 column_slug: feature

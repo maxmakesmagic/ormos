@@ -2,7 +2,6 @@
 id: bqc4ewaf
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sgt2y20d
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-23-oracle-changes
 title: Oracle Changes
 published: '2020-06-23'
 column_slug: feature

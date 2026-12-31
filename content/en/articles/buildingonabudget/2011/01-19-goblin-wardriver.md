@@ -2,7 +2,6 @@
 id: edh69x2b
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/01-19-goblin-wardriver
 title: Goblin Wardriver
 published: '2011-01-19'
 column_slug: buildingonabudget

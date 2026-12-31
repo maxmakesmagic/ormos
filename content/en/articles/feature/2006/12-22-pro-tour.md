@@ -2,7 +2,6 @@
 id: 10yjp9d6
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-22-pro-tour
 title: Pro Tour
 published: '2006-12-22'
 column_slug: feature

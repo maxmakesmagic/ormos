@@ -2,7 +2,6 @@
 id: f9bmwshh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-maniladay-1-coverage
 title: Grand Prix ManilaDay 1 Coverage
 published: '2012-06-17'
 column_slug: event-coverage

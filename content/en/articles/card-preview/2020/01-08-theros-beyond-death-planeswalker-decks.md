@@ -2,7 +2,6 @@
 id: gvms5e8m
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/01-08-theros-beyond-death-planeswalker-decks
 title: Theros Beyond Death Planeswalker Decks
 published: '2020-01-08'
 column_slug: card-preview

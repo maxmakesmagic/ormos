@@ -2,7 +2,6 @@
 id: mpr3z4pe
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-05-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zpsc2vj3
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-04-18'
 column_slug: null

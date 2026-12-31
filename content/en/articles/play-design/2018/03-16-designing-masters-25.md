@@ -2,7 +2,6 @@
 id: deenbz1b
 kind: article
 lang: en
-path: /en/articles/play-design/2018/03-16-designing-masters-25
 title: Designing Masters 25
 published: '2018-03-16'
 column_slug: play-design

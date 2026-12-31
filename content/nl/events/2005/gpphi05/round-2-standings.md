@@ -2,7 +2,6 @@
 id: 1n05yh0f
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

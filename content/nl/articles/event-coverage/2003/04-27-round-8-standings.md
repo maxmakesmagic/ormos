@@ -2,7 +2,6 @@
 id: cem1pgh5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-8-standings
 title: Round 8 Standings
 published: '2003-04-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4pkxz9hr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-7-the-essence-of-the-game
 title: 'Round 7: The Essence of the Game'
 published: '2007-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r5ta3qa3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-09-super-sunday-series-championship-final-standings
 title: Super Sunday Series Championship Final Standings
 published: '2014-02-09'
 column_slug: daily-deck

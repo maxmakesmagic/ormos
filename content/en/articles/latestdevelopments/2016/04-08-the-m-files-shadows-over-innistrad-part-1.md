@@ -2,7 +2,6 @@
 id: s75gzxnj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/04-08-the-m-files-shadows-over-innistrad-part-1
 title: 'The M-Files: Shadows over Innistrad, Part 1'
 published: '2016-04-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 2gp12ghd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-22-torment-card-preview-shambling-swarm
 title: 'Torment Card Preview: Shambling Swarm'
 published: '2002-01-22'
 column_slug: event-coverage

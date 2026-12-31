@@ -2,7 +2,6 @@
 id: 18zn4aje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-09-day-1-coverage-grand-prix-valencia
 title: Day 1 Coverage Grand Prix Valencia
 published: '2013-11-09'
 column_slug: event-coverage

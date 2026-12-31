@@ -2,7 +2,6 @@
 id: 8cnmpx3v
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/07-05-2006-champs-limited
 title: '2006 Champs: Limited'
 published: '2006-07-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4efb9tst
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-3-feature-match
 title: 'Round 3 Feature Match:'
 published: null
 column_slug: null

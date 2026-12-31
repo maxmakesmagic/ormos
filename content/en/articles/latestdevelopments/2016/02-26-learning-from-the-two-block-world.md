@@ -2,7 +2,6 @@
 id: vm37nkd4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/02-26-learning-from-the-two-block-world
 title: Learning from the Two-Block World
 published: '2016-02-26'
 column_slug: latestdevelopments

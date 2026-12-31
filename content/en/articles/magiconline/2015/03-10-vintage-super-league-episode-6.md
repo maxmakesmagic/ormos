@@ -2,7 +2,6 @@
 id: 3tnykk7m
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-10-vintage-super-league-episode-6
 title: Vintage Super League Episode 6
 published: '2015-03-10'
 column_slug: magiconline

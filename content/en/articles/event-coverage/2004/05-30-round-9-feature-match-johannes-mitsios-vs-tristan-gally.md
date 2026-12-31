@@ -2,7 +2,6 @@
 id: 78jxd9p3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-9-feature-match-johannes-mitsios-vs-tristan-gally
 title: 'Round 9 Feature Match: Johannes Mitsios vs. Tristan Gally'
 published: '2004-05-30'
 column_slug: event-coverage

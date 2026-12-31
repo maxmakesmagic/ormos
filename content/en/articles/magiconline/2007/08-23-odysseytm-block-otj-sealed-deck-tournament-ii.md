@@ -2,7 +2,6 @@
 id: s6jv663q
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/08-23-odysseytm-block-otj-sealed-deck-tournament-ii
 title: Odyssey™ Block (OTJ) Sealed Deck Tournament II
 published: '2007-08-23'
 column_slug: magiconline

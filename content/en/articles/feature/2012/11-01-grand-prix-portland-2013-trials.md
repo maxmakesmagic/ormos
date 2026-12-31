@@ -2,7 +2,6 @@
 id: q2fmjk42
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-01-grand-prix-portland-2013-trials
 title: Grand Prix Portland 2013 Trials
 published: '2012-11-01'
 column_slug: feature

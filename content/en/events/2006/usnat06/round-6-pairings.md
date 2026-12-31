@@ -2,7 +2,6 @@
 id: qypvbr4f
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

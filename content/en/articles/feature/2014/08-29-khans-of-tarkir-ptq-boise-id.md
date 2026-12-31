@@ -2,7 +2,6 @@
 id: hwmcwtss
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-29-khans-of-tarkir-ptq-boise-id
 title: Khans of Tarkir PTQ Boise, ID
 published: '2014-08-29'
 column_slug: feature

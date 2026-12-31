@@ -2,7 +2,6 @@
 id: rzapg4yy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-03-round-13-standings
 title: Round 13 Standings
 published: '2002-03-03'
 column_slug: event-coverage

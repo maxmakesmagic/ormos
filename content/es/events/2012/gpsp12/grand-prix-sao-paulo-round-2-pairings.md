@@ -2,7 +2,6 @@
 id: 0shnsmne
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-2-pairings
 title: Grand Prix São Paulo Round 2 Pairings
 published: '2012-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nqwcf83c
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-04-grand-prix-barcelona-event-information
 title: Grand Prix Barcelona Event Information
 published: '2011-02-04'
 column_slug: feature

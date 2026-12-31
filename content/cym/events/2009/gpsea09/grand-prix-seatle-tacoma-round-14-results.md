@@ -2,7 +2,6 @@
 id: nc9n02f9
 kind: event
 lang: cym
-path: /cym/events/2009/gpsea09/grand-prix-seatle-tacoma-round-14-results
 title: 'Grand-Prix Seatle-Tacoma: Round 14 Results'
 published: '2009-05-31'
 column_slug: null

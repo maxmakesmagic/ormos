@@ -2,7 +2,6 @@
 id: 6ggayy3d
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-10-standings
 title: Round 10 Standings
 published: '2008-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: te308r0e
 kind: event
 lang: dan
-path: /dan/events/2019/competitive-standard-constructed-league-2018-01-23/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-01-23'
 column_slug: null

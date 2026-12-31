@@ -2,7 +2,6 @@
 id: 349hed8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-amateur-championship-player-list
 title: Amateur Championship Player List
 published: '2015-12-16'
 column_slug: event-coverage

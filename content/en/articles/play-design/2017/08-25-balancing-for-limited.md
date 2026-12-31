@@ -2,7 +2,6 @@
 id: 9f84k1me
 kind: article
 lang: en
-path: /en/articles/play-design/2017/08-25-balancing-for-limited
 title: Balancing for Limited
 published: '2017-08-25'
 column_slug: play-design

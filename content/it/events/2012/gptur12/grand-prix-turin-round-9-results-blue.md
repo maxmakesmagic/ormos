@@ -2,7 +2,6 @@
 id: kknvybq6
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-9-results-blue
 title: Grand Prix Turin Round 9 Results (Blue)
 published: '2012-03-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xys0s3aw
 kind: event
 lang: en
-path: /en/events/2007/07gameday-uk/magic-game-day-tenth-edition-release-tournaments
 title: 'Magic Game Day: Tenth Edition Release Tournaments'
 published: null
 column_slug: null

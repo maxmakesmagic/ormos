@@ -2,7 +2,6 @@
 id: ch6c4eaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-2-standings
 title: Round 2 Standings
 published: '2002-10-18'
 column_slug: event-coverage

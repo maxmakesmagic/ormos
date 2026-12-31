@@ -2,7 +2,6 @@
 id: c1x2czsq
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/02-13-the-zoo
 title: The Zoo
 published: '2002-02-13'
 column_slug: uncommonknowledge

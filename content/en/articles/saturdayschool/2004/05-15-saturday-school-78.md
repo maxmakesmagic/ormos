@@ -2,7 +2,6 @@
 id: zkaamxba
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/05-15-saturday-school-78
 title: 'Saturday School #78'
 published: '2004-05-15'
 column_slug: saturdayschool

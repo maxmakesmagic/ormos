@@ -2,7 +2,6 @@
 id: rrfktwzh
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-07-an-unknown-error-occured
 title: An Unknown Error Occured
 published: '2010-04-07'
 column_slug: feature

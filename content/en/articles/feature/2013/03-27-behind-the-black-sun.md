@@ -2,7 +2,6 @@
 id: 0w0d97rc
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-27-behind-the-black-sun
 title: Behind the Black Sun
 published: '2013-03-27'
 column_slug: feature

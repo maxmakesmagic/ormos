@@ -2,7 +2,6 @@
 id: 71we99yj
 kind: event
 lang: en
-path: /en/events/2007/ptval07/feature-impact-of-compressed-schedule
 title: 'Feature: Impact of Compressed Schedule'
 published: null
 column_slug: null

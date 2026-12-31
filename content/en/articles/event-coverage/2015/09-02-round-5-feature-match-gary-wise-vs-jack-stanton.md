@@ -2,7 +2,6 @@
 id: 6cs7ma2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-feature-match-gary-wise-vs-jack-stanton
 title: 'Round 5 Feature Match: Gary Wise vs. Jack Stanton'
 published: '2015-09-02'
 column_slug: event-coverage

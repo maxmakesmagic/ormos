@@ -2,7 +2,6 @@
 id: y4ag8kck
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-us-nationals
 title: 2018 US Nationals
 published: null
 column_slug: event-coverage

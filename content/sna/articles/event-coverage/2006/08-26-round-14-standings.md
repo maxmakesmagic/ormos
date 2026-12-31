@@ -2,7 +2,6 @@
 id: pxwzxs9s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-26-round-14-standings
 title: Round 14 Standings
 published: '2006-08-26'
 column_slug: event-coverage

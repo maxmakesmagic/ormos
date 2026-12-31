@@ -2,7 +2,6 @@
 id: 1ktvgezr
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-15-standings
 title: Round 15 Standings
 published: '2018-02-14'
 column_slug: null

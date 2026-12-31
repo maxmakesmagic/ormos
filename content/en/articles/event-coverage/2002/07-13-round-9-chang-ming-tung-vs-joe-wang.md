@@ -2,7 +2,6 @@
 id: 4hydcy23
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-9-chang-ming-tung-vs-joe-wang
 title: 'Round 9: Chang Ming Tung vs. Joe Wang'
 published: '2002-07-13'
 column_slug: event-coverage

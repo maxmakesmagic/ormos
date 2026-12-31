@@ -2,7 +2,6 @@
 id: bqkzz5g3
 kind: deck
 lang: en
-path: /en/decks/mol138836-bqkzz5g3
 title: Magic Online Premier Event Top 8 Decklists (mol138836)
 published: null
 event_code: null

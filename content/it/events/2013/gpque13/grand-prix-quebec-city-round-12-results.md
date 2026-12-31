@@ -2,7 +2,6 @@
 id: p7hpnqp5
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-12-results
 title: Grand Prix Quebec City Round 12 Results
 published: '2013-02-24'
 column_slug: null

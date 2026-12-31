@@ -2,7 +2,6 @@
 id: wr5751tv
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

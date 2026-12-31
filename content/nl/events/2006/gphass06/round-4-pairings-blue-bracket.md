@@ -2,7 +2,6 @@
 id: xfj11det
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-4-pairings-blue-bracket
 title: 'Round 4: Pairings (Blue Bracket)'
 published: null
 column_slug: null

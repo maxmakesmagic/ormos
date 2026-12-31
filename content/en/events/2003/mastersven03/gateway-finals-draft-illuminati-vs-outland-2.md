@@ -2,7 +2,6 @@
 id: py95agb5
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/gateway-finals-draft-illuminati-vs-outland-2
 title: 'Gateway Finals Draft: Illuminati vs. Outland 2'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vay00z3h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/extended-decks-to-beat-from-gp-las-vegas
 title: Extended Decks to Beat ～from GP Las Vegas～
 published: null
 column_slug: event-coverage

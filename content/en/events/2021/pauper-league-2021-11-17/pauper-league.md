@@ -2,7 +2,6 @@
 id: n3xdmzjm
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-11-17/pauper-league
 title: Pauper League
 published: '2021-11-17'
 column_slug: null

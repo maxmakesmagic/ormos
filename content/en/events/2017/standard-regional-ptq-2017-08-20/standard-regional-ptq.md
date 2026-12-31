@@ -2,7 +2,6 @@
 id: abm258q0
 kind: event
 lang: en
-path: /en/events/2017/standard-regional-ptq-2017-08-20/standard-regional-ptq
 title: Standard Regional PTQ
 published: '2017-08-20'
 column_slug: null

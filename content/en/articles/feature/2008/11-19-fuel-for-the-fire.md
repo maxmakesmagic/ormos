@@ -2,7 +2,6 @@
 id: 5j0hcvsd
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-19-fuel-for-the-fire
 title: Fuel for the Fire
 published: '2008-11-19'
 column_slug: feature

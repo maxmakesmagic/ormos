@@ -2,7 +2,6 @@
 id: g1mdsxfe
 kind: deck
 lang: en
-path: /en/decks/team-series-championship-deck-lists-g1mdsxfe
 title: Team Series Championship Deck Lists
 published: 2017-10-08
 event_code: null

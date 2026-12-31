@@ -2,7 +2,6 @@
 id: jgyhe362
 kind: event
 lang: en
-path: /en/events/2002/gptai02/semifinal-kang-nien-chiang-vs-albertus-law
 title: 'Semifinal: Kang Nien Chiang vs. Albertus Law'
 published: null
 column_slug: null

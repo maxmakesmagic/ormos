@@ -2,7 +2,6 @@
 id: vzdpnpas
 kind: event
 lang: nl
-path: /nl/events/2006/kobe06/pro-tourkobe-06-qualifiers
 title: Pro Tour–Kobe 06 Qualifiers
 published: null
 column_slug: null

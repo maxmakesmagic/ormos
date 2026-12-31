@@ -2,7 +2,6 @@
 id: 2skbjb30
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-extended-and-judgment
 title: 'Wise Words: Extended and Judgment'
 published: '2002-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6b38m7ty
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-7-pairings
 title: 2004 Grand Prix Nagoya Round 7 Pairings
 published: '2004-08-28'
 column_slug: event-coverage

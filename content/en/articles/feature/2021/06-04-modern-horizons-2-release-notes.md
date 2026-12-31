@@ -2,7 +2,6 @@
 id: qzrygazv
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-04-modern-horizons-2-release-notes
 title: Modern Horizons 2 Release Notes
 published: '2021-06-04'
 column_slug: feature

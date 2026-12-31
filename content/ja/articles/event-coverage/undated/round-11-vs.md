@@ -2,7 +2,6 @@
 id: rey3sk0n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-11-vs
 title: 'Round 11: 中村修平 vs. 信下淳'
 published: null
 column_slug: event-coverage

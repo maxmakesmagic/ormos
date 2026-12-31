@@ -2,7 +2,6 @@
 id: z45x3xwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-kei-ikeda-vs-shuhei-nakamura
 title: 'Semifinal: Kei Ikeda vs. Shuhei Nakamura'
 published: '2015-09-02'
 column_slug: event-coverage

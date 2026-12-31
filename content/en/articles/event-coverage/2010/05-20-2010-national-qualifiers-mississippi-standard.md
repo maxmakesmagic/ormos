@@ -2,7 +2,6 @@
 id: prxfmx6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-20-2010-national-qualifiers-mississippi-standard
 title: '2010 National Qualifiers: Mississippi, Standard'
 published: '2010-05-20'
 column_slug: event-coverage

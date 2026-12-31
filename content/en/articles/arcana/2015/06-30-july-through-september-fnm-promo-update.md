@@ -2,7 +2,6 @@
 id: yypz2vdx
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-30-july-through-september-fnm-promo-update
 title: July through September FNM Promo Update
 published: '2015-06-30'
 column_slug: arcana

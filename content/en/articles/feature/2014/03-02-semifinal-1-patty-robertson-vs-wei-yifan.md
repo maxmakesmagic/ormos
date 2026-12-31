@@ -2,7 +2,6 @@
 id: zb58mrj1
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-semifinal-1-patty-robertson-vs-wei-yifan
 title: SEMIFINAL 1 - PATTY ROBERTSON VS. WEI YIFAN
 published: '2014-03-02'
 column_slug: feature

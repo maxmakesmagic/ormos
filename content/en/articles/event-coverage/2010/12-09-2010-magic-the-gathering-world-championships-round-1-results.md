@@ -2,7 +2,6 @@
 id: 8rbf0a3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-round-1-results
 title: '2010 Magic: The Gathering World Championships Round 1 Results'
 published: '2010-12-09'
 column_slug: event-coverage

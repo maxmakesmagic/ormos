@@ -2,7 +2,6 @@
 id: b7jxryvr
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-04-looking-at-fire-lightning
 title: Looking at Fire & Lightning
 published: '2010-10-04'
 column_slug: arcana

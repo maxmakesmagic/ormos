@@ -2,7 +2,6 @@
 id: kd8c0tyg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-30-pete-venters-uncon-sketches-2
 title: Pete Venters UnCon Sketches
 published: '2006-10-30'
 column_slug: arcana

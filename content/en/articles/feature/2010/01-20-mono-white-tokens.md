@@ -2,7 +2,6 @@
 id: p5xjd8hm
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-20-mono-white-tokens
 title: Mono-White Tokens
 published: '2010-01-20'
 column_slug: feature

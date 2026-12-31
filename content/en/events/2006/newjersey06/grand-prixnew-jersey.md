@@ -2,7 +2,6 @@
 id: 0rmka9yn
 kind: event
 lang: en
-path: /en/events/2006/newjersey06/grand-prixnew-jersey
 title: Grand Prix–New Jersey
 published: null
 column_slug: null

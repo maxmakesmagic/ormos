@@ -2,7 +2,6 @@
 id: pfg07chf
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-07-26/legacy-daily
 title: Legacy Daily
 published: '2015-07-26'
 column_slug: null

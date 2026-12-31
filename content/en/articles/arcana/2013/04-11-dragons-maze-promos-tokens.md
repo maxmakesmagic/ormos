@@ -2,7 +2,6 @@
 id: jg2dy1t3
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-11-dragons-maze-promos-tokens
 title: Dragon's Maze Promos & Tokens
 published: '2013-04-11'
 column_slug: arcana

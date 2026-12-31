@@ -2,7 +2,6 @@
 id: gr4ta3gx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-13-the-duels-medallions
 title: The Duels Medallions
 published: '2012-08-13'
 column_slug: arcana

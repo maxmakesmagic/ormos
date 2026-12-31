@@ -2,7 +2,6 @@
 id: 3kez5td9
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/6-vs
 title: 'ラウンド 6: 斉藤 友晴 vs. 真木 孝一郎'
 published: null
 column_slug: null

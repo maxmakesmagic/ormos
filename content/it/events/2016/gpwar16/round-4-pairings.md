@@ -2,7 +2,6 @@
 id: 734g8dkd
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-10-26'
 column_slug: null

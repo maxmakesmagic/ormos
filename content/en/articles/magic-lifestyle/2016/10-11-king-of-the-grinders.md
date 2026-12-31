@@ -2,7 +2,6 @@
 id: h62rje0f
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/10-11-king-of-the-grinders
 title: King of the Grinders
 published: '2016-10-11'
 column_slug: magic-lifestyle

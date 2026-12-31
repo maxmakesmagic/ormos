@@ -2,7 +2,6 @@
 id: jtrka388
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-andrea-vitali
 title: Andrea Vitali
 published: '2015-12-18'
 column_slug: event-coverage

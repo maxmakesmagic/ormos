@@ -2,7 +2,6 @@
 id: v2ztn7gy
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

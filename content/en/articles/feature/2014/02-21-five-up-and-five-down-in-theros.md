@@ -2,7 +2,6 @@
 id: 58s6a2as
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-five-up-and-five-down-in-theros
 title: FIVE UP AND FIVE DOWN IN THEROS
 published: '2014-02-21'
 column_slug: feature

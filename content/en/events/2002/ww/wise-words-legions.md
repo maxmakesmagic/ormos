@@ -2,7 +2,6 @@
 id: yd3p15sp
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-legions
 title: 'Wise Words: Legions'
 published: '2003-03-20'
 column_slug: null

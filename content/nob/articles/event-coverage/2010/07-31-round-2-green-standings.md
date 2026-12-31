@@ -2,7 +2,6 @@
 id: 9e2h16hj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/07-31-round-2-green-standings
 title: Round 2 Green Standings
 published: '2010-07-31'
 column_slug: event-coverage

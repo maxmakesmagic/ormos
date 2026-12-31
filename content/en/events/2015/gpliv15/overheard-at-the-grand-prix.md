@@ -2,7 +2,6 @@
 id: vbf1aac4
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/overheard-at-the-grand-prix
 title: Overheard at the Grand Prix
 published: '2015-03-08'
 column_slug: null

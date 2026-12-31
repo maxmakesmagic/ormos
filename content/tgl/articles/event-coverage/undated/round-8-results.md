@@ -2,7 +2,6 @@
 id: f2sn00d1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-8-results
 title: Round 8 Results
 published: null
 column_slug: event-coverage

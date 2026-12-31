@@ -2,7 +2,6 @@
 id: b2d1zxh8
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/draft-1-nick-thatsgameboys-eisel
 title: 'Draft 1: Nick "ThatsGameBoys" Eisel'
 published: null
 column_slug: null

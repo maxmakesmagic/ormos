@@ -2,7 +2,6 @@
 id: 7fggzxb9
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-09-hate-bears
 title: Hate Bears
 published: '2011-09-09'
 column_slug: feature

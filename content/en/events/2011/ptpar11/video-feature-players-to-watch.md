@@ -2,7 +2,6 @@
 id: p296yasd
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 05wf0kbr
 kind: event
 lang: en
-path: /en/events/2020/gpnj-2/top-8-profiles
 title: Top 8 Profiles
 published: '2017-12-17'
 column_slug: null

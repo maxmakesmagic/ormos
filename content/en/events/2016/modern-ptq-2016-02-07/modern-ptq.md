@@ -2,7 +2,6 @@
 id: x7zh1b6n
 kind: event
 lang: en
-path: /en/events/2016/modern-ptq-2016-02-07/modern-ptq
 title: Modern PTQ
 published: '2016-02-07'
 column_slug: null

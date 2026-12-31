@@ -2,7 +2,6 @@
 id: pvvph73d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-takamasa-fukata-vs-kentarou-yuasa
 title: 'Round 7: Takamasa Fukata vs. Kentarou Yuasa'
 published: '2015-09-02'
 column_slug: event-coverage

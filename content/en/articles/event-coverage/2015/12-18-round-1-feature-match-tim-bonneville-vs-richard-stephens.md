@@ -2,7 +2,6 @@
 id: 2nnkjbfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-1-feature-match-tim-bonneville-vs-richard-stephens
 title: 'Round 1 Feature Match: Tim Bonneville vs. Richard Stephens'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m1tm9zmw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/07-17-pride-of-place
 title: Pride of Place
 published: '2007-07-17'
 column_slug: seriousfun

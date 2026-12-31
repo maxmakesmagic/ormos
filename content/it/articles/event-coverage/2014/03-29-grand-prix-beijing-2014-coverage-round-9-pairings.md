@@ -2,7 +2,6 @@
 id: yy436gxj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-29-grand-prix-beijing-2014-coverage-round-9-pairings
 title: Grand Prix Beijing 2014 Coverage Round 9 Pairings
 published: '2014-03-29'
 column_slug: event-coverage

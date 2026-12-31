@@ -2,7 +2,6 @@
 id: zbnh8bct
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-16-where-to-find-modern-horizons-previews
 title: Where to Find Modern Horizons Previews
 published: '2019-05-16'
 column_slug: feature

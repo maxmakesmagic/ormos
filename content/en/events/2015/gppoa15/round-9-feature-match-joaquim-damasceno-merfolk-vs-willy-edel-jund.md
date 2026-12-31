@@ -2,7 +2,6 @@
 id: 850hah0g
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/round-9-feature-match-joaquim-damasceno-merfolk-vs-willy-edel-jund
 title: 'Round 9 Feature Match: Joaquim Damasceno (Merfolk) VS Willy Edel (Jund)'
 published: '2015-10-31'
 column_slug: null

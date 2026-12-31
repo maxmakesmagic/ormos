@@ -2,7 +2,6 @@
 id: a4febz62
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/top-table-wrap-up-round-7
 title: TOP TABLE WRAP-UP - ROUND 7
 published: '2014-07-27'
 column_slug: null

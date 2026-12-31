@@ -2,7 +2,6 @@
 id: 24t3d0r1
 kind: deck
 lang: en
-path: /en/decks/place-9-16-decklists-24t3d0r1
 title: Place 9-16 Decklists
 published: 2015-05-10
 event_code: null

@@ -2,7 +2,6 @@
 id: pe5pbhj5
 kind: event
 lang: en
-path: /en/events/2022/sealed-mh2-block-champs-2022-01-02/sealed-mh2-block-champs
 title: Sealed MH2 Block Champs
 published: '2022-01-02'
 column_slug: null

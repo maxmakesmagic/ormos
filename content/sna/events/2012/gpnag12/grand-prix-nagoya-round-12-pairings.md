@@ -2,7 +2,6 @@
 id: n6ss8yb8
 kind: event
 lang: sna
-path: /sna/events/2012/gpnag12/grand-prix-nagoya-round-12-pairings
 title: Grand Prix Nagoya Round 12 Pairings
 published: '2012-12-09'
 column_slug: null

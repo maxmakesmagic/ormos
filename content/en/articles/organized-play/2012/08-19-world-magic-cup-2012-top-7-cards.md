@@ -2,7 +2,6 @@
 id: w5m1b52m
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-world-magic-cup-2012-top-7-cards
 title: 'World Magic Cup 2012: Top 7 Cards'
 published: '2012-08-19'
 column_slug: organized-play

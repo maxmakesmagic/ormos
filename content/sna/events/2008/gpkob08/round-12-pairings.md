@@ -2,7 +2,6 @@
 id: 1jwky3a4
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

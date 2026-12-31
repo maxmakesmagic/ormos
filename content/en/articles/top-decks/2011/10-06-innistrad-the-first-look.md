@@ -2,7 +2,6 @@
 id: 5y0j1ez7
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/10-06-innistrad-the-first-look
 title: 'Innistrad: The First Look'
 published: '2011-10-06'
 column_slug: top-decks

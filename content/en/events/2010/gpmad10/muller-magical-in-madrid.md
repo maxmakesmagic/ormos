@@ -2,7 +2,6 @@
 id: 1a6e5wtp
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/muller-magical-in-madrid
 title: Müller Magical in Madrid
 published: '2010-02-28'
 column_slug: null

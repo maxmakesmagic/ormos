@@ -2,7 +2,6 @@
 id: 8rmfn95v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-quick-interviews
 title: Quick Interviews
 published: '2002-08-23'
 column_slug: event-coverage

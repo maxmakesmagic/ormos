@@ -2,7 +2,6 @@
 id: k1wbzj0z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-23-round-8-pairings
 title: Round 8 Pairings
 published: '2003-08-23'
 column_slug: event-coverage

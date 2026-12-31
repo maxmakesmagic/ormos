@@ -2,7 +2,6 @@
 id: s5aaen2j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-15-max-browns-abzan-collected-company
 title: Max Brown's Abzan Collected Company
 published: '2015-04-15'
 column_slug: daily-deck

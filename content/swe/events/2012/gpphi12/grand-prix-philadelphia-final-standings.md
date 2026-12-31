@@ -2,7 +2,6 @@
 id: hp72zjs8
 kind: event
 lang: swe
-path: /swe/events/2012/gpphi12/grand-prix-philadelphia-final-standings
 title: Grand Prix Philadelphia Final Standings
 published: '2012-10-28'
 column_slug: null

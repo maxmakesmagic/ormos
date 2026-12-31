@@ -2,7 +2,6 @@
 id: yg0fwy0q
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/10-26-its-time-to-talk-commander-2016-edition
 title: It's Time to Talk Commander (2016 Edition)!
 published: '2016-10-26'
 column_slug: magic-story

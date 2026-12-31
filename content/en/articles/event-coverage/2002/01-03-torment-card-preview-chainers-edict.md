@@ -2,7 +2,6 @@
 id: wd9jk9bc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-03-torment-card-preview-chainers-edict
 title: 'Torment Card Preview: Chainer''s Edict'
 published: '2002-01-03'
 column_slug: event-coverage

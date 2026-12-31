@@ -2,7 +2,6 @@
 id: 8nafwdnc
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-3-black-results
 title: ROUND 3 BLACK RESULTS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gvx8hkdj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpur-2000awards-ceremony-photos
 title: Grand Prix Kuala Lumpur 2000Awards Ceremony Photos
 published: '2000-01-01'
 column_slug: feature

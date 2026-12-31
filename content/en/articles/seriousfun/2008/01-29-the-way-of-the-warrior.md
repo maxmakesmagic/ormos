@@ -2,7 +2,6 @@
 id: sfy58prq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/01-29-the-way-of-the-warrior
 title: The Way of the Warrior
 published: '2008-01-29'
 column_slug: seriousfun

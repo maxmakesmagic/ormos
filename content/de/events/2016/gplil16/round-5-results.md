@@ -2,7 +2,6 @@
 id: j0ymwv8q
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-08-24'
 column_slug: null

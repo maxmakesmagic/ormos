@@ -2,7 +2,6 @@
 id: vnaym73b
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-final-standings
 title: Grand Prix Indianapolis Final Standings
 published: '2012-03-11'
 column_slug: null

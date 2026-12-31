@@ -2,7 +2,6 @@
 id: jxw283e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-2-by-player
 title: Gateway Round 2 (By Player)
 published: null
 column_slug: event-coverage

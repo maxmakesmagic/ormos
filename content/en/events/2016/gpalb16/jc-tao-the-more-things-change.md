@@ -2,7 +2,6 @@
 id: g6tsmf9c
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/jc-tao-the-more-things-change
 title: JC Tao — The More Things Change
 published: '2016-04-17'
 column_slug: null

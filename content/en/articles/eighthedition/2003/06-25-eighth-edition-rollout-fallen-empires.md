@@ -2,7 +2,6 @@
 id: 4esp2nw1
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-25-eighth-edition-rollout-fallen-empires
 title: Eighth Edition Rollout - Fallen Empires
 published: '2003-06-25'
 column_slug: eighthedition

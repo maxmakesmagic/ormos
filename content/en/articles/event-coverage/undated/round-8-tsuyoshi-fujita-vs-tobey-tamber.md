@@ -2,7 +2,6 @@
 id: 05r4gxn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-tsuyoshi-fujita-vs-tobey-tamber
 title: 'Round 8: Tsuyoshi Fujita vs. Tobey Tamber'
 published: null
 column_slug: event-coverage

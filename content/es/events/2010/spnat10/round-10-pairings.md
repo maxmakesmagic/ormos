@@ -2,7 +2,6 @@
 id: 9t9jey19
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-08'
 column_slug: null

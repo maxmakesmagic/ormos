@@ -2,7 +2,6 @@
 id: t2zkxvcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-kai-budde-vs-trevor-blackwell
 title: 'Round 6 Feature Match: Kai Budde vs. Trevor Blackwell'
 published: '2000-01-01'
 column_slug: event-coverage

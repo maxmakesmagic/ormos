@@ -2,7 +2,6 @@
 id: yaas429p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/09-25-purple-reign
 title: Purple Reign
 published: '2006-09-25'
 column_slug: makingmagic

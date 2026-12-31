@@ -2,7 +2,6 @@
 id: ww68skx3
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-24-magic-online-bug-blog-march-24-2016
 title: Magic Online Bug Blog March 24, 2016
 published: '2016-03-24'
 column_slug: magiconline

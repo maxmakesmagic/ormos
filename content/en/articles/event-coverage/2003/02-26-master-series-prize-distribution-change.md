@@ -2,7 +2,6 @@
 id: 4weh2r44
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-26-master-series-prize-distribution-change
 title: Master Series Prize Distribution Change
 published: '2003-02-26'
 column_slug: event-coverage

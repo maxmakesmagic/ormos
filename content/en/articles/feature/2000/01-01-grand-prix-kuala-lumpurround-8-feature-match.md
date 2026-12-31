@@ -2,7 +2,6 @@
 id: b17p4w93
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurround-8-feature-match
 title: Grand Prix-Kuala LumpurRound 8 Feature Match
 published: '2000-01-01'
 column_slug: feature

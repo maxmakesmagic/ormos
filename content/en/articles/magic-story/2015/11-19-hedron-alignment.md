@@ -2,7 +2,6 @@
 id: qy3wfeae
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/11-19-hedron-alignment
 title: Hedron Alignment
 published: '2015-11-19'
 column_slug: magic-story

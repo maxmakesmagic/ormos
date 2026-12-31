@@ -2,7 +2,6 @@
 id: 0ycga4pc
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-21-alara-reborn-prerelease-card
 title: Alara Reborn Prerelease Card
 published: '2009-04-21'
 column_slug: arcana

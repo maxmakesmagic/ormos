@@ -2,7 +2,6 @@
 id: 2xjq243e
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

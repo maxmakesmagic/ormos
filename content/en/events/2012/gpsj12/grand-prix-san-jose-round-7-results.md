@@ -2,7 +2,6 @@
 id: w2jmyb6r
 kind: event
 lang: en
-path: /en/events/2012/gpsj12/grand-prix-san-jose-round-7-results
 title: Grand Prix San Jose Round 7 Results
 published: '2012-10-13'
 column_slug: null

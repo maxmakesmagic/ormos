@@ -2,7 +2,6 @@
 id: sy772kef
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-round-13-a-handful-of-gas
 title: 'Round 13: A Handful of Gas'
 published: '2011-02-11'
 column_slug: event-coverage

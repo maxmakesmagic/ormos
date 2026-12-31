@@ -2,7 +2,6 @@
 id: nec92mb3
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pods-round-9
 title: 'Pods: Round 9'
 published: '2013-05-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: befm2r5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-quarterfinals-david-williams-vs-matthew-schempp
 title: 'Quarterfinals: David Williams vs. Matthew Schempp'
 published: '2002-09-08'
 column_slug: event-coverage

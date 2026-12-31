@@ -2,7 +2,6 @@
 id: 6m4k0727
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-13-standings
 title: Grand Prix London Round 13 Standings
 published: '2011-05-01'
 column_slug: null

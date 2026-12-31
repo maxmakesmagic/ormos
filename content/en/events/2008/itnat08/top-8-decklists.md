@@ -2,7 +2,6 @@
 id: dk1jv3tq
 kind: event
 lang: en
-path: /en/events/2008/itnat08/top-8-decklists
 title: Top 8 Decklists
 published: null
 column_slug: null

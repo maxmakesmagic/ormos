@@ -2,7 +2,6 @@
 id: 9kkb4xxz
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/05-23-last-one-standing
 title: Last One Standing
 published: '2018-05-23'
 column_slug: card-preview

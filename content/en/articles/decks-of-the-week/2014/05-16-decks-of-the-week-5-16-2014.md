@@ -2,7 +2,6 @@
 id: ka08r5et
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/05-16-decks-of-the-week-5-16-2014
 title: 'Decks of the Week: 5/16/2014'
 published: '2014-05-16'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: 9ty8w4d6
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-01-standard-super-league-decklists
 title: Standard Super League Decklists
 published: '2015-07-01'
 column_slug: magiconline

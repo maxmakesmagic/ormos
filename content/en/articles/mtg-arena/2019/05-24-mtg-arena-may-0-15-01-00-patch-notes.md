@@ -2,7 +2,6 @@
 id: emwkyfcc
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/05-24-mtg-arena-may-0-15-01-00-patch-notes
 title: 'MTG Arena: May 0.15.01.00 Patch Notes'
 published: '2019-05-24'
 column_slug: mtg-arena

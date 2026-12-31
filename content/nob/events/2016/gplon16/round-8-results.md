@@ -2,7 +2,6 @@
 id: wbtkvkgq
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-10-09'
 column_slug: null

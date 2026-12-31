@@ -2,7 +2,6 @@
 id: bjfzr4j0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-quarterfinals-sam-lau-vs-gary-talim
 title: 'Quarterfinals: Sam Lau vs. Gary Talim'
 published: '2003-03-30'
 column_slug: event-coverage

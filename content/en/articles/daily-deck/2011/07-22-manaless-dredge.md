@@ -2,7 +2,6 @@
 id: 5mfa7j8t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-22-manaless-dredge
 title: Manaless Dredge
 published: '2011-07-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: cjcf1zxf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/10-20-the-scent-of-blood
 title: The Scent of Blood
 published: '2009-10-20'
 column_slug: seriousfun

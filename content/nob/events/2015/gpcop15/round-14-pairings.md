@@ -2,7 +2,6 @@
 id: xm9nyjxh
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-06-21'
 column_slug: null

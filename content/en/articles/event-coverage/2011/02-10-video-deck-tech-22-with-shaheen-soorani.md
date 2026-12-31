@@ -2,7 +2,6 @@
 id: 1qj2vkka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-video-deck-tech-22-with-shaheen-soorani
 title: 'Video Deck Tech: 22 with Shaheen Soorani'
 published: '2011-02-10'
 column_slug: event-coverage

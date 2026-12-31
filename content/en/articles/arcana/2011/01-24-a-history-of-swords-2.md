@@ -2,7 +2,6 @@
 id: dv440j7d
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-24-a-history-of-swords-2
 title: A History of Swords
 published: '2011-01-24'
 column_slug: arcana

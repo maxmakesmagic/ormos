@@ -2,7 +2,6 @@
 id: 1j8k7kpe
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-08-agents-of-artifice-in-paperback
 title: Agents of Artifice in Paperback
 published: '2009-12-08'
 column_slug: arcana

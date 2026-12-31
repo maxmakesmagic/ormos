@@ -2,7 +2,6 @@
 id: 5vwmznwb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-1-standings-green-bracket
 title: Round 1 Standings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

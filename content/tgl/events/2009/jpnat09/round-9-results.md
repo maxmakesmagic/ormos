@@ -2,7 +2,6 @@
 id: y5ba0k39
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-9-results
 title: Round 9 Results
 published: '2009-07-17'
 column_slug: null

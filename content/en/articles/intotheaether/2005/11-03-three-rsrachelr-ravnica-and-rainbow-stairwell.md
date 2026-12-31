@@ -2,7 +2,6 @@
 id: c17rvs4w
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/11-03-three-rsrachelr-ravnica-and-rainbow-stairwell
 title: Three R's—RachelR, Ravnica, and Rainbow Stairwell
 published: '2005-11-03'
 column_slug: intotheaether

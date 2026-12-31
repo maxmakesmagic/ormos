@@ -2,7 +2,6 @@
 id: tb3b5mwt
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-drafting-heroes
 title: DRAFTING HEROES
 published: '2014-03-29'
 column_slug: feature

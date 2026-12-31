@@ -2,7 +2,6 @@
 id: kgrk6ynq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-20-return-to-ravnica-sketch-quickies
 title: Return to Ravnica Sketch Quickies
 published: '2012-09-20'
 column_slug: arcana

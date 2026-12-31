@@ -2,7 +2,6 @@
 id: yd15hbxv
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-02-21'
 column_slug: null

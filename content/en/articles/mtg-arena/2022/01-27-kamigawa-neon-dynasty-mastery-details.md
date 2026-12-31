@@ -2,7 +2,6 @@
 id: 6va17xww
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/01-27-kamigawa-neon-dynasty-mastery-details
 title: 'Kamigawa: Neon Dynasty Mastery Details'
 published: '2022-01-27'
 column_slug: mtg-arena

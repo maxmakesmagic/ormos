@@ -2,7 +2,6 @@
 id: 0ccqt6ey
 kind: event
 lang: en
-path: /en/events/2008/usnat08/semifinals-redlined
 title: 'Semifinals: Redlined'
 published: null
 column_slug: null

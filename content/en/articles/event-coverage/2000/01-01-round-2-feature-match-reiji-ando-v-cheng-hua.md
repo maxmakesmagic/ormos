@@ -2,7 +2,6 @@
 id: 1rm4s04p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-reiji-ando-v-cheng-hua
 title: 'Round 2 Feature Match: Reiji Ando v. Cheng Hua'
 published: '2000-01-01'
 column_slug: event-coverage

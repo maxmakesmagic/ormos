@@ -2,7 +2,6 @@
 id: 63a5zp7k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-09-super-sunday-series-championship-round-7-pairings
 title: Super Sunday Series Championship Round 7 Pairings
 published: '2014-02-09'
 column_slug: event-coverage

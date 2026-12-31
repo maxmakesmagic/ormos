@@ -2,7 +2,6 @@
 id: 3ep45dd2
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1q3t81q4
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-feature-day-1-wrap-up
 title: 'Video Feature: Day 1 Wrap-up'
 published: '2012-02-10'
 column_slug: null

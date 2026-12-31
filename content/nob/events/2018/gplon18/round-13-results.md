@@ -2,7 +2,6 @@
 id: 4hn80606
 kind: event
 lang: nob
-path: /nob/events/2018/gplon18/round-13-results
 title: Round 13 Results
 published: '2018-01-25'
 column_slug: null

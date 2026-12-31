@@ -2,7 +2,6 @@
 id: zbaat5qz
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-one-round-1-pairings
 title: STAGE ONE ROUND 1 PAIRINGS
 published: '2016-11-19'
 column_slug: null

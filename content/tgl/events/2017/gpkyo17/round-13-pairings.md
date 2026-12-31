@@ -2,7 +2,6 @@
 id: vm3gykq3
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-07-23'
 column_slug: null

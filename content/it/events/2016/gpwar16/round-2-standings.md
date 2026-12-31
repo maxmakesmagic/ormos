@@ -2,7 +2,6 @@
 id: wmmnmew8
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rzww36xr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-22-combo-elves
 title: Combo Elves
 published: '2010-02-22'
 column_slug: daily-deck

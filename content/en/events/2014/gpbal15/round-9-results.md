@@ -2,7 +2,6 @@
 id: 8k5v2dmb
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-12-14'
 column_slug: null

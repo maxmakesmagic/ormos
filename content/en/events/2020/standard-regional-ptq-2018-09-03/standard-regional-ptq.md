@@ -2,7 +2,6 @@
 id: zwsr3zz2
 kind: event
 lang: en
-path: /en/events/2020/standard-regional-ptq-2018-09-03/standard-regional-ptq
 title: Standard Regional PTQ
 published: '2018-09-03'
 column_slug: null

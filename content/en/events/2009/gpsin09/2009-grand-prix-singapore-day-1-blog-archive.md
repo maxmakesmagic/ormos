@@ -2,7 +2,6 @@
 id: k424fhdx
 kind: event
 lang: en
-path: /en/events/2009/gpsin09/2009-grand-prix-singapore-day-1-blog-archive
 title: '2009 Grand Prix Singapore: Day 1 Blog Archive'
 published: '2009-03-20'
 column_slug: null

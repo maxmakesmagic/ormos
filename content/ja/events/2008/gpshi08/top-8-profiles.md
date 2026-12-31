@@ -2,7 +2,6 @@
 id: 6rdcc68c
 kind: event
 lang: ja
-path: /ja/events/2008/gpshi08/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

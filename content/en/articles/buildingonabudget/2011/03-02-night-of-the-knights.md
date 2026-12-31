@@ -2,7 +2,6 @@
 id: pyvzv66q
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/03-02-night-of-the-knights
 title: Night of the Knights
 published: '2011-03-02'
 column_slug: buildingonabudget

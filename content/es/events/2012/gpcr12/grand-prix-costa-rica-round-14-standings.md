@@ -2,7 +2,6 @@
 id: g3k5rzth
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-14-standings
 title: Grand Prix Costa Rica Round 14 Standings
 published: '2012-09-16'
 column_slug: null

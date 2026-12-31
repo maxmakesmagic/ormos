@@ -2,7 +2,6 @@
 id: 21w0002r
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-1-standings
 title: Grand Prix London Round 1 Standings
 published: '2013-02-09'
 column_slug: null

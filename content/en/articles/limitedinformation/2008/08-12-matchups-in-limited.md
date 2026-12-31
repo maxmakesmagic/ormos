@@ -2,7 +2,6 @@
 id: 55hhcaaf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/08-12-matchups-in-limited
 title: Matchups in Limited
 published: '2008-08-12'
 column_slug: limitedinformation

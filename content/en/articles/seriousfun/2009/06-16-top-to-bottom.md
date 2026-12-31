@@ -2,7 +2,6 @@
 id: hpzyp509
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/06-16-top-to-bottom
 title: Top to Bottom
 published: '2009-06-16'
 column_slug: seriousfun

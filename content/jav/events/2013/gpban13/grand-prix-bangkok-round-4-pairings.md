@@ -2,7 +2,6 @@
 id: kcx8hvj7
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-4-pairings
 title: Grand Prix Bangkok Round 4 Pairings
 published: '2013-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 289zqqzj
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/access-magic-eldritch-moon-episode-1
 title: 'Access Magic: Eldritch Moon Episode 1'
 published: null
 column_slug: uncategorised

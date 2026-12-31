@@ -2,7 +2,6 @@
 id: 7vzg9f8c
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

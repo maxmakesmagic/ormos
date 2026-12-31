@@ -2,7 +2,6 @@
 id: cpgn380j
 kind: event
 lang: nl
-path: /nl/events/2015/gpvan15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-02-21'
 column_slug: null

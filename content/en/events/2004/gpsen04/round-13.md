@@ -2,7 +2,6 @@
 id: p6gqxe67
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-13
 title: 'Round 13:'
 published: null
 column_slug: null

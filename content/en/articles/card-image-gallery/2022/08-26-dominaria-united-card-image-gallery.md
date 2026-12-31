@@ -2,7 +2,6 @@
 id: 45se78cx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/08-26-dominaria-united-card-image-gallery
 title: Dominaria United Card Image Gallery
 published: '2022-08-26'
 column_slug: card-image-gallery

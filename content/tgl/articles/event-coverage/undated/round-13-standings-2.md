@@ -2,7 +2,6 @@
 id: bt6wpzf9
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-13-standings-2
 title: Round 13 Standings
 published: null
 column_slug: event-coverage

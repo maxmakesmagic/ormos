@@ -2,7 +2,6 @@
 id: tarxraqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage
 title: Grand Prix Antwerp Coverage
 published: '2002-03-02'
 column_slug: event-coverage

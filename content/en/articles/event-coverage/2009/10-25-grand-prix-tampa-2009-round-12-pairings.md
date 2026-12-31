@@ -2,7 +2,6 @@
 id: 3pctrr84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-25-grand-prix-tampa-2009-round-12-pairings
 title: 'Grand Prix Tampa 2009: Round 12 Pairings'
 published: '2009-10-25'
 column_slug: event-coverage

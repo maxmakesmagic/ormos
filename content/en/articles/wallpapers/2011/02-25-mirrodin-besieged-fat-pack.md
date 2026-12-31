@@ -2,7 +2,6 @@
 id: 76rr1dhg
 kind: article
 lang: en
-path: /en/articles/wallpapers/2011/02-25-mirrodin-besieged-fat-pack
 title: Mirrodin Besieged Fat Pack
 published: '2011-02-25'
 column_slug: wallpapers

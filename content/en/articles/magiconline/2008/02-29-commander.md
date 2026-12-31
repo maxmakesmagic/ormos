@@ -2,7 +2,6 @@
 id: sh8w38v3
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/02-29-commander
 title: Commander
 published: '2008-02-29'
 column_slug: magiconline

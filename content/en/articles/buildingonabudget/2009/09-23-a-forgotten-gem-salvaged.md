@@ -2,7 +2,6 @@
 id: qzva50p9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/09-23-a-forgotten-gem-salvaged
 title: A Forgotten Gem, Salvaged
 published: '2009-09-23'
 column_slug: buildingonabudget

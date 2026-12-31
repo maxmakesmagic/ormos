@@ -2,7 +2,6 @@
 id: 9cax8krn
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/eyes-on-the-super-sunday-series
 title: 'EYES ON: THE SUPER SUNDAY SERIES'
 published: '2015-01-31'
 column_slug: null

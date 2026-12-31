@@ -2,7 +2,6 @@
 id: xaheh3s8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-10-pro-touryokohama-qualifying-season-top-8-decklists-7
 title: 'Pro Tour–Yokohama Qualifying Season: Top 8 Decklists'
 published: '2007-03-10'
 column_slug: event-coverage

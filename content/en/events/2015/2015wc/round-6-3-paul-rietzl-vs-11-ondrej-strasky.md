@@ -2,7 +2,6 @@
 id: 6t8b272x
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-6-3-paul-rietzl-vs-11-ondrej-strasky
 title: 'Round 6: (3) Paul Rietzl vs. (11) Ondřej Stráský'
 published: '2015-08-28'
 column_slug: null

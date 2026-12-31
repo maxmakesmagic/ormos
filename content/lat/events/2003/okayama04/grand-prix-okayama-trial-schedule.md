@@ -2,7 +2,6 @@
 id: g26qm6a7
 kind: event
 lang: lat
-path: /lat/events/2003/okayama04/grand-prix-okayama-trial-schedule
 title: Grand Prix - Okayama Trial Schedule
 published: null
 column_slug: null

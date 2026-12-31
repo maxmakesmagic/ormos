@@ -2,7 +2,6 @@
 id: 3195kcfc
 kind: event
 lang: en
-path: /en/events/2013/riodejaneiro13/grand-prix-rio-de-janeiro-event-information
 title: Grand Prix Rio de Janeiro Event Information
 published: null
 column_slug: null

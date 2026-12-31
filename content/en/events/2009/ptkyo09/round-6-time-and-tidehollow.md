@@ -2,7 +2,6 @@
 id: me3g9z2g
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-6-time-and-tidehollow
 title: 'Round 6: Time and Tidehollow'
 published: '2009-02-27'
 column_slug: null

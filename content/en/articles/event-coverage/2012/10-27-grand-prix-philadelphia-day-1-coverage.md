@@ -2,7 +2,6 @@
 id: nsy249vt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-day-1-coverage
 title: Grand Prix Philadelphia Day 1 Coverage
 published: '2012-10-27'
 column_slug: event-coverage

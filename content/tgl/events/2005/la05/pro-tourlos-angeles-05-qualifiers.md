@@ -2,7 +2,6 @@
 id: 68ehed26
 kind: event
 lang: tgl
-path: /tgl/events/2005/la05/pro-tourlos-angeles-05-qualifiers
 title: Pro Tour–Los Angeles 05 Qualifiers
 published: null
 column_slug: null

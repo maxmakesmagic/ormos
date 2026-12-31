@@ -2,7 +2,6 @@
 id: 44646yyj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/01-10-house-of-commons-blowout-spectacular
 title: House of Commons Blowout Spectacular!!!
 published: '2008-01-10'
 column_slug: houseofcards

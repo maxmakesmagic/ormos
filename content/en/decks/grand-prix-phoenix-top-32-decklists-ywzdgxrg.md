@@ -2,7 +2,6 @@
 id: ywzdgxrg
 kind: deck
 lang: en
-path: /en/decks/grand-prix-phoenix-top-32-decklists-ywzdgxrg
 title: Grand Prix Phoenix Top 32 Decklists
 published: 2018-03-19
 event_code: null

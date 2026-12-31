@@ -2,7 +2,6 @@
 id: 9pm3re6w
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-12-fate-reforged-ptq-indianapolis
 title: Fate Reforged PTQ Indianapolis
 published: '2014-09-12'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: y1jq7c79
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/12-20-happy-holidays
 title: Happy Holidays!
 published: '2010-12-20'
 column_slug: uncategorised

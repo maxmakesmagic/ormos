@@ -2,7 +2,6 @@
 id: 276qep3t
 kind: event
 lang: en
-path: /en/events/2007/mi07/auction-of-the-people-decklists
 title: Auction of the People Decklists
 published: null
 column_slug: null

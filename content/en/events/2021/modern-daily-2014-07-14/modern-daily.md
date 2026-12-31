@@ -2,7 +2,6 @@
 id: ts50zn7s
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-07-14/modern-daily
 title: Modern Daily
 published: '2014-07-14'
 column_slug: null

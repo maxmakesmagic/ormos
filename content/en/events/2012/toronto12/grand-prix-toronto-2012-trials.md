@@ -2,7 +2,6 @@
 id: mh07me14
 kind: event
 lang: en
-path: /en/events/2012/toronto12/grand-prix-toronto-2012-trials
 title: Grand Prix Toronto 2012 Trials
 published: null
 column_slug: null

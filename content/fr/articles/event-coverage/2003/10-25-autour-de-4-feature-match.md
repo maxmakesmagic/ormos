@@ -2,7 +2,6 @@
 id: zn2zgf5d
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2003/10-25-autour-de-4-feature-match
 title: 'Autour de 4: Feature Match'
 published: '2003-10-25'
 column_slug: event-coverage

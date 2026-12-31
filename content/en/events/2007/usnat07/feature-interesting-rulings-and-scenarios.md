@@ -2,7 +2,6 @@
 id: e15akvxm
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-interesting-rulings-and-scenarios
 title: 'Feature: Interesting Rulings and Scenarios'
 published: null
 column_slug: null

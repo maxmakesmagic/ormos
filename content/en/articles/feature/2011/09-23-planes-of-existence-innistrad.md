@@ -2,7 +2,6 @@
 id: p39y46vg
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-23-planes-of-existence-innistrad
 title: 'Planes of Existence: Innistrad'
 published: '2011-09-23'
 column_slug: feature

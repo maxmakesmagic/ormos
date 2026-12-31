@@ -2,7 +2,6 @@
 id: ypkqm834
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-3-standings
 title: Round 3 Standings
 published: '2008-03-15'
 column_slug: event-coverage

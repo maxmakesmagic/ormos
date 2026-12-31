@@ -2,7 +2,6 @@
 id: a1cxe45s
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-27-2014-world-championship-competitors-patrick-chapin
 title: '2014 World Championship Competitors: Patrick Chapin'
 published: '2014-10-27'
 column_slug: feature

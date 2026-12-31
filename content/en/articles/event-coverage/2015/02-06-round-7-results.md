@@ -2,7 +2,6 @@
 id: qcyt6h18
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-06-round-7-results
 title: ROUND 7 RESULTS
 published: '2015-02-06'
 column_slug: event-coverage

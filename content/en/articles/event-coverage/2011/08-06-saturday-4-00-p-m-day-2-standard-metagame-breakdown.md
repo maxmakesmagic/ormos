@@ -2,7 +2,6 @@
 id: hfm2a93b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-saturday-4-00-p-m-day-2-standard-metagame-breakdown
 title: Saturday, 4:00 p.m. – Day 2 Standard Metagame Breakdown
 published: '2011-08-06'
 column_slug: event-coverage

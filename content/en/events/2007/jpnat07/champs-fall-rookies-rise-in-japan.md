@@ -2,7 +2,6 @@
 id: xrxe8vnq
 kind: event
 lang: en
-path: /en/events/2007/jpnat07/champs-fall-rookies-rise-in-japan
 title: Champs Fall, Rookies Rise in Japan!
 published: null
 column_slug: null

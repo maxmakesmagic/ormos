@@ -2,7 +2,6 @@
 id: 46kv9014
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

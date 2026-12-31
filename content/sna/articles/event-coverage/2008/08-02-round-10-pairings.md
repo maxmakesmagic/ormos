@@ -2,7 +2,6 @@
 id: 34pcnjnx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-10-pairings
 title: Round 10 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

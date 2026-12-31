@@ -2,7 +2,6 @@
 id: 890mstqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-13-results
 title: Round 13 Results
 published: '2010-09-04'
 column_slug: event-coverage

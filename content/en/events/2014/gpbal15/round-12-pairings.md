@@ -2,7 +2,6 @@
 id: tw61v55t
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-12-14'
 column_slug: null

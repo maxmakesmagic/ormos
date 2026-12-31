@@ -2,7 +2,6 @@
 id: xea9623b
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-14-pairings-by-table
 title: Round 14 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

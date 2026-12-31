@@ -2,7 +2,6 @@
 id: j9n9aykj
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-j-robert-king
 title: J. Robert King
 published: '2009-06-01'
 column_slug: feature

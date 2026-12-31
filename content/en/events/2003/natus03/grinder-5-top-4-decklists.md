@@ -2,7 +2,6 @@
 id: ax70xfwj
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-5-top-4-decklists
 title: Grinder 5 Top 4 Decklists
 published: null
 column_slug: null

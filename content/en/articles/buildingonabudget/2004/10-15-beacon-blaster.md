@@ -2,7 +2,6 @@
 id: 6m7ew5w9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/10-15-beacon-blaster
 title: Beacon Blaster
 published: '2004-10-15'
 column_slug: buildingonabudget

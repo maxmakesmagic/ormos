@@ -2,7 +2,6 @@
 id: d7cesmr3
 kind: event
 lang: nl
-path: /nl/events/2004/gpoak04/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

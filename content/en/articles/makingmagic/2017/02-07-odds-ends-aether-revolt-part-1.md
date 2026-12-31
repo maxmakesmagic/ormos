@@ -2,7 +2,6 @@
 id: 3dtbm10x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/02-07-odds-ends-aether-revolt-part-1
 title: 'Odds & Ends: Aether Revolt, Part 1'
 published: '2017-02-07'
 column_slug: makingmagic

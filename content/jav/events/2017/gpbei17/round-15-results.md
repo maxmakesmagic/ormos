@@ -2,7 +2,6 @@
 id: 338es5tf
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-07'
 column_slug: null

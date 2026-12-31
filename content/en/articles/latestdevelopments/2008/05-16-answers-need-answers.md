@@ -2,7 +2,6 @@
 id: sev31k7c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/05-16-answers-need-answers
 title: Answers Need Answers
 published: '2008-05-16'
 column_slug: latestdevelopments

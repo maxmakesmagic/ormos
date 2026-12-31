@@ -2,7 +2,6 @@
 id: datj3knz
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-8-results
 title: NISSA ROUND 8 RESULTS
 published: '2015-05-30'
 column_slug: null

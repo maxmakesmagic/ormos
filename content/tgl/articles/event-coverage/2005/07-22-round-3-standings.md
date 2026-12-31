@@ -2,7 +2,6 @@
 id: ghka904z
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-22-round-3-standings
 title: Round 3 Standings
 published: '2005-07-22'
 column_slug: event-coverage

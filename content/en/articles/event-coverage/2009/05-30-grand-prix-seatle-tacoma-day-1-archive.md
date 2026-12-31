@@ -2,7 +2,6 @@
 id: ttmgqqkt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-30-grand-prix-seatle-tacoma-day-1-archive
 title: 'Grand-Prix Seatle-Tacoma: Day 1 Archive'
 published: '2009-05-30'
 column_slug: event-coverage

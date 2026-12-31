@@ -2,7 +2,6 @@
 id: r3fskp95
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-12-the-2008-vintage-year-in-review-2
 title: The 2008 Vintage Year in Review
 published: '2009-01-12'
 column_slug: feature

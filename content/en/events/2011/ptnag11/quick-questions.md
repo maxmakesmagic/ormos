@@ -2,7 +2,6 @@
 id: dpq1e4hb
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/quick-questions
 title: Quick Questions
 published: '2011-06-10'
 column_slug: null

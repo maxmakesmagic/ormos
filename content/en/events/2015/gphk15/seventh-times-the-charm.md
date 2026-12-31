@@ -2,7 +2,6 @@
 id: c1fsxv0j
 kind: event
 lang: en
-path: /en/events/2015/gphk15/seventh-times-the-charm
 title: Seventh Time's the Charm
 published: '2015-08-08'
 column_slug: null

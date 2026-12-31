@@ -2,7 +2,6 @@
 id: ks2rrjn7
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2016-11-12/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-11-12'
 column_slug: null

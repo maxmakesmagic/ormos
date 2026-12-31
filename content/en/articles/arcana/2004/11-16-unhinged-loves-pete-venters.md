@@ -2,7 +2,6 @@
 id: eynxn4yb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-16-unhinged-loves-pete-venters
 title: Unhinged Loves Pete Venters
 published: '2004-11-16'
 column_slug: arcana

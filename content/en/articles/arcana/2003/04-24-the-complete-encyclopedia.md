@@ -2,7 +2,6 @@
 id: r2crvc2s
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-24-the-complete-encyclopedia
 title: The Complete Encyclopedia
 published: '2003-04-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 751dvtap
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-3-pairings
 title: Round 3 Pairings
 published: '2019-01-03'
 column_slug: null

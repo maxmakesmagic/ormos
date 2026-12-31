@@ -2,7 +2,6 @@
 id: jmdtwcht
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-08-28'
 column_slug: null

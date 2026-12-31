@@ -2,7 +2,6 @@
 id: cdg7kn5a
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-04-23'
 column_slug: null

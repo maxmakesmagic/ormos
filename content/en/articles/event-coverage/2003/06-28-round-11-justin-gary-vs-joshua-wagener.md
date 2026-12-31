@@ -2,7 +2,6 @@
 id: bejywm92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-11-justin-gary-vs-joshua-wagener
 title: 'Round 11: Justin Gary vs. Joshua Wagener'
 published: '2003-06-28'
 column_slug: event-coverage

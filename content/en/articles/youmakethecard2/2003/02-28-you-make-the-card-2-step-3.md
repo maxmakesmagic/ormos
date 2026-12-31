@@ -2,7 +2,6 @@
 id: 3vta0pme
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/02-28-you-make-the-card-2-step-3
 title: You Make The Card 2 - Step 3
 published: '2003-02-28'
 column_slug: youmakethecard2

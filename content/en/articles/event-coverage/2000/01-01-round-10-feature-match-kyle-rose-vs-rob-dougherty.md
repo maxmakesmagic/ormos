@@ -2,7 +2,6 @@
 id: vkyw5473
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-kyle-rose-vs-rob-dougherty
 title: 'Round 10 Feature Match: Kyle Rose vs. Rob Dougherty'
 published: '2000-01-01'
 column_slug: event-coverage

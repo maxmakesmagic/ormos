@@ -2,7 +2,6 @@
 id: 847ef4b5
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/07-boomerang-returns
 title: Boomerang Returns
 published: '1995'
 column_slug: duelist-features

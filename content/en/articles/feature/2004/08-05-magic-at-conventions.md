@@ -2,7 +2,6 @@
 id: mcbcye2p
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-05-magic-at-conventions
 title: Magic At Conventions
 published: '2004-08-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9ceyp3a6
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-03-this-week-in-magic-history-march-28-april-3
 title: 'This Week in Magic History: March 28-April 3'
 published: '2009-04-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ybf8emaq
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/08-24-deck-tech-kbr3-magic-online
 title: 'Deck Tech: 小林 "kbr3" 崇人のジャンドゾンビ、そしてMagic Onlineという舞台'
 published: '2013-08-24'
 column_slug: event-coverage

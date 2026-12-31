@@ -2,7 +2,6 @@
 id: 3v5wv3rs
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-29-sketches-mirror-wall
 title: 'Sketches: Mirror Wall'
 published: '2002-07-29'
 column_slug: arcana

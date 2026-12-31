@@ -2,7 +2,6 @@
 id: mfpmavks
 kind: event
 lang: en
-path: /en/events/2015/gplon15/day-2-metagame-of-grand-prix-london-2015
 title: Day 2 Metagame of Grand Prix London 2015
 published: '2015-08-16'
 column_slug: null

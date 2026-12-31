@@ -2,7 +2,6 @@
 id: hmxw09wb
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/12-09-magic-online-2009-holiday-celebration
 title: Magic Online 2009 Holiday Celebration
 published: '2009-12-09'
 column_slug: magiconline

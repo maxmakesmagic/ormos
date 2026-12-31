@@ -2,7 +2,6 @@
 id: rtmnxv27
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/10-31-pro-tourberlin-runde-7-denis-sinner-vs-martin-juza
 title: Pro Tour–Berlin Runde 7 – Denis Sinner vs. Martin Juza
 published: '2008-10-31'
 column_slug: event-coverage

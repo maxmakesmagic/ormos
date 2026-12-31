@@ -2,7 +2,6 @@
 id: z3c6ajda
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/04-02-playing-with-matches
 title: Playing With Matches
 published: '2014-04-02'
 column_slug: from-the-lab

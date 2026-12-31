@@ -2,7 +2,6 @@
 id: te2gztfn
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vztr7qcg
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-14-results
 title: 'Grand-Prix Hanover: Round 14 Results'
 published: '2009-02-21'
 column_slug: null

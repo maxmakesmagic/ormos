@@ -2,7 +2,6 @@
 id: hft8fvzr
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-13-pairings-by-player
 title: Round 13 Pairings (by Player)
 published: null
 column_slug: event-coverage

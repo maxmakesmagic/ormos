@@ -2,7 +2,6 @@
 id: hz69g8e1
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-6-results
 title: Round 6 Results
 published: '2010-07-23'
 column_slug: null

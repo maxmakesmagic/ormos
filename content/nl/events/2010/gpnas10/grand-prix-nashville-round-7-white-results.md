@@ -2,7 +2,6 @@
 id: 7qng6fpd
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-7-white-results
 title: Grand Prix-Nashville Round 7 White Results
 published: '2010-11-20'
 column_slug: null

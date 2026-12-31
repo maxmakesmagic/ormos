@@ -2,7 +2,6 @@
 id: k7pxq4g2
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-07-04'
 column_slug: null

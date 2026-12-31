@@ -2,7 +2,6 @@
 id: 2bw4f7hh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-04-the-lexicon
 title: The Lexicon
 published: '2003-09-04'
 column_slug: arcana

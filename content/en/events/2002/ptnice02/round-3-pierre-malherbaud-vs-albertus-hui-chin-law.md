@@ -2,7 +2,6 @@
 id: wxc58qmq
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-3-pierre-malherbaud-vs-albertus-hui-chin-law
 title: 'Round 3: Pierre Malherbaud vs. Albertus Hui Chin Law'
 published: null
 column_slug: null

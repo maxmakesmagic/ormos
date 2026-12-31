@@ -2,7 +2,6 @@
 id: s4dpmsck
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/02-11-invitations-are-in-the-mail
 title: Invitations are in the Mail
 published: '2006-02-11'
 column_slug: saturdayschool

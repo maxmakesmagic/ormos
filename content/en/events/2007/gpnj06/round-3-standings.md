@@ -2,7 +2,6 @@
 id: 4bbn5pbm
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

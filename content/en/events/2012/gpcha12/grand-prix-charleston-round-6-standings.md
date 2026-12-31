@@ -2,7 +2,6 @@
 id: ma19hhmn
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-6-standings
 title: Grand Prix Charleston Round 6 Standings
 published: '2012-11-17'
 column_slug: null

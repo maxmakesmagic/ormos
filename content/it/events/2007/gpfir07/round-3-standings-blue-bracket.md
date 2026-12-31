@@ -2,7 +2,6 @@
 id: f82hha6q
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-3-standings-blue-bracket
 title: Round 3 Standings (Blue Bracket)
 published: null
 column_slug: null

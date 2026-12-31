@@ -2,7 +2,6 @@
 id: cv15wjch
 kind: article
 lang: en
-path: /en/articles/askwizards/2002/01-01-ask-wizards-january-2002
 title: Ask Wizards - January, 2002
 published: '2002-01-01'
 column_slug: askwizards

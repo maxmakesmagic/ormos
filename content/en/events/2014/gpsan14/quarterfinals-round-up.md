@@ -2,7 +2,6 @@
 id: mq05dcek
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/quarterfinals-round-up
 title: QUARTERFINALS ROUND-UP
 published: '2014-11-02'
 column_slug: null

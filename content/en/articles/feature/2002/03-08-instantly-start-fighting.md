@@ -2,7 +2,6 @@
 id: ma9mpa8g
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-08-instantly-start-fighting
 title: Instantly Start Fighting
 published: '2002-03-08'
 column_slug: feature

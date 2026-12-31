@@ -2,7 +2,6 @@
 id: fg9yzjqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-13-pairings
 title: Round 13 Pairings
 published: '2002-03-31'
 column_slug: event-coverage

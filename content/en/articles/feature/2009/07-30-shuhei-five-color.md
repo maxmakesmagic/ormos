@@ -2,7 +2,6 @@
 id: 8233tmpe
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-30-shuhei-five-color
 title: Shuhei Five-Color
 published: '2009-07-30'
 column_slug: feature

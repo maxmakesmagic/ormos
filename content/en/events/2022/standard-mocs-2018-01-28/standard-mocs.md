@@ -2,7 +2,6 @@
 id: b8jrev4q
 kind: event
 lang: en
-path: /en/events/2022/standard-mocs-2018-01-28/standard-mocs
 title: Standard MOCS
 published: '2018-01-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b157zh4e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/08-24-refining-illusions
 title: Refining Illusions
 published: '2011-08-24'
 column_slug: buildingonabudget

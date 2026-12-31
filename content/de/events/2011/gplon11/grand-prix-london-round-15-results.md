@@ -2,7 +2,6 @@
 id: n8c42bjv
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-15-results
 title: Grand Prix London Round 15 Results
 published: '2011-05-01'
 column_slug: null

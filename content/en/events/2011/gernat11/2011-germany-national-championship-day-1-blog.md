@@ -2,7 +2,6 @@
 id: 0qjwbt35
 kind: event
 lang: en
-path: /en/events/2011/gernat11/2011-germany-national-championship-day-1-blog
 title: 2011 Germany National Championship - Day 1 Blog
 published: '2011-08-13'
 column_slug: null

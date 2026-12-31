@@ -2,7 +2,6 @@
 id: dacex8rp
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/round-9-results
 title: Round 9 Results
 published: '2018-02-14'
 column_slug: null

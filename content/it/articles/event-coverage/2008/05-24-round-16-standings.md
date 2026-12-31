@@ -2,7 +2,6 @@
 id: tyvp7k6r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-24-round-16-standings
 title: Round 16 Standings
 published: '2008-05-24'
 column_slug: event-coverage

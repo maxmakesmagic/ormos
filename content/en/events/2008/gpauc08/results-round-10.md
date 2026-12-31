@@ -2,7 +2,6 @@
 id: 2a91m7xv
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-10
 title: Results Round 10
 published: '2008-11-21'
 column_slug: null

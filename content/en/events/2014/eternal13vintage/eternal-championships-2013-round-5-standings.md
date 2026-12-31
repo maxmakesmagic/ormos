@@ -2,7 +2,6 @@
 id: jxw5mrap
 kind: event
 lang: en
-path: /en/events/2014/eternal13vintage/eternal-championships-2013-round-5-standings
 title: Eternal Championships 2013 Round 5 Standings
 published: '2013-11-03'
 column_slug: null

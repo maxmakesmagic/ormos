@@ -2,7 +2,6 @@
 id: 1w8r71jm
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

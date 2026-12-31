@@ -2,7 +2,6 @@
 id: c5yxa8gs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-22-grand-prix-columbusround-10-pairings
 title: Grand Prix ColumbusRound 10 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

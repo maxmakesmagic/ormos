@@ -2,7 +2,6 @@
 id: hj0ffcff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-29-building-the-new-extended-part-2
 title: 'Building the New Extended: Part 2'
 published: '2002-05-29'
 column_slug: event-coverage

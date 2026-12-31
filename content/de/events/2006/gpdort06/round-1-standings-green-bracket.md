@@ -2,7 +2,6 @@
 id: 2jb4d4fy
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-1-standings-green-bracket
 title: 'Round 1: Standings (Green Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3r8qk0eh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-4-pairings
 title: WHITE ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1kw0ykwr
 kind: event
 lang: en
-path: /en/events/2005/mi05/standard-decks
 title: Standard Decks
 published: null
 column_slug: null

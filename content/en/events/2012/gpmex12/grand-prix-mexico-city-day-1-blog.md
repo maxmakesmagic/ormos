@@ -2,7 +2,6 @@
 id: hjs9bmjj
 kind: event
 lang: en
-path: /en/events/2012/gpmex12/grand-prix-mexico-city-day-1-blog
 title: Grand Prix Mexico City Day 1 Blog
 published: '2012-03-24'
 column_slug: null

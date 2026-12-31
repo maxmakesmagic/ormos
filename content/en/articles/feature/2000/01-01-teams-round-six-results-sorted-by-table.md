@@ -2,7 +2,6 @@
 id: 187xkq5v
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-six-results-sorted-by-table
 title: 'Teams: Round Six Results Sorted By Table'
 published: '2000-01-01'
 column_slug: feature

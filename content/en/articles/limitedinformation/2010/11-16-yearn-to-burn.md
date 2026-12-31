@@ -2,7 +2,6 @@
 id: 2bqvkdb7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/11-16-yearn-to-burn
 title: Yearn to Burn
 published: '2010-11-16'
 column_slug: limitedinformation

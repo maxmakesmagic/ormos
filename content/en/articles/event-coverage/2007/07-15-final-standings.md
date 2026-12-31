@@ -2,7 +2,6 @@
 id: 8p65m68t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-15-final-standings
 title: Final Standings
 published: '2007-07-15'
 column_slug: event-coverage

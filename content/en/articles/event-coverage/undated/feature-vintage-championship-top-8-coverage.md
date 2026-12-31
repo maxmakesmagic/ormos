@@ -2,7 +2,6 @@
 id: 3rnhqx3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-vintage-championship-top-8-coverage
 title: 'Feature: Vintage Championship Top 8 Coverage'
 published: null
 column_slug: event-coverage

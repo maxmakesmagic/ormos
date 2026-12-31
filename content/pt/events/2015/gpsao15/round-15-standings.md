@@ -2,7 +2,6 @@
 id: vc1cjx7z
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-03'
 column_slug: null

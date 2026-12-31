@@ -2,7 +2,6 @@
 id: hcskwzk5
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-6-standings-temur
 title: ROUND 6 STANDINGS - TEMUR
 published: '2014-10-05'
 column_slug: null

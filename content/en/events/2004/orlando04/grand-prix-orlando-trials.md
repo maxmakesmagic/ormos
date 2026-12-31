@@ -2,7 +2,6 @@
 id: 1c2a5213
 kind: event
 lang: en
-path: /en/events/2004/orlando04/grand-prix-orlando-trials
 title: Grand Prix - Orlando Trials
 published: null
 column_slug: null

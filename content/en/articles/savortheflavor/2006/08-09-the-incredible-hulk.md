@@ -2,7 +2,6 @@
 id: skz4zsmt
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/08-09-the-incredible-hulk
 title: The Incredible Hulk
 published: '2006-08-09'
 column_slug: savortheflavor

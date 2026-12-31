@@ -2,7 +2,6 @@
 id: av01kk55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-video-deck-tech-uwr-flash-with-tom-martell
 title: 'Video Deck Tech: UWR Flash with Tom Martell'
 published: '2013-07-31'
 column_slug: event-coverage

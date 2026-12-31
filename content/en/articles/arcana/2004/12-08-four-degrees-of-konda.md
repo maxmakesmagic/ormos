@@ -2,7 +2,6 @@
 id: mtzk3399
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-08-four-degrees-of-konda
 title: Four Degrees of Konda
 published: '2004-12-08'
 column_slug: arcana

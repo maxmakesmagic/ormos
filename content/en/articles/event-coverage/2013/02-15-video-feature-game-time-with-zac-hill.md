@@ -2,7 +2,6 @@
 id: 00ye5qbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-video-feature-game-time-with-zac-hill
 title: 'Video Feature: Game Time with Zac Hill'
 published: '2013-02-15'
 column_slug: event-coverage

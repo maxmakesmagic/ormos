@@ -2,7 +2,6 @@
 id: 4c1k8tf3
 kind: event
 lang: en
-path: /en/events/2014/gputr14/public-events-extravaganza
 title: PUBLIC EVENTS EXTRAVAGANZA
 published: '2014-08-10'
 column_slug: null

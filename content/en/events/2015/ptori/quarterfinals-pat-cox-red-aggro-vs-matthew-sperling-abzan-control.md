@@ -2,7 +2,6 @@
 id: t7a18r8d
 kind: event
 lang: en
-path: /en/events/2015/ptori/quarterfinals-pat-cox-red-aggro-vs-matthew-sperling-abzan-control
 title: 'Quarterfinals: Pat Cox (Red Aggro) vs. Matthew Sperling (Abzan Control)'
 published: '2015-08-02'
 column_slug: null

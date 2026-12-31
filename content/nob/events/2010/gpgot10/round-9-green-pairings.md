@@ -2,7 +2,6 @@
 id: hnjrfkw0
 kind: event
 lang: nob
-path: /nob/events/2010/gpgot10/round-9-green-pairings
 title: Round 9 Green Pairings
 published: '2010-08-28'
 column_slug: null

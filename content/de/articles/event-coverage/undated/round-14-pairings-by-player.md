@@ -2,7 +2,6 @@
 id: zq05kgy4
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-14-pairings-by-player
 title: Round 14 Pairings (by Player)
 published: null
 column_slug: event-coverage

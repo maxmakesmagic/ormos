@@ -2,7 +2,6 @@
 id: qnvng2dv
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-15-mtg-arena-digital-release-notesadventures-in-the-forgotten-realms
 title: MTG Arena Digital Release Notes—Adventures in the Forgotten Realms
 published: '2021-07-15'
 column_slug: mtg-arena

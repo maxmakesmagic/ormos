@@ -2,7 +2,6 @@
 id: hk23yzyd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-christian-luhrs-vs-jan-brinkmann
 title: 'Quarterfinal Feature Match: Christian Lührs vs. Jan Brinkmann'
 published: '2015-09-02'
 column_slug: event-coverage

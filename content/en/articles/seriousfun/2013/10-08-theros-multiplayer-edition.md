@@ -2,7 +2,6 @@
 id: 77jwjrzk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/10-08-theros-multiplayer-edition
 title: 'Theros: Multiplayer Edition'
 published: '2013-10-08'
 column_slug: seriousfun

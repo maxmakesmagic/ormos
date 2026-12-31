@@ -2,7 +2,6 @@
 id: kernr057
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/09-19-decks-of-the-week-for-september-19-2014
 title: Decks of the Week for September 19, 2014
 published: '2014-09-19'
 column_slug: decks-of-the-week

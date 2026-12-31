@@ -2,7 +2,6 @@
 id: 0hg7q48h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-20-choose-your-own-standard-decklists
 title: Choose Your Own Standard Decklists
 published: '2007-10-20'
 column_slug: event-coverage

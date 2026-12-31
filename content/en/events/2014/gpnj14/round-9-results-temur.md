@@ -2,7 +2,6 @@
 id: 1b0z3d1v
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-9-results-temur
 title: ROUND 9 RESULTS - TEMUR
 published: '2014-11-16'
 column_slug: null

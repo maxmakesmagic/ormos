@@ -2,7 +2,6 @@
 id: s526y5cg
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/01-02-wallpaper-of-the-week-perilous-shadow
 title: 'Wallpaper of the Week: Perilous Shadow'
 published: '2013-01-02'
 column_slug: wallpapers

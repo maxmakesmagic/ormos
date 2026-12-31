@@ -2,7 +2,6 @@
 id: y4d5h473
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-6-feature-match-haymaker-havoc
 title: 'Round 6 Feature Match: Haymaker Havoc'
 published: '2012-05-11'
 column_slug: null

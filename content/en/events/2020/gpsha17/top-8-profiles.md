@@ -2,7 +2,6 @@
 id: prngxa7d
 kind: event
 lang: en
-path: /en/events/2020/gpsha17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-11-12'
 column_slug: null

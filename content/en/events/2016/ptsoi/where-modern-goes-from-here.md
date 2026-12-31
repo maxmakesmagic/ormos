@@ -2,7 +2,6 @@
 id: rpqecd71
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/where-modern-goes-from-here
 title: Where Modern Goes from Here
 published: '2016-04-24'
 column_slug: null

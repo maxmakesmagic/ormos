@@ -2,7 +2,6 @@
 id: 25m2194x
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-14-results
 title: ROUND 14 RESULTS
 published: '2015-08-16'
 column_slug: event-coverage

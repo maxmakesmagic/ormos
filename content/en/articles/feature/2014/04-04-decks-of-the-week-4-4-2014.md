@@ -2,7 +2,6 @@
 id: naq0vbxd
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-decks-of-the-week-4-4-2014
 title: 'Decks of the Week: 4/4/2014'
 published: '2014-04-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y7bv4pg8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/01-25-first-impressions
 title: First Impressions
 published: '2013-01-25'
 column_slug: latestdevelopments

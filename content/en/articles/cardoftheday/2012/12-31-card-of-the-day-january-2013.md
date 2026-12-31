@@ -2,7 +2,6 @@
 id: yk1fnv3b
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2012/12-31-card-of-the-day-january-2013
 title: Card of the Day - January, 2013
 published: '2012-12-31'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: r1m853dn
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-14-vs-2
 title: 'Round 14: 北山 雅也(東京) vs. 津村 健志(広島)'
 published: null
 column_slug: null

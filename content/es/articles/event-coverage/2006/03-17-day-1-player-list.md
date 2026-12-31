@@ -2,7 +2,6 @@
 id: ejvwcsej
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-17-day-1-player-list
 title: Day 1 Player List
 published: '2006-03-17'
 column_slug: event-coverage

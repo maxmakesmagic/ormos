@@ -2,7 +2,6 @@
 id: nxhjqsvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-quarterfinals-ronald-be-vs-dan-lanthier
 title: Quarterfinals - Ronald Be vs Dan Lanthier
 published: '2011-08-21'
 column_slug: event-coverage

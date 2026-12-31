@@ -2,7 +2,6 @@
 id: wfa63geh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/07-08-zen-and-the-art-of-cycle-maintenance
 title: Zen and the Art of Cycle Maintenance
 published: '2002-07-08'
 column_slug: makingmagic

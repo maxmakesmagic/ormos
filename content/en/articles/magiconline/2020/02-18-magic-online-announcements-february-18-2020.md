@@ -2,7 +2,6 @@
 id: 3x5x8cm5
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/02-18-magic-online-announcements-february-18-2020
 title: Magic Online Announcements, February 18, 2020
 published: '2020-02-18'
 column_slug: magiconline

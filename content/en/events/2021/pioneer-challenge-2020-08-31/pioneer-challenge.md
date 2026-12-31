@@ -2,7 +2,6 @@
 id: vs85vwjx
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2020-08-31/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-08-31'
 column_slug: null

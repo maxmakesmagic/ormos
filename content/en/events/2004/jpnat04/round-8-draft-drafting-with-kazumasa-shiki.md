@@ -2,7 +2,6 @@
 id: c8cv1ez2
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-8-draft-drafting-with-kazumasa-shiki
 title: 'Round 8 Draft: Drafting with Kazumasa Shiki'
 published: null
 column_slug: null

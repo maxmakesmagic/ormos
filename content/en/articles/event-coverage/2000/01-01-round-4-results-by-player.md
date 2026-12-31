@@ -2,7 +2,6 @@
 id: ny05xt9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-results-by-player
 title: Round 4 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

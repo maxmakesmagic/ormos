@@ -2,7 +2,6 @@
 id: a27nfyy1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-07-modern-masters-2015-edition-and-celebration
 title: MODERN MASTERS (2015 EDITION) AND CELEBRATION
 published: '2014-12-07'
 column_slug: event-coverage

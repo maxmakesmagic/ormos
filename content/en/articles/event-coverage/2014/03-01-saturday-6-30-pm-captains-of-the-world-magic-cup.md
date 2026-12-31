@@ -2,7 +2,6 @@
 id: 91c1t6yg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-6-30-pm-captains-of-the-world-magic-cup
 title: Saturday, 6:30 pm - Captains of the World Magic Cup
 published: '2014-03-01'
 column_slug: event-coverage

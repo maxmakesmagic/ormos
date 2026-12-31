@@ -2,7 +2,6 @@
 id: 5crsag5j
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-10-myr-odin-art-swaps
 title: Myr-odin art swaps
 published: '2003-11-10'
 column_slug: arcana

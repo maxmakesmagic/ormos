@@ -2,7 +2,6 @@
 id: dpv8dwhg
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-04-22'
 column_slug: null

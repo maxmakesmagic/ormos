@@ -2,7 +2,6 @@
 id: 3b4q497j
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/quarterfinals-flash-flicker-and-fly-onward
 title: 'Quarterfinals: Flash, Flicker, and Fly Onward'
 published: '2012-05-13'
 column_slug: null

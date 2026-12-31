@@ -2,7 +2,6 @@
 id: f7j4px75
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-06-whats-annul-annulling-2
 title: What's Annul annulling?
 published: '2004-01-06'
 column_slug: arcana

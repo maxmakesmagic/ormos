@@ -2,7 +2,6 @@
 id: j55asfhp
 kind: event
 lang: it
-path: /it/events/2004/itnat04/draft-1-tavolo-9
 title: 'Draft 1: Tavolo 9'
 published: null
 column_slug: null

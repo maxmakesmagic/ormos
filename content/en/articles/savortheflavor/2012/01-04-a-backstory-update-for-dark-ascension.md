@@ -2,7 +2,6 @@
 id: pnwrx6qh
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/01-04-a-backstory-update-for-dark-ascension
 title: A Backstory Update for Dark Ascension
 published: '2012-01-04'
 column_slug: savortheflavor

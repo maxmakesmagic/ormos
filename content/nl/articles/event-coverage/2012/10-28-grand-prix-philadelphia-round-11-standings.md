@@ -2,7 +2,6 @@
 id: wsxagemn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-11-standings
 title: Grand Prix Philadelphia Round 11 Standings
 published: '2012-10-28'
 column_slug: event-coverage

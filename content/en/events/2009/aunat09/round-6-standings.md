@@ -2,7 +2,6 @@
 id: jttxnzz4
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-6-standings
 title: Round 6 Standings
 published: '2009-07-17'
 column_slug: null

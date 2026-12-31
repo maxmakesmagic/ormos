@@ -2,7 +2,6 @@
 id: aat41vn6
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-14-standings
 title: Grand Prix Turin Round 14 Standings
 published: '2012-03-31'
 column_slug: null

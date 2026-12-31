@@ -2,7 +2,6 @@
 id: 31e7th9j
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/quarterfinals-martin-muller-jeskai-tokens-vs-kazuyuki-takimura-abzan-aggro
 title: 'Quarterfinals: Martin Müller (Jeskai Tokens) vs. Kazuyuki Takimura (Abzan
   Aggro)'
 published: '2015-10-18'

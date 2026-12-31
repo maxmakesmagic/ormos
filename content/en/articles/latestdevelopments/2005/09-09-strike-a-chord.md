@@ -2,7 +2,6 @@
 id: vsxgfg97
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/09-09-strike-a-chord
 title: Strike a Chord
 published: '2005-09-09'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 7ds8te30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-2-hobby-one-vs-latins-strike-back
 title: 'Round 2: Hobby One vs. Latins Strike Back'
 published: '2002-09-27'
 column_slug: event-coverage

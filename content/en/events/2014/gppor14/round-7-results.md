@@ -2,7 +2,6 @@
 id: m9wbkv6d
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-08-10'
 column_slug: null

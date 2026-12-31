@@ -2,7 +2,6 @@
 id: ypgvm4z6
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-28-magic-online-championship-2013-round-1-pairings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 1 PAIRINGS
 published: '2014-03-28'
 column_slug: mtgo-standings

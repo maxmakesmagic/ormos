@@ -2,7 +2,6 @@
 id: m2k62adb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-01-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2008-06-01'
 column_slug: event-coverage

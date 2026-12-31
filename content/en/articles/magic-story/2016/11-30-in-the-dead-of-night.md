@@ -2,7 +2,6 @@
 id: hmn4qdsc
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/11-30-in-the-dead-of-night
 title: In the Dead of Night
 published: '2016-11-30'
 column_slug: magic-story

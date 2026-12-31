@@ -2,7 +2,6 @@
 id: vnrafhv2
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/8-vs-matt-linde
 title: 'ラウンド 8: 池田剛 vs.Matt Linde'
 published: null
 column_slug: null

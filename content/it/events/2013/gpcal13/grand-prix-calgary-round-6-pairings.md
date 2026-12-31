@@ -2,7 +2,6 @@
 id: h3rrm35n
 kind: event
 lang: it
-path: /it/events/2013/gpcal13/grand-prix-calgary-round-6-pairings
 title: Grand Prix Calgary Round 6 Pairings
 published: '2013-07-27'
 column_slug: null

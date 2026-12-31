@@ -2,7 +2,6 @@
 id: tvvydmgt
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

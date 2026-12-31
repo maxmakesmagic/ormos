@@ -2,7 +2,6 @@
 id: b0d8emcs
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/semifinals-justin-cohen-matt-severa-and-mike-hron-vs-sam-pardee-matt-nass-and-18
 title: 'Semifinals: Justin Cohen, Matt Severa and Mike Hron vs. Sam Pardee, Matt Nass
   and (18) Jacob Wilson'
 published: '2016-03-14'

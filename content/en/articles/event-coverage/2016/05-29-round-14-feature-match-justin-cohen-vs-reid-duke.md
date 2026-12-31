@@ -2,7 +2,6 @@
 id: wbrqj7fr
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-29-round-14-feature-match-justin-cohen-vs-reid-duke
 title: 'Round 14 Feature Match: Justin Cohen vs Reid Duke'
 published: '2016-05-29'
 column_slug: event-coverage

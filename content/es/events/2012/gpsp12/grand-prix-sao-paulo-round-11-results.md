@@ -2,7 +2,6 @@
 id: fw3sg1mn
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-11-results
 title: Grand Prix São Paulo Round 11 Results
 published: '2012-07-22'
 column_slug: null

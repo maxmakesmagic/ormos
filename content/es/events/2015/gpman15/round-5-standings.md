@@ -2,7 +2,6 @@
 id: dz5375tm
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-01-03'
 column_slug: null

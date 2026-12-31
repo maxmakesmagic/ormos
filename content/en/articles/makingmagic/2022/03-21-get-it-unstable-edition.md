@@ -2,7 +2,6 @@
 id: behy22qt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/03-21-get-it-unstable-edition
 title: Get It? Unstable Edition
 published: '2022-03-21'
 column_slug: makingmagic

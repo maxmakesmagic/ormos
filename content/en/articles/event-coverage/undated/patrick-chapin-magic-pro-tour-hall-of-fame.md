@@ -2,7 +2,6 @@
 id: qe77ea43
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/patrick-chapin-magic-pro-tour-hall-of-fame
 title: 'Patrick Chapin : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

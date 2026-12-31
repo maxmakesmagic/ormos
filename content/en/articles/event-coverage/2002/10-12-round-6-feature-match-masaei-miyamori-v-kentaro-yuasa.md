@@ -2,7 +2,6 @@
 id: 4ea0y0r8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-6-feature-match-masaei-miyamori-v-kentaro-yuasa
 title: 'Round 6 Feature Match: Masaei Miyamori v. Kentaro Yuasa'
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 58d7j500
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-10-18'
 column_slug: null

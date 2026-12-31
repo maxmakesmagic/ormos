@@ -2,7 +2,6 @@
 id: j15hewmq
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/14-ken-ho-vs-geoffrey-siron
 title: 'ラウンド 14: Ken Ho vs. Geoffrey Siron'
 published: null
 column_slug: null

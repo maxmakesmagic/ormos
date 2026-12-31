@@ -2,7 +2,6 @@
 id: 2xdwvctc
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-13-theros-international-film-festival
 title: Theros International Film Festival
 published: '2020-01-13'
 column_slug: feature

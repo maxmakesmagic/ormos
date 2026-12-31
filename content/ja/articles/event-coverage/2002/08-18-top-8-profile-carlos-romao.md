@@ -2,7 +2,6 @@
 id: q102t9dh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-18-top-8-profile-carlos-romao
 title: 'Top 8 Profile: Carlos Romao'
 published: '2002-08-18'
 column_slug: event-coverage

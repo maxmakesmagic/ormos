@@ -2,7 +2,6 @@
 id: 9cwrkssw
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-11-results
 title: Pro Tour–Berlin Round 11 Results
 published: null
 column_slug: null

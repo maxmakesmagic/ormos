@@ -2,7 +2,6 @@
 id: dz3t4kmz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/07-17-round-5-pairings-2009-us-national-championship
 title: 'Round 5 Pairings: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: event-coverage

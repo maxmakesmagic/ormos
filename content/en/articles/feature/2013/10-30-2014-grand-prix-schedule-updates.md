@@ -2,7 +2,6 @@
 id: jsyb5zpx
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-30-2014-grand-prix-schedule-updates
 title: 2014 Grand Prix Schedule Updates
 published: '2013-10-30'
 column_slug: feature

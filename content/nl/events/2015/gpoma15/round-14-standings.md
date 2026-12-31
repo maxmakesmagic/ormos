@@ -2,7 +2,6 @@
 id: p847fvv6
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-01-11'
 column_slug: null

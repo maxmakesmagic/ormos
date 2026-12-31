@@ -2,7 +2,6 @@
 id: 19dcyvfe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/11-10-design-seminar-the-10-mental-locks
 title: 'Design Seminar: The 10 Mental Locks'
 published: '2008-11-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: dkdggzm9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-10-magic-goes-rss
 title: Magic Goes RSS
 published: '2005-02-10'
 column_slug: arcana

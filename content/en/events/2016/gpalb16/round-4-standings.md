@@ -2,7 +2,6 @@
 id: ka852t5m
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gcp54t8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-trey-van-cleave-vs-thomas-preyer
 title: 'Quarterfinal Feature Match: Trey Van Cleave vs. Thomas Preyer'
 published: null
 column_slug: event-coverage

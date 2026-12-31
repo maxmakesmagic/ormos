@@ -2,7 +2,6 @@
 id: mhemac38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-kai-budde-vs-gabriel-nassif
 title: 'Finals: Kai Budde vs. Gabriel Nassif'
 published: '2000-01-01'
 column_slug: event-coverage

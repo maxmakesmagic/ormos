@@ -2,7 +2,6 @@
 id: hazkd88h
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

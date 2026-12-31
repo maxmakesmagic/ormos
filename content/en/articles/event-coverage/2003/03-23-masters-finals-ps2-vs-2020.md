@@ -2,7 +2,6 @@
 id: c9q50paj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-masters-finals-ps2-vs-2020
 title: 'Masters Finals: PS2 vs. 2020'
 published: '2003-03-23'
 column_slug: event-coverage

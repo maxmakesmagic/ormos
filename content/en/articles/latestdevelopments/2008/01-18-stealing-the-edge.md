@@ -2,7 +2,6 @@
 id: s01hkvrv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/01-18-stealing-the-edge
 title: Stealing the Edge
 published: '2008-01-18'
 column_slug: latestdevelopments

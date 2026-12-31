@@ -2,7 +2,6 @@
 id: r2cgcrbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-12-video-deck-tech-green-white-hexproof-with-michael-derczo
 title: 'Video Deck Tech: Green White Hexproof with Michael Derczo'
 published: '2013-10-12'
 column_slug: event-coverage

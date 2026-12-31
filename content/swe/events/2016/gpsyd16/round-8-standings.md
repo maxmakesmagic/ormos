@@ -2,7 +2,6 @@
 id: mjkcejzr
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-07-30'
 column_slug: null

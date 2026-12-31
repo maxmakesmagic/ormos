@@ -2,7 +2,6 @@
 id: m2srr1y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-22-trevor-blackwell-usa-vs-pierre-malherbaud-france
 title: 'Round 22: Trevor Blackwell (USA) vs. Pierre Malherbaud (France)'
 published: '2000-01-01'
 column_slug: event-coverage

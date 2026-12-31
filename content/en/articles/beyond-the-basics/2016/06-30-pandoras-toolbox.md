@@ -2,7 +2,6 @@
 id: afcmn6w8
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2016/06-30-pandoras-toolbox
 title: Pandora's Toolbox
 published: '2016-06-30'
 column_slug: beyond-the-basics

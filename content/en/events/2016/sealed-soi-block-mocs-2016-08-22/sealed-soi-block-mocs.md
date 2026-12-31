@@ -2,7 +2,6 @@
 id: 79y3yk6w
 kind: event
 lang: en
-path: /en/events/2016/sealed-soi-block-mocs-2016-08-22/sealed-soi-block-mocs
 title: Sealed SOI Block MOCS
 published: '2016-08-22'
 column_slug: null

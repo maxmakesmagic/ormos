@@ -2,7 +2,6 @@
 id: vxz9nshk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/grand-prix-san-diego
 title: Grand Prix-San Diego
 published: null
 column_slug: event-coverage

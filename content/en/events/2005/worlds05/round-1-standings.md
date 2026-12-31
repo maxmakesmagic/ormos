@@ -2,7 +2,6 @@
 id: 8bd485ba
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

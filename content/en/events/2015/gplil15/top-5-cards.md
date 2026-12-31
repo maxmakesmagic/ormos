@@ -2,7 +2,6 @@
 id: 3e9z152g
 kind: event
 lang: en
-path: /en/events/2015/gplil15/top-5-cards
 title: Top 5 Cards
 published: '2015-07-05'
 column_slug: null

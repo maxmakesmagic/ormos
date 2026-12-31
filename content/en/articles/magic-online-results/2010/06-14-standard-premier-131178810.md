@@ -2,7 +2,6 @@
 id: ktfw391a
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-14-standard-premier-131178810
 title: 'Standard Premier #131178810'
 published: '2010-06-14'
 column_slug: magic-online-results

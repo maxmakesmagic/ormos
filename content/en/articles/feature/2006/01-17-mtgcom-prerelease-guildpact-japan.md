@@ -2,7 +2,6 @@
 id: ca3vn1aq
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-17-mtgcom-prerelease-guildpact-japan
 title: mtgcom_prerelease_guildpact-japan
 published: '2006-01-17'
 column_slug: feature

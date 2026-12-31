@@ -2,7 +2,6 @@
 id: x420w5q1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-05-round-5-results
 title: Round 5 Results
 published: '2005-11-05'
 column_slug: event-coverage

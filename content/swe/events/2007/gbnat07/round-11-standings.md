@@ -2,7 +2,6 @@
 id: k12j4fmb
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

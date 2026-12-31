@@ -2,7 +2,6 @@
 id: rnnwt0py
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/01-19-standard-premier-491052313
 title: 'Standard Premier #491052313'
 published: '2013-01-19'
 column_slug: magic-online-results

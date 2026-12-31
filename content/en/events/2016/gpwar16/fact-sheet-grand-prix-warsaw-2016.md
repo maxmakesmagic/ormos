@@ -2,7 +2,6 @@
 id: vhw8jeax
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/fact-sheet-grand-prix-warsaw-2016
 title: FACT SHEET GRAND PRIX WARSAW 2016
 published: null
 column_slug: null

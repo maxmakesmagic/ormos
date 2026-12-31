@@ -2,7 +2,6 @@
 id: mqvqk38n
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/drafting-with-martin-juza
 title: DRAFTING WITH MARTIN JŮZA
 published: '2014-11-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z5mharyk
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/bubble-match-roundup
 title: BUBBLE MATCH ROUNDUP
 published: '2014-10-25'
 column_slug: null

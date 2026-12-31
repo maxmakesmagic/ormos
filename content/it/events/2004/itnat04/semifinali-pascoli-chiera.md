@@ -2,7 +2,6 @@
 id: 5qm5d12p
 kind: event
 lang: it
-path: /it/events/2004/itnat04/semifinali-pascoli-chiera
 title: 'Semifinali: Pascoli - Chiera'
 published: null
 column_slug: null

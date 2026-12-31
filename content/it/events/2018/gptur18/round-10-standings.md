@@ -2,7 +2,6 @@
 id: cq0cjhyc
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-10-standings
 title: Round 10 Standings
 published: '2018-07-26'
 column_slug: null

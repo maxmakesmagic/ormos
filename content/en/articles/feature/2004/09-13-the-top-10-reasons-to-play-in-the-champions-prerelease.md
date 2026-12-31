@@ -2,7 +2,6 @@
 id: qs4ednk4
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-13-the-top-10-reasons-to-play-in-the-champions-prerelease
 title: The Top 10 Reasons to Play in the Champions Prerelease!
 published: '2004-09-13'
 column_slug: feature

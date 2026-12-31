@@ -2,7 +2,6 @@
 id: 86rxyekn
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-86rxyekn
 title: Grand Prix Trial Winning Decklists
 published: 2016-06-11
 event_code: null

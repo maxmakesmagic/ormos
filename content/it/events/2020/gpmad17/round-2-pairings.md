@@ -2,7 +2,6 @@
 id: vs8037c8
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-12-09'
 column_slug: null

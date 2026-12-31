@@ -2,7 +2,6 @@
 id: q0ha5224
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-01-07'
 column_slug: null

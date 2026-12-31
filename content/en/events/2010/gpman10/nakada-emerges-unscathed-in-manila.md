@@ -2,7 +2,6 @@
 id: y7j0nfhe
 kind: event
 lang: en
-path: /en/events/2010/gpman10/nakada-emerges-unscathed-in-manila
 title: Nakada Emerges Unscathed in Manila
 published: '2010-06-13'
 column_slug: null

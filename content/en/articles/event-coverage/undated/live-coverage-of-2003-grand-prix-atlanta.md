@@ -2,7 +2,6 @@
 id: ep0q9nhm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-atlanta
 title: Live Coverage of 2003 Grand Prix Atlanta
 published: null
 column_slug: event-coverage

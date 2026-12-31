@@ -2,7 +2,6 @@
 id: vv498nd4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/05-03-vorthos-visits-a-travel-agent
 title: Vorthos Visits a Travel Agent
 published: '2007-05-03'
 column_slug: savortheflavor

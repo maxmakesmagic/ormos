@@ -2,7 +2,6 @@
 id: bmev4f95
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

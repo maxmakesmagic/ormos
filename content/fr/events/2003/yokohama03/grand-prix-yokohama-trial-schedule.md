@@ -2,7 +2,6 @@
 id: 0fza5cx7
 kind: event
 lang: fr
-path: /fr/events/2003/yokohama03/grand-prix-yokohama-trial-schedule
 title: Grand Prix - Yokohama Trial Schedule
 published: null
 column_slug: null

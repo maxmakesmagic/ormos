@@ -2,7 +2,6 @@
 id: 773fce9b
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-3-pairings-blue-bracket
 title: Grand Prix Manchester Round 3 Pairings Blue Bracket
 published: '2012-04-21'
 column_slug: null

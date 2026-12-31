@@ -2,7 +2,6 @@
 id: 1n5k0031
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-14-results
 title: Round 14 Results
 published: '2018-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mevhn1b2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/06-21-hibernation-or-no
 title: Hibernation or No?
 published: '2002-06-21'
 column_slug: latestdevelopments

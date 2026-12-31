@@ -2,7 +2,6 @@
 id: 1abrnncg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-4-neck-and-neck
 title: 'Round 4: Neck and Neck'
 published: '2013-08-02'
 column_slug: event-coverage

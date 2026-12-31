@@ -2,7 +2,6 @@
 id: xsfaftvb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-20-a-twist-in-the-maze-2
 title: A Twist in the Maze
 published: '2014-01-20'
 column_slug: daily-deck

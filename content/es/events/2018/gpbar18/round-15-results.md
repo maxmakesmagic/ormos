@@ -2,7 +2,6 @@
 id: 0w17830g
 kind: event
 lang: es
-path: /es/events/2018/gpbar18/round-15-results
 title: Round 15 Results
 published: '2018-06-29'
 column_slug: null

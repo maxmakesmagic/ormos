@@ -2,7 +2,6 @@
 id: 85k7j8jp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-10-05'
 column_slug: null

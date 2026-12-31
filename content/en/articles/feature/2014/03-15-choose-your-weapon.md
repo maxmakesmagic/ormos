@@ -2,7 +2,6 @@
 id: 2ygck7m9
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-choose-your-weapon
 title: CHOOSE YOUR WEAPON...
 published: '2014-03-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t8h8jdxc
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-19-plus-one-spellcasting-spirits-and-spooky-decklists
 title: Plus One, Spellcasting, Spirits, and Spooky Decklists
 published: '2020-06-19'
 column_slug: feature

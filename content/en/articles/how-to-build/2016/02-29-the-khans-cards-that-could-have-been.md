@@ -2,7 +2,6 @@
 id: 1pr3j3vb
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/02-29-the-khans-cards-that-could-have-been
 title: The Khans Cards That Could Have Been
 published: '2016-02-29'
 column_slug: how-to-build

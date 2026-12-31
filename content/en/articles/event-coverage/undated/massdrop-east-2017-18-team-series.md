@@ -2,7 +2,6 @@
 id: 2g5cwqd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/massdrop-east-2017-18-team-series
 title: Massdrop East | 2017-18 Team Series
 published: null
 column_slug: event-coverage

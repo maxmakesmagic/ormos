@@ -2,7 +2,6 @@
 id: mky9shw4
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-3-results-blue-bracket
 title: 'Grand-Prix Hanover: Round 3 Results (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 51bcnyvj
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/standard-singleton-formats-gameplay-game-info
 title: STANDARD SINGLETON - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: magiconline

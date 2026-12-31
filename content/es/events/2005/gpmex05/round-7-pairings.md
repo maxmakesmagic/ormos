@@ -2,7 +2,6 @@
 id: ma2prsrn
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

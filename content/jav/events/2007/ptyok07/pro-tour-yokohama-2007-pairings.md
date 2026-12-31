@@ -2,7 +2,6 @@
 id: 6hjcfytm
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/pro-tour-yokohama-2007-pairings
 title: PRO TOUR YOKOHAMA 2007 PAIRINGS
 published: '2007-04-22'
 column_slug: null

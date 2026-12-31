@@ -2,7 +2,6 @@
 id: 5zacss3a
 kind: event
 lang: en
-path: /en/events/2002/gprei02/quarterfinals-alex-mack-vs-christoph-lippert
 title: 'Quarterfinals: Alex Mack vs. Christoph Lippert'
 published: null
 column_slug: null

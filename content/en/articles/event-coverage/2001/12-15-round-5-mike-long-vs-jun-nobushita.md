@@ -2,7 +2,6 @@
 id: tcqg8pr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-5-mike-long-vs-jun-nobushita
 title: 'Round 5: Mike Long vs. Jun Nobushita'
 published: '2001-12-15'
 column_slug: event-coverage

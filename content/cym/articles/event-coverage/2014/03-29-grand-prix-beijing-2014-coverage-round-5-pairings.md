@@ -2,7 +2,6 @@
 id: 89bvee2g
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2014/03-29-grand-prix-beijing-2014-coverage-round-5-pairings
 title: Grand Prix Beijing 2014 Coverage Round 5 Pairings
 published: '2014-03-29'
 column_slug: event-coverage

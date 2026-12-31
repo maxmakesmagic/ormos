@@ -2,7 +2,6 @@
 id: 6s619n9f
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-23-prismatic
 title: Prismatic
 published: '2009-02-23'
 column_slug: feature

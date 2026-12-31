@@ -2,7 +2,6 @@
 id: zzd3tz9m
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

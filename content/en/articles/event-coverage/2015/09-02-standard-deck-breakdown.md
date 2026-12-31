@@ -2,7 +2,6 @@
 id: zen7cvwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-standard-deck-breakdown
 title: Standard Deck Breakdown
 published: '2015-09-02'
 column_slug: event-coverage

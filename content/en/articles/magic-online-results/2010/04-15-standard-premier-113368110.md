@@ -2,7 +2,6 @@
 id: 1dgbcpre
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-15-standard-premier-113368110
 title: 'Standard Premier #113368110'
 published: '2010-04-15'
 column_slug: magic-online-results

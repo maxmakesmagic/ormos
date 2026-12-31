@@ -2,7 +2,6 @@
 id: bzfjbnqx
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-guardian-games-portland-oregon
 title: 'Worldwake Game Day: Guardian Games, Portland, Oregon'
 published: null
 column_slug: null

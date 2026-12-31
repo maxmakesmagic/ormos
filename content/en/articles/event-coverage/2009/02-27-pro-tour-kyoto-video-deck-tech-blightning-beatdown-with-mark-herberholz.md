@@ -2,7 +2,6 @@
 id: emx7bprc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-pro-tour-kyoto-video-deck-tech-blightning-beatdown-with-mark-herberholz
 title: 'Pro Tour-Kyoto Video Deck Tech: Blightning Beatdown with Mark Herberholz'
 published: '2009-02-27'
 column_slug: event-coverage

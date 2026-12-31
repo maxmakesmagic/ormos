@@ -2,7 +2,6 @@
 id: aaqfazc8
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/07-27-the-promised-end
 title: The Promised End
 published: '2016-07-27'
 column_slug: magic-story

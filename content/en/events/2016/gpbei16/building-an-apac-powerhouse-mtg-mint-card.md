@@ -2,7 +2,6 @@
 id: 31yrmnc4
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/building-an-apac-powerhouse-mtg-mint-card
 title: 'Building An APAC Powerhouse: MTG Mint Card'
 published: '2016-04-16'
 column_slug: null

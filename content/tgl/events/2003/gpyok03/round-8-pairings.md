@@ -2,7 +2,6 @@
 id: xtmqef74
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

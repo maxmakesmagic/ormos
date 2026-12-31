@@ -2,7 +2,6 @@
 id: z1p8hy6y
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-14-standings
 title: Grand Prix Orlando Round 14 Standings
 published: '2012-01-14'
 column_slug: null

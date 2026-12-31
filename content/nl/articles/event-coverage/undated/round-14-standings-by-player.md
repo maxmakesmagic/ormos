@@ -2,7 +2,6 @@
 id: m8cn3jq9
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-14-standings-by-player
 title: Round 14 Standings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: byqmkqyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-regionals-advice-from-the-pros
 title: Regionals Advice from the Pros
 published: '2003-05-02'
 column_slug: event-coverage

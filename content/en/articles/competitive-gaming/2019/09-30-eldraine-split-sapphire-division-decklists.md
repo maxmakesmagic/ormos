@@ -2,7 +2,6 @@
 id: 26qw4z33
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/09-30-eldraine-split-sapphire-division-decklists
 title: Eldraine Split Sapphire Division Decklists
 published: '2019-09-30'
 column_slug: competitive-gaming

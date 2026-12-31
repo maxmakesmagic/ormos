@@ -2,7 +2,6 @@
 id: hcbgttev
 kind: event
 lang: de
-path: /de/events/2007/strasborg07-trials/grand-prixstrasborg
 title: Grand Prix–Strasborg
 published: null
 column_slug: null

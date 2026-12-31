@@ -2,7 +2,6 @@
 id: p2qm05nj
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-03-core-set-2020-oracle-changes
 title: Core Set 2020 Oracle Changes
 published: '2019-07-03'
 column_slug: feature

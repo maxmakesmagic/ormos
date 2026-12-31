@@ -2,7 +2,6 @@
 id: 5vy7kg2h
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/vs-4
 title: '準々決勝: 大礒 正嗣 vs. 田代 義明'
 published: null
 column_slug: null

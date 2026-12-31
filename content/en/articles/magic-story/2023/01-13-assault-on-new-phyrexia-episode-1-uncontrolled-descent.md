@@ -2,7 +2,6 @@
 id: v7r74wf0
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-13-assault-on-new-phyrexia-episode-1-uncontrolled-descent
 title: 'Assault on New Phyrexia | Episode 1: Uncontrolled Descent'
 published: '2023-01-13'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 3f7ntca1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-04-italian-rug
 title: Italian RUG
 published: '2012-04-04'
 column_slug: daily-deck

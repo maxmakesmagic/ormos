@@ -2,7 +2,6 @@
 id: gnmk4v5b
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/photo-coverage-2
 title: Photo Coverage
 published: null
 column_slug: null

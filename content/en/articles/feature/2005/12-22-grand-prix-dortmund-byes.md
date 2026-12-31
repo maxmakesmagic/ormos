@@ -2,7 +2,6 @@
 id: 5rke5x9h
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-22-grand-prix-dortmund-byes
 title: Grand Prix Dortmund Byes
 published: '2005-12-22'
 column_slug: feature

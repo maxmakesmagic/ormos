@@ -2,7 +2,6 @@
 id: 029b819n
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-23-grand-prix-yokohama-2013-trials
 title: Grand Prix Yokohama 2013 Trials
 published: '2012-10-23'
 column_slug: feature

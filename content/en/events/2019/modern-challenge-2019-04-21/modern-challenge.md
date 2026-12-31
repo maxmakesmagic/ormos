@@ -2,7 +2,6 @@
 id: dkwvcabt
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-04-21/modern-challenge
 title: Modern Challenge
 published: '2019-04-21'
 column_slug: null

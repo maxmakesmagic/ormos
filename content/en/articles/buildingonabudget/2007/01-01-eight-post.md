@@ -2,7 +2,6 @@
 id: 5yn894g7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/01-01-eight-post
 title: Eight-Post
 published: '2007-01-01'
 column_slug: buildingonabudget

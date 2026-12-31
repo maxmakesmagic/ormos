@@ -2,7 +2,6 @@
 id: fbpxt6zj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/05-13-through-the-riftstone
 title: Through the Riftstone
 published: '2002-05-13'
 column_slug: makingmagic

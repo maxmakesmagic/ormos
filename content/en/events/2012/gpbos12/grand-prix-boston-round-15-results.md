@@ -2,7 +2,6 @@
 id: 6w2rqdr9
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-15-results
 title: Grand Prix Boston Round 15 Results
 published: '2012-08-26'
 column_slug: null

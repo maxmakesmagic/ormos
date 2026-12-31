@@ -2,7 +2,6 @@
 id: 2z9hr1q7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-31-magic-online-beta-collection
 title: 'Magic Online: Beta Collection'
 published: '2012-10-31'
 column_slug: makingmagic

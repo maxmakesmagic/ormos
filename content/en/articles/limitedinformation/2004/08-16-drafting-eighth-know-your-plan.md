@@ -2,7 +2,6 @@
 id: 7j8rb3yp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/08-16-drafting-eighth-know-your-plan
 title: 'Drafting Eighth: Know Your Plan'
 published: '2004-08-16'
 column_slug: limitedinformation

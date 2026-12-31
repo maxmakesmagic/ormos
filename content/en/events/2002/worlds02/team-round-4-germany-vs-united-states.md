@@ -2,7 +2,6 @@
 id: 1bpxswrf
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-4-germany-vs-united-states
 title: 'Team Round 4: Germany vs. United States'
 published: null
 column_slug: null

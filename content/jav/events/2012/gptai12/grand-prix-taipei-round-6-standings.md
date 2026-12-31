@@ -2,7 +2,6 @@
 id: bk5rree8
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-6-standings
 title: Grand Prix Taipei Round 6 Standings
 published: '2012-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ztzxg915
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-ztzxg915
 title: TOP 16 DECKLISTS
 published: 2014-11-16
 event_code: null

@@ -2,7 +2,6 @@
 id: wptqth5y
 kind: event
 lang: fr
-path: /fr/events/2007/gpams07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

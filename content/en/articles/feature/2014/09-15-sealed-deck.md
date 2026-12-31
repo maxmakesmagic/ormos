@@ -2,7 +2,6 @@
 id: 23cmgtq8
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-15-sealed-deck
 title: Sealed Deck
 published: '2014-09-15'
 column_slug: feature

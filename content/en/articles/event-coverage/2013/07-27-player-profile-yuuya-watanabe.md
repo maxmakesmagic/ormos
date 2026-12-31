@@ -2,7 +2,6 @@
 id: xh6ky3gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-yuuya-watanabe
 title: 'Player Profile: Yuuya Watanabe'
 published: '2013-07-27'
 column_slug: event-coverage

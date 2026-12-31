@@ -2,7 +2,6 @@
 id: 2c2b01ay
 kind: event
 lang: en
-path: /en/events/2017/ptaer/single-card-spotlight-winding-constrictor
 title: 'Single Card Spotlight: Winding Constrictor'
 published: '2017-02-04'
 column_slug: null

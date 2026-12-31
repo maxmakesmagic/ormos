@@ -2,7 +2,6 @@
 id: yph8yc1r
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-12-innistrad-prerelease-primer
 title: Innistrad Prerelease Primer
 published: '2011-09-12'
 column_slug: feature

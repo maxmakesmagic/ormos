@@ -2,7 +2,6 @@
 id: 54n2jdf6
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-10-10'
 column_slug: null

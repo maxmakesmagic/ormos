@@ -2,7 +2,6 @@
 id: 7bsfgmra
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-26-round-14-results
 title: Round 14 Results
 published: '2015-10-26'
 column_slug: event-coverage

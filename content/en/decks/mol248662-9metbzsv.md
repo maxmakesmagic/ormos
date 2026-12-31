@@ -2,7 +2,6 @@
 id: 9metbzsv
 kind: deck
 lang: en
-path: /en/decks/mol248662-9metbzsv
 title: Magic Online Premier Event Top 8 Decklists (mol248662)
 published: null
 event_code: null

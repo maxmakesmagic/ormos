@@ -2,7 +2,6 @@
 id: ez3ec6km
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/11-22-short-comings-and-goings-2
 title: Short Comings And Goings
 published: '2005-11-22'
 column_slug: seriousfun

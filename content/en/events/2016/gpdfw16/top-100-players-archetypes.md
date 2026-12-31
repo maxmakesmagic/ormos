@@ -2,7 +2,6 @@
 id: p5ecbecv
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/top-100-players-archetypes
 title: Top 100 Players’ Archetypes
 published: '2016-11-06'
 column_slug: null

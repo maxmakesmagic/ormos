@@ -2,7 +2,6 @@
 id: 2p233m2v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/03-13-topical-blend-2a-celebrating-larry
 title: 'Topical Blend #2a - Celebrating Larry'
 published: '2006-03-13'
 column_slug: makingmagic

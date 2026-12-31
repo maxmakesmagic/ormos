@@ -2,7 +2,6 @@
 id: hxe0bh9m
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-9-pictures
 title: Pro Tour-New York 2000 Round 9 Pictures
 published: '2000-01-01'
 column_slug: feature

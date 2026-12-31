@@ -2,7 +2,6 @@
 id: zzjv6cm5
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-2-results
 title: Pro Tour–San Juan Round 2 Results
 published: '2010-05-28'
 column_slug: null

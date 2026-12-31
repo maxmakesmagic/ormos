@@ -2,7 +2,6 @@
 id: 6yftj1mg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-16-day-1-grand-prix-washington-d-c-coverage
 title: Day 1 Grand Prix Washington D.C. Coverage
 published: '2013-11-16'
 column_slug: event-coverage

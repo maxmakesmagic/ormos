@@ -2,7 +2,6 @@
 id: hpdc8yer
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-06-28/modern-daily
 title: Modern Daily
 published: '2014-06-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p9hpq56q
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-11
 title: Round 11
 published: '2009-02-28'
 column_slug: null

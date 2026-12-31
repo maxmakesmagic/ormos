@@ -2,7 +2,6 @@
 id: whd3q6j5
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-10-28'
 column_slug: null

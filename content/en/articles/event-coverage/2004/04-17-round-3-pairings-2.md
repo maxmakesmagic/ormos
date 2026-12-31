@@ -2,7 +2,6 @@
 id: 35s1gxab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-3-pairings-2
 title: Round 3 Pairings
 published: '2004-04-17'
 column_slug: event-coverage

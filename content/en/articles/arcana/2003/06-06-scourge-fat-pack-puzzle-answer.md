@@ -2,7 +2,6 @@
 id: 6t61cn5e
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-06-scourge-fat-pack-puzzle-answer
 title: Scourge Fat Pack puzzle answer
 published: '2003-06-06'
 column_slug: arcana

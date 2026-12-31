@@ -2,7 +2,6 @@
 id: 26sc3nqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-13-2011-grand-prix-san-diego-day-two-coverage
 title: 2011 Grand Prix San Diego Day Two Coverage
 published: '2011-11-13'
 column_slug: event-coverage

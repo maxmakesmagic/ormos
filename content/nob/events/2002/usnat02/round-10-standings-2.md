@@ -2,7 +2,6 @@
 id: 7qxpp96c
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-10-standings-2
 title: Round 10 Standings
 published: null
 column_slug: null

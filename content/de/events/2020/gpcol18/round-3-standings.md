@@ -2,7 +2,6 @@
 id: h6z31b1m
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-3-standings
 title: Round 3 Standings
 published: '2018-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g4qanx9e
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k7048kpq
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-4-results-green-bracket
 title: Grand Prix Lille Round 4 Results Green Bracket
 published: '2012-03-03'
 column_slug: null

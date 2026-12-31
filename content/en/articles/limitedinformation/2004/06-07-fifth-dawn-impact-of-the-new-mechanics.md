@@ -2,7 +2,6 @@
 id: kqvw6bkz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/06-07-fifth-dawn-impact-of-the-new-mechanics
 title: 'Fifth Dawn: Impact of the New Mechanics'
 published: '2004-06-07'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: wckqkx97
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-12-john-larkin-vs-cole-swannack
 title: 'ラウンド 12: John Larkin vs. Cole Swannack'
 published: '2002-08-15'
 column_slug: event-coverage

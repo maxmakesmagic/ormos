@@ -2,7 +2,6 @@
 id: r2ynff38
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-8-results
 title: Round 8 Results
 published: '2004-02-21'
 column_slug: event-coverage

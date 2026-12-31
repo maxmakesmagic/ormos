@@ -2,7 +2,6 @@
 id: 4gvppyc3
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-10-09'
 column_slug: null

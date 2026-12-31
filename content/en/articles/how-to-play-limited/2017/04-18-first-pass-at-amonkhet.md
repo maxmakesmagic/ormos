@@ -2,7 +2,6 @@
 id: rpbfxzhr
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/04-18-first-pass-at-amonkhet
 title: First Pass at Amonkhet
 published: '2017-04-18'
 column_slug: how-to-play-limited

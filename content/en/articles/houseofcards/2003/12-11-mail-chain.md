@@ -2,7 +2,6 @@
 id: m5wp0chf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/12-11-mail-chain
 title: Mail Chain
 published: '2003-12-11'
 column_slug: houseofcards

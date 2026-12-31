@@ -2,7 +2,6 @@
 id: 28kpqgc0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/01-27-dark-comprehension
 title: Dark Comprehension
 published: '2012-01-27'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: m519fzh8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-11-23'
 column_slug: event-coverage

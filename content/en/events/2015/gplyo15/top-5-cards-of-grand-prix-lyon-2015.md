@@ -2,7 +2,6 @@
 id: r3d1f5h2
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/top-5-cards-of-grand-prix-lyon-2015
 title: Top 5 Cards of Grand Prix Lyon 2015
 published: '2015-11-01'
 column_slug: null

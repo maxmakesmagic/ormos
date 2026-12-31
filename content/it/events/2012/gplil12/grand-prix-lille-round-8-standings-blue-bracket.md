@@ -2,7 +2,6 @@
 id: 8en9hy9t
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-8-standings-blue-bracket
 title: Grand Prix Lille Round 8 Standings Blue Bracket
 published: '2012-03-03'
 column_slug: null

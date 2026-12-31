@@ -2,7 +2,6 @@
 id: ae1x29g4
 kind: event
 lang: en
-path: /en/events/2013/gpant13/dickmann-unleashes-twins-in-antwerp
 title: Dickmann Unleashes Twins in Antwerp!
 published: '2013-10-27'
 column_slug: null

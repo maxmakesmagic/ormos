@@ -2,7 +2,6 @@
 id: ny846shz
 kind: deck
 lang: en
-path: /en/decks/grand-prix-seattle-2018-standard-top-8-decklists-ny846shz
 title: Grand Prix Seattle 2018 Standard Top 8 Decklists
 published: 2018-04-09
 event_code: null

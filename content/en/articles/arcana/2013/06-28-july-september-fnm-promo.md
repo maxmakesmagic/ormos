@@ -2,7 +2,6 @@
 id: 4nzq83tm
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-28-july-september-fnm-promo
 title: July - September FNM Promo
 published: '2013-06-28'
 column_slug: arcana

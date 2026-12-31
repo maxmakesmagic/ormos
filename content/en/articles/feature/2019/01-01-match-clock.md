@@ -2,7 +2,6 @@
 id: rtsgy5nc
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-01-match-clock
 title: Match Clock
 published: '2019-01-01'
 column_slug: feature

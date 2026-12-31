@@ -2,7 +2,6 @@
 id: wd8ypykr
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-12-09'
 column_slug: null

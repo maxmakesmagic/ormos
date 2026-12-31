@@ -2,7 +2,6 @@
 id: 9y9e8grh
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-17-magic-online-avatar-art
 title: Magic Online Avatar Art
 published: '2012-05-17'
 column_slug: arcana

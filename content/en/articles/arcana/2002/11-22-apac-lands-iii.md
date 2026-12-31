@@ -2,7 +2,6 @@
 id: dtm1e8az
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-22-apac-lands-iii
 title: APAC Lands III
 published: '2002-11-22'
 column_slug: arcana

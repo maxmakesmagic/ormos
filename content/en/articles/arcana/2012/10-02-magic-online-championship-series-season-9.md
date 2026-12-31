@@ -2,7 +2,6 @@
 id: 2fr3acrm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-02-magic-online-championship-series-season-9
 title: Magic Online Championship Series Season 9
 published: '2012-10-02'
 column_slug: arcana

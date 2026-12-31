@@ -2,7 +2,6 @@
 id: 4emdw025
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: npv8carx
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

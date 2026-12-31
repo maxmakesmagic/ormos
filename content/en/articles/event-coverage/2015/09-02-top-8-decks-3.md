@@ -2,7 +2,6 @@
 id: cn4rh14p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-decks-3
 title: Top 8 Decks
 published: '2015-09-02'
 column_slug: event-coverage

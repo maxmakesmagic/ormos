@@ -2,7 +2,6 @@
 id: 1q9v6xf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-round-4-running-out-of-time
 title: 'Round 4: Running Out of Time'
 published: '2013-02-15'
 column_slug: event-coverage

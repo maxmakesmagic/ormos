@@ -2,7 +2,6 @@
 id: z5rtqwza
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

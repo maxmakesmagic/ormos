@@ -2,7 +2,6 @@
 id: syf3zfa1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-ryan-fuller-vs-dave-humpherys
 title: 'Round 2 Feature Match: Ryan Fuller vs. Dave Humpherys'
 published: '2000-01-01'
 column_slug: event-coverage

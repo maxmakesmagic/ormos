@@ -2,7 +2,6 @@
 id: e8k8vab5
 kind: event
 lang: en
-path: /en/events/2016/gpny16/mono-blue-control-with-adrian-sullivan
 title: Mono-Blue Control with Adrian Sullivan
 published: '2016-05-07'
 column_slug: null

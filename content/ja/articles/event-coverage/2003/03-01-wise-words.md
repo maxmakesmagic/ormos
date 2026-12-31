@@ -2,7 +2,6 @@
 id: bkejr4mn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-01-wise-words
 title: 'Wise Words: 人間だから間違える'
 published: '2003-03-01'
 column_slug: event-coverage

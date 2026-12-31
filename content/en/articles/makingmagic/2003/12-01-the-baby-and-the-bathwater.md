@@ -2,7 +2,6 @@
 id: hrm76d7z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/12-01-the-baby-and-the-bathwater
 title: The Baby and the Bathwater
 published: '2003-12-01'
 column_slug: makingmagic

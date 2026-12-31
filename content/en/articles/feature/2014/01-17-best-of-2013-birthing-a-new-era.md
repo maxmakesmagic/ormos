@@ -2,7 +2,6 @@
 id: pz3g2fca
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-17-best-of-2013-birthing-a-new-era
 title: 'Best of 2013: Birthing a New Era'
 published: '2014-01-17'
 column_slug: feature

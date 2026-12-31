@@ -2,7 +2,6 @@
 id: ve9pp072
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-10-23'
 column_slug: null

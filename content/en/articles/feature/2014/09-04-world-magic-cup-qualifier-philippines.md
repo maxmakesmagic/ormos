@@ -2,7 +2,6 @@
 id: wrc6kmzn
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-04-world-magic-cup-qualifier-philippines
 title: World Magic Cup Qualifier Philippines
 published: '2014-09-04'
 column_slug: feature

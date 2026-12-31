@@ -2,7 +2,6 @@
 id: r7p85yy1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-quarterfinals-tobias-henke-vs-xuan-phi-nguyen
 title: 'Quarterfinals: Tobias Henke vs. Xuan-Phi Nguyen'
 published: '2004-05-30'
 column_slug: event-coverage

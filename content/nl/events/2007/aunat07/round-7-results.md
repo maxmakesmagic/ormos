@@ -2,7 +2,6 @@
 id: g6efb8ak
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

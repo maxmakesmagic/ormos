@@ -2,7 +2,6 @@
 id: dhytmyrj
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-12-fuel-for-the-fire-part-ii
 title: Fuel for the Fire Part II
 published: '2008-11-12'
 column_slug: feature

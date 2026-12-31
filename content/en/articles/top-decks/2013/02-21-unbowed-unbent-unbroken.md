@@ -2,7 +2,6 @@
 id: mn5aqmy0
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/02-21-unbowed-unbent-unbroken
 title: Unbowed, Unbent, Unbroken
 published: '2013-02-21'
 column_slug: top-decks

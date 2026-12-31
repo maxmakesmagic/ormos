@@ -2,7 +2,6 @@
 id: bpp5csmn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-round-12-feature-match-nicolai-herzog-vs-gary-wise
 title: 'Round 12 Feature Match: Nicolai Herzog vs. Gary Wise'
 published: '2004-05-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1fyz6edb
 kind: event
 lang: en
-path: /en/events/2007/usnat07/quarterfinals-you-mean-he-can-attack-too
 title: 'Quarterfinals: You Mean He Can Attack, Too?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8w4d1zm7
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-09-jund-discard
 title: Jund Discard
 published: '2009-11-09'
 column_slug: feature

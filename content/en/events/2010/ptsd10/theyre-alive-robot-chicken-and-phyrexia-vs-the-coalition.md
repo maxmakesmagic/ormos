@@ -2,7 +2,6 @@
 id: ny6en231
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/theyre-alive-robot-chicken-and-phyrexia-vs-the-coalition
 title: They’re Alive! – Robot Chicken and Phyrexia vs. the Coalition
 published: '2010-02-20'
 column_slug: null

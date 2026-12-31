@@ -2,7 +2,6 @@
 id: m2f7swhb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-02-turning-ten
 title: Turning Ten
 published: '2012-01-02'
 column_slug: makingmagic

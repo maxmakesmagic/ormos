@@ -2,7 +2,6 @@
 id: hrsg7qz4
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-10-standings-by-score
 title: Round 10 Standings (By Score)
 published: '2000-10-29'
 column_slug: event-coverage

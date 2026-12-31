@@ -2,7 +2,6 @@
 id: h3kw0y75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-results-by-table
 title: Round 7 Results by Table
 published: '2015-12-18'
 column_slug: event-coverage

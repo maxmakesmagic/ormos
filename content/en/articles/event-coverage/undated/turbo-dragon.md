@@ -2,7 +2,6 @@
 id: h17gz8nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/turbo-dragon
 title: Turbo-Dragon!
 published: null
 column_slug: event-coverage

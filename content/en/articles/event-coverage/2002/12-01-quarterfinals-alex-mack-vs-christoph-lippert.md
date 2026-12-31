@@ -2,7 +2,6 @@
 id: bxeh0jqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-quarterfinals-alex-mack-vs-christoph-lippert
 title: 'Quarterfinals: Alex Mack vs. Christoph Lippert'
 published: '2002-12-01'
 column_slug: event-coverage

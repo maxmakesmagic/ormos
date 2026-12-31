@@ -2,7 +2,6 @@
 id: x5q6rsws
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

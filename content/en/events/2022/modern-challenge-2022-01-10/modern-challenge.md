@@ -2,7 +2,6 @@
 id: nb589r96
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-01-10/modern-challenge
 title: Modern Challenge
 published: '2022-01-10'
 column_slug: null

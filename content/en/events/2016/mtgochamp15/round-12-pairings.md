@@ -2,7 +2,6 @@
 id: t99p7gen
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-05-14'
 column_slug: null

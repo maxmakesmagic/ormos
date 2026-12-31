@@ -2,7 +2,6 @@
 id: 3csr4t8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-20-2009-grand-prix-singapore-day-1-blog-archive
 title: '2009 Grand Prix Singapore: Day 1 Blog Archive'
 published: '2009-03-20'
 column_slug: event-coverage

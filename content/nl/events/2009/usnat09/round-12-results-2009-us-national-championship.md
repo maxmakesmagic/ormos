@@ -2,7 +2,6 @@
 id: d48h61ae
 kind: event
 lang: nl
-path: /nl/events/2009/usnat09/round-12-results-2009-us-national-championship
 title: 'Round 12 Results: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02a213js
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

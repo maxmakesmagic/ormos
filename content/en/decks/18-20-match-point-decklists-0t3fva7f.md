@@ -2,7 +2,6 @@
 id: 0t3fva7f
 kind: deck
 lang: en
-path: /en/decks/18-20-match-point-decklists-0t3fva7f
 title: 18-20 Match Point Decklists
 published: 2019-02-24
 event_code: null

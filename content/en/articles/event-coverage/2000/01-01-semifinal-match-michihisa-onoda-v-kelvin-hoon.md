@@ -2,7 +2,6 @@
 id: d195dd0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-match-michihisa-onoda-v-kelvin-hoon
 title: 'Semifinal Match: Michihisa Onoda v. Kelvin Hoon'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mq2ry7qe
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-4-standings-3
 title: Round 4 Standings
 published: null
 column_slug: event-coverage

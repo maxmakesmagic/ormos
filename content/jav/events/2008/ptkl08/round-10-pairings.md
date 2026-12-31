@@ -2,7 +2,6 @@
 id: 8ch8as38
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d1ft7qan
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

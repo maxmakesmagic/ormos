@@ -2,7 +2,6 @@
 id: tsaas3vb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-feature-match-tom-guevin-vs-trevor-blackwell
 title: Round 5 Feature Match - Tom Guevin vs. Trevor Blackwell
 published: '2000-01-01'
 column_slug: feature

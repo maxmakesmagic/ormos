@@ -2,7 +2,6 @@
 id: md3ban7g
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-10-pairings
 title: Round 10 Pairings
 published: '2004-01-24'
 column_slug: event-coverage

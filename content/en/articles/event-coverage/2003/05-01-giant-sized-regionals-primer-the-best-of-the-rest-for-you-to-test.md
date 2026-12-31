@@ -2,7 +2,6 @@
 id: txcxpv0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-giant-sized-regionals-primer-the-best-of-the-rest-for-you-to-test
 title: 'Giant Sized Regionals Primer: The Best of the Rest for You to Test'
 published: '2003-05-01'
 column_slug: event-coverage

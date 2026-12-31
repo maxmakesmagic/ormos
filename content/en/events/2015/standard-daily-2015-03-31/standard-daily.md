@@ -2,7 +2,6 @@
 id: 2cw1pmgb
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-03-31/standard-daily
 title: Standard Daily
 published: '2015-03-31'
 column_slug: null

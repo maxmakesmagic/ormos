@@ -2,7 +2,6 @@
 id: z8t8np77
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-26-grand-prix-anaheim-trial-schedule
 title: Grand Prix - Anaheim Trial Schedule
 published: '2003-10-26'
 column_slug: feature

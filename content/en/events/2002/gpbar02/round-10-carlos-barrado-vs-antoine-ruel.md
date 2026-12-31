@@ -2,7 +2,6 @@
 id: ygdrhh0j
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-10-carlos-barrado-vs-antoine-ruel
 title: 'Round 10: Carlos Barrado vs. Antoine Ruel'
 published: null
 column_slug: null

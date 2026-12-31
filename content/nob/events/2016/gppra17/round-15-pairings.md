@@ -2,7 +2,6 @@
 id: yn61h82y
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0bmj5tqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-grand-prix-pittsburgh-2000-overview
 title: Grand Prix Pittsburgh 2000 Overview
 published: '2015-12-18'
 column_slug: event-coverage

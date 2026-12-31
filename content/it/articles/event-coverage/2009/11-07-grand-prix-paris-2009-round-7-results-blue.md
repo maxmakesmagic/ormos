@@ -2,7 +2,6 @@
 id: mb4d6ass
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-7-results-blue
 title: 'Grand Prix Paris 2009: Round 7 Results Blue'
 published: '2009-11-07'
 column_slug: event-coverage

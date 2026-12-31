@@ -2,7 +2,6 @@
 id: k9s35852
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2010/10-22-on-the-mirrodin-site-october-16-22
 title: 'On the Mirrodin Site: October 16-22'
 published: '2010-10-22'
 column_slug: on-the-mirrodin-site

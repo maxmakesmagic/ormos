@@ -2,7 +2,6 @@
 id: rh4e6f32
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-7-results
 title: Round 7 Results
 published: '2007-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cqfdc4r7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/02-06-sultai-graveyard-strategies
 title: Sultai Graveyard Strategies
 published: '2015-02-06'
 column_slug: latestdevelopments

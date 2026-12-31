@@ -2,7 +2,6 @@
 id: fre17jd3
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/12-21-time-spiral-block-tpf-sealed-deck-tournament-ii
 title: Time Spiral Block (TPF) Sealed Deck Tournament II
 published: '2009-12-21'
 column_slug: magiconline

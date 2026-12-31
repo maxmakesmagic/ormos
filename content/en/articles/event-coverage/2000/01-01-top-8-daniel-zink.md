@@ -2,7 +2,6 @@
 id: rejxhtr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-daniel-zink
 title: 'Top 8: Daniel Zink'
 published: '2000-01-01'
 column_slug: event-coverage

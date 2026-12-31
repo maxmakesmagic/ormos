@@ -2,7 +2,6 @@
 id: pe92js8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-01-september-2005-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'September 2005 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2005-09-01'
 column_slug: event-coverage

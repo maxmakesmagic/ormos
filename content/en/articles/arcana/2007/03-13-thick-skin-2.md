@@ -2,7 +2,6 @@
 id: f9e5a6g5
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-13-thick-skin-2
 title: Thick Skin
 published: '2007-03-13'
 column_slug: arcana

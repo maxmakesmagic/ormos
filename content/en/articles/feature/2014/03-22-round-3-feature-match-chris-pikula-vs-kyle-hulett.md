@@ -2,7 +2,6 @@
 id: j1n2nx1k
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-3-feature-match-chris-pikula-vs-kyle-hulett
 title: ROUND 3 FEATURE MATCH - CHRIS PIKULA VS. KYLE HULETT
 published: '2014-03-22'
 column_slug: feature

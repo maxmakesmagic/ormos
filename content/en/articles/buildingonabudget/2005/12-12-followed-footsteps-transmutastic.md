@@ -2,7 +2,6 @@
 id: 92g8s2vc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/12-12-followed-footsteps-transmutastic
 title: 'Followed Footsteps: Transmutastic'
 published: '2005-12-12'
 column_slug: buildingonabudget

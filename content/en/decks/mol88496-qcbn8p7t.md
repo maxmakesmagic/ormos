@@ -2,7 +2,6 @@
 id: qcbn8p7t
 kind: deck
 lang: en
-path: /en/decks/mol88496-qcbn8p7t
 title: Magic Online Premiere Event Top 8 Decklists (mol88496)
 published: null
 event_code: null

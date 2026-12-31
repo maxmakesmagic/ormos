@@ -2,7 +2,6 @@
 id: fefeppx3
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-04-magic-online-announcements-november-4-2014
 title: Magic Online Announcements November 4, 2014
 published: '2014-11-04'
 column_slug: magiconline

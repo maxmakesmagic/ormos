@@ -2,7 +2,6 @@
 id: madk1qxn
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-31-unfinished-playtest-cards
 title: Unfinished Playtest Cards
 published: '2010-03-31'
 column_slug: arcana

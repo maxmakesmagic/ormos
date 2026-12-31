@@ -2,7 +2,6 @@
 id: 6smqa4xx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/03-01-putting-your-deck-first
 title: Putting Your Deck First
 published: '2004-03-01'
 column_slug: limitedinformation

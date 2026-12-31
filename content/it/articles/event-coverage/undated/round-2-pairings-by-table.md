@@ -2,7 +2,6 @@
 id: tsqc9g0z
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: null
 column_slug: event-coverage

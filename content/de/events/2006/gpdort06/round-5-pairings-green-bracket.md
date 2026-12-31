@@ -2,7 +2,6 @@
 id: nb1084ce
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-5-pairings-green-bracket
 title: 'Round 5: Pairings (Green Bracket)'
 published: null
 column_slug: null

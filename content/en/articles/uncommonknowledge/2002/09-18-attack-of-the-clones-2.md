@@ -2,7 +2,6 @@
 id: akeeycbh
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/09-18-attack-of-the-clones-2
 title: Attack of the Clones
 published: '2002-09-18'
 column_slug: uncommonknowledge

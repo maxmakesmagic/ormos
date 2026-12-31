@@ -2,7 +2,6 @@
 id: 46sfsakc
 kind: event
 lang: nl
-path: /nl/events/2013/gpcha13/grand-prix-charlotte-green-round-7-results
 title: Grand Prix Charlotte Green Round 7 Results
 published: '2013-02-23'
 column_slug: null

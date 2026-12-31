@@ -2,7 +2,6 @@
 id: x5yzr4p4
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d2174jwg
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-15-modern-masters
 title: Modern Masters
 published: '2012-11-15'
 column_slug: feature

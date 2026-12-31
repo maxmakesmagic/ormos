@@ -2,7 +2,6 @@
 id: 1av866sy
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-13-mirrodin-playtest-cards-iii-strictly-better
 title: 'Mirrodin playtest cards III: Strictly better'
 published: '2003-11-13'
 column_slug: arcana

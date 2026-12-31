@@ -2,7 +2,6 @@
 id: 309qnb8k
 kind: article
 lang: en
-path: /en/articles/mirrodin/2003/11-12-mirrodin-release-date-change
 title: Mirrodin Release Date Change
 published: '2003-11-12'
 column_slug: mirrodin

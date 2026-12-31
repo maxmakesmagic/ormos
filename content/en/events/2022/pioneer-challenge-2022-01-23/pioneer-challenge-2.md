@@ -2,7 +2,6 @@
 id: q31048vm
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-01-23/pioneer-challenge-2
 title: Pioneer Challenge
 published: '2022-01-23'
 column_slug: null

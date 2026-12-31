@@ -2,7 +2,6 @@
 id: zdnjp9jf
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/11-20-level-one-hundred-community
 title: 'Level One Hundred: Community'
 published: '2014-11-20'
 column_slug: command-tower

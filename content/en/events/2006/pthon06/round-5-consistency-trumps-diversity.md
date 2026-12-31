@@ -2,7 +2,6 @@
 id: ecsxzhra
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-5-consistency-trumps-diversity
 title: 'Round 5: Consistency Trumps Diversity'
 published: null
 column_slug: null

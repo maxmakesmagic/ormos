@@ -2,7 +2,6 @@
 id: azsbs6pc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-04-round-13-results
 title: Round 13 Results
 published: '2005-09-04'
 column_slug: event-coverage

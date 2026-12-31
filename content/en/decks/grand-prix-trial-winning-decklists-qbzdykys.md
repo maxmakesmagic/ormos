@@ -2,7 +2,6 @@
 id: qbzdykys
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-qbzdykys
 title: Grand Prix Trial Winning Decklists
 published: 2016-04-30
 event_code: null

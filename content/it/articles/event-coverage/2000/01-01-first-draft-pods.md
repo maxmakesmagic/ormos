@@ -2,7 +2,6 @@
 id: ryrzrfme
 kind: event
 lang: it
-path: /it/articles/event-coverage/2000/01-01-first-draft-pods
 title: First Draft Pods
 published: '2000-01-01'
 column_slug: event-coverage

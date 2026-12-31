@@ -2,7 +2,6 @@
 id: c09gwxc2
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-improve-your-game
 title: Improve your game
 published: '2013-09-17'
 column_slug: feature

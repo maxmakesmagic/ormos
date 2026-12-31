@@ -2,7 +2,6 @@
 id: vpzkkkc3
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-pairings
 title: Grand Prix Charlotte Blue Round 8 Pairings
 published: '2013-02-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3mbp96n5
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

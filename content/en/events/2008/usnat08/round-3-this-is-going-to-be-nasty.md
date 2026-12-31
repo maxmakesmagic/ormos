@@ -2,7 +2,6 @@
 id: bhckvqm1
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-3-this-is-going-to-be-nasty
 title: 'Round 3: "This is going to be nasty."'
 published: null
 column_slug: null

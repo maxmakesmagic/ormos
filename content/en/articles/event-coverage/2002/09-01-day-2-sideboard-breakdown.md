@@ -2,7 +2,6 @@
 id: 32j44p0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-day-2-sideboard-breakdown
 title: Day 2 Sideboard Breakdown
 published: '2002-09-01'
 column_slug: event-coverage

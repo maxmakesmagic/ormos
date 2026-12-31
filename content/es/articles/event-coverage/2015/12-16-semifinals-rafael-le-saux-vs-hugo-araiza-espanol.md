@@ -2,7 +2,6 @@
 id: v9x85eab
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-semifinals-rafael-le-saux-vs-hugo-araiza-espanol
 title: 'Semifinals: Rafael Le-Saux vs. Hugo Araiza (Espanol)'
 published: '2015-12-16'
 column_slug: event-coverage

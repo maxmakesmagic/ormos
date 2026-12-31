@@ -2,7 +2,6 @@
 id: rgy309hp
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-4-pairings
 title: Round 4 Pairings
 published: '2018-08-02'
 column_slug: null

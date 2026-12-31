@@ -2,7 +2,6 @@
 id: 8cd7m5y3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/05-14-multiplayer-concessions
 title: Multiplayer Concessions
 published: '2010-05-14'
 column_slug: uncategorised

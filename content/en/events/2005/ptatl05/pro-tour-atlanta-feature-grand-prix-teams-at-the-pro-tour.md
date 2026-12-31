@@ -2,7 +2,6 @@
 id: jw1j05ka
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-grand-prix-teams-at-the-pro-tour
 title: 'Pro Tour Atlanta Feature: Grand Prix Teams at the Pro Tour'
 published: null
 column_slug: null

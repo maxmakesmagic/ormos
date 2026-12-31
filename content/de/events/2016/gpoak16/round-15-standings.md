@@ -2,7 +2,6 @@
 id: 615xzh8e
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: afve240d
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-round-15-results
 title: ROUND 15 RESULTS
 published: '2014-04-13'
 column_slug: feature

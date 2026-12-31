@@ -2,7 +2,6 @@
 id: 1nf91a36
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/04-02-a-bit-of-a-stretch
 title: A Bit of a Stretch
 published: '2009-04-02'
 column_slug: buildingonabudget

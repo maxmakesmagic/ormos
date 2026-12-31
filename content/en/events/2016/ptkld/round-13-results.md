@@ -2,7 +2,6 @@
 id: cnwa40q6
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-10-04'
 column_slug: null

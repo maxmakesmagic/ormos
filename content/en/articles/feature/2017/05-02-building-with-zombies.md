@@ -2,7 +2,6 @@
 id: 6p3nftvr
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-02-building-with-zombies
 title: Building with Zombies
 published: '2017-05-02'
 column_slug: feature

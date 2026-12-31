@@ -2,7 +2,6 @@
 id: h6y5pyw4
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/deaths-shadow-with-justin-cohen
 title: Death’s Shadow with Justin Cohen
 published: '2016-05-21'
 column_slug: null

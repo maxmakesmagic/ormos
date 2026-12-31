@@ -2,7 +2,6 @@
 id: axf7qtcp
 kind: event
 lang: en
-path: /en/events/2016/ptogw/finals-ivan-floch-colorless-eldrazi-vs-jiachen-tao-blue-red-eldrazi
 title: 'Finals: Ivan Floch (Colorless Eldrazi) vs. Jiachen Tao (Blue-Red Eldrazi)'
 published: '2016-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rv51tc5
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-quarterfinals-insane-comebacks
 title: 'Quarterfinals: Insane Comebacks'
 published: '2013-05-19'
 column_slug: feature

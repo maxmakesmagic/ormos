@@ -2,7 +2,6 @@
 id: 0gdxy2mf
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/12-12-2018-live-video-coverage-schedule
 title: 2018 Live Video Coverage Schedule
 published: '2017-12-12'
 column_slug: organized-play

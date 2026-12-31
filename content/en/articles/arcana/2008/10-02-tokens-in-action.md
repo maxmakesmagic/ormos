@@ -2,7 +2,6 @@
 id: g0kb9tw1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-02-tokens-in-action
 title: Tokens in Action!
 published: '2008-10-02'
 column_slug: arcana

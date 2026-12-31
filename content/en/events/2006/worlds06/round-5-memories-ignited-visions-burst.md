@@ -2,7 +2,6 @@
 id: knsz0y27
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-5-memories-ignited-visions-burst
 title: 'Round 5: Memories Ignited, Visions Burst'
 published: null
 column_slug: null

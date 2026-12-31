@@ -2,7 +2,6 @@
 id: apek8tj1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-final-standings
 title: Final Standings
 published: '2007-09-09'
 column_slug: event-coverage

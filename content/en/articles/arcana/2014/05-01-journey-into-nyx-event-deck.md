@@ -2,7 +2,6 @@
 id: gkkqsqya
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-01-journey-into-nyx-event-deck
 title: Journey into Nyx Event Deck
 published: '2014-05-01'
 column_slug: arcana

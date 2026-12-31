@@ -2,7 +2,6 @@
 id: 01q4gy5f
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-10-2014-world-championship-competitors-nam-sung-wook
 title: '2014 World Championship Competitors: Nam Sung Wook'
 published: '2014-11-10'
 column_slug: feature

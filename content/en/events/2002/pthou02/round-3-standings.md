@@ -2,7 +2,6 @@
 id: 3abq1szg
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

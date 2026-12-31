@@ -2,7 +2,6 @@
 id: sj0fajer
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-sj0fajer
 title: 藤田剛史の秘策
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8rzffak7
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-6-results-by-table
 title: Round 6 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s6rj0gyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-feature-match-kai-budde-germany-vs-arto-hiltunen-finland
 title: 'Round 14 Feature Match: Kai Budde (Germany) vs. Arto Hiltunen (Finland)'
 published: null
 column_slug: event-coverage

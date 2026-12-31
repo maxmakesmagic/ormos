@@ -2,7 +2,6 @@
 id: mvh7ptt7
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/12-01-a-tale-of-two-clone-shells
 title: A Tale of Two Clone Shells
 published: '2010-12-01'
 column_slug: savortheflavor

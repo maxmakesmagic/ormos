@@ -2,7 +2,6 @@
 id: q24rb3bx
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/07-02-scourge-on-constructed
 title: Scourge on Constructed!
 published: '2003-07-02'
 column_slug: learningcurve

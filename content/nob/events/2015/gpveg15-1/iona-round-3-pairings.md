@@ -2,7 +2,6 @@
 id: hfyskk3c
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-1/iona-round-3-pairings
 title: IONA ROUND 3 PAIRINGS
 published: '2015-05-31'
 column_slug: null

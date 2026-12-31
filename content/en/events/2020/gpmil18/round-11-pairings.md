@@ -2,7 +2,6 @@
 id: 9hj41f6s
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-11-15'
 column_slug: null

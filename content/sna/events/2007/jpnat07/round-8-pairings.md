@@ -2,7 +2,6 @@
 id: cp3d92tp
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

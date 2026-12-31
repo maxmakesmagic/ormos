@@ -2,7 +2,6 @@
 id: paymgmy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-15-day-2-coverage-of-grand-prix-moscow
 title: Day 2 Coverage of Grand Prix Moscow
 published: '2014-06-15'
 column_slug: event-coverage

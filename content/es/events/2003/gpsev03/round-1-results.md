@@ -2,7 +2,6 @@
 id: 2d0h79e2
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

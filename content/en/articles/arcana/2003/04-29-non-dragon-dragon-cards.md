@@ -2,7 +2,6 @@
 id: 2njax4aq
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-29-non-dragon-dragon-cards
 title: Non-Dragon Dragon cards
 published: '2003-04-29'
 column_slug: arcana

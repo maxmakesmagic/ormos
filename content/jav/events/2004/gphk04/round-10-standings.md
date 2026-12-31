@@ -2,7 +2,6 @@
 id: 4jxcn93j
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

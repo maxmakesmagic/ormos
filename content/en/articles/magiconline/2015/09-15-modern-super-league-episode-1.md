@@ -2,7 +2,6 @@
 id: rttsznb4
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-15-modern-super-league-episode-1
 title: Modern Super League Episode 1
 published: '2015-09-15'
 column_slug: magiconline

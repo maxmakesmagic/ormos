@@ -2,7 +2,6 @@
 id: 3fcpgwdw
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-26-magic-online-feedback-programthird-survey
 title: Magic Online Feedback Program—Third Survey
 published: '2016-05-26'
 column_slug: magiconline

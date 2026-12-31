@@ -2,7 +2,6 @@
 id: 4f522yxy
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-27-a-dramatic-entrance
 title: A Dramatic Entrance
 published: '2009-02-27'
 column_slug: feature

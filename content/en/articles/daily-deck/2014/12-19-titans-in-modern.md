@@ -2,7 +2,6 @@
 id: 9481nsfs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-19-titans-in-modern
 title: Titans in Modern
 published: '2014-12-19'
 column_slug: daily-deck

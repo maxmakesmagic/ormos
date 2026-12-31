@@ -2,7 +2,6 @@
 id: kbnsj8a5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-final-standings-by-team
 title: Final Standings (By Team)
 published: '2000-01-01'
 column_slug: feature

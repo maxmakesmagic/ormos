@@ -2,7 +2,6 @@
 id: me4p0yz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-15-team-standings
 title: Round 15 Team Standings
 published: '2006-12-01'
 column_slug: event-coverage

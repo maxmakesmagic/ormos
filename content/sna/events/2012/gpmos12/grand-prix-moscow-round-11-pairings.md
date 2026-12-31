@@ -2,7 +2,6 @@
 id: 658dd2tf
 kind: event
 lang: sna
-path: /sna/events/2012/gpmos12/grand-prix-moscow-round-11-pairings
 title: Grand Prix Moscow Round 11 Pairings
 published: '2012-09-16'
 column_slug: null

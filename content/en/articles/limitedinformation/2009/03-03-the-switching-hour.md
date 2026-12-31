@@ -2,7 +2,6 @@
 id: djyrvbpk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/03-03-the-switching-hour
 title: The Switching Hour
 published: '2009-03-03'
 column_slug: limitedinformation

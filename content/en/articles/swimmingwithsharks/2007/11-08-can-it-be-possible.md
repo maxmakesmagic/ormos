@@ -2,7 +2,6 @@
 id: sjczvjk5
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/11-08-can-it-be-possible
 title: Can it Be Possible...?
 published: '2007-11-08'
 column_slug: swimmingwithsharks

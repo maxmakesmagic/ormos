@@ -2,7 +2,6 @@
 id: qsafs2kn
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-24-mouthfuls-ii
 title: Mouthfuls II
 published: '2002-07-24'
 column_slug: arcana

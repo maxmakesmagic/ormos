@@ -2,7 +2,6 @@
 id: kyky0sm1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-1-courtneys-boys-vs-slay-pillage-gerard
 title: 'Draft 1: Courtney''s Boys vs. Slay-Pillage-Gerard'
 published: '2002-09-28'
 column_slug: event-coverage

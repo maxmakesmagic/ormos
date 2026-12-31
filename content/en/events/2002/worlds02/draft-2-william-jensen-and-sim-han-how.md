@@ -2,7 +2,6 @@
 id: 740k170s
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-2-william-jensen-and-sim-han-how
 title: 'Draft 2: William Jensen and Sim Han How'
 published: null
 column_slug: null

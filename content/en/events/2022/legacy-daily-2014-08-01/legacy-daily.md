@@ -2,7 +2,6 @@
 id: mj541hwq
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-08-01/legacy-daily
 title: Legacy Daily
 published: '2014-08-01'
 column_slug: null

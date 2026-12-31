@@ -2,7 +2,6 @@
 id: wnyryt9b
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-30-were-bringin-crazy-back
 title: We're Bringin' Crazy Back
 published: '2007-07-30'
 column_slug: feature

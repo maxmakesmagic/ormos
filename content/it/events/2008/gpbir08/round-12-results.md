@@ -2,7 +2,6 @@
 id: gjf22kjk
 kind: event
 lang: it
-path: /it/events/2008/gpbir08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

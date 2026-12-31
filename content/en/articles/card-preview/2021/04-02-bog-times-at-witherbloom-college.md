@@ -2,7 +2,6 @@
 id: ajv0wmz5
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/04-02-bog-times-at-witherbloom-college
 title: Bog Times at Witherbloom College
 published: '2021-04-02'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: je4cdad5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/12-15-reprints-charming
 title: Reprints Charming
 published: '2008-12-15'
 column_slug: makingmagic

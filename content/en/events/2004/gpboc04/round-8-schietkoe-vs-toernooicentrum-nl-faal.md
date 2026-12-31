@@ -2,7 +2,6 @@
 id: mzhcs2g5
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-8-schietkoe-vs-toernooicentrum-nl-faal
 title: 'Round 8: Schietkoe vs. Toernooicentrum.nl/faal'
 published: null
 column_slug: null

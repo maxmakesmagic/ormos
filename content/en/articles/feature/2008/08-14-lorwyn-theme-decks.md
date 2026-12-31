@@ -2,7 +2,6 @@
 id: c4fb9hvx
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-lorwyn-theme-decks
 title: Lorwyn Theme Decks
 published: '2008-08-14'
 column_slug: feature

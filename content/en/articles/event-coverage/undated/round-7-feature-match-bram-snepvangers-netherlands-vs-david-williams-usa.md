@@ -2,7 +2,6 @@
 id: h1k7qc4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-feature-match-bram-snepvangers-netherlands-vs-david-williams-usa
 title: 'Round 7 Feature Match: Bram Snepvangers (Netherlands) vs. David Williams (USA)'
 published: null
 column_slug: event-coverage

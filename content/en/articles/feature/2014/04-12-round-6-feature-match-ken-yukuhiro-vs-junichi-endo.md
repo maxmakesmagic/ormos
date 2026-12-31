@@ -2,7 +2,6 @@
 id: 7xx1txjm
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-round-6-feature-match-ken-yukuhiro-vs-junichi-endo
 title: ROUND 6 FEATURE MATCH - KEN YUKUHIRO VS. JUN'ICHI ENDO
 published: '2014-04-12'
 column_slug: feature

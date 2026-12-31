@@ -2,7 +2,6 @@
 id: 873kv2x5
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/04-03-wallpaper-of-the-week-mazes-end
 title: 'Wallpaper of the Week: Maze''s End'
 published: '2013-04-03'
 column_slug: wallpapers

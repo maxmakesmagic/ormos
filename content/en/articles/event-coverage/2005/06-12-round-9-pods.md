@@ -2,7 +2,6 @@
 id: jahjt4ka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-12-round-9-pods
 title: Round 9 Pods
 published: '2005-06-12'
 column_slug: event-coverage

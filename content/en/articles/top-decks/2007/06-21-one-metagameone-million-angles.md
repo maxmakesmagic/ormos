@@ -2,7 +2,6 @@
 id: 5hr2tgpw
 kind: article
 lang: en
-path: /en/articles/top-decks/2007/06-21-one-metagameone-million-angles
 title: One Metagame—One Million Angles
 published: '2007-06-21'
 column_slug: top-decks

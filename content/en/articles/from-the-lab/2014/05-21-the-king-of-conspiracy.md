@@ -2,7 +2,6 @@
 id: 0g1f16e9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/05-21-the-king-of-conspiracy
 title: The King of Conspiracy
 published: '2014-05-21'
 column_slug: from-the-lab

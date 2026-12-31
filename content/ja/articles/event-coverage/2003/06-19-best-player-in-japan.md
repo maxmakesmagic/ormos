@@ -2,7 +2,6 @@
 id: r9s8w4zy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/06-19-best-player-in-japan
 title: Best Player in Japan
 published: '2003-06-19'
 column_slug: event-coverage

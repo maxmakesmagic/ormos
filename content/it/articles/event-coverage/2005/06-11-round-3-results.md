@@ -2,7 +2,6 @@
 id: 1y84w7wm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-3-results
 title: Round 3 Results
 published: '2005-06-11'
 column_slug: event-coverage

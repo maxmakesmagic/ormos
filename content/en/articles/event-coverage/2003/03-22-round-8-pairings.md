@@ -2,7 +2,6 @@
 id: zewq72wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-8-pairings
 title: Round 8 Pairings
 published: '2003-03-22'
 column_slug: event-coverage

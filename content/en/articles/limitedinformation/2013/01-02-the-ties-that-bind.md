@@ -2,7 +2,6 @@
 id: 67w45krc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/01-02-the-ties-that-bind
 title: The Ties That Bind
 published: '2013-01-02'
 column_slug: limitedinformation

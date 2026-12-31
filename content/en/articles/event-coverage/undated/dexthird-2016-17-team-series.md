@@ -2,7 +2,6 @@
 id: nm6ssc9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dexthird-2016-17-team-series
 title: Dexthird | 2016-17 Team Series
 published: null
 column_slug: event-coverage

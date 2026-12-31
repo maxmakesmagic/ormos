@@ -2,7 +2,6 @@
 id: cw2ykj83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-2008-world-championships-team-4-pairings
 title: '2008 World Championships: Team 4 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

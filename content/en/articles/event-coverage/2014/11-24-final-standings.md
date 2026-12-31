@@ -2,7 +2,6 @@
 id: fm57mdbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-final-standings
 title: Final Standings
 published: '2014-11-24'
 column_slug: event-coverage

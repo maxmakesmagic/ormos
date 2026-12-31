@@ -2,7 +2,6 @@
 id: 42rzgkx6
 kind: event
 lang: it
-path: /it/events/2016/gpny16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-05-08'
 column_slug: null

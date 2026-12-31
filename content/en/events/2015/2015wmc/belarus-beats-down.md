@@ -2,7 +2,6 @@
 id: jndqz3hj
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/belarus-beats-down
 title: Belarus Beats Down
 published: '2015-12-12'
 column_slug: null

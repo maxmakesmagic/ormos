@@ -2,7 +2,6 @@
 id: q603b6n6
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-2-mike-flores-vs-alan-webster
 title: 'Round 2: Mike Flores vs. Alan Webster'
 published: null
 column_slug: null

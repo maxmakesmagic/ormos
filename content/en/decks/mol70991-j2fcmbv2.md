@@ -2,7 +2,6 @@
 id: j2fcmbv2
 kind: deck
 lang: en
-path: /en/decks/mol70991-j2fcmbv2
 title: Magic Online Premiere Event Top 8 Decklists (mol70991)
 published: null
 event_code: null

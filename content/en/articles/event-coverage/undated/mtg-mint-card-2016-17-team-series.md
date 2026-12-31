@@ -2,7 +2,6 @@
 id: vd8kgepa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mtg-mint-card-2016-17-team-series
 title: MTG Mint Card | 2016-17 Team Series
 published: null
 column_slug: event-coverage

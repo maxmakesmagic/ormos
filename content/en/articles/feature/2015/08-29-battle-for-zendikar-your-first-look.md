@@ -2,7 +2,6 @@
 id: 23zv0tnv
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-29-battle-for-zendikar-your-first-look
 title: 'Battle for Zendikar: Your First Look'
 published: '2015-08-29'
 column_slug: feature

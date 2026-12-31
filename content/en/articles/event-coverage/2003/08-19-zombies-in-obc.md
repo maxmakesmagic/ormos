@@ -2,7 +2,6 @@
 id: 6fhz7baf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-19-zombies-in-obc
 title: Zombies in OBC
 published: '2003-08-19'
 column_slug: event-coverage

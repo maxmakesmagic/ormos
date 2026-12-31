@@ -2,7 +2,6 @@
 id: pd8rte0d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/01-25-be-a-pink-dinosaur
 title: Be A Pink Dinosaur!
 published: '2005-01-25'
 column_slug: seriousfun

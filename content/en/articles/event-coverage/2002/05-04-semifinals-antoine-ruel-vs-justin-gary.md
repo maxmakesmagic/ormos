@@ -2,7 +2,6 @@
 id: hq7bmadm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-semifinals-antoine-ruel-vs-justin-gary
 title: 'Semifinals: Antoine Ruel vs. Justin Gary'
 published: '2002-05-04'
 column_slug: event-coverage

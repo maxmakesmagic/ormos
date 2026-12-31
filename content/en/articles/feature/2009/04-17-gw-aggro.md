@@ -2,7 +2,6 @@
 id: ns2f68y2
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-17-gw-aggro
 title: GW Aggro
 published: '2009-04-17'
 column_slug: feature

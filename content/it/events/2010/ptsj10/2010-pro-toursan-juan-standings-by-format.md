@@ -2,7 +2,6 @@
 id: 9q5cb652
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/2010-pro-toursan-juan-standings-by-format
 title: '2010 Pro Tour–San Juan: Standings by Format'
 published: '2010-05-30'
 column_slug: null

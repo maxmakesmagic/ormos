@@ -2,7 +2,6 @@
 id: 95k0z041
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-blue-round-7-pairings
 title: Grand Prix Providence Blue Round 7 Pairings
 published: '2011-05-28'
 column_slug: null

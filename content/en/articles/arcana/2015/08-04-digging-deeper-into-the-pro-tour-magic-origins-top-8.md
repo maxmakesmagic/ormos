@@ -2,7 +2,6 @@
 id: 6jjnszeb
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-04-digging-deeper-into-the-pro-tour-magic-origins-top-8
 title: Digging Deeper into the Pro Tour Magic Origins Top 8
 published: '2015-08-04'
 column_slug: arcana

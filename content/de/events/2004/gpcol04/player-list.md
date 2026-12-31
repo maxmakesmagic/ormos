@@ -2,7 +2,6 @@
 id: gy3dm2nj
 kind: event
 lang: de
-path: /de/events/2004/gpcol04/player-list
 title: Player List
 published: null
 column_slug: null

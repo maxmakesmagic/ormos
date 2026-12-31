@@ -2,7 +2,6 @@
 id: r6dncmmt
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w4j6snst
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/10-04-spike-potpourri
 title: Spike Potpourri
 published: '2007-10-04'
 column_slug: swimmingwithsharks

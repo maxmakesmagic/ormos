@@ -2,7 +2,6 @@
 id: 59raxgvj
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-commander-overview
 title: 'Video Feature: Commander Overview'
 published: '2011-06-11'
 column_slug: null

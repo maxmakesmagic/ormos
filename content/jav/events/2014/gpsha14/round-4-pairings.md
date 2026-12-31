@@ -2,7 +2,6 @@
 id: 884fsp41
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-10-04'
 column_slug: null

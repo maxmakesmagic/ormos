@@ -2,7 +2,6 @@
 id: 9vkeqpfq
 kind: event
 lang: en
-path: /en/events/2011/brisbane11/grand-prix-brisbane-event-information
 title: Grand Prix Brisbane Event Information
 published: '2011-09-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d1nrppzy
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-11-mirrodin-besieged-boosters-2
 title: Mirrodin Besieged Boosters
 published: '2011-01-11'
 column_slug: arcana

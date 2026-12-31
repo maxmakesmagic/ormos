@@ -2,7 +2,6 @@
 id: kcx2fv53
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-3-standings
 title: Grand Prix Lincoln 2012 - Round 3 Standings
 published: '2012-02-18'
 column_slug: null

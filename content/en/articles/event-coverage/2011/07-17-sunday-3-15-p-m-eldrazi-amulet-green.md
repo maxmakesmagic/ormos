@@ -2,7 +2,6 @@
 id: kf02hhf6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-sunday-3-15-p-m-eldrazi-amulet-green
 title: Sunday, 3:15 p.m. – Eldrazi Amulet Green
 published: '2011-07-17'
 column_slug: event-coverage

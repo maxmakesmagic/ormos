@@ -2,7 +2,6 @@
 id: qqagatce
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-10-standings
 title: Round 10 Standings
 published: '2018-07-05'
 column_slug: null

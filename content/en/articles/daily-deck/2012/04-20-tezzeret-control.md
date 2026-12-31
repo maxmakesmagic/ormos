@@ -2,7 +2,6 @@
 id: t6wwsba4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-20-tezzeret-control
 title: Tezzeret Control
 published: '2012-04-20'
 column_slug: daily-deck

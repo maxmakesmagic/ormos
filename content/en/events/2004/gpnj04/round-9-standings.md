@@ -2,7 +2,6 @@
 id: 54z2m6rk
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

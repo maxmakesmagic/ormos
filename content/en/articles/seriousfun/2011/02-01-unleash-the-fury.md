@@ -2,7 +2,6 @@
 id: ab64rc2d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/02-01-unleash-the-fury
 title: Unleash the Fury!
 published: '2011-02-01'
 column_slug: seriousfun

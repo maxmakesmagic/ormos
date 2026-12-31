@@ -2,7 +2,6 @@
 id: 1nn0x20e
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-07-30'
 column_slug: null

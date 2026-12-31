@@ -2,7 +2,6 @@
 id: g59hnzfh
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-12-30/legacy-daily
 title: Legacy Daily
 published: '2015-12-30'
 column_slug: null

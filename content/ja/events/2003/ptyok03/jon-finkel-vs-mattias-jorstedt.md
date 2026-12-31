@@ -2,7 +2,6 @@
 id: zzrxe0zc
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/jon-finkel-vs-mattias-jorstedt
 title: '準決勝: Jon Finkel vs. Mattias Jorstedt'
 published: null
 column_slug: null

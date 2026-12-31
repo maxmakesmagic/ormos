@@ -2,7 +2,6 @@
 id: jw8qkrvr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-deck-tech-selesnya-aggro-with-craig-wescoe
 title: 'Video Deck Tech: Selesnya Aggro with Craig Wescoe'
 published: '2013-05-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rqzhm6bx
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-24-the-brothers-war-chapter-2-antiquities
 title: 'The Brothers'' War | Chapter 2: Antiquities'
 published: '2022-10-24'
 column_slug: magic-story

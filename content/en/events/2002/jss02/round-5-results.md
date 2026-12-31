@@ -2,7 +2,6 @@
 id: ahf6qnqs
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

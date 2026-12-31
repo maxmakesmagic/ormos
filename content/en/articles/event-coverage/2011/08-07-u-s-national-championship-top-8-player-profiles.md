@@ -2,7 +2,6 @@
 id: q7dpp556
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-national-championship-top-8-player-profiles
 title: U.S. National Championship Top 8 – Player Profiles
 published: '2011-08-07'
 column_slug: event-coverage

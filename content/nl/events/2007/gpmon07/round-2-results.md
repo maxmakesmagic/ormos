@@ -2,7 +2,6 @@
 id: j8jjy8e3
 kind: event
 lang: nl
-path: /nl/events/2007/gpmon07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

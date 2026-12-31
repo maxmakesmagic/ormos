@@ -2,7 +2,6 @@
 id: 6yy9znv9
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-05-introducing-the-magic-online-feedback-program
 title: Introducing the Magic Online Feedback Program
 published: '2015-10-05'
 column_slug: magiconline

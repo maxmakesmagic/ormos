@@ -2,7 +2,6 @@
 id: yefdeyke
 kind: event
 lang: en
-path: /en/events/2006/gpkita05/best-top-8-ever-kitakyuushuu-on-display
 title: Best Top 8 Ever? Kitakyuushuu on Display
 published: null
 column_slug: null

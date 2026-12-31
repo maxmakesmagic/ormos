@@ -2,7 +2,6 @@
 id: yxv687cb
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-7
 title: Top 8 Profile：藤田修
 published: null
 column_slug: null

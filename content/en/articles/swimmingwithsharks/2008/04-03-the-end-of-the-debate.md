@@ -2,7 +2,6 @@
 id: wpa3gtm6
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/04-03-the-end-of-the-debate
 title: The End of the Debate?
 published: '2008-04-03'
 column_slug: swimmingwithsharks

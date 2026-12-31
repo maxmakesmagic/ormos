@@ -2,7 +2,6 @@
 id: enbahjwz
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-26-grand-prix-kuala-lumpur-winner-yuuya-watanabes-uw-delver
 title: Grand Prix Kuala Lumpur Winner Yuuya Watanabe's UW Delver
 published: '2012-03-26'
 column_slug: feature

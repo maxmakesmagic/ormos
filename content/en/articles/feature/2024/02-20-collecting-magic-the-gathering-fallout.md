@@ -2,7 +2,6 @@
 id: 36qdd4ky
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-20-collecting-magic-the-gathering-fallout
 title: 'Collecting Magic: The Gathering® – Fallout®'
 published: '2024-02-20'
 column_slug: feature

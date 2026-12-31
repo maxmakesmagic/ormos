@@ -2,7 +2,6 @@
 id: y9xmvkhn
 kind: event
 lang: tgl
-path: /tgl/events/2021/gpyokohama19/grand-prix-yokohama-2019-final-standings
 title: Grand Prix Yokohama 2019 Final Standings
 published: '2019-04-23'
 column_slug: null

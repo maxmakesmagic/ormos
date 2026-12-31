@@ -2,7 +2,6 @@
 id: raz3bx5b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-02-red-white-aggro
 title: Red-White Aggro
 published: '2011-05-02'
 column_slug: daily-deck

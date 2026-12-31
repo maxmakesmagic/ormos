@@ -2,7 +2,6 @@
 id: p36japea
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2019-08-11/modern-challenge
 title: Modern Challenge
 published: '2019-08-11'
 column_slug: null

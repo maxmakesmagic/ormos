@@ -2,7 +2,6 @@
 id: rea6wydv
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-2011-south-africa-national-championship
 title: 2011 South Africa National Championship
 published: '2009-06-22'
 column_slug: feature

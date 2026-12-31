@@ -2,7 +2,6 @@
 id: 2zkrrx22
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-05-13/vintage-challenge
 title: Vintage Challenge
 published: '2018-05-13'
 column_slug: null

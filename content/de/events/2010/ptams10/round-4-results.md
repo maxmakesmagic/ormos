@@ -2,7 +2,6 @@
 id: 3zact0xm
 kind: event
 lang: de
-path: /de/events/2010/ptams10/round-4-results
 title: Round 4 Results
 published: '2010-09-03'
 column_slug: null

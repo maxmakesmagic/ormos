@@ -2,7 +2,6 @@
 id: y9cq1dsa
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-30-wallpaper-of-the-week-autochthon-wurm-plus-screen-saver
 title: 'Wallpaper of the Week: Autochthon Wurm plus Screen Saver'
 published: '2005-12-30'
 column_slug: arcana

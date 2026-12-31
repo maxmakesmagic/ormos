@@ -2,7 +2,6 @@
 id: c7y5c8bw
 kind: event
 lang: en
-path: /en/events/2007/gpkyo07/grand-prix-kyoto-day-two-metagame-breakdown
 title: 'Grand Prix Kyoto: Day Two Metagame Breakdown'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5qnxjh06
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-grandprix-preview
 title: Grandprix 神戸 Preview
 published: '2015-09-02'
 column_slug: event-coverage

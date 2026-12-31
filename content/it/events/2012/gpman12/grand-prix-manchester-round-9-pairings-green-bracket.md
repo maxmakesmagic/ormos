@@ -2,7 +2,6 @@
 id: q10bs52g
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-9-pairings-green-bracket
 title: Grand Prix Manchester Round 9 Pairings Green Bracket
 published: '2012-04-21'
 column_slug: null

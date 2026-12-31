@@ -2,7 +2,6 @@
 id: 865pj075
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-04-magic-online-championship-series-2010-season-5
 title: Magic Online Championship Series - 2010 Season 5
 published: '2010-06-04'
 column_slug: magic-online-results

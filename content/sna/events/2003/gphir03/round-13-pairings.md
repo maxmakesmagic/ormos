@@ -2,7 +2,6 @@
 id: 2ae2hwcx
 kind: event
 lang: sna
-path: /sna/events/2003/gphir03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

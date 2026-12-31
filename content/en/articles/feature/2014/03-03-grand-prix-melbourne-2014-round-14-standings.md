@@ -2,7 +2,6 @@
 id: 717hkgtr
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-grand-prix-melbourne-2014-round-14-standings
 title: GRAND PRIX MELBOURNE 2014 ROUND 14 STANDINGS
 published: '2014-03-03'
 column_slug: feature

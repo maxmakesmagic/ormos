@@ -2,7 +2,6 @@
 id: s14j5p5a
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-06-26/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-26'
 column_slug: null

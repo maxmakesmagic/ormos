@@ -2,7 +2,6 @@
 id: w8ak79wy
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-20-grand-prix-kyoto-byes
 title: Grand Prix Kyoto Byes
 published: '2002-12-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2bpz0cc9
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-7-results
 title: Round 7 Results
 published: '2018-01-25'
 column_slug: null

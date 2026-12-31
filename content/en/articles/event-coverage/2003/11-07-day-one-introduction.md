@@ -2,7 +2,6 @@
 id: 1ac42dcp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-07-day-one-introduction
 title: Day One Introduction
 published: '2003-11-07'
 column_slug: event-coverage

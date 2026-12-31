@@ -2,7 +2,6 @@
 id: 604pmz6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-9-kai-budde-vs-gert-coeckelbergh
 title: 'Round 9: Kai Budde vs. Gert Coeckelbergh'
 published: '2002-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 927c5nxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-two-ben-ronaldson
 title: 'Draft Two: Ben Ronaldson'
 published: '2015-12-18'
 column_slug: event-coverage

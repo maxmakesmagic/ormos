@@ -2,7 +2,6 @@
 id: cs9jspmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-07-building-a-mirrodin-sealed-deck-with-masashi-oiso
 title: Building a Mirrodin Sealed Deck with Masashi Oiso
 published: '2003-11-07'
 column_slug: event-coverage

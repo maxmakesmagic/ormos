@@ -2,7 +2,6 @@
 id: x9xfv19f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-grand-prix-taipei-day-1-deck-breakdown
 title: Grand Prix Taipei Day 1 Deck Breakdown
 published: '2002-07-13'
 column_slug: event-coverage

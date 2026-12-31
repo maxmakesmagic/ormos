@@ -2,7 +2,6 @@
 id: m88y0zfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-5-results
 title: Round 5 Results
 published: '2005-08-12'
 column_slug: event-coverage

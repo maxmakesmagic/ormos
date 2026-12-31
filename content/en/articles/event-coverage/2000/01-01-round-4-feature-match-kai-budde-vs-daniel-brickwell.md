@@ -2,7 +2,6 @@
 id: 7s394syp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-kai-budde-vs-daniel-brickwell
 title: 'Round 4 Feature Match: Kai Budde vs. Daniel Brickwell'
 published: '2000-01-01'
 column_slug: event-coverage

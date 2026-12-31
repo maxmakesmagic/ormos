@@ -2,7 +2,6 @@
 id: 3zrrx7tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-8-solomon-selectionsnicolai-herzog-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsNicolai Herzog
   vs. Zvi Mowshowitz'
 published: '2015-12-18'

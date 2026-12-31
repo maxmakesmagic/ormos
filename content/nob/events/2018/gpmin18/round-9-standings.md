@@ -2,7 +2,6 @@
 id: afafjasx
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-9-standings
 title: Round 9 Standings
 published: '2018-07-26'
 column_slug: null

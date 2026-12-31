@@ -2,7 +2,6 @@
 id: ha761wet
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-08-mtg-arena-announcements-december-8-2021
 title: MTG Arena Announcements, December 8, 2021
 published: '2021-12-08'
 column_slug: mtg-arena

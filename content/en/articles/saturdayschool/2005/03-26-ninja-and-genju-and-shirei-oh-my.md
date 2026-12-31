@@ -2,7 +2,6 @@
 id: 51pt9qqv
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/03-26-ninja-and-genju-and-shirei-oh-my
 title: Ninja and Genju and Shirei, oh my!
 published: '2005-03-26'
 column_slug: saturdayschool

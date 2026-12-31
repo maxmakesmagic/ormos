@@ -2,7 +2,6 @@
 id: 5ddsp9bh
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-05-new-judge-promos
 title: New Judge Promos
 published: '2013-04-05'
 column_slug: arcana

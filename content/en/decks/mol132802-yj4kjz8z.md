@@ -2,7 +2,6 @@
 id: yj4kjz8z
 kind: deck
 lang: en
-path: /en/decks/mol132802-yj4kjz8z
 title: Magic Online Premier Event Top 8 Decklists (mol132802)
 published: null
 event_code: null

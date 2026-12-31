@@ -2,7 +2,6 @@
 id: hpr13avf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/07-22-jaces-traps-tryouts-and-trumps
 title: Jace's Traps, Tryouts, and Trumps
 published: '2015-07-22'
 column_slug: limitedinformation

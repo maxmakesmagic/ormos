@@ -2,7 +2,6 @@
 id: 4crzctns
 kind: article
 lang: en
-path: /en/articles/announcements/2023/06-09-the-lord-of-the-rings-tales-of-middle-earthtm-starter-kit-decklists
 title: 'The Lord of the Rings: Tales of Middle-earth™ Starter Kit Decklists'
 published: '2023-06-09'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 81pb1pze
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-10-results
 title: Round 10 Results
 published: '2003-08-22'
 column_slug: event-coverage

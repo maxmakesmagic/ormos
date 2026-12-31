@@ -2,7 +2,6 @@
 id: snwamkw0
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-5-jeroen-remie-vs-dirk-baberowski
 title: 'Round 5: Jeroen Remie vs. Dirk Baberowski'
 published: null
 column_slug: null

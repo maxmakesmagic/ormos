@@ -2,7 +2,6 @@
 id: 2451vmt1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-feature-welcome-to-the-new-extended-not-quite-the-same-as-the-old
 title: 'Feature: Welcome to the New Extended, Not Quite the Same As the Old'
 published: '2006-12-01'
 column_slug: event-coverage

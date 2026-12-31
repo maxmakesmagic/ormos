@@ -2,7 +2,6 @@
 id: 14wrh5a1
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-14wrh5a1
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2015-01-04
 event_code: null

@@ -2,7 +2,6 @@
 id: tz9cm683
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-7-chris-clapton-vs-amiel-tenembaum
 title: 'Feature Match Round 7: Chris Clapton vs. Amiel Tenembaum'
 published: null
 column_slug: null

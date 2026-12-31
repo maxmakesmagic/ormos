@@ -2,7 +2,6 @@
 id: 48z3z1g6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vancouver-2018
 title: Grand Prix Vancouver 2018
 published: null
 column_slug: event-coverage

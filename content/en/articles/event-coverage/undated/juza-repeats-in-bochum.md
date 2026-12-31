@@ -2,7 +2,6 @@
 id: fzn7719q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/juza-repeats-in-bochum
 title: Jůza Repeats in Bochum
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t9ehe7mk
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-05-07'
 column_slug: null

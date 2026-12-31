@@ -2,7 +2,6 @@
 id: gvsahsc2
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-nashville
 title: Ixalan RPTQ Decklists Nashville
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

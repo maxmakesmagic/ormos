@@ -2,7 +2,6 @@
 id: xe3czzaw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-01-2004-world-championships-feature-5
 title: 2004 World Championships Feature
 published: '2004-09-01'
 column_slug: event-coverage

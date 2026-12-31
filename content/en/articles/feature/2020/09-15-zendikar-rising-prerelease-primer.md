@@ -2,7 +2,6 @@
 id: 8aqd1sea
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-15-zendikar-rising-prerelease-primer
 title: Zendikar Rising Prerelease Primer
 published: '2020-09-15'
 column_slug: feature

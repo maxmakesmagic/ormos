@@ -2,7 +2,6 @@
 id: 8tyxvdsw
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-13-meet-the-champions-update-jugan-the-rising-star
 title: 'Meet the Champions Update: Jugan, the Rising Star'
 published: '2004-10-13'
 column_slug: arcana

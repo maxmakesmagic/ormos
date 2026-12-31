@@ -2,7 +2,6 @@
 id: 9xfx8fdn
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-14-legen-wait-for-it-dary
 title: 'Pro Tour–Berlin Round 14: Legen...wait for it...dary'
 published: null
 column_slug: null

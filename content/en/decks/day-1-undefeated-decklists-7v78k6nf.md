@@ -2,7 +2,6 @@
 id: 7v78k6nf
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-7v78k6nf
 title: Day 1 Undefeated Decklists
 published: 2015-11-08
 event_code: null

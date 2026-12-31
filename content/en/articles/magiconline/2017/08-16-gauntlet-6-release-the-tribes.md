@@ -2,7 +2,6 @@
 id: 132rd5dy
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-16-gauntlet-6-release-the-tribes
 title: Gauntlet 6 – Release the Tribes!
 published: '2017-08-16'
 column_slug: magiconline

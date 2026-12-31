@@ -2,7 +2,6 @@
 id: s9r1ymc3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-3rd-rochester
 title: 3rd Rochester：檜垣貴生
 published: '2000-01-01'
 column_slug: event-coverage

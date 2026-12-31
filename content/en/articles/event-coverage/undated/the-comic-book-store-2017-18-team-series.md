@@ -2,7 +2,6 @@
 id: ytw6rn66
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-comic-book-store-2017-18-team-series
 title: The Comic Book Store | 2017-18 Team Series
 published: null
 column_slug: event-coverage

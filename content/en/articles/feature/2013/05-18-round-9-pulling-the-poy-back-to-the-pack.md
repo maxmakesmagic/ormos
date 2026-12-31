@@ -2,7 +2,6 @@
 id: pbq5tb4v
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-9-pulling-the-poy-back-to-the-pack
 title: 'Round 9: Pulling the POY Back to the Pack'
 published: '2013-05-18'
 column_slug: feature

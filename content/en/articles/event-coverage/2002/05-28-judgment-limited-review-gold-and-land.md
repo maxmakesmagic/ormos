@@ -2,7 +2,6 @@
 id: neqb88d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-28-judgment-limited-review-gold-and-land
 title: 'Judgment Limited Review: Gold and Land'
 published: '2002-05-28'
 column_slug: event-coverage

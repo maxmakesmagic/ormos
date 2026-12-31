@@ -2,7 +2,6 @@
 id: fsqrk19v
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-11-feature-match-exhisposition-center-v-illuminati
 title: 'Round 11 Feature Match: Exhisposition Center v. Illuminati'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d96t3tdw
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-15-standings
 title: Round 15 Standings
 published: '2019-04-24'
 column_slug: null

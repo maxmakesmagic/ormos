@@ -2,7 +2,6 @@
 id: vx6vwtdg
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12
 title: 'Arena Open: The Lord or the Rings: Tales of Middle-earth Limited July 1–2'
 published: '2023-06-19'
 column_slug: mtg-arena

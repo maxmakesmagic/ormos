@@ -2,7 +2,6 @@
 id: xfer9xdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-top-8-decks
 title: Top 8 Decks
 published: '2003-05-04'
 column_slug: event-coverage

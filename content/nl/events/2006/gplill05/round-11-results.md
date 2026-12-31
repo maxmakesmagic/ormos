@@ -2,7 +2,6 @@
 id: fvvek9zz
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

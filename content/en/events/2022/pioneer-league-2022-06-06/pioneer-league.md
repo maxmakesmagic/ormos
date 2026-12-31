@@ -2,7 +2,6 @@
 id: r924n443
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-06-06/pioneer-league
 title: Pioneer League
 published: '2022-06-06'
 column_slug: null

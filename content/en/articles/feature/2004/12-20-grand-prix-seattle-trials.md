@@ -2,7 +2,6 @@
 id: 0vkbn160
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-20-grand-prix-seattle-trials
 title: Grand Prix - Seattle Trials
 published: '2004-12-20'
 column_slug: feature

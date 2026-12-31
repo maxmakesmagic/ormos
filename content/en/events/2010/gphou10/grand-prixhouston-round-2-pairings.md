@@ -2,7 +2,6 @@
 id: 350qkmq5
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-2-pairings
 title: 'Grand Prix–Houston: Round 2 Pairings'
 published: '2010-04-03'
 column_slug: null

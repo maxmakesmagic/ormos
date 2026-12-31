@@ -2,7 +2,6 @@
 id: djzjebmr
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2020-07-25/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-07-25'
 column_slug: null

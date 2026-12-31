@@ -2,7 +2,6 @@
 id: 1b76pv0w
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

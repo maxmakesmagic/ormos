@@ -2,7 +2,6 @@
 id: ssd3mcr8
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-04-24/legacy-league
 title: Legacy League
 published: '2021-04-24'
 column_slug: null

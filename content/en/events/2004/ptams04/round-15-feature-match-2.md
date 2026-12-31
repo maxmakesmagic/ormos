@@ -2,7 +2,6 @@
 id: sg1xszwd
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-15-feature-match-2
 title: 'Round 15 Feature Match:'
 published: null
 column_slug: null

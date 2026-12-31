@@ -2,7 +2,6 @@
 id: znckx1b6
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-3-pairings-green
 title: Round 3 Pairings (Green)
 published: null
 column_slug: null

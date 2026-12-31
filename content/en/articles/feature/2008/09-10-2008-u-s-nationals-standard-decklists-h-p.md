@@ -2,7 +2,6 @@
 id: b9kezvzs
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-10-2008-u-s-nationals-standard-decklists-h-p
 title: 2008 U.S. Nationals Standard Decklists (H-P)
 published: '2008-09-10'
 column_slug: feature

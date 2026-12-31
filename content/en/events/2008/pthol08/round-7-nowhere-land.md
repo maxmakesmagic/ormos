@@ -2,7 +2,6 @@
 id: 3dsb5enn
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-7-nowhere-land
 title: 'Round 7: Nowhere Land'
 published: null
 column_slug: null

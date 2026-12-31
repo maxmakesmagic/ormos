@@ -2,7 +2,6 @@
 id: awbsfdjt
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-31-card-image-gallery
 title: Card Image Gallery
 published: '2012-12-31'
 column_slug: feature

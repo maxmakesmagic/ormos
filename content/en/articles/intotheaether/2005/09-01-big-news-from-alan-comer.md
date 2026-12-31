@@ -2,7 +2,6 @@
 id: 39de22sf
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/09-01-big-news-from-alan-comer
 title: Big News from Alan Comer
 published: '2005-09-01'
 column_slug: intotheaether

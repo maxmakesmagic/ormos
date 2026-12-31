@@ -2,7 +2,6 @@
 id: z3755ct3
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/day-two-introduction
 title: Day Two Introduction
 published: null
 column_slug: null

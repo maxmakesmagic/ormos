@@ -2,7 +2,6 @@
 id: k4c02mfj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/05-20-false-god-true-card-2
 title: False God, True Card
 published: '2003-05-20'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: nhfdqyke
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-world-championships-invitation-list
 title: 2009 World Championships Invitation List
 published: null
 column_slug: event-coverage

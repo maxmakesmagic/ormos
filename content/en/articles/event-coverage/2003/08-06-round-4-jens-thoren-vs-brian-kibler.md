@@ -2,7 +2,6 @@
 id: 3kxwwhj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-4-jens-thoren-vs-brian-kibler
 title: 'Round 4: Jens Thoren vs. Brian Kibler'
 published: '2003-08-06'
 column_slug: event-coverage

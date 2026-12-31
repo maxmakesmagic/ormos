@@ -2,7 +2,6 @@
 id: 2farazsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-27-live-coverage-of-2004-grand-prix-nagoya
 title: Live Coverage of 2004 Grand Prix Nagoya
 published: '2004-08-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ee85njrr
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

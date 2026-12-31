@@ -2,7 +2,6 @@
 id: dsnjq97y
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

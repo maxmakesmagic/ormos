@@ -2,7 +2,6 @@
 id: mg9bkgwb
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-15-nayamorphic
 title: Nayamorphic
 published: '2009-10-15'
 column_slug: feature

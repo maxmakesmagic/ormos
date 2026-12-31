@@ -2,7 +2,6 @@
 id: gyt0a5dj
 kind: article
 lang: en
-path: /en/articles/feature/2018/08-21-magic-at-pax-west
 title: Magic at PAX West
 published: '2018-08-21'
 column_slug: feature

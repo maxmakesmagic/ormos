@@ -2,7 +2,6 @@
 id: 6bbskmns
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/05-31-learning-to-play-more-magic-the-gathering
 title: 'Learning to Play More Magic: The Gathering'
 published: '2017-05-31'
 column_slug: how-to-build

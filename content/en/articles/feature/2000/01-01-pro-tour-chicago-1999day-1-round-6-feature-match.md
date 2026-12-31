@@ -2,7 +2,6 @@
 id: k7x2m4n3
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999day-1-round-6-feature-match
 title: Pro Tour-Chicago 1999Day 1 Round 6 Feature Match
 published: '2000-01-01'
 column_slug: feature

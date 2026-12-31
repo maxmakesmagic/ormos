@@ -2,7 +2,6 @@
 id: 8xevgthn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/03-27-round-7-results
 title: Round 7 Results
 published: '2004-03-27'
 column_slug: event-coverage

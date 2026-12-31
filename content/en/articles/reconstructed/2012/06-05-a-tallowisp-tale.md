@@ -2,7 +2,6 @@
 id: hqaw8cbj
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/06-05-a-tallowisp-tale
 title: A Tallowisp Tale
 published: '2012-06-05'
 column_slug: reconstructed

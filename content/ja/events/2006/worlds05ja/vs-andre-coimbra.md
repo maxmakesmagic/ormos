@@ -2,7 +2,6 @@
 id: 1s0hx1k2
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-andre-coimbra
 title: '準々決勝: 鍛冶 友浩(日本) vs. Andre Coimbra(ポルトガル)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7dw0jc3p
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/masters-finals-decklists
 title: Masters Finals Decklists
 published: null
 column_slug: null

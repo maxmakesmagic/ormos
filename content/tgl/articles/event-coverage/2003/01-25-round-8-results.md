@@ -2,7 +2,6 @@
 id: efr3sd0d
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-8-results
 title: Round 8 Results
 published: '2003-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v9hej8yw
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-10-19'
 column_slug: null

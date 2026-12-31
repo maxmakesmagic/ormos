@@ -2,7 +2,6 @@
 id: 110r4nyx
 kind: event
 lang: th
-path: /th/articles/event-coverage/2003/07-13-round-10-fujita-osamu-v-s-noppadol-srirattana
 title: 'Round 10: Fujita Osamu V.S. Noppadol Srirattana'
 published: '2003-07-13'
 column_slug: event-coverage

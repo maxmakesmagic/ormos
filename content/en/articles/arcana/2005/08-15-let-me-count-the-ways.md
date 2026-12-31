@@ -2,7 +2,6 @@
 id: z0sfda6n
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-15-let-me-count-the-ways
 title: Let Me Count the Ways...
 published: '2005-08-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2bxtt2va
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/05-01-card-of-the-day-may-2002
 title: Card of the Day - May, 2002
 published: '2002-05-01'
 column_slug: cardoftheday

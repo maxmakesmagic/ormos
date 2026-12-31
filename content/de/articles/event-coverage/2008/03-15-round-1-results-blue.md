@@ -2,7 +2,6 @@
 id: 0fzw82dm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-1-results-blue
 title: Round 1 Results (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

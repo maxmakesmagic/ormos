@@ -2,7 +2,6 @@
 id: f1f2bfam
 kind: event
 lang: en
-path: /en/events/2008/gpkob08/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: null
 column_slug: null

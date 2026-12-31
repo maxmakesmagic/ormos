@@ -2,7 +2,6 @@
 id: egnvpad8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-04-round-5-pairings
 title: Round 5 Pairings
 published: '2006-08-04'
 column_slug: event-coverage

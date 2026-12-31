@@ -2,7 +2,6 @@
 id: yq80ywr8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-round-7-pairings
 title: Round 7 Pairings
 published: '2007-07-27'
 column_slug: event-coverage

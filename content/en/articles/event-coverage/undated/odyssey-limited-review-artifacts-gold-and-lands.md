@@ -2,7 +2,6 @@
 id: wm46v71d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/odyssey-limited-review-artifacts-gold-and-lands
 title: 'Odyssey Limited Review: Artifacts, Gold and Lands'
 published: null
 column_slug: event-coverage

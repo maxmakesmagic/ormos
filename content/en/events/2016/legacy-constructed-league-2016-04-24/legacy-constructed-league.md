@@ -2,7 +2,6 @@
 id: p52w3hwm
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-04-24/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-04-24'
 column_slug: null

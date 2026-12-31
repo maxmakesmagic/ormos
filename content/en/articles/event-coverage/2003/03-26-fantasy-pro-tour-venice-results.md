@@ -2,7 +2,6 @@
 id: 2mx4zyne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-26-fantasy-pro-tour-venice-results
 title: Fantasy Pro Tour Venice Results
 published: '2003-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t9050e0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-round-14-lost-and-foundry
 title: 'Pro Tour–Honolulu Round 14: Lost and Foundry'
 published: '2009-06-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ack2b96z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-04-round-10-results
 title: Round 10 Results
 published: '2010-09-04'
 column_slug: event-coverage

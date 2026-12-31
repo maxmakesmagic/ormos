@@ -2,7 +2,6 @@
 id: 4nr0yfam
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-ben-ronaldson-vs-william-jensen-g-w-vs-u-b
 title: 'Round 8: Ben Ronaldson vs. William Jensen G/W vs. U/B'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q0tymcp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-9-russell-barlow-vs-tim-he
 title: 'Round 9: Russell Barlow vs. Tim He'
 published: '2003-10-04'
 column_slug: event-coverage

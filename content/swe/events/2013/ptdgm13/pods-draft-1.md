@@ -2,7 +2,6 @@
 id: 9z9ab9pm
 kind: event
 lang: swe
-path: /swe/events/2013/ptdgm13/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2013-05-17'
 column_slug: null

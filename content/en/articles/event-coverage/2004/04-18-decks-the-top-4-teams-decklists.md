@@ -2,7 +2,6 @@
 id: wfw444h1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-decks-the-top-4-teams-decklists
 title: 'Decks: The Top 4 Teams Decklists'
 published: '2004-04-18'
 column_slug: event-coverage

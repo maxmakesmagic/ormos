@@ -2,7 +2,6 @@
 id: k43mnvz2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/04-06-if-i-had-a-nicol
 title: If I Had a Nicol...
 published: '2009-04-06'
 column_slug: makingmagic

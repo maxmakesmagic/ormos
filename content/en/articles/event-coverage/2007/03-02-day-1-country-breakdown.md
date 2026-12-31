@@ -2,7 +2,6 @@
 id: 7yevpdbq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-02-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2007-03-02'
 column_slug: event-coverage

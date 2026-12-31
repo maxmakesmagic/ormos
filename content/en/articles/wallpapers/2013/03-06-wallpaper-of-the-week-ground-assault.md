@@ -2,7 +2,6 @@
 id: 2g1mzt8a
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/03-06-wallpaper-of-the-week-ground-assault
 title: 'Wallpaper of the Week: Ground Assault'
 published: '2013-03-06'
 column_slug: wallpapers

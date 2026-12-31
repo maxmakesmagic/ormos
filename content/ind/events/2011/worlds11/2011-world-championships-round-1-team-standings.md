@@ -2,7 +2,6 @@
 id: a8qfnfnn
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-1-team-standings
 title: 2011 World Championships Round 1 Team Standings
 published: '2011-11-17'
 column_slug: null

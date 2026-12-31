@@ -2,7 +2,6 @@
 id: r3x55vtt
 kind: event
 lang: en
-path: /en/events/2011/branat11/brazil-nationals-day-1-blog
 title: Brazil Nationals Day 1 Blog
 published: '2011-09-17'
 column_slug: null

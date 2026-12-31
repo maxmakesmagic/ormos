@@ -2,7 +2,6 @@
 id: 7y1b7gnr
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/03-16-cue-the-jaws-theme-music
 title: Cue the “Jaws” Theme Music
 published: '2006-03-16'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 3apck1m0
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-22-memory-jar
 title: Memory Jar
 published: '2009-05-22'
 column_slug: feature

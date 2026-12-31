@@ -2,7 +2,6 @@
 id: rnvxtqre
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-tokyo
 title: Magic Origins RTPQ Tokyo
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: n6x2a4xc
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-12-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2csdgt0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-feature-standard-metagame-archetype-breakdown
 title: '2008 Worlds Feature: Standard Metagame Archetype Breakdown'
 published: '2008-12-11'
 column_slug: event-coverage

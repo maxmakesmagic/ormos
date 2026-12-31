@@ -2,7 +2,6 @@
 id: rdhccae8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-for-team-round-2
 title: Standings for Team Round 2
 published: '2011-11-17'
 column_slug: event-coverage

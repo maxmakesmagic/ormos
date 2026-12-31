@@ -2,7 +2,6 @@
 id: vadwgw9t
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/10-24-grand-prix-kitakyushu-2009-round-14-pairings
 title: 'Grand Prix Kitakyushu 2009: Round 14 Pairings'
 published: '2009-10-24'
 column_slug: event-coverage

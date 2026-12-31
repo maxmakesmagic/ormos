@@ -2,7 +2,6 @@
 id: 1n8ar4na
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-15-jon-finkel-vs-bob-maher-jr-b-g-vs-b-g
 title: 'Round 15: Jon Finkel vs Bob Maher Jr. B/G vs. B/G'
 published: '2000-01-01'
 column_slug: feature

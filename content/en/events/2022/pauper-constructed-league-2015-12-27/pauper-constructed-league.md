@@ -2,7 +2,6 @@
 id: 4df41ang
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2015-12-27/pauper-constructed-league
 title: Pauper Constructed League
 published: '2015-12-27'
 column_slug: null

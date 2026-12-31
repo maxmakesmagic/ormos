@@ -2,7 +2,6 @@
 id: vm3d7w9j
 kind: event
 lang: en
-path: /en/events/2015/2010wc/magic-online-world-championship-day-one
 title: Magic Online World Championship Day One
 published: '2010-12-09'
 column_slug: null

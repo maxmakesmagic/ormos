@@ -2,7 +2,6 @@
 id: ztmwvv2n
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-deck-tech-spirits-with-sam-black
 title: 'Video Deck Tech: Spirits with Sam Black'
 published: '2012-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 339t0e8n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-28-round-9-standings
 title: Round 9 Standings
 published: '2007-07-28'
 column_slug: event-coverage

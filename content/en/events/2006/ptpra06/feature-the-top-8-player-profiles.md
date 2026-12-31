@@ -2,7 +2,6 @@
 id: atkxems8
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: null
 column_slug: null

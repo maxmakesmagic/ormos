@@ -2,7 +2,6 @@
 id: y0a3sh35
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/battle-for-zendikar-decks-ercise-follow-up
 title: Battle for Zendikar Decks-ercise Follow-Up
 published: '2015-11-14'
 column_slug: null

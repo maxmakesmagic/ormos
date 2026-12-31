@@ -2,7 +2,6 @@
 id: j2zfwkf2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/09-09-look-to-the-future-not-the-past
 title: Look to the Future, Not the Past
 published: '2008-09-09'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: yv74hkrt
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-07-11/standard-daily
 title: Standard Daily
 published: '2015-07-11'
 column_slug: null

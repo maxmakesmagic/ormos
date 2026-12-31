@@ -2,7 +2,6 @@
 id: yqfgfw7x
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-11-01'
 column_slug: null

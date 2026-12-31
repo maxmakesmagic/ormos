@@ -2,7 +2,6 @@
 id: 99y7x582
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/09-20-its-hunting-season
 title: It's Hunting Season
 published: '2011-09-20'
 column_slug: seriousfun

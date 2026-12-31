@@ -2,7 +2,6 @@
 id: csprnshj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2016/07-02-competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-07-02'
 column_slug: magic-online-results

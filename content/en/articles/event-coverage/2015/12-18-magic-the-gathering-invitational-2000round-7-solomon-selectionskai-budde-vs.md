@@ -2,7 +2,6 @@
 id: 1hqkvkdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-selectionskai-budde-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsKai Budde
   vs. Nicolai Herzog'
 published: '2015-12-18'

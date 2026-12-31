@@ -2,7 +2,6 @@
 id: vh1kq4gq
 kind: event
 lang: jav
-path: /jav/events/2018/gpcop18/videos
 title: Videos
 published: null
 column_slug: null

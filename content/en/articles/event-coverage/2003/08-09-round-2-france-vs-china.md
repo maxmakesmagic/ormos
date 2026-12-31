@@ -2,7 +2,6 @@
 id: bz7k9vaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-2-france-vs-china
 title: 'Round 2: France vs. China'
 published: '2003-08-09'
 column_slug: event-coverage

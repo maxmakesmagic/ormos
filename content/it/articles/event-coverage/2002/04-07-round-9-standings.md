@@ -2,7 +2,6 @@
 id: 4e5kaf34
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-9-standings
 title: Round 9 Standings
 published: '2002-04-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: czs7qc46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-round-12-feature-match-omar-rohner-vs-maciej-fidzinski
 title: Round 12 Feature Match - Omar Rohner vs. Maciej Fidzinski
 published: '2014-02-16'
 column_slug: event-coverage

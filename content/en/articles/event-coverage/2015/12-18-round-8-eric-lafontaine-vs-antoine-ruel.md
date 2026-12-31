@@ -2,7 +2,6 @@
 id: d9j52z2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-eric-lafontaine-vs-antoine-ruel
 title: 'Round 8: Eric LaFontaine vs. Antoine Ruel'
 published: '2015-12-18'
 column_slug: event-coverage

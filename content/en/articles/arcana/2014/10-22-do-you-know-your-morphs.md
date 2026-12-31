@@ -2,7 +2,6 @@
 id: z5sk2tpf
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-22-do-you-know-your-morphs
 title: Do You Know Your Morphs?
 published: '2014-10-22'
 column_slug: arcana

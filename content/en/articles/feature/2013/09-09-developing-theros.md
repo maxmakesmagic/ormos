@@ -2,7 +2,6 @@
 id: h89rtq9c
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-09-developing-theros
 title: Developing Theros
 published: '2013-09-09'
 column_slug: feature

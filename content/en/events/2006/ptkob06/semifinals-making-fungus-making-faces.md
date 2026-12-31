@@ -2,7 +2,6 @@
 id: pd3zytqm
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/semifinals-making-fungus-making-faces
 title: 'Semifinals: Making Fungus, Making Faces'
 published: null
 column_slug: null

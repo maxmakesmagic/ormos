@@ -2,7 +2,6 @@
 id: kjfwfeq9
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-3-blue-standings
 title: Round 3 Blue Standings
 published: '2010-07-31'
 column_slug: null

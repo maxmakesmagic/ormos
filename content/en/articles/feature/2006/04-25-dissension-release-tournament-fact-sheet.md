@@ -2,7 +2,6 @@
 id: v91x21vh
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet
 title: Dissension Release Tournament Fact Sheet
 published: '2006-04-25'
 column_slug: feature

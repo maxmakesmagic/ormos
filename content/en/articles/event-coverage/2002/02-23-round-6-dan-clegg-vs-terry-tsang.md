@@ -2,7 +2,6 @@
 id: 3tkp6t8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-6-dan-clegg-vs-terry-tsang
 title: 'Round 6: Dan Clegg vs. Terry Tsang'
 published: '2002-02-23'
 column_slug: event-coverage

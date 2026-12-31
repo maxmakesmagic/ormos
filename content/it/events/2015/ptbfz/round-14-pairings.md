@@ -2,7 +2,6 @@
 id: p5bn3mwa
 kind: event
 lang: it
-path: /it/events/2015/ptbfz/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-10-17'
 column_slug: null

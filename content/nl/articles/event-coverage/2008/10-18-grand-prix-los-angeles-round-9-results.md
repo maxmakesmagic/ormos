@@ -2,7 +2,6 @@
 id: 24rn67tg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-9-results
 title: 'Grand-Prix Los Angeles: Round 9 Results'
 published: '2008-10-18'
 column_slug: event-coverage

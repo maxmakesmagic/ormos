@@ -2,7 +2,6 @@
 id: 5tyfjwqd
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/08-24-going-off-to-war
 title: Going Off to War
 published: '2005-08-24'
 column_slug: theplaysthething

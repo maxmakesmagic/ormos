@@ -2,7 +2,6 @@
 id: 3a4363fh
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/quick-questions-3
 title: 'Quick Questions #3'
 published: '2015-08-09'
 column_slug: null

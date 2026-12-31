@@ -2,7 +2,6 @@
 id: a6xpdygk
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/11-10-game-in-the-gulf-magic-online-championship
 title: Game in the Gulf Magic Online Championship
 published: '2008-11-10'
 column_slug: magiconline

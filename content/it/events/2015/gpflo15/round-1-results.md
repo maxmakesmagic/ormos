@@ -2,7 +2,6 @@
 id: jjvqth9w
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-05-16'
 column_slug: null

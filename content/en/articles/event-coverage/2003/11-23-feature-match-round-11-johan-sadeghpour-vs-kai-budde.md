@@ -2,7 +2,6 @@
 id: y1b4mebc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-11-johan-sadeghpour-vs-kai-budde
 title: 'Feature Match Round 11: Johan Sadeghpour vs. Kai Budde'
 published: '2003-11-23'
 column_slug: event-coverage

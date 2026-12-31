@@ -2,7 +2,6 @@
 id: hk7bjenq
 kind: event
 lang: en
-path: /en/events/2021/competitive-modern-constructed-league-2017-09-04/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-09-04'
 column_slug: null

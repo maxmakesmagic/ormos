@@ -2,7 +2,6 @@
 id: wm2mwrws
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/04-01-card-of-the-day-april-2007
 title: Card of the Day - April, 2007
 published: '2007-04-01'
 column_slug: cardoftheday

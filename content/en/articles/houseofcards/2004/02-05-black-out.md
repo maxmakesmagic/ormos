@@ -2,7 +2,6 @@
 id: 27sxw1ch
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/02-05-black-out
 title: Black Out
 published: '2004-02-05'
 column_slug: houseofcards

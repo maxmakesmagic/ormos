@@ -2,7 +2,6 @@
 id: ve5wdsec
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-24-sketches-sway-of-the-stars-2
 title: 'Sketches: Sway of the Stars'
 published: '2005-02-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9amqvcmr
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/semifinals-ken-ho-vs-neil-reeves
 title: 'Semifinals: Ken Ho vs. Neil Reeves'
 published: null
 column_slug: null

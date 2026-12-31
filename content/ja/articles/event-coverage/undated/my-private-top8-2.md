@@ -2,7 +2,6 @@
 id: fbdhg70h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-private-top8-2
 title: 'My Private TOP8 : ドラフトでのレギオン・アンコモン'
 published: null
 column_slug: event-coverage

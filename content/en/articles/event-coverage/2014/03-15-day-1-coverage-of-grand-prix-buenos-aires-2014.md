@@ -2,7 +2,6 @@
 id: h25ahqmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-day-1-coverage-of-grand-prix-buenos-aires-2014
 title: Day 1 Coverage of Grand Prix Buenos Aires 2014
 published: '2014-03-15'
 column_slug: event-coverage

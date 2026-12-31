@@ -2,7 +2,6 @@
 id: m4afbecx
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-standings-sultai
 title: ROUND 5 STANDINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

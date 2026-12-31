@@ -2,7 +2,6 @@
 id: n5179rbq
 kind: event
 lang: en
-path: /en/events/2017/commander-challenge-2017-05-28/commander-challenge
 title: Commander Challenge
 published: '2017-05-28'
 column_slug: null

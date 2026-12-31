@@ -2,7 +2,6 @@
 id: te69792k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-4-michael-turian-vs-phil-freneau
 title: 'Round 4: Michael Turian vs. Phil Freneau'
 published: '2003-06-27'
 column_slug: event-coverage

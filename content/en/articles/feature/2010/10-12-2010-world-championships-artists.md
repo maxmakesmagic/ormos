@@ -2,7 +2,6 @@
 id: 1120g8av
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-12-2010-world-championships-artists
 title: 2010 World Championships Artists
 published: '2010-10-12'
 column_slug: feature

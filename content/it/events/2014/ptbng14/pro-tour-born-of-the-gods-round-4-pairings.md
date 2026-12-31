@@ -2,7 +2,6 @@
 id: m1r66jat
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-4-pairings
 title: Pro Tour Born of the Gods Round 4 Pairings
 published: '2014-02-21'
 column_slug: null

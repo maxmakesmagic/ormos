@@ -2,7 +2,6 @@
 id: h6dx28a8
 kind: event
 lang: nl
-path: /nl/events/2011/gpmon11/grand-prix-montreal-round-14-pairings
 title: Grand Prix Montreal Round 14 Pairings
 published: '2011-09-18'
 column_slug: null

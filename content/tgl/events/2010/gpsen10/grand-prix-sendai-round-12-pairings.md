@@ -2,7 +2,6 @@
 id: 12bac8mp
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-12-pairings
 title: Grand Prix-Sendai Round 12 Pairings
 published: '2010-06-04'
 column_slug: null

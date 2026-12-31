@@ -2,7 +2,6 @@
 id: enfkba81
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/02-23-oath-of-the-gatewatchs-multiplayer-all-stars
 title: Oath of the Gatewatch's Multiplayer All-Stars
 published: '2016-02-23'
 column_slug: how-to-build

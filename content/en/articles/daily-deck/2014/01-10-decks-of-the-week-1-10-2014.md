@@ -2,7 +2,6 @@
 id: 1kbeqt83
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-10-decks-of-the-week-1-10-2014
 title: 'Decks of the Week: 1/10/2014'
 published: '2014-01-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 13z08nbb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/07-17-azorius-ascendant-thank-you-sir-may-i-draw-another-part-2-of-3
 title: 'Azorius Ascendant: Thank you Sir, May I Draw Another? (Part 2 of 3)'
 published: '2006-07-17'
 column_slug: buildingonabudget

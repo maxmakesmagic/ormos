@@ -2,7 +2,6 @@
 id: h43x89cm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-09-draft-dgm-gtc-rtr-ptq-552735613
 title: 'Draft DGM GTC RTR PTQ #552735613'
 published: '2013-06-09'
 column_slug: magic-online-results

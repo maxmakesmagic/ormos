@@ -2,7 +2,6 @@
 id: nfvgcnye
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/04-13-rolling-the-dice
 title: Rolling the Dice
 published: '2015-04-13'
 column_slug: from-the-lab

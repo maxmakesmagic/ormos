@@ -2,7 +2,6 @@
 id: ynjeer9t
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-18-duel-decks-speed-vs-cunning
 title: 'Duel Decks: Speed vs. Cunning'
 published: '2014-08-18'
 column_slug: feature

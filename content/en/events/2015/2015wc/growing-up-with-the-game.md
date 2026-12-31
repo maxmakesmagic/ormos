@@ -2,7 +2,6 @@
 id: bn5v5s3d
 kind: event
 lang: en
-path: /en/events/2015/2015wc/growing-up-with-the-game
 title: Growing Up with the Game
 published: '2015-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4ta4pv1n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/12-27-morph-morph-back-and-forth
 title: Morph, Morph, Back and Forth
 published: '2002-12-27'
 column_slug: latestdevelopments

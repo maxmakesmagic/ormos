@@ -2,7 +2,6 @@
 id: 9mfp50z5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-christoph-lippert-vs-jim-herold
 title: 'Quarterfinal Feature Match: Christoph Lippert vs. Jim Herold'
 published: null
 column_slug: event-coverage

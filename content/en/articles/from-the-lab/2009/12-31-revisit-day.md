@@ -2,7 +2,6 @@
 id: qb5jnq49
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/12-31-revisit-day
 title: Revisit Day
 published: '2009-12-31'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: nrhmntac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-6-results
 title: Round 6 Results
 published: '2010-08-14'
 column_slug: event-coverage

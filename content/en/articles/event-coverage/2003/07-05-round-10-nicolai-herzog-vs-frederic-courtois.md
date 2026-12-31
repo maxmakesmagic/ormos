@@ -2,7 +2,6 @@
 id: at3snzm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-10-nicolai-herzog-vs-frederic-courtois
 title: 'Round 10: Nicolai Herzog vs. Frederic Courtois'
 published: '2003-07-05'
 column_slug: event-coverage

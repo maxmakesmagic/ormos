@@ -2,7 +2,6 @@
 id: c10x0b0x
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-16-limited-edition-collection
 title: Limited Edition Collection
 published: '2005-08-16'
 column_slug: feature

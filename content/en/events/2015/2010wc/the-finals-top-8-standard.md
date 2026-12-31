@@ -2,7 +2,6 @@
 id: kt8t8tbj
 kind: event
 lang: en
-path: /en/events/2015/2010wc/the-finals-top-8-standard
 title: The Finals Top 8 Standard
 published: '2010-12-13'
 column_slug: null

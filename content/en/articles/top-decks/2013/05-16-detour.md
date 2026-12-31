@@ -2,7 +2,6 @@
 id: 7emk5p7e
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-16-detour
 title: Detour
 published: '2013-05-16'
 column_slug: top-decks

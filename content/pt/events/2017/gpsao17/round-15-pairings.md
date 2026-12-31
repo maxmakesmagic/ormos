@@ -2,7 +2,6 @@
 id: z3cg3phr
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-08-13'
 column_slug: null

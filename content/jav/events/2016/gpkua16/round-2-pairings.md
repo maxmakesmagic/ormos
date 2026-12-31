@@ -2,7 +2,6 @@
 id: qp819kj6
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-10-22'
 column_slug: null

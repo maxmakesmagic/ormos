@@ -2,7 +2,6 @@
 id: m9a4tbqv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/12-22-building-on-a-budget-holiday-bosh
 title: Building On A Budget - Holiday Bosh
 published: '2003-12-22'
 column_slug: buildingonabudget

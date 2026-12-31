@@ -2,7 +2,6 @@
 id: 03tgn7ed
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/03-10-unravel-limited-at-beijing-barcelona-and-albuquerque
 title: Unravel Limited at Beijing, Barcelona, and Albuquerque
 published: '2016-03-10'
 column_slug: organized-play

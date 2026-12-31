@@ -2,7 +2,6 @@
 id: 1x12xqty
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-11-emergent-ramp
 title: Emergent Ramp
 published: '2013-06-11'
 column_slug: daily-deck

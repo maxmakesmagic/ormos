@@ -2,7 +2,6 @@
 id: 13mk6xb9
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/7-vs
 title: 'ラウンド 7: 浅原 晃 vs 塩津 龍馬'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3hwakfgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-day-2-deck-archtype-and-standings-breakdown
 title: Day 2 Deck Archtype and Standings Breakdown
 published: '2004-08-15'
 column_slug: event-coverage

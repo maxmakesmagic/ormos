@@ -2,7 +2,6 @@
 id: hkkcfw3w
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-24-the-blood-artists-subject
 title: The Blood Artist's Subject
 published: '2012-12-24'
 column_slug: feature

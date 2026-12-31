@@ -2,7 +2,6 @@
 id: 6k8wjv00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-jon-finkel-vs-murray-evans
 title: 'Round 7: Jon Finkel vs. Murray Evans'
 published: '2000-01-01'
 column_slug: event-coverage

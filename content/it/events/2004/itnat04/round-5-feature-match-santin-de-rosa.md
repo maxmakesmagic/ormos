@@ -2,7 +2,6 @@
 id: pt9m5mjk
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-5-feature-match-santin-de-rosa
 title: 'Round 5: Feature Match Santin - De Rosa'
 published: null
 column_slug: null

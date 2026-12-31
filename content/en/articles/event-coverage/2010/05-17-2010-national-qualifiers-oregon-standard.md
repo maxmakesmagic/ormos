@@ -2,7 +2,6 @@
 id: ym111c7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-oregon-standard
 title: '2010 National Qualifiers: Oregon, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

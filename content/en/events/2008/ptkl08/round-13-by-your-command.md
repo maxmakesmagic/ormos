@@ -2,7 +2,6 @@
 id: 5m9v9ets
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-13-by-your-command
 title: 'Round 13: By Your Command'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ghqtv4sv
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-19-on-the-boards
 title: On The Boards
 published: '2003-02-19'
 column_slug: magiconline

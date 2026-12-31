@@ -2,7 +2,6 @@
 id: 2nwzp5j2
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-4
 title: 'Draft 4:'
 published: null
 column_slug: null

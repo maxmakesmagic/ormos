@@ -2,7 +2,6 @@
 id: 40z623t4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-11-round-14-results
 title: Round 14 Results
 published: '2007-11-11'
 column_slug: event-coverage

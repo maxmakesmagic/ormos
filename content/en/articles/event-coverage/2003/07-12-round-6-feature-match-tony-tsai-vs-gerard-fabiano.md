@@ -2,7 +2,6 @@
 id: 5a74tq43
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-6-feature-match-tony-tsai-vs-gerard-fabiano
 title: 'Round 6 Feature Match: Tony Tsai vs. Gerard Fabiano'
 published: '2003-07-12'
 column_slug: event-coverage

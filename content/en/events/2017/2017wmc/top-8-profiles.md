@@ -2,7 +2,6 @@
 id: j19bajsf
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/top-8-profiles
 title: Top 8 Profiles
 published: '2017-12-02'
 column_slug: null

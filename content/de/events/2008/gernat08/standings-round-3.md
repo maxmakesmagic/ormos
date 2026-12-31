@@ -2,7 +2,6 @@
 id: wvx9pgxz
 kind: event
 lang: de
-path: /de/events/2008/gernat08/standings-round-3
 title: Standings Round 3
 published: '2008-08-29'
 column_slug: null

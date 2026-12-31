@@ -2,7 +2,6 @@
 id: sg88vgt7
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-23-magic-the-gathering-toolbox-terms-of-service
 title: 'Magic: The Gathering Toolbox Terms of Service'
 published: '2012-01-23'
 column_slug: feature

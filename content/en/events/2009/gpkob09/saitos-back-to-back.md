@@ -2,7 +2,6 @@
 id: 1ekxpbq0
 kind: event
 lang: en
-path: /en/events/2009/gpkob09/saitos-back-to-back
 title: Saito’s Back (to Back)!!!
 published: '2009-04-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7y40qwns
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-17-magic-the-gathering-20th-century-fox
 title: "Magic: The Gathering \x1A 20th Century Fox"
 published: '2014-01-17'
 column_slug: daily-deck

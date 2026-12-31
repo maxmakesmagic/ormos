@@ -2,7 +2,6 @@
 id: 2sfdatrt
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-05-shadowmage-himself
 title: Shadowmage Himself
 published: '2015-05-05'
 column_slug: feature

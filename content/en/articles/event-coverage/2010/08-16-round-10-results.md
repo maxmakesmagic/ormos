@@ -2,7 +2,6 @@
 id: jqth48y1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-10-results
 title: Round 10 Results
 published: '2010-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: adt6mh69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-deck-lists-block-constructed-lists-of-top-8-competitors
 title: 'Deck Lists: Block Constructed Lists of Top 8 Competitors'
 published: '2011-06-11'
 column_slug: event-coverage

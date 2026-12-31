@@ -2,7 +2,6 @@
 id: tvza7z02
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-16-ari-marmell
 title: Ari Marmell
 published: '2009-01-16'
 column_slug: feature

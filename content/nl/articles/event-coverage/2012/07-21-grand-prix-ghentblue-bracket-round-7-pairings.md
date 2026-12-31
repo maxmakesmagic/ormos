@@ -2,7 +2,6 @@
 id: k2zk485t
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-7-pairings
 title: Grand Prix GhentBlue Bracket Round 7 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

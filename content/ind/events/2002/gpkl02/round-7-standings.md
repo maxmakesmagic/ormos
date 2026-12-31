@@ -2,7 +2,6 @@
 id: a7exncf8
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

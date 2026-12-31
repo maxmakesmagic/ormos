@@ -2,7 +2,6 @@
 id: tnxy6f06
 kind: event
 lang: en
-path: /en/events/2012/gpsj12/grand-prix-san-jose-round-6-pairings
 title: Grand Prix San Jose Round 6 Pairings
 published: '2012-10-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aew72wrf
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/06-28-strength-in-numbers
 title: Strength in Numbers
 published: '2016-06-28'
 column_slug: card-preview

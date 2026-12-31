@@ -2,7 +2,6 @@
 id: gdxbdw6q
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: Changes as of Shards of Alara
 published: '2008-06-02'
 column_slug: feature

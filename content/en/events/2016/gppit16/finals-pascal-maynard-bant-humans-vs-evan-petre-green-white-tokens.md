@@ -2,7 +2,6 @@
 id: nqpn59fx
 kind: event
 lang: en
-path: /en/events/2016/gppit16/finals-pascal-maynard-bant-humans-vs-evan-petre-green-white-tokens
 title: 'Finals: Pascal Maynard (Bant Humans) vs. Evan Petre (Green-White Tokens)'
 published: '2016-06-27'
 column_slug: null

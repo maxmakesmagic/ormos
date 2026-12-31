@@ -2,7 +2,6 @@
 id: rnvts6nm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-27-block-midrange
 title: Block Midrange
 published: '2012-03-27'
 column_slug: daily-deck

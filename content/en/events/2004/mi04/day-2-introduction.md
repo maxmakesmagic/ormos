@@ -2,7 +2,6 @@
 id: xsffnrc7
 kind: event
 lang: en
-path: /en/events/2004/mi04/day-2-introduction
 title: Day 2 Introduction
 published: null
 column_slug: null

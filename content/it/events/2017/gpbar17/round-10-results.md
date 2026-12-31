@@ -2,7 +2,6 @@
 id: h5z5fcs0
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-03-12'
 column_slug: null

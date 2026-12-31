@@ -2,7 +2,6 @@
 id: ad102mbx
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-final-standings
 title: Grand Prix Boston Final Standings
 published: '2012-08-26'
 column_slug: null

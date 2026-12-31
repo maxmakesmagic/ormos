@@ -2,7 +2,6 @@
 id: 6qmmmxhw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-10-pros-bloom
 title: Pros Bloom
 published: '2011-02-10'
 column_slug: daily-deck

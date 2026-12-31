@@ -2,7 +2,6 @@
 id: ce1nweat
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-07-eldritch-moon-tokens-and-promo-cards
 title: Eldritch Moon Tokens and Promo Cards
 published: '2016-07-07'
 column_slug: feature

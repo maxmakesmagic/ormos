@@ -2,7 +2,6 @@
 id: 6e084nz6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-rhode-island-standard
 title: '2010 National Qualifiers: Rhode Island, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

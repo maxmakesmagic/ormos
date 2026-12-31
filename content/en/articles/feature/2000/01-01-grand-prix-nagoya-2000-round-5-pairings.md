@@ -2,7 +2,6 @@
 id: f3a632md
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-round-5-pairings
 title: Grand Prix-Nagoya 2000 Round 5 Pairings
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2yvsssb0
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-3-standings
 title: Round 3 Standings
 published: '2015-10-31'
 column_slug: null

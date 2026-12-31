@@ -2,7 +2,6 @@
 id: 51amrb3n
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/07-12-decks-of-the-week-7-12-2013
 title: 'Decks of the Week: 7/12/2013'
 published: '2013-07-12'
 column_slug: decks-of-the-week

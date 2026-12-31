@@ -2,7 +2,6 @@
 id: frmsgvrx
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-14-results
 title: 'Grand Prix Paris 2009: Round 14 Results'
 published: '2009-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 613kkbe6
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/06-29-o-draft-dos-tugas
 title: O Draft dos Tugas
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dthhvs17
 kind: event
 lang: en
-path: /en/events/2017/gplv17/day-2-top-moments
 title: Day 2 Top Moments
 published: '2017-06-17'
 column_slug: null

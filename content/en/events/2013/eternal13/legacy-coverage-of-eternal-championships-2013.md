@@ -2,7 +2,6 @@
 id: wypexxdz
 kind: event
 lang: en
-path: /en/events/2013/eternal13/legacy-coverage-of-eternal-championships-2013
 title: Legacy Coverage of Eternal Championships 2013
 published: '2013-11-02'
 column_slug: null

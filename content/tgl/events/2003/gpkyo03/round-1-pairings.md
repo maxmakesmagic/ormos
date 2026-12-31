@@ -2,7 +2,6 @@
 id: ynyp2mea
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

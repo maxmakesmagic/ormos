@@ -2,7 +2,6 @@
 id: a23nq02g
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/quick-question-2
 title: 'QUICK QUESTION #2'
 published: '2014-10-25'
 column_slug: null

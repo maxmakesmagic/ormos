@@ -2,7 +2,6 @@
 id: ssgska4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-09-playtesting-for-regionals-part-2
 title: Playtesting for Regionals Part 2
 published: '2002-04-09'
 column_slug: event-coverage

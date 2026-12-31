@@ -2,7 +2,6 @@
 id: ryajabve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-round-3-feature-match-klaus-jons-vs-jorg-unfried
 title: 'Round 3: Feature Match – Klaus Jöns vs. Jörg Unfried'
 published: '2011-08-12'
 column_slug: event-coverage

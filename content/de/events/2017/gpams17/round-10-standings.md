@@ -2,7 +2,6 @@
 id: 0zsy4020
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-06-04'
 column_slug: null

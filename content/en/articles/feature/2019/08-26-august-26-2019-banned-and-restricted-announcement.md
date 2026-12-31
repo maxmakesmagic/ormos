@@ -2,7 +2,6 @@
 id: srna4v5s
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-26-august-26-2019-banned-and-restricted-announcement
 title: August 26, 2019 Banned and Restricted Announcement
 published: '2019-08-26'
 column_slug: feature

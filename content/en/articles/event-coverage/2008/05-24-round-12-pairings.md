@@ -2,7 +2,6 @@
 id: 1g9kw2w4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-12-pairings
 title: Round 12 Pairings
 published: '2008-05-24'
 column_slug: event-coverage

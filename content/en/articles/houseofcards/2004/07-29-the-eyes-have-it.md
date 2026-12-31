@@ -2,7 +2,6 @@
 id: 53xa81eg
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/07-29-the-eyes-have-it
 title: The Eyes Have It
 published: '2004-07-29'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: nd4kve1c
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/12-04-delicious-turkey-day-concoction
 title: Delicious Turkey Day Concoction
 published: '2008-12-04'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 10f3qxzh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-deck-tech-san-diego-zoo-with-chris-fennell
 title: 'Video Deck Tech: San Diego Zoo with Chris Fennell'
 published: '2013-05-18'
 column_slug: event-coverage

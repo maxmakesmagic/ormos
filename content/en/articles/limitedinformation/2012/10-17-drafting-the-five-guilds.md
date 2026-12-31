@@ -2,7 +2,6 @@
 id: xwvnhb1n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/10-17-drafting-the-five-guilds
 title: Drafting the Five Guilds
 published: '2012-10-17'
 column_slug: limitedinformation

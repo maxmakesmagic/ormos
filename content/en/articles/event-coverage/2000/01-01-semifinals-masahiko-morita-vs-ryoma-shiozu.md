@@ -2,7 +2,6 @@
 id: 2ph79qsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-masahiko-morita-vs-ryoma-shiozu
 title: 'Semifinals: Masahiko Morita vs. Ryoma Shiozu'
 published: '2000-01-01'
 column_slug: event-coverage

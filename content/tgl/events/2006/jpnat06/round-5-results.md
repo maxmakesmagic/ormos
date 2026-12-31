@@ -2,7 +2,6 @@
 id: 7q9dh93t
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

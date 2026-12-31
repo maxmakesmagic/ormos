@@ -2,7 +2,6 @@
 id: cg6ptddt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-8-tiago-chan-vs-ricardo-guerra
 title: 'Round 8: Tiago Chan vs. Ricardo Guerra'
 published: '2002-03-23'
 column_slug: event-coverage

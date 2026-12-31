@@ -2,7 +2,6 @@
 id: ntna96dd
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-11-01'
 column_slug: null

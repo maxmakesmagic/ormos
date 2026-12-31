@@ -2,7 +2,6 @@
 id: y4g36s15
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-11-dci-judges-and-friday-night-magic
 title: DCI Judges and Friday Night Magic
 published: '2010-01-11'
 column_slug: feature

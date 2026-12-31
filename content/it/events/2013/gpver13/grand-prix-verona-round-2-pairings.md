@@ -2,7 +2,6 @@
 id: kec1zfyv
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-2-pairings
 title: Grand Prix Verona Round 2 Pairings
 published: '2013-03-09'
 column_slug: null

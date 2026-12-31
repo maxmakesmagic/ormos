@@ -2,7 +2,6 @@
 id: 7tmbds0x
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-04-magic-online-bug-blog-june-4-2015
 title: Magic Online Bug Blog June 4, 2015
 published: '2015-06-04'
 column_slug: magiconline

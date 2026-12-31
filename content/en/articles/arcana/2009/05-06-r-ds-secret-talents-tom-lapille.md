@@ -2,7 +2,6 @@
 id: dnfv03tv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-06-r-ds-secret-talents-tom-lapille
 title: 'R&D''s Secret Talents: Tom LaPille'
 published: '2009-05-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9fhwkanz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-23-modern-blue-treasures
 title: Modern Blue Treasures
 published: '2013-04-23'
 column_slug: daily-deck

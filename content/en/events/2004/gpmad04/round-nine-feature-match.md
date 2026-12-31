@@ -2,7 +2,6 @@
 id: 56s3kf29
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-nine-feature-match
 title: 'Round Nine Feature Match:'
 published: null
 column_slug: null

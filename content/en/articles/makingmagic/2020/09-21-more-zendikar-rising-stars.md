@@ -2,7 +2,6 @@
 id: qrny891q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/09-21-more-zendikar-rising-stars
 title: More Zendikar Rising Stars
 published: '2020-09-21'
 column_slug: makingmagic

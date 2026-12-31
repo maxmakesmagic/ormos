@@ -2,7 +2,6 @@
 id: 7ymx5qgp
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-14-pairings
 title: Grand Prix Denver Round 14 Pairings
 published: '2011-02-20'
 column_slug: null

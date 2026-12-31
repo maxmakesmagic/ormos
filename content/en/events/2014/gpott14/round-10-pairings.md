@@ -2,7 +2,6 @@
 id: v3ky9rhj
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-11-24'
 column_slug: null

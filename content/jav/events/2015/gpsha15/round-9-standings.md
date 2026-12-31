@@ -2,7 +2,6 @@
 id: ze9wkhhs
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-05-16'
 column_slug: null

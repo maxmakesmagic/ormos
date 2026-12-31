@@ -2,7 +2,6 @@
 id: 68zptdj7
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/round-14-feature-match-marcio-carvalho-vs-manuel-amador-barrero
 title: 'Round 14 Feature Match: Marcio Carvalho vs. Manuel Amador Barrero'
 published: '2015-02-15'
 column_slug: null

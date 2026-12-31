@@ -2,7 +2,6 @@
 id: enygcz4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-2001-pro-tour-standings
 title: 2000-2001 Pro Tour Standings
 published: null
 column_slug: event-coverage

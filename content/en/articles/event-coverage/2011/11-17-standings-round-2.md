@@ -2,7 +2,6 @@
 id: wgbvd13x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-round-2
 title: Standings Round 2
 published: '2011-11-17'
 column_slug: event-coverage

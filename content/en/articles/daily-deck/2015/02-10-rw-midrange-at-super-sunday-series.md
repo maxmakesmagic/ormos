@@ -2,7 +2,6 @@
 id: cp2hyzf4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-10-rw-midrange-at-super-sunday-series
 title: RW Midrange at Super Sunday Series
 published: '2015-02-10'
 column_slug: daily-deck

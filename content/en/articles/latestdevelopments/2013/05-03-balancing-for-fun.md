@@ -2,7 +2,6 @@
 id: qgzzgeyf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/05-03-balancing-for-fun
 title: Balancing for Fun
 published: '2013-05-03'
 column_slug: latestdevelopments

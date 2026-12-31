@@ -2,7 +2,6 @@
 id: 8hmwe4sz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/02-12-hunting-down-inspiration
 title: Hunting Down Inspiration
 published: '2014-02-12'
 column_slug: from-the-lab

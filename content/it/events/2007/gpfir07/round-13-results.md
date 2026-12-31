@@ -2,7 +2,6 @@
 id: 8jr6s1dw
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

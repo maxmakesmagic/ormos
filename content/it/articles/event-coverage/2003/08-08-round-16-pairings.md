@@ -2,7 +2,6 @@
 id: j3wtk24a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-16-pairings
 title: Round 16 Pairings
 published: '2003-08-08'
 column_slug: event-coverage

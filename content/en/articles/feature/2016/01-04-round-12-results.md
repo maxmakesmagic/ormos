@@ -2,7 +2,6 @@
 id: a59j01ds
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-12-results
 title: Round 12 Results
 published: '2016-01-04'
 column_slug: feature

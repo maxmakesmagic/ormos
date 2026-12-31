@@ -2,7 +2,6 @@
 id: jtcqdnq3
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/final-standings-by-player
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

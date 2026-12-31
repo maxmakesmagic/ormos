@@ -2,7 +2,6 @@
 id: 985vp4z3
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-3-results-2
 title: Round 3 Results
 published: null
 column_slug: null

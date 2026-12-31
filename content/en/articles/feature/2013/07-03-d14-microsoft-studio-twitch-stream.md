@@ -2,7 +2,6 @@
 id: pf1msbe0
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-03-d14-microsoft-studio-twitch-stream
 title: D14 Microsoft Studio Twitch Stream
 published: '2013-07-03'
 column_slug: feature

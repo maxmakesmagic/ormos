@@ -2,7 +2,6 @@
 id: jazcg9tf
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-05-practical-advice-for-your-first-pro-tour
 title: Practical Advice for Your First Pro Tour
 published: '2004-10-05'
 column_slug: feature

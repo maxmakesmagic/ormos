@@ -2,7 +2,6 @@
 id: 9xcgbagz
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-25-magic-in-the-air
 title: Magic in the Air
 published: '2009-05-25'
 column_slug: feature

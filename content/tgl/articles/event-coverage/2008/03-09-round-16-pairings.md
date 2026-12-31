@@ -2,7 +2,6 @@
 id: 0wx0vxeg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-09-round-16-pairings
 title: Round 16 Pairings
 published: '2008-03-09'
 column_slug: event-coverage

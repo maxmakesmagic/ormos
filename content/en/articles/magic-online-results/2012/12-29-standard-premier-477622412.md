@@ -2,7 +2,6 @@
 id: h81qtrmr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-29-standard-premier-477622412
 title: 'Standard Premier #477622412'
 published: '2012-12-29'
 column_slug: magic-online-results

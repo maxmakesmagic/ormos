@@ -2,7 +2,6 @@
 id: 3zstq5sa
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/12-13-saturday-school-56
 title: 'Saturday School #56'
 published: '2003-12-13'
 column_slug: saturdayschool

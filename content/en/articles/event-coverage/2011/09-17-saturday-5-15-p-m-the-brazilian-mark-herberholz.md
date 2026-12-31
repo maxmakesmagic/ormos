@@ -2,7 +2,6 @@
 id: 3vaff3f6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-saturday-5-15-p-m-the-brazilian-mark-herberholz
 title: Saturday, 5:15 p.m. - The Brazilian Mark Herberholz
 published: '2011-09-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 68z3yk93
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/01-15-two-or-more-for-one
 title: Two-or-More For One
 published: '2015-01-15'
 column_slug: command-tower

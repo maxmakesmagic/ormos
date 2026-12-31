@@ -2,7 +2,6 @@
 id: q1sxrz2c
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-31-the-world-of-innistrad
 title: The World of Innistrad
 published: '2011-08-31'
 column_slug: feature

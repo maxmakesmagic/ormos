@@ -2,7 +2,6 @@
 id: wvmpq8wa
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-4-blue-standings
 title: ROUND 4 BLUE STANDINGS
 published: '2015-04-18'
 column_slug: null

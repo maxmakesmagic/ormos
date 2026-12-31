@@ -2,7 +2,6 @@
 id: 9sdpf5wx
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/07-10-sets-of-five-part-i
 title: Sets of Five, Part I
 published: '2002-07-10'
 column_slug: uncommonknowledge

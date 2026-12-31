@@ -2,7 +2,6 @@
 id: 89sg13xs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/01-22-season-to-taste
 title: Season to Taste
 published: '2008-01-22'
 column_slug: limitedinformation

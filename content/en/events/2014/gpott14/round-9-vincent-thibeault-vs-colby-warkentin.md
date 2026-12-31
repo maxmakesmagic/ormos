@@ -2,7 +2,6 @@
 id: 6b95gh6f
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-9-vincent-thibeault-vs-colby-warkentin
 title: 'ROUND 9: VINCENT THIBEAULT VS. COLBY WARKENTIN'
 published: '2014-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bc6f6kr9
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/deck-tech-cheesequake
 title: 'Deck Tech: Cheesequake'
 published: null
 column_slug: null

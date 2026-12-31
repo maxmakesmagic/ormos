@@ -2,7 +2,6 @@
 id: 4em15m0q
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-31-throwback-standard-gauntlet-4-mirrodin-standard
 title: 'Throwback Standard Gauntlet 4: Mirrodin Standard'
 published: '2017-05-31'
 column_slug: magiconline

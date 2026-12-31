@@ -2,7 +2,6 @@
 id: 0ygxyjz7
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-8-osamu-fujita-vs-yosiyuki-kawasima
 title: 'Round 8: Osamu Fujita vs. Yosiyuki Kawasima'
 published: null
 column_slug: null

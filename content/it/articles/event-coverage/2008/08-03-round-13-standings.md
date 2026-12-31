@@ -2,7 +2,6 @@
 id: zfz04qm3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-13-standings
 title: Round 13 Standings
 published: '2008-08-03'
 column_slug: event-coverage

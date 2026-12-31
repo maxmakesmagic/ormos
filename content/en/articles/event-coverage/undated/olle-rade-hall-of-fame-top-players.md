@@ -2,7 +2,6 @@
 id: vstnpb3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/olle-rade-hall-of-fame-top-players
 title: OLLE RÅDE - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n75m9j6t
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/12-04-color-commitment
 title: Color Commitment
 published: '2013-12-04'
 column_slug: limitedinformation

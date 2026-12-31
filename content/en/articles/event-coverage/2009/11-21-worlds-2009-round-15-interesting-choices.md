@@ -2,7 +2,6 @@
 id: tscdvm1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-worlds-2009-round-15-interesting-choices
 title: 'Worlds 2009 Round 15: Interesting Choices'
 published: '2009-11-21'
 column_slug: event-coverage

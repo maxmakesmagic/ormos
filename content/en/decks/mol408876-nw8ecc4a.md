@@ -2,7 +2,6 @@
 id: nw8ecc4a
 kind: deck
 lang: en
-path: /en/decks/mol408876-nw8ecc4a
 title: Magic Online Premier Event Top 8 Decklists (mol408876)
 published: null
 event_code: null

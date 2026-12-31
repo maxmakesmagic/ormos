@@ -2,7 +2,6 @@
 id: jacs1rnp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-1-standings
 title: Round 1 Standings
 published: '2006-08-20'
 column_slug: event-coverage

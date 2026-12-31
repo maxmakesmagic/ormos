@@ -2,7 +2,6 @@
 id: d1v4maqz
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-01-08'
 column_slug: null

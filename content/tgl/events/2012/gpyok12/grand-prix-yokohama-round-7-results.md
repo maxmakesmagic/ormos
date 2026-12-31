@@ -2,7 +2,6 @@
 id: pcv2z3r3
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-7-results
 title: Grand Prix Yokohama Round 7 Results
 published: '2012-06-23'
 column_slug: null

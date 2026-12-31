@@ -2,7 +2,6 @@
 id: 9nff58ba
 kind: event
 lang: en
-path: /en/events/2017/ptaer/semifinals-8-marcio-carvalho-mardu-vehicles-vs-donald-smith-mardu-vehicles
 title: 'Semifinals: (8) Márcio Carvalho (Mardu Vehicles) vs. Donald Smith (Mardu Vehicles)'
 published: '2017-02-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h4zfdmhf
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-15-pairings
 title: 2012 Pro Tour Dark Ascension Round 15 Pairings
 published: '2012-02-11'
 column_slug: null

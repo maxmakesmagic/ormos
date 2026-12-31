@@ -2,7 +2,6 @@
 id: c1pzyp1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-lenny-collins-vs-richard-johnston
 title: 'Quarterfinal: Lenny Collins vs. Richard Johnston'
 published: '2000-01-01'
 column_slug: event-coverage

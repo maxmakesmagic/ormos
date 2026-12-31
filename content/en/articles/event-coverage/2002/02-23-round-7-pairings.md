@@ -2,7 +2,6 @@
 id: se0972q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-7-pairings
 title: Round 7 Pairings
 published: '2002-02-23'
 column_slug: event-coverage

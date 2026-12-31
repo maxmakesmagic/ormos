@@ -2,7 +2,6 @@
 id: af68cgxw
 kind: article
 lang: en
-path: /en/articles/treasure-chests/undated/announcements
 title: Magic Online Treasure Chest Announcements
 column_slug: treasure-chests
 column: Treasure Chests

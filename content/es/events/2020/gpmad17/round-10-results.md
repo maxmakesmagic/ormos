@@ -2,7 +2,6 @@
 id: evtww2nb
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dzpbkpm3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-03-big-red
 title: Big Red
 published: '2009-09-03'
 column_slug: daily-deck

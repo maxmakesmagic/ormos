@@ -2,7 +2,6 @@
 id: cmrx2sd1
 kind: deck
 lang: en
-path: /en/decks/top-block-constructed-decklists-cmrx2sd1
 title: Top Block Constructed Decklists
 published: 2014-05-18
 event_code: null

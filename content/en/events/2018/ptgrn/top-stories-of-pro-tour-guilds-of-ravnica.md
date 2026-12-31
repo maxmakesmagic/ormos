@@ -2,7 +2,6 @@
 id: 8dmw7fz1
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/top-stories-of-pro-tour-guilds-of-ravnica
 title: Top Stories of Pro Tour Guilds of Ravnica
 published: '2018-11-11'
 column_slug: null

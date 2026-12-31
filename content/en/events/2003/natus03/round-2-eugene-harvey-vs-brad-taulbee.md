@@ -2,7 +2,6 @@
 id: 09pbdx47
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-2-eugene-harvey-vs-brad-taulbee
 title: 'Round 2: Eugene Harvey vs. Brad Taulbee'
 published: null
 column_slug: null

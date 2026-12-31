@@ -2,7 +2,6 @@
 id: e8a93t8q
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

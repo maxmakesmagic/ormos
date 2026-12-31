@@ -2,7 +2,6 @@
 id: xdf9j7tp
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-15-revealed-at-gamescom
 title: Revealed at Gamescom
 published: '2014-08-15'
 column_slug: arcana

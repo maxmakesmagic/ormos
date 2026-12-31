@@ -2,7 +2,6 @@
 id: fw8v8wjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-deck-lists-block-constructed-lists-o-z
 title: 'Deck Lists: Block Constructed Lists O-Z'
 published: '2009-06-07'
 column_slug: event-coverage

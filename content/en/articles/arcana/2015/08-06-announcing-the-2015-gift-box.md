@@ -2,7 +2,6 @@
 id: xyj4dpnw
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-06-announcing-the-2015-gift-box
 title: Announcing the 2015 Gift Box
 published: '2015-08-06'
 column_slug: arcana

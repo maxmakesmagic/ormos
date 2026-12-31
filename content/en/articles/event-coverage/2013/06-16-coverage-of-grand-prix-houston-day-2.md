@@ -2,7 +2,6 @@
 id: a7e877qb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-coverage-of-grand-prix-houston-day-2
 title: Coverage of Grand Prix Houston Day 2
 published: '2013-06-16'
 column_slug: event-coverage

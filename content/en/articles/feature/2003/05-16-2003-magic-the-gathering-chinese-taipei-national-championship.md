@@ -2,7 +2,6 @@
 id: dencv7qy
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-16-2003-magic-the-gathering-chinese-taipei-national-championship
 title: '2003 Magic: The Gathering Chinese Taipei National Championship'
 published: '2003-05-16'
 column_slug: feature

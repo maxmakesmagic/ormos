@@ -2,7 +2,6 @@
 id: rbe72dvw
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/11-18-worlds-beyond-our-own
 title: Worlds Beyond Our Own
 published: '2009-11-18'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 0v9akndd
 kind: event
 lang: en
-path: /en/events/2007/worlds07/teams-round-3-start-the-beatdown
 title: 'Teams Round 3: "Start the Beatdown!"'
 published: null
 column_slug: null

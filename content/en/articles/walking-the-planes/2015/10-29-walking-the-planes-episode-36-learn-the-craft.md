@@ -2,7 +2,6 @@
 id: df9vty4n
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2015/10-29-walking-the-planes-episode-36-learn-the-craft
 title: 'Walking the Planes, Episode 36: "Learn the Craft"'
 published: '2015-10-29'
 column_slug: walking-the-planes

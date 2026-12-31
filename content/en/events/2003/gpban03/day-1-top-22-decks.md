@@ -2,7 +2,6 @@
 id: anesk6ns
 kind: event
 lang: en
-path: /en/events/2003/gpban03/day-1-top-22-decks
 title: Day 1 Top 22 Decks
 published: null
 column_slug: null

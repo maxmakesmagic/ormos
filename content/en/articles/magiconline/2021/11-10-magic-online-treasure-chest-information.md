@@ -2,7 +2,6 @@
 id: hy5mzz12
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/11-10-magic-online-treasure-chest-information
 title: Magic Online Treasure Chest Information
 published: '2021-11-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: gyrgs414
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-15-artistic-zombie-aristocrats
 title: Artistic Zombie Aristocrats
 published: '2012-10-15'
 column_slug: daily-deck

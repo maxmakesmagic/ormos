@@ -2,7 +2,6 @@
 id: h7vmmahn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-21-andrew-ohlschwagers-dragon-control
 title: Andrew Ohlschwager’s Dragon Control
 published: '2015-04-21'
 column_slug: daily-deck

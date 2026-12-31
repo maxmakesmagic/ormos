@@ -2,7 +2,6 @@
 id: js48f79g
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-31-march-aprils-fnm-promos
 title: March & April's FNM Promos
 published: '2014-01-31'
 column_slug: feature

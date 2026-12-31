@@ -2,7 +2,6 @@
 id: yer3arsa
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/02-23-standard-premier-506162313
 title: 'Standard Premier #506162313'
 published: '2013-02-23'
 column_slug: magic-online-results

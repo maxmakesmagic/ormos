@@ -2,7 +2,6 @@
 id: 2wabfwfc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/03-06-the-fated-encounter
 title: The Fated Encounter
 published: '2012-03-06'
 column_slug: seriousfun

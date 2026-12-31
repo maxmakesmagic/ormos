@@ -2,7 +2,6 @@
 id: grptnqa6
 kind: event
 lang: cat
-path: /cat/events/2003/neworleans03/2003-pro-tournew-orleans-qualifiers
 title: 2003 Pro Tour–New Orleans Qualifiers
 published: null
 column_slug: null

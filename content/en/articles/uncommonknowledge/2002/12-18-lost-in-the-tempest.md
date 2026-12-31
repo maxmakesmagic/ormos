@@ -2,7 +2,6 @@
 id: 6w5wfz32
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/12-18-lost-in-the-tempest
 title: Lost in the Tempest
 published: '2002-12-18'
 column_slug: uncommonknowledge

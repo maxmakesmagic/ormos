@@ -2,7 +2,6 @@
 id: y8f15erj
 kind: article
 lang: en
-path: /en/articles/feature/2018/08-14-announcing-the-brawl-championship
 title: Announcing the Brawl Championship
 published: '2018-08-14'
 column_slug: feature

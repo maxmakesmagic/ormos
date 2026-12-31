@@ -2,7 +2,6 @@
 id: fk0j24e7
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento
 title: Martell Displays Mastery of Theros in Sacramento
 published: '2014-01-19'
 column_slug: null

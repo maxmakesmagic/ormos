@@ -2,7 +2,6 @@
 id: xxb5mb1z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/copemans-creatures-conquer
 title: Copeman's Creatures Conquer
 published: null
 column_slug: event-coverage

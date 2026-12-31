@@ -2,7 +2,6 @@
 id: z6m2ypxx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinal-draft-1-alphabetaunlimited-com-vs-4-fire-beat
 title: 'Semifinal Draft: (1) AlphaBetaUnlimited.com vs. (4) Fire Beat'
 published: '2000-01-01'
 column_slug: feature

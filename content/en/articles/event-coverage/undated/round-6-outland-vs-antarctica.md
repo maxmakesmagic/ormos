@@ -2,7 +2,6 @@
 id: 8w9qpc2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-outland-vs-antarctica
 title: 'Round 6: Outland vs. Antarctica'
 published: null
 column_slug: event-coverage

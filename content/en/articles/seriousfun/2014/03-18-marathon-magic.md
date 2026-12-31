@@ -2,7 +2,6 @@
 id: 3p3zfg8n
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/03-18-marathon-magic
 title: Marathon Magic
 published: '2014-03-18'
 column_slug: seriousfun

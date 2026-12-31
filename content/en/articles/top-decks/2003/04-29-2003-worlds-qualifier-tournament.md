@@ -2,7 +2,6 @@
 id: ae6qanqd
 kind: article
 lang: en
-path: /en/articles/top-decks/2003/04-29-2003-worlds-qualifier-tournament
 title: 2003 Worlds Qualifier Tournament
 published: '2003-04-29'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: jg5c5pnt
 kind: event
 lang: en
-path: /en/events/2016/gppra16/the-9-0-decks-after-day-1-of-grand-prix-prague-2016
 title: The 9-0 Decks after Day 1 of Grand Prix Prague 2016
 published: '2016-06-12'
 column_slug: null

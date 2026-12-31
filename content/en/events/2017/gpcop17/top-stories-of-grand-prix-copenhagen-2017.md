@@ -2,7 +2,6 @@
 id: 84sksp08
 kind: event
 lang: en
-path: /en/events/2017/gpcop17/top-stories-of-grand-prix-copenhagen-2017
 title: Top Stories of Grand Prix Copenhagen 2017
 published: '2017-05-28'
 column_slug: null

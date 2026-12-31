@@ -2,7 +2,6 @@
 id: q4444qb8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-11-top-8-decks
 title: Top 8 Decks
 published: '2007-11-11'
 column_slug: event-coverage

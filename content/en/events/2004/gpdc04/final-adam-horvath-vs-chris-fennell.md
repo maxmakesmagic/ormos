@@ -2,7 +2,6 @@
 id: 320rsxp6
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/final-adam-horvath-vs-chris-fennell
 title: 'Final: - Adam Horvath vs. Chris Fennell'
 published: null
 column_slug: null

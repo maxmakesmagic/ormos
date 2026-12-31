@@ -2,7 +2,6 @@
 id: wgftse65
 kind: event
 lang: en
-path: /en/events/2007/usnat07/draft-report-pod-1
 title: 'Draft Report: Pod 1'
 published: null
 column_slug: null

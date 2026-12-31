@@ -2,7 +2,6 @@
 id: w00rpep9
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-02-collusion-and-the-appearance-of-impropriety
 title: Collusion and the Appearance of Impropriety
 published: '2001-08-02'
 column_slug: feature

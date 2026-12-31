@@ -2,7 +2,6 @@
 id: 9hz5fprn
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2020-06-15/vintage-challenge
 title: Vintage Challenge
 published: '2020-06-15'
 column_slug: null

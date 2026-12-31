@@ -2,7 +2,6 @@
 id: b9k839rs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-23-grand-prix-pittsburgh-winning-decklist
 title: GRAND PRIX PITTSBURGH WINNING DECKLIST
 published: '2015-11-23'
 column_slug: daily-deck

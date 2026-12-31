@@ -2,7 +2,6 @@
 id: 3z6nedhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-23-round-2-playerlist
 title: Round 2 Playerlist
 published: '2008-08-23'
 column_slug: event-coverage

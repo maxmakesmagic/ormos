@@ -2,7 +2,6 @@
 id: 51tmb07t
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-7-yellow-pairings
 title: ROUND 7 YELLOW PAIRINGS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rd1wjtfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-final-draft-antonio-de-rosa
 title: 'Final Draft: Antonio De Rosa'
 published: '2003-10-19'
 column_slug: event-coverage

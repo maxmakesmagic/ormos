@@ -2,7 +2,6 @@
 id: ypts58mv
 kind: event
 lang: en
-path: /en/events/2004/ptams04/quarterfinals-3
 title: 'Quarterfinals:'
 published: null
 column_slug: null

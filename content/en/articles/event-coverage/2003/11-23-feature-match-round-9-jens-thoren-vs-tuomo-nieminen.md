@@ -2,7 +2,6 @@
 id: bhm2t6w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-9-jens-thoren-vs-tuomo-nieminen
 title: 'Feature Match Round 9: Jens Thoren vs. Tuomo Nieminen'
 published: '2003-11-23'
 column_slug: event-coverage

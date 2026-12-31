@@ -2,7 +2,6 @@
 id: b2nbk5gr
 kind: event
 lang: en
-path: /en/events/2022/legacy-constructed-league-2016-03-16-0/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-16'
 column_slug: null

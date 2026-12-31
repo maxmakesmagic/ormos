@@ -2,7 +2,6 @@
 id: 5b0z14cj
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

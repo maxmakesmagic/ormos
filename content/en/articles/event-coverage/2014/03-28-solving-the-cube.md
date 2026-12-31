@@ -2,7 +2,6 @@
 id: pdkfcm81
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-solving-the-cube
 title: Solving the Cube
 published: '2014-03-28'
 column_slug: event-coverage

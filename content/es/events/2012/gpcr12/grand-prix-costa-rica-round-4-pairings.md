@@ -2,7 +2,6 @@
 id: bpkebr9f
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-4-pairings
 title: Grand Prix Costa Rica Round 4 Pairings
 published: '2012-09-15'
 column_slug: null

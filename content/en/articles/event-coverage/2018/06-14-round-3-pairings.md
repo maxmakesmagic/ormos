@@ -2,7 +2,6 @@
 id: z5ykjhw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-3-pairings
 title: Round 3 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

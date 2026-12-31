@@ -2,7 +2,6 @@
 id: q1whfc3m
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/ronde-9-frank-karsten-tegen-daniel-zink
 title: 'Ronde 9: Frank Karsten tegen Daniel Zink'
 published: null
 column_slug: null

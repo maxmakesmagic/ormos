@@ -2,7 +2,6 @@
 id: zcdjj9zy
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/draft-report-5
 title: 'Draft Report:'
 published: null
 column_slug: null

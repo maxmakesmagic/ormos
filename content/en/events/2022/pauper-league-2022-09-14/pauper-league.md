@@ -2,7 +2,6 @@
 id: xjkeqbpz
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-09-14/pauper-league
 title: Pauper League
 published: '2022-09-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: efm493c9
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2017-10-08/vintage-challenge
 title: Vintage Challenge
 published: '2017-10-08'
 column_slug: null

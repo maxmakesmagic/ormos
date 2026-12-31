@@ -2,7 +2,6 @@
 id: hhzzvhxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/cardhoarder-2016-17-team-series
 title: Cardhoarder | 2016-17 Team Series
 published: null
 column_slug: event-coverage

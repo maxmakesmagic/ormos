@@ -2,7 +2,6 @@
 id: 1ksnrmnp
 kind: event
 lang: en
-path: /en/events/2012/madrid12/grand-prix-madrid-event-information
 title: Grand Prix Madrid Event Information
 published: null
 column_slug: null

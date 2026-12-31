@@ -2,7 +2,6 @@
 id: rhykbyhc
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-11-results
 title: Round 11 Results
 published: '2018-11-15'
 column_slug: null

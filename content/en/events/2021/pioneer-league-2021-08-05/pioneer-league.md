@@ -2,7 +2,6 @@
 id: qkenz0gz
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-08-05/pioneer-league
 title: Pioneer League
 published: '2021-08-05'
 column_slug: null

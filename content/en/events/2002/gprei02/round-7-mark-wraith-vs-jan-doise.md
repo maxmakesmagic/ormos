@@ -2,7 +2,6 @@
 id: 96hsk38p
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-7-mark-wraith-vs-jan-doise
 title: 'Round 7: Mark Wraith vs. Jan Doise'
 published: null
 column_slug: null

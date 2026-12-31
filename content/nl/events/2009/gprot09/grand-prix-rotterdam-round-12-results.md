@@ -2,7 +2,6 @@
 id: 0j8kt80q
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-12-results
 title: 'Grand-Prix Rotterdam: Round 12 Results'
 published: '2009-02-21'
 column_slug: null

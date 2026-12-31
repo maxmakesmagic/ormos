@@ -2,7 +2,6 @@
 id: jj19kwj6
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-09-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: csa88bf8
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-24-terastogenesis
 title: Terastogenesis
 published: '2010-02-24'
 column_slug: feature

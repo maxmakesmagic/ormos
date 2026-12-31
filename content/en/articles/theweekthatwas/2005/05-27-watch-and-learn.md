@@ -2,7 +2,6 @@
 id: 6wrtvhar
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/05-27-watch-and-learn
 title: Watch and Learn
 published: '2005-05-27'
 column_slug: theweekthatwas

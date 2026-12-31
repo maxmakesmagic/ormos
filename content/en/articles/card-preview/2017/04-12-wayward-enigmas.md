@@ -2,7 +2,6 @@
 id: 3zyx325b
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-12-wayward-enigmas
 title: Wayward Enigmas
 published: '2017-04-12'
 column_slug: card-preview

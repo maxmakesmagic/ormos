@@ -2,7 +2,6 @@
 id: cmrd08r2
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-14-pairings
 title: Grand Prix Strasbourg Round 14 Pairings
 published: '2013-04-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fzsh4kda
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-10-blue-pairings
 title: 'Grand-Prix Bochum: Round 10 Blue Pairings'
 published: '2010-10-30'
 column_slug: null

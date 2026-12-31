@@ -2,7 +2,6 @@
 id: h152dgwf
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/nassif-the-greater-power
 title: 'Nassif: The Greater Power'
 published: '2009-03-01'
 column_slug: null

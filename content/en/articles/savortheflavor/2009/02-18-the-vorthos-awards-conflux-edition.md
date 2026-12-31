@@ -2,7 +2,6 @@
 id: w9yqfr8g
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/02-18-the-vorthos-awards-conflux-edition
 title: 'The Vorthos Awards: Conflux Edition'
 published: '2009-02-18'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: e7wdc2f9
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2015-02-07'
 column_slug: event-coverage

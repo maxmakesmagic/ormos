@@ -2,7 +2,6 @@
 id: et0bn6qe
 kind: event
 lang: en
-path: /en/events/2015/gptor15/semifinals-lucas-siow-abzan-midrange-vs-17-brad-nelson-abzan-aggro
 title: Semifinals - Lucas Siow (Abzan Midrange) vs. (17) Brad Nelson (Abzan Aggro)
 published: '2015-05-04'
 column_slug: null

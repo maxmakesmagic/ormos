@@ -2,7 +2,6 @@
 id: tg7mc3n9
 kind: event
 lang: de
-path: /de/events/2006/gphass06/day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: null
 column_slug: null

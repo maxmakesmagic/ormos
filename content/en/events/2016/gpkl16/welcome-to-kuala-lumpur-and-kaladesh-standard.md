@@ -2,7 +2,6 @@
 id: kx4140we
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/welcome-to-kuala-lumpur-and-kaladesh-standard
 title: Welcome to Kuala Lumpur and Kaladesh Standard
 published: '2016-10-22'
 column_slug: null

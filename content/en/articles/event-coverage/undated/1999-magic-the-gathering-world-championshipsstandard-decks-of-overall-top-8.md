@@ -2,7 +2,6 @@
 id: 88nf31s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsstandard-decks-of-overall-top-8
 title: '1999 Magic: The Gathering World ChampionshipsStandard Decks of Overall Top
   8'
 published: null

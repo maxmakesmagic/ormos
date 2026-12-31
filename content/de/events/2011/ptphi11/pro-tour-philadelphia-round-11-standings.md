@@ -2,7 +2,6 @@
 id: n8vy87s6
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-11-standings
 title: Pro Tour Philadelphia Round 11 Standings
 published: '2011-09-03'
 column_slug: null

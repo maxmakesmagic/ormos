@@ -2,7 +2,6 @@
 id: p8q4zqqj
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-12-10'
 column_slug: null

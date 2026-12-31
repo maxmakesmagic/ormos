@@ -2,7 +2,6 @@
 id: n3q2mr2r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/06-06-one-with-one-with-nothing
 title: One With One With Nothing
 published: '2005-06-06'
 column_slug: makingmagic

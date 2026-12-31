@@ -2,7 +2,6 @@
 id: 5erd4ma9
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-07-26'
 column_slug: null

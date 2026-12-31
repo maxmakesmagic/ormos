@@ -2,7 +2,6 @@
 id: 942pvvhb
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-9-standings
 title: Round 9 Standings
 published: '2018-06-07'
 column_slug: null

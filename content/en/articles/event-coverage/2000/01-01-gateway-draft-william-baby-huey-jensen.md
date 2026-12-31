@@ -2,7 +2,6 @@
 id: wdvb057j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-draft-william-baby-huey-jensen
 title: 'Gateway Draft: William "Baby Huey" Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c4ze7z7q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-the-flores-file-except-for-all-the-shuffling
 title: 'The Flores File: "Except for All the Shuffling"'
 published: '2005-05-06'
 column_slug: event-coverage

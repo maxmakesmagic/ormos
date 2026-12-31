@@ -2,7 +2,6 @@
 id: m67k796s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-7-pairings
 title: Round 7 Pairings
 published: '2005-07-08'
 column_slug: event-coverage

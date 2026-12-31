@@ -2,7 +2,6 @@
 id: a2ahxys2
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-04-08'
 column_slug: null

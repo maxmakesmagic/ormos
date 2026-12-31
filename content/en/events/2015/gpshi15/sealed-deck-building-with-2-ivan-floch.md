@@ -2,7 +2,6 @@
 id: 9paff7k1
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/sealed-deck-building-with-2-ivan-floch
 title: SEALED DECK BUILDING WITH (2) IVAN FLOCH
 published: '2015-01-10'
 column_slug: null

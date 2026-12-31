@@ -2,7 +2,6 @@
 id: 0bqdq9kj
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-12-standings
 title: Round 12 Standings
 published: '2018-02-07'
 column_slug: null

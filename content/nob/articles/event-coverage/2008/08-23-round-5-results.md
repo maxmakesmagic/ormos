@@ -2,7 +2,6 @@
 id: z0pz3f1s
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-5-results
 title: Round 5 Results
 published: '2008-08-23'
 column_slug: event-coverage

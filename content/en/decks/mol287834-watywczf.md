@@ -2,7 +2,6 @@
 id: watywczf
 kind: deck
 lang: en
-path: /en/decks/mol287834-watywczf
 title: Magic Online Premier Event Top 8 Decklists (mol287834)
 published: null
 event_code: null

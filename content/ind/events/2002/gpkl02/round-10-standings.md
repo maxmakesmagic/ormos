@@ -2,7 +2,6 @@
 id: 8h0p1dtw
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

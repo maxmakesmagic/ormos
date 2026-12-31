@@ -2,7 +2,6 @@
 id: 94bjng50
 kind: event
 lang: de
-path: /de/events/2016/gpvan17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-02-18'
 column_slug: null

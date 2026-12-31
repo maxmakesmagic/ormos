@@ -2,7 +2,6 @@
 id: 6ztc17e4
 kind: deck
 lang: en
-path: /en/decks/mtgo-championship-standard-decklists-6ztc17e4
 title: MTGO Championship Standard Decklists
 published: 2017-03-03
 event_code: null

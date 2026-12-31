@@ -2,7 +2,6 @@
 id: 815awamf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/10-02-living-a-double-life-eight-mana-to-paradise-part-3-of-3
 title: 'Living a Double Life: Eight Mana to Paradise (Part 3 of 3)'
 published: '2006-10-02'
 column_slug: buildingonabudget

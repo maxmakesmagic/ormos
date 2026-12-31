@@ -2,7 +2,6 @@
 id: 4zv7nr63
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-10-11'
 column_slug: null

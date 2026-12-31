@@ -2,7 +2,6 @@
 id: kxx33n14
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-group-experience-the-multiplayer-invitational
 title: 'Group Experience: the Multiplayer Invitational'
 published: '2000-01-01'
 column_slug: event-coverage

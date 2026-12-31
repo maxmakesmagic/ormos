@@ -2,7 +2,6 @@
 id: 5cztsv22
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-10-results
 title: 'Round 10: Results'
 published: null
 column_slug: null

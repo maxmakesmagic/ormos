@@ -2,7 +2,6 @@
 id: tytndv02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-gab-tsang-vs-jason-the
 title: 'Quarterfinals: Gab Tsang vs Jason The'
 published: '2015-09-02'
 column_slug: event-coverage

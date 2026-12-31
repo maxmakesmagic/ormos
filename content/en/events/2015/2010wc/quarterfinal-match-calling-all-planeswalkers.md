@@ -2,7 +2,6 @@
 id: k10jjgev
 kind: event
 lang: en
-path: /en/events/2015/2010wc/quarterfinal-match-calling-all-planeswalkers
 title: 'Quarterfinal Match: Calling All Planeswalkers'
 published: '2010-12-12'
 column_slug: null

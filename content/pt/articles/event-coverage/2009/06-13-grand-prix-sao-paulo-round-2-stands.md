@@ -2,7 +2,6 @@
 id: 7en5hbyg
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-2-stands
 title: 'Grand-Prix Sao Paulo: Round 2 Stands'
 published: '2009-06-13'
 column_slug: event-coverage

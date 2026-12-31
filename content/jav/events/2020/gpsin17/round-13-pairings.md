@@ -2,7 +2,6 @@
 id: wh5haedd
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-12-17'
 column_slug: null

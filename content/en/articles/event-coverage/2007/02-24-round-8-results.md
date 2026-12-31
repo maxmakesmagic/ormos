@@ -2,7 +2,6 @@
 id: t50za6nx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-8-results
 title: Round 8 Results
 published: '2007-02-24'
 column_slug: event-coverage

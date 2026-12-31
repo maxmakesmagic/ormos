@@ -2,7 +2,6 @@
 id: 52n86mz1
 kind: event
 lang: en
-path: /en/events/2017/gpric17/gp-richmond-day-1-hightlights
 title: GP Richmond Day 1 Hightlights
 published: '2017-05-06'
 column_slug: null

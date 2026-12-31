@@ -2,7 +2,6 @@
 id: 8w0x44cn
 kind: event
 lang: en
-path: /en/events/2017/vintage-premier-2017-01-29/vintage-premier
 title: Vintage Premier
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8cd9sbvw
 kind: event
 lang: en
-path: /en/events/2015/modern-festival-finals-2015-07-06/modern-festival-finals
 title: Modern Festival Finals
 published: '2015-07-06'
 column_slug: null

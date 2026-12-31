@@ -2,7 +2,6 @@
 id: 9kdxzqw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-ishikawa
 title: '2005 Champs Decklists: Ishikawa'
 published: '2005-11-05'
 column_slug: event-coverage

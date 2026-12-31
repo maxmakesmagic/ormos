@@ -2,7 +2,6 @@
 id: vc20cwf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-22-live-coverage-of-2002-grand-prix-melbourne
 title: Live Coverage of 2002 Grand Prix Melbourne
 published: '2002-11-22'
 column_slug: event-coverage

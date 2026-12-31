@@ -2,7 +2,6 @@
 id: z44wphvy
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-top-8-profiles
 title: TOP 8 PROFILES
 published: '2013-11-03'
 column_slug: feature

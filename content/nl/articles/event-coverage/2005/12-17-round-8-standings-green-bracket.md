@@ -2,7 +2,6 @@
 id: g9vmh7rx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-8-standings-green-bracket
 title: Round 8 Standings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

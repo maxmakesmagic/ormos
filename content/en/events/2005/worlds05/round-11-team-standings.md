@@ -2,7 +2,6 @@
 id: x37pg3c5
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-11-team-standings
 title: Round 11 Team Standings
 published: null
 column_slug: null

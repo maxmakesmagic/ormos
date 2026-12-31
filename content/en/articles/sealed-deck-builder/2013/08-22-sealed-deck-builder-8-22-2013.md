@@ -2,7 +2,6 @@
 id: phhrs13s
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2013/08-22-sealed-deck-builder-8-22-2013
 title: 'Sealed Deck Builder: 8/22/2013'
 published: '2013-08-22'
 column_slug: sealed-deck-builder

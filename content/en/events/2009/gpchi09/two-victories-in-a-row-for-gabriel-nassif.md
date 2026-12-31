@@ -2,7 +2,6 @@
 id: f51mj955
 kind: event
 lang: en
-path: /en/events/2009/gpchi09/two-victories-in-a-row-for-gabriel-nassif
 title: Two Victories in a Row for Gabriel Nassif!
 published: '2009-03-07'
 column_slug: null

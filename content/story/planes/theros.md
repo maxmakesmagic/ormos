@@ -2,7 +2,6 @@
 id: yhpy3wrr
 kind: story
 lang: en
-path: /story/planes/theros
 title: THEROS
 published: null
 authors: []

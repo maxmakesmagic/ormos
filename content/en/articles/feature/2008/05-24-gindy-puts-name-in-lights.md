@@ -2,7 +2,6 @@
 id: q1bb96nk
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-24-gindy-puts-name-in-lights
 title: Gindy Puts Name in Lights
 published: '2008-05-24'
 column_slug: feature

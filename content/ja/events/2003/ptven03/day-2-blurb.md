@@ -2,7 +2,6 @@
 id: vt03nyz6
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/day-2-blurb
 title: Day 2 Blurb
 published: null
 column_slug: null

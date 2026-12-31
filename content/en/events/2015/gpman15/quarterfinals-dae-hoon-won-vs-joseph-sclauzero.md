@@ -2,7 +2,6 @@
 id: a7se3v8r
 kind: event
 lang: en
-path: /en/events/2015/gpman15/quarterfinals-dae-hoon-won-vs-joseph-sclauzero
 title: 'QUARTERFINALS: DAE-HOON WON VS. JOSEPH SCLAUZERO'
 published: '2015-01-04'
 column_slug: null

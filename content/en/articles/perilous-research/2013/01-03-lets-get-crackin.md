@@ -2,7 +2,6 @@
 id: ab317gjg
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/01-03-lets-get-crackin
 title: Let's Get Crackin'
 published: '2013-01-03'
 column_slug: perilous-research

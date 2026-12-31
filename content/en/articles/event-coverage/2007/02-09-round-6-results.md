@@ -2,7 +2,6 @@
 id: 13ztms6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-6-results
 title: Round 6 Results
 published: '2007-02-09'
 column_slug: event-coverage

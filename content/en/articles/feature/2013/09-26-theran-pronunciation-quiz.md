@@ -2,7 +2,6 @@
 id: 1s4ta88v
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-26-theran-pronunciation-quiz
 title: Theran Pronunciation Quiz
 published: '2013-09-26'
 column_slug: feature

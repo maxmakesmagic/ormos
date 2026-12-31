@@ -2,7 +2,6 @@
 id: 7rkmvxbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-6-mind-the-glare
 title: 'Round 6: Mind the Glare'
 published: '2005-11-30'
 column_slug: event-coverage

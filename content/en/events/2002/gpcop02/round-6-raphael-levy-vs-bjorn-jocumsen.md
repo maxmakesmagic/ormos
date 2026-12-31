@@ -2,7 +2,6 @@
 id: vph06z6g
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-6-raphael-levy-vs-bjorn-jocumsen
 title: 'Round 6: Raphael Levy vs. Bjorn Jocumsen'
 published: null
 column_slug: null

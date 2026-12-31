@@ -2,7 +2,6 @@
 id: fbvy54jp
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-10-pairings
 title: Grand Prix Prague Round 10 Pairings
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 10hketbc
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/08-13-vastwood-standard
 title: Vastwood Standard
 published: '2015-08-13'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: bxy0t59v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-11-markus-joebstl-vs-christian-luhrs
 title: 'Round 11: Markus Joebstl vs. Christian Luhrs'
 published: '2003-04-13'
 column_slug: event-coverage

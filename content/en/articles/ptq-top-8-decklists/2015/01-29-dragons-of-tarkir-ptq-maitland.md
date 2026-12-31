@@ -2,7 +2,6 @@
 id: 8bjgasn7
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-29-dragons-of-tarkir-ptq-maitland
 title: Dragons of Tarkir PTQ Maitland
 published: '2015-01-29'
 column_slug: ptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: ejxstm8r
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

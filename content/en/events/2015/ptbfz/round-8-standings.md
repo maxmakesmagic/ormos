@@ -2,7 +2,6 @@
 id: 4kj3xm45
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8x5byz8x
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-03-all-for-one-and-one-for-all
 title: All for One and One for All
 published: '2011-10-03'
 column_slug: feature

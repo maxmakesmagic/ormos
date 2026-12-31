@@ -2,7 +2,6 @@
 id: qexhkb1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-14-in-soviet-france-eggs-eat-you
 title: 'Round 14: In Soviet France, Eggs Eat You!'
 published: '2006-12-01'
 column_slug: event-coverage

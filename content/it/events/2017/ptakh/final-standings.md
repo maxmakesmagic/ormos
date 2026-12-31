@@ -2,7 +2,6 @@
 id: xdyfk354
 kind: event
 lang: it
-path: /it/events/2017/ptakh/final-standings
 title: Final Standings
 published: '2017-05-14'
 column_slug: null

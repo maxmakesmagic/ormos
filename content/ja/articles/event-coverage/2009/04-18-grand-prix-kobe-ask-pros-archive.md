@@ -2,7 +2,6 @@
 id: wb28erjj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/04-18-grand-prix-kobe-ask-pros-archive
 title: 'Grand-Prix Kobe: Ask Pros Archive'
 published: '2009-04-18'
 column_slug: event-coverage

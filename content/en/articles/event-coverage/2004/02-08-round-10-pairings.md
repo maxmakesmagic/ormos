@@ -2,7 +2,6 @@
 id: 9ka2t4e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-10-pairings
 title: Round 10 Pairings
 published: '2004-02-08'
 column_slug: event-coverage

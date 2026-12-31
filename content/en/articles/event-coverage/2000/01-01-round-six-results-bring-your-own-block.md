@@ -2,7 +2,6 @@
 id: y9krzrdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-six-results-bring-your-own-block
 title: Round Six Results (Bring Your Own Block)
 published: '2000-01-01'
 column_slug: event-coverage

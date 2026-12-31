@@ -2,7 +2,6 @@
 id: t1b063v6
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-01-28'
 column_slug: null

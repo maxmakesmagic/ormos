@@ -2,7 +2,6 @@
 id: fgbz92wd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-video-deck-tech-blue-white-stoneforge-with-david-ochoa-legacy
 title: 'Video Deck Tech: Blue-white Stoneforge with David Ochoa (Legacy)'
 published: '2011-11-19'
 column_slug: event-coverage

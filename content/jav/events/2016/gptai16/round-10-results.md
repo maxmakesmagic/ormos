@@ -2,7 +2,6 @@
 id: nvy8f6vm
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-06-26'
 column_slug: null

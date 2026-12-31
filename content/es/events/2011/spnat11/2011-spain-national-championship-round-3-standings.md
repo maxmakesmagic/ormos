@@ -2,7 +2,6 @@
 id: nbtv0ewm
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-3-standings
 title: 2011 Spain National Championship - Round 3 Standings
 published: '2011-08-13'
 column_slug: null

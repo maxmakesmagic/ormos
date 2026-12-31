@@ -2,7 +2,6 @@
 id: 5zfqca7m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-12-pairings
 title: Round 12 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

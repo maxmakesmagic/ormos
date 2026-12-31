@@ -2,7 +2,6 @@
 id: dfxj53jz
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/day-1-coverage-of-grand-prix-vancouver-2014-2
 title: Day 1 Coverage of Grand Prix Vancouver 2014
 published: '2014-01-25'
 column_slug: null

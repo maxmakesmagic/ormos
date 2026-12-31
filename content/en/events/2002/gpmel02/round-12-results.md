@@ -2,7 +2,6 @@
 id: ta2am1xd
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

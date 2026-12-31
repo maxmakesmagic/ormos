@@ -2,7 +2,6 @@
 id: nwfmvanc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-video-deck-tech-gruul-aggro-deck-tech-with-shahar-shenhar
 title: 'Video Deck Tech: ''Gruul Aggro'' Deck Tech with Shahar Shenhar'
 published: '2013-02-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 951kkpnx
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-06-sketches-barbarian-outcast
 title: 'Sketches: Barbarian Outcast'
 published: '2003-11-06'
 column_slug: arcana

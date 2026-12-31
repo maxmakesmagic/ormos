@@ -2,7 +2,6 @@
 id: 4jzqfy05
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-03-14'
 column_slug: null

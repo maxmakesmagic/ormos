@@ -2,7 +2,6 @@
 id: vr5dm3ws
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: srgwqpcn
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/srgwqpcn
 title: ジュニア・トーナメント予選ラウンド総括
 published: null
 column_slug: null

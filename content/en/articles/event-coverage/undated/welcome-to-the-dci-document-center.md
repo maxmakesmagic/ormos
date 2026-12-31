@@ -2,7 +2,6 @@
 id: na7fbbx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/welcome-to-the-dci-document-center
 title: Welcome to the DCI Document Center!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n40ersxh
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-01-29/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-01-29'
 column_slug: null

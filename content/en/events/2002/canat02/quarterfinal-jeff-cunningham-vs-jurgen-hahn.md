@@ -2,7 +2,6 @@
 id: f5x5zrmp
 kind: event
 lang: en
-path: /en/events/2002/canat02/quarterfinal-jeff-cunningham-vs-jurgen-hahn
 title: 'Quarterfinal: Jeff Cunningham vs. Jurgen Hahn'
 published: null
 column_slug: null

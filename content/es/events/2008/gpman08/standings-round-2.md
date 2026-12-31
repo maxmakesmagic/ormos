@@ -2,7 +2,6 @@
 id: r50v4d9n
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-2
 title: Standings Round 2
 published: '2008-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dk5jnwc2
 kind: event
 lang: fr
-path: /fr/events/2003/detroit03/grand-prix-detroit-trial-byes
 title: Grand Prix - Detroit Trial Byes
 published: null
 column_slug: null

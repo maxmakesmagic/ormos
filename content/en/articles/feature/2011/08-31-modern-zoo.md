@@ -2,7 +2,6 @@
 id: 78m6x3ye
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-31-modern-zoo
 title: Modern Zoo
 published: '2011-08-31'
 column_slug: feature

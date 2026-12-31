@@ -2,7 +2,6 @@
 id: mrhw9eq8
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-12-flashback-to-the-future
 title: Flashback to the Future
 published: '2011-12-12'
 column_slug: feature

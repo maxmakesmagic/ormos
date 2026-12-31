@@ -2,7 +2,6 @@
 id: 0gfjj9nf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-pro-tour-paris-round-8-pairings
 title: Pro Tour Paris Round 8 Pairings
 published: '2011-02-10'
 column_slug: event-coverage

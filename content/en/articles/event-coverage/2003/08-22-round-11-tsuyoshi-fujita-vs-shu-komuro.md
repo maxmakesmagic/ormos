@@ -2,7 +2,6 @@
 id: b31pr89z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-11-tsuyoshi-fujita-vs-shu-komuro
 title: 'Round 11: Tsuyoshi Fujita vs. Shu Komuro'
 published: '2003-08-22'
 column_slug: event-coverage

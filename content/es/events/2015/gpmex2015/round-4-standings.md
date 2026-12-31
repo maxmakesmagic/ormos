@@ -2,7 +2,6 @@
 id: 46hkpd59
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-01-31'
 column_slug: null

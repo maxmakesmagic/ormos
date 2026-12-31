@@ -2,7 +2,6 @@
 id: jb85ccvc
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-03-11'
 column_slug: null

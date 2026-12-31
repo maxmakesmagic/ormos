@@ -2,7 +2,6 @@
 id: 60bnyzkb
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-16-a-statement-about-the-eternal-masters-card-list
 title: A Statement about the Eternal Masters Card List
 published: '2016-02-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v0n12q7w
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/final-standings
 title: FINAL STANDINGS
 published: '2016-04-18'
 column_slug: null

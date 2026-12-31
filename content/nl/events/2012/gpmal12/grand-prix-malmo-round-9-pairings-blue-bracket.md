@@ -2,7 +2,6 @@
 id: 76me0gva
 kind: event
 lang: nl
-path: /nl/events/2012/gpmal12/grand-prix-malmo-round-9-pairings-blue-bracket
 title: Grand Prix Malmo Round 9 Pairings Blue Bracket
 published: '2012-05-19'
 column_slug: null

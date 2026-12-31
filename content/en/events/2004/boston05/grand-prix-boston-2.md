@@ -2,7 +2,6 @@
 id: t0xazqt0
 kind: event
 lang: en
-path: /en/events/2004/boston05/grand-prix-boston-2
 title: Grand Prix - Boston
 published: null
 column_slug: null

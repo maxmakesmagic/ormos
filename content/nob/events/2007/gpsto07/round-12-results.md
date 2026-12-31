@@ -2,7 +2,6 @@
 id: 408zamcf
 kind: event
 lang: nob
-path: /nob/events/2007/gpsto07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

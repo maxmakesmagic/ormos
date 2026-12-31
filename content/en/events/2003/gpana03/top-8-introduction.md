@@ -2,7 +2,6 @@
 id: p4z28nwa
 kind: event
 lang: en
-path: /en/events/2003/gpana03/top-8-introduction
 title: Top 8 Introduction
 published: null
 column_slug: null

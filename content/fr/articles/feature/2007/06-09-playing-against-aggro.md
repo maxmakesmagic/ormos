@@ -2,7 +2,6 @@
 id: egvndccd
 kind: article
 lang: fr
-path: /fr/articles/feature/2007/06-09-playing-against-aggro
 title: S'opposer à l'aggro
 published: '2007-06-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dnmmgcyb
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-08-grand-prix-utrecht-event-information
 title: Grand Prix Utrecht Event Information
 published: '2013-01-08'
 column_slug: feature

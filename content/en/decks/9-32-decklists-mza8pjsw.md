@@ -2,7 +2,6 @@
 id: mza8pjsw
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-mza8pjsw
 title: 9-32 Decklists
 published: 2017-06-19
 event_code: null

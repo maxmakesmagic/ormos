@@ -2,7 +2,6 @@
 id: cc9s0kp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-9-feature-match-cowboys-and-krovikans
 title: 'Round 9 Feature Match: Cowboys and Krovikans'
 published: '2006-07-29'
 column_slug: event-coverage

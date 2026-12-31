@@ -2,7 +2,6 @@
 id: abkqyk3y
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/14-nicolai-herzog-vs-anton-jonsson
 title: 'ラウンド 14: Nicolai Herzog vs Anton Jonsson'
 published: null
 column_slug: null

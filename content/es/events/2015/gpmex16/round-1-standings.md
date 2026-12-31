@@ -2,7 +2,6 @@
 id: sqnhhdjx
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-01-30'
 column_slug: null

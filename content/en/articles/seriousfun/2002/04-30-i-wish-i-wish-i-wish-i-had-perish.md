@@ -2,7 +2,6 @@
 id: 6zkv37p4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/04-30-i-wish-i-wish-i-wish-i-had-perish
 title: I Wish, I Wish… I Wish I Had Perish
 published: '2002-04-30'
 column_slug: seriousfun

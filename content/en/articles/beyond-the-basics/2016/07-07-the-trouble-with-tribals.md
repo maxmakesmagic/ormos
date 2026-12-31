@@ -2,7 +2,6 @@
 id: q5ae7xaq
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2016/07-07-the-trouble-with-tribals
 title: The Trouble with Tribals
 published: '2016-07-07'
 column_slug: beyond-the-basics

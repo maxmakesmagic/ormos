@@ -2,7 +2,6 @@
 id: 44jsxy29
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/05-01-miraculous-upkeep
 title: Miraculous Upkeep
 published: '2012-05-01'
 column_slug: seriousfun

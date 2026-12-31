@@ -2,7 +2,6 @@
 id: pd1f4kq7
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-5-results-green
 title: Round 5 Results (Green)
 published: null
 column_slug: null

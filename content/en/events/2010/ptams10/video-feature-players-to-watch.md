@@ -2,7 +2,6 @@
 id: qvd23zpz
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2010-09-03'
 column_slug: null

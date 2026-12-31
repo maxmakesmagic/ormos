@@ -2,7 +2,6 @@
 id: q3v5m69f
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-10-28'
 column_slug: null

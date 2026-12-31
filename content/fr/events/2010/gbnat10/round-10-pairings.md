@@ -2,7 +2,6 @@
 id: fd9qstpr
 kind: event
 lang: fr
-path: /fr/events/2010/gbnat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-21'
 column_slug: null

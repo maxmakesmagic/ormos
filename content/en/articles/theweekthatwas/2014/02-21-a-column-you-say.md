@@ -2,7 +2,6 @@
 id: 2t37nnhj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/02-21-a-column-you-say
 title: A Column You Say…
 published: '2014-02-21'
 column_slug: theweekthatwas

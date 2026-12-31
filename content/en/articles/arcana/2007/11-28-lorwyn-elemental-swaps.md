@@ -2,7 +2,6 @@
 id: 8pdq2mg9
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-28-lorwyn-elemental-swaps
 title: Lorwyn Elemental Swaps
 published: '2007-11-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: a41r319d
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-12-fated-infatuation
 title: Fated Infatuation
 published: '2014-03-12'
 column_slug: wallpapers

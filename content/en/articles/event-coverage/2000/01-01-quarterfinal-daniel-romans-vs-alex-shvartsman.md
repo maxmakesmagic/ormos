@@ -2,7 +2,6 @@
 id: rrn4skgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-daniel-romans-vs-alex-shvartsman
 title: 'Quarterfinal: Daniel Romans vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

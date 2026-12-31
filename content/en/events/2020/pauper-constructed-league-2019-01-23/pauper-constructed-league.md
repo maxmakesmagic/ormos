@@ -2,7 +2,6 @@
 id: ceb2pemv
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2019-01-23/pauper-constructed-league
 title: Pauper Constructed League
 published: '2019-01-23'
 column_slug: null

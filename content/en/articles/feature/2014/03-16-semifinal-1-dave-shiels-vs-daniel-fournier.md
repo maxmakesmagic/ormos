@@ -2,7 +2,6 @@
 id: 74ehjtqe
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-semifinal-1-dave-shiels-vs-daniel-fournier
 title: SEMIFINAL 1 - DAVE SHIELS VS. DANIEL FOURNIER
 published: '2014-03-16'
 column_slug: feature

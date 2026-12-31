@@ -2,7 +2,6 @@
 id: 1nxq39ha
 kind: event
 lang: swe
-path: /swe/events/2002/ausnat02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

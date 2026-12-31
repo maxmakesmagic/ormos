@@ -2,7 +2,6 @@
 id: pcd4vppw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/02-12-the-history-of-hybrid-part-1
 title: The History of Hybrid, Part 1
 published: '2024-02-12'
 column_slug: makingmagic

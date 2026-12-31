@@ -2,7 +2,6 @@
 id: gg18gwnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/vintage-round-4-the-cool-mat-and-everything
 title: 'Vintage Round 4: The Cool Mat and Everything'
 published: null
 column_slug: event-coverage

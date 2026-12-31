@@ -2,7 +2,6 @@
 id: kb78jg6c
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-16-march-of-the-machine-episode-1-triumph-of-the-fleshless
 title: 'March of the Machine | Episode 1: Triumph of the Fleshless'
 published: '2023-03-16'
 column_slug: magic-story

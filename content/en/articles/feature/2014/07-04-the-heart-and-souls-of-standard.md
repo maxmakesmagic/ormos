@@ -2,7 +2,6 @@
 id: chpzr931
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-04-the-heart-and-souls-of-standard
 title: The Heart and Souls of Standard
 published: '2014-07-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k31ewrgt
 kind: article
 lang: en
-path: /en/articles/media/undated/friday-nights-videos-media-articles
 title: FRIDAY NIGHTS - VIDEOS - MEDIA - ARTICLES
 published: null
 column_slug: media

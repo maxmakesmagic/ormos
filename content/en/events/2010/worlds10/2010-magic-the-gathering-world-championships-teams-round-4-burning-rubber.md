@@ -2,7 +2,6 @@
 id: h5ep0dxz
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-teams-round-4-burning-rubber
 title: '2010 Magic: The Gathering World Championships Teams Round 4: Burning Rubber'
 published: '2010-12-11'
 column_slug: null

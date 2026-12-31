@@ -2,7 +2,6 @@
 id: 8sf9a51a
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/pairings-round-14
 title: Pairings Round 14
 published: '2008-10-18'
 column_slug: null

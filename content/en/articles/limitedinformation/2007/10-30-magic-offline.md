@@ -2,7 +2,6 @@
 id: d87a88n1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/10-30-magic-offline
 title: Magic Offline
 published: '2007-10-30'
 column_slug: limitedinformation

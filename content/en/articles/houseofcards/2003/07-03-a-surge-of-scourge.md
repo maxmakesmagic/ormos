@@ -2,7 +2,6 @@
 id: r3g23rjn
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/07-03-a-surge-of-scourge
 title: A Surge of Scourge
 published: '2003-07-03'
 column_slug: houseofcards

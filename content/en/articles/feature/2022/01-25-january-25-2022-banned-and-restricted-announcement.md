@@ -2,7 +2,6 @@
 id: k7z5k4g9
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-25-january-25-2022-banned-and-restricted-announcement
 title: January 25, 2022 Banned and Restricted Announcement
 published: '2022-01-25'
 column_slug: feature

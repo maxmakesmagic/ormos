@@ -2,7 +2,6 @@
 id: armvze2a
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-1-blue-pairings
 title: 'Grand Prix–Madrid: Round 1 Blue Pairings'
 published: '2010-02-27'
 column_slug: null

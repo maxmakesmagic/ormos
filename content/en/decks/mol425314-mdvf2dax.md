@@ -2,7 +2,6 @@
 id: mdvf2dax
 kind: deck
 lang: en
-path: /en/decks/mol425314-mdvf2dax
 title: Magic Online Premier Event Top 8 Decklists (mol425314)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 58qg6d0y
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-top-5-cards
 title: TOP 5 CARDS
 published: '2014-06-15'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: v0t23jjt
 kind: event
 lang: nob
-path: /nob/events/2009/legacy05/2005-legacy-championship-3
 title: 2005 Legacy Championship
 published: '2005-08-29'
 column_slug: null

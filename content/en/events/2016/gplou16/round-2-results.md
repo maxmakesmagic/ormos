@@ -2,7 +2,6 @@
 id: yj5cj3q4
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-09-10'
 column_slug: null

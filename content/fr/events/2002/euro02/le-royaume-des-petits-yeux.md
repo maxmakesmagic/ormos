@@ -2,7 +2,6 @@
 id: p1dkm7eh
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/le-royaume-des-petits-yeux
 title: Le royaume des petits yeux
 published: null
 column_slug: null

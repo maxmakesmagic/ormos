@@ -2,7 +2,6 @@
 id: tvz7w0hc
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-16-results
 title: 2012 Pro Tour Dark Ascension Round 16 Results
 published: '2012-02-11'
 column_slug: null

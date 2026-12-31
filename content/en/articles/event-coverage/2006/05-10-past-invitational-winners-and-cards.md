@@ -2,7 +2,6 @@
 id: c33sykqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-past-invitational-winners-and-cards
 title: Past Invitational Winners and Cards
 published: '2006-05-10'
 column_slug: event-coverage

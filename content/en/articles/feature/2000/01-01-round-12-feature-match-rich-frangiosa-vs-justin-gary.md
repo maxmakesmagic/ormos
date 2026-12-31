@@ -2,7 +2,6 @@
 id: w1hxz2xd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-12-feature-match-rich-frangiosa-vs-justin-gary
 title: Round 12 Feature Match - Rich Frangiosa vs. Justin Gary
 published: '2000-01-01'
 column_slug: feature

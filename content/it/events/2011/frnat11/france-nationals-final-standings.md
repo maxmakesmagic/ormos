@@ -2,7 +2,6 @@
 id: fzjbgccp
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-final-standings
 title: 'France Nationals: Final Standings'
 published: '2011-07-24'
 column_slug: null

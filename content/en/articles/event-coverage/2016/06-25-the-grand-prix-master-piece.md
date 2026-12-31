@@ -2,7 +2,6 @@
 id: hxwqfhan
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-25-the-grand-prix-master-piece
 title: The Grand Prix Master Piece
 published: '2016-06-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mjddja49
 kind: event
 lang: en
-path: /en/events/2006/mi06/de-rosa-slides-into-players-pick-slot
 title: De Rosa Slides into Players' Pick Slot
 published: '2006-02-24'
 column_slug: null

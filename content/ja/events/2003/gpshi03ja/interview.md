@@ -2,7 +2,6 @@
 id: jcsk1q3p
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/interview
 title: Interview：真木 孝一郎
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9w7p0wdf
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/green-round-1-results
 title: Green Round 1 Results
 published: '2010-05-22'
 column_slug: null

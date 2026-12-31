@@ -2,7 +2,6 @@
 id: skzbc3w5
 kind: deck
 lang: en
-path: /en/decks/mol238474-skzbc3w5
 title: Magic Online Premier Event Top 8 Decklists (mol238474)
 published: null
 event_code: null

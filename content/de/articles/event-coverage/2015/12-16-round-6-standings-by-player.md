@@ -2,7 +2,6 @@
 id: pyc5e7ng
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-6-standings-by-player
 title: Round 6 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ayajdrzy
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-05-wallpaper-of-the-week-wind-zendikon
 title: 'Wallpaper of the Week: Wind Zendikon'
 published: '2010-02-05'
 column_slug: arcana

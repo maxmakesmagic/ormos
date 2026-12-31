@@ -2,7 +2,6 @@
 id: cspq5q5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-feature-sneaky-tricks
 title: 'Feature: Sneaky Tricks'
 published: '2006-06-17'
 column_slug: event-coverage

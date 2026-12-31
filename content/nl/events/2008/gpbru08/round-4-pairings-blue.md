@@ -2,7 +2,6 @@
 id: nr4wmfvd
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-4-pairings-blue
 title: Round 4 Pairings (Blue)
 published: null
 column_slug: null

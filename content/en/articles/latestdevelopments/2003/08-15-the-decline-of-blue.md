@@ -2,7 +2,6 @@
 id: 5dr5xdhx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/08-15-the-decline-of-blue
 title: The Decline of Blue
 published: '2003-08-15'
 column_slug: latestdevelopments

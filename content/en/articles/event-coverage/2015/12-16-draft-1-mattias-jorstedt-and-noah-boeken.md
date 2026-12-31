@@ -2,7 +2,6 @@
 id: 9zh9epej
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-mattias-jorstedt-and-noah-boeken
 title: 'Draft 1: Mattias Jorstedt and Noah Boeken'
 published: '2015-12-16'
 column_slug: event-coverage

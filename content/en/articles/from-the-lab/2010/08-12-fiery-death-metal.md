@@ -2,7 +2,6 @@
 id: dj19gbxm
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/08-12-fiery-death-metal
 title: Fiery Death Metal
 published: '2010-08-12'
 column_slug: from-the-lab

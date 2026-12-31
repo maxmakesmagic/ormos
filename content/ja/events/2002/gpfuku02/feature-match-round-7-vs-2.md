@@ -2,7 +2,6 @@
 id: 47weqg71
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-7-vs-2
 title: 'Feature Match Round 7: 森勝洋 vs. 荒堀和明'
 published: null
 column_slug: null

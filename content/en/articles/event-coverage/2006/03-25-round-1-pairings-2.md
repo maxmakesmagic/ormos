@@ -2,7 +2,6 @@
 id: q43nz6tx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-1-pairings-2
 title: Round 1 Pairings
 published: '2006-03-25'
 column_slug: event-coverage

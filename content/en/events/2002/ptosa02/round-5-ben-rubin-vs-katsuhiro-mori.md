@@ -2,7 +2,6 @@
 id: hh9q2sed
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-5-ben-rubin-vs-katsuhiro-mori
 title: 'Round 5: Ben Rubin vs. Katsuhiro Mori'
 published: null
 column_slug: null

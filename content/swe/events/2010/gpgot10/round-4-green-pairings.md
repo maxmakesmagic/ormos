@@ -2,7 +2,6 @@
 id: 0wb1zvcd
 kind: event
 lang: swe
-path: /swe/events/2010/gpgot10/round-4-green-pairings
 title: Round 4 Green Pairings
 published: '2010-08-28'
 column_slug: null

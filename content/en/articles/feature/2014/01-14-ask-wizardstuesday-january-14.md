@@ -2,7 +2,6 @@
 id: qfne2hmp
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-14-ask-wizardstuesday-january-14
 title: Ask Wizards—Tuesday, January 14
 published: '2014-01-14'
 column_slug: feature

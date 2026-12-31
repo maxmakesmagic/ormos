@@ -2,7 +2,6 @@
 id: qgw6amkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-two-bram-snepvangers
 title: 'Draft Two: Bram Snepvangers'
 published: '2015-12-18'
 column_slug: event-coverage

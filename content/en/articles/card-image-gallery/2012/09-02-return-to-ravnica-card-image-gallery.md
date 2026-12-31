@@ -2,7 +2,6 @@
 id: 6wwm23xk
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2012/09-02-return-to-ravnica-card-image-gallery
 title: Return To Ravnica Card Image Gallery
 published: '2012-09-02'
 column_slug: card-image-gallery

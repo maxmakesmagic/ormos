@@ -2,7 +2,6 @@
 id: tcaymxb2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/03-24-booster-quest-the-shamans-orb
 title: 'Booster Quest: The Shaman''s Orb'
 published: '2010-03-24'
 column_slug: savortheflavor

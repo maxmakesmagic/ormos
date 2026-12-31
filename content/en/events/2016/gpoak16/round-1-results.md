@@ -2,7 +2,6 @@
 id: ppfwscsj
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-01-09'
 column_slug: null

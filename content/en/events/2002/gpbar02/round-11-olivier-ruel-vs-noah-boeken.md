@@ -2,7 +2,6 @@
 id: d5ca84xe
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-11-olivier-ruel-vs-noah-boeken
 title: 'Round 11: Olivier Ruel vs. Noah Boeken'
 published: null
 column_slug: null

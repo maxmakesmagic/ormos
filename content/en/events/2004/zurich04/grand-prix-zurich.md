@@ -2,7 +2,6 @@
 id: 9x8zxjtj
 kind: event
 lang: en
-path: /en/events/2004/zurich04/grand-prix-zurich
 title: Grand Prix - Zurich
 published: '2004-05-24'
 column_slug: null

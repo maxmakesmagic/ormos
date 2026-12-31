@@ -2,7 +2,6 @@
 id: 78yp2qz2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/07-11-wallpaper-of-the-week-gem-of-becoming
 title: 'Wallpaper of the Week: Gem of Becoming'
 published: '2012-07-11'
 column_slug: wallpapers

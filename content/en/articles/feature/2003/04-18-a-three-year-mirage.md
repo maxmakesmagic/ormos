@@ -2,7 +2,6 @@
 id: ty82hn5g
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-18-a-three-year-mirage
 title: A Three-Year Mirage
 published: '2003-04-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kcw94s24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-pro-tour-return-to-ravnica-round-6-standings
 title: Pro Tour Return to Ravnica Round 6 Standings
 published: '2012-10-19'
 column_slug: event-coverage

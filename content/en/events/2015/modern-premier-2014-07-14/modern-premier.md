@@ -2,7 +2,6 @@
 id: 6gp5sp64
 kind: event
 lang: en
-path: /en/events/2015/modern-premier-2014-07-14/modern-premier
 title: Modern Premier
 published: '2014-07-14'
 column_slug: null

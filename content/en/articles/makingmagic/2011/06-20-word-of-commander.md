@@ -2,7 +2,6 @@
 id: daht8xvc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/06-20-word-of-commander
 title: Word of Commander
 published: '2011-06-20'
 column_slug: makingmagic

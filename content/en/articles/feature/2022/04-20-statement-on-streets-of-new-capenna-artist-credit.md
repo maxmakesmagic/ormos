@@ -2,7 +2,6 @@
 id: vtb1q5y2
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-20-statement-on-streets-of-new-capenna-artist-credit
 title: Statement on Streets of New Capenna Artist Credit
 published: '2022-04-20'
 column_slug: feature

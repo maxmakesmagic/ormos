@@ -2,7 +2,6 @@
 id: s9j6z5x2
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2zx5vmyx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/05-27-a-modern-proposal
 title: A Modern Proposal
 published: '2011-05-27'
 column_slug: latestdevelopments

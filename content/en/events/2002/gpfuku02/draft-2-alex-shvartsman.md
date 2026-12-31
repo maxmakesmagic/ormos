@@ -2,7 +2,6 @@
 id: pdpm478f
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/draft-2-alex-shvartsman
 title: 'Draft 2: Alex Shvartsman'
 published: null
 column_slug: null

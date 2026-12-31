@@ -2,7 +2,6 @@
 id: kwntew17
 kind: event
 lang: en
-path: /en/events/2013/gothenburg13/grand-prix-gothenburg-2013-trials
 title: Grand Prix Gothenburg 2013 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zfwy8r6a
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-07-old-mirri-2
 title: Old Mirri
 published: '2002-05-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: dwgj42e1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-standings
 title: Round 9 Standings
 published: '2000-01-01'
 column_slug: event-coverage

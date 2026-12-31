@@ -2,7 +2,6 @@
 id: 572017fd
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/17-no-more-dart-throwing
 title: 'No More Dart Throwing: A Designer''s Look at the Changes from Fourth to Fifth Edition'
 published: '1997'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: x0vjakpp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-10-extort
 title: Extort
 published: '2013-05-10'
 column_slug: daily-deck

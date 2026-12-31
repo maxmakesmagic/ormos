@@ -2,7 +2,6 @@
 id: jgx7v40v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/06-12-day-two-introduction
 title: 'Day Two: Introduction'
 published: '2004-06-12'
 column_slug: event-coverage

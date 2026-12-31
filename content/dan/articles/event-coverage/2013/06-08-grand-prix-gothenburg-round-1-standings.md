@@ -2,7 +2,6 @@
 id: fzk1waxb
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-1-standings
 title: Grand Prix Gothenburg Round 1 Standings
 published: '2013-06-08'
 column_slug: event-coverage

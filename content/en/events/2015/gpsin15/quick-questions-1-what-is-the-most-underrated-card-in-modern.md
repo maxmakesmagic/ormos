@@ -2,7 +2,6 @@
 id: xz57j2de
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/quick-questions-1-what-is-the-most-underrated-card-in-modern
 title: 'Quick Questions 1: What is the most underrated card in Modern?'
 published: '2015-06-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vkrjjsx4
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-01-23/standard-league
 title: Standard League
 published: '2020-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 78dxeq80
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

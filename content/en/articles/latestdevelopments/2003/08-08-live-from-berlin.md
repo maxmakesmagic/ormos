@@ -2,7 +2,6 @@
 id: 5m087raj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/08-08-live-from-berlin
 title: Live from Berlin
 published: '2003-08-08'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: w92wbwqr
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

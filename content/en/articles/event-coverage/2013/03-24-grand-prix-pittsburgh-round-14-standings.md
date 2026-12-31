@@ -2,7 +2,6 @@
 id: r5e772an
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-14-standings
 title: Grand Prix Pittsburgh Round 14 Standings
 published: '2013-03-24'
 column_slug: event-coverage

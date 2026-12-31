@@ -2,7 +2,6 @@
 id: p6d0m6yb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-2-pairings-green-bracket
 title: Round 2 Pairings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

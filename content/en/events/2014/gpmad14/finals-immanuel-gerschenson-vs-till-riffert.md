@@ -2,7 +2,6 @@
 id: btdssv6c
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/finals-immanuel-gerschenson-vs-till-riffert
 title: 'FINALS: IMMANUEL GERSCHENSON VS. TILL RIFFERT'
 published: '2014-11-16'
 column_slug: null

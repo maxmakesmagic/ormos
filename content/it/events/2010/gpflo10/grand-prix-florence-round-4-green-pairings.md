@@ -2,7 +2,6 @@
 id: 583wf8ec
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-4-green-pairings
 title: Grand Prix-Florence Round 4 Green Pairings
 published: '2010-11-27'
 column_slug: null

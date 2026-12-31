@@ -2,7 +2,6 @@
 id: ygce5s4j
 kind: event
 lang: en
-path: /en/events/2017/gppho17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-10-29'
 column_slug: null

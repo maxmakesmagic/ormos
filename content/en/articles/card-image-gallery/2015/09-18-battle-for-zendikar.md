@@ -2,7 +2,6 @@
 id: b9s4fg1b
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/09-18-battle-for-zendikar
 title: Battle for Zendikar
 published: '2015-09-18'
 column_slug: card-image-gallery

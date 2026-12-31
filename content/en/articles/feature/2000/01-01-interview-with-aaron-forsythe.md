@@ -2,7 +2,6 @@
 id: 2pv70yzx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-interview-with-aaron-forsythe
 title: Interview with Aaron Forsythe
 published: '2000-01-01'
 column_slug: feature

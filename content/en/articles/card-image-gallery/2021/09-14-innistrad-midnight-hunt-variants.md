@@ -2,7 +2,6 @@
 id: n655ge8c
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/09-14-innistrad-midnight-hunt-variants
 title: 'Innistrad: Midnight Hunt Variants'
 published: '2021-09-14'
 column_slug: card-image-gallery

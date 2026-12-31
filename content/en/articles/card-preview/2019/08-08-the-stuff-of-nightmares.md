@@ -2,7 +2,6 @@
 id: s4x2z28x
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/08-08-the-stuff-of-nightmares
 title: The Stuff of Nightmares
 published: '2019-08-08'
 column_slug: card-preview

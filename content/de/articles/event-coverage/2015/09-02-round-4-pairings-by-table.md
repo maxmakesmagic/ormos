@@ -2,7 +2,6 @@
 id: 1d8sep73
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-4-pairings-by-table
 title: Round 4 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

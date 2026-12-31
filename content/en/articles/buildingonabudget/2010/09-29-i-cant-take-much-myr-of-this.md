@@ -2,7 +2,6 @@
 id: hd5g0pa3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/09-29-i-cant-take-much-myr-of-this
 title: I Can't Take Much Myr of This
 published: '2010-09-29'
 column_slug: buildingonabudget

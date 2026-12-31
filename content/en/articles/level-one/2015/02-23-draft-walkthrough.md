@@ -2,7 +2,6 @@
 id: 819xcv7e
 kind: article
 lang: en
-path: /en/articles/level-one/2015/02-23-draft-walkthrough
 title: Draft Walkthrough
 published: '2015-02-23'
 column_slug: level-one

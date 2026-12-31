@@ -2,7 +2,6 @@
 id: kw6atxx7
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-deconstructing-fires
 title: Deconstructing Fires
 published: '2012-02-01'
 column_slug: feature

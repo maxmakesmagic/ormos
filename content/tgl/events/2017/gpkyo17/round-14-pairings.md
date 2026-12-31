@@ -2,7 +2,6 @@
 id: f0k6vsvc
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xmde409r
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-07-mtgcom-protour-hollywood08-japan
 title: mtgcom_protour_hollywood08-japan
 published: '2008-01-07'
 column_slug: feature

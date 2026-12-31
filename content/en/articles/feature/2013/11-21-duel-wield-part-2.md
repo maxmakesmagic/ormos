@@ -2,7 +2,6 @@
 id: 4wqg3qj0
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-21-duel-wield-part-2
 title: Duel Wield, Part 2
 published: '2013-11-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e945y1k8
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-9-results-blue
 title: ROUND 9 RESULTS - BLUE
 published: '2014-07-27'
 column_slug: null

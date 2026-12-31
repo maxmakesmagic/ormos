@@ -2,7 +2,6 @@
 id: aam90xaf
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-03-14'
 column_slug: null

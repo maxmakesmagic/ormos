@@ -2,7 +2,6 @@
 id: hy7z8dyv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-6
 title: MTGO奮闘記 第6回
 published: null
 column_slug: event-coverage

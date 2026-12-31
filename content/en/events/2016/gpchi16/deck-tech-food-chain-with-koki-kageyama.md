@@ -2,7 +2,6 @@
 id: 3tjma0ed
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/deck-tech-food-chain-with-koki-kageyama
 title: 'Deck Tech: Food Chain with Koki Kageyama'
 published: '2016-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4fg9p705
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-8-results
 title: Grand Prix Montreal Coverage Round 8 Results
 published: '2014-03-15'
 column_slug: event-coverage

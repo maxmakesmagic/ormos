@@ -2,7 +2,6 @@
 id: awf7b1ba
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/07-29-playing-among-giants
 title: Playing Among Giants
 published: '2003-07-29'
 column_slug: seriousfun

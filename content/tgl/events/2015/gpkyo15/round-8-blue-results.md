@@ -2,7 +2,6 @@
 id: bswdb4gy
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-8-blue-results
 title: ROUND 8 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

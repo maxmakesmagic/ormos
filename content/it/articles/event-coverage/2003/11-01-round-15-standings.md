@@ -2,7 +2,6 @@
 id: c6ydjfaz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/11-01-round-15-standings
 title: Round 15 Standings
 published: '2003-11-01'
 column_slug: event-coverage

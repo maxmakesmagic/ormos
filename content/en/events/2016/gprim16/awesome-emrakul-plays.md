@@ -2,7 +2,6 @@
 id: wnsk9yk9
 kind: event
 lang: en
-path: /en/events/2016/gprim16/awesome-emrakul-plays
 title: Awesome Emrakul Plays
 published: '2016-08-14'
 column_slug: null

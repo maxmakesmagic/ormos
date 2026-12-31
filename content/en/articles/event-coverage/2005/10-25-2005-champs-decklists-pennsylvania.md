@@ -2,7 +2,6 @@
 id: gvfdkqpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-25-2005-champs-decklists-pennsylvania
 title: '2005 Champs Decklists: Pennsylvania'
 published: '2005-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: paw2zbrj
 kind: event
 lang: es
-path: /es/events/2012/wmc12/world-magic-cup-2012-round-5-team-standings
 title: World Magic Cup 2012 Round 5 Team Standings
 published: '2012-08-17'
 column_slug: null

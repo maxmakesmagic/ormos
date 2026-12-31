@@ -2,7 +2,6 @@
 id: gp9dsd63
 kind: event
 lang: en
-path: /en/events/2004/mi04/pack-draft
 title: Pack Draft
 published: null
 column_slug: null

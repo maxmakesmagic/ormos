@@ -2,7 +2,6 @@
 id: 0m2v89ak
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-01-crafting-the-maze
 title: Crafting the Maze
 published: '2013-05-01'
 column_slug: feature

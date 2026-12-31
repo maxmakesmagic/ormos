@@ -2,7 +2,6 @@
 id: d06bmha6
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-28-ixalan-comprehensive-rules-changes
 title: Ixalan Comprehensive Rules Changes
 published: '2017-09-28'
 column_slug: feature

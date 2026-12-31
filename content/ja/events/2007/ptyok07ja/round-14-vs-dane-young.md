@@ -2,7 +2,6 @@
 id: dmgkrqx0
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-14-vs-dane-young
 title: Round 14 :森田 雅彦（大阪） vs. Dane Young（アメリカ）
 published: null
 column_slug: null

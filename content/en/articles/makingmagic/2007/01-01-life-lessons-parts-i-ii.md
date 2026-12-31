@@ -2,7 +2,6 @@
 id: 4h359j0w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/01-01-life-lessons-parts-i-ii
 title: Life Lessons, Parts I & II
 published: '2007-01-01'
 column_slug: makingmagic

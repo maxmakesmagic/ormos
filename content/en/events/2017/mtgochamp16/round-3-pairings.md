@@ -2,7 +2,6 @@
 id: s52sqpqx
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: trvtp4wg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-edward-fear-usa-vs-noah-boeken-netherlands
 title: 'Round 8 Feature Match: Edward Fear (USA) vs. Noah Boeken (Netherlands)'
 published: '2015-12-16'
 column_slug: event-coverage

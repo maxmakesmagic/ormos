@@ -2,7 +2,6 @@
 id: grtwc41p
 kind: event
 lang: nl
-path: /nl/events/2013/gpstr13/grand-prix-strasbourg-round-5-results
 title: Grand Prix Strasbourg Round 5 Results
 published: '2013-04-13'
 column_slug: null

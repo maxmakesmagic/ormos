@@ -2,7 +2,6 @@
 id: 2dr09yrp
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/7-vs-royce-chai
 title: 'ラウンド 7: 真木 孝一郎 vs. Royce Chai'
 published: null
 column_slug: null

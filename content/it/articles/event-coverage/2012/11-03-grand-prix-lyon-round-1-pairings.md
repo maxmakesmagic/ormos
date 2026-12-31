@@ -2,7 +2,6 @@
 id: h4f1mdat
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/11-03-grand-prix-lyon-round-1-pairings
 title: Grand Prix Lyon Round 1 Pairings
 published: '2012-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y04rk2pg
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-deck-tech-podcaster-with-kenny-oberg
 title: 'Video Deck Tech: Podcaster with Kenny Öberg'
 published: '2011-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7px2q8fx
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/08-05-arnold-palmer
 title: Arnold Palmer
 published: '2010-08-05'
 column_slug: top-decks

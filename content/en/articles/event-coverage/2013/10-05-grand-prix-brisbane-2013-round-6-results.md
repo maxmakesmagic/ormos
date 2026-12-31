@@ -2,7 +2,6 @@
 id: rkxrhvpc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-05-grand-prix-brisbane-2013-round-6-results
 title: Grand Prix Brisbane 2013 Round 6 Results
 published: '2013-10-05'
 column_slug: event-coverage

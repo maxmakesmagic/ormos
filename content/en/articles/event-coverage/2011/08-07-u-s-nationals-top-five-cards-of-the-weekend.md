@@ -2,7 +2,6 @@
 id: 6ev46x8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-nationals-top-five-cards-of-the-weekend
 title: U.S. Nationals – Top Five Cards of the Weekend
 published: '2011-08-07'
 column_slug: event-coverage

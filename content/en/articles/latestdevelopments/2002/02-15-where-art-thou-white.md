@@ -2,7 +2,6 @@
 id: 1fr8d8gn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/02-15-where-art-thou-white
 title: Where Art Thou, White?
 published: '2002-02-15'
 column_slug: latestdevelopments

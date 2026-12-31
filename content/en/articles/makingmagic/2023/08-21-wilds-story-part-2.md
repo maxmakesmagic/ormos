@@ -2,7 +2,6 @@
 id: s67s8djn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/08-21-wilds-story-part-2
 title: Wilds Story, Part 2
 published: '2023-08-21'
 column_slug: makingmagic

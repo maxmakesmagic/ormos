@@ -2,7 +2,6 @@
 id: 40kezchq
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-02-22'
 column_slug: null

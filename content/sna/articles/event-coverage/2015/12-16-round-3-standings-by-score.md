@@ -2,7 +2,6 @@
 id: 2s7jtkye
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-3-standings-by-score
 title: Round 3 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

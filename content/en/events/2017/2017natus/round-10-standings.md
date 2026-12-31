@@ -2,7 +2,6 @@
 id: h0prvk8n
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-10-15'
 column_slug: null

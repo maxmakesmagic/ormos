@@ -2,7 +2,6 @@
 id: gbjsa69b
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

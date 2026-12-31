@@ -2,7 +2,6 @@
 id: qwg216pp
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2018-07-08/modern-challenge
 title: Modern Challenge
 published: '2018-07-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9534fdmg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-10-feature-match-olivier-ruel-fra-versus-gary-wise-eng
 title: 'Round 10 Feature Match: Olivier Ruel (FRA) versus Gary Wise (ENG)'
 published: '2002-09-01'
 column_slug: event-coverage

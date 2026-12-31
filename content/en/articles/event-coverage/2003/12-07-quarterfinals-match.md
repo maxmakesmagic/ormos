@@ -2,7 +2,6 @@
 id: 2yq4tsec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-quarterfinals-match
 title: 'Quarterfinals Match:'
 published: '2003-12-07'
 column_slug: event-coverage

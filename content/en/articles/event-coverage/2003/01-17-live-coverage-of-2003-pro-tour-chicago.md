@@ -2,7 +2,6 @@
 id: 873rx7zx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago
 title: Live Coverage of 2003 Pro Tour Chicago
 published: '2003-01-17'
 column_slug: event-coverage

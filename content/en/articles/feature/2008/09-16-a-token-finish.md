@@ -2,7 +2,6 @@
 id: r2y9t6kv
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-16-a-token-finish
 title: A Token Finish
 published: '2008-09-16'
 column_slug: feature

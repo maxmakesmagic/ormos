@@ -2,7 +2,6 @@
 id: cy3qm3wx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-green-bracket-pairings
 title: Green Bracket - Pairings
 published: '2010-11-27'
 column_slug: event-coverage

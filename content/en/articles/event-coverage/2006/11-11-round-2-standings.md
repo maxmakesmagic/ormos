@@ -2,7 +2,6 @@
 id: t149kqpz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-2-standings
 title: Round 2 Standings
 published: '2006-11-11'
 column_slug: event-coverage

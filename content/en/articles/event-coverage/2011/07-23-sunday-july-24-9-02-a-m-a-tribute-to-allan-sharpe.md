@@ -2,7 +2,6 @@
 id: qsapbmhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-sunday-july-24-9-02-a-m-a-tribute-to-allan-sharpe
 title: 'Sunday, July 24: 9:02 a.m. - A tribute to Allan Sharpe'
 published: '2011-07-23'
 column_slug: event-coverage

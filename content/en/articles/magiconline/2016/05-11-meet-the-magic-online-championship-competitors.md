@@ -2,7 +2,6 @@
 id: v29k5jcx
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-11-meet-the-magic-online-championship-competitors
 title: Meet the Magic Online Championship Competitors
 published: '2016-05-11'
 column_slug: magiconline

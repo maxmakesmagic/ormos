@@ -2,7 +2,6 @@
 id: 3dd1zk2p
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/semifinals-kai-budde-vs-pierre-malherbaud
 title: 'Semifinals: Kai Budde vs. Pierre Malherbaud'
 published: null
 column_slug: null

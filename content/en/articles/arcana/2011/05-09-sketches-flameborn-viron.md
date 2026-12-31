@@ -2,7 +2,6 @@
 id: 6rs55ege
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-09-sketches-flameborn-viron
 title: 'Sketches: Flameborn Viron'
 published: '2011-05-09'
 column_slug: arcana

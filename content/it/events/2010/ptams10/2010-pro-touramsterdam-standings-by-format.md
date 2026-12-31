@@ -2,7 +2,6 @@
 id: 0q740gkb
 kind: event
 lang: it
-path: /it/events/2010/ptams10/2010-pro-touramsterdam-standings-by-format
 title: '2010 Pro Tour–Amsterdam: Standings by Format'
 published: '2010-09-04'
 column_slug: null

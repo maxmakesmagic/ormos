@@ -2,7 +2,6 @@
 id: 9kfq6ahr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-18-pro-tourgeneva-qualifying-season-top-8-decklists-3
 title: 'Pro Tour–Geneva Qualifying Season: Top 8 Decklists'
 published: '2006-12-18'
 column_slug: event-coverage

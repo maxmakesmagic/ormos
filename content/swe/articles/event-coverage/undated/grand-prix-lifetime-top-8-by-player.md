@@ -2,7 +2,6 @@
 id: az86bs8j
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/grand-prix-lifetime-top-8-by-player
 title: Grand Prix Lifetime Top 8 by Player
 published: null
 column_slug: event-coverage

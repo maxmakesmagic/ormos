@@ -2,7 +2,6 @@
 id: 76akd108
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-1-standings
 title: Grand Prix Moscow Round 1 Standings
 published: '2012-09-15'
 column_slug: null

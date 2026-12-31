@@ -2,7 +2,6 @@
 id: x64vjbpm
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-4-standings
 title: Round 4 Standings
 published: '2018-12-12'
 column_slug: null

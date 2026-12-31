@@ -2,7 +2,6 @@
 id: d4wgwdtc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-11-results
 title: Grand Prix VancouverRound 11 Results
 published: '2012-06-24'
 column_slug: event-coverage

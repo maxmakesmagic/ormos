@@ -2,7 +2,6 @@
 id: jjj61typ
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/08-12-water-logged
 title: Water-Logged
 published: '2003-08-12'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: rqg7mexw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-8-yellow-results
 title: Grand Prix Philadelphia Round 8 Yellow Results
 published: '2012-10-27'
 column_slug: event-coverage

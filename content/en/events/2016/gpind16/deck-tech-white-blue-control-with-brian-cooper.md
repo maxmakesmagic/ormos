@@ -2,7 +2,6 @@
 id: qmk882dh
 kind: event
 lang: en
-path: /en/events/2016/gpind16/deck-tech-white-blue-control-with-brian-cooper
 title: 'Deck Tech: White-Blue Control with Brian Cooper'
 published: '2016-08-28'
 column_slug: null

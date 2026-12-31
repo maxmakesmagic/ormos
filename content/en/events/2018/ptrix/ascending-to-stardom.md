@@ -2,7 +2,6 @@
 id: 8ma85hkq
 kind: event
 lang: en
-path: /en/events/2018/ptrix/ascending-to-stardom
 title: Ascending to Stardom
 published: '2018-02-02'
 column_slug: null

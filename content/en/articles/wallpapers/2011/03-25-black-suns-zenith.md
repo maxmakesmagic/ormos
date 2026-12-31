@@ -2,7 +2,6 @@
 id: y0z5qj57
 kind: article
 lang: en
-path: /en/articles/wallpapers/2011/03-25-black-suns-zenith
 title: Black Sun's Zenith
 published: '2011-03-25'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: p16hacqq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/09-25-exploring-zendikar
 title: Exploring Zendikar
 published: '2009-09-25'
 column_slug: theweekthatwas

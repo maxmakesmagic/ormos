@@ -2,7 +2,6 @@
 id: q2rgkyt0
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-06-ready-for-an-onslaught
 title: Ready For An Onslaught?
 published: '2002-09-06'
 column_slug: magiconline

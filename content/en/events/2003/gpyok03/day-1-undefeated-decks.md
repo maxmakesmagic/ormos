@@ -2,7 +2,6 @@
 id: zzsre6c7
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: null
 column_slug: null

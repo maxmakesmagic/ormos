@@ -2,7 +2,6 @@
 id: bpz2sh4h
 kind: event
 lang: es
-path: /es/events/2005/spnat05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

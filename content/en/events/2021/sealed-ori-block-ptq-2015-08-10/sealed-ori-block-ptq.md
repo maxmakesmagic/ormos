@@ -2,7 +2,6 @@
 id: 5cqqh51b
 kind: event
 lang: en
-path: /en/events/2021/sealed-ori-block-ptq-2015-08-10/sealed-ori-block-ptq
 title: Sealed ORI Block PTQ
 published: '2015-08-10'
 column_slug: null

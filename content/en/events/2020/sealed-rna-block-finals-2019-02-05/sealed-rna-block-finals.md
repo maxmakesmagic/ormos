@@ -2,7 +2,6 @@
 id: 2myxc7a2
 kind: event
 lang: en
-path: /en/events/2020/sealed-rna-block-finals-2019-02-05/sealed-rna-block-finals
 title: Sealed RNA Block Finals
 published: '2019-02-05'
 column_slug: null

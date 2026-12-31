@@ -2,7 +2,6 @@
 id: rjp03zx1
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-11-28/saturday-12-30-p-m-plans-and-how-to-avoid-them
 title: Saturday, 12:30 p.m. - Plans, and How to Avoid Them
 published: '2011-08-20'
 column_slug: null

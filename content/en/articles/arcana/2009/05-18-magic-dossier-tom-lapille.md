@@ -2,7 +2,6 @@
 id: 71jggqhm
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-18-magic-dossier-tom-lapille
 title: 'Magic Dossier: Tom LaPille'
 published: '2009-05-18'
 column_slug: arcana

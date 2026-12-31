@@ -2,7 +2,6 @@
 id: 0j52pp25
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-10-19/modern-preliminary
 title: Modern Preliminary
 published: '2022-10-19'
 column_slug: null

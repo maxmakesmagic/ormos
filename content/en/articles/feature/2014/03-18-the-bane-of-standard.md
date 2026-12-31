@@ -2,7 +2,6 @@
 id: ccxep8r8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-18-the-bane-of-standard
 title: The Bane of Standard
 published: '2014-03-18'
 column_slug: feature

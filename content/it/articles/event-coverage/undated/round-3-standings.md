@@ -2,7 +2,6 @@
 id: zsn88rwa
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: event-coverage

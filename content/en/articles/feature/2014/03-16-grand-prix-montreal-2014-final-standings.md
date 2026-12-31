@@ -2,7 +2,6 @@
 id: bnfm6q42
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-grand-prix-montreal-2014-final-standings
 title: GRAND PRIX MONTREAL 2014 FINAL STANDINGS
 published: '2014-03-16'
 column_slug: feature

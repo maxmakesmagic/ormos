@@ -2,7 +2,6 @@
 id: v2b03fn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-30-2010-national-qualifiers-standard
 title: '2010 National Qualifiers: Standard'
 published: '2010-06-30'
 column_slug: event-coverage

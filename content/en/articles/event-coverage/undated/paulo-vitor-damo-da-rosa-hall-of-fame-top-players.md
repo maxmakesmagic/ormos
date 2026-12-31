@@ -2,7 +2,6 @@
 id: 7wvvbaxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/paulo-vitor-damo-da-rosa-hall-of-fame-top-players
 title: PAULO VITOR DAMO DA ROSA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

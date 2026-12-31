@@ -2,7 +2,6 @@
 id: 0kxnngny
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/03-04-mega-times-five
 title: Mega Times Five
 published: '2015-03-04'
 column_slug: limitedinformation

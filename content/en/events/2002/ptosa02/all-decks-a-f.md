@@ -2,7 +2,6 @@
 id: ckvb2jz4
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/all-decks-a-f
 title: All Decks A-F
 published: null
 column_slug: null

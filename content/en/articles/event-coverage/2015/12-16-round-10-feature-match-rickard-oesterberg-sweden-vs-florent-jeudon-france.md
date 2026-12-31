@@ -2,7 +2,6 @@
 id: 7f9z6gbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-rickard-oesterberg-sweden-vs-florent-jeudon-france
 title: 'Round 10 Feature Match: Rickard Oesterberg (Sweden) vs. Florent Jeudon (France)'
 published: '2015-12-16'
 column_slug: event-coverage

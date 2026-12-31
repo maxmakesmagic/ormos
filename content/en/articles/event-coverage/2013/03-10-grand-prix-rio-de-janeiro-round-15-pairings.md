@@ -2,7 +2,6 @@
 id: g5bjn5cg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-10-grand-prix-rio-de-janeiro-round-15-pairings
 title: Grand Prix Rio De Janeiro Round 15 Pairings
 published: '2013-03-10'
 column_slug: event-coverage

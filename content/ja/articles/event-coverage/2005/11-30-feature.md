@@ -2,7 +2,6 @@
 id: 9rk40we5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-feature
 title: 'Feature: 日本勢紹介とデッキ選択'
 published: '2005-11-30'
 column_slug: event-coverage

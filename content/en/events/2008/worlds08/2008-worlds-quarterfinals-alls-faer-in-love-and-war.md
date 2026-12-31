@@ -2,7 +2,6 @@
 id: b2zyj6bx
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-quarterfinals-alls-faer-in-love-and-war
 title: '2008 Worlds Quarterfinals: All’s Faer in Love and War'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cj7dw5hv
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-05-state-of-product-design-2018
 title: State of Product Design 2018
 published: '2019-02-05'
 column_slug: feature

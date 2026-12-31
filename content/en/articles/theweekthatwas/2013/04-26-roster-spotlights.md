@@ -2,7 +2,6 @@
 id: 8hnqz703
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/04-26-roster-spotlights
 title: Roster Spotlights
 published: '2013-04-26'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: m025v4z9
 kind: article
 lang: en
-path: /en/articles/decks/2013/10-15-elf-decklist
 title: Elf Decklist
 published: '2013-10-15'
 column_slug: decks

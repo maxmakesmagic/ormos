@@ -2,7 +2,6 @@
 id: g33v2cer
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-06-treasure-trove
 title: Treasure Trove
 published: '2002-02-06'
 column_slug: arcana

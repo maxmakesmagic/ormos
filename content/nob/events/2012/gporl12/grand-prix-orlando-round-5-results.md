@@ -2,7 +2,6 @@
 id: 7sx7gttj
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-5-results
 title: Grand Prix Orlando Round 5 Results
 published: '2012-01-14'
 column_slug: null

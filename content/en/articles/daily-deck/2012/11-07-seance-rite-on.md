@@ -2,7 +2,6 @@
 id: bvjfm5kt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-07-seance-rite-on
 title: Séance? Rite On!
 published: '2012-11-07'
 column_slug: daily-deck

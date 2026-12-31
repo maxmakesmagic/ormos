@@ -2,7 +2,6 @@
 id: a1ws8was
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-11-results
 title: Round 11 Results
 published: '2018-09-11'
 column_slug: null

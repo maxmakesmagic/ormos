@@ -2,7 +2,6 @@
 id: s4fh3n71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-12-drawing-fire
 title: 'Round 12: Drawing Fire'
 published: '2007-07-28'
 column_slug: event-coverage

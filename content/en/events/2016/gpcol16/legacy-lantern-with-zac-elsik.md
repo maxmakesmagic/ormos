@@ -2,7 +2,6 @@
 id: vh8amt9t
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/legacy-lantern-with-zac-elsik
 title: Legacy Lantern with Zac Elsik
 published: '2016-06-12'
 column_slug: null

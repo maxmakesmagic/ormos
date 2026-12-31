@@ -2,7 +2,6 @@
 id: 4heh4pdk
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-28-a-first-time-for-everything
 title: A First Time for Everything
 published: '2015-12-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9s58pft5
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-5-pairings
 title: Round 5 Pairings
 published: '2018-12-12'
 column_slug: null

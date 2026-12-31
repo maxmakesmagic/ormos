@@ -2,7 +2,6 @@
 id: yd1kwt2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-05-all-time-mvps-morphling
 title: 'All-Time MVPs: Morphling'
 published: '2003-08-05'
 column_slug: event-coverage

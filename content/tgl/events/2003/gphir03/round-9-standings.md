@@ -2,7 +2,6 @@
 id: q9ag32nk
 kind: event
 lang: tgl
-path: /tgl/events/2003/gphir03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

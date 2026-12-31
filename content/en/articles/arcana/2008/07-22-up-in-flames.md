@@ -2,7 +2,6 @@
 id: evss0sgt
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-22-up-in-flames
 title: Up in Flames
 published: '2008-07-22'
 column_slug: arcana

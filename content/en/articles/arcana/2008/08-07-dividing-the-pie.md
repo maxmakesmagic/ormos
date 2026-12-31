@@ -2,7 +2,6 @@
 id: kmym8an7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-07-dividing-the-pie
 title: Dividing the Pie
 published: '2008-08-07'
 column_slug: arcana

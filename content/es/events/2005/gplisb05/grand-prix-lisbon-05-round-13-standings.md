@@ -2,7 +2,6 @@
 id: 34s8twhd
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-13-standings
 title: Grand Prix Lisbon 05 - Round 13 Standings
 published: null
 column_slug: null

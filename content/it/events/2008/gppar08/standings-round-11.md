@@ -2,7 +2,6 @@
 id: q8q1ttpz
 kind: event
 lang: it
-path: /it/events/2008/gppar08/standings-round-11
 title: Standings Round 11
 published: '2008-10-18'
 column_slug: null

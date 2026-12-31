@@ -2,7 +2,6 @@
 id: bde3h0rf
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-7-andrew-bailey-vs-mark-brown
 title: 'Round 7: Andrew Bailey vs. Mark Brown'
 published: null
 column_slug: null

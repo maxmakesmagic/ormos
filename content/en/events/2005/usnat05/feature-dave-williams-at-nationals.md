@@ -2,7 +2,6 @@
 id: 85fe9c6j
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-dave-williams-at-nationals
 title: 'Feature: Dave Williams at Nationals'
 published: null
 column_slug: null

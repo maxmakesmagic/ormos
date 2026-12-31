@@ -2,7 +2,6 @@
 id: nyfgh346
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-las-vegas-2018-modern
 title: Grand Prix Las Vegas 2018 (Modern)
 published: null
 column_slug: event-coverage

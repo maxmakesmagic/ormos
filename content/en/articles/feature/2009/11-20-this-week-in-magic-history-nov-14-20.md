@@ -2,7 +2,6 @@
 id: dxe5awdr
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-20-this-week-in-magic-history-nov-14-20
 title: 'This Week in Magic History: Nov 14-20'
 published: '2009-11-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3j0xwbrm
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-15-feature-match-zvi-mowshowitz-vs-mattias-jorstedt
 title: 'Round 15 Feature Match: Zvi Mowshowitz vs. Mattias Jorstedt'
 published: null
 column_slug: null

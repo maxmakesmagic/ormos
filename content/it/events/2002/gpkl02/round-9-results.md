@@ -2,7 +2,6 @@
 id: b8wsev24
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

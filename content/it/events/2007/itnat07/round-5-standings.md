@@ -2,7 +2,6 @@
 id: qvrr5mfw
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

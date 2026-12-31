@@ -2,7 +2,6 @@
 id: rrkxwmy6
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/02-01-ask-the-pro-february
 title: 'Ask the Pro: February'
 published: '2007-02-01'
 column_slug: askthepro

@@ -2,7 +2,6 @@
 id: 9hdbm99j
 kind: article
 lang: en
-path: /en/articles/decks/2014/11-04-tan-gao-gwb-rebels
 title: Tan Gao GWb Rebels
 published: '2014-11-04'
 column_slug: decks

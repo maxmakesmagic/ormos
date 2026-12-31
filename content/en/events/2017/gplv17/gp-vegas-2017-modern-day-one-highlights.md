@@ -2,7 +2,6 @@
 id: nf1yvstg
 kind: event
 lang: en
-path: /en/events/2017/gplv17/gp-vegas-2017-modern-day-one-highlights
 title: GP Vegas 2017 Modern Day One Highlights
 published: '2017-06-17'
 column_slug: null

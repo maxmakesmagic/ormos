@@ -2,7 +2,6 @@
 id: q1adgfpe
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/draft-1-richard-grace
 title: 'Draft 1: Richard Grace'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: stw7ctc2
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2015-05-17'
 column_slug: null

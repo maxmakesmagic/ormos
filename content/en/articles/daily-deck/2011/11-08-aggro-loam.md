@@ -2,7 +2,6 @@
 id: 1g8m47np
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-08-aggro-loam
 title: Aggro Loam
 published: '2011-11-08'
 column_slug: daily-deck

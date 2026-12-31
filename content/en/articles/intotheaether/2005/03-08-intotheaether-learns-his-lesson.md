@@ -2,7 +2,6 @@
 id: 2n2np65w
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/03-08-intotheaether-learns-his-lesson
 title: IntoTheAether Learns His Lesson
 published: '2005-03-08'
 column_slug: intotheaether

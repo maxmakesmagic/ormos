@@ -2,7 +2,6 @@
 id: k2kqr2vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-albuquerque-locations
 title: Preliminary Pro Tour Qualifiers for Pro Tour Albuquerque Locations
 published: null
 column_slug: event-coverage

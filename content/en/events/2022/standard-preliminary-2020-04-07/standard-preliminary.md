@@ -2,7 +2,6 @@
 id: nmfyzkd9
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-04-07/standard-preliminary
 title: Standard Preliminary
 published: '2020-04-07'
 column_slug: null

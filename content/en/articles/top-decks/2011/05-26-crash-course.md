@@ -2,7 +2,6 @@
 id: 272qjcm5
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/05-26-crash-course
 title: Crash Course
 published: '2011-05-26'
 column_slug: top-decks

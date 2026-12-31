@@ -2,7 +2,6 @@
 id: gmga117x
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-11-pairings
 title: Grand Prix Utrecht Round 11 Pairings
 published: '2013-03-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 31vfr6y4
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

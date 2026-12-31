@@ -2,7 +2,6 @@
 id: xbp38b75
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-feature-2
 title: 'Feature: 日本勢、初日総括'
 published: '2005-11-30'
 column_slug: event-coverage

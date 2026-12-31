@@ -2,7 +2,6 @@
 id: 9h1mcsrz
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-21-episode-5-final-exam
 title: 'Episode 5: Final Exam'
 published: '2021-04-21'
 column_slug: magic-story

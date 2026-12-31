@@ -2,7 +2,6 @@
 id: 1csmk4jj
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/final-standings
 title: FINAL STANDINGS
 published: '2014-10-26'
 column_slug: null

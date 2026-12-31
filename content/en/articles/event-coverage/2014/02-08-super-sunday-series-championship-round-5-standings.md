@@ -2,7 +2,6 @@
 id: 908374kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-08-super-sunday-series-championship-round-5-standings
 title: Super Sunday Series Championship Round 5 Standings
 published: '2014-02-08'
 column_slug: event-coverage

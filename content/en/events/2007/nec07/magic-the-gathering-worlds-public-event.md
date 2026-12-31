@@ -2,7 +2,6 @@
 id: 89awm9af
 kind: event
 lang: en
-path: /en/events/2007/nec07/magic-the-gathering-worlds-public-event
 title: 'Magic: The Gathering: Worlds Public Event'
 published: null
 column_slug: null

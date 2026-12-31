@@ -2,7 +2,6 @@
 id: 95rj7vfb
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-6-green-standings
 title: Round 6 Green Standings
 published: '2010-07-31'
 column_slug: null

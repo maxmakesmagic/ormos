@@ -2,7 +2,6 @@
 id: 2s8kv30s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-marcio-cabral-brazil-vs-rafael-la-saux-chile
 title: 'Round 5 Feature Match: Marcio Cabral (Brazil) vs. Rafael La Saux (Chile)'
 published: null
 column_slug: event-coverage

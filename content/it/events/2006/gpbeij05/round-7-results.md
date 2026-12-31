@@ -2,7 +2,6 @@
 id: bghtge9s
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

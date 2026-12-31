@@ -2,7 +2,6 @@
 id: kwcgbywe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-wizards-tower-barrhaven-nepean-ontario
 title: 'Scars of Mirrodin Game Day: Wizards Tower Barrhaven, Nepean, Ontario'
 published: '2010-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 86pmvv5f
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-7-patrick-mello-vs-kai-budde
 title: 'Round 7: Patrick Mello vs. Kai Budde'
 published: null
 column_slug: null

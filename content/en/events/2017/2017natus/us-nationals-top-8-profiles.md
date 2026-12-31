@@ -2,7 +2,6 @@
 id: 8y1awrva
 kind: event
 lang: en
-path: /en/events/2017/2017natus/us-nationals-top-8-profiles
 title: US Nationals Top 8 Profiles
 published: '2017-10-15'
 column_slug: null

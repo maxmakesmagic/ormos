@@ -2,7 +2,6 @@
 id: y9p779wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-27-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2005-01-27'
 column_slug: event-coverage

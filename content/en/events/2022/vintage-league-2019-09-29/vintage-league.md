@@ -2,7 +2,6 @@
 id: sj1dtdyr
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2019-09-29/vintage-league
 title: Vintage League
 published: '2019-09-29'
 column_slug: null

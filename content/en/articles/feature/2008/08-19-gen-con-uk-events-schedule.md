@@ -2,7 +2,6 @@
 id: c4bp897g
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-gen-con-uk-events-schedule
 title: Gen Con UK Events Schedule
 published: '2008-08-19'
 column_slug: feature

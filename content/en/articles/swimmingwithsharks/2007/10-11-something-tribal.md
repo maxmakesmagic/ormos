@@ -2,7 +2,6 @@
 id: f8e6t1n4
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/10-11-something-tribal
 title: Something Tribal
 published: '2007-10-11'
 column_slug: swimmingwithsharks

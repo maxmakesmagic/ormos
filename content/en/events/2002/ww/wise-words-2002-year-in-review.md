@@ -2,7 +2,6 @@
 id: zj1gkp6b
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-2002-year-in-review
 title: 'Wise Words: 2002 Year in Review'
 published: '2003-01-10'
 column_slug: null

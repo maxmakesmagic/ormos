@@ -2,7 +2,6 @@
 id: hb5ebvsp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/undefeated-standard-decks
 title: Undefeated Standard Decks
 published: null
 column_slug: event-coverage

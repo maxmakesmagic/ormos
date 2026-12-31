@@ -2,7 +2,6 @@
 id: 8kd0xa86
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-day-2-coverage
 title: Grand Prix Kyoto 2013 Day 2 Coverage
 published: '2013-11-24'
 column_slug: event-coverage

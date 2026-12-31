@@ -2,7 +2,6 @@
 id: b1rxz7vb
 kind: article
 lang: en
-path: /en/articles/announcements/2022/01-20-unfinity-release-date-change
 title: Unfinity Release Date Change
 published: '2022-01-20'
 column_slug: announcements

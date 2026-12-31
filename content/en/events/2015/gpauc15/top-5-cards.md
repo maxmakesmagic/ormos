@@ -2,7 +2,6 @@
 id: pb691p5d
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/top-5-cards
 title: Top 5 Cards
 published: '2015-03-15'
 column_slug: null

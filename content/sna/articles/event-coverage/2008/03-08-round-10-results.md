@@ -2,7 +2,6 @@
 id: g67d7j7f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-08-round-10-results
 title: Round 10 Results
 published: '2008-03-08'
 column_slug: event-coverage

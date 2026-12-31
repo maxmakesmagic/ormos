@@ -2,7 +2,6 @@
 id: jmkamr01
 kind: article
 lang: en
-path: /en/articles/announcements/2017/11-06-see-the-cards-of-from-the-vault-transform
 title: 'See the Cards of From the Vault: Transform'
 published: '2017-11-06'
 column_slug: announcements

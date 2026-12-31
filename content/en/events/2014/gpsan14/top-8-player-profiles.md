@@ -2,7 +2,6 @@
 id: hc5gfyj5
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2014-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qx4dqbq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999top-8-quarterfinals
 title: Pro Tour-New York 1999Top 8 - Quarterfinals
 published: '2000-01-01'
 column_slug: event-coverage

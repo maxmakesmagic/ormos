@@ -2,7 +2,6 @@
 id: jvvde4sc
 kind: event
 lang: en
-path: /en/events/2020/modern-mocs-2019-12-29/modern-mocs
 title: Modern MOCS
 published: '2019-12-29'
 column_slug: null

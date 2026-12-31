@@ -2,7 +2,6 @@
 id: 16ek4cm1
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-premier-play-2020
 title: MTGO Premier Play 2020
 published: null
 column_slug: magiconline

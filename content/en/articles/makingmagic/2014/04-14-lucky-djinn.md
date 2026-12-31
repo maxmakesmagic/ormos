@@ -2,7 +2,6 @@
 id: 0ref5y7s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-14-lucky-djinn
 title: Lucky Djinn
 published: '2014-04-14'
 column_slug: makingmagic

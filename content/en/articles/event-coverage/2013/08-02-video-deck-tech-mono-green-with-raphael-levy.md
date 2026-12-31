@@ -2,7 +2,6 @@
 id: g3qtb7mh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-video-deck-tech-mono-green-with-raphael-levy
 title: Video Deck Tech - Mono-Green with Raphaël Lévy
 published: '2013-08-02'
 column_slug: event-coverage

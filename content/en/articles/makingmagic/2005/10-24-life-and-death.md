@@ -2,7 +2,6 @@
 id: 5zab9wer
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/10-24-life-and-death
 title: Life and Death
 published: '2005-10-24'
 column_slug: makingmagic

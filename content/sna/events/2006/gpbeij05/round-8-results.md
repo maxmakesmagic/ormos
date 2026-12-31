@@ -2,7 +2,6 @@
 id: 3ya50164
 kind: event
 lang: sna
-path: /sna/events/2006/gpbeij05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

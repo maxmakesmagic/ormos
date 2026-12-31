@@ -2,7 +2,6 @@
 id: mmzn0bk8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/03-15-round-6-results-blue
 title: Round 6 Results (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

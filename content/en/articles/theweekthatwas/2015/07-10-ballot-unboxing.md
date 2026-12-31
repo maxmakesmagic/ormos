@@ -2,7 +2,6 @@
 id: fq4m4s2t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/07-10-ballot-unboxing
 title: Ballot Unboxing
 published: '2015-07-10'
 column_slug: theweekthatwas

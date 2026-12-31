@@ -2,7 +2,6 @@
 id: 86kn4ydn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-ryan-fuler
 title: 'Top 8: Ryan Fuler'
 published: '2015-12-16'
 column_slug: event-coverage

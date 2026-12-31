@@ -2,7 +2,6 @@
 id: 3q8qsn2y
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2015-01-10'
 column_slug: null

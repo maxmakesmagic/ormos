@@ -2,7 +2,6 @@
 id: s1kjz4d5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-10-gary-wise-vs-matthew-cory
 title: 'ラウンド 10: Gary Wise vs. Matthew Cory'
 published: '2003-05-10'
 column_slug: event-coverage

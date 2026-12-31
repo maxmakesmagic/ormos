@@ -2,7 +2,6 @@
 id: g4cpp0db
 kind: deck
 lang: en
-path: /en/decks/mol176898-g4cpp0db
 title: Magic Online Premier Event Top 8 Decklists (mol176898)
 published: null
 event_code: null

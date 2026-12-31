@@ -2,7 +2,6 @@
 id: fckx66ev
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-09-10'
 column_slug: null

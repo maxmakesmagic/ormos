@@ -2,7 +2,6 @@
 id: y0hsgfnr
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-08-duels-of-the-planeswalkers-regionalized-slider
 title: Duels of the Planeswalkers Regionalized Slider
 published: '2010-06-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7j59bee1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-japan-nationals-coverage
 title: 2001 Japan Nationals Coverage
 published: null
 column_slug: event-coverage

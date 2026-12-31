@@ -2,7 +2,6 @@
 id: e0syjacp
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-11-22/standard-ptq
 title: Standard PTQ
 published: '2015-11-22'
 column_slug: null

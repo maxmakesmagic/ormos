@@ -2,7 +2,6 @@
 id: tebzg765
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-10-pairings
 title: Round 10 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

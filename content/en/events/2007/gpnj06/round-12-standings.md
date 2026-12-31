@@ -2,7 +2,6 @@
 id: mbte6vat
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 338r68se
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-11-16'
 column_slug: null

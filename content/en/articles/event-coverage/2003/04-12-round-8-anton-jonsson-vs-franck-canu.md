@@ -2,7 +2,6 @@
 id: psf84zym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-8-anton-jonsson-vs-franck-canu
 title: 'Round 8: Anton Jonsson vs. Franck Canu'
 published: '2003-04-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3hstwzfj
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/08-28-levers-and-wedges
 title: Levers and Wedges
 published: '2014-08-28'
 column_slug: command-tower

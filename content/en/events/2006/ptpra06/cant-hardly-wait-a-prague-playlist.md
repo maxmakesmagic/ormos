@@ -2,7 +2,6 @@
 id: xzxapswe
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/cant-hardly-wait-a-prague-playlist
 title: 'Can’t Hardly Wait: A Prague Playlist'
 published: null
 column_slug: null

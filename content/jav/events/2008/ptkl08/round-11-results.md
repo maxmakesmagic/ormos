@@ -2,7 +2,6 @@
 id: t8r7b1rr
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

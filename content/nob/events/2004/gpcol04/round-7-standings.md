@@ -2,7 +2,6 @@
 id: jd7zf0jg
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

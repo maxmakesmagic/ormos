@@ -2,7 +2,6 @@
 id: b0pkjbee
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-05-07'
 column_slug: null

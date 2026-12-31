@@ -2,7 +2,6 @@
 id: 19mcbc6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-12-lenny-collins-vs-itaru-ishida
 title: 'Round 12: Lenny Collins vs. Itaru Ishida'
 published: '2003-10-05'
 column_slug: event-coverage

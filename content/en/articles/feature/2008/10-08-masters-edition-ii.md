@@ -2,7 +2,6 @@
 id: f58vzbhh
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-08-masters-edition-ii
 title: Masters Edition II
 published: '2008-10-08'
 column_slug: feature

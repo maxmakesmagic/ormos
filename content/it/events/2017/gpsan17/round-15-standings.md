@@ -2,7 +2,6 @@
 id: 1ftzs4tm
 kind: event
 lang: it
-path: /it/events/2017/gpsan17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-05-21'
 column_slug: null

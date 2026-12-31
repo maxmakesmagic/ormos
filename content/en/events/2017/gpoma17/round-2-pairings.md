@@ -2,7 +2,6 @@
 id: 2hc3ke5g
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-06-03'
 column_slug: null

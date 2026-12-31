@@ -2,7 +2,6 @@
 id: gnm7smgj
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/grand-prix-atlanta-2016-fact-sheet
 title: GRAND PRIX ATLANTA 2016 FACT SHEET
 published: null
 column_slug: null

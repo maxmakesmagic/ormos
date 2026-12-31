@@ -2,7 +2,6 @@
 id: 97cewme3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/10-16-gatecrash-product-information
 title: Gatecrash Product Information
 published: '2012-10-16'
 column_slug: uncategorised

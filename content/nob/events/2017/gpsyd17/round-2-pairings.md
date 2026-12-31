@@ -2,7 +2,6 @@
 id: hnnj1esg
 kind: event
 lang: nob
-path: /nob/events/2017/gpsyd17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y0mgbsad
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/11-12-family-values
 title: Family Values
 published: '2015-11-12'
 column_slug: magic-story

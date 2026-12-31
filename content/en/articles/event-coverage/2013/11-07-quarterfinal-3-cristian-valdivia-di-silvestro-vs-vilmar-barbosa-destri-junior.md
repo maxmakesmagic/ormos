@@ -2,7 +2,6 @@
 id: 5063ky93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-quarterfinal-3-cristian-valdivia-di-silvestro-vs-vilmar-barbosa-destri-junior
 title: QUARTERFINAL 3 - CRISTIAN (VALDIVIA) DI SILVESTRO VS. VILMAR BARBOSA DESTRI
   JUNIOR
 published: '2013-11-07'

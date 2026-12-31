@@ -2,7 +2,6 @@
 id: 63k9xj7s
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-07-02'
 column_slug: null

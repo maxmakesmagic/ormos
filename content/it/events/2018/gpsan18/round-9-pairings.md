@@ -2,7 +2,6 @@
 id: ksx4fnts
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-03-08'
 column_slug: null

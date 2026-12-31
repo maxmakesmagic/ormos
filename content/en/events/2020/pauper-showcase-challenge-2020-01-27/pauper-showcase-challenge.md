@@ -2,7 +2,6 @@
 id: 46t5cjwm
 kind: event
 lang: en
-path: /en/events/2020/pauper-showcase-challenge-2020-01-27/pauper-showcase-challenge
 title: Pauper Showcase Challenge
 published: '2020-01-27'
 column_slug: null

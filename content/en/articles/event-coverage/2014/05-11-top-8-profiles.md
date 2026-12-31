@@ -2,7 +2,6 @@
 id: r4r21pyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-top-8-profiles
 title: Top 8 Profiles
 published: '2014-05-11'
 column_slug: event-coverage

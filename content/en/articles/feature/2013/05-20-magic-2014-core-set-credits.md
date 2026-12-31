@@ -2,7 +2,6 @@
 id: 21tk232b
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-20-magic-2014-core-set-credits
 title: Magic 2014 Core Set Credits
 published: '2013-05-20'
 column_slug: feature

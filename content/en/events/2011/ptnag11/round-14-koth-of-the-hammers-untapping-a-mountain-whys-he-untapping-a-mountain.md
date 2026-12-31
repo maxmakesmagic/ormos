@@ -2,7 +2,6 @@
 id: 9fyv96eb
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-14-koth-of-the-hammers-untapping-a-mountain-whys-he-untapping-a-mountain
 title: 'Round 14: Koth of the Hammer''s Untapping a Mountain. Why''s He Untapping
   a Mountain?'
 published: '2011-06-11'

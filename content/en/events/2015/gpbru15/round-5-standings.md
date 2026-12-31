@@ -2,7 +2,6 @@
 id: 90a371gj
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-11-14'
 column_slug: null

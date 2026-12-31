@@ -2,7 +2,6 @@
 id: ygnfet81
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/08-19-slaughter-at-the-refuge
 title: Slaughter at the Refuge
 published: '2015-08-19'
 column_slug: magic-story

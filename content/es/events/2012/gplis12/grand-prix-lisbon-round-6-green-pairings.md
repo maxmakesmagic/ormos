@@ -2,7 +2,6 @@
 id: 9b08cv3p
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-6-green-pairings
 title: Grand Prix Lisbon Round 6 Green Pairings
 published: '2012-12-01'
 column_slug: null

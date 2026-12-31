@@ -2,7 +2,6 @@
 id: 0xgp5r3k
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/06-07-global-series-jiang-yanggu-mu-yanling
 title: 'Global Series: Jiang Yanggu & Mu Yanling'
 published: '2018-06-07'
 column_slug: card-image-gallery

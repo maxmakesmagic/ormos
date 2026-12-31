@@ -2,7 +2,6 @@
 id: rqb4bcg9
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-09-announcing-modern-event-deck-2
 title: Announcing Modern Event Deck
 published: '2014-01-09'
 column_slug: arcana

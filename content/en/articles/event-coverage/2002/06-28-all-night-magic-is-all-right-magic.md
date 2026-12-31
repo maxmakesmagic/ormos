@@ -2,7 +2,6 @@
 id: v86rngry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-all-night-magic-is-all-right-magic
 title: '"All Night Magic" is All Right Magic!'
 published: '2002-06-28'
 column_slug: event-coverage

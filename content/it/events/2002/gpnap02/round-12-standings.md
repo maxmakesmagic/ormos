@@ -2,7 +2,6 @@
 id: hqqj30zr
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

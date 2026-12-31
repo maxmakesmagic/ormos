@@ -2,7 +2,6 @@
 id: ch6cg68a
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/06-17-sworn-nemesis
 title: Sworn Nemesis
 published: '2010-06-17'
 column_slug: from-the-lab

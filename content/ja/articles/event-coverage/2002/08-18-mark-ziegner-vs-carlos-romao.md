@@ -2,7 +2,6 @@
 id: 31mp08r4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-18-mark-ziegner-vs-carlos-romao
 title: '決勝: Mark Ziegner vs Carlos Romao'
 published: '2002-08-18'
 column_slug: event-coverage

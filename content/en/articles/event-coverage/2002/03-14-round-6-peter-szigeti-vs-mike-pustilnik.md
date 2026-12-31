@@ -2,7 +2,6 @@
 id: 4q7h50j5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-6-peter-szigeti-vs-mike-pustilnik
 title: 'Round 6: Peter Szigeti vs. Mike Pustilnik'
 published: '2002-03-14'
 column_slug: event-coverage

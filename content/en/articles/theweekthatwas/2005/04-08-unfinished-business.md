@@ -2,7 +2,6 @@
 id: bmxc048n
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/04-08-unfinished-business
 title: Unfinished Business
 published: '2005-04-08'
 column_slug: theweekthatwas

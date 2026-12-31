@@ -2,7 +2,6 @@
 id: dt1m6q9e
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-3-pairings-blue-bracket
 title: Round 3 Pairings (Blue Bracket)
 published: null
 column_slug: null

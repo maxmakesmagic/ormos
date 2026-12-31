@@ -2,7 +2,6 @@
 id: sgymryq0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/03-04-working-for-the-magic-weekend
 title: Working for the (Magic) Weekend
 published: '2011-03-04'
 column_slug: theweekthatwas

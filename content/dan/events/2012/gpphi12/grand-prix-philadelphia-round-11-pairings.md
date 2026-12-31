@@ -2,7 +2,6 @@
 id: jnnt3y9j
 kind: event
 lang: dan
-path: /dan/events/2012/gpphi12/grand-prix-philadelphia-round-11-pairings
 title: Grand Prix Philadelphia Round 11 Pairings
 published: '2012-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7ccz7eyz
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-1-pairings
 title: Grand Prix Shanghai Round 1 Pairings
 published: '2012-07-28'
 column_slug: null

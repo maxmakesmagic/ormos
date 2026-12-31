@@ -2,7 +2,6 @@
 id: asjfev4z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/06-07-myr-myr-off-the-wall
 title: Myr Myr, Off The Wall
 published: '2004-06-07'
 column_slug: makingmagic

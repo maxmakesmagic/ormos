@@ -2,7 +2,6 @@
 id: qp0swa6g
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

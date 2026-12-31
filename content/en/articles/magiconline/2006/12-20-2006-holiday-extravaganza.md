@@ -2,7 +2,6 @@
 id: mxfw81p4
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/12-20-2006-holiday-extravaganza
 title: 2006 Holiday Extravaganza!
 published: '2006-12-20'
 column_slug: magiconline

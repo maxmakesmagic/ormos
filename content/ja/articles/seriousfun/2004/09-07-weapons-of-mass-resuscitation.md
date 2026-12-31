@@ -2,7 +2,6 @@
 id: 5gecgqvg
 kind: article
 lang: ja
-path: /ja/articles/seriousfun/2004/09-07-weapons-of-mass-resuscitation
 title: 大量蘇生兵器
 published: '2004-09-07'
 column_slug: seriousfun

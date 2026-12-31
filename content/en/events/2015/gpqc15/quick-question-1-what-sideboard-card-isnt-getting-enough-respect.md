@@ -2,7 +2,6 @@
 id: jq2pchdm
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/quick-question-1-what-sideboard-card-isnt-getting-enough-respect
 title: 'Quick Question 1: What sideboard card isn’t getting enough respect?'
 published: '2015-10-24'
 column_slug: null

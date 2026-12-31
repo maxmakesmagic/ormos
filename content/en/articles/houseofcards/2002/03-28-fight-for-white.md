@@ -2,7 +2,6 @@
 id: ch7myf4f
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/03-28-fight-for-white
 title: Fight for White
 published: '2002-03-28'
 column_slug: houseofcards

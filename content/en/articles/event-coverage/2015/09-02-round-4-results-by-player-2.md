@@ -2,7 +2,6 @@
 id: kx6mw3k0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-results-by-player-2
 title: Round 4 Results (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

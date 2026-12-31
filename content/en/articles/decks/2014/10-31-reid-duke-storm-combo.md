@@ -2,7 +2,6 @@
 id: x3bap7s1
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-31-reid-duke-storm-combo
 title: Reid Duke – Storm Combo
 published: '2014-10-31'
 column_slug: decks

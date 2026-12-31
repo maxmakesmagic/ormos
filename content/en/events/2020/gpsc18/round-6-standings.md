@@ -2,7 +2,6 @@
 id: cferdht1
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-6-standings
 title: Round 6 Standings
 published: '2018-01-04'
 column_slug: null

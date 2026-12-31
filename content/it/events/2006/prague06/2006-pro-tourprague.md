@@ -2,7 +2,6 @@
 id: hcvq3c53
 kind: event
 lang: it
-path: /it/events/2006/prague06/2006-pro-tourprague
 title: Pro Tour–Praga 2006
 published: null
 column_slug: null

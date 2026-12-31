@@ -2,7 +2,6 @@
 id: kfk2fy5a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-09-gw-hexless
 title: GW Hexless
 published: '2013-08-09'
 column_slug: daily-deck

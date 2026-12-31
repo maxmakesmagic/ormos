@@ -2,7 +2,6 @@
 id: a2mxk6k7
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-sorin-markov
 title: SORIN MARKOV
 published: '2013-09-18'
 column_slug: feature

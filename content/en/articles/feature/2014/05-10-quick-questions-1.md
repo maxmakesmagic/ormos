@@ -2,7 +2,6 @@
 id: ttw99e4y
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2014-05-10'
 column_slug: feature

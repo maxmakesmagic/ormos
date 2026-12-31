@@ -2,7 +2,6 @@
 id: fvyffvjj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/04-10-seeds-of-dissension
 title: Seeds of Dissension
 published: '2006-04-10'
 column_slug: makingmagic

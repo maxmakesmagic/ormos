@@ -2,7 +2,6 @@
 id: 6fdfdn8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-12-vincent-boulanger-vs-jeff-fung
 title: 'Round 12: Vincent Boulanger vs. Jeff Fung'
 published: '2003-06-21'
 column_slug: event-coverage

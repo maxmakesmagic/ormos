@@ -2,7 +2,6 @@
 id: nmwdnptm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/08-29-timely-and-timeless
 title: Timely and Timeless
 published: '2012-08-29'
 column_slug: limitedinformation

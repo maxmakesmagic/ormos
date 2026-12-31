@@ -2,7 +2,6 @@
 id: eaxshtqx
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-8-patrick-mello-vs-emmanuel-vernay
 title: 'Round 8: Patrick Mello vs. Emmanuel Vernay'
 published: null
 column_slug: null

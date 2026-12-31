@@ -2,7 +2,6 @@
 id: q983amyq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/09-19-take-this-doll-and-stuff-it
 title: Take This Doll And Stuff It!
 published: '2006-09-19'
 column_slug: seriousfun

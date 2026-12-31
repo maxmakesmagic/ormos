@@ -2,7 +2,6 @@
 id: 42rbz190
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

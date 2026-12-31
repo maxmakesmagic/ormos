@@ -2,7 +2,6 @@
 id: fhqbd2rf
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/round-11-feature-match-pascal-maynard-abzan-megamorph-control-vs-paulo-cortez
 title: Round 11 Feature Match Pascal Maynard (Abzan Megamorph Control) vs. Paulo Cortez
   (Esper Dragons)
 published: '2015-06-28'

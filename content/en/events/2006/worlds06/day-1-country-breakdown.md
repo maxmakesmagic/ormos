@@ -2,7 +2,6 @@
 id: 0f97n8w0
 kind: event
 lang: en
-path: /en/events/2006/worlds06/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

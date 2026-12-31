@@ -2,7 +2,6 @@
 id: ecgjge8e
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

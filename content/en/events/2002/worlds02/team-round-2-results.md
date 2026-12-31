@@ -2,7 +2,6 @@
 id: 7wc954sn
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-2-results
 title: Team Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7s78fd5t
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-3-results
 title: BLUE ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

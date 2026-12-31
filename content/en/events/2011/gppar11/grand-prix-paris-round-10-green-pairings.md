@@ -2,7 +2,6 @@
 id: a6aab97b
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-round-10-green-pairings
 title: Grand Prix Paris Round 10 Green Pairings
 published: '2011-02-12'
 column_slug: null

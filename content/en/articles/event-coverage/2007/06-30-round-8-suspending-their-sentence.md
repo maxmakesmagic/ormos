@@ -2,7 +2,6 @@
 id: 171dn8dd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-8-suspending-their-sentence
 title: 'Round 8: Suspending their Sentence'
 published: '2007-06-30'
 column_slug: event-coverage

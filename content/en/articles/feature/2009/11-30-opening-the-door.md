@@ -2,7 +2,6 @@
 id: v1yhcttx
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-30-opening-the-door
 title: Opening the Door
 published: '2009-11-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bzd4wwkh
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-09-conflux-art-quiz
 title: Conflux Art Quiz
 published: '2009-02-09'
 column_slug: feature

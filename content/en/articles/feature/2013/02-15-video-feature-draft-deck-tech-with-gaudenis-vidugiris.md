@@ -2,7 +2,6 @@
 id: ks9xfcnt
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-15-video-feature-draft-deck-tech-with-gaudenis-vidugiris
 title: 'Video Feature: Draft Deck Tech with Gaudenis Vidugiris'
 published: '2013-02-15'
 column_slug: feature

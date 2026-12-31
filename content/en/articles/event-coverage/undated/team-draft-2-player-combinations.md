@@ -2,7 +2,6 @@
 id: w806ptf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-draft-2-player-combinations
 title: 'Team Draft 2: Player Combinations'
 published: null
 column_slug: event-coverage

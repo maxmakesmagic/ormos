@@ -2,7 +2,6 @@
 id: g0cm7583
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-09-go-mar
 title: Go Mar
 published: '2008-09-09'
 column_slug: feature

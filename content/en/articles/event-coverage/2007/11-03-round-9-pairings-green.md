@@ -2,7 +2,6 @@
 id: f79jshfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

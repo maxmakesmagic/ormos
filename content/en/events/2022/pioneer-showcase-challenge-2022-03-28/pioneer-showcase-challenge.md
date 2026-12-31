@@ -2,7 +2,6 @@
 id: a228hnjt
 kind: event
 lang: en
-path: /en/events/2022/pioneer-showcase-challenge-2022-03-28/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-03-28'
 column_slug: null

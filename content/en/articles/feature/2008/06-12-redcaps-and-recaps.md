@@ -2,7 +2,6 @@
 id: wvz7h33w
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-12-redcaps-and-recaps
 title: Redcaps and Recaps
 published: '2008-06-12'
 column_slug: feature

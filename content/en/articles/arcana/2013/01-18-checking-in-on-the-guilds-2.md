@@ -2,7 +2,6 @@
 id: tfhpzjmw
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-18-checking-in-on-the-guilds-2
 title: Checking in on the Guilds
 published: '2013-01-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bvre1d3j
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-09-wallpaper-of-the-week-tezzeret-the-seeker
 title: 'Wallpaper of the Week: Tezzeret the Seeker'
 published: '2009-01-09'
 column_slug: arcana

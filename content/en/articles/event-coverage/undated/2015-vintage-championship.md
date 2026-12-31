@@ -2,7 +2,6 @@
 id: eqzevkqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-vintage-championship
 title: 2015 VINTAGE CHAMPIONSHIP
 published: null
 column_slug: event-coverage

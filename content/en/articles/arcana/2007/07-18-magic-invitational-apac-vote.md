@@ -2,7 +2,6 @@
 id: 6g2haqg9
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-18-magic-invitational-apac-vote
 title: 'Magic Invitational: APAC Vote!'
 published: '2007-07-18'
 column_slug: arcana

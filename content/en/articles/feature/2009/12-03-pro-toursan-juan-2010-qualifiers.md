@@ -2,7 +2,6 @@
 id: nn0y5v48
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-03-pro-toursan-juan-2010-qualifiers
 title: Pro Tour–San Juan 2010 Qualifiers
 published: '2009-12-03'
 column_slug: feature

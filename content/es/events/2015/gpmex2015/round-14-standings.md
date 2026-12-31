@@ -2,7 +2,6 @@
 id: h7k0nzpt
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-02-01'
 column_slug: null

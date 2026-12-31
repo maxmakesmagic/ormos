@@ -2,7 +2,6 @@
 id: fgxp69ve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-7-pairings
 title: Grand Prix New Jersey Round 7 Pairings
 published: '2002-06-29'
 column_slug: event-coverage

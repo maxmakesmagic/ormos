@@ -2,7 +2,6 @@
 id: vkcy3yz5
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-13-the-2011-judge-foils-2
 title: The 2011 Judge Foils
 published: '2011-12-13'
 column_slug: arcana

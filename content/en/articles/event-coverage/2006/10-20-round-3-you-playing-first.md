@@ -2,7 +2,6 @@
 id: ad1348qp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-3-you-playing-first
 title: 'Round 3: "You playing first?"'
 published: '2006-10-20'
 column_slug: event-coverage

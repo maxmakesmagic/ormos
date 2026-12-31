@@ -2,7 +2,6 @@
 id: 83bzaabq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-gary-wise-vs-tsuyoshi-fujita
 title: 'Round 10 Feature Match: Gary Wise vs. Tsuyoshi Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

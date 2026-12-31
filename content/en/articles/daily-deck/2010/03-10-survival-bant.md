@@ -2,7 +2,6 @@
 id: ganp6mjy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-10-survival-bant
 title: Survival Bant
 published: '2010-03-10'
 column_slug: daily-deck

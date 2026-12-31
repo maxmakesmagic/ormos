@@ -2,7 +2,6 @@
 id: gdxp9nsk
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-15-red-white-blue-control
 title: Red-White-Blue Control
 published: '2010-01-15'
 column_slug: feature

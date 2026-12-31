@@ -2,7 +2,6 @@
 id: 5vq8cxvr
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-5vq8cxvr
 title: Grand Prix Trial Winning Decklists
 published: 2015-11-21
 event_code: null

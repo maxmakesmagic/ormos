@@ -2,7 +2,6 @@
 id: y64k9c4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-new-york-2000
 title: Pro Tour-New York 2000
 published: null
 column_slug: event-coverage

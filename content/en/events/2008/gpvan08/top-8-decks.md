@@ -2,7 +2,6 @@
 id: qap6wtsk
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

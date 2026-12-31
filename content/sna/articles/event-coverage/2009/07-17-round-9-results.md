@@ -2,7 +2,6 @@
 id: fkpbv5jj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-17-round-9-results
 title: Round 9 Results
 published: '2009-07-17'
 column_slug: event-coverage

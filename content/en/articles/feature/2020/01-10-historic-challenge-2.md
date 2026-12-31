@@ -2,7 +2,6 @@
 id: vms6r0hm
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-10-historic-challenge-2
 title: Historic Challenge
 published: '2020-01-10'
 column_slug: feature

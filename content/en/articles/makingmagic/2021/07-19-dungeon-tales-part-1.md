@@ -2,7 +2,6 @@
 id: qjx30agz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/07-19-dungeon-tales-part-1
 title: Dungeon Tales, Part 1
 published: '2021-07-19'
 column_slug: makingmagic

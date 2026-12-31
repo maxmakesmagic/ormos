@@ -2,7 +2,6 @@
 id: 4h3d0vaf
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/08-29-august-29-and-beyond
 title: August 29 and Beyond
 published: '2014-08-29'
 column_slug: viewers-guide

@@ -2,7 +2,6 @@
 id: w7jzvvm0
 kind: event
 lang: en
-path: /en/events/2007/gpyam06/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

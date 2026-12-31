@@ -2,7 +2,6 @@
 id: r5crkvea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-10-pairings
 title: Round 10 Pairings
 published: '2002-09-29'
 column_slug: event-coverage

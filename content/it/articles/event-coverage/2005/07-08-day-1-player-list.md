@@ -2,7 +2,6 @@
 id: erhfjm7r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-08-day-1-player-list
 title: Day 1 Player List
 published: '2005-07-08'
 column_slug: event-coverage

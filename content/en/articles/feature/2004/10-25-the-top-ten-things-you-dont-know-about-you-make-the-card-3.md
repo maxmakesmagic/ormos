@@ -2,7 +2,6 @@
 id: fa6pnvep
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-25-the-top-ten-things-you-dont-know-about-you-make-the-card-3
 title: 'The Top Ten Things You Don’t Know About You Make the Card #3'
 published: '2004-10-25'
 column_slug: feature

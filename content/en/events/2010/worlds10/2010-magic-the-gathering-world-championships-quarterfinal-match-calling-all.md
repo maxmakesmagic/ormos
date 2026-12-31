@@ -2,7 +2,6 @@
 id: gpmsykhg
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-quarterfinal-match-calling-all
 title: '2010 Magic: The Gathering World Championships Quarterfinal Match: Calling
   All Planeswalkers'
 published: '2010-12-12'

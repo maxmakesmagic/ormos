@@ -2,7 +2,6 @@
 id: a1wgze72
 kind: event
 lang: fr
-path: /fr/events/2010/frnat10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4smpvyta
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-1-results
 title: Grand Prix London Round 1 Results
 published: '2013-02-09'
 column_slug: null

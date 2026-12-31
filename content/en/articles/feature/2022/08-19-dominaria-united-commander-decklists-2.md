@@ -2,7 +2,6 @@
 id: x3mjzvh3
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2
 title: Dominaria United Commander Decklists
 published: '2022-08-19'
 column_slug: feature

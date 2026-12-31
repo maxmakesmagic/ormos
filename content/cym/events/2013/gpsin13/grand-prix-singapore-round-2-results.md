@@ -2,7 +2,6 @@
 id: j2arn7dc
 kind: event
 lang: cym
-path: /cym/events/2013/gpsin13/grand-prix-singapore-round-2-results
 title: Grand Prix Singapore Round 2 Results
 published: '2013-01-12'
 column_slug: null

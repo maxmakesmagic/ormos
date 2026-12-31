@@ -2,7 +2,6 @@
 id: 8p8ff9s1
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/06-19-going-deep-in-modern
 title: Going Deep in Modern
 published: '2015-06-19'
 column_slug: top-decks

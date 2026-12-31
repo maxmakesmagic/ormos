@@ -2,7 +2,6 @@
 id: 0gkry2hk
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/live-coverage-of-2004-france-national-championship
 title: Live Coverage of 2004 France National Championship
 published: null
 column_slug: event-coverage

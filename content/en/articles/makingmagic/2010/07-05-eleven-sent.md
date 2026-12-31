@@ -2,7 +2,6 @@
 id: fegagmen
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/07-05-eleven-sent
 title: Eleven Sent
 published: '2010-07-05'
 column_slug: makingmagic

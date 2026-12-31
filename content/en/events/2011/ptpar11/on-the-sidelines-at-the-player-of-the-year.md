@@ -2,7 +2,6 @@
 id: kthsfbv3
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/on-the-sidelines-at-the-player-of-the-year
 title: On the Sidelines at the Player of the Year
 published: '2011-02-12'
 column_slug: null

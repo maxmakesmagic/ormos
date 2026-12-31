@@ -2,7 +2,6 @@
 id: v22v1tv7
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

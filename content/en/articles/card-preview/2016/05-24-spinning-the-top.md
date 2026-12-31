@@ -2,7 +2,6 @@
 id: th1c57gq
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-24-spinning-the-top
 title: Spinning the Top
 published: '2016-05-24'
 column_slug: card-preview

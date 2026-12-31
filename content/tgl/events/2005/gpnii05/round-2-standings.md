@@ -2,7 +2,6 @@
 id: 5j9gjf5e
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

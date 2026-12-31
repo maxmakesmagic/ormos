@@ -2,7 +2,6 @@
 id: ca1j9v83
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-10-15'
 column_slug: null

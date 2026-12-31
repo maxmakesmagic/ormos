@@ -2,7 +2,6 @@
 id: e11v96fv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-26-torment-limited-review-blue
 title: 'Torment Limited Review: Blue'
 published: '2002-02-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 796mpffv
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-07-rise-of-the-eldrazi-product-section
 title: Rise of the Eldrazi Product Section
 published: '2010-04-07'
 column_slug: feature

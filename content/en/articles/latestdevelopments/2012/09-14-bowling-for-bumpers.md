@@ -2,7 +2,6 @@
 id: m4jpdc0s
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/09-14-bowling-for-bumpers
 title: Bowling for Bumpers
 published: '2012-09-14'
 column_slug: latestdevelopments

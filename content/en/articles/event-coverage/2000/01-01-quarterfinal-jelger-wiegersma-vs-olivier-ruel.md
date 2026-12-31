@@ -2,7 +2,6 @@
 id: vkfenm5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-jelger-wiegersma-vs-olivier-ruel
 title: 'Quarterfinal: Jelger Wiegersma vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

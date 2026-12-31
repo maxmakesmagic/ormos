@@ -2,7 +2,6 @@
 id: 4ptpfw9c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-sam-ward-vs-koichiro-maki
 title: 'Quarterfinals: Sam Ward vs. Koichiro Maki'
 published: '2000-01-01'
 column_slug: event-coverage

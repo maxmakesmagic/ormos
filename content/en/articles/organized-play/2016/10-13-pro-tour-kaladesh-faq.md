@@ -2,7 +2,6 @@
 id: 000d1m1k
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-13-pro-tour-kaladesh-faq
 title: Pro Tour Kaladesh FAQ
 published: '2016-10-13'
 column_slug: organized-play

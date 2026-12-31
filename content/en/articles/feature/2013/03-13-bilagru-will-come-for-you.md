@@ -2,7 +2,6 @@
 id: aaff3zq9
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-13-bilagru-will-come-for-you
 title: Bilagru Will Come for You
 published: '2013-03-13'
 column_slug: feature

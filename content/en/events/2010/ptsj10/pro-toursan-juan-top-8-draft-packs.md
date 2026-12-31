@@ -2,7 +2,6 @@
 id: n64hz9bf
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/pro-toursan-juan-top-8-draft-packs
 title: 'Pro Tour–San Juan: Top 8 Draft Packs'
 published: '2010-05-30'
 column_slug: null

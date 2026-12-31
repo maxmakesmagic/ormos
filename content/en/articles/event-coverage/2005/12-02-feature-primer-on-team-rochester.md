@@ -2,7 +2,6 @@
 id: mcy9vcty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-feature-primer-on-team-rochester
 title: 'Feature: Primer on Team Rochester'
 published: '2005-12-02'
 column_slug: event-coverage

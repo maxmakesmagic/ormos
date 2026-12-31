@@ -2,7 +2,6 @@
 id: hnv8de0z
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-5-feature-match-luis-navas-vs-sebastian-pozzo
 title: 'ROUND 5 FEATURE MATCH: LUIS NAVAS VS. SEBASTIAN POZZO'
 published: '2014-03-15'
 column_slug: feature

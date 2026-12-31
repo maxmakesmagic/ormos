@@ -2,7 +2,6 @@
 id: a30x768j
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-07-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e8cq0j6x
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/quarterfinals-piotr-gogowski-vs-dario-parazzoli
 title: 'QUARTERFINALS: PIOTR GŁOGOWSKI VS. DARIO PARAZZOLI'
 published: '2014-12-14'
 column_slug: null

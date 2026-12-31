@@ -2,7 +2,6 @@
 id: wmsgmmdw
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

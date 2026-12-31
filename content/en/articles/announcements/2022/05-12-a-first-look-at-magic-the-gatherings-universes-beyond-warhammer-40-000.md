@@ -2,7 +2,6 @@
 id: ztaywjn3
 kind: article
 lang: en
-path: /en/articles/announcements/2022/05-12-a-first-look-at-magic-the-gatherings-universes-beyond-warhammer-40-000
 title: 'A First Look at Magic: The Gathering''s Universes Beyond Warhammer 40,000
   Collaboration'
 published: '2022-05-12'

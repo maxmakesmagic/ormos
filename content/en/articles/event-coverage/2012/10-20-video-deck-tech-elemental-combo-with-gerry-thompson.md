@@ -2,7 +2,6 @@
 id: g4qkdpv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-deck-tech-elemental-combo-with-gerry-thompson
 title: 'Video Deck Tech: Elemental Combo with Gerry Thompson'
 published: '2012-10-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aprs6bn1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/12-24-deus-ex-machina
 title: Deus Ex Machina
 published: '2004-12-24'
 column_slug: latestdevelopments

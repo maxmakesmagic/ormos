@@ -2,7 +2,6 @@
 id: 9aztd09v
 kind: event
 lang: nl
-path: /nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-14-standings
 title: Grand Prix Atlanta 2011 Round 14 Standings
 published: '2011-01-23'
 column_slug: null

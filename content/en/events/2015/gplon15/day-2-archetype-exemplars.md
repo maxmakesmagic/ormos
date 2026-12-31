@@ -2,7 +2,6 @@
 id: 2nyvmvzz
 kind: event
 lang: en
-path: /en/events/2015/gplon15/day-2-archetype-exemplars
 title: Day 2 Archetype Exemplars
 published: '2015-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q8s0xs6x
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 46fqn8nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-attendance-breakdown
 title: Day 2 Attendance Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

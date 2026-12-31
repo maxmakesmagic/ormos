@@ -2,7 +2,6 @@
 id: f4pxb7at
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-30-alara-reborn-booster-packs
 title: Alara Reborn Booster Packs
 published: '2009-03-30'
 column_slug: arcana

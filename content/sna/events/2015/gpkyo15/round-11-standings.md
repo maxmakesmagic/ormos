@@ -2,7 +2,6 @@
 id: wt9z8tq8
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-04-18'
 column_slug: null

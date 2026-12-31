@@ -2,7 +2,6 @@
 id: rtzk3tnz
 kind: event
 lang: nob
-path: /nob/events/2007/gpday07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

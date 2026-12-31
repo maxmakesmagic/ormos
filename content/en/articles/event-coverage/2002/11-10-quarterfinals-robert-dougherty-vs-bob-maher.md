@@ -2,7 +2,6 @@
 id: h6xv6k13
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-quarterfinals-robert-dougherty-vs-bob-maher
 title: 'Quarterfinals: Robert Dougherty vs. Bob Maher'
 published: '2002-11-10'
 column_slug: event-coverage

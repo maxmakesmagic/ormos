@@ -2,7 +2,6 @@
 id: z4ftyaps
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-nine-feature-match
 title: 'Round Nine Feature Match:'
 published: null
 column_slug: null

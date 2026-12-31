@@ -2,7 +2,6 @@
 id: a2b198d3
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/03-02-nomad-mythmaker
 title: Nomad Mythmaker
 published: '2005-03-02'
 column_slug: singlecardstrategies

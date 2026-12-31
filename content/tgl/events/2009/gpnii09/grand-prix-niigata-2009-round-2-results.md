@@ -2,7 +2,6 @@
 id: v00ss30b
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpnii09/grand-prix-niigata-2009-round-2-results
 title: 'Grand Prix Niigata 2009: Round 2 Results'
 published: null
 column_slug: null

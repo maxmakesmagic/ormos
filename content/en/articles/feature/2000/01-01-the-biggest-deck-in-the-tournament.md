@@ -2,7 +2,6 @@
 id: zq17fztz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-biggest-deck-in-the-tournament
 title: The Biggest Deck in the Tournament
 published: '2000-01-01'
 column_slug: feature

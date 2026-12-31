@@ -2,7 +2,6 @@
 id: vr4d1yfm
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-16-5welcome-to-therosset-o
 title: 5Welcome to TherosSet o
 published: '2013-08-16'
 column_slug: feature

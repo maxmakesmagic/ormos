@@ -2,7 +2,6 @@
 id: 1hxyca7d
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/commander-2013-card-set-archive-products-game-info
 title: COMMANDER 2013 - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

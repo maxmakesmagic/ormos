@@ -2,7 +2,6 @@
 id: rjrn6d6m
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/day-2-recap
 title: Day 2 Recap
 published: null
 column_slug: null

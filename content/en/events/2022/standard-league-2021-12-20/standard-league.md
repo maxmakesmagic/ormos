@@ -2,7 +2,6 @@
 id: xe5t93jt
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2021-12-20/standard-league
 title: Standard League
 published: '2021-12-20'
 column_slug: null

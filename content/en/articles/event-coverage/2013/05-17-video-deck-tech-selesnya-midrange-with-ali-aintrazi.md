@@ -2,7 +2,6 @@
 id: b1y1hcpx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-video-deck-tech-selesnya-midrange-with-ali-aintrazi
 title: 'Video Deck Tech: Selesnya Midrange with Ali Aintrazi'
 published: '2013-05-17'
 column_slug: event-coverage

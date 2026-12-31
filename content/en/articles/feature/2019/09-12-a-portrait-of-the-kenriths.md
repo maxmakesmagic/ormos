@@ -2,7 +2,6 @@
 id: rdxazwph
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-12-a-portrait-of-the-kenriths
 title: A Portrait of the Kenriths
 published: '2019-09-12'
 column_slug: feature

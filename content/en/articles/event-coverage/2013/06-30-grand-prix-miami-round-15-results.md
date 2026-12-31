@@ -2,7 +2,6 @@
 id: 8m86w5ak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-15-results
 title: Grand Prix Miami Round 15 Results
 published: '2013-06-30'
 column_slug: event-coverage

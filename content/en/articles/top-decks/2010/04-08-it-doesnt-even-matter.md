@@ -2,7 +2,6 @@
 id: h7thf363
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/04-08-it-doesnt-even-matter
 title: It Doesn't Even Matter
 published: '2010-04-08'
 column_slug: top-decks

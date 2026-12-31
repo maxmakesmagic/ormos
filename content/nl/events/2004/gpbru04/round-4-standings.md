@@ -2,7 +2,6 @@
 id: qs360s8h
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

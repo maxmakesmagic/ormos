@@ -2,7 +2,6 @@
 id: ttp9d72x
 kind: event
 lang: es
-path: /es/events/2007/gpmon07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

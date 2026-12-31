@@ -2,7 +2,6 @@
 id: apryr01h
 kind: event
 lang: nob
-path: /nob/events/2013/gputr13/grand-prix-utrecht-round-10-green-pairings
 title: Grand Prix Utrecht Round 10 Green Pairings
 published: '2013-03-16'
 column_slug: null

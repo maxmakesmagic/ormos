@@ -2,7 +2,6 @@
 id: rgzk19ws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-ode-to-eivind-nitter
 title: Ode to Eivind Nitter
 published: '2015-09-02'
 column_slug: event-coverage

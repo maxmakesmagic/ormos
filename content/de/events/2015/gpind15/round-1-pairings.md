@@ -2,7 +2,6 @@
 id: 0pcp668r
 kind: event
 lang: de
-path: /de/events/2015/gpind15/round-1-pairings
 title: Round 1 Pairings
 published: '2015-10-31'
 column_slug: null

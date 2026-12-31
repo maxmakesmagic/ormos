@@ -2,7 +2,6 @@
 id: 165whgzy
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-30-duel-decks-divine-vs-demonic
 title: 'Duel Decks: Divine vs. Demonic'
 published: '2009-03-30'
 column_slug: feature

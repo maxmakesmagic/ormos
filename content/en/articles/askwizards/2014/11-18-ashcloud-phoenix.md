@@ -2,7 +2,6 @@
 id: vb09k14f
 kind: article
 lang: en
-path: /en/articles/askwizards/2014/11-18-ashcloud-phoenix
 title: Ashcloud Phoenix
 published: '2014-11-18'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: gzdqfmte
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-17-episode-4-the-wedding-crashers
 title: 'Episode 4: The Wedding Crashers'
 published: '2021-11-17'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 98pw2qp0
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-2-results
 title: Grand Prix Yokohama Round 2 Results
 published: '2012-06-23'
 column_slug: null

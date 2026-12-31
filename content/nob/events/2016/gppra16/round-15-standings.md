@@ -2,7 +2,6 @@
 id: pmkdhdg1
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-12'
 column_slug: null

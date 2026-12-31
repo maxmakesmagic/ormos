@@ -2,7 +2,6 @@
 id: e32nrtjb
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-3-results-blue-bracket
 title: 'Round 3: Results (Blue Bracket)'
 published: null
 column_slug: null

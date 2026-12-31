@@ -2,7 +2,6 @@
 id: 15prfa31
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-29-khans-of-tarkir-ptq-lubbock-tx
 title: Khans of Tarkir PTQ Lubbock, TX
 published: '2014-08-29'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: mvmhyk03
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-16-october-16-2023-banned-and-restricted-announcement
 title: October 16, 2023 Banned and Restricted Announcement
 published: '2023-10-16'
 column_slug: announcements

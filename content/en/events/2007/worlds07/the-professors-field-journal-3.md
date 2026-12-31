@@ -2,7 +2,6 @@
 id: xgtjhsqq
 kind: event
 lang: en
-path: /en/events/2007/worlds07/the-professors-field-journal-3
 title: The Professor's Field Journal
 published: null
 column_slug: null

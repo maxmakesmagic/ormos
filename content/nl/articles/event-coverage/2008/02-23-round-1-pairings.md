@@ -2,7 +2,6 @@
 id: xey4jd9d
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-1-pairings
 title: Round 1 Pairings
 published: '2008-02-23'
 column_slug: event-coverage

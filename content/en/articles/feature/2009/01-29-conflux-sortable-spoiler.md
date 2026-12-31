@@ -2,7 +2,6 @@
 id: 03kf8cye
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-29-conflux-sortable-spoiler
 title: Conflux Sortable Spoiler
 published: '2009-01-29'
 column_slug: feature

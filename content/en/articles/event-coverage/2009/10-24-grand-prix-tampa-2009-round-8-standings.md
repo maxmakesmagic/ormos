@@ -2,7 +2,6 @@
 id: r4js4w1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-8-standings
 title: 'Grand Prix Tampa 2009: Round 8 Standings'
 published: '2009-10-24'
 column_slug: event-coverage

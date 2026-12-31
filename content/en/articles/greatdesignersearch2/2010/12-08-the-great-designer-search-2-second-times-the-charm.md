@@ -2,7 +2,6 @@
 id: 48bz0bkf
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-08-the-great-designer-search-2-second-times-the-charm
 title: 'The Great Designer Search 2: "Second Time''s The Charm"'
 published: '2010-12-08'
 column_slug: greatdesignersearch2

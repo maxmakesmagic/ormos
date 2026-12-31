@@ -2,7 +2,6 @@
 id: a47xnx19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-2-pairings
 title: Round 2 Pairings
 published: '2007-04-19'
 column_slug: event-coverage

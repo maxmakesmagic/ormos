@@ -2,7 +2,6 @@
 id: pqhn4f7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-23-round-three-feature-match
 title: 'Round Three Feature Match:'
 published: '2004-01-23'
 column_slug: event-coverage

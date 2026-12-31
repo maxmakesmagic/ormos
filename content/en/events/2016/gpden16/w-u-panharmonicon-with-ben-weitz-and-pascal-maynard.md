@@ -2,7 +2,6 @@
 id: pvysg13v
 kind: event
 lang: en
-path: /en/events/2016/gpden16/w-u-panharmonicon-with-ben-weitz-and-pascal-maynard
 title: W/U Panharmonicon with Ben Weitz and Pascal Maynard
 published: '2016-12-03'
 column_slug: null

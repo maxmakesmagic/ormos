@@ -2,7 +2,6 @@
 id: ps6cbtq4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/11-11-yet-another-unhinged-preview
 title: Yet Another Unhinged Preview
 published: '2004-11-11'
 column_slug: houseofcards

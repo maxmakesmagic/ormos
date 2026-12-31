@@ -2,7 +2,6 @@
 id: 4vpwb0ap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-round-4-no-free-wins
 title: 'Round 4: No Free Wins'
 published: '2010-09-03'
 column_slug: event-coverage

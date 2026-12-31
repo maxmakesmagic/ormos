@@ -2,7 +2,6 @@
 id: z8de6wyt
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/05-06-regionals-results
 title: Regionals Results
 published: '2004-05-06'
 column_slug: weekinreview

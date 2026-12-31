@@ -2,7 +2,6 @@
 id: cbse2gtz
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-03-20/vintage-daily
 title: Vintage Daily
 published: '2017-03-20'
 column_slug: null

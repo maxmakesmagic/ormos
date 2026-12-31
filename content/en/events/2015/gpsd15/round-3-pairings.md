@@ -2,7 +2,6 @@
 id: 502mchsv
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-08-08'
 column_slug: null

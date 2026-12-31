@@ -2,7 +2,6 @@
 id: b3vje7hh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-04-introducing-timeless-a-new-mtg-arena-format
 title: Introducing Timeless, a New MTG Arena Format
 published: '2023-12-04'
 column_slug: mtg-arena

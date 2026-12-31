@@ -2,7 +2,6 @@
 id: j60527kh
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-02-deck-analysis-rabble-red
 title: DECK ANALYSIS - RABBLE RED
 published: '2014-08-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 580ecrmx
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/06-08-tortured-existence
 title: Tortured Existence
 published: '2005-06-08'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: c1czkn1h
 kind: event
 lang: dan
-path: /dan/events/2015/gpveg15-2/jace-round-4-results
 title: JACE ROUND 4 RESULTS
 published: '2015-05-31'
 column_slug: null

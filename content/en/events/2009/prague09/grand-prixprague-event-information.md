@@ -2,7 +2,6 @@
 id: rd31xnq1
 kind: event
 lang: en
-path: /en/events/2009/prague09/grand-prixprague-event-information
 title: Grand Prix–Prague Event Information
 published: '2009-07-16'
 column_slug: null

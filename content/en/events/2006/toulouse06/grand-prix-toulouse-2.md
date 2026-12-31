@@ -2,7 +2,6 @@
 id: kttdw41s
 kind: event
 lang: en
-path: /en/events/2006/toulouse06/grand-prix-toulouse-2
 title: Grand Prix - Toulouse
 published: null
 column_slug: null

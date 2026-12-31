@@ -2,7 +2,6 @@
 id: wjwe96h8
 kind: event
 lang: en
-path: /en/events/2016/gpnas16/blue-bracket-round-8-pairings
 title: BLUE BRACKET ROUND 8 PAIRINGS
 published: '2010-11-20'
 column_slug: null

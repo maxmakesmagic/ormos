@@ -2,7 +2,6 @@
 id: a0zzww4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-10-pairings
 title: Round 10 Pairings
 published: '2005-05-07'
 column_slug: event-coverage

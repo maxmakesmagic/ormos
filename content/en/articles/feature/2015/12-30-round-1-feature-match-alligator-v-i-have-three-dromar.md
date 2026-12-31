@@ -2,7 +2,6 @@
 id: 9wc2hzdd
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-1-feature-match-alligator-v-i-have-three-dromar
 title: 'Round 1 Feature Match: Alligator v. I Have Three Dromar'
 published: '2015-12-30'
 column_slug: feature

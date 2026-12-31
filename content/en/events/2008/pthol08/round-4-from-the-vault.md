@@ -2,7 +2,6 @@
 id: jy8635xp
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-4-from-the-vault
 title: 'Round 4: From the Vault'
 published: null
 column_slug: null

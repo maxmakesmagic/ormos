@@ -2,7 +2,6 @@
 id: a6gv2cyg
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

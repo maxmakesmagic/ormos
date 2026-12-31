@@ -2,7 +2,6 @@
 id: 77rh3xv9
 kind: event
 lang: en
-path: /en/events/2007/ptval07/quarterfinal-living-off-the-land
 title: 'Quarterfinal: Living Off the Land'
 published: null
 column_slug: null

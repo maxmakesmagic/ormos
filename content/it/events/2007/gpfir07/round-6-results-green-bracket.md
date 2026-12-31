@@ -2,7 +2,6 @@
 id: rjcnvggj
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-6-results-green-bracket
 title: Round 6 Results (Green Bracket)
 published: null
 column_slug: null

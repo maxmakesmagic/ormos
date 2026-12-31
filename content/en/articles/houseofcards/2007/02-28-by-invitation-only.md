@@ -2,7 +2,6 @@
 id: gccf4npw
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/02-28-by-invitation-only
 title: By Invitation Only
 published: '2007-02-28'
 column_slug: houseofcards

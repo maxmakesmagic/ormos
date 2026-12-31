@@ -2,7 +2,6 @@
 id: yhw9n2mh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-12-pairings
 title: Round 12 Pairings
 published: '2005-07-17'
 column_slug: event-coverage

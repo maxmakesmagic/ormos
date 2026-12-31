@@ -2,7 +2,6 @@
 id: s3cpy44h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-player-profile-peer-kroeger
 title: 'Player Profile: Peer Kroeger'
 published: '2015-12-18'
 column_slug: event-coverage

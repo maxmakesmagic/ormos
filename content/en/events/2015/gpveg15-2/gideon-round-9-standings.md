@@ -2,7 +2,6 @@
 id: j5eftx8c
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-9-standings
 title: GIDEON ROUND 9 STANDINGS
 published: '2015-05-30'
 column_slug: null

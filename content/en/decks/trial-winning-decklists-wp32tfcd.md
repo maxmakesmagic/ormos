@@ -2,7 +2,6 @@
 id: wp32tfcd
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-wp32tfcd
 title: TRIAL WINNING DECKLISTS
 published: 2014-08-23
 event_code: null

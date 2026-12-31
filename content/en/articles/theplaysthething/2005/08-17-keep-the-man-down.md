@@ -2,7 +2,6 @@
 id: 7dve63n9
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/08-17-keep-the-man-down
 title: Keep the Man Down
 published: '2005-08-17'
 column_slug: theplaysthething

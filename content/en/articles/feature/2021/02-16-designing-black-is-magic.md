@@ -2,7 +2,6 @@
 id: d28v20zn
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-16-designing-black-is-magic
 title: Designing Black Is Magic
 published: '2021-02-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9b4gz1nj
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/08-20-westward-ho
 title: Westward Ho
 published: '2005-08-20'
 column_slug: saturdayschool

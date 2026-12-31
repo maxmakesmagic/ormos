@@ -2,7 +2,6 @@
 id: w5ephpmv
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-05-04'
 column_slug: null

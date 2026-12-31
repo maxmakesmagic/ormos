@@ -2,7 +2,6 @@
 id: 5s6s22pw
 kind: article
 lang: en
-path: /en/articles/play-design/2017/11-03-designing-for-noncompetitive-environments
 title: Designing for Noncompetitive Environments
 published: '2017-11-03'
 column_slug: play-design

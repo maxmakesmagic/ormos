@@ -2,7 +2,6 @@
 id: m4epvfcb
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-grand-prix-dallas-fort-worth-2013-quick-questions-3
 title: 'GRAND PRIX DALLAS-FORT WORTH 2013 - QUICK QUESTIONS #3'
 published: '2013-12-08'
 column_slug: feature

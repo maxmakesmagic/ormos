@@ -2,7 +2,6 @@
 id: 6qfc5d2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-feature-draft-watch-kenji-tsumura-and-yuuta-hirosawa
 title: 'Feature: Draft Watch – Kenji Tsumura and Yuuta Hirosawa'
 published: '2007-07-01'
 column_slug: event-coverage

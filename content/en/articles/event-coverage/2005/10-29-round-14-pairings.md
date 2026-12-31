@@ -2,7 +2,6 @@
 id: qktpnq09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-14-pairings
 title: Round 14 Pairings
 published: '2005-10-29'
 column_slug: event-coverage

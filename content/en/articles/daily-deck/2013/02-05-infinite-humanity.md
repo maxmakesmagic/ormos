@@ -2,7 +2,6 @@
 id: jw03mb75
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-05-infinite-humanity
 title: Infinite Humanity
 published: '2013-02-05'
 column_slug: daily-deck

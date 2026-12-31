@@ -2,7 +2,6 @@
 id: 5335bsan
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/01-11-revealing-the-secrets
 title: Revealing the Secrets
 published: '2012-01-11'
 column_slug: buildingonabudget

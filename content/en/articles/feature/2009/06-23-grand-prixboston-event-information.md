@@ -2,7 +2,6 @@
 id: b7kq8y73
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-23-grand-prixboston-event-information
 title: Grand Prix–Boston Event Information
 published: '2009-06-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0mr2n33k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-quarterfinal-sheng-hsun-hsia-vs-morris-song
 title: 'Quarterfinal: Sheng Hsun Hsia vs. Morris Song'
 published: '2002-07-14'
 column_slug: event-coverage

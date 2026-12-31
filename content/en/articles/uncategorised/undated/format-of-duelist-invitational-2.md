@@ -2,7 +2,6 @@
 id: td7mq0zj
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/format-of-duelist-invitational-2
 title: Format of Duelist Invitational
 published: null
 column_slug: uncategorised

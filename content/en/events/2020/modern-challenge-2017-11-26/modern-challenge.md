@@ -2,7 +2,6 @@
 id: bsftcepx
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2017-11-26/modern-challenge
 title: Modern Challenge
 published: '2017-11-26'
 column_slug: null

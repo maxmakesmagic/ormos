@@ -2,7 +2,6 @@
 id: mnbd8era
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-24-lich-run-ramp
 title: Lich Run Ramp
 published: '2012-04-24'
 column_slug: daily-deck

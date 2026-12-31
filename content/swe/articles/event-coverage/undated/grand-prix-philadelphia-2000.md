@@ -2,7 +2,6 @@
 id: m4qj0fz5
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/grand-prix-philadelphia-2000
 title: Grand Prix Philadelphia 2000
 published: null
 column_slug: event-coverage

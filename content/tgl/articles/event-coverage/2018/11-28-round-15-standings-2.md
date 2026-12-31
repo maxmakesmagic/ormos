@@ -2,7 +2,6 @@
 id: s6ht154m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-15-standings-2
 title: Round 15 Standings
 published: '2018-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xe1296x9
 kind: event
 lang: en
-path: /en/events/2002/gputs02/semifinal-report-masashi-oiso-v-rei-hashimoto
 title: 'Semifinal Report: Masashi Oiso v. Rei Hashimoto'
 published: null
 column_slug: null

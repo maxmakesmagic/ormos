@@ -2,7 +2,6 @@
 id: jdvmcd69
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-22-born-of-the-gods-tokens-2
 title: Born of the Gods Tokens
 published: '2014-01-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fnrej379
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-13-plasms-and-plans-captured
 title: 'Round 13: Plasms and Plans Captured'
 published: '2013-05-18'
 column_slug: feature

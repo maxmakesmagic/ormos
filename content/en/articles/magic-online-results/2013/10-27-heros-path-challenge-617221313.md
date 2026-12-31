@@ -2,7 +2,6 @@
 id: xsd645hk
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-27-heros-path-challenge-617221313
 title: 'Heros Path Challenge #617221313'
 published: '2013-10-27'
 column_slug: magic-online-results

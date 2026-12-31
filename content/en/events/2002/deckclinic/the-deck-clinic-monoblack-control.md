@@ -2,7 +2,6 @@
 id: xkjhzmq2
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/the-deck-clinic-monoblack-control
 title: 'The Deck Clinic: Monoblack Control'
 published: '2002-04-03'
 column_slug: null

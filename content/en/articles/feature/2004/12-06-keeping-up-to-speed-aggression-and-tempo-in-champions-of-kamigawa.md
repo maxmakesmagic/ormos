@@ -2,7 +2,6 @@
 id: ympwp18h
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-06-keeping-up-to-speed-aggression-and-tempo-in-champions-of-kamigawa
 title: 'Keeping Up To Speed: Aggression and Tempo in Champions of Kamigawa'
 published: '2004-12-06'
 column_slug: feature

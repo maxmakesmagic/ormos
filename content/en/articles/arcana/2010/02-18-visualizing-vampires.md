@@ -2,7 +2,6 @@
 id: 48ak4dph
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-18-visualizing-vampires
 title: Visualizing Vampires
 published: '2010-02-18'
 column_slug: arcana

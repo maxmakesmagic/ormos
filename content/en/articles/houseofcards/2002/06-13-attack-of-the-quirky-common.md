@@ -2,7 +2,6 @@
 id: nxqv7szq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/06-13-attack-of-the-quirky-common
 title: Attack of the Quirky Common
 published: '2002-06-13'
 column_slug: houseofcards

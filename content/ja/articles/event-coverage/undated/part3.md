@@ -2,7 +2,6 @@
 id: khjz48md
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/part3
 title: 「ファイナル予選オレならこのデッキ使うぜ」part3
 published: null
 column_slug: event-coverage

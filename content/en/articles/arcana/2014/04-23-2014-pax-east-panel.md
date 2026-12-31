@@ -2,7 +2,6 @@
 id: a07g8c4h
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-23-2014-pax-east-panel
 title: 2014 PAX East Panel
 published: '2014-04-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1q538y8t
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/fact-or-fiction
 title: Fact or Fiction
 published: '2016-05-21'
 column_slug: null

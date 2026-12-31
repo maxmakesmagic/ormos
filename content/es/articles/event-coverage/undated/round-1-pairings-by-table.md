@@ -2,7 +2,6 @@
 id: bedtwxkb
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-1-pairings-by-table
 title: Round 1 Pairings (by Table)
 published: null
 column_slug: event-coverage

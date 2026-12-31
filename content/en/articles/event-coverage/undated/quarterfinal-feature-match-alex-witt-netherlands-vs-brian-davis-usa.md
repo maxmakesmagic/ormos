@@ -2,7 +2,6 @@
 id: 8c5n0gap
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-alex-witt-netherlands-vs-brian-davis-usa
 title: 'Quarterfinal Feature Match: Alex Witt (Netherlands) vs. Brian Davis (USA)'
 published: null
 column_slug: event-coverage

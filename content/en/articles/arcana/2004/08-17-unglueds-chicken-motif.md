@@ -2,7 +2,6 @@
 id: 5ygf8mhx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-17-unglueds-chicken-motif
 title: Unglued's Chicken Motif
 published: '2004-08-17'
 column_slug: arcana

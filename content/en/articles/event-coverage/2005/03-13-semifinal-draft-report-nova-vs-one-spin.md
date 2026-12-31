@@ -2,7 +2,6 @@
 id: d97424kz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-semifinal-draft-report-nova-vs-one-spin
 title: 'Semifinal Draft Report: Nova vs. One Spin'
 published: '2005-03-13'
 column_slug: event-coverage

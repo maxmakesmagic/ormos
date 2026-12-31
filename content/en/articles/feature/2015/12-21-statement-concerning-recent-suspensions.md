@@ -2,7 +2,6 @@
 id: 4q97p4dy
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-21-statement-concerning-recent-suspensions
 title: Statement Concerning Recent Suspensions
 published: '2015-12-21'
 column_slug: feature

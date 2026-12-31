@@ -2,7 +2,6 @@
 id: k4rg99pd
 kind: event
 lang: en
-path: /en/events/2004/ptams04/day-three-draft-picks-all-picks
 title: Day Three - Draft Picks - All Picks
 published: null
 column_slug: null

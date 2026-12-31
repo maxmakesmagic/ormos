@@ -2,7 +2,6 @@
 id: 4vy2gg1y
 kind: event
 lang: es
-path: /es/events/2015/gpsev15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-02-14'
 column_slug: null

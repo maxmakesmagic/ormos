@@ -2,7 +2,6 @@
 id: xmhj9s4m
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-09-07'
 column_slug: null

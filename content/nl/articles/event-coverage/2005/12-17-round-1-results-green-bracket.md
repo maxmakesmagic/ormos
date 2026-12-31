@@ -2,7 +2,6 @@
 id: e1ba9dxc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-1-results-green-bracket
 title: Round 1 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1edvhgbk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-26-kangee-commander
 title: Kangee Commander
 published: '2012-01-26'
 column_slug: daily-deck

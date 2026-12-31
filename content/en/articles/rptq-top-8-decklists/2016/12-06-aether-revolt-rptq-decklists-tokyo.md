@@ -2,7 +2,6 @@
 id: n646a2cq
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-06-aether-revolt-rptq-decklists-tokyo
 title: Aether Revolt RPTQ Decklists Tokyo
 published: '2016-12-06'
 column_slug: rptq-top-8-decklists

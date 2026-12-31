@@ -2,7 +2,6 @@
 id: t01h64ve
 kind: event
 lang: en
-path: /en/events/2016/gpla16/two-heads-are-better
 title: Two Heads Are Better
 published: '2016-05-22'
 column_slug: null

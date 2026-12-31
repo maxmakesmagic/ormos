@@ -2,7 +2,6 @@
 id: jrkde42w
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/06-07-team-list
 title: Team List
 published: '2003-06-07'
 column_slug: event-coverage

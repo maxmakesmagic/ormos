@@ -2,7 +2,6 @@
 id: vzvy2dje
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/friends-grecians-countrymen
 title: Friends, Grecians, Countrymen
 published: '2013-02-16'
 column_slug: null

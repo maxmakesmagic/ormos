@@ -2,7 +2,6 @@
 id: zx1ex0ax
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-1-results
 title: Round 1 Results
 published: '2007-08-25'
 column_slug: event-coverage

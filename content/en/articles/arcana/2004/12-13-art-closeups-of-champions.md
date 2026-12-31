@@ -2,7 +2,6 @@
 id: 5gce3rv7
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-13-art-closeups-of-champions
 title: Art Closeups of Champions
 published: '2004-12-13'
 column_slug: arcana

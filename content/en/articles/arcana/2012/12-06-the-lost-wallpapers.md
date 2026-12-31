@@ -2,7 +2,6 @@
 id: ff366z7b
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-06-the-lost-wallpapers
 title: The Lost Wallpapers
 published: '2012-12-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8vxephf4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-09-nearly-creatureless-control
 title: (Nearly) Creatureless Control
 published: '2009-09-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ctccd8qw
 kind: event
 lang: en
-path: /en/events/2004/bochum04/grand-prix-bochum
 title: Grand Prix - Bochum
 published: '2004-02-25'
 column_slug: null

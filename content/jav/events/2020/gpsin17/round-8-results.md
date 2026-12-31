@@ -2,7 +2,6 @@
 id: wpjtyj5v
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-12-16'
 column_slug: null

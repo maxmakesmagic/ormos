@@ -2,7 +2,6 @@
 id: q7sxsrft
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-17-pro-tour-dragons-maze-round-5-results
 title: Pro Tour Dragon's Maze Round 5 Results
 published: '2013-05-17'
 column_slug: event-coverage

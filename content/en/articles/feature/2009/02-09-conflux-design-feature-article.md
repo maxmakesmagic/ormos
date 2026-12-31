@@ -2,7 +2,6 @@
 id: fsbjhzca
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-09-conflux-design-feature-article
 title: Conflux Design Feature Article
 published: '2009-02-09'
 column_slug: feature

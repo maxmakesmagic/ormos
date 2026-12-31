@@ -2,7 +2,6 @@
 id: 319djfmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-photo-essay-a-look-at-day-2
 title: 'Photo Essay: A Look at Day 2'
 published: '2008-12-13'
 column_slug: event-coverage

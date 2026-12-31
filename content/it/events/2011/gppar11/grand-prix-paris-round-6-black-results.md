@@ -2,7 +2,6 @@
 id: ac5aa11p
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-6-black-results
 title: Grand Prix Paris Round 6 Black Results
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tw3qwb8a
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-the-2018-japan-nationals-tw3qwb8a
 title: Top 8 Decklists of the 2018 Japan Nationals
 published: 2018-09-10
 event_code: null

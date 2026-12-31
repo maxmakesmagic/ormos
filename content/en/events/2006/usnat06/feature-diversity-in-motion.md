@@ -2,7 +2,6 @@
 id: 9rz14sws
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-diversity-in-motion
 title: 'Feature: Diversity in Motion'
 published: null
 column_slug: null

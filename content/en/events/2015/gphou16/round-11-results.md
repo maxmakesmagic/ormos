@@ -2,7 +2,6 @@
 id: cewdn0n5
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-02-28'
 column_slug: null

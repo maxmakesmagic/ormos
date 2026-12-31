@@ -2,7 +2,6 @@
 id: er08erps
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/03-01-card-of-the-day-march-2002
 title: Card of the Day - March, 2002
 published: '2002-03-01'
 column_slug: cardoftheday

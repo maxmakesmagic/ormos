@@ -2,7 +2,6 @@
 id: ant5x15z
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-01-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a8vszpdd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/06-17-ive-got-mail
 title: I've Got Mail
 published: '2002-06-17'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: c83mtyaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-2002-grand-prix-sao-paulo-photo-coverage
 title: 2002 Grand Prix São Paulo Photo Coverage
 published: '2002-07-13'
 column_slug: event-coverage

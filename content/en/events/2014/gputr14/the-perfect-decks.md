@@ -2,7 +2,6 @@
 id: 607pev7j
 kind: event
 lang: en
-path: /en/events/2014/gputr14/the-perfect-decks
 title: THE PERFECT DECKS
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ysjf3cqb
 kind: article
 lang: en
-path: /en/articles/top-25/2014/07-10-top-25-rankings-july-10-2014
 title: Top 25 Rankings, July 10, 2014
 published: '2014-07-10'
 column_slug: top-25

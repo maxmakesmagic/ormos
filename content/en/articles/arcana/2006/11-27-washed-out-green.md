@@ -2,7 +2,6 @@
 id: 16p0yh1j
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-27-washed-out-green
 title: Washed-out Green
 published: '2006-11-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fvqh8rfq
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/welcome-to-gp-atlanta-and-kaladesh-limited
 title: Welcome to GP Atlanta and Kaladesh Limited
 published: '2016-10-08'
 column_slug: null

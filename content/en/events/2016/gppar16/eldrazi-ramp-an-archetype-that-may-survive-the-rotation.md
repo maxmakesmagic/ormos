@@ -2,7 +2,6 @@
 id: qtshc0mw
 kind: event
 lang: en
-path: /en/events/2016/gppar16/eldrazi-ramp-an-archetype-that-may-survive-the-rotation
 title: 'Eldrazi Ramp: An Archetype That May Survive the Rotation'
 published: '2016-03-20'
 column_slug: null

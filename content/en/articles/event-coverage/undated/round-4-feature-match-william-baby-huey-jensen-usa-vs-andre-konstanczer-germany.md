@@ -2,7 +2,6 @@
 id: vd2f9q4f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-william-baby-huey-jensen-usa-vs-andre-konstanczer-germany
 title: 'Round 4 Feature Match: William "Baby Huey" Jensen (USA) vs. Andre Konstanczer
   (Germany)'
 published: null

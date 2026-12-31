@@ -2,7 +2,6 @@
 id: rm478gwx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-30-eventide-video-1-hybrid
 title: 'Eventide Video #1: Hybrid'
 published: '2008-06-30'
 column_slug: arcana

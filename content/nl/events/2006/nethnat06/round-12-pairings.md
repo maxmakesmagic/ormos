@@ -2,7 +2,6 @@
 id: nj98pwh9
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

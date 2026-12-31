@@ -2,7 +2,6 @@
 id: mm610ac4
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/finals-feature-match-yamamoto-kitahara-yukuhiro-vs-takimura-ichikawa-matsumoto
 title: 'Finals Feature Match: Yamamoto/Kitahara/Yukuhiro vs. Takimura/Ichikawa/Matsumoto'
 published: '2016-09-11'
 column_slug: null

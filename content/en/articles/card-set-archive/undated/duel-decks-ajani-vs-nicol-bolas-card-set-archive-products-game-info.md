@@ -2,7 +2,6 @@
 id: y42kt565
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-ajani-vs-nicol-bolas-card-set-archive-products-game-info
 title: 'DUEL DECKS: AJANI VS. NICOL BOLAS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

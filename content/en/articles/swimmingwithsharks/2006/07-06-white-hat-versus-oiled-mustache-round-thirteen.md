@@ -2,7 +2,6 @@
 id: jy4y39qg
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/07-06-white-hat-versus-oiled-mustache-round-thirteen
 title: White Hat versus Oiled Mustache, Round Thirteen
 published: '2006-07-06'
 column_slug: swimmingwithsharks

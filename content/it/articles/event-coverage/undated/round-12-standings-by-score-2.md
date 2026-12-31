@@ -2,7 +2,6 @@
 id: 81b1xfpc
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-12-standings-by-score-2
 title: Round 12 Standings (by Score)
 published: null
 column_slug: event-coverage

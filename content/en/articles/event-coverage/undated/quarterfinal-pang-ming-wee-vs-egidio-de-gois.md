@@ -2,7 +2,6 @@
 id: 0a8mz2tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-pang-ming-wee-vs-egidio-de-gois
 title: 'Quarterfinal: Pang Ming Wee vs. Egidio de Gois'
 published: null
 column_slug: event-coverage

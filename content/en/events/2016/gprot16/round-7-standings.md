@@ -2,7 +2,6 @@
 id: 7jmgsf6p
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-11-12'
 column_slug: null

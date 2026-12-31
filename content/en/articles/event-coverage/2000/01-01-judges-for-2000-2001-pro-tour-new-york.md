@@ -2,7 +2,6 @@
 id: 10qmtah7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-judges-for-2000-2001-pro-tour-new-york
 title: Judges for 2000-2001 Pro Tour-New York
 published: '2000-01-01'
 column_slug: event-coverage

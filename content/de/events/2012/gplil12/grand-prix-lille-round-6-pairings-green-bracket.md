@@ -2,7 +2,6 @@
 id: w42pq5f1
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-6-pairings-green-bracket
 title: Grand Prix Lille Round 6 Pairings Green Bracket
 published: '2012-03-03'
 column_slug: null

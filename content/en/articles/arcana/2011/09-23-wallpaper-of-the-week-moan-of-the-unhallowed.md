@@ -2,7 +2,6 @@
 id: gq5nn886
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-23-wallpaper-of-the-week-moan-of-the-unhallowed
 title: 'Wallpaper of the Week: Moan of the Unhallowed'
 published: '2011-09-23'
 column_slug: arcana

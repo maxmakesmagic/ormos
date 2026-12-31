@@ -2,7 +2,6 @@
 id: trc4we01
 kind: article
 lang: en
-path: /en/articles/askwizards/2005/09-01-ask-wizards-september-2005
 title: Ask Wizards - September, 2005
 published: '2005-09-01'
 column_slug: askwizards

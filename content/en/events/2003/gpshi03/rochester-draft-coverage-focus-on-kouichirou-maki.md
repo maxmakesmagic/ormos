@@ -2,7 +2,6 @@
 id: 0h7h02n8
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/rochester-draft-coverage-focus-on-kouichirou-maki
 title: 'Rochester Draft Coverage: Focus on Kouichirou Maki'
 published: null
 column_slug: null

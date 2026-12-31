@@ -2,7 +2,6 @@
 id: scgpbmkq
 kind: event
 lang: en
-path: /en/events/2007/gpmalm06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

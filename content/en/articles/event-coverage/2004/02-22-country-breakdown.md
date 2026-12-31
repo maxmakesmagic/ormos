@@ -2,7 +2,6 @@
 id: khmpg5x3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-country-breakdown
 title: Country Breakdown
 published: '2004-02-22'
 column_slug: event-coverage

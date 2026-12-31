@@ -2,7 +2,6 @@
 id: f39q6ybe
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/08-22-scs-fecundity
 title: 'SCS: Fecundity'
 published: '2003-08-22'
 column_slug: singlecardstrategies

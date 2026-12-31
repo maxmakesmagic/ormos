@@ -2,7 +2,6 @@
 id: kv3wcmys
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-1-brian-hegstad-vs-steve-omahoney-schwartz
 title: 'Round 1: Brian Hegstad vs. Steve O’Mahoney-Schwartz'
 published: null
 column_slug: null

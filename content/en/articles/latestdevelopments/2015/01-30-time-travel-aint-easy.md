@@ -2,7 +2,6 @@
 id: 8nap1k7g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/01-30-time-travel-aint-easy
 title: Time Travel Ain't Easy
 published: '2015-01-30'
 column_slug: latestdevelopments

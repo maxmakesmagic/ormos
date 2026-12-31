@@ -2,7 +2,6 @@
 id: eps1m1yq
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/wizards-of-the-coast-gives-magic-the-gathering-cards-fresh-look-and-feel-for
 title: 'WIZARDS OF THE COAST GIVES MAGIC: THE GATHERING ® CARDS FRESH LOOK AND FEEL
   FOR GAME''S 10TH ANNIVERSARY'
 published: null

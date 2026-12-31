@@ -2,7 +2,6 @@
 id: bybh9za2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-masters-finals-decklists
 title: Masters Finals Decklists
 published: '2002-03-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pevz9wbm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/12-08-sleeves
 title: Sleeves
 published: '2015-12-08'
 column_slug: uncategorised

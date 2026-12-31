@@ -2,7 +2,6 @@
 id: znf3ee22
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-29-wallpaper-of-the-week-ancient-tomb
 title: 'Wallpaper of the Week: Ancient Tomb'
 published: '2003-08-29'
 column_slug: arcana

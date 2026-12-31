@@ -2,7 +2,6 @@
 id: mjyhdw28
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/11-03-your-wish-is-my-commander-legends-part-2
 title: Your Wish Is My Commander Legends, Part 2
 published: '2020-11-03'
 column_slug: makingmagic

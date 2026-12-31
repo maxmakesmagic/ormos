@@ -2,7 +2,6 @@
 id: th3ywcgk
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-preview-players-to-watch
 title: 'Video Preview: Players to Watch'
 published: '2012-05-11'
 column_slug: null

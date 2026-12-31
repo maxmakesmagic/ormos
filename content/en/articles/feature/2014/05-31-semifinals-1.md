@@ -2,7 +2,6 @@
 id: yksfb97h
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-semifinals-1
 title: 'SEMIFINALS #1'
 published: '2014-05-31'
 column_slug: feature

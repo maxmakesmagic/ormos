@@ -2,7 +2,6 @@
 id: pa7kjr27
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-23-mistakes-were-made
 title: Mistakes Were Made
 published: '2016-12-23'
 column_slug: feature

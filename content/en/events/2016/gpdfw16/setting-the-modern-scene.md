@@ -2,7 +2,6 @@
 id: 22dya27k
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/setting-the-modern-scene
 title: Setting the Modern Scene
 published: '2016-11-05'
 column_slug: null

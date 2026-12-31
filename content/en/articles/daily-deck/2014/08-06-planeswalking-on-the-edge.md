@@ -2,7 +2,6 @@
 id: b2ez86qy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-06-planeswalking-on-the-edge
 title: Planeswalking on the Edge
 published: '2014-08-06'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 19qavwqg
 kind: event
 lang: en
-path: /en/events/2008/gernat08/2008-germany-nationals-day-1-blog
 title: 2008 Germany Nationals Day 1 Blog
 published: '2008-08-29'
 column_slug: null

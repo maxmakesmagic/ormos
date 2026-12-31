@@ -2,7 +2,6 @@
 id: qpsgsgrm
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-3-standings
 title: Round 3 Standings
 published: '2018-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6r66ewja
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-finals-gerard-fabiano-vs-dave-shiels
 title: FINALS - GERARD FABIANO VS. DAVE SHIELS
 published: '2014-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 47md8n72
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-31-lexicon-planar-chaos-edition
 title: 'Lexicon: Planar Chaos Edition'
 published: '2007-01-31'
 column_slug: arcana

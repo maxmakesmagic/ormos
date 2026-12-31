@@ -2,7 +2,6 @@
 id: a1waxxva
 kind: event
 lang: en
-path: /en/events/2011/gpatl11/grand-prix-atlanta-2011-round-15-pairings
 title: Grand Prix Atlanta 2011 Round 15 Pairings
 published: '2011-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v4yhbr74
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-round-7-pairings
 title: Grand Prix Auckland 2012 Round 7 Pairings
 published: '2012-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s62vg600
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-12-17'
 column_slug: null

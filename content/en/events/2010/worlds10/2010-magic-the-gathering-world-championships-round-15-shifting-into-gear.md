@@ -2,7 +2,6 @@
 id: qm5mch0s
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-15-shifting-into-gear
 title: '2010 Magic: The Gathering World Championships Round 15: Shifting into Gear'
 published: '2010-12-11'
 column_slug: null

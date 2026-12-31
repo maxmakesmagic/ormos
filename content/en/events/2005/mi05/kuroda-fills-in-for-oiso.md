@@ -2,7 +2,6 @@
 id: pkmfng4p
 kind: event
 lang: en
-path: /en/events/2005/mi05/kuroda-fills-in-for-oiso
 title: Kuroda fills in for Oiso
 published: null
 column_slug: null

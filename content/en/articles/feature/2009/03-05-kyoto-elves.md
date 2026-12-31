@@ -2,7 +2,6 @@
 id: rsdbjyb4
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-05-kyoto-elves
 title: Kyoto Elves
 published: '2009-03-05'
 column_slug: feature

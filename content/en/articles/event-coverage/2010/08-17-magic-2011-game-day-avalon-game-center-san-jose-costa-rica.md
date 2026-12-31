@@ -2,7 +2,6 @@
 id: 2v30v8d7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-avalon-game-center-san-jose-costa-rica
 title: 'Magic 2011 Game Day: Avalon Game Center, San Jose, Costa Rica'
 published: '2010-08-17'
 column_slug: event-coverage

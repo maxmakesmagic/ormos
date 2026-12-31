@@ -2,7 +2,6 @@
 id: k84rv1w5
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

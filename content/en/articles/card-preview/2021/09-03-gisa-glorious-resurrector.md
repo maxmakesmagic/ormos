@@ -2,7 +2,6 @@
 id: 2w2b2dm3
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/09-03-gisa-glorious-resurrector
 title: Gisa, Glorious Resurrector
 published: '2021-09-03'
 column_slug: card-preview

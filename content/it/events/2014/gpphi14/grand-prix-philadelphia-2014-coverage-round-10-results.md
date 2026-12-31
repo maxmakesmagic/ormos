@@ -2,7 +2,6 @@
 id: mmhmbs0g
 kind: event
 lang: it
-path: /it/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-10-results
 title: Grand Prix Philadelphia 2014 Coverage Round 10 Results
 published: '2014-04-13'
 column_slug: null

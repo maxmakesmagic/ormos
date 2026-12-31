@@ -2,7 +2,6 @@
 id: y25j3rqx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/09-06-the-last-quack
 title: The Last Quack
 published: '2007-09-06'
 column_slug: savortheflavor

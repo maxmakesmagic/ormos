@@ -2,7 +2,6 @@
 id: rc1jcfk8
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/05-18-full-ffej-invitational
 title: Full-ffej Invitational
 published: '2006-05-18'
 column_slug: intotheaether

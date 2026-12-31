@@ -2,7 +2,6 @@
 id: zjytt7x3
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-zjytt7x3
 title: Top 8 Decklists
 published: 2015-03-08
 event_code: null

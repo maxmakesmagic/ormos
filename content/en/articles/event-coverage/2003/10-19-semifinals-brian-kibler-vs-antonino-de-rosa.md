@@ -2,7 +2,6 @@
 id: jvtnss5y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-semifinals-brian-kibler-vs-antonino-de-rosa
 title: 'Semifinals: Brian Kibler vs. Antonino De Rosa'
 published: '2003-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8bswp9n4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-17-podcaster
 title: Podcaster
 published: '2011-06-17'
 column_slug: daily-deck

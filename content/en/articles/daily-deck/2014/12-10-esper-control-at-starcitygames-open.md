@@ -2,7 +2,6 @@
 id: bt3m119v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-10-esper-control-at-starcitygames-open
 title: Esper Control at StarCityGames Open
 published: '2014-12-10'
 column_slug: daily-deck

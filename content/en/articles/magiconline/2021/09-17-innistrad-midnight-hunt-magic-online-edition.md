@@ -2,7 +2,6 @@
 id: v1spm5zg
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/09-17-innistrad-midnight-hunt-magic-online-edition
 title: 'Innistrad: Midnight Hunt – Magic Online Edition'
 published: '2021-09-17'
 column_slug: magiconline

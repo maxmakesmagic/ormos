@@ -2,7 +2,6 @@
 id: gephkvcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-chris-benafel-usa-vs-antoine-ruel-france
 title: 'Quarterfinal Feature Match: Chris Benafel (USA) vs. Antoine Ruel (France)'
 published: null
 column_slug: event-coverage

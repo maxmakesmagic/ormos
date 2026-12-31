@@ -2,7 +2,6 @@
 id: sgfyzvk3
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/zabutan-nemonaut-vs-original-slackers
 title: '準決勝: Zabutan Nemonaut. vs Original Slackers.'
 published: null
 column_slug: null

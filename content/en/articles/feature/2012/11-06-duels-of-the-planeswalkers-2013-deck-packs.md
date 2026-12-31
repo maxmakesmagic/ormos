@@ -2,7 +2,6 @@
 id: nxbjxakt
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-06-duels-of-the-planeswalkers-2013-deck-packs
 title: Duels of the Planeswalkers 2013 Deck Packs
 published: '2012-11-06'
 column_slug: feature

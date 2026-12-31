@@ -2,7 +2,6 @@
 id: j72cerng
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/07-06-magic-origins-rtpq-malmo
 title: Magic Origins RTPQ Malmo
 published: '2015-07-06'
 column_slug: rptq-top-8-decklists

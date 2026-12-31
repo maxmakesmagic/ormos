@@ -2,7 +2,6 @@
 id: qtkp75tf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/04-13-working-the-tri-angles
 title: Working The Tri-Angles
 published: '2004-04-13'
 column_slug: seriousfun

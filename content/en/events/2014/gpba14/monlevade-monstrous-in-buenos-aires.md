@@ -2,7 +2,6 @@
 id: a0ys7wnv
 kind: event
 lang: en
-path: /en/events/2014/gpba14/monlevade-monstrous-in-buenos-aires
 title: Monlevade Monstrous in Buenos Aires
 published: '2014-03-16'
 column_slug: null

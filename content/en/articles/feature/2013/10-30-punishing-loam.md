@@ -2,7 +2,6 @@
 id: 8wcnvmqc
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-30-punishing-loam
 title: Punishing Loam
 published: '2013-10-30'
 column_slug: feature

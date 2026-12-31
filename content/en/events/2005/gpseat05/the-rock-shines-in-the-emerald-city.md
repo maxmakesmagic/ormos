@@ -2,7 +2,6 @@
 id: ar6cs2a5
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/the-rock-shines-in-the-emerald-city
 title: The Rock Shines in the Emerald City!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: abr0jf7a
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/semifinal-slam-it
 title: 'Semifinal: Slam It'
 published: '2011-09-03'
 column_slug: null

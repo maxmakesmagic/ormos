@@ -2,7 +2,6 @@
 id: zyhm287a
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2002/03-03-draft-2-pods
 title: Draft 2 Pods
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rhsz4w7m
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/10-17-in-the-wake-of-the-gods
 title: In the Wake of the Gods
 published: '2013-10-17'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: ztw6yv71
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

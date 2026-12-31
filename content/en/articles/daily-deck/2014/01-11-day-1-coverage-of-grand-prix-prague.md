@@ -2,7 +2,6 @@
 id: 49tx7cvq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-11-day-1-coverage-of-grand-prix-prague
 title: Day 1 Coverage of Grand Prix Prague
 published: '2014-01-11'
 column_slug: daily-deck

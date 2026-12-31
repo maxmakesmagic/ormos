@@ -2,7 +2,6 @@
 id: ak7n69nb
 kind: event
 lang: en
-path: /en/events/2002/nec02/introduction
 title: Introduction
 published: null
 column_slug: null

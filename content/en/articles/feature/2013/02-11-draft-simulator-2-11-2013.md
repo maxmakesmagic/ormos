@@ -2,7 +2,6 @@
 id: tbpyqchq
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-11-draft-simulator-2-11-2013
 title: 'Draft Simulator: 2/11/2013'
 published: '2013-02-11'
 column_slug: feature

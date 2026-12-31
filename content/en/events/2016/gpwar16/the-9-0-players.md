@@ -2,7 +2,6 @@
 id: 72tny38x
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/the-9-0-players
 title: The 9-0 Players
 published: '2016-10-29'
 column_slug: null

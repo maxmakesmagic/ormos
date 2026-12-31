@@ -2,7 +2,6 @@
 id: qfr09446
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-day-one-wrapup
 title: Day One Wrapup
 published: '2015-09-02'
 column_slug: event-coverage

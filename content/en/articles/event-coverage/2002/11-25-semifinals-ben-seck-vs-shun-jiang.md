@@ -2,7 +2,6 @@
 id: 6n4chge7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-semifinals-ben-seck-vs-shun-jiang
 title: 'Semifinals: Ben Seck vs. Shun Jiang'
 published: '2002-11-25'
 column_slug: event-coverage

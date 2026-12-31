@@ -2,7 +2,6 @@
 id: nevzzgga
 kind: event
 lang: en
-path: /en/events/2013/ptths13/three-picks-in
 title: Three Picks In
 published: '2013-10-12'
 column_slug: null

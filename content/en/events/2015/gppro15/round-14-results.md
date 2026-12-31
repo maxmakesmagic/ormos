@@ -2,7 +2,6 @@
 id: 2gnkdw70
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-06-21'
 column_slug: null

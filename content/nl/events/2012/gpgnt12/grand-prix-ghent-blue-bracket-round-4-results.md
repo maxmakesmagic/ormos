@@ -2,7 +2,6 @@
 id: gw5110vf
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-4-results
 title: Grand Prix Ghent Blue Bracket Round 4 Results
 published: '2012-07-21'
 column_slug: null

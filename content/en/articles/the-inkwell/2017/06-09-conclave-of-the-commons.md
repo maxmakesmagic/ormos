@@ -2,7 +2,6 @@
 id: 7kgqhppt
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/06-09-conclave-of-the-commons
 title: Conclave of the Commons
 published: '2017-06-09'
 column_slug: the-inkwell

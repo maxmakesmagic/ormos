@@ -2,7 +2,6 @@
 id: j92vrh4g
 kind: article
 lang: en
-path: /en/articles/academy/2007/03-03-seven-steps-to-a-better-mana-base
 title: Seven Steps to a Better Mana Base
 published: '2007-03-03'
 column_slug: academy

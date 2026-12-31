@@ -2,7 +2,6 @@
 id: 9x0j5vvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-04-round-2-results
 title: Round 2 Results
 published: '2006-08-04'
 column_slug: event-coverage

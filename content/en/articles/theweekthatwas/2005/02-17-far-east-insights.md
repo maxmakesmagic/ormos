@@ -2,7 +2,6 @@
 id: y03axm35
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/02-17-far-east-insights
 title: Far East Insights
 published: '2005-02-17'
 column_slug: theweekthatwas

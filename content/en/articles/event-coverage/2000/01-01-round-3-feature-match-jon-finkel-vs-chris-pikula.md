@@ -2,7 +2,6 @@
 id: ncmjyx6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-jon-finkel-vs-chris-pikula
 title: 'Round 3 Feature Match: Jon Finkel vs. Chris Pikula'
 published: '2000-01-01'
 column_slug: event-coverage

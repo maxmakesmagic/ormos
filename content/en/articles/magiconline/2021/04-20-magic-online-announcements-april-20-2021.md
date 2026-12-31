@@ -2,7 +2,6 @@
 id: 876ev1t9
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/04-20-magic-online-announcements-april-20-2021
 title: Magic Online Announcements, April 20, 2021
 published: '2021-04-20'
 column_slug: magiconline

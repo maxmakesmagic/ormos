@@ -2,7 +2,6 @@
 id: tnj6h8bp
 kind: event
 lang: en
-path: /en/events/2012/barcelona12ptq/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-50
 title: 'Pro Tour Avacyn Restored Qualifier Season: Top 8 Modern Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2jb5b26j
 kind: event
 lang: nl
-path: /nl/events/2011/gplon11/grand-prix-london-round-9-green-pairings
 title: Grand Prix London Round 9 Green Pairings
 published: '2011-04-29'
 column_slug: null

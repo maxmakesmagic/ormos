@@ -2,7 +2,6 @@
 id: gy9s2k2b
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-10-26'
 column_slug: null

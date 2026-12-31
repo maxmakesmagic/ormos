@@ -2,7 +2,6 @@
 id: 8n67x2ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-feature-match-jos-schreurs-vs-alex-shvartsman
 title: 'Round 13 Feature Match: Jos Schreurs vs. Alex Shvartsman'
 published: '2015-09-02'
 column_slug: event-coverage

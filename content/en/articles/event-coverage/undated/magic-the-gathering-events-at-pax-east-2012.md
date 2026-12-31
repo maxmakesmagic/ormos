@@ -2,7 +2,6 @@
 id: 0c5zjyr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-events-at-pax-east-2012
 title: 'Magic: The Gathering Events at PAX East 2012'
 published: null
 column_slug: event-coverage

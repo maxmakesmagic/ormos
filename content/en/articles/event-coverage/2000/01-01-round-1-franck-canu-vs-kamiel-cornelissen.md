@@ -2,7 +2,6 @@
 id: jxqbhwr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-franck-canu-vs-kamiel-cornelissen
 title: 'Round 1: Franck Canu vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

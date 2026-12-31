@@ -2,7 +2,6 @@
 id: x60etyz5
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-8-tomi-walamies-vs-kamiel-cornelissen
 title: 'Round 8: Tomi Walamies vs. Kamiel Cornelissen'
 published: null
 column_slug: null

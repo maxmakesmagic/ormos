@@ -2,7 +2,6 @@
 id: 0qbb5cc7
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-final-standings
 title: Grand Prix Toronto 2013 Final Standings
 published: '2013-12-01'
 column_slug: null

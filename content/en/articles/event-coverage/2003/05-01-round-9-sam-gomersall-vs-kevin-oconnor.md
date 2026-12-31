@@ -2,7 +2,6 @@
 id: 8mrj4gh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-9-sam-gomersall-vs-kevin-oconnor
 title: 'Round 9: Sam Gomersall vs Kevin O’Connor'
 published: '2003-05-01'
 column_slug: event-coverage

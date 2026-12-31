@@ -2,7 +2,6 @@
 id: t1je5hja
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-feature-match-black-ops-vs-pannaburst
 title: 'Round 5 Feature Match: Black Ops vs. PannaBurst'
 published: '2000-01-01'
 column_slug: feature

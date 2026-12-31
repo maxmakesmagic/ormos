@@ -2,7 +2,6 @@
 id: q84t63mm
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-16-results
 title: ROUND 16 RESULTS
 published: '2014-12-14'
 column_slug: null

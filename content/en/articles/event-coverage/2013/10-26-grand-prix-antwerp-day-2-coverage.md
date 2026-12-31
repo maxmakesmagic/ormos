@@ -2,7 +2,6 @@
 id: 0dgq6txf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-26-grand-prix-antwerp-day-2-coverage
 title: Grand Prix Antwerp Day 2 Coverage
 published: '2013-10-26'
 column_slug: event-coverage

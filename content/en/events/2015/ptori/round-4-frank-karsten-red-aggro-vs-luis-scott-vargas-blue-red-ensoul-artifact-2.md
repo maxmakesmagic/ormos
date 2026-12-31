@@ -2,7 +2,6 @@
 id: z1knxccg
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-4-frank-karsten-red-aggro-vs-luis-scott-vargas-blue-red-ensoul-artifact-2
 title: 'Round 4: Frank Karsten (Red Aggro) vs. Luis Scott-Vargas (Blue-Red Ensoul
   Artifact)'
 published: '2015-07-31'

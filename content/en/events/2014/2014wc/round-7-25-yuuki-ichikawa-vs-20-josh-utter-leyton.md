@@ -2,7 +2,6 @@
 id: 8jay3g04
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-7-25-yuuki-ichikawa-vs-20-josh-utter-leyton
 title: 'ROUND 7: (25) YUUKI ICHIKAWA VS. (20) JOSH UTTER-LEYTON'
 published: '2014-12-02'
 column_slug: null

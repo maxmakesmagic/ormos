@@ -2,7 +2,6 @@
 id: gb0t40ws
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-20-guildpact-zoom-ins-2
 title: Guildpact Zoom-Ins
 published: '2006-12-20'
 column_slug: arcana

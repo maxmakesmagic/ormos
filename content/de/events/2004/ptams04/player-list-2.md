@@ -2,7 +2,6 @@
 id: y4bv0zex
 kind: event
 lang: de
-path: /de/events/2004/ptams04/player-list-2
 title: Player List
 published: null
 column_slug: null

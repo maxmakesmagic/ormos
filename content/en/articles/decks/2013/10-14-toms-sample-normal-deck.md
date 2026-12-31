@@ -2,7 +2,6 @@
 id: bn13a07b
 kind: article
 lang: en
-path: /en/articles/decks/2013/10-14-toms-sample-normal-deck
 title: Tom’s Sample Normal Deck
 published: '2013-10-14'
 column_slug: decks

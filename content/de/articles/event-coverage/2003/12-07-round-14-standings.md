@@ -2,7 +2,6 @@
 id: jmrf4avw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-07-round-14-standings
 title: Round 14 Standings
 published: '2003-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z3nzznya
 kind: event
 lang: en
-path: /en/events/2013/ptths13/top-8-profiles
 title: Top 8 Profiles
 published: '2013-10-12'
 column_slug: null

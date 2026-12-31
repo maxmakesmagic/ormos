@@ -2,7 +2,6 @@
 id: z3xgmv21
 kind: event
 lang: en
-path: /en/events/2015/gplil15/the-silver-lining
 title: The Silver Lining
 published: '2015-07-05'
 column_slug: null

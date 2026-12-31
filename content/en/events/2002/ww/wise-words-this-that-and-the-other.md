@@ -2,7 +2,6 @@
 id: a263cw32
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-this-that-and-the-other
 title: Wise Words - This, That and the Other
 published: '2002-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mwrxy7rm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-5-feature-match-raphael-levy-vs-hector-fuentes
 title: 'Gateway Round 5 Feature Match: Raphael Levy vs. Hector Fuentes'
 published: null
 column_slug: event-coverage

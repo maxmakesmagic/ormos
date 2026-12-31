@@ -2,7 +2,6 @@
 id: b687b76q
 kind: event
 lang: en
-path: /en/events/2009/gprot09/arjan-van-leeuwen-smokes-rotterdam
 title: Arjan van Leeuwen Smokes Rotterdam!
 published: '2009-02-21'
 column_slug: null

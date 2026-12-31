@@ -2,7 +2,6 @@
 id: cr1gxce6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/04-19-spelling-it-out
 title: Spelling It Out
 published: '2007-04-19'
 column_slug: savortheflavor

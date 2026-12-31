@@ -2,7 +2,6 @@
 id: p8vpms5t
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-02-2014-magic-online-player-rewards
 title: 2014 Magic Online Player Rewards
 published: '2013-12-02'
 column_slug: feature

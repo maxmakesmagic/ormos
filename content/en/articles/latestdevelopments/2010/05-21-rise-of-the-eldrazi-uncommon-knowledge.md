@@ -2,7 +2,6 @@
 id: n2fem77c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/05-21-rise-of-the-eldrazi-uncommon-knowledge
 title: Rise of the Eldrazi Uncommon Knowledge
 published: '2010-05-21'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: abhx00rn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/01-04-ooze-asking
 title: Ooze Asking?
 published: '2013-01-04'
 column_slug: theweekthatwas

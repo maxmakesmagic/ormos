@@ -2,7 +2,6 @@
 id: 45nrppx4
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-6-results-3
 title: Round 6 Results
 published: null
 column_slug: null

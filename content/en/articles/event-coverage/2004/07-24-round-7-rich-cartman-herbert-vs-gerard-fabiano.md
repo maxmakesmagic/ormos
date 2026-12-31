@@ -2,7 +2,6 @@
 id: f89xg1vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-7-rich-cartman-herbert-vs-gerard-fabiano
 title: 'Round 7: Rich "Cartman" Herbert vs. Gerard Fabiano'
 published: '2004-07-24'
 column_slug: event-coverage

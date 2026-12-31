@@ -2,7 +2,6 @@
 id: 3c1t9gnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-loop-de-loop-luau
 title: 'Round 10: Loop-de-Loop Luau'
 published: null
 column_slug: event-coverage

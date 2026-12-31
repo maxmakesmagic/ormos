@@ -2,7 +2,6 @@
 id: rtsw02kk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/11-18-finishing-first
 title: Finishing First
 published: '2014-11-18'
 column_slug: makingmagic

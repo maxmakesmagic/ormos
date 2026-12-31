@@ -2,7 +2,6 @@
 id: 66136hr4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-28-block-five-color
 title: Block Five-Color
 published: '2011-11-28'
 column_slug: daily-deck

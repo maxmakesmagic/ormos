@@ -2,7 +2,6 @@
 id: r8es4n30
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-30-honor-bound-part-2
 title: Honor Bound, Part 2
 published: '2009-04-30'
 column_slug: feature

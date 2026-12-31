@@ -2,7 +2,6 @@
 id: v905q9jm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dave-humpherys-magic-pro-tour-hall-of-fame
 title: 'Dave Humpherys : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

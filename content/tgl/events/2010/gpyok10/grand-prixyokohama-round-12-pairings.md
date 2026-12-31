@@ -2,7 +2,6 @@
 id: 81y40t2t
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-12-pairings
 title: 'Grand Prix–Yokohama: Round 12 Pairings'
 published: '2010-03-21'
 column_slug: null

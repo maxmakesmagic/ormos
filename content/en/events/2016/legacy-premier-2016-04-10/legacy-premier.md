@@ -2,7 +2,6 @@
 id: 3w5savh2
 kind: event
 lang: en
-path: /en/events/2016/legacy-premier-2016-04-10/legacy-premier
 title: Legacy Premier
 published: '2016-04-10'
 column_slug: null

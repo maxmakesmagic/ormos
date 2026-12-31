@@ -2,7 +2,6 @@
 id: bx083fp8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/05-18-single-card-strategies
 title: Single Card Strategies
 published: '2010-05-18'
 column_slug: limitedinformation

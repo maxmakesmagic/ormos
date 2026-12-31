@@ -2,7 +2,6 @@
 id: 265ba98g
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

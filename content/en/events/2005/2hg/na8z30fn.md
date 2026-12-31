@@ -2,7 +2,6 @@
 id: na8z30fn
 kind: event
 lang: en
-path: /en/events/2005/2hg/na8z30fn
 title: Untitled document
 published: null
 column_slug: null

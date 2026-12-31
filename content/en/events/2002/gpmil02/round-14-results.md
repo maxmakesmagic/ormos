@@ -2,7 +2,6 @@
 id: 2sxmd8en
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

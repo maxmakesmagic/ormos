@@ -2,7 +2,6 @@
 id: ma2g8mcf
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-round-13-results
 title: Grand Prix Philadelphia Round 13 Results
 published: '2012-10-28'
 column_slug: null

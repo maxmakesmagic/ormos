@@ -2,7 +2,6 @@
 id: cq37pbsw
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/08-26-decks-of-the-week-8-26-2010
 title: 'Decks of the Week: 8/26/2010'
 published: '2010-08-26'
 column_slug: decks-of-the-week

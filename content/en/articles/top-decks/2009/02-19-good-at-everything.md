@@ -2,7 +2,6 @@
 id: 0t0ndxnx
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/02-19-good-at-everything
 title: Good at Everything
 published: '2009-02-19'
 column_slug: top-decks

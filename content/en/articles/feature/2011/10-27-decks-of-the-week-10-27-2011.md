@@ -2,7 +2,6 @@
 id: w3ex4nzg
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-27-decks-of-the-week-10-27-2011
 title: 'Decks of the Week: 10/27/2011'
 published: '2011-10-27'
 column_slug: feature

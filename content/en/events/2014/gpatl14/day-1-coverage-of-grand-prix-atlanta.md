@@ -2,7 +2,6 @@
 id: b64zdd69
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/day-1-coverage-of-grand-prix-atlanta
 title: Day 1 Coverage of Grand Prix Atlanta
 published: '2014-05-24'
 column_slug: null

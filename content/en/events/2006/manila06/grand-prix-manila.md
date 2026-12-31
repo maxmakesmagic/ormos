@@ -2,7 +2,6 @@
 id: kv6764jm
 kind: event
 lang: en
-path: /en/events/2006/manila06/grand-prix-manila
 title: Grand Prix - Manila
 published: null
 column_slug: null

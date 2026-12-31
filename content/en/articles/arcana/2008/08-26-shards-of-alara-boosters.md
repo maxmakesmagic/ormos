@@ -2,7 +2,6 @@
 id: trd8skyh
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-26-shards-of-alara-boosters
 title: Shards of Alara Boosters
 published: '2008-08-26'
 column_slug: arcana

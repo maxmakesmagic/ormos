@@ -2,7 +2,6 @@
 id: m191d1ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-standings-by-score-11
 title: Round 6 Standings (by Score)
 published: null
 column_slug: event-coverage

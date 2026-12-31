@@ -2,7 +2,6 @@
 id: yyreckmm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-7
 title: Round 7 Standings
 published: null
 column_slug: event-coverage

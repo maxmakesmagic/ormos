@@ -2,7 +2,6 @@
 id: b3v06gwz
 kind: event
 lang: nob
-path: /nob/events/2017/gpmet17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-08-26'
 column_slug: null

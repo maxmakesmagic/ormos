@@ -2,7 +2,6 @@
 id: 26h704qw
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-16-whats-new-on-the-list-for-murders-at-karlov-manor
 title: What's New on The List for Murders at Karlov Manor
 published: '2024-01-16'
 column_slug: announcements

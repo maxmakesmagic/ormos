@@ -2,7 +2,6 @@
 id: 9n2mvqmj
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-7-blue-results
 title: ROUND 7 BLUE RESULTS
 published: '2014-08-23'
 column_slug: null

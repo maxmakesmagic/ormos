@@ -2,7 +2,6 @@
 id: 8yy1s6w6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-top-8-profile-dave-humpherys
 title: 'Top 8 Profile: Dave Humpherys'
 published: '2002-08-17'
 column_slug: event-coverage

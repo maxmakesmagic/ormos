@@ -2,7 +2,6 @@
 id: 7tbq5r20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-eric-froehlich-vs-jens-thoren
 title: 'Quarterfinal: Eric Froehlich vs. Jens Thoren'
 published: '2000-01-01'
 column_slug: event-coverage

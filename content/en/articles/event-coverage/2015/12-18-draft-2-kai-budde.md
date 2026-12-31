@@ -2,7 +2,6 @@
 id: 3fdhdntr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-2-kai-budde
 title: 'Draft 2: Kai Budde'
 published: '2015-12-18'
 column_slug: event-coverage

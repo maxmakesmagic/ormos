@@ -2,7 +2,6 @@
 id: yg5h55wz
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2016-11-27'
 column_slug: null

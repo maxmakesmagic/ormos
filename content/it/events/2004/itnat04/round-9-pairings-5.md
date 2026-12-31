@@ -2,7 +2,6 @@
 id: zf2qhq8c
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-pairings-5
 title: Round 9 Pairings
 published: null
 column_slug: null

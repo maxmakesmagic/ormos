@@ -2,7 +2,6 @@
 id: tvsdasts
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-24-grand-prixkuala-lumpur
 title: Grand Prix–Kuala Lumpur
 published: '2006-03-24'
 column_slug: feature

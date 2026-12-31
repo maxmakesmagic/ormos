@@ -2,7 +2,6 @@
 id: grjw8smc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-9-results
 title: Round 9 Results
 published: '2002-03-15'
 column_slug: event-coverage

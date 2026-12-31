@@ -2,7 +2,6 @@
 id: y38rn1qq
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

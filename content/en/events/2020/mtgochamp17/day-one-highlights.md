@@ -2,7 +2,6 @@
 id: xhb9hn1e
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/day-one-highlights
 title: Day One Highlights
 published: '2018-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0mv6t2tx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-13-crispy-nim
 title: Crispy Nim
 published: '2004-07-13'
 column_slug: arcana

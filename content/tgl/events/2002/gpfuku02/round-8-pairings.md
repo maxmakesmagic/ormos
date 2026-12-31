@@ -2,7 +2,6 @@
 id: hbn6vr7w
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

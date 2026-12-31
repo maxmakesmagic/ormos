@@ -2,7 +2,6 @@
 id: 9xawam32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-dech-tech-infect-with-francesco-hugony
 title: 'Dech Tech: Infect with Francesco Hugony'
 published: '2011-02-10'
 column_slug: event-coverage

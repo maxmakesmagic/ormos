@@ -2,7 +2,6 @@
 id: 8yxtq0mb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/02-26-the-history-of-hybrid-part-2
 title: The History of Hybrid, Part 2
 published: '2024-02-26'
 column_slug: makingmagic

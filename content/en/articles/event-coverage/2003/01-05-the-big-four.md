@@ -2,7 +2,6 @@
 id: h1e251h4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-the-big-four
 title: The Big Four
 published: '2003-01-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rp3gxkk3
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-01-31/vintage-daily
 title: Vintage Daily
 published: '2015-01-31'
 column_slug: null

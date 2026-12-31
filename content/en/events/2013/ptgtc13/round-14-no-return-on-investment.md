@@ -2,7 +2,6 @@
 id: rz0zphqd
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-14-no-return-on-investment
 title: 'Round 14: No Return on Investment'
 published: '2013-02-16'
 column_slug: null

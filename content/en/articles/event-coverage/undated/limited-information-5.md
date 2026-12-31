@@ -2,7 +2,6 @@
 id: 89hjarw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/limited-information-5
 title: Limited Information 5
 published: null
 column_slug: event-coverage

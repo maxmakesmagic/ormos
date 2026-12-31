@@ -2,7 +2,6 @@
 id: 05e1hbzz
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

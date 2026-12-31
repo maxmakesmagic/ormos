@@ -2,7 +2,6 @@
 id: ke49arp2
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/ke49arp2
 title: 準々決勝
 published: '2003-11-02'
 column_slug: null

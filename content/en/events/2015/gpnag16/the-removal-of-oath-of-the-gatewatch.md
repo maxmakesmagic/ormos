@@ -2,7 +2,6 @@
 id: 494apbhh
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/the-removal-of-oath-of-the-gatewatch
 title: The Removal of Oath of the Gatewatch
 published: '2016-01-30'
 column_slug: null

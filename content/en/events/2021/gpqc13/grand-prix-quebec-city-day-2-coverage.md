@@ -2,7 +2,6 @@
 id: 1bgeyaeh
 kind: event
 lang: en
-path: /en/events/2021/gpqc13/grand-prix-quebec-city-day-2-coverage
 title: Grand Prix Quebec City Day 2 Coverage
 published: '2013-02-23'
 column_slug: null

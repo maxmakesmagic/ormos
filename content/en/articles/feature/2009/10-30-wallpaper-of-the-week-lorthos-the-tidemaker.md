@@ -2,7 +2,6 @@
 id: mcz0awnr
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-30-wallpaper-of-the-week-lorthos-the-tidemaker
 title: 'Wallpaper of the Week: Lorthos, the Tidemaker'
 published: '2009-10-30'
 column_slug: feature

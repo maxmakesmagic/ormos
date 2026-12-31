@@ -2,7 +2,6 @@
 id: 7kk6s8pz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/04-30-wallpaper-of-the-week-keranos-god-of-storms
 title: Wallpaper of the Week:Keranos, God of Storms
 published: '2014-04-30'
 column_slug: wallpapers

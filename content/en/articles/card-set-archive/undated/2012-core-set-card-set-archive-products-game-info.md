@@ -2,7 +2,6 @@
 id: fq7zv8xp
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/2012-core-set-card-set-archive-products-game-info
 title: 2012 CORE SET - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

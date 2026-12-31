@@ -2,7 +2,6 @@
 id: en2g4afs
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-07-decks-of-the-week-6-7-2013
 title: 'Decks of the Week: 6/7/2013'
 published: '2013-06-07'
 column_slug: feature

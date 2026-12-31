@@ -2,7 +2,6 @@
 id: ejtfccse
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-10-completing-the-premier-play-picture-for-2013
 title: Completing the Premier Play Picture for 2013
 published: '2012-12-10'
 column_slug: feature

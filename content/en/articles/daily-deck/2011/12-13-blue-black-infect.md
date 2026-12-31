@@ -2,7 +2,6 @@
 id: bz6z1fe3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-13-blue-black-infect
 title: Blue-Black Infect
 published: '2011-12-13'
 column_slug: daily-deck

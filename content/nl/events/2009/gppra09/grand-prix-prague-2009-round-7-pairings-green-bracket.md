@@ -2,7 +2,6 @@
 id: qczyt40a
 kind: event
 lang: nl
-path: /nl/events/2009/gppra09/grand-prix-prague-2009-round-7-pairings-green-bracket
 title: 'Grand Prix Prague 2009: Round 7 Pairings, Green Bracket'
 published: '2009-09-05'
 column_slug: null

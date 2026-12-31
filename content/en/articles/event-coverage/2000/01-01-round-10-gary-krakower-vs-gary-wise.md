@@ -2,7 +2,6 @@
 id: b71710ah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-gary-krakower-vs-gary-wise
 title: 'Round 10: Gary Krakower vs. Gary Wise'
 published: '2000-01-01'
 column_slug: event-coverage

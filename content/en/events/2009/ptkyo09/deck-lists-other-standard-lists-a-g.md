@@ -2,7 +2,6 @@
 id: 5dzyr7m1
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/deck-lists-other-standard-lists-a-g
 title: 'Deck Lists: Other Standard Lists A-G'
 published: null
 column_slug: null

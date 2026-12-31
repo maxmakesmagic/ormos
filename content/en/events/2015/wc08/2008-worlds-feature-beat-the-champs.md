@@ -2,7 +2,6 @@
 id: tf2vaxg9
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-feature-beat-the-champs
 title: '2008 WORLDS FEATURE: BEAT THE CHAMPS!'
 published: '2008-12-14'
 column_slug: null

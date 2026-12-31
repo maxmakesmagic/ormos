@@ -2,7 +2,6 @@
 id: rpkytby5
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/deck-feature-the-undefeated
 title: Deck Feature - The Undefeated
 published: null
 column_slug: null

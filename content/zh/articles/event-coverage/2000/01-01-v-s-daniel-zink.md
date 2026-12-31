@@ -2,7 +2,6 @@
 id: sdg97npd
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-v-s-daniel-zink
 title: 第十五局焦点对战：陈望治（中国） v.s. Daniel Zink（德国）
 published: '2000-01-01'
 column_slug: event-coverage

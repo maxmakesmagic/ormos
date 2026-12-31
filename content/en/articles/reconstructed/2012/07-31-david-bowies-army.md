@@ -2,7 +2,6 @@
 id: 7ykvkxj2
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/07-31-david-bowies-army
 title: David Bowie's Army
 published: '2012-07-31'
 column_slug: reconstructed

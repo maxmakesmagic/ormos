@@ -2,7 +2,6 @@
 id: 4em79mkk
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/top-5-moments-of-grand-prix-stockholm-2016
 title: Top 5 Moments of Grand Prix Stockholm 2016
 published: '2016-07-31'
 column_slug: null

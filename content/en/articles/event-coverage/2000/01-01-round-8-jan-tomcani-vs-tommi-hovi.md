@@ -2,7 +2,6 @@
 id: jc5d7cen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-jan-tomcani-vs-tommi-hovi
 title: 'Round 8: Jan Tomcani vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

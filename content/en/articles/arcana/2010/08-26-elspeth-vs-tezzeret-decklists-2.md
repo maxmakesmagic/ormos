@@ -2,7 +2,6 @@
 id: e3zg71n3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2
 title: Elspeth vs. Tezzeret Decklists
 published: '2010-08-26'
 column_slug: arcana

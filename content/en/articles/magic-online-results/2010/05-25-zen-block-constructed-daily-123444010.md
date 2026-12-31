@@ -2,7 +2,6 @@
 id: zeeyevcc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/05-25-zen-block-constructed-daily-123444010
 title: 'ZEN Block Constructed Daily #123444010'
 published: '2010-05-25'
 column_slug: magic-online-results

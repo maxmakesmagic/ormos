@@ -2,7 +2,6 @@
 id: 8an4ayg1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/09-12-white-and-artifacts
 title: White and Artifacts
 published: '2003-09-12'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: fk1pg92x
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/09-16-rtr-block-constructed-premier-596956913
 title: 'RTR Block Constructed Premier #596956913'
 published: '2013-09-16'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 6yw7hvp6
 kind: event
 lang: en
-path: /en/events/2013/gpsyd13/grand-prix-sydney-round-9-pairings
 title: Grand Prix Sydney Round 9 Pairings
 published: '2013-01-20'
 column_slug: null

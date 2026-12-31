@@ -2,7 +2,6 @@
 id: yk884xyb
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

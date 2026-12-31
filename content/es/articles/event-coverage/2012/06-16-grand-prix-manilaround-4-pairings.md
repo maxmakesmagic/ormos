@@ -2,7 +2,6 @@
 id: yzte0wnn
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/06-16-grand-prix-manilaround-4-pairings
 title: Grand Prix ManilaRound 4 Pairings
 published: '2012-06-16'
 column_slug: event-coverage

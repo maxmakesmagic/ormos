@@ -2,7 +2,6 @@
 id: pfz3a19d
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-09-checking-in-on-brawl
 title: Checking in on Brawl
 published: '2018-07-09'
 column_slug: feature

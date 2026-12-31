@@ -2,7 +2,6 @@
 id: rs9189kp
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-10-15'
 column_slug: null

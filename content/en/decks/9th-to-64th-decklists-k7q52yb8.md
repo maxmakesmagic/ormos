@@ -2,7 +2,6 @@
 id: k7q52yb8
 kind: deck
 lang: en
-path: /en/decks/9th-to-64th-decklists-k7q52yb8
 title: 9th to 64th Decklists
 published: 2016-08-28
 event_code: null

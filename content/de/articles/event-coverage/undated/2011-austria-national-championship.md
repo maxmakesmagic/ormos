@@ -2,7 +2,6 @@
 id: y6atcr9m
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/2011-austria-national-championship
 title: 2011 Austria National Championship
 published: null
 column_slug: event-coverage

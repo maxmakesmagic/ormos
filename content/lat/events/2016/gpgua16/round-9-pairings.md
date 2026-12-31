@@ -2,7 +2,6 @@
 id: 3mqvzzad
 kind: event
 lang: lat
-path: /lat/events/2016/gpgua16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m5b9db1a
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-26-kaldheim-prerelease-primer
 title: Kaldheim Prerelease Primer
 published: '2021-01-26'
 column_slug: feature

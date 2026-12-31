@@ -2,7 +2,6 @@
 id: tnbq8jkn
 kind: event
 lang: fr
-path: /fr/events/2003/yokohama03/2003-pro-tour-yokohama-qualifiers-7
 title: 2003 Pro Tour Yokohama Qualifiers
 published: null
 column_slug: null

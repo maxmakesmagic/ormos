@@ -2,7 +2,6 @@
 id: vmt2vdk1
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-19-kentaro-yamamotos-origin-story
 title: Kentaro Yamamoto's Origin Story
 published: '2015-08-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2wfmnpc1
 kind: event
 lang: en
-path: /en/events/2010/paris11/grand-prix-paris-event-information
 title: Grand Prix Paris Event Information
 published: '2011-01-12'
 column_slug: null

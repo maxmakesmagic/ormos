@@ -2,7 +2,6 @@
 id: 10ggezpe
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-01-10'
 column_slug: null

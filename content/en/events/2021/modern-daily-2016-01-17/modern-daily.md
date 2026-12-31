@@ -2,7 +2,6 @@
 id: farew8mr
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2016-01-17/modern-daily
 title: Modern Daily
 published: '2016-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: arm7vcg7
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-29-whats-a-helm-of-kaldra
 title: What's a "Helm of Kaldra"?
 published: '2004-01-29'
 column_slug: arcana

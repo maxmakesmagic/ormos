@@ -2,7 +2,6 @@
 id: zswn3w0x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/12-26-developing-with-multiplayer-in-mind
 title: Developing With Multiplayer in Mind
 published: '2014-12-26'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: xmkkndj2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-kai-budde-vs-daniel-paskins
 title: 'Round 6: Kai Budde vs. Daniel Paskins'
 published: '2000-01-01'
 column_slug: event-coverage

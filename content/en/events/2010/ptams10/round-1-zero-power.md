@@ -2,7 +2,6 @@
 id: 9gad5pf6
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-1-zero-power
 title: 'Round 1: Zero Power'
 published: '2010-09-03'
 column_slug: null

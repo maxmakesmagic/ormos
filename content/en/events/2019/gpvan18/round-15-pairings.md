@@ -2,7 +2,6 @@
 id: 3rcyv7e5
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-12-28'
 column_slug: null

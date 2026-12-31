@@ -2,7 +2,6 @@
 id: q0fkramk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/q0fkramk
 title: オンスロート談義 第五回 緑
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z0wgmjj0
 kind: article
 lang: fr
-path: /fr/articles/event-coverage/2003/05-04-quarterfinals-karim-aouidad-vs-wilfried-ranque
 title: 'Quarterfinals: Karim Aouidad vs. Wilfried Ranque'
 published: '2003-05-04'
 column_slug: event-coverage

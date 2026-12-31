@@ -2,7 +2,6 @@
 id: 3jrb6wmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-world-magic-cup-2013-round-5-standings
 title: World Magic Cup 2013 Round 5 Standings
 published: '2013-08-02'
 column_slug: event-coverage

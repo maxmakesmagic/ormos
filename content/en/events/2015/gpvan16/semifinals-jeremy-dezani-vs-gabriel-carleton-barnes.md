@@ -2,7 +2,6 @@
 id: fe6qy7fn
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/semifinals-jeremy-dezani-vs-gabriel-carleton-barnes
 title: 'Semifinals: Jeremy Dezani vs. Gabriel Carleton-Barnes'
 published: '2016-02-01'
 column_slug: null

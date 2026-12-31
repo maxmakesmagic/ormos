@@ -2,7 +2,6 @@
 id: 8xa94n8e
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-4-standings
 title: Grand Prix Indianapolis Round 4 Standings
 published: '2012-12-22'
 column_slug: null

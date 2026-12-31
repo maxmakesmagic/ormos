@@ -2,7 +2,6 @@
 id: gy9xgy2x
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-08-10'
 column_slug: null

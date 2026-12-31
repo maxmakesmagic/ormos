@@ -2,7 +2,6 @@
 id: jsxybky4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-13-round-3-results
 title: Round 3 Results
 published: '2002-07-13'
 column_slug: event-coverage

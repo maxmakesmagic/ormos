@@ -2,7 +2,6 @@
 id: bwkadvnt
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-13-giving-the-gift-of-magic-in-2018
 title: Giving the Gift of Magic in 2018
 published: '2018-11-13'
 column_slug: feature

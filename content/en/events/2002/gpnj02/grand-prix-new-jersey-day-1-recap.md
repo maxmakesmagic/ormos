@@ -2,7 +2,6 @@
 id: 8crncrqq
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-day-1-recap
 title: Grand Prix New Jersey Day 1 Recap
 published: null
 column_slug: null

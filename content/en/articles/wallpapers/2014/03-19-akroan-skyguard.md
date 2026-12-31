@@ -2,7 +2,6 @@
 id: 225kec51
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-19-akroan-skyguard
 title: Akroan Skyguard
 published: '2014-03-19'
 column_slug: wallpapers

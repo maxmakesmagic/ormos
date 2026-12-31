@@ -2,7 +2,6 @@
 id: aszd75ex
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-3-standings
 title: Round 3 Standings
 published: '2002-03-23'
 column_slug: event-coverage

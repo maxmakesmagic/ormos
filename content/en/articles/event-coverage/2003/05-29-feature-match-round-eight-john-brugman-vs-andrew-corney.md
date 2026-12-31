@@ -2,7 +2,6 @@
 id: 10ckds2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-eight-john-brugman-vs-andrew-corney
 title: 'Feature Match Round Eight: John Brugman vs Andrew Corney'
 published: '2003-05-29'
 column_slug: event-coverage

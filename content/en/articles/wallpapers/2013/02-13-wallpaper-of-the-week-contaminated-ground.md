@@ -2,7 +2,6 @@
 id: sa4n3mnq
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/02-13-wallpaper-of-the-week-contaminated-ground
 title: 'Wallpaper of the Week: Contaminated Ground'
 published: '2013-02-13'
 column_slug: wallpapers

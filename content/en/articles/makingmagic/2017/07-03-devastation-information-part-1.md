@@ -2,7 +2,6 @@
 id: f99k1zye
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/07-03-devastation-information-part-1
 title: Devastation Information, Part 1
 published: '2017-07-03'
 column_slug: makingmagic

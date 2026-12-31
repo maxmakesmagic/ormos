@@ -2,7 +2,6 @@
 id: yzcege45
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-14-results-by-player
 title: Round 14 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0vrtrwee
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-08-27/legacy-league
 title: Legacy League
 published: '2022-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h47yk1ex
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-25-round-14-standings
 title: Round 14 Standings
 published: '2002-08-25'
 column_slug: event-coverage

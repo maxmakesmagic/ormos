@@ -2,7 +2,6 @@
 id: zv4mb2dr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-finals-jelger-wiegersma-vs-rogier-maaten
 title: 'Finals: Jelger Wiegersma vs Rogier Maaten'
 published: '2003-04-27'
 column_slug: event-coverage

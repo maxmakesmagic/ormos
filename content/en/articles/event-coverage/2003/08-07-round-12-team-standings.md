@@ -2,7 +2,6 @@
 id: paz2waqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-12-team-standings
 title: Round 12 Team Standings
 published: '2003-08-07'
 column_slug: event-coverage

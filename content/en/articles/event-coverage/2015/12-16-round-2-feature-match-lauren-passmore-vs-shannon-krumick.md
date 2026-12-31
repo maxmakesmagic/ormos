@@ -2,7 +2,6 @@
 id: 1smhy44k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-feature-match-lauren-passmore-vs-shannon-krumick
 title: 'Round 2 Feature Match: Lauren Passmore vs. Shannon Krumick'
 published: '2015-12-16'
 column_slug: event-coverage

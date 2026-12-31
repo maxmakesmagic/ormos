@@ -2,7 +2,6 @@
 id: z8bwb0x9
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-10-pairings
 title: Grand Prix Yokohama Round 10 Pairings
 published: '2013-03-03'
 column_slug: null

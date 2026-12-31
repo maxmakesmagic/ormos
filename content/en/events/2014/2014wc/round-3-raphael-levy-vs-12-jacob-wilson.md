@@ -2,7 +2,6 @@
 id: 2dg214ed
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-3-raphael-levy-vs-12-jacob-wilson
 title: 'ROUND 3: RAPHAËL LÉVY VS. (12) JACOB WILSON'
 published: '2014-12-02'
 column_slug: null

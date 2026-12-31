@@ -2,7 +2,6 @@
 id: qv3nh6ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-quarterfinals-2
 title: Quarterfinals
 published: '2003-11-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 946cd635
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/30-embroiled-in-controversy
 title: Embroiled in Controversy
 published: '1998'
 column_slug: duelist-features

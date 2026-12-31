@@ -2,7 +2,6 @@
 id: x0ftcp6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-11-day-2-coverage-2
 title: Day 2 Coverage
 published: '2010-09-11'
 column_slug: event-coverage

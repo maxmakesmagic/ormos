@@ -2,7 +2,6 @@
 id: ses33s0d
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/team-deck-discord
 title: Team Deck Discord
 published: '2015-04-11'
 column_slug: null

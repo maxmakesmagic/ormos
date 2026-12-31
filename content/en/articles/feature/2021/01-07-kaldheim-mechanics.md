@@ -2,7 +2,6 @@
 id: v3976qvj
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-07-kaldheim-mechanics
 title: Kaldheim Mechanics
 published: '2021-01-07'
 column_slug: feature

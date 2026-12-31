@@ -2,7 +2,6 @@
 id: gdv3wep4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-24-terastogenesis
 title: Terastogenesis
 published: '2010-02-24'
 column_slug: daily-deck

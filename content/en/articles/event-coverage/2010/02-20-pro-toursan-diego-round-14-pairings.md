@@ -2,7 +2,6 @@
 id: tjsynwd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-pro-toursan-diego-round-14-pairings
 title: Pro Tour–San Diego Round 14 Pairings
 published: '2010-02-20'
 column_slug: event-coverage

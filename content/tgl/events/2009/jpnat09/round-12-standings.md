@@ -2,7 +2,6 @@
 id: d1fjewvb
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-12-standings
 title: Round 12 Standings
 published: '2009-07-18'
 column_slug: null

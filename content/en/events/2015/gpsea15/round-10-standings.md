@@ -2,7 +2,6 @@
 id: yxffg4x8
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-11-08'
 column_slug: null

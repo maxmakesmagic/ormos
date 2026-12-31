@@ -2,7 +2,6 @@
 id: g0t06mk4
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-3-results
 title: Round 3 Results
 published: '2018-12-06'
 column_slug: null

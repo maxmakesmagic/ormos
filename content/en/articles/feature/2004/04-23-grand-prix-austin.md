@@ -2,7 +2,6 @@
 id: rdg7shst
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-23-grand-prix-austin
 title: Grand Prix - Austin
 published: '2004-04-23'
 column_slug: feature

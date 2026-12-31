@@ -2,7 +2,6 @@
 id: j9wk0c1x
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-11-race-to-the-bottom
 title: 'Round 11: Race to the Bottom'
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: csdz1142
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-the-top-4-team-profiles
 title: 'Feature: The Top 4 Team Profiles'
 published: null
 column_slug: null

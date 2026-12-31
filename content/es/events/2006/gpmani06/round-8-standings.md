@@ -2,7 +2,6 @@
 id: 2js98wbv
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

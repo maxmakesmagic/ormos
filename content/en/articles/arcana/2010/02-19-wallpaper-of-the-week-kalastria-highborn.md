@@ -2,7 +2,6 @@
 id: 120g77q7
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-19-wallpaper-of-the-week-kalastria-highborn
 title: 'Wallpaper of the Week: Kalastria Highborn'
 published: '2010-02-19'
 column_slug: arcana

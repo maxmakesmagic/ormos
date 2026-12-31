@@ -2,7 +2,6 @@
 id: m3y8dxhp
 kind: event
 lang: en
-path: /en/events/2002/cleveland02/grand-prix-cleveland-2002-trials
 title: Grand Prix - Cleveland 2002 Trials
 published: null
 column_slug: null

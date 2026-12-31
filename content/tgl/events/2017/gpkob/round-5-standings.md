@@ -2,7 +2,6 @@
 id: n3vp594y
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-05-27'
 column_slug: null

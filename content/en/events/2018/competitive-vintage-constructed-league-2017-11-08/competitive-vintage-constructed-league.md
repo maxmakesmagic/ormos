@@ -2,7 +2,6 @@
 id: bftd3fps
 kind: event
 lang: en
-path: /en/events/2018/competitive-vintage-constructed-league-2017-11-08/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-11-08'
 column_slug: null

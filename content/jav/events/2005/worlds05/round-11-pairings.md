@@ -2,7 +2,6 @@
 id: pm3vx528
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

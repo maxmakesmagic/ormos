@@ -2,7 +2,6 @@
 id: e7eqhjmy
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/02-24-introduction-a-la-base-de-mana-deuxieme-partie
 title: Introduction à la base de mana, deuxième partie
 published: '2007-02-24'
 column_slug: academy

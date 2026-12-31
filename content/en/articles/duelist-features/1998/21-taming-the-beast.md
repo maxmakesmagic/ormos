@@ -2,7 +2,6 @@
 id: 62f52701
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/21-taming-the-beast
 title: Taming the Beast
 published: '1998'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: 607wja7b
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-13-scarred-part-ii-2
 title: Scarred, Part II
 published: '2011-01-13'
 column_slug: feature

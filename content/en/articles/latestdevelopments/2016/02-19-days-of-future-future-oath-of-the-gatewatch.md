@@ -2,7 +2,6 @@
 id: 7tapab8p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/02-19-days-of-future-future-oath-of-the-gatewatch
 title: 'Days of Future Future: Oath of the Gatewatch'
 published: '2016-02-19'
 column_slug: latestdevelopments

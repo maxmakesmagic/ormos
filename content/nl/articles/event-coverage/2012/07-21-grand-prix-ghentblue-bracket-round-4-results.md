@@ -2,7 +2,6 @@
 id: wh9pqz02
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-4-results
 title: Grand Prix GhentBlue Bracket Round 4 Results
 published: '2012-07-21'
 column_slug: event-coverage

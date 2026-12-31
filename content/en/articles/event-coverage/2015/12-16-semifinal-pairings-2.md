@@ -2,7 +2,6 @@
 id: agh76ajp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-pairings-2
 title: Semifinal Pairings
 published: '2015-12-16'
 column_slug: event-coverage

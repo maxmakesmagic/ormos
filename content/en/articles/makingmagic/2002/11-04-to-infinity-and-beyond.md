@@ -2,7 +2,6 @@
 id: 5nyky1nt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/11-04-to-infinity-and-beyond
 title: To Infinity and Beyond
 published: '2002-11-04'
 column_slug: makingmagic

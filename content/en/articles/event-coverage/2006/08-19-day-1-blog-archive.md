@@ -2,7 +2,6 @@
 id: a54t7f3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-19-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-08-19'
 column_slug: event-coverage

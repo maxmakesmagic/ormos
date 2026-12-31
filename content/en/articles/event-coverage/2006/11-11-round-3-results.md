@@ -2,7 +2,6 @@
 id: nt11dc07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-3-results
 title: Round 3 Results
 published: '2006-11-11'
 column_slug: event-coverage

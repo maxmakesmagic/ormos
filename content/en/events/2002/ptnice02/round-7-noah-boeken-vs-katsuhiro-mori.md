@@ -2,7 +2,6 @@
 id: g0xsp6f2
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-7-noah-boeken-vs-katsuhiro-mori
 title: 'Round 7: Noah Boeken vs. Katsuhiro Mori'
 published: null
 column_slug: null

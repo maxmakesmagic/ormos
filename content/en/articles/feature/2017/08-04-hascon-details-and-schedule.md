@@ -2,7 +2,6 @@
 id: 8jt8assa
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-04-hascon-details-and-schedule
 title: HASCON Details and Schedule
 published: '2017-08-04'
 column_slug: feature

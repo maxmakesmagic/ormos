@@ -2,7 +2,6 @@
 id: ykhbrd90
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-12-feature-match-itaru-ishida-v-chikara-nakajima
 title: 'Round 12 Feature Match: Itaru Ishida v. Chikara Nakajima'
 published: null
 column_slug: null

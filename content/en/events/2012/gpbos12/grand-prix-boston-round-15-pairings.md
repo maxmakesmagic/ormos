@@ -2,7 +2,6 @@
 id: 91mth9q2
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-15-pairings
 title: Grand Prix Boston Round 15 Pairings
 published: '2012-08-26'
 column_slug: null

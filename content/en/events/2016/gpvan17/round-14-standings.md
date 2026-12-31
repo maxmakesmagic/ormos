@@ -2,7 +2,6 @@
 id: e6vhr4nz
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-02-19'
 column_slug: null

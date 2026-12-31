@@ -2,7 +2,6 @@
 id: 6kwa8a7k
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

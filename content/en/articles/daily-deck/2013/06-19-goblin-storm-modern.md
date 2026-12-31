@@ -2,7 +2,6 @@
 id: cwbc3njv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-19-goblin-storm-modern
 title: Goblin Storm Modern
 published: '2013-06-19'
 column_slug: daily-deck

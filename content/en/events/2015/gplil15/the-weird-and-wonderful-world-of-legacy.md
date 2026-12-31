@@ -2,7 +2,6 @@
 id: fvq8gez3
 kind: event
 lang: en
-path: /en/events/2015/gplil15/the-weird-and-wonderful-world-of-legacy
 title: The Weird and Wonderful World of Legacy
 published: '2015-07-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0tykq0n2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-2-results-blue
 title: Round 2 Results (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

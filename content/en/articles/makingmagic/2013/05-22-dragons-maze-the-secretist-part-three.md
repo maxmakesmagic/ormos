@@ -2,7 +2,6 @@
 id: 9p7c0xqh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-22-dragons-maze-the-secretist-part-three
 title: 'Dragon''s Maze: The Secretist, Part Three'
 published: '2013-05-22'
 column_slug: makingmagic

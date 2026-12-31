@@ -2,7 +2,6 @@
 id: epqy15s3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-13-results-by-table
 title: Round 13 Results (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

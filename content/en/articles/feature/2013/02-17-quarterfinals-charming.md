@@ -2,7 +2,6 @@
 id: k12vgsxv
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-quarterfinals-charming
 title: 'Quarterfinals: Charming'
 published: '2013-02-17'
 column_slug: feature

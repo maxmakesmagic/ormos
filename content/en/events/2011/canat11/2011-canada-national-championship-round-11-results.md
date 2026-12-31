@@ -2,7 +2,6 @@
 id: mg6jz503
 kind: event
 lang: en
-path: /en/events/2011/canat11/2011-canada-national-championship-round-11-results
 title: 2011 Canada National Championship - Round 11 Results
 published: '2011-08-21'
 column_slug: null

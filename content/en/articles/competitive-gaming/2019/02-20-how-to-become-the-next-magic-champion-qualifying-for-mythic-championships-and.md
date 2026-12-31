@@ -2,7 +2,6 @@
 id: s0nva7qb
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-20-how-to-become-the-next-magic-champion-qualifying-for-mythic-championships-and
 title: 'How to Become the next Magic Champion: Qualifying for Mythic Championships
   and Worlds'
 published: '2019-02-20'

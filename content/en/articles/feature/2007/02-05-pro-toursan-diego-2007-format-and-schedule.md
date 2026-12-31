@@ -2,7 +2,6 @@
 id: kw1h17fn
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-05-pro-toursan-diego-2007-format-and-schedule
 title: Pro Tour–San Diego 2007 Format and Schedule
 published: '2007-02-05'
 column_slug: feature

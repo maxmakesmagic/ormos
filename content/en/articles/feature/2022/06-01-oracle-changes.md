@@ -2,7 +2,6 @@
 id: zk34w7v9
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-01-oracle-changes
 title: Oracle Changes
 published: '2022-06-01'
 column_slug: feature

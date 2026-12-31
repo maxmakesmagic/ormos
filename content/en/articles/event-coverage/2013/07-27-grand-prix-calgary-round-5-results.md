@@ -2,7 +2,6 @@
 id: cmsqpsqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-grand-prix-calgary-round-5-results
 title: Grand Prix Calgary Round 5 Results
 published: '2013-07-27'
 column_slug: event-coverage

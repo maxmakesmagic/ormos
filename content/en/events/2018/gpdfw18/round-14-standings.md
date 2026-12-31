@@ -2,7 +2,6 @@
 id: v44vzsx7
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-14-standings
 title: Round 14 Standings
 published: '2018-05-04'
 column_slug: null

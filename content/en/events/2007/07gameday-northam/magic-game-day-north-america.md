@@ -2,7 +2,6 @@
 id: 7m7t20pw
 kind: event
 lang: en
-path: /en/events/2007/07gameday-northam/magic-game-day-north-america
 title: 'Magic Game Day: North America'
 published: null
 column_slug: null

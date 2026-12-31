@@ -2,7 +2,6 @@
 id: da3ydk9q
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-12-02'
 column_slug: null

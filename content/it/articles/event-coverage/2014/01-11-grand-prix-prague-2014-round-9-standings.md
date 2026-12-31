@@ -2,7 +2,6 @@
 id: 8zr3ccn1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-9-standings
 title: Grand Prix Prague 2014 Round 9 Standings
 published: '2014-01-11'
 column_slug: event-coverage

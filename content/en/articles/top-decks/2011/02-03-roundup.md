@@ -2,7 +2,6 @@
 id: fnabeqq6
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/02-03-roundup
 title: Roundup
 published: '2011-02-03'
 column_slug: top-decks

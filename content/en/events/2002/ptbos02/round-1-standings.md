@@ -2,7 +2,6 @@
 id: 3fr5jeqc
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

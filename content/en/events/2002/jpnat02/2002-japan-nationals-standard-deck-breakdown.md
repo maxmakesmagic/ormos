@@ -2,7 +2,6 @@
 id: gfnh2ghn
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/2002-japan-nationals-standard-deck-breakdown
 title: 2002 Japan Nationals Standard Deck Breakdown
 published: '2002-05-30'
 column_slug: null

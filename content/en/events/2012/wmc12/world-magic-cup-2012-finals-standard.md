@@ -2,7 +2,6 @@
 id: 8q1nwsmt
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-finals-standard
 title: World Magic Cup 2012 Finals Standard
 published: '2012-08-19'
 column_slug: null

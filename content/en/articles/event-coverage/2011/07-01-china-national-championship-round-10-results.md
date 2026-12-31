@@ -2,7 +2,6 @@
 id: qnpdr0k5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-10-results
 title: China National Championship Round 10 Results
 published: '2011-07-01'
 column_slug: event-coverage

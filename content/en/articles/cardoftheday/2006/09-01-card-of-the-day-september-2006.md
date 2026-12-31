@@ -2,7 +2,6 @@
 id: db4sav2q
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/09-01-card-of-the-day-september-2006
 title: Card of the Day - September, 2006
 published: '2006-09-01'
 column_slug: cardoftheday

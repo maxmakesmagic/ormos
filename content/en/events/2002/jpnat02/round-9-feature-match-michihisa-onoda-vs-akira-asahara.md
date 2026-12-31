@@ -2,7 +2,6 @@
 id: 3svvh766
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-9-feature-match-michihisa-onoda-vs-akira-asahara
 title: 'Round 9 Feature Match: Michihisa Onoda vs. Akira Asahara'
 published: '2002-06-01'
 column_slug: null

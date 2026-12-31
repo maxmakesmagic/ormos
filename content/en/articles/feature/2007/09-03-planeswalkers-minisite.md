@@ -2,7 +2,6 @@
 id: cy46acgd
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-03-planeswalkers-minisite
 title: Planeswalkers Minisite
 published: '2007-09-03'
 column_slug: feature

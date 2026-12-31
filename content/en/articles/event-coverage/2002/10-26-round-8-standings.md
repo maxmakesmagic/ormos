@@ -2,7 +2,6 @@
 id: bvyf2w1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-8-standings
 title: Round 8 Standings
 published: '2002-10-26'
 column_slug: event-coverage

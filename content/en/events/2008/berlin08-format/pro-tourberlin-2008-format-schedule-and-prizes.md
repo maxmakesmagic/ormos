@@ -2,7 +2,6 @@
 id: j9azgpbm
 kind: event
 lang: en
-path: /en/events/2008/berlin08-format/pro-tourberlin-2008-format-schedule-and-prizes
 title: Pro Tour–Berlin 2008 Format, Schedule, and Prizes
 published: null
 column_slug: null

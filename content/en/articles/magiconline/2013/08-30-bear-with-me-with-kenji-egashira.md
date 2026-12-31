@@ -2,7 +2,6 @@
 id: p89q2654
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/08-30-bear-with-me-with-kenji-egashira
 title: Bear With Me with Kenji Egashira
 published: '2013-08-30'
 column_slug: magiconline

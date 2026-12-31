@@ -2,7 +2,6 @@
 id: 8gxnc7nb
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-17-wallpaper-of-the-week-flusterstorm
 title: 'Wallpaper of the Week: Flusterstorm'
 published: '2011-06-17'
 column_slug: arcana

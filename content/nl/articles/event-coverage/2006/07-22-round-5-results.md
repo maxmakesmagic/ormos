@@ -2,7 +2,6 @@
 id: 4va3y4ma
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/07-22-round-5-results
 title: Round 5 Results
 published: '2006-07-22'
 column_slug: event-coverage

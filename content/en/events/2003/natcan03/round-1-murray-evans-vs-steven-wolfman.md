@@ -2,7 +2,6 @@
 id: 6z3am2a5
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-1-murray-evans-vs-steven-wolfman
 title: 'Round 1: Murray Evans vs. Steven Wolfman'
 published: null
 column_slug: null

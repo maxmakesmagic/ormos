@@ -2,7 +2,6 @@
 id: 6x6vb7sx
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-6x6vb7sx
 title: Top 32 Decklists
 published: 2016-10-30
 event_code: null

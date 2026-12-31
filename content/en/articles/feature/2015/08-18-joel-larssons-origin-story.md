@@ -2,7 +2,6 @@
 id: qsj7s8pp
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-18-joel-larssons-origin-story
 title: Joel Larsson's Origin Story
 published: '2015-08-18'
 column_slug: feature

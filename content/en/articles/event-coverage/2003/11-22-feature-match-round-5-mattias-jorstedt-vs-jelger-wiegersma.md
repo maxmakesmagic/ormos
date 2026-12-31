@@ -2,7 +2,6 @@
 id: 3wmvj9s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-feature-match-round-5-mattias-jorstedt-vs-jelger-wiegersma
 title: 'Feature Match Round 5: Mattias Jorstedt vs. Jelger Wiegersma'
 published: '2003-11-22'
 column_slug: event-coverage

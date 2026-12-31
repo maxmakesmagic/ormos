@@ -2,7 +2,6 @@
 id: qzkhn7te
 kind: event
 lang: de
-path: /de/events/2004/gpnj04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

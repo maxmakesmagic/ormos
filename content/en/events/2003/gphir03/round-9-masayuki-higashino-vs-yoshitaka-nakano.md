@@ -2,7 +2,6 @@
 id: kjt9frb0
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-9-masayuki-higashino-vs-yoshitaka-nakano
 title: 'Round 9: Masayuki Higashino vs. Yoshitaka Nakano'
 published: null
 column_slug: null

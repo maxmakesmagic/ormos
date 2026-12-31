@@ -2,7 +2,6 @@
 id: hmat6ap4
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-fifth-edition
 title: Fifth Edition
 published: '2008-08-14'
 column_slug: feature

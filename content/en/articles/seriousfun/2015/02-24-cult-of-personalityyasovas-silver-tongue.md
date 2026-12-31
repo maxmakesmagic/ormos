@@ -2,7 +2,6 @@
 id: h0n0mqh1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/02-24-cult-of-personalityyasovas-silver-tongue
 title: Cult of Personality—Yasova's Silver Tongue
 published: '2015-02-24'
 column_slug: seriousfun

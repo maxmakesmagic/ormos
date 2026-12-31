@@ -2,7 +2,6 @@
 id: hznc3nga
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-10-the-future-of-brawl
 title: The Future of Brawl
 published: '2018-05-10'
 column_slug: feature

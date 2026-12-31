@@ -2,7 +2,6 @@
 id: 7x9cs0xa
 kind: event
 lang: en
-path: /en/events/2016/gprot16/whats-in-a-team
 title: What's in a Team?
 published: '2016-11-13'
 column_slug: null

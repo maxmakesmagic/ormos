@@ -2,7 +2,6 @@
 id: 6gjbbrmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-07-week-in-review-february-20-march-5-2002
 title: 'Week In Review: February 20 – March 5, 2002'
 published: '2002-03-07'
 column_slug: event-coverage

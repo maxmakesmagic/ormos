@@ -2,7 +2,6 @@
 id: rmgwgj09
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-denver-2016
 title: GRAND PRIX DENVER 2016
 published: null
 column_slug: event-coverage

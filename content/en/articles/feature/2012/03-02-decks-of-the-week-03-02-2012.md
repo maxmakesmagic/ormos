@@ -2,7 +2,6 @@
 id: j2bpfxtf
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-02-decks-of-the-week-03-02-2012
 title: 'Decks of the Week: 03/02/2012'
 published: '2012-03-02'
 column_slug: feature

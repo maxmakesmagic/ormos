@@ -2,7 +2,6 @@
 id: axvdgd9n
 kind: event
 lang: en
-path: /en/events/2022/sealed-xln-block-mocs-2017-10-09-0/sealed-xln-block-mocs
 title: Sealed XLN Block MOCS
 published: '2017-10-09'
 column_slug: null

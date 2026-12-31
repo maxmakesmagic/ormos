@@ -2,7 +2,6 @@
 id: 414hvv0s
 kind: event
 lang: en
-path: /en/events/2013/gpyok13/grand-prix-yokohama-2013-day-2-coverage-2
 title: Grand Prix Yokohama 2013 Day 2 Coverage
 published: '2013-03-03'
 column_slug: null

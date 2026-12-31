@@ -2,7 +2,6 @@
 id: 7eht3c8s
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/09-15-grand-prix-moscow-round-9-results
 title: Grand Prix Moscow Round 9 Results
 published: '2012-09-15'
 column_slug: event-coverage

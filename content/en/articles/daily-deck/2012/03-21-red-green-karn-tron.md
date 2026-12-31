@@ -2,7 +2,6 @@
 id: mgs4wcxy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-21-red-green-karn-tron
 title: Red-Green Karn Tron
 published: '2012-03-21'
 column_slug: daily-deck

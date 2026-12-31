@@ -2,7 +2,6 @@
 id: zr277scj
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-15-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2011-08-15'
 column_slug: feature

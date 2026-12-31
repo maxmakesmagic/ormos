@@ -2,7 +2,6 @@
 id: d9mptemr
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/01-15-looking-back-with-the-coverage-team
 title: Looking Back with the Coverage Team
 published: '2010-01-15'
 column_slug: theweekthatwas

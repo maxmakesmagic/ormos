@@ -2,7 +2,6 @@
 id: tnx738ns
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-3-results
 title: Team Round 3 Results
 published: '2002-08-17'
 column_slug: event-coverage

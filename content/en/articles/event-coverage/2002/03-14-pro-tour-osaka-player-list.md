@@ -2,7 +2,6 @@
 id: 8a14ykm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-pro-tour-osaka-player-list
 title: Pro Tour Osaka Player List
 published: '2002-03-14'
 column_slug: event-coverage

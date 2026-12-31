@@ -2,7 +2,6 @@
 id: gjw9ffwv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/08-20-method-to-the-madness
 title: Method to the Madness
 published: '2008-08-20'
 column_slug: buildingonabudget

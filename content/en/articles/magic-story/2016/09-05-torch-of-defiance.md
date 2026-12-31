@@ -2,7 +2,6 @@
 id: kf25dvs5
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/09-05-torch-of-defiance
 title: Torch of Defiance
 published: '2016-09-05'
 column_slug: magic-story

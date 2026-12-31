@@ -2,7 +2,6 @@
 id: 6xe607a3
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/pro-tour-fate-reforged-photo-essay
 title: Pro Tour Fate Reforged Photo Essay
 published: '2015-02-08'
 column_slug: null

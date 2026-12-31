@@ -2,7 +2,6 @@
 id: c5t17bbc
 kind: event
 lang: en
-path: /en/events/2006/worlds06/finals-mihara-rides-storm-to-victory
 title: 'Finals: Mihara Rides Storm to Victory'
 published: null
 column_slug: null

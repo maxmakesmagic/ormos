@@ -2,7 +2,6 @@
 id: c2yc7st8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-1-pairings
 title: Round 1 Pairings
 published: '2003-10-31'
 column_slug: event-coverage

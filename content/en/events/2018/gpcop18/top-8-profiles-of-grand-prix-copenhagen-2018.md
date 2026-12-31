@@ -2,7 +2,6 @@
 id: 6624tp3k
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/top-8-profiles-of-grand-prix-copenhagen-2018
 title: Top 8 Profiles of Grand Prix Copenhagen 2018
 published: '2018-06-10'
 column_slug: null

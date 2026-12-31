@@ -2,7 +2,6 @@
 id: 33nbrg4c
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/06-19-winner-winner-winner-and-other-decks
 title: Winner Winner Winner... and Other Decks
 published: '2008-06-19'
 column_slug: swimmingwithsharks

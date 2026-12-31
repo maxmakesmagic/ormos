@@ -2,7 +2,6 @@
 id: 8jtnfan8
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/2013-core-set-card-set-archive-products-game-info
 title: 2013 CORE SET - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

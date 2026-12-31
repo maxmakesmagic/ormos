@@ -2,7 +2,6 @@
 id: apfwj2q2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-deck-tech-jund
 title: 'Video Deck Tech: Jund'
 published: '2012-10-19'
 column_slug: event-coverage

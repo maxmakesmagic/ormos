@@ -2,7 +2,6 @@
 id: vent78b5
 kind: event
 lang: en
-path: /en/events/2018/gpmex18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

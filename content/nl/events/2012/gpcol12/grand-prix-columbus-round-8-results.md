@@ -2,7 +2,6 @@
 id: d2639c7r
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-8-results
 title: Grand Prix Columbus Round 8 Results
 published: '2012-07-21'
 column_slug: null

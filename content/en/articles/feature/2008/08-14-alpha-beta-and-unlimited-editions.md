@@ -2,7 +2,6 @@
 id: 5ybwc3pq
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-alpha-beta-and-unlimited-editions
 title: Alpha, Beta, and Unlimited Editions
 published: '2008-08-14'
 column_slug: feature

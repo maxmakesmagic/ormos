@@ -2,7 +2,6 @@
 id: xrfk2dre
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011canada-national-championship
 title: 2011Canada National Championship
 published: null
 column_slug: event-coverage

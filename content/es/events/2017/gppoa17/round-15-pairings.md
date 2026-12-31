@@ -2,7 +2,6 @@
 id: p5vby994
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ha3prc9w
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-16-the-legends-of-adventures-in-the-forgotten-realms
 title: The Legends of Adventures in the Forgotten Realms
 published: '2021-07-16'
 column_slug: feature

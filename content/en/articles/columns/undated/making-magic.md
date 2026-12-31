@@ -2,7 +2,6 @@
 id: 7a4teqtn
 kind: article
 lang: en
-path: /en/articles/columns/undated/making-magic
 title: Making Magic
 published: null
 column_slug: columns

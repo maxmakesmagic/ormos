@@ -2,7 +2,6 @@
 id: jnn70wyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-round-12-feature-match-hironobu-sugaya-vs-shamsul-bahrin-zainuddin
 title: Round 12 Feature Match – Hironobu Sugaya vs Shamsul Bahrin Zainuddin
 published: '2014-01-25'
 column_slug: event-coverage

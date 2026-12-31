@@ -2,7 +2,6 @@
 id: phcgqgq6
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-player-of-the-year-josh-utter-leyton
 title: 'Player of the Year: Josh Utter-Leyton'
 published: '2013-05-19'
 column_slug: feature

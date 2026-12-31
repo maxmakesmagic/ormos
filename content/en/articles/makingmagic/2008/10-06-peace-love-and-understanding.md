@@ -2,7 +2,6 @@
 id: qg2nxfd7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/10-06-peace-love-and-understanding
 title: Peace, Love and Understanding
 published: '2008-10-06'
 column_slug: makingmagic

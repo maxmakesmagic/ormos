@@ -2,7 +2,6 @@
 id: pzj3gt8r
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/finals-cheon-scott-vargas-12-froehlich-vs-21-rietzl-williams-sperling
 title: 'Finals: Cheon/Scott-Vargas/(12) Froehlich vs (21) Rietzl/Williams/Sperling'
 published: '2015-02-01'
 column_slug: null

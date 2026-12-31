@@ -2,7 +2,6 @@
 id: 1xp5g2m8
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-26-dragons-maze-r-d-hangout
 title: Dragon's Maze R&D Hangout
 published: '2013-04-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pja0rmt1
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/pro-tour-yokohama-2007-results
 title: PRO TOUR YOKOHAMA 2007 RESULTS
 published: '2007-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e01mfbmn
 kind: article
 lang: en
-path: /en/articles/wmcq-top-8-decklists/2016/06-23-2016-world-magic-cup-qualifiers-france-june-2016
 title: 2016 World Magic Cup Qualifiers – France, June 2016
 published: '2016-06-23'
 column_slug: wmcq-top-8-decklists

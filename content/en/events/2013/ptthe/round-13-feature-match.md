@@ -2,7 +2,6 @@
 id: 1j84bb66
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-13-feature-match
 title: Round 13 Feature Match
 published: '2013-10-12'
 column_slug: null

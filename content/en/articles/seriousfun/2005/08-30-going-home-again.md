@@ -2,7 +2,6 @@
 id: skd1k7e0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/08-30-going-home-again
 title: Going Home Again
 published: '2005-08-30'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: g05vnaqq
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/drafting-with-rich-hoaen-2
 title: Drafting with Rich Hoaen
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p6v40050
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/reid-duke-hall-of-fame-top-players
 title: Reid Duke - Hall of Fame - Top Players
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4rafv1wk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-five-minutes-with-pang-ming-wee
 title: Five Minutes with Pang Ming Wee
 published: '2000-01-01'
 column_slug: event-coverage

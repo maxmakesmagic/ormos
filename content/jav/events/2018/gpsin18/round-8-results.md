@@ -2,7 +2,6 @@
 id: e0ggnf6y
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-8-results
 title: Round 8 Results
 published: '2018-06-21'
 column_slug: null

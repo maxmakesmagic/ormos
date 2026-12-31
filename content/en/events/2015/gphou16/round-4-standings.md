@@ -2,7 +2,6 @@
 id: qnk1z506
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-02-28'
 column_slug: null

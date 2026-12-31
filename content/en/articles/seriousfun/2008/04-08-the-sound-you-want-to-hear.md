@@ -2,7 +2,6 @@
 id: v1rxfzrq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/04-08-the-sound-you-want-to-hear
 title: The Sound You Want to Hear
 published: '2008-04-08'
 column_slug: seriousfun

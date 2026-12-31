@@ -2,7 +2,6 @@
 id: p6qzgyr3
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-26-eighth-edition-rollout-antiquities-2
 title: Eighth Edition Rollout - Antiquities
 published: '2003-06-26'
 column_slug: eighthedition

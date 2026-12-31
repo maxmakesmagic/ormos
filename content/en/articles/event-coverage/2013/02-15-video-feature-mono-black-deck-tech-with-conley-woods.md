@@ -2,7 +2,6 @@
 id: xxapwrd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-video-feature-mono-black-deck-tech-with-conley-woods
 title: 'Video Feature: ''Mono-Black'' Deck Tech with Conley Woods'
 published: '2013-02-15'
 column_slug: event-coverage

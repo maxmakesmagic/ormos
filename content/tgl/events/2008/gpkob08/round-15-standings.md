@@ -2,7 +2,6 @@
 id: ynkrexp2
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

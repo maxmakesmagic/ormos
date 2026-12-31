@@ -2,7 +2,6 @@
 id: fr61d06w
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-07-18'
 column_slug: null

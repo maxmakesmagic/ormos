@@ -2,7 +2,6 @@
 id: 6rr4ddzc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/09-13-a-swiss-army-knife-squared
 title: A Swiss Army Knife... Squared
 published: '2007-09-13'
 column_slug: swimmingwithsharks

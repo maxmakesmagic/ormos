@@ -2,7 +2,6 @@
 id: drfka0pc
 kind: event
 lang: en
-path: /en/events/2004/kualalumpur04/grand-prix-kuala-lumpur
 title: Grand Prix - Kuala Lumpur
 published: null
 column_slug: null

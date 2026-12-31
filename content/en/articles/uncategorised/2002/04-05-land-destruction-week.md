@@ -2,7 +2,6 @@
 id: 9t3b7wgp
 kind: article
 lang: en
-path: /en/articles/uncategorised/2002/04-05-land-destruction-week
 title: Land Destruction Week
 published: '2002-04-05'
 column_slug: uncategorised

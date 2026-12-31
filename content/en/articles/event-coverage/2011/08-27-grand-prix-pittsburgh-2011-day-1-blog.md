@@ -2,7 +2,6 @@
 id: bm65kwkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-27-grand-prix-pittsburgh-2011-day-1-blog
 title: Grand Prix Pittsburgh 2011 - Day 1 Blog
 published: '2011-08-27'
 column_slug: event-coverage

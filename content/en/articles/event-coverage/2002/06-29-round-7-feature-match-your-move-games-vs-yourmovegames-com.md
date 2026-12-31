@@ -2,7 +2,6 @@
 id: e0ftrp5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-7-feature-match-your-move-games-vs-yourmovegames-com
 title: 'Round 7 Feature Match: Your Move Games vs. YourMoveGames.com'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r9y1fdkp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-memphis-1999day-2-round-9-standings
 title: Grand Prix-Memphis 1999Day 2 Round 9 Standings
 published: '2000-01-01'
 column_slug: feature

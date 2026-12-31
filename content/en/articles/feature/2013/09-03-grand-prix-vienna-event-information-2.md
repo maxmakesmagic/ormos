@@ -2,7 +2,6 @@
 id: ft9kp3ap
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-03-grand-prix-vienna-event-information-2
 title: Grand Prix Vienna Event Information
 published: '2013-09-03'
 column_slug: feature

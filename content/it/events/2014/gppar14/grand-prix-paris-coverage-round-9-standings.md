@@ -2,7 +2,6 @@
 id: crtk9g3z
 kind: event
 lang: it
-path: /it/events/2014/gppar14/grand-prix-paris-coverage-round-9-standings
 title: Grand Prix Paris Coverage Round 9 Standings
 published: '2014-02-15'
 column_slug: null

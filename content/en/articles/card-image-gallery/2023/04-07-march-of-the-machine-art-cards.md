@@ -2,7 +2,6 @@
 id: y4m0q54t
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/04-07-march-of-the-machine-art-cards
 title: March of the Machine Art Cards
 published: '2023-04-07'
 column_slug: card-image-gallery

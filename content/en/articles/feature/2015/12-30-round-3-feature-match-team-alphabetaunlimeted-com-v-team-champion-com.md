@@ -2,7 +2,6 @@
 id: h45anry0
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-3-feature-match-team-alphabetaunlimeted-com-v-team-champion-com
 title: 'Round 3 Feature Match: Team AlphaBetaUnlimeted.com v. Team Champion.com'
 published: '2015-12-30'
 column_slug: feature

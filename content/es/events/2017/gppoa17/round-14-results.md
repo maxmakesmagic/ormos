@@ -2,7 +2,6 @@
 id: x3ra9wyh
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-03-18'
 column_slug: null

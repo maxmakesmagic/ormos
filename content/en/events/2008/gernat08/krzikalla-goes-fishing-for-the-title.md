@@ -2,7 +2,6 @@
 id: bwaz03w5
 kind: event
 lang: en
-path: /en/events/2008/gernat08/krzikalla-goes-fishing-for-the-title
 title: Krzikalla Goes Fishing For The Title
 published: '2008-08-29'
 column_slug: null

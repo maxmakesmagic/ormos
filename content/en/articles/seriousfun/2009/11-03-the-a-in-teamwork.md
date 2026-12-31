@@ -2,7 +2,6 @@
 id: 8tzp34pe
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/11-03-the-a-in-teamwork
 title: The "A" in Teamwork
 published: '2009-11-03'
 column_slug: seriousfun

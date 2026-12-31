@@ -2,7 +2,6 @@
 id: 8sbnq628
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-5-results-green
 title: 'Grand Prix Paris 2009: Round 5 Results Green'
 published: '2009-11-07'
 column_slug: null

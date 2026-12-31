@@ -2,7 +2,6 @@
 id: rjnxg5tp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-7-franck-canu-vs-eloi-cabacas
 title: 'Round 7: Franck Canu vs. Eloi Cabacas'
 published: '2002-03-23'
 column_slug: event-coverage

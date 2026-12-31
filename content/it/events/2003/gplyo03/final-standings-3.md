@@ -2,7 +2,6 @@
 id: 74g2mvy2
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/final-standings-3
 title: Final Standings
 published: null
 column_slug: null

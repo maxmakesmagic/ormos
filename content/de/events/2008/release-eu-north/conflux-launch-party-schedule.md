@@ -2,7 +2,6 @@
 id: hs6vq8n9
 kind: event
 lang: de
-path: /de/events/2008/release-eu-north/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

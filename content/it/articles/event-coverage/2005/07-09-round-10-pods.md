@@ -2,7 +2,6 @@
 id: jr62e9qc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-09-round-10-pods
 title: Round 10 Pods
 published: '2005-07-09'
 column_slug: event-coverage

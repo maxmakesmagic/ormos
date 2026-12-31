@@ -2,7 +2,6 @@
 id: 7mce8xs3
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-20-a-shards-days-night
 title: A Shards Day's Night
 published: '2008-10-20'
 column_slug: feature

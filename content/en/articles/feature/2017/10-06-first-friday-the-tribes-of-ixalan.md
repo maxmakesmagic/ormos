@@ -2,7 +2,6 @@
 id: amsm1qzf
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-06-first-friday-the-tribes-of-ixalan
 title: 'First Friday: The Tribes of Ixalan'
 published: '2017-10-06'
 column_slug: feature

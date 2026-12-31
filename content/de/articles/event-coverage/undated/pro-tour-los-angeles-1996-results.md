@@ -2,7 +2,6 @@
 id: mqzsh5t3
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/pro-tour-los-angeles-1996-results
 title: Pro Tour-Los Angeles 1996 Results
 published: null
 column_slug: event-coverage

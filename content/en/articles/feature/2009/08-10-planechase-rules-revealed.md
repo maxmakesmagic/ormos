@@ -2,7 +2,6 @@
 id: r41vp1bt
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-10-planechase-rules-revealed
 title: Planechase Rules Revealed
 published: '2009-08-10'
 column_slug: feature

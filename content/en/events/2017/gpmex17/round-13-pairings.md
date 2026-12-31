@@ -2,7 +2,6 @@
 id: 2scm9r06
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-04-09'
 column_slug: null

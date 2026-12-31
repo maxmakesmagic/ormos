@@ -2,7 +2,6 @@
 id: sdv85jkq
 kind: event
 lang: en
-path: /en/events/2016/gpla16/top-100-day-1-players-archetype-breakdown
 title: Top 100 Day 1 Players' Archetype Breakdown
 published: '2016-05-22'
 column_slug: null

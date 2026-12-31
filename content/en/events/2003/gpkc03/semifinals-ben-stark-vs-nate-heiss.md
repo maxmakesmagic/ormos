@@ -2,7 +2,6 @@
 id: demq5dh4
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/semifinals-ben-stark-vs-nate-heiss
 title: 'Semifinals: Ben Stark vs. Nate Heiss'
 published: null
 column_slug: null

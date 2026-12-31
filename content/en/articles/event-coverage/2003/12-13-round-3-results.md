@@ -2,7 +2,6 @@
 id: eda1jcwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-3-results
 title: Round 3 Results
 published: '2003-12-13'
 column_slug: event-coverage

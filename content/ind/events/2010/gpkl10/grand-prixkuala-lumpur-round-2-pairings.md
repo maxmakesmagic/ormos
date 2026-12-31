@@ -2,7 +2,6 @@
 id: s2jr381a
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-2-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 2 Pairings'
 published: '2010-03-13'
 column_slug: null

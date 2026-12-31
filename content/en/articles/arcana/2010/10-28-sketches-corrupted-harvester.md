@@ -2,7 +2,6 @@
 id: wnb7aa8c
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-28-sketches-corrupted-harvester
 title: 'Sketches: Corrupted Harvester'
 published: '2010-10-28'
 column_slug: arcana

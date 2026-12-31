@@ -2,7 +2,6 @@
 id: wy985ey7
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-3-pairings
 title: Round 3 Pairings
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 12mx69cw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-gary-wise-vs-michael-gurney
 title: 'Round 5: Gary Wise vs. Michael Gurney'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9y5tdkpb
 kind: event
 lang: en
-path: /en/events/2009/honolulu09-qualifiers/pro-tourhonolulu-2009-qualifiers
 title: Pro Tour–Honolulu 2009 Qualifiers
 published: '2009-01-05'
 column_slug: null

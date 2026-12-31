@@ -2,7 +2,6 @@
 id: d79pwq0p
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/05-15-seeking-the-way
 title: Seeking the Way
 published: '2015-05-15'
 column_slug: top-decks

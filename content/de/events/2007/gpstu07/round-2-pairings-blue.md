@@ -2,7 +2,6 @@
 id: 9rwacbhg
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-2-pairings-blue
 title: Round 2 Pairings (Blue)
 published: null
 column_slug: null

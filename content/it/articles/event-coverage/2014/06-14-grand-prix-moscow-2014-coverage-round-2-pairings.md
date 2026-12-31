@@ -2,7 +2,6 @@
 id: 4zkcbd73
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-2-pairings
 title: Grand Prix Moscow 2014 Coverage Round 2 Pairings
 published: '2014-06-14'
 column_slug: event-coverage

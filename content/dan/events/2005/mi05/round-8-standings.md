@@ -2,7 +2,6 @@
 id: w87nf1sz
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

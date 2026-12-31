@@ -2,7 +2,6 @@
 id: rf2znkfa
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/04-05-magic-online-cubed
 title: Magic Online Cubed
 published: '2012-04-05'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 37g8tpw4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/10-18-grand-prix-kobe-round-2-results
 title: 'Grand-Prix Kobe: Round 2 Results'
 published: '2008-10-18'
 column_slug: event-coverage

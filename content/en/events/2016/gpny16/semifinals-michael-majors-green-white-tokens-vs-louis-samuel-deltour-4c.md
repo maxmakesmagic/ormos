@@ -2,7 +2,6 @@
 id: vw2cjw9q
 kind: event
 lang: en
-path: /en/events/2016/gpny16/semifinals-michael-majors-green-white-tokens-vs-louis-samuel-deltour-4c
 title: 'Semifinals: Michael Majors (Green-White Tokens) vs. Louis Samuel-Deltour (4C
   Cryptolith)'
 published: '2016-05-08'

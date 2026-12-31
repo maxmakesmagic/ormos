@@ -2,7 +2,6 @@
 id: 8wg9ssk3
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-03-13'
 column_slug: null

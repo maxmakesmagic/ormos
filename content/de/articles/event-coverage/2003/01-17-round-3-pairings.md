@@ -2,7 +2,6 @@
 id: 1h1qwsth
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/01-17-round-3-pairings
 title: Round 3 Pairings
 published: '2003-01-17'
 column_slug: event-coverage

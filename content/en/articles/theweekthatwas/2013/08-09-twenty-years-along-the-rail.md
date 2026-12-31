@@ -2,7 +2,6 @@
 id: 1z9rrnnq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/08-09-twenty-years-along-the-rail
 title: Twenty Years Along the Rail
 published: '2013-08-09'
 column_slug: theweekthatwas

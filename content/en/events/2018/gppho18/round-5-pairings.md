@@ -2,7 +2,6 @@
 id: pbnk38n7
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-03-15'
 column_slug: null

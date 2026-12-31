@@ -2,7 +2,6 @@
 id: ctmyyamb
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-13-results
 title: Grand Prix Seattle Round 13 Results
 published: '2012-03-04'
 column_slug: null

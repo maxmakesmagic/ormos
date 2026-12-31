@@ -2,7 +2,6 @@
 id: pwnkx1pd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-jon-finkel-vs-kai-budde
 title: 'Round 13: Jon Finkel vs. Kai Budde'
 published: '2015-09-02'
 column_slug: event-coverage

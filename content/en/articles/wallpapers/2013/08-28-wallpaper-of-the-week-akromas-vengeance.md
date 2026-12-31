@@ -2,7 +2,6 @@
 id: 1p9racew
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/08-28-wallpaper-of-the-week-akromas-vengeance
 title: 'Wallpaper of the Week: Akroma''s Vengeance'
 published: '2013-08-28'
 column_slug: wallpapers

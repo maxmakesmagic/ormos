@@ -2,7 +2,6 @@
 id: 74rwgrb9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/12-03-junds-one-rule
 title: Jund's One Rule
 published: '2008-12-03'
 column_slug: savortheflavor

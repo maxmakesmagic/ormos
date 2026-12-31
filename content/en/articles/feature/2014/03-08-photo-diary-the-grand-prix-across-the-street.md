@@ -2,7 +2,6 @@
 id: knbzkhmx
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-photo-diary-the-grand-prix-across-the-street
 title: 'PHOTO DIARY: THE GRAND PRIX ACROSS THE STREET'
 published: '2014-03-08'
 column_slug: feature

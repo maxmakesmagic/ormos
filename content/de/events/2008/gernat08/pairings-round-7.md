@@ -2,7 +2,6 @@
 id: yyf76vbm
 kind: event
 lang: de
-path: /de/events/2008/gernat08/pairings-round-7
 title: Pairings Round 7
 published: '2008-08-29'
 column_slug: null

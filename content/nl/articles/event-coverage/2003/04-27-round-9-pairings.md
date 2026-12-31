@@ -2,7 +2,6 @@
 id: 7tm2ms1m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-9-pairings
 title: Round 9 Pairings
 published: '2003-04-27'
 column_slug: event-coverage

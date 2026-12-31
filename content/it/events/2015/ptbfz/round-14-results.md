@@ -2,7 +2,6 @@
 id: hret8bmc
 kind: event
 lang: it
-path: /it/events/2015/ptbfz/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-10-17'
 column_slug: null

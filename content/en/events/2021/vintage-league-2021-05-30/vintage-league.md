@@ -2,7 +2,6 @@
 id: 56fm0cjy
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-05-30/vintage-league
 title: Vintage League
 published: '2021-05-30'
 column_slug: null

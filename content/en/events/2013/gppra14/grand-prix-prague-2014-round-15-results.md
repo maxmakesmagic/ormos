@@ -2,7 +2,6 @@
 id: 9h21hzxp
 kind: event
 lang: en
-path: /en/events/2013/gppra14/grand-prix-prague-2014-round-15-results
 title: Grand Prix Prague 2014 Round 15 Results
 published: '2014-01-12'
 column_slug: null

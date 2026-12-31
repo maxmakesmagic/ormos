@@ -2,7 +2,6 @@
 id: stztk2c0
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-05-29'
 column_slug: null

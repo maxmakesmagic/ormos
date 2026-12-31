@@ -2,7 +2,6 @@
 id: jcbkyh23
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-3-results
 title: Grand Prix Moscow Round 3 Results
 published: '2012-09-15'
 column_slug: null

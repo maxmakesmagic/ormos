@@ -2,7 +2,6 @@
 id: k4czvgfc
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-6-standings
 title: Grand Prix Manila Round 6 Standings
 published: '2012-06-16'
 column_slug: null

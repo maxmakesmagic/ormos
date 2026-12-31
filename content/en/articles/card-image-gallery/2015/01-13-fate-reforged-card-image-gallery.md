@@ -2,7 +2,6 @@
 id: aw4d9m17
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/01-13-fate-reforged-card-image-gallery
 title: Fate Reforged Card Image Gallery
 published: '2015-01-13'
 column_slug: card-image-gallery

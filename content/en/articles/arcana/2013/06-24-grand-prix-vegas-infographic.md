@@ -2,7 +2,6 @@
 id: cvymbtg0
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-24-grand-prix-vegas-infographic
 title: Grand Prix Vegas Infographic
 published: '2013-06-24'
 column_slug: arcana

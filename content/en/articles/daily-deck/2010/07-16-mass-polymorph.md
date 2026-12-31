@@ -2,7 +2,6 @@
 id: 5ehbafpf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-16-mass-polymorph
 title: Mass Polymorph
 published: '2010-07-16'
 column_slug: daily-deck

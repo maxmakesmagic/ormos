@@ -2,7 +2,6 @@
 id: 3brybeeb
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/pro-tour-osaka-masters-photos
 title: Pro Tour Osaka Masters Photos
 published: null
 column_slug: null

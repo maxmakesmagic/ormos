@@ -2,7 +2,6 @@
 id: f2cz6x0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-video-deck-tech-blue-white-control-with-alexander-hayne-2
 title: 'Video Deck Tech: Blue-white Control with Alexander Hayne'
 published: '2012-05-12'
 column_slug: event-coverage

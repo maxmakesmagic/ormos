@@ -2,7 +2,6 @@
 id: ec4cdbwh
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-3-pairings
 title: Grand Prix Columbus Round 3 Pairings
 published: '2012-07-21'
 column_slug: null

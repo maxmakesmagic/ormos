@@ -2,7 +2,6 @@
 id: dtnx6434
 kind: event
 lang: en
-path: /en/events/2002/gprei02/2002-grand-prix-reims-top-8-decks
 title: 2002 Grand Prix Reims Top 8 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ngsn5mbz
 kind: article
 lang: en
-path: /en/articles/announcements/2022/02-09-oracle-changes
 title: Oracle Changes
 published: '2022-02-09'
 column_slug: announcements

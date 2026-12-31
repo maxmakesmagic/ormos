@@ -2,7 +2,6 @@
 id: st8zcvew
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/grandiose-grand-prix-artistry
 title: Grandiose Grand Prix Artistry
 published: '2015-11-07'
 column_slug: null

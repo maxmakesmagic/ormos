@@ -2,7 +2,6 @@
 id: 4pxrrb9d
 kind: event
 lang: en
-path: /en/events/2004/frnat04/live-coverage-of-2004-france-nationals-5
 title: Live Coverage of 2004 France Nationals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wczm2t7r
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-17-standings
 title: Round 17 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7h3bjy93
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/pro-tour-nice-final-standings
 title: Pro Tour Nice Final Standings
 published: null
 column_slug: null

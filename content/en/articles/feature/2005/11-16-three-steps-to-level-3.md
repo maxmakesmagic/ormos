@@ -2,7 +2,6 @@
 id: mbvgak6d
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-16-three-steps-to-level-3
 title: Three Steps to Level 3
 published: '2005-11-16'
 column_slug: feature

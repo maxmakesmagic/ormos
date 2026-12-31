@@ -2,7 +2,6 @@
 id: hkwpw9cp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-draft-2-thomas-preyer-and-alex-shvartsman
 title: 'Draft 2: Thomas Preyer and Alex Shvartsman'
 published: '2003-04-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bxvpkswc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/11-21-interlude-the-budget-selesnya-conclave
 title: 'Interlude: The Budget Selesnya Conclave'
 published: '2005-11-21'
 column_slug: buildingonabudget

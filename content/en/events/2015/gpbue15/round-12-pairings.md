@@ -2,7 +2,6 @@
 id: 6h0b9gzb
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-06-28'
 column_slug: null

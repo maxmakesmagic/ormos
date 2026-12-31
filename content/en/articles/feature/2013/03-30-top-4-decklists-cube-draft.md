@@ -2,7 +2,6 @@
 id: ckanye4t
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-30-top-4-decklists-cube-draft
 title: TOP 4 DECKLISTS (CUBE DRAFT)
 published: '2013-03-30'
 column_slug: feature

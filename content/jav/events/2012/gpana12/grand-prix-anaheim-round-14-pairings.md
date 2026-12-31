@@ -2,7 +2,6 @@
 id: kv2mq2cn
 kind: event
 lang: jav
-path: /jav/events/2012/gpana12/grand-prix-anaheim-round-14-pairings
 title: Grand Prix Anaheim Round 14 Pairings
 published: '2012-05-27'
 column_slug: null

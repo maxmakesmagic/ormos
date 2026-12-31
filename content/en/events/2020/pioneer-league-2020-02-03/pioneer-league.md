@@ -2,7 +2,6 @@
 id: egtn2wvk
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-02-03/pioneer-league
 title: Pioneer League
 published: '2020-02-03'
 column_slug: null

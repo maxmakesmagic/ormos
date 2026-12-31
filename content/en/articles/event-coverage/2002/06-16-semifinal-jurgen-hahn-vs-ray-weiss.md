@@ -2,7 +2,6 @@
 id: jxwwa110
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-semifinal-jurgen-hahn-vs-ray-weiss
 title: 'Semifinal: Jürgen Hahn vs. Ray Weiss'
 published: '2002-06-16'
 column_slug: event-coverage

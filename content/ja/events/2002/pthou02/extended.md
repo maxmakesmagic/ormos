@@ -2,7 +2,6 @@
 id: 3dfg48wd
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/extended
 title: 新しいExtendedの世界へようこそ!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2v97mpqg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-12-finding-some-inspiration
 title: Finding Some Inspiration
 published: '2014-03-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: yvqqpv9e
 kind: event
 lang: en
-path: /en/events/2012/wmc12/deck-tech-top-8-team-constructed-decks
 title: 'Deck Tech: Top 8 Team Constructed Decks'
 published: '2012-08-18'
 column_slug: null

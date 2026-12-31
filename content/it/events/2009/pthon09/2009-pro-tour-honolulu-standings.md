@@ -2,7 +2,6 @@
 id: e5y4g9g9
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tour-honolulu-standings
 title: '2009 Pro Tour Honolulu: Standings'
 published: '2009-06-06'
 column_slug: null

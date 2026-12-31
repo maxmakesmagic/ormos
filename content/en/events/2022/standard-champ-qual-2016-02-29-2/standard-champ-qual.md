@@ -2,7 +2,6 @@
 id: a2880kmz
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2016-02-29-2/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-29'
 column_slug: null

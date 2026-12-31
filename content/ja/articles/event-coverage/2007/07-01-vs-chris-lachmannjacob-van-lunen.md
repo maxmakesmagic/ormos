@@ -2,7 +2,6 @@
 id: ffgnshaz
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/07-01-vs-chris-lachmannjacob-van-lunen
 title: '準決勝: 高橋優太・山本賢太郎 vs Chris Lachmann・Jacob van Lunen'
 published: '2007-07-01'
 column_slug: event-coverage

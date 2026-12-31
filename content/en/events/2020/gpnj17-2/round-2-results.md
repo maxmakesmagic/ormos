@@ -2,7 +2,6 @@
 id: j9pyp6n7
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-12-16'
 column_slug: null

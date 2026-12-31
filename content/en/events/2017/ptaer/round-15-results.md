@@ -2,7 +2,6 @@
 id: vj1prm61
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: abcdrvzy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/07-11-reductio-ad-absurdum
 title: Reductio Ad Absurdum
 published: '2007-07-11'
 column_slug: houseofcards

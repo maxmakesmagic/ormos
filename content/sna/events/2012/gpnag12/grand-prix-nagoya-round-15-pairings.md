@@ -2,7 +2,6 @@
 id: 0fafcrdg
 kind: event
 lang: sna
-path: /sna/events/2012/gpnag12/grand-prix-nagoya-round-15-pairings
 title: Grand Prix Nagoya Round 15 Pairings
 published: '2012-12-09'
 column_slug: null

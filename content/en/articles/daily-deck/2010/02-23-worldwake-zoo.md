@@ -2,7 +2,6 @@
 id: ktptjq53
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-23-worldwake-zoo
 title: Worldwake Zoo
 published: '2010-02-23'
 column_slug: daily-deck

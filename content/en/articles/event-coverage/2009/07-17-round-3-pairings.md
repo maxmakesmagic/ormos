@@ -2,7 +2,6 @@
 id: 8bkeyn56
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-3-pairings
 title: Round 3 Pairings
 published: '2009-07-17'
 column_slug: event-coverage

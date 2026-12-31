@@ -2,7 +2,6 @@
 id: 83ck12mh
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/10-04-2019-schedules-pro-tour-qualifying-and-magicfest
 title: 2019 Schedules, Pro Tour Qualifying, and MagicFest
 published: '2018-10-04'
 column_slug: competitive-gaming

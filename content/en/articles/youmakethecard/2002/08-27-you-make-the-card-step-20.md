@@ -2,7 +2,6 @@
 id: 1ffk28rr
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/08-27-you-make-the-card-step-20
 title: You Make The Card - Step 20
 published: '2002-08-27'
 column_slug: youmakethecard

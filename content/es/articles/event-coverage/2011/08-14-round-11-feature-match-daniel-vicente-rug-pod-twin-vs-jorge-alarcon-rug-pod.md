@@ -2,7 +2,6 @@
 id: 07b07cwk
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-14-round-11-feature-match-daniel-vicente-rug-pod-twin-vs-jorge-alarcon-rug-pod
 title: 'Round 11: Feature Match - Daniel Vicente (RUG Pod-Twin) vs. Jorge Alarcón
   (RUG Pod)'
 published: '2011-08-14'

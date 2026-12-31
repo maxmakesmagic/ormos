@@ -2,7 +2,6 @@
 id: z8ppsamv
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-07-31'
 column_slug: null

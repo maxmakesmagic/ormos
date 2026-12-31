@@ -2,7 +2,6 @@
 id: etypjq1r
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-03-paul-mackinnon-canada-nationals-11
 title: Paul MacKinnon, Canada Nationals '11
 published: '2014-12-03'
 column_slug: decks

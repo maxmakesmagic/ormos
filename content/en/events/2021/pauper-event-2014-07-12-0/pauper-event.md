@@ -2,7 +2,6 @@
 id: pam7mvv3
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-12-0/pauper-event
 title: Pauper Event
 published: '2014-07-12'
 column_slug: null

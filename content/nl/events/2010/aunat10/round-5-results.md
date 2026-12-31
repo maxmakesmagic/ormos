@@ -2,7 +2,6 @@
 id: dgdvjh5w
 kind: event
 lang: nl
-path: /nl/events/2010/aunat10/round-5-results
 title: Round 5 Results
 published: '2010-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9adsnhs9
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-10-standings
 title: Round 10 Standings
 published: '2018-05-04'
 column_slug: null

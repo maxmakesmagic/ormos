@@ -2,7 +2,6 @@
 id: cda2hhbp
 kind: event
 lang: en
-path: /en/events/2020/gpsin17/day-one-highlights-of-grand-prix-singapore
 title: Day One Highlights of Grand Prix Singapore
 published: '2017-12-16'
 column_slug: null

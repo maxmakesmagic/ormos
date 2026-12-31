@@ -2,7 +2,6 @@
 id: 669jdrrx
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-13-6-reid-duke-red-white-vehicles-vs-kenji-tsumura-black-green-delirium
 title: 'Round 13: [6] Reid Duke (Red-White Vehicles) vs. Kenji Tsumura (Black-Green
   Delirium)'
 published: '2016-10-15'

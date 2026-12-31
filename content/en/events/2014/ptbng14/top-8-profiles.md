@@ -2,7 +2,6 @@
 id: dx5dc8wa
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/top-8-profiles
 title: Top 8 Profiles
 published: '2014-02-22'
 column_slug: null

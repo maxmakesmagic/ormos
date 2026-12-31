@@ -2,7 +2,6 @@
 id: cqr1xbpt
 kind: article
 lang: en
-path: /en/articles/decks/2015/07-05-martin-eric-gauthier
 title: Martin-Eric Gauthier
 published: '2015-07-05'
 column_slug: decks

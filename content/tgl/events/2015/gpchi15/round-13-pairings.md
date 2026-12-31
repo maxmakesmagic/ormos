@@ -2,7 +2,6 @@
 id: 790dg5mf
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-05-31'
 column_slug: null

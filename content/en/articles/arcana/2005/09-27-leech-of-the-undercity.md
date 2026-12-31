@@ -2,7 +2,6 @@
 id: rp9p5cj3
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-27-leech-of-the-undercity
 title: Leech of the Undercity
 published: '2005-09-27'
 column_slug: arcana

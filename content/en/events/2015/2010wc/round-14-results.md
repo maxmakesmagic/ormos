@@ -2,7 +2,6 @@
 id: 14e8gv4s
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-14-results
 title: Round 14 Results
 published: '2010-12-11'
 column_slug: null

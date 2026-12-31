@@ -2,7 +2,6 @@
 id: jt7409xe
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-05-tome-or-tomb
 title: Tome... or Tomb?
 published: '2002-03-05'
 column_slug: arcana

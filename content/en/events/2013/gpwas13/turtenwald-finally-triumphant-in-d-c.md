@@ -2,7 +2,6 @@
 id: 00jaercb
 kind: event
 lang: en
-path: /en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c
 title: Turtenwald Finally Triumphant in D.C.
 published: '2013-11-17'
 column_slug: null

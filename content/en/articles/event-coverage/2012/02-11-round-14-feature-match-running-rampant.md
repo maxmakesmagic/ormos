@@ -2,7 +2,6 @@
 id: czqbedpt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-round-14-feature-match-running-rampant
 title: 'Round 14 Feature Match: Running Rampant'
 published: '2012-02-11'
 column_slug: event-coverage

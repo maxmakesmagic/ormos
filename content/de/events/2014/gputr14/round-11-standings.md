@@ -2,7 +2,6 @@
 id: h04j81jc
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3z8jeq01
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/11-12-fishing-for-the-one-that-got-away
 title: Fishing For The One That Got Away
 published: '2010-11-12'
 column_slug: theweekthatwas

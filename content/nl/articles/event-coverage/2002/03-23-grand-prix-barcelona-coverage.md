@@ -2,7 +2,6 @@
 id: 2515ahjr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage
 title: Grand Prix Barcelona Coverage
 published: '2002-03-23'
 column_slug: event-coverage

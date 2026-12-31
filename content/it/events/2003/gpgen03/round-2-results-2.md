@@ -2,7 +2,6 @@
 id: xqjwbzxp
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-2-results-2
 title: Round 2 Results
 published: null
 column_slug: null

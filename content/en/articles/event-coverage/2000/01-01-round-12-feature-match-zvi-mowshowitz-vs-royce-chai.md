@@ -2,7 +2,6 @@
 id: b9x4f5jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-zvi-mowshowitz-vs-royce-chai
 title: 'Round 12 Feature Match: Zvi Mowshowitz vs. Royce Chai'
 published: '2000-01-01'
 column_slug: event-coverage

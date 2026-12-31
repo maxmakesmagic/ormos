@@ -2,7 +2,6 @@
 id: rr34nnw0
 kind: event
 lang: en
-path: /en/events/2017/gpcop/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-05-28'
 column_slug: null

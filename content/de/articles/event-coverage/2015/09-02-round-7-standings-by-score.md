@@ -2,7 +2,6 @@
 id: 6hzk1zmr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-7-standings-by-score
 title: Round 7 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pxmb77jz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-draft-4-usa-vs-france
 title: 'Team Draft 4: USA vs. France'
 published: '2000-01-01'
 column_slug: event-coverage

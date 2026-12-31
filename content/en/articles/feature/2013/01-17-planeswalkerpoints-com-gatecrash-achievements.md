@@ -2,7 +2,6 @@
 id: 2jsp3e6n
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-17-planeswalkerpoints-com-gatecrash-achievements
 title: PlaneswalkerPoints.com Gatecrash Achievements
 published: '2013-01-17'
 column_slug: feature

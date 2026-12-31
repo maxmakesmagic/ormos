@@ -2,7 +2,6 @@
 id: zkyjge7k
 kind: deck
 lang: en
-path: /en/decks/mol408919-zkyjge7k
 title: Magic Online Premier Event Top 8 Decklists (mol408919)
 published: null
 event_code: null

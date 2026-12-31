@@ -2,7 +2,6 @@
 id: rpanh09a
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-antiquities
 title: Antiquities
 published: '2008-08-11'
 column_slug: feature

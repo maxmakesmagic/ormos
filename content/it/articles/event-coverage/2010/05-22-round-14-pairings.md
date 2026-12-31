@@ -2,7 +2,6 @@
 id: pnrbn8ew
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-22-round-14-pairings
 title: Round 14 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

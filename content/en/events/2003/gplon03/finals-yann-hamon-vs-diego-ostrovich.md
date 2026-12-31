@@ -2,7 +2,6 @@
 id: 4qpdypv5
 kind: event
 lang: en
-path: /en/events/2003/gplon03/finals-yann-hamon-vs-diego-ostrovich
 title: 'Finals: Yann Hamon vs. Diego Ostrovich'
 published: null
 column_slug: null

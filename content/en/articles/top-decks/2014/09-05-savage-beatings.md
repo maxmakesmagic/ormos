@@ -2,7 +2,6 @@
 id: 5cp47nvw
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/09-05-savage-beatings
 title: Savage Beatings
 published: '2014-09-05'
 column_slug: top-decks

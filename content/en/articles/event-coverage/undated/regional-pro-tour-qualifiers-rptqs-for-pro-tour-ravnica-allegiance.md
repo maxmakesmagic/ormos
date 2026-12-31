@@ -2,7 +2,6 @@
 id: 1ma1tht7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-ravnica-allegiance
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Ravnica Allegiance
 published: null
 column_slug: event-coverage

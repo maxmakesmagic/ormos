@@ -2,7 +2,6 @@
 id: 4agq3dc5
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-05-07'
 column_slug: null

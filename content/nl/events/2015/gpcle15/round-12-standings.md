@@ -2,7 +2,6 @@
 id: 7jj299gk
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-03-16'
 column_slug: null

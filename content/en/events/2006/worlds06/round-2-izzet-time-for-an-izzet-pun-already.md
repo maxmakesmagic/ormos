@@ -2,7 +2,6 @@
 id: tts9c86e
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-2-izzet-time-for-an-izzet-pun-already
 title: 'Round 2: Izzet Time for an Izzet Pun Already?'
 published: null
 column_slug: null

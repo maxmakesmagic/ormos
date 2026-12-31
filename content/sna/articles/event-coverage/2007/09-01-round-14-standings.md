@@ -2,7 +2,6 @@
 id: c7ncvae5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-14-standings
 title: Round 14 Standings
 published: '2007-09-01'
 column_slug: event-coverage

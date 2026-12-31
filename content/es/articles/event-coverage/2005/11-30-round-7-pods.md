@@ -2,7 +2,6 @@
 id: sykszfx6
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-30-round-7-pods
 title: Round 7 Pods
 published: '2005-11-30'
 column_slug: event-coverage

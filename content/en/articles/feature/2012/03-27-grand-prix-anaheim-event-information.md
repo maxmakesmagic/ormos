@@ -2,7 +2,6 @@
 id: p7y1knw2
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-27-grand-prix-anaheim-event-information
 title: Grand Prix Anaheim Event Information
 published: '2012-03-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: veem9vaa
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-26-you-decide
 title: You Decide!
 published: '2004-10-26'
 column_slug: feature

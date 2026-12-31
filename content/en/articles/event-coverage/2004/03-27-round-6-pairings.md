@@ -2,7 +2,6 @@
 id: nreay7y5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-6-pairings
 title: Round 6 Pairings
 published: '2004-03-27'
 column_slug: event-coverage

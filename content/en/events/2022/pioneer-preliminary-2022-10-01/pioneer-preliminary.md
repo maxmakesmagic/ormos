@@ -2,7 +2,6 @@
 id: qg35atkt
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-10-01/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-10-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e4459wyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-trial-josh-bennett-vs-john-friggin-rizzo
 title: 'Grand Prix Trial: Josh Bennett vs. John "Friggin" Rizzo'
 published: '2000-01-01'
 column_slug: event-coverage

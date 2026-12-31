@@ -2,7 +2,6 @@
 id: 035smm7p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/10-30-common-comments
 title: Common Comments
 published: '2009-10-30'
 column_slug: latestdevelopments

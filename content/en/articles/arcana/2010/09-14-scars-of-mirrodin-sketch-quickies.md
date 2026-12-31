@@ -2,7 +2,6 @@
 id: nekhyam6
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-14-scars-of-mirrodin-sketch-quickies
 title: Scars of Mirrodin Sketch Quickies
 published: '2010-09-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wf4x75k7
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/round-11-results
 title: 'Round 11: Results'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5rk5ny4f
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-26-lexicon-ice-age-alliances-edition
 title: 'Lexicon: Ice Age/Alliances Edition'
 published: '2006-06-26'
 column_slug: arcana

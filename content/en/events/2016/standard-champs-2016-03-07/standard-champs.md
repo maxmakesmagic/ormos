@@ -2,7 +2,6 @@
 id: f74cnaeg
 kind: event
 lang: en
-path: /en/events/2016/standard-champs-2016-03-07/standard-champs
 title: Standard Champs
 published: '2016-03-07'
 column_slug: null

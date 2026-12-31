@@ -2,7 +2,6 @@
 id: gfjg9x1m
 kind: deck
 lang: en
-path: /en/decks/mol496234-gfjg9x1m
 title: Magic Online Premier Event Top 8 Decklists (mol496234)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 905hjmte
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/active-players-round-2
 title: 'Active Players: Round 2'
 published: null
 column_slug: event-coverage

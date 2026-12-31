@@ -2,7 +2,6 @@
 id: 0s61h05e
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

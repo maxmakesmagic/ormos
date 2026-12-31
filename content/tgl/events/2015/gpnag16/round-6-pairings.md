@@ -2,7 +2,6 @@
 id: b0mfgqvc
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-01-30'
 column_slug: null

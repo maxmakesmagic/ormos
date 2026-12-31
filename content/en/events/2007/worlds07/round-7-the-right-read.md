@@ -2,7 +2,6 @@
 id: vecdfpep
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-7-the-right-read
 title: 'Round 7: The Right Read'
 published: null
 column_slug: null

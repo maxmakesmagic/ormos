@@ -2,7 +2,6 @@
 id: xtbac4zh
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-7-nobuaki-shikata-vs-satoshi-nakamura
 title: 'Round 7: Nobuaki Shikata vs. Satoshi Nakamura'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: agrb5bvv
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/07-30-decks-of-the-week-7-30-2009
 title: 'Decks of the Week: 7/30/2009'
 published: '2009-07-30'
 column_slug: decks-of-the-week

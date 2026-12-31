@@ -2,7 +2,6 @@
 id: 7xcz4118
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-2-pairings
 title: 'Grand Prix Kitakyushu 2009: Round 2 Pairings'
 published: '2009-10-24'
 column_slug: null

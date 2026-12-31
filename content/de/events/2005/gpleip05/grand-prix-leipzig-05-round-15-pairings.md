@@ -2,7 +2,6 @@
 id: 0nch181e
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-15-pairings
 title: Grand Prix Leipzig 05 - Round 15 Pairings
 published: null
 column_slug: null

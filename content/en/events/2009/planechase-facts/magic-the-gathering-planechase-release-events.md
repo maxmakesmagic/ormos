@@ -2,7 +2,6 @@
 id: tqersxkj
 kind: event
 lang: en
-path: /en/events/2009/planechase-facts/magic-the-gathering-planechase-release-events
 title: 'Magic: The Gathering Planechase Release Events'
 published: '2009-08-13'
 column_slug: null

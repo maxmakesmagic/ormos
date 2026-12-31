@@ -2,7 +2,6 @@
 id: 16pmmg73
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-4-pairings
 title: Grand Prix San Jose Round 4 Pairings
 published: '2012-10-13'
 column_slug: null

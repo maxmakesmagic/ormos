@@ -2,7 +2,6 @@
 id: gpkbhg2m
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2017-06-13/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-06-13'
 column_slug: null

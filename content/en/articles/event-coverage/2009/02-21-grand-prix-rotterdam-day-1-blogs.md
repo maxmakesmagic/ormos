@@ -2,7 +2,6 @@
 id: mtfsb1f4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-day-1-blogs
 title: 'Grand-Prix Rotterdam: Day 1 Blogs'
 published: '2009-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eh7psvs7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2000/01-01-ein-kurzer-blick-auf-den-grand-prix-wien
 title: Ein kurzer Blick auf den Grand Prix Wien
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ghnn8gx1
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-12-standings
 title: Grand Prix Detroit 05 - Round 12 Standings
 published: null
 column_slug: null

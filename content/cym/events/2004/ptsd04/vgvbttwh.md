@@ -2,7 +2,6 @@
 id: vgvbttwh
 kind: event
 lang: cym
-path: /cym/events/2004/ptsd04/vgvbttwh
 title: Untitled document
 published: null
 column_slug: null

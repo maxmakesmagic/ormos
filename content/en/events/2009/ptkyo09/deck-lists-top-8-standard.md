@@ -2,7 +2,6 @@
 id: dyqec0yz
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/deck-lists-top-8-standard
 title: 'Deck Lists: Top 8 Standard'
 published: '2009-02-28'
 column_slug: null

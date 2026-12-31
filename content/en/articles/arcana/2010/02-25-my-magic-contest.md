@@ -2,7 +2,6 @@
 id: wk2e5efc
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-25-my-magic-contest
 title: My Magic Contest
 published: '2010-02-25'
 column_slug: arcana

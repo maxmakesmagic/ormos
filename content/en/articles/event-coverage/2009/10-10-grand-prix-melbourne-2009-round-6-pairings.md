@@ -2,7 +2,6 @@
 id: hmr8mb3c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-10-grand-prix-melbourne-2009-round-6-pairings
 title: 'Grand Prix Melbourne 2009: Round 6 Pairings'
 published: '2009-10-10'
 column_slug: event-coverage

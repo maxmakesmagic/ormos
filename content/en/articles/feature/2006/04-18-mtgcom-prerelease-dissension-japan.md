@@ -2,7 +2,6 @@
 id: 28q958h4
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-18-mtgcom-prerelease-dissension-japan
 title: mtgcom_prerelease_dissension-japan
 published: '2006-04-18'
 column_slug: feature

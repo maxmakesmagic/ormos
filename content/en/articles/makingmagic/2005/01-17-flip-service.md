@@ -2,7 +2,6 @@
 id: tykwjrpd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/01-17-flip-service
 title: Flip Service
 published: '2005-01-17'
 column_slug: makingmagic

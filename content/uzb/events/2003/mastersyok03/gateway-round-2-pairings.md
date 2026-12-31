@@ -2,7 +2,6 @@
 id: m6e7dsct
 kind: event
 lang: uzb
-path: /uzb/events/2003/mastersyok03/gateway-round-2-pairings
 title: Gateway Round 2 Pairings
 published: null
 column_slug: null

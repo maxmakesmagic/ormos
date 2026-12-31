@@ -2,7 +2,6 @@
 id: ym0gqyvd
 kind: event
 lang: slv
-path: /slv/events/2018/gpden18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

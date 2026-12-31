@@ -2,7 +2,6 @@
 id: ep6wd6bs
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-one-round-1-results
 title: STAGE ONE ROUND 1 RESULTS
 published: '2017-12-02'
 column_slug: null

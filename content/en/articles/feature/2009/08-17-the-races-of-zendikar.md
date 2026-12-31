@@ -2,7 +2,6 @@
 id: 0n19t73z
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-17-the-races-of-zendikar
 title: The Races of Zendikar
 published: '2009-08-17'
 column_slug: feature

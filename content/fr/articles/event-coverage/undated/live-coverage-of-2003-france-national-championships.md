@@ -2,7 +2,6 @@
 id: f6askdna
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/live-coverage-of-2003-france-national-championships
 title: Live Coverage of 2003 France National Championships
 published: null
 column_slug: event-coverage

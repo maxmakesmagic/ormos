@@ -2,7 +2,6 @@
 id: 298zaba9
 kind: event
 lang: en
-path: /en/events/2020/gplyo17/top-4-teams-of-grand-prix-lyon-2017
 title: Top 4 Teams of Grand Prix Lyon 2017
 published: '2017-11-26'
 column_slug: null

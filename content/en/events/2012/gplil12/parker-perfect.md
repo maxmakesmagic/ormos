@@ -2,7 +2,6 @@
 id: j0cjmb3k
 kind: event
 lang: en
-path: /en/events/2012/gplil12/parker-perfect
 title: Parker Perfect!
 published: '2012-03-04'
 column_slug: null

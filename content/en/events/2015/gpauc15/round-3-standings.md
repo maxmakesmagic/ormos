@@ -2,7 +2,6 @@
 id: 6z706r91
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-03-13'
 column_slug: null

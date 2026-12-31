@@ -2,7 +2,6 @@
 id: 3y35jwtd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-1-results
 title: Grand Prix Detroit 05 - Round 1 Results
 published: '2005-04-23'
 column_slug: event-coverage

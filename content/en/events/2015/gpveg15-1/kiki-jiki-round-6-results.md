@@ -2,7 +2,6 @@
 id: m1aaqb5b
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-6-results
 title: KIKI-JIKI ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

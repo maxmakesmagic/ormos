@@ -2,7 +2,6 @@
 id: 0ta3j03q
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-2-results-blue-bracket
 title: 'Round 2: Results (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

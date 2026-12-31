@@ -2,7 +2,6 @@
 id: 6awyxt49
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/04-06-transcending-the-impasse
 title: Transcending the Impasse
 published: '2010-04-06'
 column_slug: seriousfun

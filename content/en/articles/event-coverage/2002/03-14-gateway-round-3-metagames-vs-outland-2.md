@@ -2,7 +2,6 @@
 id: 1k5r8jaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-gateway-round-3-metagames-vs-outland-2
 title: 'Gateway Round 3: Metagames vs. Outland 2'
 published: '2002-03-14'
 column_slug: event-coverage

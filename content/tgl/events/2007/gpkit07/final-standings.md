@@ -2,7 +2,6 @@
 id: cqb6ppse
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/final-standings
 title: Final Standings
 published: null
 column_slug: null

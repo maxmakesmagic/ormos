@@ -2,7 +2,6 @@
 id: a1q3frfx
 kind: event
 lang: de
-path: /de/events/2003/gpno03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

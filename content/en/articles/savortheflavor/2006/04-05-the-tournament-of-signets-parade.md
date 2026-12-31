@@ -2,7 +2,6 @@
 id: 70mpdaew
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/04-05-the-tournament-of-signets-parade
 title: The Tournament of Signets Parade
 published: '2006-04-05'
 column_slug: savortheflavor

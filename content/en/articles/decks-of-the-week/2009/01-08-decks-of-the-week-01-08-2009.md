@@ -2,7 +2,6 @@
 id: zdnvm62g
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/01-08-decks-of-the-week-01-08-2009
 title: 'Decks of the Week: 01/08/2009'
 published: '2009-01-08'
 column_slug: decks-of-the-week

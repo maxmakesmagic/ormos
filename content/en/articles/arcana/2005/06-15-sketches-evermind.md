@@ -2,7 +2,6 @@
 id: 33tep7mp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-15-sketches-evermind
 title: 'Sketches: Evermind'
 published: '2005-06-15'
 column_slug: arcana

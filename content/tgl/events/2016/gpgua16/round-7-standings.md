@@ -2,7 +2,6 @@
 id: 96s7e0jw
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-08-22'
 column_slug: null

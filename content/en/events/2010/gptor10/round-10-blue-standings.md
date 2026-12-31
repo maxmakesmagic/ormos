@@ -2,7 +2,6 @@
 id: mg2nnxf6
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-10-blue-standings
 title: Round 10 Blue Standings
 published: '2010-10-23'
 column_slug: null

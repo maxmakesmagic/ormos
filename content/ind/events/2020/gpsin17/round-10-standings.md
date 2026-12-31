@@ -2,7 +2,6 @@
 id: tr5jnge7
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-12-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 110zsgbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-11-the-divinyls
 title: 'Round 11: The Divinyls'
 published: '2007-07-28'
 column_slug: event-coverage

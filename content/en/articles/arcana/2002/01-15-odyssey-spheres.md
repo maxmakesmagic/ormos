@@ -2,7 +2,6 @@
 id: amkywma1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-15-odyssey-spheres
 title: Odyssey Spheres
 published: '2002-01-15'
 column_slug: arcana

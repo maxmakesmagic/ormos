@@ -2,7 +2,6 @@
 id: 04mef4az
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dgcnkntq
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

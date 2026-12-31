@@ -2,7 +2,6 @@
 id: hrj4dxfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-bob-maher-jr-vs-brett-shears
 title: 'Round 13: Bob Maher, Jr. vs. Brett Shears'
 published: '2000-01-01'
 column_slug: event-coverage

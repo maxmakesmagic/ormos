@@ -2,7 +2,6 @@
 id: fhq28vq0
 kind: event
 lang: it
-path: /it/events/2004/gpmad04/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

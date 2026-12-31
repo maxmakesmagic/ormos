@@ -2,7 +2,6 @@
 id: q7rc3f0h
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/round-seven-feature-match
 title: 'Round Seven Feature Match:'
 published: null
 column_slug: null

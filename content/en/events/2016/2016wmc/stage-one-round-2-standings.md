@@ -2,7 +2,6 @@
 id: d3ymg1cv
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-one-round-2-standings
 title: STAGE ONE ROUND 2 STANDINGS
 published: '2016-11-19'
 column_slug: null

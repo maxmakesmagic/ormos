@@ -2,7 +2,6 @@
 id: kp3vd7y7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-18-finding-the-one-part-1
 title: Finding the One, Part 1
 published: '2013-11-18'
 column_slug: makingmagic

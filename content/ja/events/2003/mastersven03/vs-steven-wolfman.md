@@ -2,7 +2,6 @@
 id: ttsc26t6
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/vs-steven-wolfman
 title: '決勝: 森勝洋 vs. Steven Wolfman'
 published: null
 column_slug: null

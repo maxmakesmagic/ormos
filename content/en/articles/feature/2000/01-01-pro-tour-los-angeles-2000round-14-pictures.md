@@ -2,7 +2,6 @@
 id: zxsq98qs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000round-14-pictures
 title: Pro Tour-Los Angeles 2000Round 14 Pictures
 published: '2000-01-01'
 column_slug: feature

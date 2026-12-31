@@ -2,7 +2,6 @@
 id: 4g9xgz03
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-13-rise-of-the-eldrazi-intro-pack-decklists
 title: Rise of the Eldrazi Intro Pack Decklists
 published: '2010-04-13'
 column_slug: arcana

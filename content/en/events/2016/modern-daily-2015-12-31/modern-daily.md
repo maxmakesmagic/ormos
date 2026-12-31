@@ -2,7 +2,6 @@
 id: e2br4hzt
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2015-12-31/modern-daily
 title: Modern Daily
 published: '2015-12-31'
 column_slug: null

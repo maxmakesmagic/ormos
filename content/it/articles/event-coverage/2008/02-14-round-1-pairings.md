@@ -2,7 +2,6 @@
 id: rnr88y3s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-14-round-1-pairings
 title: Round 1 Pairings
 published: '2008-02-14'
 column_slug: event-coverage

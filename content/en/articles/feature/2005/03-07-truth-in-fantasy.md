@@ -2,7 +2,6 @@
 id: 6s3hef0s
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-07-truth-in-fantasy
 title: Truth in Fantasy
 published: '2005-03-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jv296arp
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-01-16-0/legacy-daily
 title: Legacy Daily
 published: '2015-01-16'
 column_slug: null

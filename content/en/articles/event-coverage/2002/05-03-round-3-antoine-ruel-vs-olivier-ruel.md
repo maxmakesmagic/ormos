@@ -2,7 +2,6 @@
 id: j474vgjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-3-antoine-ruel-vs-olivier-ruel
 title: 'Round 3: Antoine Ruel vs. Olivier Ruel'
 published: '2002-05-03'
 column_slug: event-coverage

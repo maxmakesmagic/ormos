@@ -2,7 +2,6 @@
 id: 06tnt5d7
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-24-wallpaper-of-the-week-kiki-jiki-mirror-breaker
 title: 'Wallpaper of the Week: Kiki-Jiki, Mirror Breaker'
 published: '2004-09-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zdtfrqwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-3-toshiki-tsukamoto-vs-takayuki-nagaoka
 title: 'Feature Match Round 3: Toshiki Tsukamoto vs. Takayuki Nagaoka'
 published: '2015-12-16'
 column_slug: event-coverage

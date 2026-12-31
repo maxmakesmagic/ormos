@@ -2,7 +2,6 @@
 id: e85c9654
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/27-the-more-the-merrier
 title: 'The More, the Merrier: Multiplayer Magic Breaks out of the Box'
 published: '1998'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: zzdwqwr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-16-raphael-levy-vs-john-larkin
 title: 'Round 16: Raphael Levy vs. John Larkin'
 published: '2002-08-16'
 column_slug: event-coverage

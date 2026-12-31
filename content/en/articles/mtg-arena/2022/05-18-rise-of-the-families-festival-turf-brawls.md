@@ -2,7 +2,6 @@
 id: cedfyj9s
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/05-18-rise-of-the-families-festival-turf-brawls
 title: 'Rise of the Families Festival: Turf Brawls!'
 published: '2022-05-18'
 column_slug: mtg-arena

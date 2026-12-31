@@ -2,7 +2,6 @@
 id: hw6yzc0v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-13-announcing-gvyjthqxgr
 title: Announcing GVYJTHQXGR
 published: '2014-02-13'
 column_slug: daily-deck

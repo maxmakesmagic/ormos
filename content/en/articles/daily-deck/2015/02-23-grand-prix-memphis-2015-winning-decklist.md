@@ -2,7 +2,6 @@
 id: 6m0843nw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-23-grand-prix-memphis-2015-winning-decklist
 title: GRAND PRIX MEMPHIS 2015 WINNING DECKLIST
 published: '2015-02-23'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gs93s2ev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-results-by-team
 title: Round 12 Results (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

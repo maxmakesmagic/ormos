@@ -2,7 +2,6 @@
 id: gjddq9e7
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-6-results-2
 title: ROUND 6 RESULTS
 published: '2015-06-20'
 column_slug: null

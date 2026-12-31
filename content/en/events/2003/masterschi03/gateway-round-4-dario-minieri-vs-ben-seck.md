@@ -2,7 +2,6 @@
 id: sgabwqk1
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-round-4-dario-minieri-vs-ben-seck
 title: 'Gateway Round 4: Dario Minieri vs. Ben Seck'
 published: null
 column_slug: null

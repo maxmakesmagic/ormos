@@ -2,7 +2,6 @@
 id: kwnw4hfm
 kind: article
 lang: en
-path: /en/articles/announcements/2022/04-19-magic-the-gathering-pricing-update
 title: 'Magic: The Gathering Pricing Update'
 published: '2022-04-19'
 column_slug: announcements

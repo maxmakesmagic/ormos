@@ -2,7 +2,6 @@
 id: ek20ybkp
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-12-standings
 title: Grand Prix Singapore Round 12 Standings
 published: '2013-01-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k8b4d0g0
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/quarterfinals-tobias-henke-vs-xuan-phi-nguyen
 title: 'Quarterfinals: Tobias Henke vs. Xuan-Phi Nguyen'
 published: null
 column_slug: null

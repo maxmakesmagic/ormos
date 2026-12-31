@@ -2,7 +2,6 @@
 id: tzsb6e2f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-08-round-1-pairings
 title: Round 1 Pairings
 published: '2002-11-08'
 column_slug: event-coverage

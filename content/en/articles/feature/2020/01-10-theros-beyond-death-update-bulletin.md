@@ -2,7 +2,6 @@
 id: 8jva9m5b
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-10-theros-beyond-death-update-bulletin
 title: Theros Beyond Death Update Bulletin
 published: '2020-01-10'
 column_slug: feature

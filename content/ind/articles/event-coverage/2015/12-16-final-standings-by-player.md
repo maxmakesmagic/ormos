@@ -2,7 +2,6 @@
 id: xwcpm32m
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-final-standings-by-player
 title: Final Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

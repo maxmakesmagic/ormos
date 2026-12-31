@@ -2,7 +2,6 @@
 id: 0694hmpt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/05-16-round-6-results
 title: Round 6 Results
 published: '2018-05-16'
 column_slug: event-coverage

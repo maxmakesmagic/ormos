@@ -2,7 +2,6 @@
 id: fakznnzc
 kind: event
 lang: en
-path: /en/events/2007/ennat06/preview-2006-english-nationals-player-profiles
 title: 'Preview: 2006 English Nationals Player Profiles'
 published: null
 column_slug: null

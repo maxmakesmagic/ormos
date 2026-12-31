@@ -2,7 +2,6 @@
 id: r0xrtdpe
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-3-standings
 title: Grand Prix YokohamaRound 3 Standings
 published: '2012-06-23'
 column_slug: event-coverage

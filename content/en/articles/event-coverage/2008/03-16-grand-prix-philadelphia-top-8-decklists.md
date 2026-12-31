@@ -2,7 +2,6 @@
 id: g2q1nmhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-grand-prix-philadelphia-top-8-decklists
 title: Grand Prix Philadelphia Top 8 Decklists
 published: '2008-03-16'
 column_slug: event-coverage

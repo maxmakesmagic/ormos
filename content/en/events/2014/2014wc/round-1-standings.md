@@ -2,7 +2,6 @@
 id: 2fnjatfp
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-12-02'
 column_slug: null

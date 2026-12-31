@@ -2,7 +2,6 @@
 id: 1m26qjwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-ben-seck-vs-rob-nadebaum
 title: 'Quarterfinal Feature Match: Ben Seck vs. Rob Nadebaum'
 published: '2000-01-01'
 column_slug: event-coverage

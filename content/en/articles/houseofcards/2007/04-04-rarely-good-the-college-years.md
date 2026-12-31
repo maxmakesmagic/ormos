@@ -2,7 +2,6 @@
 id: '85423881'
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/04-04-rarely-good-the-college-years
 title: 'Rarely Good: The College Years'
 published: '2007-04-04'
 column_slug: houseofcards

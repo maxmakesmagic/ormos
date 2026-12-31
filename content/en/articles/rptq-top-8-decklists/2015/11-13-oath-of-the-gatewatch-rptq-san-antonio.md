@@ -2,7 +2,6 @@
 id: 89sk5q2a
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-13-oath-of-the-gatewatch-rptq-san-antonio
 title: Oath of the Gatewatch RPTQ San Antonio
 published: '2015-11-13'
 column_slug: rptq-top-8-decklists

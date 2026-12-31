@@ -2,7 +2,6 @@
 id: y7ke9sc9
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-07-22'
 column_slug: null

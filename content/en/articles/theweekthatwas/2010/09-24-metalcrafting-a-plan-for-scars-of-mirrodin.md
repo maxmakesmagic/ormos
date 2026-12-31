@@ -2,7 +2,6 @@
 id: 3ya3bm7d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/09-24-metalcrafting-a-plan-for-scars-of-mirrodin
 title: Metalcrafting a Plan for Scars of Mirrodin
 published: '2010-09-24'
 column_slug: theweekthatwas

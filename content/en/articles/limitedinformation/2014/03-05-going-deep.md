@@ -2,7 +2,6 @@
 id: 561grs9g
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/03-05-going-deep
 title: Going Deep
 published: '2014-03-05'
 column_slug: limitedinformation

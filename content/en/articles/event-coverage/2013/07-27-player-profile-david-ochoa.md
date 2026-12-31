@@ -2,7 +2,6 @@
 id: 3e24fbjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-david-ochoa
 title: 'Player Profile: David Ochoa'
 published: '2013-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 27znk530
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/shenhar-snags-second-victory-in-salt-lake
 title: Shenhar Snags Second Victory in Salt Lake!
 published: '2012-04-01'
 column_slug: null

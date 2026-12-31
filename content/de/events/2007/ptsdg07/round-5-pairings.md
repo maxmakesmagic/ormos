@@ -2,7 +2,6 @@
 id: 94sn9hkk
 kind: event
 lang: de
-path: /de/events/2007/ptsdg07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

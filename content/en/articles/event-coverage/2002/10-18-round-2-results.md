@@ -2,7 +2,6 @@
 id: vj1m2m4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-2-results
 title: Round 2 Results
 published: '2002-10-18'
 column_slug: event-coverage

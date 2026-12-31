@@ -2,7 +2,6 @@
 id: 1bg2n07x
 kind: event
 lang: en
-path: /en/events/2014/gporl14/quarterfinals-melissa-detora-vs-ian-farnung
 title: 'QUARTERFINALS: MELISSA DETORA VS. IAN FARNUNG'
 published: '2014-10-06'
 column_slug: null

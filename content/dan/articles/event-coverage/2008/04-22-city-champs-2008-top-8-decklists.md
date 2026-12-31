@@ -2,7 +2,6 @@
 id: 9nyc4f6m
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2008/04-22-city-champs-2008-top-8-decklists
 title: 'City Champs 2008: Top 8 Decklists'
 published: '2008-04-22'
 column_slug: event-coverage

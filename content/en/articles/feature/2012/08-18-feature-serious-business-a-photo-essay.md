@@ -2,7 +2,6 @@
 id: ag5vq1t5
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-18-feature-serious-business-a-photo-essay
 title: 'Feature: Serious Business, a Photo Essay'
 published: '2012-08-18'
 column_slug: feature

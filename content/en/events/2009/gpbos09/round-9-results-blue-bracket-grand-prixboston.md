@@ -2,7 +2,6 @@
 id: bt0mcgnx
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-9-results-blue-bracket-grand-prixboston
 title: Round 9 Results - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

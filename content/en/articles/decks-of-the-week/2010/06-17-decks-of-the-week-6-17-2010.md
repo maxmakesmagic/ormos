@@ -2,7 +2,6 @@
 id: ab84pvzv
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/06-17-decks-of-the-week-6-17-2010
 title: 'Decks of the Week: 6/17/2010'
 published: '2010-06-17'
 column_slug: decks-of-the-week

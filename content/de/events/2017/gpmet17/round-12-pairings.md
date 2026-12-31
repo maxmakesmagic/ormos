@@ -2,7 +2,6 @@
 id: 2yx0emer
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-08-27'
 column_slug: null

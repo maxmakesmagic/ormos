@@ -2,7 +2,6 @@
 id: 5yt8pr3f
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-07-2009-world-championships-metagame
 title: 2009 World Championships Metagame
 published: '2009-12-07'
 column_slug: feature

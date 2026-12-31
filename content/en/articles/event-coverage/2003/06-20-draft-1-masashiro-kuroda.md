@@ -2,7 +2,6 @@
 id: y101p7k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-draft-1-masashiro-kuroda
 title: 'Draft 1: Masashiro Kuroda'
 published: '2003-06-20'
 column_slug: event-coverage

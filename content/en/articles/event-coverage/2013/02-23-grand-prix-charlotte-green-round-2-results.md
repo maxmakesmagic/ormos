@@ -2,7 +2,6 @@
 id: 8xpt8b5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-2-results
 title: Grand Prix Charlotte Green Round 2 Results
 published: '2013-02-23'
 column_slug: event-coverage

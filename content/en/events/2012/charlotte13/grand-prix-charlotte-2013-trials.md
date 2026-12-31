@@ -2,7 +2,6 @@
 id: 3pdxe1rp
 kind: event
 lang: en
-path: /en/events/2012/charlotte13/grand-prix-charlotte-2013-trials
 title: Grand Prix Charlotte 2013 Trials
 published: null
 column_slug: null

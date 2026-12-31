@@ -2,7 +2,6 @@
 id: sww2nsk7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-final-standings
 title: Final Standings
 published: '2006-04-09'
 column_slug: event-coverage

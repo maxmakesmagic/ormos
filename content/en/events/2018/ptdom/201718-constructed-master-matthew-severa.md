@@ -2,7 +2,6 @@
 id: kqrzvtzw
 kind: event
 lang: en
-path: /en/events/2018/ptdom/201718-constructed-master-matthew-severa
 title: '2017–18 Constructed Master: Matthew Severa'
 published: '2018-06-03'
 column_slug: null

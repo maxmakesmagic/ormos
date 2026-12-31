@@ -2,7 +2,6 @@
 id: pvtmd8jn
 kind: event
 lang: es
-path: /es/events/2007/07gameday-lalocations/magic-game-day-latin-america-locations
 title: 'Magic Game Day: Latin America Locations'
 published: null
 column_slug: null

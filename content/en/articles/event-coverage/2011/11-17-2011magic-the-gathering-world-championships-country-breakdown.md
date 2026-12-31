@@ -2,7 +2,6 @@
 id: apq0m9d0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-2011magic-the-gathering-world-championships-country-breakdown
 title: '2011Magic: The Gathering World Championships Country Breakdown'
 published: '2011-11-17'
 column_slug: event-coverage

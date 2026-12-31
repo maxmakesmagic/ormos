@@ -2,7 +2,6 @@
 id: a07tb68b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-darwin-kastle-vs-joe-mouth-kambourakis
 title: 'Round 8 Feature Match: Darwin Kastle vs. Joe "Mouth" Kambourakis'
 published: null
 column_slug: event-coverage

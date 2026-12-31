@@ -2,7 +2,6 @@
 id: 9w0y41y7
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/10-03-here-comes-the-onslaught
 title: Here Comes the Onslaught
 published: '2002-10-03'
 column_slug: houseofcards

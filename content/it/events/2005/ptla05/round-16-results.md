@@ -2,7 +2,6 @@
 id: 1mg42ad2
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

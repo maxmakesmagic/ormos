@@ -2,7 +2,6 @@
 id: k5rekx1z
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/final-standings
 title: Final Standings
 published: '2018-04-30'
 column_slug: null

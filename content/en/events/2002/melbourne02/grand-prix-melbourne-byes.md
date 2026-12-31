@@ -2,7 +2,6 @@
 id: qqeg5q2e
 kind: event
 lang: en
-path: /en/events/2002/melbourne02/grand-prix-melbourne-byes
 title: Grand Prix Melbourne Byes
 published: null
 column_slug: null

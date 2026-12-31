@@ -2,7 +2,6 @@
 id: sccxq468
 kind: event
 lang: it
-path: /it/events/2005/worlds05/final-team-standings
 title: Final Team Standings
 published: null
 column_slug: null

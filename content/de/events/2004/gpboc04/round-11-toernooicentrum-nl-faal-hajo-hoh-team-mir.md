@@ -2,7 +2,6 @@
 id: 9a0pghe6
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-11-toernooicentrum-nl-faal-hajo-hoh-team-mir
 title: 'Round 11: Toernooicentrum.nl/faal HaJo Höh Team $Mir'
 published: null
 column_slug: null

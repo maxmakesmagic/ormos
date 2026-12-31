@@ -2,7 +2,6 @@
 id: 4vrvye5m
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-19-2002-world-champion
 title: 2002 World Champion
 published: '2002-08-19'
 column_slug: arcana

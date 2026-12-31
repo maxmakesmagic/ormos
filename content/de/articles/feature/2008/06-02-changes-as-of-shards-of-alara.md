@@ -2,7 +2,6 @@
 id: yr31wrx7
 kind: article
 lang: de
-path: /de/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: Änderungen ab Shards of Alara
 published: '2008-06-02'
 column_slug: feature

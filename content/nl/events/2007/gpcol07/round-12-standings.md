@@ -2,7 +2,6 @@
 id: mdv4pvxr
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

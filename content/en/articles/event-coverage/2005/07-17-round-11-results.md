@@ -2,7 +2,6 @@
 id: em0m74gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-11-results
 title: Round 11 Results
 published: '2005-07-17'
 column_slug: event-coverage

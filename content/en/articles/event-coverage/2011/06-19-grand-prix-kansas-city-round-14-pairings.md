@@ -2,7 +2,6 @@
 id: x4c096py
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-14-pairings
 title: Grand Prix Kansas City Round 14 Pairings
 published: '2011-06-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z2rrmjtb
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/quarterfinals-take-it-down
 title: 'Quarterfinals: Take It Down'
 published: '2010-05-30'
 column_slug: null

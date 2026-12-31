@@ -2,7 +2,6 @@
 id: cxg19b2a
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rhq68knx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-17-journeys-temples
 title: Journey's Temples
 published: '2014-04-17'
 column_slug: arcana

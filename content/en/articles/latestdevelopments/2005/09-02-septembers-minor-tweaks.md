@@ -2,7 +2,6 @@
 id: zwpvq828
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/09-02-septembers-minor-tweaks
 title: September's Minor Tweaks
 published: '2005-09-02'
 column_slug: latestdevelopments

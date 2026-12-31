@@ -2,7 +2,6 @@
 id: ys1107pe
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

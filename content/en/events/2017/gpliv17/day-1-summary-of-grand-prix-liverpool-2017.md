@@ -2,7 +2,6 @@
 id: 41h719zg
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/day-1-summary-of-grand-prix-liverpool-2017
 title: Day 1 Summary of Grand Prix Liverpool 2017
 published: '2017-10-28'
 column_slug: null

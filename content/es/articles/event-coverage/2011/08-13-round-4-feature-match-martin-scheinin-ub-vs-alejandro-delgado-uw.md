@@ -2,7 +2,6 @@
 id: xxdd9qch
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-4-feature-match-martin-scheinin-ub-vs-alejandro-delgado-uw
 title: 'Round 4: Feature Match - Martín Scheinin (UB) vs. Alejandro Delgado (UW)'
 published: '2011-08-13'
 column_slug: event-coverage

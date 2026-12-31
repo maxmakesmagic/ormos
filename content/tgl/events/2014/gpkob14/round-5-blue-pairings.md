@@ -2,7 +2,6 @@
 id: ekwfnngs
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-5-blue-pairings
 title: ROUND 5 BLUE PAIRINGS
 published: '2014-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h10t4php
 kind: event
 lang: en
-path: /en/events/2014/gptai14/pro-point-hunters-in-the-room
 title: Pro Point Hunters in the Room
 published: '2014-07-26'
 column_slug: null

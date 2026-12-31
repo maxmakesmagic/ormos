@@ -2,7 +2,6 @@
 id: w956qxs5
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-05-26/standard-challenge
 title: Standard Challenge
 published: '2021-05-26'
 column_slug: null

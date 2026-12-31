@@ -2,7 +2,6 @@
 id: fcbrtf4k
 kind: article
 lang: en
-path: /en/articles/announcements/2024/07-16-bloomburrow-starter-kit-decklists
 title: Bloomburrow Starter Kit Decklists
 published: '2024-07-16'
 column_slug: announcements

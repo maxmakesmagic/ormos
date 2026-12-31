@@ -2,7 +2,6 @@
 id: 3bfqgspq
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/06-02-providence-nine
 title: Providence Nine
 published: '2011-06-02'
 column_slug: top-decks

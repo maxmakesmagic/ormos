@@ -2,7 +2,6 @@
 id: 63hwgk5n
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-14-standings
 title: Pro Tour–Berlin Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pt795sam
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-modern-decks-mi-o
 title: 'Mythic Championship II Modern Decks: Mi-O'
 published: '2019-04-26'
 column_slug: null

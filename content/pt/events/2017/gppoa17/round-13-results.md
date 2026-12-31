@@ -2,7 +2,6 @@
 id: gt2275nd
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-03-18'
 column_slug: null

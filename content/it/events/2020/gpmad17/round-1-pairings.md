@@ -2,7 +2,6 @@
 id: jc5575vc
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-12-09'
 column_slug: null

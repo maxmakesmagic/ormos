@@ -2,7 +2,6 @@
 id: hn82qhm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-2-ben-seck-vs-gary-talim
 title: 'Gateway Round 2: Ben Seck vs. Gary Talim'
 published: '2003-05-08'
 column_slug: event-coverage

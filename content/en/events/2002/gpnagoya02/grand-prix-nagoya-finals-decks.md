@@ -2,7 +2,6 @@
 id: 4qjvjx2e
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/grand-prix-nagoya-finals-decks
 title: Grand Prix Nagoya Finals Decks
 published: null
 column_slug: null

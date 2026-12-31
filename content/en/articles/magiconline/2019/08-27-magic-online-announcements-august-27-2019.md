@@ -2,7 +2,6 @@
 id: jfqg79ne
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/08-27-magic-online-announcements-august-27-2019
 title: Magic Online Announcements, August 27, 2019
 published: '2019-08-27'
 column_slug: magiconline

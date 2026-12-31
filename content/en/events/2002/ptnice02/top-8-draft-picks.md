@@ -2,7 +2,6 @@
 id: akhatxm2
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-draft-picks
 title: Top 8 Draft Picks
 published: null
 column_slug: null

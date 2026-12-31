@@ -2,7 +2,6 @@
 id: 275hcbjf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-dustin-stern-vs-chris-benafel
 title: 'Quarterfinals: Dustin Stern vs. Chris Benafel'
 published: '2015-09-02'
 column_slug: event-coverage

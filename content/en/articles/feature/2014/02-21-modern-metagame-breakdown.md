@@ -2,7 +2,6 @@
 id: 9q23wnkj
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-modern-metagame-breakdown
 title: MODERN METAGAME BREAKDOWN
 published: '2014-02-21'
 column_slug: feature

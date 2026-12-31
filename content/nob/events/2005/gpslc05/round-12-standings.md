@@ -2,7 +2,6 @@
 id: r8e18h3c
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

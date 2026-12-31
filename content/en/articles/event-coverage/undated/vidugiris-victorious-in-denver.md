@@ -2,7 +2,6 @@
 id: j0b8tmzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/vidugiris-victorious-in-denver
 title: Vidugiris Victorious in Denver
 published: null
 column_slug: event-coverage

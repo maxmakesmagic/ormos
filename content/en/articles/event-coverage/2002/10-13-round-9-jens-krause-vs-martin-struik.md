@@ -2,7 +2,6 @@
 id: x1a4hm3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-9-jens-krause-vs-martin-struik
 title: 'Round 9: Jens Krause vs. Martin Struik'
 published: '2002-10-13'
 column_slug: event-coverage

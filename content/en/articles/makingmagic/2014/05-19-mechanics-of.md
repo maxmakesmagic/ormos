@@ -2,7 +2,6 @@
 id: xw4c0gt2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-19-mechanics-of
 title: Mechanics of
 published: '2014-05-19'
 column_slug: makingmagic

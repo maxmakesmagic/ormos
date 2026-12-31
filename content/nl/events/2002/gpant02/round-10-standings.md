@@ -2,7 +2,6 @@
 id: t2z449xq
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

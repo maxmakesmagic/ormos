@@ -2,7 +2,6 @@
 id: hkzqs255
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-14-standard-showdown-hou-booster-contents
 title: 'Standard Showdown: HOU Booster Contents'
 published: '2017-07-14'
 column_slug: feature

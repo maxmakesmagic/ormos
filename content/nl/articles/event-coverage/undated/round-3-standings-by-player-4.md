@@ -2,7 +2,6 @@
 id: m5qr8erk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-standings-by-player-4
 title: Round 3 Standings (by Player)
 published: null
 column_slug: event-coverage

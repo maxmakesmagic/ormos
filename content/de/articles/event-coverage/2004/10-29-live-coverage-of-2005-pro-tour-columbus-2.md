@@ -2,7 +2,6 @@
 id: ybx1zwe2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/10-29-live-coverage-of-2005-pro-tour-columbus-2
 title: Live Coverage of 2005 Pro Tour Columbus
 published: '2004-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 95wzcrh7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-finals-murray-the-mauler-evans-vs-chris-benafel
 title: Team Finals Murray "The Mauler" Evans vs. Chris Benafel
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kxqasgf4
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-9-results
 title: BLUE ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

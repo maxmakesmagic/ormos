@@ -2,7 +2,6 @@
 id: xwwehdr3
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-03-fortune-favors-the-bold
 title: Fortune Favors the Bold
 published: '2007-12-03'
 column_slug: feature

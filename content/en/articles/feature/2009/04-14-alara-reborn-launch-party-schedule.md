@@ -2,7 +2,6 @@
 id: 3fp2wrmk
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-14-alara-reborn-launch-party-schedule
 title: Alara Reborn Launch Party Schedule
 published: '2009-04-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fw5vwgm4
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y6q88y3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/1996/11-26-pro-tour-dallas-1996
 title: Pro Tour Dallas 1996
 published: '1996-11-26'
 column_slug: event-coverage

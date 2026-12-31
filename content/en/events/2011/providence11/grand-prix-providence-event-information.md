@@ -2,7 +2,6 @@
 id: hvcvakxe
 kind: event
 lang: en
-path: /en/events/2011/providence11/grand-prix-providence-event-information
 title: Grand Prix Providence Event Information
 published: '2011-04-13'
 column_slug: null

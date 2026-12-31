@@ -2,7 +2,6 @@
 id: v2k589vy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/07-05-that-big-toothy-grin
 title: That Big, Toothy Grin
 published: '2002-07-05'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 6k3ghqp4
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-6-results
 title: Grand Prix Kuala Lumpur 2014 Round 6 Results
 published: '2014-01-25'
 column_slug: null

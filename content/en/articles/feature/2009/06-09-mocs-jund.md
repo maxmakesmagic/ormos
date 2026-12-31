@@ -2,7 +2,6 @@
 id: 497zb2eg
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-09-mocs-jund
 title: MOCS Jund
 published: '2009-06-09'
 column_slug: feature

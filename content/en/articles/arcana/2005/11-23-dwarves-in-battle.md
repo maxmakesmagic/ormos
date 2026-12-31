@@ -2,7 +2,6 @@
 id: 748gzcs3
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-23-dwarves-in-battle
 title: Dwarves in Battle
 published: '2005-11-23'
 column_slug: arcana

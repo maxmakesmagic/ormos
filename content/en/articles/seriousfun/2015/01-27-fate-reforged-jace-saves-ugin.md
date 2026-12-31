@@ -2,7 +2,6 @@
 id: w9bf2yrg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/01-27-fate-reforged-jace-saves-ugin
 title: 'Fate Reforged: Jace saves Ugin?'
 published: '2015-01-27'
 column_slug: seriousfun

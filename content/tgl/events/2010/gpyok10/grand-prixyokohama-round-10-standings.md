@@ -2,7 +2,6 @@
 id: 7c2trakw
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-10-standings
 title: 'Grand Prix–Yokohama: Round 10 Standings'
 published: '2010-03-21'
 column_slug: null

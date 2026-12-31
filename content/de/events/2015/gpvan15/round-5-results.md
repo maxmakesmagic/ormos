@@ -2,7 +2,6 @@
 id: ybrjkzqg
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-02-22'
 column_slug: null

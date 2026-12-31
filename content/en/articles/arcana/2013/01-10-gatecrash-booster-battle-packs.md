@@ -2,7 +2,6 @@
 id: 0ycmwg6g
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-10-gatecrash-booster-battle-packs
 title: Gatecrash Booster Battle Packs
 published: '2013-01-10'
 column_slug: arcana

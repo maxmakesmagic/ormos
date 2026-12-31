@@ -2,7 +2,6 @@
 id: fjvpsg1g
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/gatecrash-booster-box-promotion-locations
 title: Gatecrash Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

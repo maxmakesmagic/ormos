@@ -2,7 +2,6 @@
 id: qwde4gr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-dave-williams-usa
 title: 'Draft 1: Dave Williams (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

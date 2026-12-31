@@ -2,7 +2,6 @@
 id: 448vcpzn
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/03-31-executing-on-zombies
 title: Executing on Zombies
 published: '2015-03-31'
 column_slug: reconstructed

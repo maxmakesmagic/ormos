@@ -2,7 +2,6 @@
 id: pfm67c3s
 kind: event
 lang: en
-path: /en/events/2002/gprei02/semifinals-alex-mack-vs-emmanuel-vernay
 title: 'Semifinals: Alex Mack vs. Emmanuel Vernay'
 published: null
 column_slug: null

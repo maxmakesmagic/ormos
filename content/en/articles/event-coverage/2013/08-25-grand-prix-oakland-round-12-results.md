@@ -2,7 +2,6 @@
 id: gtryag4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-12-results
 title: Grand Prix Oakland Round 12 Results
 published: '2013-08-25'
 column_slug: event-coverage

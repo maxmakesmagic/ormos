@@ -2,7 +2,6 @@
 id: nzrw2x0m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-02-black-green-masques
 title: Black-Green Masques
 published: '2011-12-02'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z1r4jsg4
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-11-pairings
 title: Grand Prix London Round 11 Pairings
 published: '2011-05-01'
 column_slug: null

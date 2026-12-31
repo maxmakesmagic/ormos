@@ -2,7 +2,6 @@
 id: p4nyfg6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-9-feature-match-matt-mealing-vs-marc-anderson
 title: 'Round 9: Feature Match - Matt Mealing vs. Marc Anderson'
 published: '2011-08-20'
 column_slug: event-coverage

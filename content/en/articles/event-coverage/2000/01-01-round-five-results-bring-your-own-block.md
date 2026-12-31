@@ -2,7 +2,6 @@
 id: 701war7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-five-results-bring-your-own-block
 title: Round Five Results (Bring Your Own Block)
 published: '2000-01-01'
 column_slug: event-coverage

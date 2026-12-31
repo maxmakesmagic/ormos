@@ -2,7 +2,6 @@
 id: 2a0rjxng
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-02-18'
 column_slug: null

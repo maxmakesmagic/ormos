@@ -2,7 +2,6 @@
 id: 7sj41xg4
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-03-outside-designer-card-art-part-1
 title: Outside-Designer Card Art, Part 1
 published: '2014-07-03'
 column_slug: arcana

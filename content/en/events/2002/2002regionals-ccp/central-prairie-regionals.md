@@ -2,7 +2,6 @@
 id: fwdv3j3n
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-ccp/central-prairie-regionals
 title: Central Prairie Regionals
 published: null
 column_slug: null

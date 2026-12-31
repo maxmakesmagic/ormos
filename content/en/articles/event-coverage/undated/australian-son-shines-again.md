@@ -2,7 +2,6 @@
 id: p0k19spf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/australian-son-shines-again
 title: Australian Son Shines Again!
 published: null
 column_slug: event-coverage

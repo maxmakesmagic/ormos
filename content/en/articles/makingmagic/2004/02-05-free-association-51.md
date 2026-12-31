@@ -2,7 +2,6 @@
 id: p7kg5j7r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-51
 title: "Free Association: Philosophy"
 published: '2004-02-05'
 column_slug: makingmagic

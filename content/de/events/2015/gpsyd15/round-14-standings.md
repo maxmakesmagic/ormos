@@ -2,7 +2,6 @@
 id: qvn74p48
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-10-11'
 column_slug: null

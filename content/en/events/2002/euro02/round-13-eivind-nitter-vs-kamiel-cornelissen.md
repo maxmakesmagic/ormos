@@ -2,7 +2,6 @@
 id: g96a7mj4
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-13-eivind-nitter-vs-kamiel-cornelissen
 title: 'Round 13: Eivind Nitter vs. Kamiel Cornelissen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4ynej6fs
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-3-blue-results
 title: Grand Prix Nagoya 2014 Coverage Round 3 Blue Results
 published: '2014-04-12'
 column_slug: event-coverage

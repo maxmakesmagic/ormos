@@ -2,7 +2,6 @@
 id: m1tgsrcr
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-fixis-with-shaheen-soorani
 title: 'Video Deck Tech: Fixis with Shaheen Soorani'
 published: '2010-09-03'
 column_slug: null

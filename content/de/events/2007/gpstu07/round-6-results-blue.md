@@ -2,7 +2,6 @@
 id: wqts4f0n
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-6-results-blue
 title: Round 6 Results (Blue)
 published: null
 column_slug: null

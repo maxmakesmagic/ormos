@@ -2,7 +2,6 @@
 id: 2a9jv02z
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-10-pairings
 title: Brazil Nationals Round 10 Pairings
 published: '2011-09-18'
 column_slug: null

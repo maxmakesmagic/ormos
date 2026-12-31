@@ -2,7 +2,6 @@
 id: y3gpgdw4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: '2015-12-30'
 column_slug: feature

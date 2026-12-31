@@ -2,7 +2,6 @@
 id: vy6h4m5z
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/03-24-grand-prix-kuala-lumpur-round-8-results
 title: Grand Prix Kuala Lumpur Round 8 Results
 published: '2012-03-24'
 column_slug: event-coverage

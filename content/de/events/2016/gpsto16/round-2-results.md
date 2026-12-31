@@ -2,7 +2,6 @@
 id: 3v19kafm
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-07-08'
 column_slug: null

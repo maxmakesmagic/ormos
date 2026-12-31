@@ -2,7 +2,6 @@
 id: ys596jym
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-11-02'
 column_slug: null

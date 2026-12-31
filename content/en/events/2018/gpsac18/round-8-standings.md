@@ -2,7 +2,6 @@
 id: n8he22ef
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-8-standings
 title: Round 8 Standings
 published: '2018-07-18'
 column_slug: null

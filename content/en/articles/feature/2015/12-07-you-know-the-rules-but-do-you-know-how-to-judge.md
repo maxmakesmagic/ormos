@@ -2,7 +2,6 @@
 id: 4628raxv
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-you-know-the-rules-but-do-you-know-how-to-judge
 title: You know the rules, but do you know how to judge?
 published: '2015-12-07'
 column_slug: feature

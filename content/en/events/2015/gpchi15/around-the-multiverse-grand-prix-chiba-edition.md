@@ -2,7 +2,6 @@
 id: c1kztxef
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/around-the-multiverse-grand-prix-chiba-edition
 title: 'Around the Multiverse: Grand Prix Chiba Edition'
 published: '2015-05-30'
 column_slug: null

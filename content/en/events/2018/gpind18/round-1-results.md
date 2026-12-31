@@ -2,7 +2,6 @@
 id: ahdh4qe0
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-1-results
 title: Round 1 Results
 published: '2018-01-17'
 column_slug: null

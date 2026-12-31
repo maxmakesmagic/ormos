@@ -2,7 +2,6 @@
 id: jqwbn6s9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-6-jon-finkel-vs-elijah-pollack
 title: 'Round 6: Jon Finkel vs. Elijah Pollack'
 published: '2003-03-21'
 column_slug: event-coverage

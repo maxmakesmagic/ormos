@@ -2,7 +2,6 @@
 id: 1dcqgz50
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-final-standings
 title: Grand Prix Dallas Round Final Standings
 published: '2011-04-10'
 column_slug: null

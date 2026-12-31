@@ -2,7 +2,6 @@
 id: 9asmpxka
 kind: event
 lang: en
-path: /en/events/2014/occ14/individual-standings
 title: INDIVIDUAL STANDINGS
 published: '2014-09-12'
 column_slug: null

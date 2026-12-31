@@ -2,7 +2,6 @@
 id: bqt955tf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-18-standard-premier-86783510
 title: 'Standard Premier #86783510'
 published: '2010-01-18'
 column_slug: magic-online-results

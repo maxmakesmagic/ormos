@@ -2,7 +2,6 @@
 id: wdk0cpqw
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/08-31-paulo-vitor-damo-da-rosa-vs
 title: 準決勝：サイドステップPaulo Vitor Damo da Rosa(ブラジル) vs 渡辺 雄也(日本)
 published: '2012-08-31'
 column_slug: event-coverage

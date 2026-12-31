@@ -2,7 +2,6 @@
 id: wah240wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-6-feature-match-andrew-roysten-street-toys-vs-aaron-lewis-crossroad-games
 title: 'Round 6 Feature Match: Andrew Roysten (Street Toys) vs. Aaron Lewis (Crossroad
   Games)'
 published: '2003-07-18'

@@ -2,7 +2,6 @@
 id: 2sww5mdy
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/07-03-visiting-the-twingrove
 title: Visiting the Twingrove
 published: '2014-07-03'
 column_slug: command-tower

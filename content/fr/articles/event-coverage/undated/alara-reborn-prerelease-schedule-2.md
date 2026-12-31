@@ -2,7 +2,6 @@
 id: rnvhnqz4
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/alara-reborn-prerelease-schedule-2
 title: Alara Reborn Prerelease Schedule
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m9596pxx
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-episode-6-game-set-match-part-i
 title: 'The Great Designer Search Episode #6 “Game, Set, Match”, Part I'
 published: '2013-12-03'
 column_slug: greatdesignersearch

@@ -2,7 +2,6 @@
 id: d423y1py
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/masters-edition-ii-card-set-archive-products-game-info
 title: MASTERS EDITION II - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: k0z9v98c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-30-2003-grand-prix-kyoto-final-standings
 title: 2003 Grand Prix Kyoto Final Standings
 published: '2003-03-30'
 column_slug: event-coverage

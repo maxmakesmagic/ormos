@@ -2,7 +2,6 @@
 id: p639bdtv
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-10-crash-course-in-commander-for-commander-legends-battle-for-baldurs-gate
 title: 'Crash Course in Commander for Commander Legends: Battle for Baldur''s Gate'
 published: '2022-06-10'
 column_slug: feature

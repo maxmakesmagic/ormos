@@ -2,7 +2,6 @@
 id: kg18w033
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-8-just-your-standard-draft
 title: 'Round 8: Just Your Standard Draft'
 published: null
 column_slug: null

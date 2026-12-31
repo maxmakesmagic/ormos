@@ -2,7 +2,6 @@
 id: mbvvcq6y
 kind: event
 lang: it
-path: /it/events/2018/ptrix/round-14-pairings
 title: Round 14 Pairings
 published: '2018-02-03'
 column_slug: null

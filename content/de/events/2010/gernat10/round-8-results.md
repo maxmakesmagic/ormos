@@ -2,7 +2,6 @@
 id: re6n0ax2
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-8-results
 title: Round 8 Results
 published: '2010-08-21'
 column_slug: null

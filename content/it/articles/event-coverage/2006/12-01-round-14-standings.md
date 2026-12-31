@@ -2,7 +2,6 @@
 id: pm44mw71
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/12-01-round-14-standings
 title: Round 14 Standings
 published: '2006-12-01'
 column_slug: event-coverage

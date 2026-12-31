@@ -2,7 +2,6 @@
 id: w3x9kh0j
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

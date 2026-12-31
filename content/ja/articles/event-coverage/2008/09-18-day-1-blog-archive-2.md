@@ -2,7 +2,6 @@
 id: zdbx64z6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/09-18-day-1-blog-archive-2
 title: Day 1 Blog Archive
 published: '2008-09-18'
 column_slug: event-coverage

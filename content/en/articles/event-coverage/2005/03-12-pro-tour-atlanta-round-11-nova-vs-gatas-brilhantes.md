@@ -2,7 +2,6 @@
 id: vpp9svmq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-round-11-nova-vs-gatas-brilhantes
 title: 'Pro Tour Atlanta Round 11: Nova vs. Gatas Brilhantes'
 published: '2005-03-12'
 column_slug: event-coverage

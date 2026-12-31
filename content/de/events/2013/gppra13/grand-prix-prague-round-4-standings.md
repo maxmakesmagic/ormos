@@ -2,7 +2,6 @@
 id: 1aysa91g
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-4-standings
 title: Grand Prix Prague Round 4 Standings
 published: '2013-08-31'
 column_slug: null

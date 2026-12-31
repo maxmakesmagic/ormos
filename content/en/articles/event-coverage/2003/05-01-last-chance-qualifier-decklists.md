@@ -2,7 +2,6 @@
 id: srwk0twp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-last-chance-qualifier-decklists
 title: Last Chance Qualifier Decklists
 published: '2003-05-01'
 column_slug: event-coverage

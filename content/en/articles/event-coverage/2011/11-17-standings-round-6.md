@@ -2,7 +2,6 @@
 id: zfjj2tn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-round-6
 title: Standings Round 6
 published: '2011-11-17'
 column_slug: event-coverage

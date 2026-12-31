@@ -2,7 +2,6 @@
 id: cjedgmq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-2011-great-britain-national-championship-round-2-pairings
 title: 2011 Great Britain National Championship - Round 2 Pairings
 published: '2011-08-19'
 column_slug: event-coverage

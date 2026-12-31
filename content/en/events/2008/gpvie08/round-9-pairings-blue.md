@@ -2,7 +2,6 @@
 id: ewrpsgzh
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: null
 column_slug: null

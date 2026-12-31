@@ -2,7 +2,6 @@
 id: mdw8rgmf
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-05-17'
 column_slug: null

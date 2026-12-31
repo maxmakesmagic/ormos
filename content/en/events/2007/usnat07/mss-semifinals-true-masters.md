@@ -2,7 +2,6 @@
 id: btjvt7ns
 kind: event
 lang: en
-path: /en/events/2007/usnat07/mss-semifinals-true-masters
 title: 'MSS Semifinals: True Masters'
 published: null
 column_slug: null

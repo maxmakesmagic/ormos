@@ -2,7 +2,6 @@
 id: dsk2v1qy
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-2-blue-results
 title: ROUND 2 BLUE RESULTS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6nk4bkfk
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-03-18'
 column_slug: null

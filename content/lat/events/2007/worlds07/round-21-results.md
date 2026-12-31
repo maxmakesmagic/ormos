@@ -2,7 +2,6 @@
 id: yee39863
 kind: event
 lang: lat
-path: /lat/events/2007/worlds07/round-21-results
 title: Round 21 Results
 published: null
 column_slug: null

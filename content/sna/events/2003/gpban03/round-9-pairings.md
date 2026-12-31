@@ -2,7 +2,6 @@
 id: cjpem557
 kind: event
 lang: sna
-path: /sna/events/2003/gpban03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

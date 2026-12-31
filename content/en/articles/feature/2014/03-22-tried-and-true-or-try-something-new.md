@@ -2,7 +2,6 @@
 id: wr71g76g
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-tried-and-true-or-try-something-new
 title: TRIED AND TRUE OR TRY SOMETHING NEW?
 published: '2014-03-22'
 column_slug: feature

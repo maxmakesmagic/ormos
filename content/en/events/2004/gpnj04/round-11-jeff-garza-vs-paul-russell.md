@@ -2,7 +2,6 @@
 id: r1rmpty9
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-11-jeff-garza-vs-paul-russell
 title: 'Round 11: Jeff Garza vs. Paul Russell'
 published: null
 column_slug: null

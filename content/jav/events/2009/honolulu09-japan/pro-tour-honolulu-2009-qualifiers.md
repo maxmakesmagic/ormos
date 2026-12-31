@@ -2,7 +2,6 @@
 id: m7m5102k
 kind: event
 lang: jav
-path: /jav/events/2009/honolulu09-japan/pro-tour-honolulu-2009-qualifiers
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: null
 column_slug: null

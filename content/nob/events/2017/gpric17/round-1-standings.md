@@ -2,7 +2,6 @@
 id: p825x8n4
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-05-06'
 column_slug: null

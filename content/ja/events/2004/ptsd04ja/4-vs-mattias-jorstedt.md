@@ -2,7 +2,6 @@
 id: 0q9xhk4j
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/4-vs-mattias-jorstedt
 title: ラウンド 4：岡本 尋 vs. Mattias Jorstedt
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5h8pa8a1
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/06-29-odyssey-block-otj-sealed-deck-tournament-iv
 title: Odyssey Block (OTJ) Sealed Deck Tournament IV
 published: '2009-06-29'
 column_slug: magiconline

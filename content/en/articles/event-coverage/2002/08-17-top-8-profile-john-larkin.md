@@ -2,7 +2,6 @@
 id: a78bk3vz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-top-8-profile-john-larkin
 title: 'Top 8 Profile: John Larkin'
 published: '2002-08-17'
 column_slug: event-coverage

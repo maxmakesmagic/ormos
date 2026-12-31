@@ -2,7 +2,6 @@
 id: 1yfry20j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-top-8-profile-ken-ho
 title: 'Top 8 Profile: Ken Ho'
 published: '2002-03-16'
 column_slug: event-coverage

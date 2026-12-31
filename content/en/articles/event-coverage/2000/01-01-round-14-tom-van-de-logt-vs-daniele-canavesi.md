@@ -2,7 +2,6 @@
 id: gv4twehp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-tom-van-de-logt-vs-daniele-canavesi
 title: 'Round 14: Tom van de Logt vs. Daniele Canavesi'
 published: '2000-01-01'
 column_slug: event-coverage

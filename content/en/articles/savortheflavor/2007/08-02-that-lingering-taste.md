@@ -2,7 +2,6 @@
 id: fbn1ndbj
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/08-02-that-lingering-taste
 title: That Lingering Taste
 published: '2007-08-02'
 column_slug: savortheflavor

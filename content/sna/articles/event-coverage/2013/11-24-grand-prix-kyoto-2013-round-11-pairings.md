@@ -2,7 +2,6 @@
 id: kafaxmqr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-round-11-pairings
 title: Grand Prix Kyoto 2013 Round 11 Pairings
 published: '2013-11-24'
 column_slug: event-coverage

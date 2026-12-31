@@ -2,7 +2,6 @@
 id: m5swcy3v
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-6-pairings-3
 title: Round 6 Pairings
 published: null
 column_slug: null

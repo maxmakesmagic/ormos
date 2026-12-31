@@ -2,7 +2,6 @@
 id: af1svt3b
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/head-judge-interview-with-james-lee
 title: Head Judge Interview With James Lee
 published: null
 column_slug: null

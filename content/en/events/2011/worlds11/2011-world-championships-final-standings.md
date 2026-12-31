@@ -2,7 +2,6 @@
 id: c5d26rrj
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-final-standings
 title: '2011 World Championships: Final Standings'
 published: '2011-11-20'
 column_slug: null

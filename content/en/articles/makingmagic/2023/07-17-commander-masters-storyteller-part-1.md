@@ -2,7 +2,6 @@
 id: txjrjkm6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/07-17-commander-masters-storyteller-part-1
 title: Commander Masters Storyteller, Part 1
 published: '2023-07-17'
 column_slug: makingmagic

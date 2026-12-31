@@ -2,7 +2,6 @@
 id: yzsy5yze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-dave-williams-united-states-vs-rob-dougherty-united
 title: 'Round 11 Feature Match: Dave Williams (United States) vs. Rob Dougherty (United
   States)'
 published: '2015-12-16'

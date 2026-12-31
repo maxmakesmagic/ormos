@@ -2,7 +2,6 @@
 id: 3rmhwbj9
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-11-12'
 column_slug: null

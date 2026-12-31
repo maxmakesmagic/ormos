@@ -2,7 +2,6 @@
 id: bxnqskd9
 kind: event
 lang: en
-path: /en/events/2013/gpque13/grand-prix-quebec-city-day-1-coverage
 title: Grand Prix Quebec City Day 1 Coverage
 published: '2013-02-23'
 column_slug: null

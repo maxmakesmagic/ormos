@@ -2,7 +2,6 @@
 id: h7cy0xjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-drafting-with-gabriel-nassif
 title: Drafting with Gabriel Nassif
 published: '2013-05-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m1xq1p9g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/01-03-time-heals-all-wounds
 title: Time Heals All Wounds
 published: '2005-01-03'
 column_slug: makingmagic

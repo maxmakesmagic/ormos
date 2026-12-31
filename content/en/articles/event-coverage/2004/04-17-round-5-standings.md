@@ -2,7 +2,6 @@
 id: 68mnpgyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-5-standings
 title: Round 5 Standings
 published: '2004-04-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 49dhchc5
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-16-pairings
 title: Grand Prix Verona Round 16 Pairings
 published: '2013-03-10'
 column_slug: null

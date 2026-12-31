@@ -2,7 +2,6 @@
 id: vneh4j1b
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-05-amonkhet-rptq-decklists-memphis
 title: Amonkhet RPTQ Decklists Memphis
 published: '2017-03-05'
 column_slug: rptq-top-8-decklists

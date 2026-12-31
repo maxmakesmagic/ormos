@@ -2,7 +2,6 @@
 id: bz4t2mz6
 kind: event
 lang: en
-path: /en/events/2020/legacy-showcase-challenge-2020-01-27/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2020-01-27'
 column_slug: null

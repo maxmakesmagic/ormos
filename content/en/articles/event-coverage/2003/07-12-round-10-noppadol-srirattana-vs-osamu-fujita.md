@@ -2,7 +2,6 @@
 id: ywk3j7pm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-10-noppadol-srirattana-vs-osamu-fujita
 title: 'Round 10: Noppadol Srirattana vs. Osamu Fujita'
 published: '2003-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kg2cxym5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-round-9-pairings
 title: Round 9 Pairings
 published: '2007-05-19'
 column_slug: event-coverage

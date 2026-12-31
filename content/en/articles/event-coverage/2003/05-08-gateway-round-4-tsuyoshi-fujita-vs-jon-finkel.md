@@ -2,7 +2,6 @@
 id: x7016qjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-4-tsuyoshi-fujita-vs-jon-finkel
 title: 'Gateway Round 4: Tsuyoshi Fujita vs. Jon Finkel'
 published: '2003-05-08'
 column_slug: event-coverage

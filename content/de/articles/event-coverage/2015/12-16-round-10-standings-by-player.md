@@ -2,7 +2,6 @@
 id: 9b4v7ma9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-10-standings-by-player
 title: Round 10 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t12fcrvd
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-17-three-new-ptq-preliminary-events-added-to-schedule
 title: Three New PTQ Preliminary Events Added To Schedule
 published: '2014-10-17'
 column_slug: magiconline

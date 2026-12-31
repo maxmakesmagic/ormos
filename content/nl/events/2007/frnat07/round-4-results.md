@@ -2,7 +2,6 @@
 id: yda6rgde
 kind: event
 lang: nl
-path: /nl/events/2007/frnat07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

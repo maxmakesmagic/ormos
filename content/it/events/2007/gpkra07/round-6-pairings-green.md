@@ -2,7 +2,6 @@
 id: 5mmj1mg9
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: null
 column_slug: null

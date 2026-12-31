@@ -2,7 +2,6 @@
 id: mcg646hq
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-16-magic-online-announcements-february-16-2016
 title: Magic Online Announcements February 16, 2016
 published: '2016-02-16'
 column_slug: magiconline

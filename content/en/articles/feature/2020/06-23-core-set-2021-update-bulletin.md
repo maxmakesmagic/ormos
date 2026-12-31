@@ -2,7 +2,6 @@
 id: d8n3djxw
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-23-core-set-2021-update-bulletin
 title: Core Set 2021 Update Bulletin
 published: '2020-06-23'
 column_slug: feature

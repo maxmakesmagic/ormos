@@ -2,7 +2,6 @@
 id: mnktvv19
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-19-magic-convention-costumes-2
 title: Magic Convention Costumes
 published: '2008-05-19'
 column_slug: arcana

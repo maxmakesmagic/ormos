@@ -2,7 +2,6 @@
 id: 0ertasm1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-11-pairings
 title: Round 11 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

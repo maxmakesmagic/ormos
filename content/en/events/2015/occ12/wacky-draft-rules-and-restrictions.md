@@ -2,7 +2,6 @@
 id: xec5bzq0
 kind: event
 lang: en
-path: /en/events/2015/occ12/wacky-draft-rules-and-restrictions
 title: Wacky Draft Rules and Restrictions
 published: '2012-10-24'
 column_slug: null

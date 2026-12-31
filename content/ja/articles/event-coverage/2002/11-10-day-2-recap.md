@@ -2,7 +2,6 @@
 id: x7s0rs5w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-10-day-2-recap
 title: Day 2 Recap
 published: '2002-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x3q0jnyb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/11-17-mardu-or-die
 title: Mardu or Die
 published: '2014-11-17'
 column_slug: from-the-lab

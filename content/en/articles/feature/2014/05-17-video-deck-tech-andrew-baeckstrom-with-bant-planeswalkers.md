@@ -2,7 +2,6 @@
 id: qmc8dba2
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers
 title: 'VIDEO DECK TECH: ANDREW BAECKSTROM WITH BANT PLANESWALKERS'
 published: '2014-05-17'
 column_slug: feature

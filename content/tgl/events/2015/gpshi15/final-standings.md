@@ -2,7 +2,6 @@
 id: ftdeprqg
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/final-standings
 title: FINAL STANDINGS
 published: '2015-01-12'
 column_slug: null

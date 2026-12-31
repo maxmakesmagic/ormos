@@ -2,7 +2,6 @@
 id: rjhjkfwf
 kind: event
 lang: nl
-path: /nl/events/2014/gpsyd14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-08-22'
 column_slug: null

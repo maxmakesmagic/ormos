@@ -2,7 +2,6 @@
 id: xqtwdvgz
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/final-standings
 title: FINAL STANDINGS
 published: '2017-01-09'
 column_slug: null

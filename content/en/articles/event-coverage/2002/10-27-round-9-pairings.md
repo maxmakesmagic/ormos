@@ -2,7 +2,6 @@
 id: 5yd4h8xz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-9-pairings
 title: Round 9 Pairings
 published: '2002-10-27'
 column_slug: event-coverage

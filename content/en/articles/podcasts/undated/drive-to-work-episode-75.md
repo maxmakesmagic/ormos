@@ -2,7 +2,6 @@
 id: vwj23xy3
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-75
 title: 'Drive to Work: Episode 75'
 published: null
 column_slug: podcasts

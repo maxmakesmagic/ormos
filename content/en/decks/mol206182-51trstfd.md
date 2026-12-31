@@ -2,7 +2,6 @@
 id: 51trstfd
 kind: deck
 lang: en
-path: /en/decks/mol206182-51trstfd
 title: Magic Online Premier Event Top 8 Decklists (mol206182)
 published: null
 event_code: null

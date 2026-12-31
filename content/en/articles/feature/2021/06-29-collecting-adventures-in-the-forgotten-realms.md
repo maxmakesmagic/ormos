@@ -2,7 +2,6 @@
 id: ept7mhkb
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-29-collecting-adventures-in-the-forgotten-realms
 title: Collecting Adventures in the Forgotten Realms
 published: '2021-06-29'
 column_slug: feature

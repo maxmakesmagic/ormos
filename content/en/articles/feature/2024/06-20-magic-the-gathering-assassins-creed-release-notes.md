@@ -2,7 +2,6 @@
 id: p10e01m6
 kind: article
 lang: en
-path: /en/articles/feature/2024/06-20-magic-the-gathering-assassins-creed-release-notes
 title: 'Magic: The Gathering® – Assassin''s Creed® Release Notes'
 published: '2024-06-20'
 column_slug: feature

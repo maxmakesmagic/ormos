@@ -2,7 +2,6 @@
 id: tnft83qt
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/01-28-beneath-the-surface
 title: Beneath the Surface
 published: '2016-01-28'
 column_slug: magic-story

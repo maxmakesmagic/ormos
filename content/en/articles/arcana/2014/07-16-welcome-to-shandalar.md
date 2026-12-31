@@ -2,7 +2,6 @@
 id: 5ytmrz08
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-16-welcome-to-shandalar
 title: Welcome to Shandalar
 published: '2014-07-16'
 column_slug: arcana

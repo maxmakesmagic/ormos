@@ -2,7 +2,6 @@
 id: dsmb8jwq
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-final-standings
 title: 'Grand-Prix Kobe: Final Standings'
 published: null
 column_slug: null

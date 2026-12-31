@@ -2,7 +2,6 @@
 id: crv7gypn
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-8-sudden-death
 title: 'Round 8: Sudden Death'
 published: null
 column_slug: null

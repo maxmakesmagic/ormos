@@ -2,7 +2,6 @@
 id: ea4we28a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2021/11-30-historic-at-the-innistrad-championship
 title: Historic at the Innistrad Championship
 published: '2021-11-30'
 column_slug: event-coverage

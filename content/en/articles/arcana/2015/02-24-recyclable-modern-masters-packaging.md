@@ -2,7 +2,6 @@
 id: anfvng7e
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-24-recyclable-modern-masters-packaging
 title: Recyclable Modern Masters Packaging
 published: '2015-02-24'
 column_slug: arcana

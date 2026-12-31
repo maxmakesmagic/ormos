@@ -2,7 +2,6 @@
 id: md4xjcaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-pro-tour-osaka-masters-coverage
 title: Pro Tour Osaka Masters Coverage
 published: '2002-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 05m2yfdt
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/08-13-the-lunarchs-journal
 title: The Lunarch's Journal
 published: '2014-08-13'
 column_slug: magic-story

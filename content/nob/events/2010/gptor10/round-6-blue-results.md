@@ -2,7 +2,6 @@
 id: g5pr59mk
 kind: event
 lang: nob
-path: /nob/events/2010/gptor10/round-6-blue-results
 title: Round 6 Blue Results
 published: '2010-10-23'
 column_slug: null

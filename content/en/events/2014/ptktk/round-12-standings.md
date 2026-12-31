@@ -2,7 +2,6 @@
 id: tte2bh92
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w186wkdg
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-20-grand-prix-columbus-trial-byes
 title: Grand Prix - Columbus Trial Byes
 published: '2004-02-20'
 column_slug: feature

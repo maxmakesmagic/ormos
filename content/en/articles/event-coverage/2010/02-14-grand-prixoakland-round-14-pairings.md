@@ -2,7 +2,6 @@
 id: 9jghsbew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-14-pairings
 title: 'Grand Prix–Oakland: Round 14 Pairings'
 published: '2010-02-14'
 column_slug: event-coverage

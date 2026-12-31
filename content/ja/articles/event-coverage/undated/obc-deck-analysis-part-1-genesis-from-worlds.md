@@ -2,7 +2,6 @@
 id: 6f41ftsm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/obc-deck-analysis-part-1-genesis-from-worlds
 title: 'OBC Deck Analysis –part 1: Genesis from Worlds'
 published: null
 column_slug: event-coverage

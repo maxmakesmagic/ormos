@@ -2,7 +2,6 @@
 id: 6aks5r0p
 kind: article
 lang: en
-path: /en/articles/mtg-arena/undated/mtg-arena-announcements-november-2-2022
 title: MTG Arena Announcements, November 2, 2022
 published: null
 column_slug: mtg-arena

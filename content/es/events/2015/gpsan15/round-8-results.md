@@ -2,7 +2,6 @@
 id: 8jxzh6z9
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-08-29'
 column_slug: null

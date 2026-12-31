@@ -2,7 +2,6 @@
 id: d7rjrwq1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000first-draft-feature-jon-finkel
 title: Pro Tour-Los Angeles 2000First Draft Feature - Jon Finkel
 published: '2000-01-01'
 column_slug: feature

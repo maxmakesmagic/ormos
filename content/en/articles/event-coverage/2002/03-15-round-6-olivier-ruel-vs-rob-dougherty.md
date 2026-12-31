@@ -2,7 +2,6 @@
 id: azx2vedj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-6-olivier-ruel-vs-rob-dougherty
 title: 'Round 6: Olivier Ruel vs. Rob Dougherty'
 published: '2002-03-15'
 column_slug: event-coverage

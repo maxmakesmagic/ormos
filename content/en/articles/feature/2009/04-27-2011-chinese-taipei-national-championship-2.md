@@ -2,7 +2,6 @@
 id: gnk3y63y
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-2011-chinese-taipei-national-championship-2
 title: 2011 Chinese Taipei National Championship
 published: '2009-04-27'
 column_slug: feature

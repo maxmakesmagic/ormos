@@ -2,7 +2,6 @@
 id: 6kr6xtm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-top-standard-decks
 title: Top Standard Decks
 published: '2003-08-07'
 column_slug: event-coverage

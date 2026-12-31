@@ -2,7 +2,6 @@
 id: 6xx5wbes
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-31-trading-card-game
 title: Trading Card Game
 published: '2008-07-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f9y2vatr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-koutarou-ootsuka
 title: Top 8 Profile：Koutarou Ootsuka
 published: '2002-06-01'
 column_slug: event-coverage

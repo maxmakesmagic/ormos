@@ -2,7 +2,6 @@
 id: 1e5yewvy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/10-28-take-this-job-and-love-it
 title: Take This Job and Love It
 published: '2002-10-28'
 column_slug: makingmagic

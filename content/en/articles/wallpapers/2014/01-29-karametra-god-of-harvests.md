@@ -2,7 +2,6 @@
 id: ykdms2dj
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/01-29-karametra-god-of-harvests
 title: Karametra, God of Harvests
 published: '2014-01-29'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: rsnm68tr
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/16-vs-daniel-zink
 title: 'ラウンド 16: 岡本尋 vs. Daniel Zink'
 published: null
 column_slug: null

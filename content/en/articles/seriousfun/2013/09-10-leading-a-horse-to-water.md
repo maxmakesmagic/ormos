@@ -2,7 +2,6 @@
 id: 0t265ja2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/09-10-leading-a-horse-to-water
 title: Leading a Horse to Water
 published: '2013-09-10'
 column_slug: seriousfun

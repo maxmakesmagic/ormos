@@ -2,7 +2,6 @@
 id: 604qczvf
 kind: event
 lang: en
-path: /en/events/2016/ptkld/quarterfinals-stage-2-pierre-dagen-blue-red-spells-vs-ben-hull-red-white
 title: 'Quarterfinals Stage 2: Pierre Dagen (Blue-Red Spells) vs. Ben Hull (Red-White
   Vehicles)'
 published: '2016-10-16'

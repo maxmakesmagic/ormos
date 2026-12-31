@@ -2,7 +2,6 @@
 id: ye9zjss0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-pairings
 title: Round 3 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

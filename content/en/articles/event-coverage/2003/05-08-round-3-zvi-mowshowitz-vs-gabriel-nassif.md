@@ -2,7 +2,6 @@
 id: q0aqp2tb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-3-zvi-mowshowitz-vs-gabriel-nassif
 title: 'Round 3: Zvi Mowshowitz vs. Gabriel Nassif'
 published: '2003-05-08'
 column_slug: event-coverage

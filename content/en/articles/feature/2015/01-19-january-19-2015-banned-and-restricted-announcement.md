@@ -2,7 +2,6 @@
 id: rsans8m3
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-19-january-19-2015-banned-and-restricted-announcement
 title: January 19, 2015, Banned and Restricted Announcement
 published: '2015-01-19'
 column_slug: feature

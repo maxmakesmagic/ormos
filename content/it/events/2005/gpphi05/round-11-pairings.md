@@ -2,7 +2,6 @@
 id: 5ksq66rq
 kind: event
 lang: it
-path: /it/events/2005/gpphi05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

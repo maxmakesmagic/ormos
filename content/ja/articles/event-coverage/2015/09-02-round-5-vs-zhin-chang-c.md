@@ -2,7 +2,6 @@
 id: ydjsm7xc
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-5-vs-zhin-chang-c
 title: 'Round 5: 中村聡 vs. Zhin Chang C'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m4yyxmvk
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-11-30'
 column_slug: null

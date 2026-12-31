@@ -2,7 +2,6 @@
 id: vnwj808c
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-104
 title: 'Drive to Work: Episode 104'
 published: null
 column_slug: podcasts

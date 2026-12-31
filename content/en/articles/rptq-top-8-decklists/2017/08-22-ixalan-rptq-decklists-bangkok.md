@@ -2,7 +2,6 @@
 id: 463zw3fn
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-bangkok
 title: Ixalan RPTQ Decklists Bangkok
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

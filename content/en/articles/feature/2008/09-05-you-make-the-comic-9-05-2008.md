@@ -2,7 +2,6 @@
 id: fnqae4pb
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-05-you-make-the-comic-9-05-2008
 title: 'You Make the Comic: 9/05/2008'
 published: '2008-09-05'
 column_slug: feature

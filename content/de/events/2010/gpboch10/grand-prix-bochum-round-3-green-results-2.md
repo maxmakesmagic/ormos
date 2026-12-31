@@ -2,7 +2,6 @@
 id: x5wjm4eh
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-3-green-results-2
 title: 'Grand-Prix Bochum: Round 3 Green Results'
 published: '2010-10-30'
 column_slug: null

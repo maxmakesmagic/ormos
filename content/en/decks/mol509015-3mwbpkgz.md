@@ -2,7 +2,6 @@
 id: 3mwbpkgz
 kind: deck
 lang: en
-path: /en/decks/mol509015-3mwbpkgz
 title: Magic Online Premier Event Top 8 Decklists (mol509015)
 published: null
 event_code: null

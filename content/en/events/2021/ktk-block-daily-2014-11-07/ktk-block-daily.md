@@ -2,7 +2,6 @@
 id: hs5pgng3
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2014-11-07/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-07'
 column_slug: null

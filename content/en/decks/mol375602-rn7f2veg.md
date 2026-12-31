@@ -2,7 +2,6 @@
 id: rn7f2veg
 kind: deck
 lang: en
-path: /en/decks/mol375602-rn7f2veg
 title: Magic Online Premier Event Top 8 Decklists (mol375602)
 published: null
 event_code: null

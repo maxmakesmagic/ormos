@@ -2,7 +2,6 @@
 id: jdy2mdtz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-five-gary-ritchie-vs-adam-yang
 title: 'Round Five: Gary Ritchie vs. Adam Yang'
 published: '2003-08-17'
 column_slug: event-coverage

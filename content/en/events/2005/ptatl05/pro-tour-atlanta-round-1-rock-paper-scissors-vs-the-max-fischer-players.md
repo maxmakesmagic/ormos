@@ -2,7 +2,6 @@
 id: 2ms8mf60
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-1-rock-paper-scissors-vs-the-max-fischer-players
 title: 'Pro Tour Atlanta Round 1: Rock Paper Scissors vs. The Max Fischer Players'
 published: null
 column_slug: null

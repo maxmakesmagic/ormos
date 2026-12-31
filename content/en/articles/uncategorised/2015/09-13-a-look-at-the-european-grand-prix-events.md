@@ -2,7 +2,6 @@
 id: xxv5qcd8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-13-a-look-at-the-european-grand-prix-events
 title: A Look at the European Grand Prix Events
 published: '2015-09-13'
 column_slug: uncategorised

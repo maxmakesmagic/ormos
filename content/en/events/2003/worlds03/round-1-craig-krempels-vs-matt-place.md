@@ -2,7 +2,6 @@
 id: cze2bzbh
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-1-craig-krempels-vs-matt-place
 title: 'Round 1: Craig Krempels vs. Matt Place'
 published: null
 column_slug: null

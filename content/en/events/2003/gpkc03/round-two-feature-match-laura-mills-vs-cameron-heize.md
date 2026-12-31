@@ -2,7 +2,6 @@
 id: j74f6h28
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-two-feature-match-laura-mills-vs-cameron-heize
 title: 'Round Two Feature Match: Laura Mills vs. Cameron Heize'
 published: null
 column_slug: null

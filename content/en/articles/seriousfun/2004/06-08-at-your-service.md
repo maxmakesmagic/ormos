@@ -2,7 +2,6 @@
 id: na0y2zj3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/06-08-at-your-service
 title: At Your Service
 published: '2004-06-08'
 column_slug: seriousfun

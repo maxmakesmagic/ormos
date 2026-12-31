@@ -2,7 +2,6 @@
 id: 42z4n1qw
 kind: event
 lang: nl
-path: /nl/events/2012/gpsea12/grand-prix-seattle-round-1-results
 title: Grand Prix Seattle Round 1 Results
 published: '2012-03-03'
 column_slug: null

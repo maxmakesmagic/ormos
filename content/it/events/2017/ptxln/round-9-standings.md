@@ -2,7 +2,6 @@
 id: 357y88y8
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-11-04'
 column_slug: null

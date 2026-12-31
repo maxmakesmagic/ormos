@@ -2,7 +2,6 @@
 id: zhzv5rv1
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-deckmasters-2001
 title: Deckmasters 2001
 published: '2008-08-12'
 column_slug: feature

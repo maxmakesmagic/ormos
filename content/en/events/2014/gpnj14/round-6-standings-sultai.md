@@ -2,7 +2,6 @@
 id: eqwgb6vq
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-6-standings-sultai
 title: ROUND 6 STANDINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

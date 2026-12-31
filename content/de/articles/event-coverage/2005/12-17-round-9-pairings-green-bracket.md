@@ -2,7 +2,6 @@
 id: ekep2fvr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

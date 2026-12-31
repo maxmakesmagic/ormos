@@ -2,7 +2,6 @@
 id: pgmbdw1r
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-03-13'
 column_slug: null

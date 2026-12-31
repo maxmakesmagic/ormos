@@ -2,7 +2,6 @@
 id: vdcss6m5
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-05-28'
 column_slug: null

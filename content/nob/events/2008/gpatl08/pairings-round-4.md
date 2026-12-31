@@ -2,7 +2,6 @@
 id: 5tbm7bcb
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/pairings-round-4
 title: Pairings Round 4
 published: '2008-10-18'
 column_slug: null

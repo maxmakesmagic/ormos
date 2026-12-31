@@ -2,7 +2,6 @@
 id: a9zj3hcj
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-6-raphael-levy-vs-sim-han-how
 title: 'Round 6: Raphael Levy vs. Sim Han How'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xqrr16kw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-jan-doise-vs-yvind-degaard
 title: 'Round 14 Feature Match: Jan Doise vs. Øyvind Ødegaard'
 published: '2000-01-01'
 column_slug: event-coverage

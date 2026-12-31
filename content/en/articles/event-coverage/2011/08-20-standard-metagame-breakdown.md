@@ -2,7 +2,6 @@
 id: 1cn0t73x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2011-08-20'
 column_slug: event-coverage

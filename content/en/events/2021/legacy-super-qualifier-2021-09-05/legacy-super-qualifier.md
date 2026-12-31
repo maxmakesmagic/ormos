@@ -2,7 +2,6 @@
 id: 1pgjspsp
 kind: event
 lang: en
-path: /en/events/2021/legacy-super-qualifier-2021-09-05/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2021-09-05'
 column_slug: null

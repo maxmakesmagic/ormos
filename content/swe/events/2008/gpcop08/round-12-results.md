@@ -2,7 +2,6 @@
 id: kss4kkb3
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

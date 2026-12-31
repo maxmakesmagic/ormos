@@ -2,7 +2,6 @@
 id: 61dagcwe
 kind: event
 lang: nob
-path: /nob/events/2016/gpalb16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-04-17'
 column_slug: null

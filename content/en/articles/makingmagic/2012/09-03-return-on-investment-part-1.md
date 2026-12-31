@@ -2,7 +2,6 @@
 id: qa2zpxj7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/09-03-return-on-investment-part-1
 title: Return on Investment, Part 1
 published: '2012-09-03'
 column_slug: makingmagic

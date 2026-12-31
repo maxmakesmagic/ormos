@@ -2,7 +2,6 @@
 id: x6wk74xj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/10-07-grand-prix-geography-and-history-lessons
 title: Grand Prix Geography and History Lessons
 published: '2011-10-07'
 column_slug: theweekthatwas

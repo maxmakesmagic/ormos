@@ -2,7 +2,6 @@
 id: 57aqgykh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-coveritlive-day-1-sessoin
 title: 'CoverItLive: Day 1 Sessoin'
 published: '2012-02-10'
 column_slug: event-coverage

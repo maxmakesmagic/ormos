@@ -2,7 +2,6 @@
 id: f7fym60r
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-02-oracle-changes
 title: Oracle Changes
 published: '2021-02-02'
 column_slug: feature

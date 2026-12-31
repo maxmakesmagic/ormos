@@ -2,7 +2,6 @@
 id: v70yq3yr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-all-64-day-2-decks
 title: All 64 Day 2 Decks!
 published: '2000-01-01'
 column_slug: event-coverage

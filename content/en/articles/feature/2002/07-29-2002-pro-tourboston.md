@@ -2,7 +2,6 @@
 id: rj3v6091
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-29-2002-pro-tourboston
 title: 2002 Pro Tour–Boston
 published: '2002-07-29'
 column_slug: feature

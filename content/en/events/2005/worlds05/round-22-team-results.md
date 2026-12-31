@@ -2,7 +2,6 @@
 id: anxtdvd1
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-22-team-results
 title: Round 22 (Team) Results
 published: null
 column_slug: null

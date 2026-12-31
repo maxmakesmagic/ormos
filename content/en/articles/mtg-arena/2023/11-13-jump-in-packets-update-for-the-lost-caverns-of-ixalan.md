@@ -2,7 +2,6 @@
 id: q8vckvr8
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/11-13-jump-in-packets-update-for-the-lost-caverns-of-ixalan
 title: Jump In! Packets Update for The Lost Caverns of Ixalan
 published: '2023-11-13'
 column_slug: mtg-arena

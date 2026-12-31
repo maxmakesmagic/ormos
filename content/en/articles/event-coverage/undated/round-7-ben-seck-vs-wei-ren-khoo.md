@@ -2,7 +2,6 @@
 id: tjkze921
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-ben-seck-vs-wei-ren-khoo
 title: 'Round 7: Ben Seck vs. Wei Ren Khoo'
 published: null
 column_slug: event-coverage

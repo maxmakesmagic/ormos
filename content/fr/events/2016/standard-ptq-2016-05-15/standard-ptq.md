@@ -2,7 +2,6 @@
 id: jkdrn4d4
 kind: event
 lang: fr
-path: /fr/events/2016/standard-ptq-2016-05-15/standard-ptq
 title: Standard PTQ
 published: '2016-05-15'
 column_slug: null

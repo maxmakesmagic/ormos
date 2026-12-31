@@ -2,7 +2,6 @@
 id: z01ya9dc
 kind: article
 lang: it
-path: /it/articles/feature/2003/07-31-buy-a-magic-the-gathering-core-game-and-get-a-free-8th-edition-booster
 title: 'Compra il Gioco Principale di Magic: The Gathering e riceverai in regalo una
   bustina di 8° Edizione.'
 published: '2003-07-31'

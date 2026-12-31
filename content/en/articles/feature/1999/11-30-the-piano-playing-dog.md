@@ -2,7 +2,6 @@
 id: s0b996ex
 kind: article
 lang: en
-path: /en/articles/feature/1999/11-30-the-piano-playing-dog
 title: The Piano-Playing Dog
 published: '1999-11-30'
 column_slug: feature

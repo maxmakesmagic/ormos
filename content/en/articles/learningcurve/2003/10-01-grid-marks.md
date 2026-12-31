@@ -2,7 +2,6 @@
 id: by31dzf3
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/10-01-grid-marks
 title: Grid Marks
 published: '2003-10-01'
 column_slug: learningcurve

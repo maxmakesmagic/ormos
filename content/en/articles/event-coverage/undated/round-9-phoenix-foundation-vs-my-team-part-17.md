@@ -2,7 +2,6 @@
 id: x85pz681
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-phoenix-foundation-vs-my-team-part-17
 title: 'Round 9: Phoenix Foundation vs. My Team Part 17'
 published: null
 column_slug: event-coverage

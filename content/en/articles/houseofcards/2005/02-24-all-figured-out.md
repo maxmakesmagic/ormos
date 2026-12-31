@@ -2,7 +2,6 @@
 id: xgf79m89
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/02-24-all-figured-out
 title: All Figured Out
 published: '2005-02-24'
 column_slug: houseofcards

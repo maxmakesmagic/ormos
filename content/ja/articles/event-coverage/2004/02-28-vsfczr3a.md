@@ -2,7 +2,6 @@
 id: vsfczr3a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-28-vsfczr3a
 title: '準々決勝:'
 published: '2004-02-28'
 column_slug: event-coverage

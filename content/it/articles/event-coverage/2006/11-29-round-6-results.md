@@ -2,7 +2,6 @@
 id: 23zfvcpk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-29-round-6-results
 title: Round 6 Results
 published: '2006-11-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k3zt3s4y
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/11-30-resource-recycle
 title: Resource Recycle
 published: '2012-11-30'
 column_slug: latestdevelopments

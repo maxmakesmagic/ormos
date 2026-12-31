@@ -2,7 +2,6 @@
 id: bpjpw8bz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/07-30-epic-weekend
 title: Epic Weekend
 published: '2010-07-30'
 column_slug: theweekthatwas

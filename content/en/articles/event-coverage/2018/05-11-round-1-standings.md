@@ -2,7 +2,6 @@
 id: r88mbj3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-1-standings
 title: Round 1 Standings
 published: '2018-05-11'
 column_slug: event-coverage

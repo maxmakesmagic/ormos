@@ -2,7 +2,6 @@
 id: acsra3k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-1-pairings
 title: Round 1 Pairings
 published: '2004-04-17'
 column_slug: event-coverage

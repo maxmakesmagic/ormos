@@ -2,7 +2,6 @@
 id: yprtdfam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-12-results-2
 title: Round 12 Results
 published: '2007-07-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ym7xxj7t
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-9-results
 title: ROUND 9 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

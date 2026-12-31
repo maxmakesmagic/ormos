@@ -2,7 +2,6 @@
 id: ctjgthfw
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/07-21-milling-to-victory
 title: Milling to Victory
 published: '2015-07-21'
 column_slug: reconstructed

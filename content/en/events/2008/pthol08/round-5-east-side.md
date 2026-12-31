@@ -2,7 +2,6 @@
 id: fk225xjv
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-5-east-side
 title: 'Round 5: EAST SIDE!'
 published: null
 column_slug: null

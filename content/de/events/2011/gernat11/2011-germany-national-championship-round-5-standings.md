@@ -2,7 +2,6 @@
 id: rbb2tndx
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-5-standings
 title: 2011 Germany National Championship - Round 5 Standings
 published: '2011-08-12'
 column_slug: null

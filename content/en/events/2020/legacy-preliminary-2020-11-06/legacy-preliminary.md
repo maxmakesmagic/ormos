@@ -2,7 +2,6 @@
 id: ns41jhxw
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-11-06/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-11-06'
 column_slug: null

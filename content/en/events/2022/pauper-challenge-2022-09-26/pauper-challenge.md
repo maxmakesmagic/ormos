@@ -2,7 +2,6 @@
 id: e2wrdmtf
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-09-26/pauper-challenge
 title: Pauper Challenge
 published: '2022-09-26'
 column_slug: null

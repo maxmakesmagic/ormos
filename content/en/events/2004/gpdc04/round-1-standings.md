@@ -2,7 +2,6 @@
 id: 5ncw2z5x
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

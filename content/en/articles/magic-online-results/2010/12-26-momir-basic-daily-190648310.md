@@ -2,7 +2,6 @@
 id: 0wngz2py
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-26-momir-basic-daily-190648310
 title: 'Momir Basic Daily #190648310'
 published: '2010-12-26'
 column_slug: magic-online-results

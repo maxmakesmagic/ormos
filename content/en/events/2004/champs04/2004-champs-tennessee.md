@@ -2,7 +2,6 @@
 id: w27y60mv
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-tennessee
 title: '2004 Champs: Tennessee'
 published: null
 column_slug: null

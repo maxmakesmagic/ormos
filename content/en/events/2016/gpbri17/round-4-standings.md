@@ -2,7 +2,6 @@
 id: hqzvb6sp
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-02-18'
 column_slug: null

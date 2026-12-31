@@ -2,7 +2,6 @@
 id: x6mm08r6
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-3-pairings
 title: Round 3 Pairings
 published: '2016-01-04'
 column_slug: feature

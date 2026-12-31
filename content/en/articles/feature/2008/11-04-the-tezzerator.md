@@ -2,7 +2,6 @@
 id: vjjqxepg
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-04-the-tezzerator
 title: The Tezzerator
 published: '2008-11-04'
 column_slug: feature

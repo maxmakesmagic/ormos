@@ -2,7 +2,6 @@
 id: sxc3vkt8
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-standings-2
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 45fw0jyw
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/round-14-results
 title: Round 14 Results
 published: '2015-10-26'
 column_slug: null

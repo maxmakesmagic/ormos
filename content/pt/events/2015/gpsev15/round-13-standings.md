@@ -2,7 +2,6 @@
 id: 5zjkhey1
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-02-16'
 column_slug: null

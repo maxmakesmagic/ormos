@@ -2,7 +2,6 @@
 id: m97sxxsn
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

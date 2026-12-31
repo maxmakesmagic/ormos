@@ -2,7 +2,6 @@
 id: grxcmgch
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/06-30-breaking-eventide
 title: Breaking Eventide
 published: '2008-06-30'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: bwya6bqc
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/shizuoka-junior-tournament
 title: Shizuoka Junior Tournament
 published: null
 column_slug: null

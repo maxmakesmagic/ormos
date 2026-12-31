@@ -2,7 +2,6 @@
 id: 4m4wsp7k
 kind: event
 lang: en
-path: /en/events/2010/gpgot10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rp3cezx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-9-results-2
 title: Round 9 Results
 published: '2002-06-01'
 column_slug: event-coverage

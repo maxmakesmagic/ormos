@@ -2,7 +2,6 @@
 id: d89xznzk
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-31-the-memorials-sword
 title: The Memorial's Sword
 published: '2012-08-31'
 column_slug: arcana

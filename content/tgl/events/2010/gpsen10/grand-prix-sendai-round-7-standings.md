@@ -2,7 +2,6 @@
 id: 247cp3h6
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-7-standings
 title: Grand Prix-Sendai Round 7 Standings
 published: '2010-06-04'
 column_slug: null

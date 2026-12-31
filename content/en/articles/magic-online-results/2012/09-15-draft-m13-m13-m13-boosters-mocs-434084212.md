@@ -2,7 +2,6 @@
 id: r6d5tdxg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/09-15-draft-m13-m13-m13-boosters-mocs-434084212
 title: 'Draft M13 M13 M13 Boosters MOCS #434084212'
 published: '2012-09-15'
 column_slug: magic-online-results

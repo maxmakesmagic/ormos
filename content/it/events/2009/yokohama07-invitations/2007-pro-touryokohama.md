@@ -2,7 +2,6 @@
 id: 916kwt7p
 kind: event
 lang: it
-path: /it/events/2009/yokohama07-invitations/2007-pro-touryokohama
 title: 2007 Pro Tour–Yokohama
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 559jpprz
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/05-17-magic-online-new-phyrexia-prerelease
 title: Magic Online New Phyrexia Prerelease
 published: '2011-05-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: yc42dyny
 kind: event
 lang: en
-path: /en/events/2016/gptai16/top-5-moments
 title: Top 5 Moments
 published: '2016-06-26'
 column_slug: null

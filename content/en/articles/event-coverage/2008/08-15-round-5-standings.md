@@ -2,7 +2,6 @@
 id: frfsbzvk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-5-standings
 title: Round 5 Standings
 published: '2008-08-15'
 column_slug: event-coverage

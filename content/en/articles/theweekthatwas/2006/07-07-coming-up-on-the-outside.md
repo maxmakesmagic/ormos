@@ -2,7 +2,6 @@
 id: qrf8t108
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/07-07-coming-up-on-the-outside
 title: Coming Up on the Outside
 published: '2006-07-07'
 column_slug: theweekthatwas

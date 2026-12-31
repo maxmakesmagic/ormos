@@ -2,7 +2,6 @@
 id: 11hxyqst
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-06-04'
 column_slug: null

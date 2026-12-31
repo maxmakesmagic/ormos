@@ -2,7 +2,6 @@
 id: dcys3ydj
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/usa-crumbles-canadians-claim-crown-in-jersey
 title: USA Crumbles, Canadians Claim Crown in Jersey!
 published: null
 column_slug: null

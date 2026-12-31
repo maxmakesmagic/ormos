@@ -2,7 +2,6 @@
 id: fvy6mskk
 kind: event
 lang: es
-path: /es/events/2006/geneva07/pro-tourgeneva-07-qualifiers
 title: Pro Tour–Geneva 07 Qualifiers
 published: null
 column_slug: null

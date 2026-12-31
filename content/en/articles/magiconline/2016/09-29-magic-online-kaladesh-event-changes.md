@@ -2,7 +2,6 @@
 id: bqfnny32
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-29-magic-online-kaladesh-event-changes
 title: Magic Online Kaladesh Event Changes
 published: '2016-09-29'
 column_slug: magiconline

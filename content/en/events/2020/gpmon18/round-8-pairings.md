@@ -2,7 +2,6 @@
 id: 2s0njkg6
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ajtzqnv7
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/01-15-brewing-with-fate-reforged
 title: Brewing with Fate Reforged
 published: '2015-01-15'
 column_slug: perilous-research

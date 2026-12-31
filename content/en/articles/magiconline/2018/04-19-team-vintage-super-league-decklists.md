@@ -2,7 +2,6 @@
 id: 1fnxj15q
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/04-19-team-vintage-super-league-decklists
 title: Team Vintage Super League Decklists
 published: '2018-04-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 5e55b0dm
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/top-5-moments-grand-prix-sydney-2016
 title: Top 5 Moments - GRAND PRIX SYDNEY 2016
 published: '2016-07-31'
 column_slug: null

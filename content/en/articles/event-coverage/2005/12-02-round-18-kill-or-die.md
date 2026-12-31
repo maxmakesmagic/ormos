@@ -2,7 +2,6 @@
 id: afbkhar2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-18-kill-or-die
 title: 'Round 18: Kill or Die'
 published: '2005-12-02'
 column_slug: event-coverage

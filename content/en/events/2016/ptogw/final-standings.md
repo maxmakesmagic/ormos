@@ -2,7 +2,6 @@
 id: ms67z2z4
 kind: event
 lang: en
-path: /en/events/2016/ptogw/final-standings
 title: FINAL STANDINGS
 published: '2016-02-07'
 column_slug: null

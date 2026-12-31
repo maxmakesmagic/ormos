@@ -2,7 +2,6 @@
 id: s0jws3jh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/11-04-mtg-arena-state-of-the-game-innistrad-crimson-vow
 title: 'MTG Arena: State of the Game – Innistrad: Crimson Vow'
 published: '2021-11-04'
 column_slug: mtg-arena

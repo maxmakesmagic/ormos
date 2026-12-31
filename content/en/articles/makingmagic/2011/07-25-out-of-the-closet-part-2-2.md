@@ -2,7 +2,6 @@
 id: e15naf85
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/07-25-out-of-the-closet-part-2-2
 title: Out of the Closet, Part 2
 published: '2011-07-25'
 column_slug: makingmagic

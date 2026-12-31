@@ -2,7 +2,6 @@
 id: b93jy6vr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-wizards-of-the-coast-invitational
 title: Live Coverage of 2003 Wizards of the Coast Invitational
 published: null
 column_slug: event-coverage

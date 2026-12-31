@@ -2,7 +2,6 @@
 id: aa1cy1d1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/06-07-yukora-the-prizewinner
 title: Yukora, the Prizewinner
 published: '2006-06-07'
 column_slug: houseofcards

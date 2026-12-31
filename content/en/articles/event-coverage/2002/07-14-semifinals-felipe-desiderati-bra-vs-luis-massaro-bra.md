@@ -2,7 +2,6 @@
 id: vy5ck2rd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-semifinals-felipe-desiderati-bra-vs-luis-massaro-bra
 title: 'Semifinals: Felipe Desiderati (BRA) vs. Luis Massaro (BRA)'
 published: '2002-07-14'
 column_slug: event-coverage

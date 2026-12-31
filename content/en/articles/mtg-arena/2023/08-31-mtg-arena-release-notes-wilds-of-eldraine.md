@@ -2,7 +2,6 @@
 id: eqc2nky5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-31-mtg-arena-release-notes-wilds-of-eldraine
 title: MTG Arena Release Notes – Wilds of Eldraine
 published: '2023-08-31'
 column_slug: mtg-arena

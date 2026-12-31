@@ -2,7 +2,6 @@
 id: c6m7z18k
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-30-sketches-erhnam-djinn-2
 title: 'Sketches: Erhnam Djinn'
 published: '2002-04-30'
 column_slug: arcana

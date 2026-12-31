@@ -2,7 +2,6 @@
 id: 96tpcyzs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2011-season-2
 title: Magic Online Championship Series - 2011 Season 2
 published: null
 column_slug: magic-online-results

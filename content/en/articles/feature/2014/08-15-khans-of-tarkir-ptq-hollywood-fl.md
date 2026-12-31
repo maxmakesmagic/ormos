@@ -2,7 +2,6 @@
 id: 9q6cr67x
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-15-khans-of-tarkir-ptq-hollywood-fl
 title: Khans of Tarkir PTQ Hollywood, FL
 published: '2014-08-15'
 column_slug: feature

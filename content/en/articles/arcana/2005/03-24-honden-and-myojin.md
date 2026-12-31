@@ -2,7 +2,6 @@
 id: fdqrjzmx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-24-honden-and-myojin
 title: Honden and Myojin
 published: '2005-03-24'
 column_slug: arcana

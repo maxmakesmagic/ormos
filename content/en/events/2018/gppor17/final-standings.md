@@ -2,7 +2,6 @@
 id: ec93enj2
 kind: event
 lang: en
-path: /en/events/2018/gppor17/final-standings
 title: Final Standings
 published: '2017-11-20'
 column_slug: null

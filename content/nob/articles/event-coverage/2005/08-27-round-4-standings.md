@@ -2,7 +2,6 @@
 id: dkgtgdd4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-4-standings
 title: Round 4 Standings
 published: '2005-08-27'
 column_slug: event-coverage

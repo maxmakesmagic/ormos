@@ -2,7 +2,6 @@
 id: djbfg0e3
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/final-standings
 title: FINAL STANDINGS
 published: '2014-12-15'
 column_slug: null

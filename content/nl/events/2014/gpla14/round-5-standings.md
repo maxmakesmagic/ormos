@@ -2,7 +2,6 @@
 id: 6d6xrx75
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-10-19'
 column_slug: null

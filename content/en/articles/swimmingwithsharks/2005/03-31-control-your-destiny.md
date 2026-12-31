@@ -2,7 +2,6 @@
 id: 9d0xmw80
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/03-31-control-your-destiny
 title: Control Your Destiny
 published: '2005-03-31'
 column_slug: swimmingwithsharks

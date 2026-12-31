@@ -2,7 +2,6 @@
 id: pw69y7c2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-world-championships-results
 title: Fantasy Pro Tour World Championships Results
 published: null
 column_slug: event-coverage

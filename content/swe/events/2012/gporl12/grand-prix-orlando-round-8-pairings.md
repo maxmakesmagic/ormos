@@ -2,7 +2,6 @@
 id: vp2t5pyg
 kind: event
 lang: swe
-path: /swe/events/2012/gporl12/grand-prix-orlando-round-8-pairings
 title: Grand Prix Orlando Round 8 Pairings
 published: '2012-01-14'
 column_slug: null

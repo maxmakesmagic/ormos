@@ -2,7 +2,6 @@
 id: 71qvte5e
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-21-a-quick-chat-with-ken-yukuhiro
 title: A QUICK CHAT WITH KEN YUKUHIRO
 published: '2014-08-21'
 column_slug: uncategorised

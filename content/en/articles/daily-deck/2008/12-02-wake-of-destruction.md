@@ -2,7 +2,6 @@
 id: asg4vhsk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-02-wake-of-destruction
 title: Wake of Destruction
 published: '2008-12-02'
 column_slug: daily-deck

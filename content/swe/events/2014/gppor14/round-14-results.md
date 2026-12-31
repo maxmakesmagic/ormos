@@ -2,7 +2,6 @@
 id: cbgg7ff0
 kind: event
 lang: swe
-path: /swe/events/2014/gppor14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-08-10'
 column_slug: null

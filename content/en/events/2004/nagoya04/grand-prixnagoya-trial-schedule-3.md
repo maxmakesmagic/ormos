@@ -2,7 +2,6 @@
 id: rbzkq0cb
 kind: event
 lang: en
-path: /en/events/2004/nagoya04/grand-prixnagoya-trial-schedule-3
 title: Grand Prix—Nagoya Trial Schedule
 published: null
 column_slug: null

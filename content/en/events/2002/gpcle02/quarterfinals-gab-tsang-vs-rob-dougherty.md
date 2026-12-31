@@ -2,7 +2,6 @@
 id: 1g0k3nw1
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/quarterfinals-gab-tsang-vs-rob-dougherty
 title: 'Quarterfinals: Gab Tsang vs. Rob Dougherty'
 published: null
 column_slug: null

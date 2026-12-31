@@ -2,7 +2,6 @@
 id: rrzg6wew
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2019-10-20/vintage-league
 title: Vintage League
 published: '2019-10-20'
 column_slug: null

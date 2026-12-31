@@ -2,7 +2,6 @@
 id: 321ftwh0
 kind: event
 lang: en
-path: /en/events/2020/modern-champs-2020-09-21/modern-champs
 title: Modern Champs
 published: '2020-09-21'
 column_slug: null

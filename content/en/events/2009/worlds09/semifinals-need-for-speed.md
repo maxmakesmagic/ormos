@@ -2,7 +2,6 @@
 id: cm8bbbgd
 kind: event
 lang: en
-path: /en/events/2009/worlds09/semifinals-need-for-speed
 title: 'Semifinals: Need for Speed'
 published: '2009-11-22'
 column_slug: null

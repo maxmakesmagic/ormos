@@ -2,7 +2,6 @@
 id: 3sakc54n
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/07-19-four-aggressive-dogs-new-tricks
 title: Four Aggressive Dogs, New Tricks
 published: '2012-07-19'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: kr3xjb15
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-29-revisiting-roshambo
 title: Revisiting Roshambo
 published: '2003-07-29'
 column_slug: event-coverage

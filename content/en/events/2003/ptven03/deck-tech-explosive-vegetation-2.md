@@ -2,7 +2,6 @@
 id: hkmkk0qq
 kind: event
 lang: en
-path: /en/events/2003/ptven03/deck-tech-explosive-vegetation-2
 title: 'Deck Tech: Explosive Vegetation'
 published: null
 column_slug: null

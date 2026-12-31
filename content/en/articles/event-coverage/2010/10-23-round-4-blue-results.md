@@ -2,7 +2,6 @@
 id: sjvmsqsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-4-blue-results
 title: Round 4 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

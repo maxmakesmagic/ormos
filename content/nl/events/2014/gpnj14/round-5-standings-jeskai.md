@@ -2,7 +2,6 @@
 id: srjwkkvf
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-5-standings-jeskai
 title: ROUND 5 STANDINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

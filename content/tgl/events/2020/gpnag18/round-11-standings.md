@@ -2,7 +2,6 @@
 id: ay0tcjev
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-11-standings
 title: Round 11 Standings
 published: '2018-10-11'
 column_slug: null

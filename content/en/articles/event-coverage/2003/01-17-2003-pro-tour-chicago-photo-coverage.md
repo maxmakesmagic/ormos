@@ -2,7 +2,6 @@
 id: q8qtngh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-2003-pro-tour-chicago-photo-coverage
 title: 2003 Pro Tour Chicago Photo Coverage
 published: '2003-01-17'
 column_slug: event-coverage

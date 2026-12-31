@@ -2,7 +2,6 @@
 id: jb220vyz
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/12-07-draft-simulator-12-6-2009
 title: 'Draft Simulator: 12/6/2009'
 published: '2009-12-07'
 column_slug: draft-simulator

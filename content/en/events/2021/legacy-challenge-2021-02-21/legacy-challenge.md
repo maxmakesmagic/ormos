@@ -2,7 +2,6 @@
 id: qv72r3kv
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-02-21/legacy-challenge
 title: Legacy Challenge
 published: '2021-02-21'
 column_slug: null

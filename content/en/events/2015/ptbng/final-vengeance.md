@@ -2,7 +2,6 @@
 id: smwgd9dt
 kind: event
 lang: en
-path: /en/events/2015/ptbng/final-vengeance
 title: 'Final: Vengeance'
 published: '2014-02-23'
 column_slug: null

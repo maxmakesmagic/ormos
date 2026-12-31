@@ -2,7 +2,6 @@
 id: jyrm799j
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-5-olle-rade-vs-fabrizio-anteri
 title: 'ROUND 5: OLLE RADE VS. FABRIZIO ANTERI'
 published: '2014-05-10'
 column_slug: feature

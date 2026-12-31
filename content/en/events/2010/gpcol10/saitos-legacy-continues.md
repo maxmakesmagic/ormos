@@ -2,7 +2,6 @@
 id: 2t4f5hae
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/saitos-legacy-continues
 title: Saito's Legacy Continues!
 published: '2010-08-01'
 column_slug: null

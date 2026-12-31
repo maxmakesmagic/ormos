@@ -2,7 +2,6 @@
 id: 71e1yv6t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-13-plagued
 title: Plagued
 published: '2012-09-13'
 column_slug: daily-deck

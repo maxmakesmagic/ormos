@@ -2,7 +2,6 @@
 id: s13rshx0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-4-results-blue-bracket
 title: Round 4 Results (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

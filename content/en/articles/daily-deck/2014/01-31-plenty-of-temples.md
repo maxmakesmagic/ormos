@@ -2,7 +2,6 @@
 id: yft52s73
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-31-plenty-of-temples
 title: Plenty of Temples
 published: '2014-01-31'
 column_slug: daily-deck

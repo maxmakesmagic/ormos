@@ -2,7 +2,6 @@
 id: e06395xf
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-10-milton-figueroa-vs-michael-kuhman
 title: 'Round 10: Milton Figueroa vs. Michael Kuhman'
 published: null
 column_slug: null

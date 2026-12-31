@@ -2,7 +2,6 @@
 id: jt82qsj9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/05-21-never-tell-me-the-odds
 title: Never Tell Me the Odds
 published: '2013-05-21'
 column_slug: seriousfun

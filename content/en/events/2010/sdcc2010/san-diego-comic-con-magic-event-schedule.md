@@ -2,7 +2,6 @@
 id: wh2hawm4
 kind: event
 lang: en
-path: /en/events/2010/sdcc2010/san-diego-comic-con-magic-event-schedule
 title: San Diego Comic Con Magic Event Schedule
 published: '2010-07-21'
 column_slug: null

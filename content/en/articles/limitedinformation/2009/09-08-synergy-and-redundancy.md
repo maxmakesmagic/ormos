@@ -2,7 +2,6 @@
 id: 3zp0b36w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/09-08-synergy-and-redundancy
 title: Synergy and Redundancy
 published: '2009-09-08'
 column_slug: limitedinformation

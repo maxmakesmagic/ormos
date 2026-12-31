@@ -2,7 +2,6 @@
 id: barf2fw5
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-08-09'
 column_slug: null

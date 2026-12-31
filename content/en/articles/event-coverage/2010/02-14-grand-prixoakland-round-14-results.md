@@ -2,7 +2,6 @@
 id: xwcba3c7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-14-results
 title: 'Grand Prix–Oakland: Round 14 Results'
 published: '2010-02-14'
 column_slug: event-coverage

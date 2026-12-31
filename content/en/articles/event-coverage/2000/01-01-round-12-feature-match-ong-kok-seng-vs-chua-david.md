@@ -2,7 +2,6 @@
 id: ee5s99b5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-ong-kok-seng-vs-chua-david
 title: 'Round 12 Feature Match: Ong, Kok Seng vs. Chua, David'
 published: '2000-01-01'
 column_slug: event-coverage

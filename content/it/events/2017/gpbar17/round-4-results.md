@@ -2,7 +2,6 @@
 id: pc5ypcj2
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-03-11'
 column_slug: null

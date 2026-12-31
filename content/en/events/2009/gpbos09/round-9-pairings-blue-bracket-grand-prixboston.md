@@ -2,7 +2,6 @@
 id: vrxd3b0g
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-9-pairings-blue-bracket-grand-prixboston
 title: Round 9 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

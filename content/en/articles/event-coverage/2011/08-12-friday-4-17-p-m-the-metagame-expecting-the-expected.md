@@ -2,7 +2,6 @@
 id: h6hts7wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-friday-4-17-p-m-the-metagame-expecting-the-expected
 title: 'Friday, 4:17 p.m.: The Metagame - Expecting the Expected'
 published: '2011-08-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b1ky9yj7
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/01-09-meet-a-sheriff-of-commander-land
 title: Meet a Sheriff of Commander-land
 published: '2014-01-09'
 column_slug: command-tower

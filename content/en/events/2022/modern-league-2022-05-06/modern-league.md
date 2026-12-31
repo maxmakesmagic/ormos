@@ -2,7 +2,6 @@
 id: xmx1wycb
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-05-06/modern-league
 title: Modern League
 published: '2022-05-06'
 column_slug: null

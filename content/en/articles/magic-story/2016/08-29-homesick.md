@@ -2,7 +2,6 @@
 id: eptw3trk
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-29-homesick
 title: Homesick
 published: '2016-08-29'
 column_slug: magic-story

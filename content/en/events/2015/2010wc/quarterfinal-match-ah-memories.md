@@ -2,7 +2,6 @@
 id: mrt86j06
 kind: event
 lang: en
-path: /en/events/2015/2010wc/quarterfinal-match-ah-memories
 title: 'Quarterfinal Match: Ah, Memories'
 published: '2010-12-12'
 column_slug: null

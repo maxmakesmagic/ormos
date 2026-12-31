@@ -2,7 +2,6 @@
 id: yfb7bpst
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-02-27/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-02-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k3fp8h77
 kind: event
 lang: es
-path: /es/events/2020/gpmad18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-03-08'
 column_slug: null

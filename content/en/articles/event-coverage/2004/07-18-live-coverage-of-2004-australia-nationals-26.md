@@ -2,7 +2,6 @@
 id: cw9d3gxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-18-live-coverage-of-2004-australia-nationals-26
 title: Live Coverage of 2004 Australia Nationals
 published: '2004-07-18'
 column_slug: event-coverage

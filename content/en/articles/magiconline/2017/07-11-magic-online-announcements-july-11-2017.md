@@ -2,7 +2,6 @@
 id: 3x490deq
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/07-11-magic-online-announcements-july-11-2017
 title: Magic Online Announcements July 11, 2017
 published: '2017-07-11'
 column_slug: magiconline

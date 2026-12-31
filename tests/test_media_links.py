@@ -54,8 +54,8 @@ def test_archive_build_routes_known_missing_links(tmp_path: Path) -> None:
         ),
     )
     write_new(
-        tmp_path / "source" / "content" / "philadelphia.md",
-        f"---\nid: philadelphia\npath: {_ARTICLE}\nkind: article\ntitle: Philadelphia podcast\n---\n"
+        tmp_path / "source" / f"content{_ARTICLE}.md",
+        f"---\nid: philadelphia\nkind: article\ntitle: Philadelphia podcast\n---\n"
         f"\n[**Modern Metagame Madness**]({_MISSING}#t=12)\n\n"
         f'<a title="Archived &quot;match&quot;" href="{_RECOVERED}#t=4">Recovered clip</a>\n\n'
         f"[Missing replay]({replay})\n\n"

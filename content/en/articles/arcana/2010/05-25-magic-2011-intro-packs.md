@@ -2,7 +2,6 @@
 id: ctwx0p0n
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-25-magic-2011-intro-packs
 title: Magic 2011 Intro Packs
 published: '2010-05-25'
 column_slug: arcana

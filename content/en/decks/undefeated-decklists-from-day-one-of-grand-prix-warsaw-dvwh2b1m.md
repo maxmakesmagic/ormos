@@ -2,7 +2,6 @@
 id: dvwh2b1m
 kind: deck
 lang: en
-path: /en/decks/undefeated-decklists-from-day-one-of-grand-prix-warsaw-dvwh2b1m
 title: Undefeated Decklists from Day One of Grand Prix Warsaw
 published: 2018-11-24
 event_code: null

@@ -2,7 +2,6 @@
 id: mnffc0jz
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-7-results-7
 title: Round 7 Results
 published: null
 column_slug: null

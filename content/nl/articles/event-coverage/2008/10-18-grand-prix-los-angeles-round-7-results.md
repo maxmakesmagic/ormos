@@ -2,7 +2,6 @@
 id: 025ykak2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-7-results
 title: 'Grand-Prix Los Angeles: Round 7 Results'
 published: '2008-10-18'
 column_slug: event-coverage

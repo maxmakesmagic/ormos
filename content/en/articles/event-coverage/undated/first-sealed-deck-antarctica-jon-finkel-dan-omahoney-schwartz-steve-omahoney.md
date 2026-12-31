@@ -2,7 +2,6 @@
 id: 4qjnjf5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/first-sealed-deck-antarctica-jon-finkel-dan-omahoney-schwartz-steve-omahoney
 title: 'First Sealed Deck: Antarctica (Jon Finkel, Dan O''Mahoney-Schwartz, Steve
   O''Mahoney-Schwartz)'
 published: null

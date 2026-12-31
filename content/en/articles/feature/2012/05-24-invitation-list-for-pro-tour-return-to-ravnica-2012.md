@@ -2,7 +2,6 @@
 id: 68samnyp
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-24-invitation-list-for-pro-tour-return-to-ravnica-2012
 title: Invitation List for Pro Tour Return to Ravnica 2012
 published: '2012-05-24'
 column_slug: feature

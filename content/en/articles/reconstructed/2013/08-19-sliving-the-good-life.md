@@ -2,7 +2,6 @@
 id: pt2tcwyc
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/08-19-sliving-the-good-life
 title: Sliving the Good Life
 published: '2013-08-19'
 column_slug: reconstructed

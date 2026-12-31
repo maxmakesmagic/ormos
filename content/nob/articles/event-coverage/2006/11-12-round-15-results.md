@@ -2,7 +2,6 @@
 id: vy9c0qj1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-12-round-15-results
 title: Round 15 Results
 published: '2006-11-12'
 column_slug: event-coverage

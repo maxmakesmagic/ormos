@@ -2,7 +2,6 @@
 id: 5a2ssyk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-sturla-bingen-and-mattias-kettil
 title: 'Round 11: Sturla Bingen and Mattias Kettil'
 published: '2000-01-01'
 column_slug: event-coverage

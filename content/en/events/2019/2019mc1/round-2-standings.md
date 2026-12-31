@@ -2,7 +2,6 @@
 id: qp930kvm
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-2-standings
 title: Round 2 Standings
 published: '2019-02-19'
 column_slug: null

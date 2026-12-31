@@ -2,7 +2,6 @@
 id: 1114n4dh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-08-grand-prix-dallas-fort-worth-2013-round-10-pairings
 title: Grand Prix Dallas-Fort Worth 2013 Round 10 Pairings
 published: '2013-12-08'
 column_slug: daily-deck

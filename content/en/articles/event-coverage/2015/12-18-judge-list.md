@@ -2,7 +2,6 @@
 id: 4ctw3ee3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-judge-list
 title: Judge List
 published: '2015-12-18'
 column_slug: event-coverage

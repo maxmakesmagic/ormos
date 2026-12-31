@@ -2,7 +2,6 @@
 id: s0spfw1w
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hr3k9fdm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-2011-germany-national-championship
 title: 2011 Germany National Championship
 published: '2011-08-12'
 column_slug: event-coverage

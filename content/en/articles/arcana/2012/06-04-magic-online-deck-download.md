@@ -2,7 +2,6 @@
 id: knxpyx0d
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-04-magic-online-deck-download
 title: Magic Online Deck Download
 published: '2012-06-04'
 column_slug: arcana

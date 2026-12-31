@@ -2,7 +2,6 @@
 id: apt8dtdx
 kind: event
 lang: it
-path: /it/events/2015/gppar15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-05-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8x1rxfj2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-the-brockafellers-vs-original-slackers
 title: '決勝 チームロチェスター: The Brockafellers vs. Original Slackers'
 published: '2003-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t3hgzme8
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-06-20/modern-preliminary
 title: Modern Preliminary
 published: '2020-06-20'
 column_slug: null

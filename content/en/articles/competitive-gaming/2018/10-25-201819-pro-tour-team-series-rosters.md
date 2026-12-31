@@ -2,7 +2,6 @@
 id: tsaash5k
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/10-25-201819-pro-tour-team-series-rosters
 title: 2018–19 Pro Tour Team Series Rosters
 published: '2018-10-25'
 column_slug: competitive-gaming

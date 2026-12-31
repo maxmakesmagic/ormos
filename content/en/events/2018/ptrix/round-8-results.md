@@ -2,7 +2,6 @@
 id: d31dz009
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-8-results
 title: Round 8 Results
 published: '2018-02-02'
 column_slug: null

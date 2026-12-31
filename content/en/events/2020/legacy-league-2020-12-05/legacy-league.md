@@ -2,7 +2,6 @@
 id: cazx5xep
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-12-05/legacy-league
 title: Legacy League
 published: '2020-12-05'
 column_slug: null

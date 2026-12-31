@@ -2,7 +2,6 @@
 id: 1jdq9r0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-07-round-1-pairings
 title: Round 1 Pairings
 published: '2005-08-07'
 column_slug: event-coverage

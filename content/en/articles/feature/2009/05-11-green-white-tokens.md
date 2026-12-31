@@ -2,7 +2,6 @@
 id: ypn1dfwx
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-11-green-white-tokens
 title: Green-White Tokens
 published: '2009-05-11'
 column_slug: feature

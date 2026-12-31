@@ -2,7 +2,6 @@
 id: 8rknkbn7
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-24-round-4-results
 title: Round 4 Results
 published: '2004-07-24'
 column_slug: event-coverage

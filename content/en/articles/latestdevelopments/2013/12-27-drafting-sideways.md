@@ -2,7 +2,6 @@
 id: 1xe37fcz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/12-27-drafting-sideways
 title: Drafting Sideways
 published: '2013-12-27'
 column_slug: latestdevelopments

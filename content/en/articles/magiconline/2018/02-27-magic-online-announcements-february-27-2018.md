@@ -2,7 +2,6 @@
 id: 4pvhp96m
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-27-magic-online-announcements-february-27-2018
 title: Magic Online Announcements, February 27, 2018
 published: '2018-02-27'
 column_slug: magiconline

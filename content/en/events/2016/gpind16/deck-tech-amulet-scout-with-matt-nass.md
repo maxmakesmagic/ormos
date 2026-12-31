@@ -2,7 +2,6 @@
 id: q04k6253
 kind: event
 lang: en
-path: /en/events/2016/gpind16/deck-tech-amulet-scout-with-matt-nass
 title: 'Deck Tech: Amulet Scout with Matt Nass'
 published: '2016-08-27'
 column_slug: null

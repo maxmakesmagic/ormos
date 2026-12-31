@@ -2,7 +2,6 @@
 id: pdjj9rbw
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-09-how-to-eternal-mastersin-graphics
 title: How to Eternal Masters—In Graphics
 published: '2016-06-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e2tntxj9
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/shiels-stands-alone-in-dallas
 title: Shiels Stands Alone in Dallas
 published: '2011-04-10'
 column_slug: null

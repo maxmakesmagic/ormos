@@ -2,7 +2,6 @@
 id: 8ehd590t
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-03-weather-could-impact-launch-parties
 title: Weather Could Impact Launch Parties
 published: '2011-02-03'
 column_slug: feature

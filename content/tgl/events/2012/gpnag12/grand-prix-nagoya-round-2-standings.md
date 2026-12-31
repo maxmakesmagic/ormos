@@ -2,7 +2,6 @@
 id: jy7eveq1
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-2-standings
 title: Grand Prix Nagoya Round 2 Standings
 published: '2012-12-08'
 column_slug: null

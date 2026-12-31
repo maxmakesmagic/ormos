@@ -2,7 +2,6 @@
 id: 2m6x1myp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-1-dan-emmons-vs-kelly-smith
 title: 'Round 1: Dan Emmons vs. Kelly Smith'
 published: '2003-06-28'
 column_slug: event-coverage

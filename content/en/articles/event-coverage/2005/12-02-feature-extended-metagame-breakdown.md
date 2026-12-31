@@ -2,7 +2,6 @@
 id: 9msvhysk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-feature-extended-metagame-breakdown
 title: 'Feature: Extended Metagame Breakdown'
 published: '2005-12-02'
 column_slug: event-coverage

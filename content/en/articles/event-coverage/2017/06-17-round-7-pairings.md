@@ -2,7 +2,6 @@
 id: 1q781fva
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8vvcn8qb
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-3-results
 title: Round 3 Results
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8faddkvc
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-4-standings-by-team
 title: Round 4 Standings (by Team)
 published: null
 column_slug: feature

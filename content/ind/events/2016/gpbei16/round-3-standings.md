@@ -2,7 +2,6 @@
 id: 7rbbp76p
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-04-16'
 column_slug: null

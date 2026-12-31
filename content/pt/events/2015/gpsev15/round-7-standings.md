@@ -2,7 +2,6 @@
 id: mhqnm3nx
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ew4sxxk1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/08-19-opening-for-business
 title: Opening For Business
 published: '2010-08-19'
 column_slug: from-the-lab

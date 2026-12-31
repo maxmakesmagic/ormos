@@ -2,7 +2,6 @@
 id: nyfyh158
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-08-land-quiz
 title: Land Quiz
 published: '2015-10-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ysh80rw4
 kind: event
 lang: en
-path: /en/events/2009/pthon09/finals-the-golden-spike
 title: 'Finals: The Golden Spike'
 published: '2009-06-07'
 column_slug: null

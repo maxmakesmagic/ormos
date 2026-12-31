@@ -2,7 +2,6 @@
 id: cff4wh9n
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-20-five-hall-of-fame-ballots
 title: Five Hall of Fame Ballots
 published: '2005-07-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: m7xy626w
 kind: event
 lang: nl
-path: /nl/events/2011/gpkan11/grand-prix-kansas-city-round-15-pairings
 title: Grand Prix Kansas City Round 15 Pairings
 published: '2011-06-19'
 column_slug: null

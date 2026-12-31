@@ -2,7 +2,6 @@
 id: j38nzjhc
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-07-23'
 column_slug: null

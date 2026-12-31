@@ -2,7 +2,6 @@
 id: 91h8x2dq
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-7-the-old-shell-game
 title: 'Round 7: The Old Shell Game'
 published: null
 column_slug: null

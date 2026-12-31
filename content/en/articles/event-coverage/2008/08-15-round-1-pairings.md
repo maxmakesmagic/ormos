@@ -2,7 +2,6 @@
 id: ssdqfxh6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-1-pairings
 title: Round 1 Pairings
 published: '2008-08-15'
 column_slug: event-coverage

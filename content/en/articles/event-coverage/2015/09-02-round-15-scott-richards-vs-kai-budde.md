@@ -2,7 +2,6 @@
 id: fxzxyepx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-15-scott-richards-vs-kai-budde
 title: 'Round 15: Scott Richards vs. Kai Budde'
 published: '2015-09-02'
 column_slug: event-coverage

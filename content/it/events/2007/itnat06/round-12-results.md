@@ -2,7 +2,6 @@
 id: 9s48qm0j
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

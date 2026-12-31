@@ -2,7 +2,6 @@
 id: 2y5ydgaj
 kind: event
 lang: cat
-path: /cat/events/2007/releases-eu/eventide-launch-party-locations
 title: Eventide Launch Party Locations
 published: null
 column_slug: null

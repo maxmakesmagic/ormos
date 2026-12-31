@@ -2,7 +2,6 @@
 id: k3p6p217
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/02-27-tap-one-mountain
 title: Tap One Mountain
 published: '2002-02-27'
 column_slug: uncommonknowledge

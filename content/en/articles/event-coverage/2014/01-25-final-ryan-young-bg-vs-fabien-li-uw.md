@@ -2,7 +2,6 @@
 id: 23x3cmtq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-final-ryan-young-bg-vs-fabien-li-uw
 title: Final – Ryan Young (BG) vs Fabien Li (UW)
 published: '2014-01-25'
 column_slug: event-coverage

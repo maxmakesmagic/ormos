@@ -2,7 +2,6 @@
 id: k7zf73er
 kind: deck
 lang: en
-path: /en/decks/player-of-the-year-playoff-decklists-k7zf73er
 title: Player of the Year Playoff Decklists
 published: 2018-11-05
 event_code: null

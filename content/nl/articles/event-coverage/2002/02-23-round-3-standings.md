@@ -2,7 +2,6 @@
 id: 2avt8vs6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/02-23-round-3-standings
 title: Round 3 Standings
 published: '2002-02-23'
 column_slug: event-coverage

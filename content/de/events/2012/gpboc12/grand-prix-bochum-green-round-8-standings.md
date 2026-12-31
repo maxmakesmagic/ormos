@@ -2,7 +2,6 @@
 id: wrd38wjp
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-8-standings
 title: Grand Prix Bochum Green Round 8 Standings
 published: '2012-11-17'
 column_slug: null

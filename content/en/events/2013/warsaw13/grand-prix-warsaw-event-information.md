@@ -2,7 +2,6 @@
 id: grtpkb3x
 kind: event
 lang: en
-path: /en/events/2013/warsaw13/grand-prix-warsaw-event-information
 title: Grand Prix Warsaw Event Information
 published: null
 column_slug: null

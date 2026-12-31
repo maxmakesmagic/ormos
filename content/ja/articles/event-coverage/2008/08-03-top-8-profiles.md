@@ -2,7 +2,6 @@
 id: 26rd7g6z
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/08-03-top-8-profiles
 title: Top 8 Profiles
 published: '2008-08-03'
 column_slug: event-coverage

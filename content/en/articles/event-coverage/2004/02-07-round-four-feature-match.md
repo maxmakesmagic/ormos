@@ -2,7 +2,6 @@
 id: jga4ewtf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-four-feature-match
 title: 'Round Four Feature Match:'
 published: '2004-02-07'
 column_slug: event-coverage

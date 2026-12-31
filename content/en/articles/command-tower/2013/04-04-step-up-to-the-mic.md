@@ -2,7 +2,6 @@
 id: td7tthk6
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/04-04-step-up-to-the-mic
 title: Step Up to the Mic
 published: '2013-04-04'
 column_slug: command-tower

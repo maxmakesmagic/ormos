@@ -2,7 +2,6 @@
 id: vmhek4k2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-4-vs-zvi-mowshowitz
 title: 'ラウンド 4 : 岡本尋 vs. Zvi Mowshowitz'
 published: '2003-01-17'
 column_slug: event-coverage

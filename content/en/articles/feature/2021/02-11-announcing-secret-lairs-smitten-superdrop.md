@@ -2,7 +2,6 @@
 id: 9p59cgjq
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-11-announcing-secret-lairs-smitten-superdrop
 title: Announcing Secret Lair's Smitten Superdrop
 published: '2021-02-11'
 column_slug: feature

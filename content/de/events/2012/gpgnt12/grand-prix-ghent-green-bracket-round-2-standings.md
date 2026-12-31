@@ -2,7 +2,6 @@
 id: sfxm4pvr
 kind: event
 lang: de
-path: /de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-2-standings
 title: Grand Prix Ghent Green Bracket Round 2 Standings
 published: '2012-07-21'
 column_slug: null

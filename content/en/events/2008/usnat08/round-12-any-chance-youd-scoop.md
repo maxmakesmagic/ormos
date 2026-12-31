@@ -2,7 +2,6 @@
 id: 4swyzmrv
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-12-any-chance-youd-scoop
 title: 'Round 12: "Any Chance You''d Scoop?"'
 published: null
 column_slug: null

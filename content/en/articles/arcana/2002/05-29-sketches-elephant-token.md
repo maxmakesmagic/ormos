@@ -2,7 +2,6 @@
 id: hwn253rj
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-29-sketches-elephant-token
 title: 'Sketches: Elephant Token'
 published: '2002-05-29'
 column_slug: arcana

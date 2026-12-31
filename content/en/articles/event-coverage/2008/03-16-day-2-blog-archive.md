@@ -2,7 +2,6 @@
 id: zxamvz9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2008-03-16'
 column_slug: event-coverage

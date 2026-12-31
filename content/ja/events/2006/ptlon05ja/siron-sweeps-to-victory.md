@@ -2,7 +2,6 @@
 id: 2hk5z5s7
 kind: event
 lang: ja
-path: /ja/events/2006/ptlon05ja/siron-sweeps-to-victory
 title: Siron Sweeps to Victory
 published: null
 column_slug: null

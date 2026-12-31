@@ -2,7 +2,6 @@
 id: s25bd84x
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/04-01-round-10-standings
 title: Round 10 Standings
 published: '2007-04-01'
 column_slug: event-coverage

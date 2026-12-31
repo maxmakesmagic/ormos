@@ -2,7 +2,6 @@
 id: gje1f4er
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-16-mirage-holiday-to-do-list
 title: Mirage Holiday To-Do List
 published: '2005-11-16'
 column_slug: arcana

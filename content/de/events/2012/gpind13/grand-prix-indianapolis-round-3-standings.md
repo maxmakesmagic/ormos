@@ -2,7 +2,6 @@
 id: zw28hcgn
 kind: event
 lang: de
-path: /de/events/2012/gpind13/grand-prix-indianapolis-round-3-standings
 title: Grand Prix Indianapolis Round 3 Standings
 published: '2012-12-22'
 column_slug: null

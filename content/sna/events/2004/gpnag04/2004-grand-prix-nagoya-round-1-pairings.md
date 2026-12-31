@@ -2,7 +2,6 @@
 id: k2csm6ra
 kind: event
 lang: sna
-path: /sna/events/2004/gpnag04/2004-grand-prix-nagoya-round-1-pairings
 title: 2004 Grand Prix Nagoya Round 1 Pairings
 published: null
 column_slug: null

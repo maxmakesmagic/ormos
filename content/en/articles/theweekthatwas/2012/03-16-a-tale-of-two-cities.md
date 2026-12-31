@@ -2,7 +2,6 @@
 id: k1qn4j10
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/03-16-a-tale-of-two-cities
 title: A Tale of Two Cities
 published: '2012-03-16'
 column_slug: theweekthatwas

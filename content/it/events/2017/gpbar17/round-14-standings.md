@@ -2,7 +2,6 @@
 id: 5ky276r0
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-03-12'
 column_slug: null

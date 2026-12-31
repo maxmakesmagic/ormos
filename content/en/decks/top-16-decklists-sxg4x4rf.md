@@ -2,7 +2,6 @@
 id: sxg4x4rf
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-sxg4x4rf
 title: Top 16 Decklists
 published: 2016-10-30
 event_code: null

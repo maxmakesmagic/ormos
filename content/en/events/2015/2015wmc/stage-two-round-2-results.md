@@ -2,7 +2,6 @@
 id: g8efrkf4
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-two-round-2-results
 title: STAGE TWO ROUND 2 RESULTS
 published: '2015-12-13'
 column_slug: null

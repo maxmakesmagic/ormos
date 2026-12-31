@@ -2,7 +2,6 @@
 id: cdyrex9h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-07-cdyrex9h
 title: インビテーショナル：石田格
 published: '2002-11-07'
 column_slug: event-coverage

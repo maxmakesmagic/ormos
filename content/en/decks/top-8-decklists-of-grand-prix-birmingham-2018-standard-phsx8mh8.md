@@ -2,7 +2,6 @@
 id: phsx8mh8
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-birmingham-2018-standard-phsx8mh8
 title: Top 8 Decklists of Grand Prix Birmingham 2018 (Standard)
 published: 2018-05-13
 event_code: null

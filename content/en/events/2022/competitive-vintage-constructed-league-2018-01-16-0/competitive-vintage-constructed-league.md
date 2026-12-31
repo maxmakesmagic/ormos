@@ -2,7 +2,6 @@
 id: jpm3489c
 kind: event
 lang: en
-path: /en/events/2022/competitive-vintage-constructed-league-2018-01-16-0/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-01-16'
 column_slug: null

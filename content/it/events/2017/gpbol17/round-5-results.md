@@ -2,7 +2,6 @@
 id: 2z40m092
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-05-06'
 column_slug: null

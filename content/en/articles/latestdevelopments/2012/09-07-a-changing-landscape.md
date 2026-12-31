@@ -2,7 +2,6 @@
 id: 31zeryxp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/09-07-a-changing-landscape
 title: A Changing Landscape
 published: '2012-09-07'
 column_slug: latestdevelopments

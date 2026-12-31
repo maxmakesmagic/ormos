@@ -2,7 +2,6 @@
 id: 6ac1ws6k
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/cool-day-2-decks
 title: Cool Day 2 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bjtbpsys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-noah-boeken
 title: Top 8 Profile - Noah Boeken
 published: '2015-12-16'
 column_slug: event-coverage

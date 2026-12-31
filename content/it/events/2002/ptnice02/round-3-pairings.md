@@ -2,7 +2,6 @@
 id: xepy1rw8
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

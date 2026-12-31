@@ -2,7 +2,6 @@
 id: qnaqtfc9
 kind: event
 lang: en
-path: /en/events/2008/taipei08/grand-prixtaipei
 title: Grand Prix–Taipei
 published: null
 column_slug: null

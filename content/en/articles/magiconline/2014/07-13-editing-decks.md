@@ -2,7 +2,6 @@
 id: 70mq5zfq
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-13-editing-decks
 title: Editing Decks
 published: '2014-07-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 2d671dzd
 kind: event
 lang: nob
-path: /nob/events/2016/gpoak16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-01-10'
 column_slug: null

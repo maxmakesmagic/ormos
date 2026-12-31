@@ -2,7 +2,6 @@
 id: wp7q8r4s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-28-new-standard-rdw
 title: New Standard RDW
 published: '2011-06-28'
 column_slug: daily-deck

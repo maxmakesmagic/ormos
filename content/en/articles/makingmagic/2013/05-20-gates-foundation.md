@@ -2,7 +2,6 @@
 id: r34mhh60
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-20-gates-foundation
 title: Gates Foundation
 published: '2013-05-20'
 column_slug: makingmagic

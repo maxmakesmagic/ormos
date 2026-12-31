@@ -2,7 +2,6 @@
 id: vpfwzy63
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-09-the-worlds-of-magic-origins
 title: The Worlds of Magic Origins
 published: '2015-07-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e85eh9dk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/04-19-cytoplasts-the-other-blue-green-meat
 title: Cytoplasts, the Other Blue/Green Meat
 published: '2006-04-19'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: edmzs8zk
 kind: event
 lang: en
-path: /en/events/2004/gppari04/edmzs8zk
 title: Untitled document
 published: null
 column_slug: null

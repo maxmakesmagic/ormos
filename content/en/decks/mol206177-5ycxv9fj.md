@@ -2,7 +2,6 @@
 id: 5ycxv9fj
 kind: deck
 lang: en
-path: /en/decks/mol206177-5ycxv9fj
 title: Magic Online Premier Event Top 8 Decklists (mol206177)
 published: null
 event_code: null

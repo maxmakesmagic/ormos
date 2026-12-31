@@ -2,7 +2,6 @@
 id: tdd0f8yp
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/12-15-redemption-replays-free-trial-server-and-more
 title: Redemption, Replays, Free Trial Server and more!
 published: '2008-12-15'
 column_slug: magiconline

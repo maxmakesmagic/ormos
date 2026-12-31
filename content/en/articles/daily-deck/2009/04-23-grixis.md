@@ -2,7 +2,6 @@
 id: z4xh2d6h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-23-grixis
 title: Grixis
 published: '2009-04-23'
 column_slug: daily-deck

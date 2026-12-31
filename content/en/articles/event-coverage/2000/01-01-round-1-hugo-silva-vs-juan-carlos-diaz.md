@@ -2,7 +2,6 @@
 id: qaeg7j1y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-hugo-silva-vs-juan-carlos-diaz
 title: 'Round 1: Hugo Silva vs. Juan Carlos Diaz'
 published: '2000-01-01'
 column_slug: event-coverage

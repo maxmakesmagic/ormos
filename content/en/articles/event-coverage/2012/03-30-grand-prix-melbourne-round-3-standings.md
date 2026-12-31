@@ -2,7 +2,6 @@
 id: pedy0bme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-3-standings
 title: Grand Prix Melbourne Round 3 Standings
 published: '2012-03-30'
 column_slug: event-coverage

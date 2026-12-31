@@ -2,7 +2,6 @@
 id: 12g5jxap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-team-round-1-is-this-real-unlife
 title: 'Team Round 1: Is This Real Unlife?'
 published: '2011-11-17'
 column_slug: event-coverage

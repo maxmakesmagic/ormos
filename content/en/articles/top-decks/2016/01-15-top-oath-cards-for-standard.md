@@ -2,7 +2,6 @@
 id: r00182sv
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/01-15-top-oath-cards-for-standard
 title: Top Oath Cards for Standard
 published: '2016-01-15'
 column_slug: top-decks

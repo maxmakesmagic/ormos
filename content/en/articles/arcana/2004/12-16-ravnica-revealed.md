@@ -2,7 +2,6 @@
 id: t7p6w8w3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-16-ravnica-revealed
 title: Ravnica Revealed
 published: '2004-12-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fh5swyxm
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-13-vs-gadiel-szleifer
 title: 'Round 13: 浅原 晃(神奈川) vs. Gadiel Szleifer(アメリカ)'
 published: null
 column_slug: null

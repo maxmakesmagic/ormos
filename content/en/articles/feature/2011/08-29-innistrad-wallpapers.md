@@ -2,7 +2,6 @@
 id: 82shnm1j
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-29-innistrad-wallpapers
 title: Innistrad Wallpapers
 published: '2011-08-29'
 column_slug: feature

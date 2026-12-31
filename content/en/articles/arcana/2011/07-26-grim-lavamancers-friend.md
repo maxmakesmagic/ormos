@@ -2,7 +2,6 @@
 id: ng8zy5za
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-26-grim-lavamancers-friend
 title: Grim Lavamancer's Friend
 published: '2011-07-26'
 column_slug: arcana

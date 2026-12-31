@@ -2,7 +2,6 @@
 id: 79kzz0wa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-10-standings
 title: Round 10 Standings
 published: '2008-02-15'
 column_slug: event-coverage

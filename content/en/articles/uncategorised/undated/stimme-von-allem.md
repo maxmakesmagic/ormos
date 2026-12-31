@@ -2,7 +2,6 @@
 id: h27x1eh2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/stimme-von-allem
 title: Stimme von Allem
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: ndfk4p5g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/09-02-answering-the-riddler-s
 title: Answering the Riddler(s)
 published: '2003-09-02'
 column_slug: seriousfun

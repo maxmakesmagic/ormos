@@ -2,7 +2,6 @@
 id: eb8v4esp
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-2-standings
 title: Grand Prix Orlando Round 2 Standings
 published: '2012-01-14'
 column_slug: null

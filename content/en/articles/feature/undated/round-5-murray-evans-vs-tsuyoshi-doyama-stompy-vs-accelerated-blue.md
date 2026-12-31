@@ -2,7 +2,6 @@
 id: 6ndw245x
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-5-murray-evans-vs-tsuyoshi-doyama-stompy-vs-accelerated-blue
 title: 'Round 5: Murray Evans vs. Tsuyoshi Doyama Stompy vs. Accelerated Blue'
 published: null
 column_slug: feature

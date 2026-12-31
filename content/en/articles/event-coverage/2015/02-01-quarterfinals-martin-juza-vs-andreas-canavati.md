@@ -2,7 +2,6 @@
 id: zemf878q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/02-01-quarterfinals-martin-juza-vs-andreas-canavati
 title: 'Quarterfinals: Martin Jůza vs. Andreas Canavati'
 published: '2015-02-01'
 column_slug: event-coverage

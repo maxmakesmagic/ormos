@@ -2,7 +2,6 @@
 id: y4zj7j4d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/y4zj7j4d
 title: グランプリ直前エクステンデッド総集編
 published: null
 column_slug: event-coverage

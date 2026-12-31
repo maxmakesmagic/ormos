@@ -2,7 +2,6 @@
 id: 0n59pv19
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/05-06-a-little-bit-of-this-a-little-bit-of-that
 title: A Little Bit of This, a Little Bit of That
 published: '2010-05-06'
 column_slug: top-decks

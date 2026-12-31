@@ -2,7 +2,6 @@
 id: e3a9d6f4
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/12-alliances-frequently-asked-questions
 title: 'Alliances Frequently Asked Questions: Diminishing Obedience Edition'
 published: '1996'
 column_slug: duelist-features

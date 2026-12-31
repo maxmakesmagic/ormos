@@ -2,7 +2,6 @@
 id: 4erhm7j8
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-4erhm7j8
 title: Top 8 Decklists
 published: 2015-11-09
 event_code: null

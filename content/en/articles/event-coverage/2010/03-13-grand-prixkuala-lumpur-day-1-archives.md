@@ -2,7 +2,6 @@
 id: wy8seraf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-day-1-archives
 title: 'Grand Prix–Kuala Lumpur: Day 1 Archives'
 published: '2010-03-13'
 column_slug: event-coverage

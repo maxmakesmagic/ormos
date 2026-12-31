@@ -2,7 +2,6 @@
 id: v18saqs1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-round-6-julien-nuijten-vs-akira-asahara-elimination-rears-its-ugly-head
 title: 'Round 6: Julien Nuijten vs. Akira Asahara: Elimination Rears its Ugly Head'
 published: '2005-05-06'
 column_slug: event-coverage

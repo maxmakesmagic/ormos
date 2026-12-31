@@ -2,7 +2,6 @@
 id: 9wa0czw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-11-results
 title: 'Round 11: Results'
 published: '2006-02-05'
 column_slug: event-coverage

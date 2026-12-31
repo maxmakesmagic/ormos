@@ -2,7 +2,6 @@
 id: jf8bvz2e
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/2002-grand-prix-melbourne-final-standings
 title: 2002 Grand Prix Melbourne Final Standings
 published: null
 column_slug: null

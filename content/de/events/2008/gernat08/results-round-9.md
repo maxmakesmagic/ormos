@@ -2,7 +2,6 @@
 id: d3rqs2kw
 kind: event
 lang: de
-path: /de/events/2008/gernat08/results-round-9
 title: Results Round 9
 published: '2008-08-29'
 column_slug: null

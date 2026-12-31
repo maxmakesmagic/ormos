@@ -2,7 +2,6 @@
 id: 8hhtrecv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-04-modern-tokens
 title: Modern Tokens
 published: '2012-01-04'
 column_slug: daily-deck

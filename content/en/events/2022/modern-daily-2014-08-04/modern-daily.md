@@ -2,7 +2,6 @@
 id: gsw3ys58
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-08-04/modern-daily
 title: Modern Daily
 published: '2014-08-04'
 column_slug: null

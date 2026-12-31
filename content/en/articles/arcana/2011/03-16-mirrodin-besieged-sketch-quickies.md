@@ -2,7 +2,6 @@
 id: 81pqm6d9
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-16-mirrodin-besieged-sketch-quickies
 title: Mirrodin Besieged Sketch Quickies
 published: '2011-03-16'
 column_slug: arcana

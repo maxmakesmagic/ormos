@@ -2,7 +2,6 @@
 id: d8gm77n8
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-round-2-results
 title: Grand Prix Hong Kong 2013 Round 2 Results
 published: '2013-10-19'
 column_slug: null

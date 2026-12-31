@@ -2,7 +2,6 @@
 id: 8s8jswch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-5-jens-thoren-vs-carlos-romao
 title: 'Round 5: Jens Thoren vs. Carlos Romao'
 published: '2002-11-08'
 column_slug: event-coverage

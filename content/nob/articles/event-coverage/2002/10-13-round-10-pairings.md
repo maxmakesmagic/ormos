@@ -2,7 +2,6 @@
 id: bmm2f529
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-10-pairings
 title: Round 10 Pairings
 published: '2002-10-13'
 column_slug: event-coverage

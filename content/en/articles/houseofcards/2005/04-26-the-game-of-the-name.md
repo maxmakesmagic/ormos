@@ -2,7 +2,6 @@
 id: 0s16dk2f
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/04-26-the-game-of-the-name
 title: The Game of the Name
 published: '2005-04-26'
 column_slug: houseofcards

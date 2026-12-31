@@ -2,7 +2,6 @@
 id: r4n1cawd
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-06-11'
 column_slug: null

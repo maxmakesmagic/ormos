@@ -2,7 +2,6 @@
 id: nfwzwm4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-canada-national-championship
 title: Live Coverage of 2003 Canada National Championship
 published: null
 column_slug: event-coverage

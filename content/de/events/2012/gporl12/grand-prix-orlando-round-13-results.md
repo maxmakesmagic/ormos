@@ -2,7 +2,6 @@
 id: cmna493j
 kind: event
 lang: de
-path: /de/events/2012/gporl12/grand-prix-orlando-round-13-results
 title: Grand Prix Orlando Round 13 Results
 published: '2012-01-14'
 column_slug: null

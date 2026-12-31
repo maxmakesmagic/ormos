@@ -2,7 +2,6 @@
 id: 2xfw5neg
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-7-standings
 title: Grand Prix Mexico City Round 7 Standings
 published: '2012-03-24'
 column_slug: null

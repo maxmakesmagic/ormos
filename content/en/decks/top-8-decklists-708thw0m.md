@@ -2,7 +2,6 @@
 id: 708thw0m
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-708thw0m
 title: Top 8 Decklists
 published: 2016-08-14
 event_code: null

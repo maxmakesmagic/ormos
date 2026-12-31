@@ -2,7 +2,6 @@
 id: 7nh737n8
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/grand-prix-trial-winners
 title: Grand Prix Trial Winners
 published: '2015-07-25'
 column_slug: null

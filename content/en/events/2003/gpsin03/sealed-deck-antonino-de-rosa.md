@@ -2,7 +2,6 @@
 id: 3q9kxkdz
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/sealed-deck-antonino-de-rosa
 title: 'Sealed Deck: Antonino De Rosa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4qtce768
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2014-10-26'
 column_slug: null

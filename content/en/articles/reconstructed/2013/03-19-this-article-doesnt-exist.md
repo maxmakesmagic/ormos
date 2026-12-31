@@ -2,7 +2,6 @@
 id: a8617ew1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/03-19-this-article-doesnt-exist
 title: This Article Doesn't Exist
 published: '2013-03-19'
 column_slug: reconstructed

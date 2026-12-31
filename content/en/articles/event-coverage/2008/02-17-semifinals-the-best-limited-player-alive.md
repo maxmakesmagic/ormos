@@ -2,7 +2,6 @@
 id: bghhsb60
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-17-semifinals-the-best-limited-player-alive
 title: 'Semifinals: The Best Limited Player Alive'
 published: '2008-02-17'
 column_slug: event-coverage

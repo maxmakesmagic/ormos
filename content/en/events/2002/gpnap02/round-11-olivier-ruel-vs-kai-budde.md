@@ -2,7 +2,6 @@
 id: tv54awtd
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-11-olivier-ruel-vs-kai-budde
 title: 'Round 11: Olivier Ruel vs. Kai Budde'
 published: null
 column_slug: null

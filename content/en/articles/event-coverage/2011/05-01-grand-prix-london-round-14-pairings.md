@@ -2,7 +2,6 @@
 id: rkc7t139
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-14-pairings
 title: Grand Prix London Round 14 Pairings
 published: '2011-05-01'
 column_slug: event-coverage

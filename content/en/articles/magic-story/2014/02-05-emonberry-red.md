@@ -2,7 +2,6 @@
 id: cc20yzvv
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/02-05-emonberry-red
 title: Emonberry Red
 published: '2014-02-05'
 column_slug: magic-story

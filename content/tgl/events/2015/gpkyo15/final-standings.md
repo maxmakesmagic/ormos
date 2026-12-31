@@ -2,7 +2,6 @@
 id: chxxrdm3
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/final-standings
 title: Final Standings
 published: '2015-04-21'
 column_slug: null

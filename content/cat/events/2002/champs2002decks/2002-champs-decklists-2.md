@@ -2,7 +2,6 @@
 id: va32f31e
 kind: event
 lang: cat
-path: /cat/events/2002/champs2002decks/2002-champs-decklists-2
 title: 2002 Champs Decklists
 published: null
 column_slug: null

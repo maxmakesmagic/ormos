@@ -2,7 +2,6 @@
 id: f4m74sh1
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/kaladesh-draft-highlights
 title: Kaladesh Draft Highlights
 published: '2017-01-07'
 column_slug: null

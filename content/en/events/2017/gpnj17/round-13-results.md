@@ -2,7 +2,6 @@
 id: mdhga7b3
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-03-12'
 column_slug: null

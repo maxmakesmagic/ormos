@@ -2,7 +2,6 @@
 id: rgrn716q
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/08-15-developing-annihilation
 title: Developing Annihilation
 published: '2014-08-15'
 column_slug: latestdevelopments

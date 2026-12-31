@@ -2,7 +2,6 @@
 id: 9ed7fm68
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-1-standings
 title: Round 1 Standings
 published: '2018-03-15'
 column_slug: null

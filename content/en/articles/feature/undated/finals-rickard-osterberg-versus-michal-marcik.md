@@ -2,7 +2,6 @@
 id: 5dk349xa
 kind: article
 lang: en
-path: /en/articles/feature/undated/finals-rickard-osterberg-versus-michal-marcik
 title: Finals - Rickard Österberg versus Michal Marcik
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3p1x5a5p
 kind: event
 lang: ind
-path: /ind/events/2007/gpkra07/round-1-results-green
 title: Round 1 Results (Green)
 published: null
 column_slug: null

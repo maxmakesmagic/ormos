@@ -2,7 +2,6 @@
 id: gmqbap8n
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-13-coldsnap-release-promo-card-revealed
 title: Coldsnap Release Promo Card Revealed
 published: '2006-07-13'
 column_slug: arcana

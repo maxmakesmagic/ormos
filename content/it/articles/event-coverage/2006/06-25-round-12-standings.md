@@ -2,7 +2,6 @@
 id: gdc7rsyn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-25-round-12-standings
 title: Round 12 Standings
 published: '2006-06-25'
 column_slug: event-coverage

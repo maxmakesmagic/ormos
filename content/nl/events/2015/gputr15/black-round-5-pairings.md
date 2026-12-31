@@ -2,7 +2,6 @@
 id: y980zs4m
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-5-pairings
 title: BLACK ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

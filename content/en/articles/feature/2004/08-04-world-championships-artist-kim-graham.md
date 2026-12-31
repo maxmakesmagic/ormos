@@ -2,7 +2,6 @@
 id: serp0s6j
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-04-world-championships-artist-kim-graham
 title: 'World Championships Artist: Kim Graham'
 published: '2004-08-04'
 column_slug: feature

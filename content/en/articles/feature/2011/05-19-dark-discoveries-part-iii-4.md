@@ -2,7 +2,6 @@
 id: f7g6ffy3
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-19-dark-discoveries-part-iii-4
 title: Dark Discoveries, Part III
 published: '2011-05-19'
 column_slug: feature

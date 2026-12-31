@@ -2,7 +2,6 @@
 id: rjz2znwn
 kind: event
 lang: en
-path: /en/events/2002/euro02/2002-european-championship-photo-coverage
 title: 2002 European Championship Photo Coverage
 published: null
 column_slug: null

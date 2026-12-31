@@ -2,7 +2,6 @@
 id: ynnbvr0p
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2016-08-06'
 column_slug: null

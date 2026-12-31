@@ -2,7 +2,6 @@
 id: hmqhraha
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-11-prize-payment-announcement
 title: Prize Payment Announcement
 published: '2015-05-11'
 column_slug: feature

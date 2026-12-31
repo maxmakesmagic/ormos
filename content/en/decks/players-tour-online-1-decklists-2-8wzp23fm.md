@@ -2,7 +2,6 @@
 id: 8wzp23fm
 kind: deck
 lang: en
-path: /en/decks/players-tour-online-1-decklists-2-8wzp23fm
 title: Players Tour Online 1 Decklists 2
 published: null
 event_code: null

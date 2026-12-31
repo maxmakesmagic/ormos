@@ -2,7 +2,6 @@
 id: dpcp4fmw
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-04-m12-prerelease-primer
 title: M12 Prerelease Primer
 published: '2011-07-04'
 column_slug: feature

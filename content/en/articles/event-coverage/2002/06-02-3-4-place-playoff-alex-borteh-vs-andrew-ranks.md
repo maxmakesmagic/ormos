@@ -2,7 +2,6 @@
 id: pzg5wref
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-3-4-place-playoff-alex-borteh-vs-andrew-ranks
 title: '3/4-Place Playoff: Alex Borteh vs. Andrew Ranks'
 published: '2002-06-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gyr8kdp2
 kind: event
 lang: en
-path: /en/events/2017/pthou/quarterfinals-21-samuel-pardee-vs-yusuke-sasabe
 title: 'Quarterfinals: (21) Samuel Pardee vs. Yusuke Sasabe'
 published: '2017-07-30'
 column_slug: null

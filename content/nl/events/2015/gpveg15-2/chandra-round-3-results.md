@@ -2,7 +2,6 @@
 id: 40askaeq
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/chandra-round-3-results
 title: CHANDRA ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

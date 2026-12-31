@@ -2,7 +2,6 @@
 id: cg43qghv
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/06-17-flavor-driven
 title: Flavor Driven
 published: '2009-06-17'
 column_slug: savortheflavor

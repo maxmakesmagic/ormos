@@ -2,7 +2,6 @@
 id: faaj0v4r
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-03-07'
 column_slug: null

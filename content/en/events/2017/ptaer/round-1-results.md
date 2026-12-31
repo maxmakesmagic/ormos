@@ -2,7 +2,6 @@
 id: 1b2vme54
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-02-03'
 column_slug: null

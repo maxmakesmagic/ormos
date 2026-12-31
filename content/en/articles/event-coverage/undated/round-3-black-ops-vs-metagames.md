@@ -2,7 +2,6 @@
 id: tc8fa6bv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-black-ops-vs-metagames
 title: 'Round 3: Black Ops vs. Metagames'
 published: null
 column_slug: event-coverage

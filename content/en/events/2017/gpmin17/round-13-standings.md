@@ -2,7 +2,6 @@
 id: r08v4tx1
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-08-06'
 column_slug: null

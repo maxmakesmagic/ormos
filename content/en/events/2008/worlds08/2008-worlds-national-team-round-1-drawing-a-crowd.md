@@ -2,7 +2,6 @@
 id: e3cgxhrz
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-national-team-round-1-drawing-a-crowd
 title: '2008 Worlds National Team Round 1: Drawing a Crowd'
 published: null
 column_slug: null

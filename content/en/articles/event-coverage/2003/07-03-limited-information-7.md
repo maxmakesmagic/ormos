@@ -2,7 +2,6 @@
 id: 0w6nt0e6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-03-limited-information-7
 title: Limited Information 7
 published: '2003-07-03'
 column_slug: event-coverage

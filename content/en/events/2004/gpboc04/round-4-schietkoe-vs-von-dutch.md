@@ -2,7 +2,6 @@
 id: g91zxknh
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-4-schietkoe-vs-von-dutch
 title: 'Round 4: Schietkoe vs. Von Dutch'
 published: null
 column_slug: null

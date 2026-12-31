@@ -2,7 +2,6 @@
 id: ckvyt992
 kind: event
 lang: en
-path: /en/events/2016/gppit16/top-100-metagame-breakdown
 title: Top 100 Metagame Breakdown
 published: '2016-06-26'
 column_slug: null

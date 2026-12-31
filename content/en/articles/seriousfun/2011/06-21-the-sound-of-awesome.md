@@ -2,7 +2,6 @@
 id: je84296a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/06-21-the-sound-of-awesome
 title: The Sound of Awesome
 published: '2011-06-21'
 column_slug: seriousfun

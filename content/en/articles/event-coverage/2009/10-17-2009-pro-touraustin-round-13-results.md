@@ -2,7 +2,6 @@
 id: v1a00ds3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-2009-pro-touraustin-round-13-results
 title: '2009 Pro Tour–Austin: Round 13 Results'
 published: '2009-10-17'
 column_slug: event-coverage

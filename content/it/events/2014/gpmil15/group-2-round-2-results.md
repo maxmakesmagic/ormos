@@ -2,7 +2,6 @@
 id: 8kn8t11e
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-2-results
 title: GROUP 2, ROUND 2 RESULTS
 published: '2014-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 11ct4k7z
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-5-standings
 title: Grand Prix Lincoln 2012 - Round 5 Standings
 published: '2012-02-18'
 column_slug: null

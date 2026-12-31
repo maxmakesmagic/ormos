@@ -2,7 +2,6 @@
 id: 3e1484gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-round-13-results
 title: Round 13 Results
 published: '2006-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8v4nhhxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-pedro-rodriguez-motta-vs-michel-shirozono
 title: 'Round 6 Feature Match: Pedro Rodriguez Motta vs. Michel Shirozono'
 published: null
 column_slug: event-coverage

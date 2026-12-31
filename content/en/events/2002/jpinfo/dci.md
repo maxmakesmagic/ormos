@@ -2,7 +2,6 @@
 id: 2n6zr7f8
 kind: event
 lang: en
-path: /en/events/2002/jpinfo/dci
 title: DCI 認定大会の主催者へ重要のお知らせ
 published: null
 column_slug: null

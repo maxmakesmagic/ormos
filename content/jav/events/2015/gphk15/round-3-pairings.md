@@ -2,7 +2,6 @@
 id: nq2q4why
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-08-09'
 column_slug: null

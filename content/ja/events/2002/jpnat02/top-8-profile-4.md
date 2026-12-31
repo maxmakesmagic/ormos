@@ -2,7 +2,6 @@
 id: a5kt8a9x
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/top-8-profile-4
 title: Top 8 Profile：小野田倫久
 published: '2002-06-02'
 column_slug: null

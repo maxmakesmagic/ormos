@@ -2,7 +2,6 @@
 id: ze48fvr5
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-17-the-world-of-zendikar
 title: The World of Zendikar
 published: '2009-08-17'
 column_slug: feature

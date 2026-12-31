@@ -2,7 +2,6 @@
 id: 84x67ax6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/10-03-interlude-my-mirage-precon-part-1
 title: 'Interlude: My Mirage Precon, Part 1'
 published: '2005-10-03'
 column_slug: buildingonabudget

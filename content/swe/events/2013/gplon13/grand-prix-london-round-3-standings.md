@@ -2,7 +2,6 @@
 id: 61pwsf1h
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-3-standings
 title: Grand Prix London Round 3 Standings
 published: '2013-02-09'
 column_slug: null

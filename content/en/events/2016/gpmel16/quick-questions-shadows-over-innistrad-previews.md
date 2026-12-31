@@ -2,7 +2,6 @@
 id: v0c7wtqz
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/quick-questions-shadows-over-innistrad-previews
 title: Quick Questions – Shadows Over Innistrad Previews
 published: '2016-03-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6rcmm0km
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-12-14'
 column_slug: null

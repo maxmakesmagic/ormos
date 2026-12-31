@@ -2,7 +2,6 @@
 id: 0eg2enbk
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-12-zendikar-wallpaper-1
 title: Zendikar Wallpaper 1
 published: '2009-08-12'
 column_slug: feature

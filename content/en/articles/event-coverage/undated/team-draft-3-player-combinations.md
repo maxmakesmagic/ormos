@@ -2,7 +2,6 @@
 id: 0n07fshs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-draft-3-player-combinations
 title: 'Team Draft 3: Player Combinations'
 published: null
 column_slug: event-coverage

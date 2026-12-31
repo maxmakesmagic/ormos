@@ -2,7 +2,6 @@
 id: kxzvbe71
 kind: event
 lang: nob
-path: /nob/events/2021/vintage-preliminary-2021-06-10/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-06-10'
 column_slug: null

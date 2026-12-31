@@ -2,7 +2,6 @@
 id: 5h42kber
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

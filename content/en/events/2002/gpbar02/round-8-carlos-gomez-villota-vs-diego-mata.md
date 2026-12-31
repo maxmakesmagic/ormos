@@ -2,7 +2,6 @@
 id: ygcyn2vr
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-8-carlos-gomez-villota-vs-diego-mata
 title: 'Round 8: Carlos Gomez Villota vs. Diego Mata'
 published: null
 column_slug: null

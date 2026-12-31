@@ -2,7 +2,6 @@
 id: 0ez9z6y7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-03-grand-prix-lille-round-9-results-green-bracket
 title: Grand Prix Lille Round 9 Results Green Bracket
 published: '2012-03-03'
 column_slug: event-coverage

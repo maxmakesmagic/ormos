@@ -2,7 +2,6 @@
 id: spnnxfws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/01-13-pro-touryokohama-qualifying-season-top-8-decklists-2
 title: 'Pro Tour–Yokohama Qualifying Season: Top 8 Decklists'
 published: '2007-01-13'
 column_slug: event-coverage

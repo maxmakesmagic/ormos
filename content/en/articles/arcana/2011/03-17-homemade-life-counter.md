@@ -2,7 +2,6 @@
 id: ambcymtw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-17-homemade-life-counter
 title: Homemade Life Counter
 published: '2011-03-17'
 column_slug: arcana

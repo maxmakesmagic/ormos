@@ -2,7 +2,6 @@
 id: px19na8k
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/05-11-round-5-pairings
 title: Round 5 Pairings
 published: '2002-05-11'
 column_slug: event-coverage

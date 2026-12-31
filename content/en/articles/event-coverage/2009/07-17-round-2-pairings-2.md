@@ -2,7 +2,6 @@
 id: x1hf04qr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-2-pairings-2
 title: Round 2 Pairings
 published: '2009-07-17'
 column_slug: event-coverage

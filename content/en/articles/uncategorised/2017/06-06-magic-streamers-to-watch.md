@@ -2,7 +2,6 @@
 id: n4jeenda
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/06-06-magic-streamers-to-watch
 title: Magic Streamers to Watch
 published: '2017-06-06'
 column_slug: uncategorised

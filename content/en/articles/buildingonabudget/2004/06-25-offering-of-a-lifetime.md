@@ -2,7 +2,6 @@
 id: 9wzrq6hm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/06-25-offering-of-a-lifetime
 title: Offering of a Lifetime
 published: '2004-06-25'
 column_slug: buildingonabudget

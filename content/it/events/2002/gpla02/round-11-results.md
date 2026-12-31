@@ -2,7 +2,6 @@
 id: 0d2e20bb
 kind: event
 lang: it
-path: /it/events/2002/gpla02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

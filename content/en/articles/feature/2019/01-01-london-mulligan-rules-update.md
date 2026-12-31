@@ -2,7 +2,6 @@
 id: n6g6pqnq
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-01-london-mulligan-rules-update
 title: London Mulligan Rules Update
 published: '2019-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bgdq8sqr
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/drafting-with-ben-stark
 title: DRAFTING WITH BEN STARK
 published: '2014-12-14'
 column_slug: null

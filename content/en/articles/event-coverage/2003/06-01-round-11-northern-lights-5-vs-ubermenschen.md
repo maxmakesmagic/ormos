@@ -2,7 +2,6 @@
 id: mn1kfgn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-round-11-northern-lights-5-vs-ubermenschen
 title: 'Round 11: Northern Lights #5 vs. Ubermenschen'
 published: '2003-06-01'
 column_slug: event-coverage

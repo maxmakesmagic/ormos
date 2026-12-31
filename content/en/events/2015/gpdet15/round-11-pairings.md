@@ -2,7 +2,6 @@
 id: 6vtv3e0m
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-16'
 column_slug: null

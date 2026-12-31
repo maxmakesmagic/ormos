@@ -2,7 +2,6 @@
 id: 16v48smj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-godzilla-round-8
 title: Godzilla - Round 8
 published: '2000-01-01'
 column_slug: feature

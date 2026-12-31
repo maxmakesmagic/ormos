@@ -2,7 +2,6 @@
 id: mbwza6pc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/07-27-magic-online-championship-series-2009-season-4-championship-coverage
 title: Magic Online Championship Series - 2009 Season 4 Championship Coverage
 published: '2009-07-27'
 column_slug: magic-online-results

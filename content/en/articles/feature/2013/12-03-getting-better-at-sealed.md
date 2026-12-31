@@ -2,7 +2,6 @@
 id: 919ypvcp
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-getting-better-at-sealed
 title: Getting Better at Sealed
 published: '2013-12-03'
 column_slug: feature

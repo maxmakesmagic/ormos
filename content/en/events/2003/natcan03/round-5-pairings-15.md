@@ -2,7 +2,6 @@
 id: wadadewh
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-5-pairings-15
 title: Round 5 Pairings
 published: null
 column_slug: null

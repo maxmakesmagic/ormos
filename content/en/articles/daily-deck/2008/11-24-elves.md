@@ -2,7 +2,6 @@
 id: mhm4d0jw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-24-elves
 title: Elves!
 published: '2008-11-24'
 column_slug: daily-deck

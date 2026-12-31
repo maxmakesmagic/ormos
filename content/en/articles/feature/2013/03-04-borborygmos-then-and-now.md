@@ -2,7 +2,6 @@
 id: r3yeertb
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-04-borborygmos-then-and-now
 title: Borborygmos Then and Now
 published: '2013-03-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h51954ba
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/quarterfinals-jens-krause-vs-florent-jeudon
 title: 'Quarterfinals: Jens Krause vs. Florent Jeudon'
 published: null
 column_slug: null

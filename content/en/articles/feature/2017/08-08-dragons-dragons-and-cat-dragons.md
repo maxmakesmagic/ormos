@@ -2,7 +2,6 @@
 id: ps98rwjn
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-08-dragons-dragons-and-cat-dragons
 title: Dragons, Dragons, and . . . Cat Dragons
 published: '2017-08-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4v327p5w
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-21-game-day-march-1-2-2014
 title: Game Day | March 1-2, 2014
 published: '2013-08-21'
 column_slug: feature

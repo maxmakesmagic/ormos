@@ -2,7 +2,6 @@
 id: 43f23p5h
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-10-pairings
 title: Pro Tour–San Diego Round 10 Pairings
 published: '2010-02-20'
 column_slug: null

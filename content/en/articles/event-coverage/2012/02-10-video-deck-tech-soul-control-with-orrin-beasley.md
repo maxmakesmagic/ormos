@@ -2,7 +2,6 @@
 id: w96nj7km
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-deck-tech-soul-control-with-orrin-beasley
 title: 'Video Deck Tech: Soul Control with Orrin Beasley'
 published: '2012-02-10'
 column_slug: event-coverage

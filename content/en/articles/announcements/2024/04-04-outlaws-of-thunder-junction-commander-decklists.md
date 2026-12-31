@@ -2,7 +2,6 @@
 id: e8nxccrw
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-04-outlaws-of-thunder-junction-commander-decklists
 title: Outlaws of Thunder Junction Commander Decklists
 published: '2024-04-04'
 column_slug: announcements

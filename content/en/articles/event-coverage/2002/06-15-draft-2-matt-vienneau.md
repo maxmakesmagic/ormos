@@ -2,7 +2,6 @@
 id: hky8nvfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-draft-2-matt-vienneau
 title: 'Draft 2: Matt Vienneau'
 published: '2002-06-15'
 column_slug: event-coverage

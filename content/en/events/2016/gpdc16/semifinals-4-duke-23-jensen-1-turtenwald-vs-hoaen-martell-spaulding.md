@@ -2,7 +2,6 @@
 id: 5y0b2fzk
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/semifinals-4-duke-23-jensen-1-turtenwald-vs-hoaen-martell-spaulding
 title: 'Semifinals: (4) Duke/(23) Jensen/(1) Turtenwald vs. Hoaen/Martell/Spaulding'
 published: '2016-03-13'
 column_slug: null

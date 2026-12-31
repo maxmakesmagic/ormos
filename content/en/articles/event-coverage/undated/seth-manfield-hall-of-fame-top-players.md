@@ -2,7 +2,6 @@
 id: hcbcb3jb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/seth-manfield-hall-of-fame-top-players
 title: SETH MANFIELD - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

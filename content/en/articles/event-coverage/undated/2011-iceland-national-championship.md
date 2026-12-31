@@ -2,7 +2,6 @@
 id: zpkvcycc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-iceland-national-championship
 title: 2011 Iceland National Championship
 published: null
 column_slug: event-coverage

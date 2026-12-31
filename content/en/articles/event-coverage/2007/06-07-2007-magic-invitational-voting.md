@@ -2,7 +2,6 @@
 id: hvbgqwpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-07-2007-magic-invitational-voting
 title: 2007 Magic Invitational Voting
 published: '2007-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 98pga16b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/04-04-the-answer-lies-within
 title: The Answer Lies Within
 published: '2005-04-04'
 column_slug: makingmagic

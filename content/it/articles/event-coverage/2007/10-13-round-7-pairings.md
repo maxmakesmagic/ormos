@@ -2,7 +2,6 @@
 id: xm6x2maq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-7-pairings
 title: Round 7 Pairings
 published: '2007-10-13'
 column_slug: event-coverage

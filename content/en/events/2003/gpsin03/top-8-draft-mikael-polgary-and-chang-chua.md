@@ -2,7 +2,6 @@
 id: 29xh34yy
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/top-8-draft-mikael-polgary-and-chang-chua
 title: 'Top 8 Draft: Mikael Polgary and Chang Chua'
 published: null
 column_slug: null

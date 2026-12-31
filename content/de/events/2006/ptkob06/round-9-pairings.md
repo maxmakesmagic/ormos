@@ -2,7 +2,6 @@
 id: zrybkc4t
 kind: event
 lang: de
-path: /de/events/2006/ptkob06/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

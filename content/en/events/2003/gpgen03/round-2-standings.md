@@ -2,7 +2,6 @@
 id: 5az3xf47
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

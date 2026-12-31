@@ -2,7 +2,6 @@
 id: 69614xp6
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/campeonato-nacional-de-magic-venezuela-2009
 title: Campeonato Nacional de Magic Venezuela 2009
 published: null
 column_slug: event-coverage

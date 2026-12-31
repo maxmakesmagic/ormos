@@ -2,7 +2,6 @@
 id: 8pyazhwk
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-06-25'
 column_slug: null

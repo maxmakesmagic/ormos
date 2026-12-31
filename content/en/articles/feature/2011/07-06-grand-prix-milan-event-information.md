@@ -2,7 +2,6 @@
 id: ckcg3w65
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-06-grand-prix-milan-event-information
 title: Grand Prix Milan Event Information
 published: '2011-07-06'
 column_slug: feature

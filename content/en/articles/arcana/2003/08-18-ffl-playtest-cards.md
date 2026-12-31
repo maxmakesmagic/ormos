@@ -2,7 +2,6 @@
 id: v50y8xf7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-18-ffl-playtest-cards
 title: FFL Playtest Cards
 published: '2003-08-18'
 column_slug: arcana

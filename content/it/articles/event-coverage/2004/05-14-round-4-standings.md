@@ -2,7 +2,6 @@
 id: tywff2af
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/05-14-round-4-standings
 title: Round 4 Standings
 published: '2004-05-14'
 column_slug: event-coverage

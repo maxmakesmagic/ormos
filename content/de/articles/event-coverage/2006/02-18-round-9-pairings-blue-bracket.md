@@ -2,7 +2,6 @@
 id: w93xj4nh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-9-pairings-blue-bracket
 title: 'Round 9: Pairings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

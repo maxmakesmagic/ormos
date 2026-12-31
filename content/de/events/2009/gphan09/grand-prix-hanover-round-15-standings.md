@@ -2,7 +2,6 @@
 id: atw9pp2v
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-15-standings
 title: 'Grand-Prix Hanover: Round 15 Standings'
 published: '2009-02-21'
 column_slug: null

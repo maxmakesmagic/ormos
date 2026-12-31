@@ -2,7 +2,6 @@
 id: qwg822v9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-19-ptq-champion-zoo
 title: PTQ Champion Zoo
 published: '2009-01-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: xv5fme25
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/finals-2020-vs-phoenix-foundation-3
 title: 'Finals: 2020 vs. Phoenix Foundation'
 published: null
 column_slug: null

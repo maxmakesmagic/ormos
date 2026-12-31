@@ -2,7 +2,6 @@
 id: 4nw4wazk
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-01-urzas-legacy-prerelease-events
 title: Urza's Legacy Prerelease Events
 published: '2010-06-01'
 column_slug: magiconline

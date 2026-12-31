@@ -2,7 +2,6 @@
 id: p1cb262a
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-2-results
 title: ROUND 2 RESULTS
 published: '2014-06-28'
 column_slug: feature

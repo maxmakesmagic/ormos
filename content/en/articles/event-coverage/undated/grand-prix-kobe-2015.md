@@ -2,7 +2,6 @@
 id: 3s0186pe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kobe-2015
 title: GRAND PRIX KOBE 2015
 published: null
 column_slug: event-coverage

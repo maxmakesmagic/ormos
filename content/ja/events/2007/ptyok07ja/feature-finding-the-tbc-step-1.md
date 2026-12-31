@@ -2,7 +2,6 @@
 id: 5fbc2kns
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/feature-finding-the-tbc-step-1
 title: 'Feature: Finding the TBC - Step 1'
 published: null
 column_slug: null

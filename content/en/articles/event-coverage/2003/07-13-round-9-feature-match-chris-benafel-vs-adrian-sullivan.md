@@ -2,7 +2,6 @@
 id: aq2j811c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-9-feature-match-chris-benafel-vs-adrian-sullivan
 title: 'Round 9 Feature Match: Chris Benafel vs. Adrian Sullivan'
 published: '2003-07-13'
 column_slug: event-coverage

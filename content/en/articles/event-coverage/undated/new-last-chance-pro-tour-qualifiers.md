@@ -2,7 +2,6 @@
 id: akrr0j13
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/new-last-chance-pro-tour-qualifiers
 title: New Last Chance Pro Tour Qualifiers!
 published: null
 column_slug: event-coverage

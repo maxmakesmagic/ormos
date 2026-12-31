@@ -2,7 +2,6 @@
 id: zdeskj1a
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-10-pairings
 title: Grand Prix Verona Round 10 Pairings
 published: '2013-03-10'
 column_slug: null

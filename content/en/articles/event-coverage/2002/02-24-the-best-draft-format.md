@@ -2,7 +2,6 @@
 id: vmhsxes5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-the-best-draft-format
 title: The Best Draft Format
 published: '2002-02-24'
 column_slug: event-coverage

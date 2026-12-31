@@ -2,7 +2,6 @@
 id: cwy6pvq4
 kind: event
 lang: en
-path: /en/events/2008/usnat08/quarterfinals-going-the-distance
 title: 'Quarterfinals: Going the Distance'
 published: null
 column_slug: null

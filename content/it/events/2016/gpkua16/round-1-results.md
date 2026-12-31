@@ -2,7 +2,6 @@
 id: 2fdrgvk2
 kind: event
 lang: it
-path: /it/events/2016/gpkua16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-10-22'
 column_slug: null

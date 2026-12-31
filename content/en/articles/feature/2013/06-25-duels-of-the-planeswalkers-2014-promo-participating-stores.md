@@ -2,7 +2,6 @@
 id: a0yrhy5y
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-25-duels-of-the-planeswalkers-2014-promo-participating-stores
 title: Duels of the Planeswalkers 2014 Promo Participating Stores
 published: '2013-06-25'
 column_slug: feature

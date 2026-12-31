@@ -2,7 +2,6 @@
 id: st7vxp5f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/05-22-odds-ends-amonkhet-part-1
 title: 'Odds & Ends: Amonkhet, Part 1'
 published: '2017-05-22'
 column_slug: makingmagic

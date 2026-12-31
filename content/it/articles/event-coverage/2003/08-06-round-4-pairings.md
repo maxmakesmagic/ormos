@@ -2,7 +2,6 @@
 id: n2sn72s4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-06-round-4-pairings
 title: Round 4 Pairings
 published: '2003-08-06'
 column_slug: event-coverage

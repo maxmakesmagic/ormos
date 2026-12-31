@@ -2,7 +2,6 @@
 id: 4x00216c
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-01-glimpses-of-teferi
 title: Glimpses of Teferi
 published: '2006-11-01'
 column_slug: arcana

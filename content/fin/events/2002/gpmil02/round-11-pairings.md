@@ -2,7 +2,6 @@
 id: ntnjbejp
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

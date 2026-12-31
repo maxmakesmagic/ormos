@@ -2,7 +2,6 @@
 id: smf94ena
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-15-grand-prix-houston-round-4-pairings
 title: Grand Prix Houston Round 4 Pairings
 published: '2013-06-15'
 column_slug: event-coverage

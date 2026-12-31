@@ -2,7 +2,6 @@
 id: b8v3wsf5
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/something-old-something-new
 title: Something Old, Something New
 published: null
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: n1h4z5g9
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

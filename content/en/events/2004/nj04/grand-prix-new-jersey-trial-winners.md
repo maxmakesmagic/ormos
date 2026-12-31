@@ -2,7 +2,6 @@
 id: w7tc6vkq
 kind: event
 lang: en
-path: /en/events/2004/nj04/grand-prix-new-jersey-trial-winners
 title: Grand Prix - New Jersey Trial Winners
 published: null
 column_slug: null

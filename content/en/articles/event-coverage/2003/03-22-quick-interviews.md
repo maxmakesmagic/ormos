@@ -2,7 +2,6 @@
 id: xkhh6prv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-quick-interviews
 title: Quick Interviews
 published: '2003-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1kqs4gjs
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-05-13'
 column_slug: null

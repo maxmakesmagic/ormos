@@ -2,7 +2,6 @@
 id: 0czyycsb
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nk44zjj3
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-09-an-elegant-idea-is-an-elegant-idea
 title: An Elegant Idea is an Elegant Idea
 published: '2005-11-09'
 column_slug: feature

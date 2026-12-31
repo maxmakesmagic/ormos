@@ -2,7 +2,6 @@
 id: nz6nybwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-15-results
 title: Round 15 Results
 published: '2008-05-24'
 column_slug: event-coverage

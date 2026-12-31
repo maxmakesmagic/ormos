@@ -2,7 +2,6 @@
 id: ydwhhdg6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-8-standings-by-score
 title: Round 8 Standings (by Score)
 published: null
 column_slug: event-coverage

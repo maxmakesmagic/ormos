@@ -2,7 +2,6 @@
 id: 4cy62zgm
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-final-standings
 title: Pro Tour Theros Final Standings
 published: '2013-10-12'
 column_slug: null

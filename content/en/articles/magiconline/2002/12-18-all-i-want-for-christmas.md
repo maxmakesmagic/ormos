@@ -2,7 +2,6 @@
 id: k3skxmbz
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-18-all-i-want-for-christmas
 title: All I Want For Christmas...
 published: '2002-12-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: wcejcjyc
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-04-26/legacy-daily
 title: Legacy Daily
 published: '2015-04-26'
 column_slug: null

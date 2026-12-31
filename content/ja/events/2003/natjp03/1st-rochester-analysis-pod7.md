@@ -2,7 +2,6 @@
 id: 18dmmrr5
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/1st-rochester-analysis-pod7
 title: 1st Rochester Analysis:Pod7
 published: null
 column_slug: null

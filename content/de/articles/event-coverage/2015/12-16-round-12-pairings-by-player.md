@@ -2,7 +2,6 @@
 id: dwc7y82d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-12-pairings-by-player
 title: Round 12 Pairings by Player
 published: '2015-12-16'
 column_slug: event-coverage

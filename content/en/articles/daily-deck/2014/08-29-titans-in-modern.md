@@ -2,7 +2,6 @@
 id: ftgbrgj9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-29-titans-in-modern
 title: Titans in Modern
 published: '2014-08-29'
 column_slug: daily-deck

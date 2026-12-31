@@ -2,7 +2,6 @@
 id: mqgvxksn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-mss-semifinals-true-masters
 title: 'MSS Semifinals: True Masters'
 published: '2007-07-29'
 column_slug: event-coverage

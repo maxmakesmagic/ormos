@@ -2,7 +2,6 @@
 id: g0ze5sbs
 kind: event
 lang: nob
-path: /nob/events/2008/ptkl08/top-8-draft-pack-list
 title: Top 8 Draft Pack List
 published: null
 column_slug: null

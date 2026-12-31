@@ -2,7 +2,6 @@
 id: sbyz8a7j
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

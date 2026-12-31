@@ -2,7 +2,6 @@
 id: 2f6p4ezt
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-02-oath-of-the-gatewatch-rptq-rockville
 title: Oath of the Gatewatch RPTQ Rockville
 published: '2015-11-02'
 column_slug: rptq-top-8-decklists

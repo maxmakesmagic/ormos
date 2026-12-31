@@ -2,7 +2,6 @@
 id: jeb34jf6
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-vintage-championship-top-8-coverage
 title: 'Feature: Vintage Championship Top 8 Coverage'
 published: null
 column_slug: null

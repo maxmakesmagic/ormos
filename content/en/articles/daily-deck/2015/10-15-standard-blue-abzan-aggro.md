@@ -2,7 +2,6 @@
 id: 9d3hvsdw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-15-standard-blue-abzan-aggro
 title: Standard Blue Abzan Aggro
 published: '2015-10-15'
 column_slug: daily-deck

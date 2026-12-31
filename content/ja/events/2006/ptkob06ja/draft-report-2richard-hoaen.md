@@ -2,7 +2,6 @@
 id: 533p5aj0
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-2richard-hoaen
 title: 'Draft Report : 第2ドラフト―Richard Hoaen'
 published: null
 column_slug: null

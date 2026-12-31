@@ -2,7 +2,6 @@
 id: gdrf15q1
 kind: event
 lang: en
-path: /en/events/2003/gplon03/2003-grand-prix-london-top-8-decks
 title: 2003 Grand Prix London Top 8 Decks
 published: null
 column_slug: null

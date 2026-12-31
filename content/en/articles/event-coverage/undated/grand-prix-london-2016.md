@@ -2,7 +2,6 @@
 id: echjcna0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-london-2016
 title: GRAND PRIX LONDON 2016
 published: null
 column_slug: event-coverage

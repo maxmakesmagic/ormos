@@ -2,7 +2,6 @@
 id: x7v0q24g
 kind: event
 lang: nl
-path: /nl/events/2015/legacychamp15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-08-22'
 column_slug: null

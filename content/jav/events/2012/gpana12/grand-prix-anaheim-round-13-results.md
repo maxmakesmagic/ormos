@@ -2,7 +2,6 @@
 id: adqesxb3
 kind: event
 lang: jav
-path: /jav/events/2012/gpana12/grand-prix-anaheim-round-13-results
 title: Grand Prix Anaheim Round 13 Results
 published: '2012-05-27'
 column_slug: null

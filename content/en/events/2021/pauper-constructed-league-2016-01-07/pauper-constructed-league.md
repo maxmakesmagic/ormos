@@ -2,7 +2,6 @@
 id: mnnt2ppt
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2016-01-07/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-01-07'
 column_slug: null

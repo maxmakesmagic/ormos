@@ -2,7 +2,6 @@
 id: gq905m2h
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-11-deprive-by-request
 title: 'Deprive: By Request'
 published: '2010-05-11'
 column_slug: arcana

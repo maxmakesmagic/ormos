@@ -2,7 +2,6 @@
 id: w6t78f9p
 kind: event
 lang: en
-path: /en/events/2002/usnat02/us-nationals-top-8-decks
 title: US Nationals Top 8 Decks
 published: null
 column_slug: null

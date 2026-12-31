@@ -2,7 +2,6 @@
 id: jtw3nfj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-26-round-1-pairings
 title: Round 1 Pairings
 published: '2005-08-26'
 column_slug: event-coverage

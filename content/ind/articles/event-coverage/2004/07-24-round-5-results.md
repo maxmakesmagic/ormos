@@ -2,7 +2,6 @@
 id: 2m3pv684
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-24-round-5-results
 title: Round 5 Results
 published: '2004-07-24'
 column_slug: event-coverage

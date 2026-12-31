@@ -2,7 +2,6 @@
 id: f7gry1we
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-14-the-basic-lands-of-battle-for-zendikar
 title: The Basic Lands of Battle for Zendikar
 published: '2015-09-14'
 column_slug: arcana

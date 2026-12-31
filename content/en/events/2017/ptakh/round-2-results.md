@@ -2,7 +2,6 @@
 id: j89tpj92
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-05-12'
 column_slug: null

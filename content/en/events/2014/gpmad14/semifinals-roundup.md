@@ -2,7 +2,6 @@
 id: a9w4a3cr
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/semifinals-roundup
 title: SEMIFINALS ROUNDUP
 published: '2014-11-16'
 column_slug: null

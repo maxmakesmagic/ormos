@@ -2,7 +2,6 @@
 id: p44z7zaz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/12-08-sealed-for-full-flavor
 title: Sealed for Full Flavor
 published: '2009-12-08'
 column_slug: seriousfun

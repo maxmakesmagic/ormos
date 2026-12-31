@@ -2,7 +2,6 @@
 id: ncm64w1a
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-2-blue-standings
 title: Round 2 Blue Standings
 published: '2010-07-31'
 column_slug: null

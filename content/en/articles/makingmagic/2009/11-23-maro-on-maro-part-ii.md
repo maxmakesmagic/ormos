@@ -2,7 +2,6 @@
 id: g90yxf38
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/11-23-maro-on-maro-part-ii
 title: Maro on Maro, Part II
 published: '2009-11-23'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: j7jtf03t
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-1-results
 title: Grand Prix Kitakyushu Round 1 Results
 published: '2013-08-24'
 column_slug: null

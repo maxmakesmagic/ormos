@@ -2,7 +2,6 @@
 id: ek5e6tx3
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-7-feature-match-marten-jensen-vs-rene-kraft
 title: 'Round 7 Feature Match: Marten Jensen vs Rene Kraft'
 published: null
 column_slug: null

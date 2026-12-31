@@ -2,7 +2,6 @@
 id: 1bk4b5wy
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

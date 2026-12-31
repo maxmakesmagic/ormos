@@ -2,7 +2,6 @@
 id: 7qv846ed
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-15-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2008-12-15'
 column_slug: feature

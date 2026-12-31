@@ -2,7 +2,6 @@
 id: 83atp5s6
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-14-standings
 title: Round 14 Standings
 published: '2018-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kys12659
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-5-pairings
 title: Grand Prix Detroit 05 - Round 5 Pairings
 published: '2005-04-23'
 column_slug: event-coverage

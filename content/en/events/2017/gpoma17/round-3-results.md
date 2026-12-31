@@ -2,7 +2,6 @@
 id: 9ajamwqj
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-06-03'
 column_slug: null

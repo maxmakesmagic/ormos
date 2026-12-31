@@ -2,7 +2,6 @@
 id: egx5n1ek
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2019-06-16/vintage-league
 title: Vintage League
 published: '2019-06-16'
 column_slug: null

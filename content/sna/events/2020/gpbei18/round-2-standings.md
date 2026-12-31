@@ -2,7 +2,6 @@
 id: np26a4pb
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-2-standings
 title: Round 2 Standings
 published: '2018-05-04'
 column_slug: null

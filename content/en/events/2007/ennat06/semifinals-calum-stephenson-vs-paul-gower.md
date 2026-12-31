@@ -2,7 +2,6 @@
 id: m76hps3g
 kind: event
 lang: en
-path: /en/events/2007/ennat06/semifinals-calum-stephenson-vs-paul-gower
 title: 'Semifinals: Calum Stephenson vs. Paul Gower'
 published: null
 column_slug: null

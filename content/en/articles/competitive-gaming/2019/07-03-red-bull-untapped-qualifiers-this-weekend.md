@@ -2,7 +2,6 @@
 id: bktwp07a
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/07-03-red-bull-untapped-qualifiers-this-weekend
 title: Red Bull Untapped Qualifiers This Weekend!
 published: '2019-07-03'
 column_slug: competitive-gaming

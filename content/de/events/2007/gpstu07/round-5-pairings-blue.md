@@ -2,7 +2,6 @@
 id: 7h1try2d
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-5-pairings-blue
 title: Round 5 Pairings (Blue)
 published: null
 column_slug: null

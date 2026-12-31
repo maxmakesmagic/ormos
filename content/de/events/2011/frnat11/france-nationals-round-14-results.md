@@ -2,7 +2,6 @@
 id: hphpr8ze
 kind: event
 lang: de
-path: /de/events/2011/frnat11/france-nationals-round-14-results
 title: 'France Nationals: Round 14 Results'
 published: '2011-07-23'
 column_slug: null

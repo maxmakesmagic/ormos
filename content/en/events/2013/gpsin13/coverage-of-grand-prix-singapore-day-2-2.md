@@ -2,7 +2,6 @@
 id: nvj2vhfy
 kind: event
 lang: en
-path: /en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2-2
 title: Coverage of Grand Prix Singapore Day 2
 published: '2013-01-12'
 column_slug: null

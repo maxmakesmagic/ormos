@@ -2,7 +2,6 @@
 id: 7m11spzs
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

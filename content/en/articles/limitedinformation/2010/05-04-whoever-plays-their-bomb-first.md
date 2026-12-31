@@ -2,7 +2,6 @@
 id: manhqtrm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/05-04-whoever-plays-their-bomb-first
 title: Whoever Plays Their Bomb First ...
 published: '2010-05-04'
 column_slug: limitedinformation

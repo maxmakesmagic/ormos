@@ -2,7 +2,6 @@
 id: zp8wkwck
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-18-l33t-unhinged-strategery-guide
 title: L33T Unhinged Strategery Guide
 published: '2004-11-18'
 column_slug: feature

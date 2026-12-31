@@ -2,7 +2,6 @@
 id: 5czs6942
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-12-standings
 title: Round 12 Standings
 published: '2018-07-18'
 column_slug: null

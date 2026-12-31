@@ -2,7 +2,6 @@
 id: whwqxy65
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-2013-magic-online-community-cup
 title: 2013 Magic Online Community Cup
 published: '2013-12-08'
 column_slug: feature

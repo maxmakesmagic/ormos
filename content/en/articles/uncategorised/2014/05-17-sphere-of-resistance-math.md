@@ -2,7 +2,6 @@
 id: w5yhs954
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-17-sphere-of-resistance-math
 title: SPHERE OF RESISTANCE MATH
 published: '2014-05-17'
 column_slug: uncategorised

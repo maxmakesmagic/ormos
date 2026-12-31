@@ -2,7 +2,6 @@
 id: r7yn35ng
 kind: event
 lang: cym
-path: /cym/events/2007/frnat07/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

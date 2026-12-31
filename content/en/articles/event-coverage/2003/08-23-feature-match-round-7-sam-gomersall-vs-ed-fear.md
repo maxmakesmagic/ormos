@@ -2,7 +2,6 @@
 id: q1mrjwrd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-7-sam-gomersall-vs-ed-fear
 title: 'Feature Match Round 7: Sam Gomersall vs. Ed Fear'
 published: '2003-08-23'
 column_slug: event-coverage

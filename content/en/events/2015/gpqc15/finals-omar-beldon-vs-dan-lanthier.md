@@ -2,7 +2,6 @@
 id: tw0cycj4
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/finals-omar-beldon-vs-dan-lanthier
 title: 'Finals: Omar Beldon vs. Dan Lanthier'
 published: '2015-10-25'
 column_slug: null

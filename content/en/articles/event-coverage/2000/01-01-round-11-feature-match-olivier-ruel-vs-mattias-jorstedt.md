@@ -2,7 +2,6 @@
 id: hvgfm2hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-olivier-ruel-vs-mattias-jorstedt
 title: 'Round 11 Feature Match: Olivier Ruel vs. Mattias Jorstedt'
 published: '2000-01-01'
 column_slug: event-coverage

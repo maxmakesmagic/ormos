@@ -2,7 +2,6 @@
 id: gwnqvath
 kind: event
 lang: en
-path: /en/events/2015/gphk15/drafting-with-ng-soon-lye
 title: Drafting with Ng Soon Lye
 published: '2015-08-09'
 column_slug: null

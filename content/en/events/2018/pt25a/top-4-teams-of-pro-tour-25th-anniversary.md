@@ -2,7 +2,6 @@
 id: 0r42xn15
 kind: event
 lang: en
-path: /en/events/2018/pt25a/top-4-teams-of-pro-tour-25th-anniversary
 title: Top 4 Teams of Pro Tour 25th Anniversary
 published: '2018-08-05'
 column_slug: null

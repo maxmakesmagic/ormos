@@ -2,7 +2,6 @@
 id: 1jt19rj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-scott-johns-vs-mike-pustilnik
 title: 'Round 11 Feature Match: Scott Johns vs. Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

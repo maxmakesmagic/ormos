@@ -2,7 +2,6 @@
 id: kpn60p7n
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-05-08/legacy-league
 title: Legacy League
 published: '2021-05-08'
 column_slug: null

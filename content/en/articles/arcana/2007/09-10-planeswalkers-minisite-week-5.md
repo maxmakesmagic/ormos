@@ -2,7 +2,6 @@
 id: g0szgfqn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-10-planeswalkers-minisite-week-5
 title: 'Planeswalkers Minisite: Week 5'
 published: '2007-09-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t13e710v
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-22-sketches-progenitus
 title: 'Sketches: Progenitus'
 published: '2009-01-22'
 column_slug: arcana

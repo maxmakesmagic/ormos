@@ -2,7 +2,6 @@
 id: 118a2sa0
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/round-1-kai-budde-vs-allan-shuldiner
 title: 'Round 1: Kai Budde vs. Allan Shuldiner'
 published: null
 column_slug: null

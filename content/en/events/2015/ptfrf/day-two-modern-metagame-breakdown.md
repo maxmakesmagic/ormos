@@ -2,7 +2,6 @@
 id: yfnsbcw0
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/day-two-modern-metagame-breakdown
 title: Day Two Modern Metagame Breakdown
 published: '2015-02-07'
 column_slug: null

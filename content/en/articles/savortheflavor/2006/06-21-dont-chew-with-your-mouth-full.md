@@ -2,7 +2,6 @@
 id: 8349vc1d
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/06-21-dont-chew-with-your-mouth-full
 title: Don’t Chew With Your Mouth Full
 published: '2006-06-21'
 column_slug: savortheflavor

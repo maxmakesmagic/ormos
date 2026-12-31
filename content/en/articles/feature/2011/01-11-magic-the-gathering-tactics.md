@@ -2,7 +2,6 @@
 id: vfn9hc4z
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-11-magic-the-gathering-tactics
 title: 'Magic: The Gathering Tactics'
 published: '2011-01-11'
 column_slug: feature

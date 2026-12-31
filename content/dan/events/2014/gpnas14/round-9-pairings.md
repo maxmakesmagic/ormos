@@ -2,7 +2,6 @@
 id: fp7fa603
 kind: event
 lang: dan
-path: /dan/events/2014/gpnas14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-11-01'
 column_slug: null

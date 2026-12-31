@@ -2,7 +2,6 @@
 id: 88vgv79a
 kind: event
 lang: es
-path: /es/events/2007/worlds07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

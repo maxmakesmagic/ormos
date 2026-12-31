@@ -2,7 +2,6 @@
 id: 9rnb1ft6
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-8-matthias-jorstedt-vs-daniel-zink
 title: 'Round 8: Matthias Jorstedt vs. Daniel Zink'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ghvacj7p
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/2002-grand-prix-utsunomiya-coverage
 title: 2002 Grand Prix Utsunomiya Coverage
 published: '2002-10-12'
 column_slug: null

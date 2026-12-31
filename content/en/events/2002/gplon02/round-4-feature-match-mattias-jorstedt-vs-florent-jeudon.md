@@ -2,7 +2,6 @@
 id: gxygs6hk
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-4-feature-match-mattias-jorstedt-vs-florent-jeudon
 title: 'Round 4 Feature Match: Mattias Jorstedt vs Florent Jeudon'
 published: null
 column_slug: null

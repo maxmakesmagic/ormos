@@ -2,7 +2,6 @@
 id: a50wzy4a
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/07-29-midsummer-no-bummer
 title: Midsummer, No Bummer
 published: '2010-07-29'
 column_slug: from-the-lab

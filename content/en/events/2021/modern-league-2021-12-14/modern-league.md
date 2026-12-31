@@ -2,7 +2,6 @@
 id: 826ytytn
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-12-14/modern-league
 title: Modern League
 published: '2021-12-14'
 column_slug: null

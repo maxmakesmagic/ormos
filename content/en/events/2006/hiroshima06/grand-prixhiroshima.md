@@ -2,7 +2,6 @@
 id: 0xg5xgdh
 kind: event
 lang: en
-path: /en/events/2006/hiroshima06/grand-prixhiroshima
 title: Grand Prix–Hiroshima
 published: null
 column_slug: null

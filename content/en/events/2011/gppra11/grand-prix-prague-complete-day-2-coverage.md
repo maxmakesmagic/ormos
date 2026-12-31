@@ -2,7 +2,6 @@
 id: 8n0w6twq
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-complete-day-2-coverage
 title: Grand Prix Prague - Complete Day 2 Coverage
 published: '2011-05-21'
 column_slug: null

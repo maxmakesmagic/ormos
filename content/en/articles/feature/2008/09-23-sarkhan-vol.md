@@ -2,7 +2,6 @@
 id: hvsk13pt
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-23-sarkhan-vol
 title: Sarkhan Vol
 published: '2008-09-23'
 column_slug: feature

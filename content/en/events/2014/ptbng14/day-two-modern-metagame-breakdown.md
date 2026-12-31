@@ -2,7 +2,6 @@
 id: egf9z8yw
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/day-two-modern-metagame-breakdown
 title: Day Two Modern Metagame Breakdown
 published: '2014-02-22'
 column_slug: null

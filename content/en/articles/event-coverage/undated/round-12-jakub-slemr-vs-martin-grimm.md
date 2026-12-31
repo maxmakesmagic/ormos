@@ -2,7 +2,6 @@
 id: rgvqwyck
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-jakub-slemr-vs-martin-grimm
 title: 'Round 12: Jakub Slemr vs. Martin Grimm'
 published: null
 column_slug: event-coverage

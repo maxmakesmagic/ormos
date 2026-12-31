@@ -2,7 +2,6 @@
 id: t57bm1e4
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-07-31/legacy-challenge
 title: Legacy Challenge
 published: '2022-07-31'
 column_slug: null

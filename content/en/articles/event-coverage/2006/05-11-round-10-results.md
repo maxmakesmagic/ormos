@@ -2,7 +2,6 @@
 id: 75tv2way
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-round-10-results
 title: Round 10 Results
 published: '2006-05-11'
 column_slug: event-coverage

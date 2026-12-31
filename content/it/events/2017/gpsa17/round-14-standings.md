@@ -2,7 +2,6 @@
 id: 26mzhyj6
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-04-02'
 column_slug: null

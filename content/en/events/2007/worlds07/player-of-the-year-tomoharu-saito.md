@@ -2,7 +2,6 @@
 id: x1yqnphe
 kind: event
 lang: en
-path: /en/events/2007/worlds07/player-of-the-year-tomoharu-saito
 title: 'Player of the Year: Tomoharu Saito'
 published: null
 column_slug: null

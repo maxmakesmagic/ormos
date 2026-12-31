@@ -2,7 +2,6 @@
 id: st2s2jtr
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-11-15'
 column_slug: null

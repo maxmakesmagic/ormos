@@ -2,7 +2,6 @@
 id: kqx2vzq6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/11-01-clash-is-in-session
 title: Clash Is In Session
 published: '2007-11-01'
 column_slug: houseofcards

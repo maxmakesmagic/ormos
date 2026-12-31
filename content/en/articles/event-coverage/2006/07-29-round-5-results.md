@@ -2,7 +2,6 @@
 id: 612a2aqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-5-results
 title: Round 5 Results
 published: '2006-07-29'
 column_slug: event-coverage

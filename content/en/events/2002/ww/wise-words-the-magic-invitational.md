@@ -2,7 +2,6 @@
 id: zs2q196v
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-the-magic-invitational
 title: Wise Words - The Magic Invitational
 published: null
 column_slug: null

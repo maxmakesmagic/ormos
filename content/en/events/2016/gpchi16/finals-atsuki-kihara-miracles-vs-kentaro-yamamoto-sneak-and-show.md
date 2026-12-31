@@ -2,7 +2,6 @@
 id: kv9qv3hz
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/finals-atsuki-kihara-miracles-vs-kentaro-yamamoto-sneak-and-show
 title: 'Finals: Atsuki Kihara (Miracles) vs. Kentaro Yamamoto (Sneak and Show)'
 published: '2016-11-27'
 column_slug: null

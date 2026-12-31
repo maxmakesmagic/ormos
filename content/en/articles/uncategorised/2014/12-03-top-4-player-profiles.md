@@ -2,7 +2,6 @@
 id: pnae2j9h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/12-03-top-4-player-profiles
 title: TOP 4 PLAYER PROFILES
 published: '2014-12-03'
 column_slug: uncategorised

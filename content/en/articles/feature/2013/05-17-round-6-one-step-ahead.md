@@ -2,7 +2,6 @@
 id: v0wj2d3y
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-round-6-one-step-ahead
 title: 'Round 6: One Step Ahead'
 published: '2013-05-17'
 column_slug: feature

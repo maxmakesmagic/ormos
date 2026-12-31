@@ -2,7 +2,6 @@
 id: f3v7wv9p
 kind: event
 lang: en
-path: /en/events/2017/competitive-legacy-constructed-league-2017-07-10/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-07-10'
 column_slug: null

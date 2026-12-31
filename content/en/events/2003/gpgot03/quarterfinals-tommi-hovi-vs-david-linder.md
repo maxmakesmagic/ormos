@@ -2,7 +2,6 @@
 id: k73c8ww5
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/quarterfinals-tommi-hovi-vs-david-linder
 title: 'Quarterfinals: Tommi Hovi vs David Linder'
 published: null
 column_slug: null

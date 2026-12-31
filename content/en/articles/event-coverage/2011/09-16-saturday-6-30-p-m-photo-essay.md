@@ -2,7 +2,6 @@
 id: ycwrjx45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-16-saturday-6-30-p-m-photo-essay
 title: Saturday, 6:30 p.m. - Photo Essay
 published: '2011-09-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ppby72jf
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-05-15'
 column_slug: null

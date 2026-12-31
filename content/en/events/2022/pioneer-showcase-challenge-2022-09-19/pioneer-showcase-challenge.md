@@ -2,7 +2,6 @@
 id: xz6hendr
 kind: event
 lang: en
-path: /en/events/2022/pioneer-showcase-challenge-2022-09-19/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-09-19'
 column_slug: null

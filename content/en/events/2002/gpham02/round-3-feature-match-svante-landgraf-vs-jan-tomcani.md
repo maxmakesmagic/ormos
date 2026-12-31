@@ -2,7 +2,6 @@
 id: qqypwa4b
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-3-feature-match-svante-landgraf-vs-jan-tomcani
 title: 'Round 3 Feature Match: Svante Landgraf vs Jan Tomcani'
 published: null
 column_slug: null

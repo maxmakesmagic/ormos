@@ -2,7 +2,6 @@
 id: pwen3re1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-magic-world-championship-round-7-pairings
 title: Magic World Championship Round 7 Pairings
 published: '2013-08-01'
 column_slug: event-coverage

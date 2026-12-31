@@ -2,7 +2,6 @@
 id: 97dwb20t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-27-grand-prix-stockholm-2014-winning-decklist
 title: Grand Prix Stockholm 2014 Winning Decklist
 published: '2014-10-27'
 column_slug: daily-deck

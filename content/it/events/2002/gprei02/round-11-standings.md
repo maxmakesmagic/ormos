@@ -2,7 +2,6 @@
 id: dps6dmgj
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

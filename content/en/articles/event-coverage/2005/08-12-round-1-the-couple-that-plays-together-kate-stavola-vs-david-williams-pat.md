@@ -2,7 +2,6 @@
 id: wjq4kx0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-1-the-couple-that-plays-together-kate-stavola-vs-david-williams-pat
 title: 'Round 1: The Couple That Plays Together: Kate Stavola vs. David Williams /
   Pat Sullivan vs. Eugene Harvey'
 published: '2005-08-12'

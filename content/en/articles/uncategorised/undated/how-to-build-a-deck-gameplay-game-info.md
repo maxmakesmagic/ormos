@@ -2,7 +2,6 @@
 id: m1k0z8y6
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/how-to-build-a-deck-gameplay-game-info
 title: HOW TO BUILD A DECK - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

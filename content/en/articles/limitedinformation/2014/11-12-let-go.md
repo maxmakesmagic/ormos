@@ -2,7 +2,6 @@
 id: yw5rajqs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/11-12-let-go
 title: Let Go
 published: '2014-11-12'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ysc8g9ww
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-16-francesco-giorgio-vs-christian-hauck
 title: 'Round 16: Francesco Giorgio vs. Christian Hauck'
 published: '2017-11-04'
 column_slug: null

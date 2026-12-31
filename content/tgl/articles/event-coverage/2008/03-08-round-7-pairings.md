@@ -2,7 +2,6 @@
 id: xsdmx0p9
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-7-pairings
 title: Round 7 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

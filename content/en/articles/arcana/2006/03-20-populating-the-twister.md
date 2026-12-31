@@ -2,7 +2,6 @@
 id: wcw00qhg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-20-populating-the-twister
 title: Populating the Twister
 published: '2006-03-20'
 column_slug: arcana

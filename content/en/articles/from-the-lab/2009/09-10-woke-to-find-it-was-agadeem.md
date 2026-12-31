@@ -2,7 +2,6 @@
 id: fg9vkhb3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/09-10-woke-to-find-it-was-agadeem
 title: Woke to Find it Was Agadeem
 published: '2009-09-10'
 column_slug: from-the-lab

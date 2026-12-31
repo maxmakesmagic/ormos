@@ -2,7 +2,6 @@
 id: sj676nxx
 kind: event
 lang: en
-path: /en/events/2022/sealed-war-block-mcq-2019-05-13/sealed-war-block-mcq
 title: Sealed WAR Block MCQ
 published: '2019-05-13'
 column_slug: null

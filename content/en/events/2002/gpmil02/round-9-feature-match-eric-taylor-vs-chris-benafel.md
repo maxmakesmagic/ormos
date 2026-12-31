@@ -2,7 +2,6 @@
 id: 25pbh98w
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-9-feature-match-eric-taylor-vs-chris-benafel
 title: Round 9 Feature Match - Eric Taylor vs. Chris Benafel
 published: null
 column_slug: null

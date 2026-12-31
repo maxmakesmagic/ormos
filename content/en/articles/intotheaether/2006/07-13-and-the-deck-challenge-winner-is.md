@@ -2,7 +2,6 @@
 id: 2vbwanf7
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/07-13-and-the-deck-challenge-winner-is
 title: And the Deck Challenge Winner Is…
 published: '2006-07-13'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: xe56dj89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-murray-evans-vs-sam-lau
 title: 'Quarterfinals: Murray Evans vs. Sam Lau'
 published: '2015-09-02'
 column_slug: event-coverage

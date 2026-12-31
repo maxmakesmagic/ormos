@@ -2,7 +2,6 @@
 id: qs1h8dwy
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-03-07'
 column_slug: null

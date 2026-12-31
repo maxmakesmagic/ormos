@@ -2,7 +2,6 @@
 id: sw5hbfn7
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-24-unhinged-logo-and-symbol
 title: Unhinged logo and symbol
 published: '2004-08-24'
 column_slug: arcana

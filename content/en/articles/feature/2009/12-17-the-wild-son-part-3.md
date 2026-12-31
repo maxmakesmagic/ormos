@@ -2,7 +2,6 @@
 id: 7cx45fph
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-17-the-wild-son-part-3
 title: The Wild Son, Part 3
 published: '2009-12-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4cz3bjx8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/01-24-peering-into-the-dark
 title: Peering Into the Dark
 published: '2012-01-24'
 column_slug: limitedinformation

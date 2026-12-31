@@ -2,7 +2,6 @@
 id: xhybc1m2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-19-grand-prix-sydney-round-7-pairings
 title: Grand Prix Sydney Round 7 Pairings
 published: '2013-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7t9rntz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-ben-rubin-vs-noah-boeken
 title: 'Round 3 Feature Match: Ben Rubin vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

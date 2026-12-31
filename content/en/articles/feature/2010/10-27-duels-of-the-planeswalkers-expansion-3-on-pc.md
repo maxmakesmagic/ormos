@@ -2,7 +2,6 @@
 id: n43x429s
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-27-duels-of-the-planeswalkers-expansion-3-on-pc
 title: Duels of the Planeswalkers Expansion 3 on PC
 published: '2010-10-27'
 column_slug: feature

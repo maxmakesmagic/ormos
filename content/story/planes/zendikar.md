@@ -2,7 +2,6 @@
 id: nznhnn2h
 kind: story
 lang: en
-path: /story/planes/zendikar
 title: ZENDIKAR
 published: null
 authors: []

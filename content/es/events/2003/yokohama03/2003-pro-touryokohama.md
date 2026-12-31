@@ -2,7 +2,6 @@
 id: s38evjyc
 kind: event
 lang: es
-path: /es/events/2003/yokohama03/2003-pro-touryokohama
 title: 2003 Pro Tour–Yokohama
 published: null
 column_slug: null

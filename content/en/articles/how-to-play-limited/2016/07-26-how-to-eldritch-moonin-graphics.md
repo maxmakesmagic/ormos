@@ -2,7 +2,6 @@
 id: 6dtkzsrt
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/07-26-how-to-eldritch-moonin-graphics
 title: How to Eldritch Moon—in Graphics
 published: '2016-07-26'
 column_slug: how-to-play-limited

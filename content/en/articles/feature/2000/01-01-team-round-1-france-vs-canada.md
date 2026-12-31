@@ -2,7 +2,6 @@
 id: rexcagg1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-round-1-france-vs-canada
 title: 'Team Round 1: France vs. Canada'
 published: '2000-01-01'
 column_slug: feature

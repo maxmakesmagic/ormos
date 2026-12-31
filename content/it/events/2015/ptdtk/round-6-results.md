@@ -2,7 +2,6 @@
 id: 9bwfy3jw
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9dbzbx4k
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/04-26-rarely-good-too
 title: Rarely Good Too
 published: '2006-04-26'
 column_slug: houseofcards

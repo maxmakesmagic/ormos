@@ -2,7 +2,6 @@
 id: m4a043vv
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

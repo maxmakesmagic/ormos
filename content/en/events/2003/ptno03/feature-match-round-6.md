@@ -2,7 +2,6 @@
 id: j3sbpek1
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-6
 title: 'Feature Match - Round 6:'
 published: null
 column_slug: null

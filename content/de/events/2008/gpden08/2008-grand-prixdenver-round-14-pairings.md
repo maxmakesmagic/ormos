@@ -2,7 +2,6 @@
 id: 4fxpa1e2
 kind: event
 lang: de
-path: /de/events/2008/gpden08/2008-grand-prixdenver-round-14-pairings
 title: 2008 Grand Prix–Denver Round 14 Pairings
 published: null
 column_slug: null

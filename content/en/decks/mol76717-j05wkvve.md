@@ -2,7 +2,6 @@
 id: j05wkvve
 kind: deck
 lang: en
-path: /en/decks/mol76717-j05wkvve
 title: Magic Online Premiere Event Top 8 Decklists (mol76717)
 published: null
 event_code: null

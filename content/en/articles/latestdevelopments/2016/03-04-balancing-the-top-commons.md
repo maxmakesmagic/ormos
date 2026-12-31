@@ -2,7 +2,6 @@
 id: 0qt7st8p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/03-04-balancing-the-top-commons
 title: Balancing the Top Commons
 published: '2016-03-04'
 column_slug: latestdevelopments

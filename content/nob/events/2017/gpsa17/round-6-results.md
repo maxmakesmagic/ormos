@@ -2,7 +2,6 @@
 id: t150hy1p
 kind: event
 lang: nob
-path: /nob/events/2017/gpsa17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-04-01'
 column_slug: null

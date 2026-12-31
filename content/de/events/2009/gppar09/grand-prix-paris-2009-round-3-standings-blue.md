@@ -2,7 +2,6 @@
 id: yh3dgg24
 kind: event
 lang: de
-path: /de/events/2009/gppar09/grand-prix-paris-2009-round-3-standings-blue
 title: 'Grand Prix Paris 2009: Round 3 Standings Blue'
 published: '2009-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rrfnks6m
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-03-round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

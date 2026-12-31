@@ -2,7 +2,6 @@
 id: yr51ct89
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2012/07-22-grand-prix-ghent-round-14-pairings
 title: Grand Prix Ghent Round 14 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

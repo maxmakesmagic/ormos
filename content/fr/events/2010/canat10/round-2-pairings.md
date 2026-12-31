@@ -2,7 +2,6 @@
 id: 489dvr75
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-2-pairings
 title: Round 2 Pairings
 published: '2010-07-24'
 column_slug: null

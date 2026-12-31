@@ -2,7 +2,6 @@
 id: nz2m2a2m
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-15-a-match-for-the-ages
 title: 'Round 15: A Match For The Ages'
 published: '2011-11-18'
 column_slug: null

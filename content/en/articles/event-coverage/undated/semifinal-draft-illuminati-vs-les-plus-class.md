@@ -2,7 +2,6 @@
 id: gm9a8ann
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-draft-illuminati-vs-les-plus-class
 title: 'Semifinal Draft: Illuminati vs. Les Plus Class'
 published: null
 column_slug: event-coverage

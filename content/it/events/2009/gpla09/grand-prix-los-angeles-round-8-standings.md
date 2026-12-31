@@ -2,7 +2,6 @@
 id: nky6bng6
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-8-standings
 title: 'Grand-Prix Los Angeles: Round 8 Standings'
 published: '2008-10-18'
 column_slug: null

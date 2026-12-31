@@ -2,7 +2,6 @@
 id: st4ctecr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2013-voting-results
 title: HALL OF FAME 2013 VOTING RESULTS
 published: null
 column_slug: event-coverage

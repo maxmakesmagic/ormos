@@ -2,7 +2,6 @@
 id: rcfdxcf0
 kind: event
 lang: en
-path: /en/events/2015/ptbng/the-one-percent
 title: The One Percent
 published: '2014-02-22'
 column_slug: null

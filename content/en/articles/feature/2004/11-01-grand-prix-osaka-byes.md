@@ -2,7 +2,6 @@
 id: 83r8nnc1
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-01-grand-prix-osaka-byes
 title: Grand Prix Osaka Byes
 published: '2004-11-01'
 column_slug: feature

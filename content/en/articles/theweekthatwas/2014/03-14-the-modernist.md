@@ -2,7 +2,6 @@
 id: mtt0afzt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/03-14-the-modernist
 title: The Modernist
 published: '2014-03-14'
 column_slug: theweekthatwas

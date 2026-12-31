@@ -2,7 +2,6 @@
 id: 061edqee
 kind: event
 lang: en
-path: /en/events/2016/ptkld/tius-rise-to-the-top
 title: Tiu's Rise to the Top
 published: '2016-10-15'
 column_slug: null

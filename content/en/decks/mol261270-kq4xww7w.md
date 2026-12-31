@@ -2,7 +2,6 @@
 id: kq4xww7w
 kind: deck
 lang: en
-path: /en/decks/mol261270-kq4xww7w
 title: Magic Online Premier Event Top 8 Decklists (mol261270)
 published: null
 event_code: null

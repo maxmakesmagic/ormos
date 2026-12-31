@@ -2,7 +2,6 @@
 id: v2mfxx3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-8-pairings-3
 title: ROUND 8 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

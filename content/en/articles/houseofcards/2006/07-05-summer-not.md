@@ -2,7 +2,6 @@
 id: 4a1073gq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/07-05-summer-not
 title: Summer Not
 published: '2006-07-05'
 column_slug: houseofcards

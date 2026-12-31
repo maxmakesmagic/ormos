@@ -2,7 +2,6 @@
 id: pyxvwp1b
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-06-updating-the-list-for-adventures-in-the-forgotten-realms
 title: Updating The List for Adventures in the Forgotten Realms
 published: '2021-07-06'
 column_slug: feature

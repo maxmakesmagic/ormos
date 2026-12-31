@@ -2,7 +2,6 @@
 id: 91mw9tmk
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-4
 title: Pairings Round 4
 published: '2008-09-13'
 column_slug: null

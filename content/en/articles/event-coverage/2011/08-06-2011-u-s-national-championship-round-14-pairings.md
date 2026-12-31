@@ -2,7 +2,6 @@
 id: 4jnwybxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-2011-u-s-national-championship-round-14-pairings
 title: 2011 U.S. National Championship - Round 14 Pairings
 published: '2011-08-06'
 column_slug: event-coverage

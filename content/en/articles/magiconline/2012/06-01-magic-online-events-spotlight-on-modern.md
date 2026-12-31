@@ -2,7 +2,6 @@
 id: 6k168nxd
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/06-01-magic-online-events-spotlight-on-modern
 title: 'Magic Online Events: Spotlight on Modern'
 published: '2012-06-01'
 column_slug: magiconline

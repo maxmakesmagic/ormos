@@ -2,7 +2,6 @@
 id: 9ywdfzrb
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-standings-by-format
 title: Pro Tour Gatecrash Standings by Format
 published: '2013-02-17'
 column_slug: null

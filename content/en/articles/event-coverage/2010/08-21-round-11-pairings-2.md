@@ -2,7 +2,6 @@
 id: znf3ecp8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-11-pairings-2
 title: Round 11 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

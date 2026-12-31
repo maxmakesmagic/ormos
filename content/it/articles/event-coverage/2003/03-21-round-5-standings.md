@@ -2,7 +2,6 @@
 id: whzszrdm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-5-standings
 title: Round 5 Standings
 published: '2003-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jnr7fped
 kind: article
 lang: en
-path: /en/articles/announcements/2021/12-13-the-moonlit-lands-innistrad-crimson-vow-promos
 title: 'The Moonlit Lands Innistrad: Crimson Vow Promos'
 published: '2021-12-13'
 column_slug: announcements

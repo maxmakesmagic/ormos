@@ -2,7 +2,6 @@
 id: 5ek9pw80
 kind: event
 lang: sna
-path: /sna/events/2016/gpchi16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ctdrqdfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-video-deck-tech-boat-brew-with-brian-kowal
 title: 'Video Deck Tech: Boat Brew with Brian Kowal'
 published: '2009-02-27'
 column_slug: event-coverage

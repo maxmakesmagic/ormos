@@ -2,7 +2,6 @@
 id: g7kgjtpa
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-quarterfinals-robert-berni-vs-daniel-ward
 title: 'QUARTERFINALS: ROBERT BERNI VS. DANIEL WARD'
 published: '2014-04-07'
 column_slug: feature

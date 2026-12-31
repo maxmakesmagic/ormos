@@ -2,7 +2,6 @@
 id: r3w9ndre
 kind: event
 lang: en
-path: /en/events/2004/nj04/grand-prix-new-jersey-trials
 title: Grand Prix - New Jersey Trials
 published: null
 column_slug: null

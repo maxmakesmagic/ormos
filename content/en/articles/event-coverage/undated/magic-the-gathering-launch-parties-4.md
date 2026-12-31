@@ -2,7 +2,6 @@
 id: vccftzmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4
 title: 'Magic: The Gathering Launch Parties'
 published: null
 column_slug: event-coverage

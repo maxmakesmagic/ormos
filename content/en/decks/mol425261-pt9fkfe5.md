@@ -2,7 +2,6 @@
 id: pt9fkfe5
 kind: deck
 lang: en
-path: /en/decks/mol425261-pt9fkfe5
 title: Magic Online Premier Event Top 8 Decklists (mol425261)
 published: null
 event_code: null

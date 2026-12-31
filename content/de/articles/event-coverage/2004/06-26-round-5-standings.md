@@ -2,7 +2,6 @@
 id: 549djp5k
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-5-standings
 title: Round 5 Standings
 published: '2004-06-26'
 column_slug: event-coverage

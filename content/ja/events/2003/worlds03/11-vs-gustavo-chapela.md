@@ -2,7 +2,6 @@
 id: 8zcpst4r
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/11-vs-gustavo-chapela
 title: 'ラウンド11: 石田格 vs. Gustavo Chapela'
 published: null
 column_slug: null

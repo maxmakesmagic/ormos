@@ -2,7 +2,6 @@
 id: qwv6hj1a
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-9-feature-match-johannes-mitsios-vs-tristan-gally
 title: 'Round 9 Feature Match: Johannes Mitsios vs. Tristan Gally'
 published: null
 column_slug: null

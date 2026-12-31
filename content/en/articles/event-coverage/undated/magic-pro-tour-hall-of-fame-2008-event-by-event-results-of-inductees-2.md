@@ -2,7 +2,6 @@
 id: cqctm7vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2008-event-by-event-results-of-inductees-2
 title: MAGIC PRO TOUR HALL OF FAME 2008 EVENT-BY-EVENT RESULTS OF INDUCTEES
 published: null
 column_slug: event-coverage

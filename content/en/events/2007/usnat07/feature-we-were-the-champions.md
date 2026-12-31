@@ -2,7 +2,6 @@
 id: 4d1q82vp
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-we-were-the-champions
 title: 'Feature: We Were the Champions'
 published: null
 column_slug: null

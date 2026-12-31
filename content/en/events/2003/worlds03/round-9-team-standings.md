@@ -2,7 +2,6 @@
 id: 8gevt329
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-9-team-standings
 title: Round 9 Team Standings
 published: null
 column_slug: null

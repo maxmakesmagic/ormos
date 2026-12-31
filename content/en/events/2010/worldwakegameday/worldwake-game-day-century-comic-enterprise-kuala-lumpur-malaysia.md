@@ -2,7 +2,6 @@
 id: kzddbe6e
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-century-comic-enterprise-kuala-lumpur-malaysia
 title: 'Worldwake Game Day: Century Comic Enterprise, Kuala Lumpur, Malaysia'
 published: null
 column_slug: null

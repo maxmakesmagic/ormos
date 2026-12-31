@@ -2,7 +2,6 @@
 id: ykh77ksb
 kind: deck
 lang: en
-path: /en/decks/mol560436-ykh77ksb
 title: Magic Online Premier Event Top 8 Decklists (mol560436)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: z16cphs7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/12-16-cabs-theory
 title: CABS Theory
 published: '2015-12-16'
 column_slug: limitedinformation

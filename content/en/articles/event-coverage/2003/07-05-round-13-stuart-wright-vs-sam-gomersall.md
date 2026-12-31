@@ -2,7 +2,6 @@
 id: 9tfcs6ch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-13-stuart-wright-vs-sam-gomersall
 title: 'Round 13: Stuart Wright vs. Sam Gomersall'
 published: '2003-07-05'
 column_slug: event-coverage

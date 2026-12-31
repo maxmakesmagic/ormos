@@ -2,7 +2,6 @@
 id: enwvkndb
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jfza933g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-when-a-draft-goes-wrong
 title: When a draft goes wrong
 published: '2002-03-24'
 column_slug: event-coverage

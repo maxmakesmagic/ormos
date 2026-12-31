@@ -2,7 +2,6 @@
 id: hp2vavkp
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/01-13-a-planeswalkers-guide-to-zendikar-akoum
 title: 'A Planeswalker’s Guide to Zendikar: Akoum'
 published: '2010-01-13'
 column_slug: savortheflavor

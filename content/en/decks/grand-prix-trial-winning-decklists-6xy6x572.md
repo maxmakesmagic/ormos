@@ -2,7 +2,6 @@
 id: 6xy6x572
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-6xy6x572
 title: Grand Prix Trial Winning Decklists
 published: 2016-12-03
 event_code: null

@@ -2,7 +2,6 @@
 id: 7cnwqnz3
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-10-26'
 column_slug: null

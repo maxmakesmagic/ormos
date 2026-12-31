@@ -2,7 +2,6 @@
 id: hjw624ah
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/05-10-odds-ends-strixhaven-part-2
 title: 'Odds & Ends: Strixhaven, Part 2'
 published: '2021-05-10'
 column_slug: makingmagic

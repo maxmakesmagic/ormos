@@ -2,7 +2,6 @@
 id: vm9drebj
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/04-30-reaching-for-the-stars
 title: Reaching for the Stars
 published: '2014-04-30'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: aweamge2
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-11-13'
 column_slug: null

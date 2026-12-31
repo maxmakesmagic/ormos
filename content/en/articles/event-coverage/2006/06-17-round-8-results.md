@@ -2,7 +2,6 @@
 id: vzm6vje6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-8-results
 title: Round 8 Results
 published: '2006-06-17'
 column_slug: event-coverage

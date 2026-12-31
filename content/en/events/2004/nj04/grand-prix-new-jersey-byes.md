@@ -2,7 +2,6 @@
 id: gyw4zxzg
 kind: event
 lang: en
-path: /en/events/2004/nj04/grand-prix-new-jersey-byes
 title: Grand Prix New Jersey Byes
 published: null
 column_slug: null

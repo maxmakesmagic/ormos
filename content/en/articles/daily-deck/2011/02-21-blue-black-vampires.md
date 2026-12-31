@@ -2,7 +2,6 @@
 id: gvz3ne6c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-21-blue-black-vampires
 title: Blue-Black Vampires
 published: '2011-02-21'
 column_slug: daily-deck

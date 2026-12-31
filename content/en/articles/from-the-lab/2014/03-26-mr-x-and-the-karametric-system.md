@@ -2,7 +2,6 @@
 id: 3txx7krf
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/03-26-mr-x-and-the-karametric-system
 title: Mr. X and the Karametric System
 published: '2014-03-26'
 column_slug: from-the-lab

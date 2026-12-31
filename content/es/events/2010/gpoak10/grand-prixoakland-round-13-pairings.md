@@ -2,7 +2,6 @@
 id: r3c08prc
 kind: event
 lang: es
-path: /es/events/2010/gpoak10/grand-prixoakland-round-13-pairings
 title: 'Grand Prix–Oakland: Round 13 Pairings'
 published: '2010-02-14'
 column_slug: null

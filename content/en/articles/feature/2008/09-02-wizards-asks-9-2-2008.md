@@ -2,7 +2,6 @@
 id: tw87nvar
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-02-wizards-asks-9-2-2008
 title: 'Wizards Asks: 9/2/2008'
 published: '2008-09-02'
 column_slug: feature

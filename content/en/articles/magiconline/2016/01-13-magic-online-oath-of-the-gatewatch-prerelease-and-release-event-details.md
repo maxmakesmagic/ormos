@@ -2,7 +2,6 @@
 id: rzncs3kc
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-13-magic-online-oath-of-the-gatewatch-prerelease-and-release-event-details
 title: Magic Online Oath of the Gatewatch Prerelease and Release Event Details
 published: '2016-01-13'
 column_slug: magiconline

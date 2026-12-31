@@ -2,7 +2,6 @@
 id: xjt82k51
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-25-ken-ho-vs-franck-canu
 title: '決勝戦: Ken Ho vs. Franck Canu'
 published: '2003-01-25'
 column_slug: event-coverage

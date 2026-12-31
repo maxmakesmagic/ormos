@@ -2,7 +2,6 @@
 id: 0xsp03hd
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-08-return-to-ravnica-art-quiz
 title: Return to Ravnica Art Quiz
 published: '2012-10-08'
 column_slug: arcana

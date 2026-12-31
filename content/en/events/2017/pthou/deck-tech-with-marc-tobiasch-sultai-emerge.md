@@ -2,7 +2,6 @@
 id: pwjefd0m
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-marc-tobiasch-sultai-emerge
 title: 'Deck Tech with Marc Tobiasch: Sultai Emerge'
 published: '2017-07-29'
 column_slug: null

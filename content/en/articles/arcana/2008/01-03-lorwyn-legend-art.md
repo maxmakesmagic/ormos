@@ -2,7 +2,6 @@
 id: cxtscp01
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-03-lorwyn-legend-art
 title: Lorwyn Legend Art
 published: '2008-01-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jdq44m4b
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-10-the-sideboard-hall-of-fame-edition
 title: 'The Sideboard: Hall of Fame Edition'
 published: '2014-07-10'
 column_slug: arcana

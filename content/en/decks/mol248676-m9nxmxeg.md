@@ -2,7 +2,6 @@
 id: m9nxmxeg
 kind: deck
 lang: en
-path: /en/decks/mol248676-m9nxmxeg
 title: Magic Online Premier Event Top 8 Decklists (mol248676)
 published: null
 event_code: null

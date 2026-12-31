@@ -2,7 +2,6 @@
 id: dgwe0apy
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-10-magic-2014-prerelease-and-release-events
 title: Magic 2014 Prerelease and Release Events
 published: '2013-07-10'
 column_slug: feature

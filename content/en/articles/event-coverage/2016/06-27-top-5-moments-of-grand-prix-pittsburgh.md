@@ -2,7 +2,6 @@
 id: 0jnmm1rv
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-27-top-5-moments-of-grand-prix-pittsburgh
 title: Top 5 Moments of Grand Prix Pittsburgh
 published: '2016-06-27'
 column_slug: event-coverage

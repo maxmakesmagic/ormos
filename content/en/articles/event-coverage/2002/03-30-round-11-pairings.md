@@ -2,7 +2,6 @@
 id: 7yvq5qcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-11-pairings
 title: Round 11 Pairings
 published: '2002-03-30'
 column_slug: event-coverage

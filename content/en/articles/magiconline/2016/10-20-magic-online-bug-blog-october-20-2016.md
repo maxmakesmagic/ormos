@@ -2,7 +2,6 @@
 id: 45sernv8
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-20-magic-online-bug-blog-october-20-2016
 title: Magic Online Bug Blog October 20, 2016
 published: '2016-10-20'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: rvnme7et
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/01-01-luck-of-the-draw
 title: Luck of the Draw
 published: '2004-01-01'
 column_slug: houseofcards

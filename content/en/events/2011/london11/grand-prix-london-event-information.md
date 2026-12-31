@@ -2,7 +2,6 @@
 id: 0dksa9w6
 kind: event
 lang: en
-path: /en/events/2011/london11/grand-prix-london-event-information
 title: Grand Prix London Event Information
 published: '2011-02-22'
 column_slug: null

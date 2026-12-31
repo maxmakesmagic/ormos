@@ -2,7 +2,6 @@
 id: yth911rp
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-1-results
 title: Round 1 Results
 published: '2010-09-11'
 column_slug: null

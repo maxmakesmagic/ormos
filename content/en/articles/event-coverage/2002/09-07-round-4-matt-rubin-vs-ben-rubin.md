@@ -2,7 +2,6 @@
 id: jrghnmbm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-4-matt-rubin-vs-ben-rubin
 title: 'Round 4: Matt Rubin vs. Ben Rubin'
 published: '2002-09-07'
 column_slug: event-coverage

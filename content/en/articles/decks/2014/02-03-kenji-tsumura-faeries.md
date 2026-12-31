@@ -2,7 +2,6 @@
 id: bw04m345
 kind: article
 lang: en
-path: /en/articles/decks/2014/02-03-kenji-tsumura-faeries
 title: Kenji Tsumura - Faeries
 published: '2014-02-03'
 column_slug: decks

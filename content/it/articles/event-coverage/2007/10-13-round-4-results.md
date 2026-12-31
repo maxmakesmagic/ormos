@@ -2,7 +2,6 @@
 id: e6kra536
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-4-results
 title: Round 4 Results
 published: '2007-10-13'
 column_slug: event-coverage

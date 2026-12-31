@@ -2,7 +2,6 @@
 id: v4pzv8ds
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-18-modern-ad-nauseam
 title: Modern Ad Nauseam
 published: '2015-06-18'
 column_slug: daily-deck

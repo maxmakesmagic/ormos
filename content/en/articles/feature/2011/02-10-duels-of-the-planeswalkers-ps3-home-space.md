@@ -2,7 +2,6 @@
 id: 5s99aj2e
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-10-duels-of-the-planeswalkers-ps3-home-space
 title: Duels of the Planeswalkers PS3 Home Space
 published: '2011-02-10'
 column_slug: feature

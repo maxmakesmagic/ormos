@@ -2,7 +2,6 @@
 id: y2cr8en8
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-5-two-sleeves-are-better-than-one
 title: 'Round 5: Two Sleeves Are Better Than One'
 published: '2010-12-09'
 column_slug: null

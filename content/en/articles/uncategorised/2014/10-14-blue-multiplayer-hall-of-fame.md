@@ -2,7 +2,6 @@
 id: cvpepd2d
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-14-blue-multiplayer-hall-of-fame
 title: BLUE - MULTIPLAYER HALL OF FAME
 published: '2014-10-14'
 column_slug: uncategorised

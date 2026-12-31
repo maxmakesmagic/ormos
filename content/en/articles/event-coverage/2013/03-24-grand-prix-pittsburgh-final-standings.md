@@ -2,7 +2,6 @@
 id: 54a94rka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-final-standings
 title: Grand Prix Pittsburgh Final Standings
 published: '2013-03-24'
 column_slug: event-coverage

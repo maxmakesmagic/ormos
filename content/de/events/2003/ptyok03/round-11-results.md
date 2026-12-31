@@ -2,7 +2,6 @@
 id: ap2rnbke
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

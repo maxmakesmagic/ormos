@@ -2,7 +2,6 @@
 id: bhhz73wy
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-05-01'
 column_slug: null

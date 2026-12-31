@@ -2,7 +2,6 @@
 id: m2x7sqny
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-08-the-suns-of-sunburst-2
 title: The suns of Sunburst
 published: '2004-06-08'
 column_slug: arcana

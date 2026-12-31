@@ -2,7 +2,6 @@
 id: 9h7vrxvj
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-8-pairings-sultai
 title: ROUND 8 PAIRINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

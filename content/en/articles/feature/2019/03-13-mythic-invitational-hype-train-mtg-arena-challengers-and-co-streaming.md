@@ -2,7 +2,6 @@
 id: dbn53ekw
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-13-mythic-invitational-hype-train-mtg-arena-challengers-and-co-streaming
 title: 'Mythic Invitational Hype Train: MTG Arena Challengers and Co-Streaming'
 published: '2019-03-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 66h74xpq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/08-17-re-glued
 title: Re-glued
 published: '2004-08-17'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: wesqzc10
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-5-welcome-to-the-bubble
 title: 'Round 5: Welcome to the Bubble'
 published: '2007-06-30'
 column_slug: event-coverage

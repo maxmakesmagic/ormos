@@ -2,7 +2,6 @@
 id: 3mha4g7n
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-3-results-green-bracket
 title: 'Round 3: Results (Green Bracket)'
 published: null
 column_slug: null

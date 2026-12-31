@@ -2,7 +2,6 @@
 id: 50we225h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-26-walking-the-planes-a-matter-of-taste
 title: 'Walking the Planes: A Matter of Taste'
 published: '2013-11-26'
 column_slug: daily-deck

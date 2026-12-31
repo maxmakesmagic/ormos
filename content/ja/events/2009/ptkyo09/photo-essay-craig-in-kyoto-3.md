@@ -2,7 +2,6 @@
 id: cvvnayq7
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/photo-essay-craig-in-kyoto-3
 title: 'Photo Essay : 天才Craig写真館 in Kyoto土曜日編'
 published: '2009-02-27'
 column_slug: null

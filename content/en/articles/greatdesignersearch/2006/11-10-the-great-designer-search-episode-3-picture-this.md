@@ -2,7 +2,6 @@
 id: q5qszcmc
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/11-10-the-great-designer-search-episode-3-picture-this
 title: 'The Great Designer Search Episode #3 - "Picture This"'
 published: '2006-11-10'
 column_slug: greatdesignersearch

@@ -2,7 +2,6 @@
 id: 7w4kesdj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-3-results
 title: Round 3 Results
 published: '2003-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4rj5thxs
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-28-return-to-ravnica-lexicon
 title: Return to Ravnica Lexicon
 published: '2012-11-28'
 column_slug: arcana

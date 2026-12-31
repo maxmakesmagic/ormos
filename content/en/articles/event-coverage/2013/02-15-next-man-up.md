@@ -2,7 +2,6 @@
 id: rm7rvqsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-next-man-up
 title: Next Man Up!
 published: '2013-02-15'
 column_slug: event-coverage

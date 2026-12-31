@@ -2,7 +2,6 @@
 id: z8dmnzsy
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-14-results-2
 title: ROUND 14 RESULTS
 published: '2014-11-16'
 column_slug: null

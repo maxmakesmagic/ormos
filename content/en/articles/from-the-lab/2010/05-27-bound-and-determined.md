@@ -2,7 +2,6 @@
 id: 7q3a3qr8
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/05-27-bound-and-determined
 title: '''Bound and Determined'
 published: '2010-05-27'
 column_slug: from-the-lab

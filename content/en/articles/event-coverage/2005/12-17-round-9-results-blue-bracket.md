@@ -2,7 +2,6 @@
 id: 4pgb21e5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-9-results-blue-bracket
 title: Round 9 Results (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

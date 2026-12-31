@@ -2,7 +2,6 @@
 id: 54zqta0p
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/4th-draft-analysis
 title: 4th Draft Analysis：大礒正嗣
 published: null
 column_slug: null

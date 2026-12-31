@@ -2,7 +2,6 @@
 id: v80vstwc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/01-23-the-m-files-fate-reforged-part-2
 title: 'The M Files: Fate Reforged, Part 2'
 published: '2015-01-23'
 column_slug: latestdevelopments

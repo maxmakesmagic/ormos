@@ -2,7 +2,6 @@
 id: 7bjsg8br
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-6-pairings
 title: Grand Prix Shanghai Round 6 Pairings
 published: '2012-07-28'
 column_slug: null

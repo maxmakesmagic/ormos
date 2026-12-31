@@ -2,7 +2,6 @@
 id: hvrzjpfg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/kai-budde-vs-nicolas-olivieri
 title: '決勝: Kai Budde vs. Nicolas Olivieri'
 published: null
 column_slug: event-coverage

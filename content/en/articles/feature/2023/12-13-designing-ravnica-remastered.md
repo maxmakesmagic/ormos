@@ -2,7 +2,6 @@
 id: nychk7ee
 kind: article
 lang: en
-path: /en/articles/feature/2023/12-13-designing-ravnica-remastered
 title: Designing Ravnica Remastered
 published: '2023-12-13'
 column_slug: feature

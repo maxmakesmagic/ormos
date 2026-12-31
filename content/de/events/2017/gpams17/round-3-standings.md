@@ -2,7 +2,6 @@
 id: 6keefepp
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-06-03'
 column_slug: null

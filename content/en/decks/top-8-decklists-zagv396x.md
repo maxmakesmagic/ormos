@@ -2,7 +2,6 @@
 id: zagv396x
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-zagv396x
 title: Top 8 Decklists
 published: 2017-09-10
 event_code: null

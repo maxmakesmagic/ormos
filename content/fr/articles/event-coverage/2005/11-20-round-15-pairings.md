@@ -2,7 +2,6 @@
 id: xhm1nk7s
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/11-20-round-15-pairings
 title: Round 15 Pairings
 published: '2005-11-20'
 column_slug: event-coverage

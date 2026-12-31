@@ -2,7 +2,6 @@
 id: pjw0thwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-2-pairings
 title: Round 2 Pairings
 published: '2005-12-17'
 column_slug: event-coverage

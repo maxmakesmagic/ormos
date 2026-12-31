@@ -2,7 +2,6 @@
 id: ad7hp2w4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-1-results
 title: Round 1 Results
 published: '2003-01-04'
 column_slug: event-coverage

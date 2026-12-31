@@ -2,7 +2,6 @@
 id: y1dcv7wn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nicolai-herzog-hall-of-fame-top-players
 title: NICOLAI HERZOG - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

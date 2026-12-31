@@ -2,7 +2,6 @@
 id: yfrsmyrb
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-15-results
 title: 'Round 15: Results'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6zm9y7ts
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-02-04'
 column_slug: null

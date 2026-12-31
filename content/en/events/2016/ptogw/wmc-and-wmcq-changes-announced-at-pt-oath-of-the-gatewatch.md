@@ -2,7 +2,6 @@
 id: p0w1fnr0
 kind: event
 lang: en
-path: /en/events/2016/ptogw/wmc-and-wmcq-changes-announced-at-pt-oath-of-the-gatewatch
 title: WMC and WMCQ Changes Announced at PT Oath of the Gatewatch
 published: '2016-02-07'
 column_slug: null

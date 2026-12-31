@@ -2,7 +2,6 @@
 id: nzp69wdp
 kind: event
 lang: en
-path: /en/events/2017/pauper-event-2014-07-13-0/pauper-event
 title: Pauper Event
 published: '2014-07-13'
 column_slug: null

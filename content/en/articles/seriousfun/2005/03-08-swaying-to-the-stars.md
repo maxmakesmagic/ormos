@@ -2,7 +2,6 @@
 id: 61v9gfse
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/03-08-swaying-to-the-stars
 title: Swaying To The Stars
 published: '2005-03-08'
 column_slug: seriousfun

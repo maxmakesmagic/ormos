@@ -2,7 +2,6 @@
 id: 515372k2
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-03-walking-the-planes-meta
 title: 'Walking the Planes: Meta'
 published: '2012-08-03'
 column_slug: arcana

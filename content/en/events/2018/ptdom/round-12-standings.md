@@ -2,7 +2,6 @@
 id: frzesg0k
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-12-standings
 title: Round 12 Standings
 published: '2018-05-30'
 column_slug: null

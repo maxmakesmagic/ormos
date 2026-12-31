@@ -2,7 +2,6 @@
 id: 1ffrawmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-all-masters-decks
 title: All Masters Decks
 published: '2000-01-01'
 column_slug: event-coverage

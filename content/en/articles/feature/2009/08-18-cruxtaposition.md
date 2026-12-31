@@ -2,7 +2,6 @@
 id: 210smszn
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-18-cruxtaposition
 title: Cruxtaposition
 published: '2009-08-18'
 column_slug: feature

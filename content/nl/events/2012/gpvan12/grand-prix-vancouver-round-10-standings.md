@@ -2,7 +2,6 @@
 id: hhpxhy4c
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-10-standings
 title: Grand Prix Vancouver Round 10 Standings
 published: '2012-06-24'
 column_slug: null

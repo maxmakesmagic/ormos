@@ -2,7 +2,6 @@
 id: 09n314j3
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-08-09'
 column_slug: null

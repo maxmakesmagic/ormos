@@ -2,7 +2,6 @@
 id: dc8754fc
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-match-round-3-is-this-really-happening-to-me
 title: 'Feature Match Round 3: “Is This Really Happening to Me?”'
 published: '2011-02-10'
 column_slug: null

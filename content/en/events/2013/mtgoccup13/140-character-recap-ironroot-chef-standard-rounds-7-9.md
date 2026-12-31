@@ -2,7 +2,6 @@
 id: fcnhefzv
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/140-character-recap-ironroot-chef-standard-rounds-7-9
 title: '140 Character Recap: Ironroot Chef Standard Rounds 7-9'
 published: '2012-08-31'
 column_slug: null

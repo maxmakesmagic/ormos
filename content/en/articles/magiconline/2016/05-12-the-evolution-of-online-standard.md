@@ -2,7 +2,6 @@
 id: hmh6ryma
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-12-the-evolution-of-online-standard
 title: The Evolution of Online Standard
 published: '2016-05-12'
 column_slug: magiconline

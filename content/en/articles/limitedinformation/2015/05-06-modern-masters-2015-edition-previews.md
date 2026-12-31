@@ -2,7 +2,6 @@
 id: w2131xjg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/05-06-modern-masters-2015-edition-previews
 title: Modern Masters 2015 Edition Previews
 published: '2015-05-06'
 column_slug: limitedinformation

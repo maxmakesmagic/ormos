@@ -2,7 +2,6 @@
 id: r38qsvn8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/05-29-grand-spree
 title: Grand Spree
 published: '2006-05-29'
 column_slug: buildingonabudget

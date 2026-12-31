@@ -2,7 +2,6 @@
 id: n3k0pc2a
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-16-ravnica-allegiance-release-notes
 title: Ravnica Allegiance Release Notes
 published: '2019-01-16'
 column_slug: feature

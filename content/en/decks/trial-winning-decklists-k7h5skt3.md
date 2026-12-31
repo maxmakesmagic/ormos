@@ -2,7 +2,6 @@
 id: k7h5skt3
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-k7h5skt3
 title: TRIAL WINNING DECKLISTS
 published: 2014-11-29
 event_code: null

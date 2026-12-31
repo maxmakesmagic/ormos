@@ -2,7 +2,6 @@
 id: tc2rhn35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-22-2005-regionals
 title: 2005 Regionals
 published: '2005-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yp20j6rn
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-05-24'
 column_slug: null

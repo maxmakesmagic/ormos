@@ -2,7 +2,6 @@
 id: 7beh2b2r
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-30-round-12-results
 title: Round 12 Results
 published: '2007-06-30'
 column_slug: event-coverage

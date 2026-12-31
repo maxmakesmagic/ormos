@@ -2,7 +2,6 @@
 id: gq0x6h6p
 kind: event
 lang: en
-path: /en/events/2015/pauper-daily-2015-01-25/pauper-daily
 title: Pauper Daily
 published: '2015-01-25'
 column_slug: null

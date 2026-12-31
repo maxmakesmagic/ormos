@@ -2,7 +2,6 @@
 id: 3pa0x0ef
 kind: deck
 lang: en
-path: /en/decks/gp-columbus-finals-decklists-3pa0x0ef
 title: GP Columbus Finals Decklists
 published: 2018-04-29
 event_code: null

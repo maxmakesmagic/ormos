@@ -2,7 +2,6 @@
 id: jck3ks2d
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/10-12-costuming
 title: Costuming
 published: '2011-10-12'
 column_slug: savortheflavor

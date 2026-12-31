@@ -2,7 +2,6 @@
 id: 423g9v5a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-04-2004-world-championships-feature-match-3
 title: 2004 World Championships Feature Match
 published: '2004-09-04'
 column_slug: event-coverage

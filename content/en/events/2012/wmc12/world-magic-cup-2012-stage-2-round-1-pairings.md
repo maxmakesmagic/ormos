@@ -2,7 +2,6 @@
 id: vvv2afbr
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-stage-2-round-1-pairings
 title: World Magic Cup 2012 Stage 2 Round 1 Pairings
 published: '2012-08-18'
 column_slug: null

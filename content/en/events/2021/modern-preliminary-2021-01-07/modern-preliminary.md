@@ -2,7 +2,6 @@
 id: cxbrvz66
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-01-07/modern-preliminary
 title: Modern Preliminary
 published: '2021-01-07'
 column_slug: null

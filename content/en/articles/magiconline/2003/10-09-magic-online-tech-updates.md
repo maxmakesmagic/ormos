@@ -2,7 +2,6 @@
 id: wvb1c9a1
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/10-09-magic-online-tech-updates
 title: Magic Online Tech Updates
 published: '2003-10-09'
 column_slug: magiconline

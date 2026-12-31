@@ -2,7 +2,6 @@
 id: fx0bf5sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2006-03-04'
 column_slug: event-coverage

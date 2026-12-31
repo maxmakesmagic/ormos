@@ -2,7 +2,6 @@
 id: 7wdqpx4k
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-7-pairings
 title: Grand Prix Prague Round 7 Pairings
 published: '2013-08-31'
 column_slug: null

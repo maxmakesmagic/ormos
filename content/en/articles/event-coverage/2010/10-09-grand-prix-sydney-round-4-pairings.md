@@ -2,7 +2,6 @@
 id: grtj4pwa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-09-grand-prix-sydney-round-4-pairings
 title: 'Grand-Prix Sydney: Round 4 Pairings'
 published: '2010-10-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8wm8r9z8
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-1-round-4-canada-vs-macedonia
 title: 'Stage 1, Round 4: Canada vs. Macedonia'
 published: '2016-11-19'
 column_slug: null

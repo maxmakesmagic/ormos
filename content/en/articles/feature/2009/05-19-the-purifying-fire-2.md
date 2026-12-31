@@ -2,7 +2,6 @@
 id: yjya6xh5
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-19-the-purifying-fire-2
 title: The Purifying Fire
 published: '2009-05-19'
 column_slug: feature

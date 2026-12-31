@@ -2,7 +2,6 @@
 id: 9y3pp4k9
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-15-fate-reforged-update-bulletin
 title: Fate Reforged Update Bulletin
 published: '2015-01-15'
 column_slug: feature

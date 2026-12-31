@@ -2,7 +2,6 @@
 id: e4zz6v5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-20-daily-mtg-magic-the-gathering
 title: 'DAILY MTG : MAGIC: THE GATHERING'
 published: '2004-06-20'
 column_slug: event-coverage

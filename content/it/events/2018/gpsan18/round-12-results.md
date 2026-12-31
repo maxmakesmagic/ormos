@@ -2,7 +2,6 @@
 id: hx2qkmf5
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-12-results
 title: Round 12 Results
 published: '2018-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 82p2phae
 kind: event
 lang: en
-path: /en/events/2013/gpver13/grand-prix-verona-2013-day-1-coverage
 title: Grand Prix Verona 2013 Day 1 Coverage
 published: '2013-03-09'
 column_slug: null

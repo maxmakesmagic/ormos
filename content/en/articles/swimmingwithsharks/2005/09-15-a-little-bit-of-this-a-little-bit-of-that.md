@@ -2,7 +2,6 @@
 id: fr70an7c
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/09-15-a-little-bit-of-this-a-little-bit-of-that
 title: A Little Bit of This, A Little Bit of That...
 published: '2005-09-15'
 column_slug: swimmingwithsharks

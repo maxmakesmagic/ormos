@@ -2,7 +2,6 @@
 id: 5fr1e7b0
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/finals-brian-kelly-oath-vs-robert-greene-grixis-thieves
 title: 'Finals: Brian Kelly (Oath) vs. Robert Greene (Grixis Thieves)'
 published: '2015-08-23'
 column_slug: null

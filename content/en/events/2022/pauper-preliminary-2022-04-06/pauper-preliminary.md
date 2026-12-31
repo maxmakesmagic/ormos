@@ -2,7 +2,6 @@
 id: ymre9ksw
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2022-04-06/pauper-preliminary
 title: Pauper Preliminary
 published: '2022-04-06'
 column_slug: null

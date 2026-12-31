@@ -2,7 +2,6 @@
 id: z46y8h2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-decks-16
 title: Top 8 Decks
 published: null
 column_slug: event-coverage

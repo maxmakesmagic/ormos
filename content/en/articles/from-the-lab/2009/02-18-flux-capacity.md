@@ -2,7 +2,6 @@
 id: a57dsds7
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/02-18-flux-capacity
 title: Flux Capacity
 published: '2009-02-18'
 column_slug: from-the-lab

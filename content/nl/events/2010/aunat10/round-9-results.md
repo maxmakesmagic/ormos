@@ -2,7 +2,6 @@
 id: rg7gqwv4
 kind: event
 lang: nl
-path: /nl/events/2010/aunat10/round-9-results
 title: Round 9 Results
 published: '2010-07-23'
 column_slug: null

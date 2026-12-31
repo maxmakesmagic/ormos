@@ -2,7 +2,6 @@
 id: 46c7kanj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-02-glenn-joness-enchantress
 title: Glenn Jones's Enchantress
 published: '2015-07-02'
 column_slug: daily-deck

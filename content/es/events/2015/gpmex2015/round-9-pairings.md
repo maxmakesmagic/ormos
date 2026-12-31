@@ -2,7 +2,6 @@
 id: 93rnheje
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-01-31'
 column_slug: null

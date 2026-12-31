@@ -2,7 +2,6 @@
 id: kvj64rcj
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

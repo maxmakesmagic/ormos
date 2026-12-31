@@ -2,7 +2,6 @@
 id: v9ad838m
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-15-results
 title: ROUND 15 RESULTS
 published: '2017-06-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 94mw5w8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-14-pairings
 title: Grand Prix Beijing Round 14 Pairings
 published: '2013-05-12'
 column_slug: event-coverage

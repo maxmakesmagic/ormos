@@ -2,7 +2,6 @@
 id: g9wbpej5
 kind: event
 lang: lat
-path: /lat/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations
 title: 2016 WORLD MAGIC CUP QUALIFIER INVITATIONS
 published: null
 column_slug: event-coverage

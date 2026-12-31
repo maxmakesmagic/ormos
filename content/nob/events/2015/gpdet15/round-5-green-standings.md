@@ -2,7 +2,6 @@
 id: 4f0qngak
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-5-green-standings
 title: ROUND 5 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

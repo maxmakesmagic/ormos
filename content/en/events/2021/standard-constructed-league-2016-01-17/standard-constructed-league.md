@@ -2,7 +2,6 @@
 id: mpre4rge
 kind: event
 lang: en
-path: /en/events/2021/standard-constructed-league-2016-01-17/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-17'
 column_slug: null

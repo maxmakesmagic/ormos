@@ -2,7 +2,6 @@
 id: wb1nwdvp
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-round-14-pairings
 title: '2009 World Championships: Round 14 Pairings'
 published: '2009-11-21'
 column_slug: null

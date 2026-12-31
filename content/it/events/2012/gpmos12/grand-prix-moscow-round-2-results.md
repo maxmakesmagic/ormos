@@ -2,7 +2,6 @@
 id: sfy2gxvr
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-2-results
 title: Grand Prix Moscow Round 2 Results
 published: '2012-09-15'
 column_slug: null

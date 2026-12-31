@@ -2,7 +2,6 @@
 id: pqy4675g
 kind: article
 lang: en
-path: /en/articles/podcasts/2009/06-05-podcasting-from-pro-tourhonolulu
 title: Podcasting from Pro Tour–Honolulu
 published: '2009-06-05'
 column_slug: podcasts

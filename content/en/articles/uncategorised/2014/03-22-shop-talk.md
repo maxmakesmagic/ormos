@@ -2,7 +2,6 @@
 id: mfabtv1z
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-22-shop-talk
 title: SHOP TALK
 published: '2014-03-22'
 column_slug: uncategorised

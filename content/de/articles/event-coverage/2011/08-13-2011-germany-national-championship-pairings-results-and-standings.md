@@ -2,7 +2,6 @@
 id: 2t83t3s5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2011/08-13-2011-germany-national-championship-pairings-results-and-standings
 title: 2011 Germany National Championship - Pairings, Results, and Standings
 published: '2011-08-13'
 column_slug: event-coverage

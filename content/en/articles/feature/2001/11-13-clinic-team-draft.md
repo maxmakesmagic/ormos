@@ -2,7 +2,6 @@
 id: x8jxsych
 kind: article
 lang: en
-path: /en/articles/feature/2001/11-13-clinic-team-draft
 title: Clinic Team Draft
 published: '2001-11-13'
 column_slug: feature

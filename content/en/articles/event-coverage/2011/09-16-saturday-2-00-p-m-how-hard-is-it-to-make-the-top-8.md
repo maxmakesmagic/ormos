@@ -2,7 +2,6 @@
 id: r6fh08w2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-16-saturday-2-00-p-m-how-hard-is-it-to-make-the-top-8
 title: Saturday, 2:00 p.m. - How hard is it to make the top 8?
 published: '2011-09-16'
 column_slug: event-coverage

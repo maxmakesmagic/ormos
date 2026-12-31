@@ -2,7 +2,6 @@
 id: jvk7gtgn
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/phoenix-foundation-vs-panzer-hunter
 title: '準々決勝: Phoenix Foundation vs. Panzer Hunter'
 published: null
 column_slug: null

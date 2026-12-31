@@ -2,7 +2,6 @@
 id: 9wercytn
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-05-17'
 column_slug: null

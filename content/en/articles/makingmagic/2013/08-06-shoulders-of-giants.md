@@ -2,7 +2,6 @@
 id: 6d30jehx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-06-shoulders-of-giants
 title: Shoulders of Giants
 published: '2013-08-06'
 column_slug: makingmagic

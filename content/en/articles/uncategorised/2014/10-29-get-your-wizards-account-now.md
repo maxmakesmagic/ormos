@@ -2,7 +2,6 @@
 id: 4avb2ngs
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-29-get-your-wizards-account-now
 title: Get Your Wizards Account Now!
 published: '2014-10-29'
 column_slug: uncategorised

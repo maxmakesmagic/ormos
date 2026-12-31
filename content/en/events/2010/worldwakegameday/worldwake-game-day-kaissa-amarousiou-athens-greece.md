@@ -2,7 +2,6 @@
 id: gc88e8z8
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-kaissa-amarousiou-athens-greece
 title: 'Worldwake Game Day: Kaissa Amarousiou, Athens, Greece'
 published: null
 column_slug: null

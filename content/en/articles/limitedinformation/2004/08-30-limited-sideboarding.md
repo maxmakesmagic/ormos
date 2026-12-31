@@ -2,7 +2,6 @@
 id: rx5mqbfe
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/08-30-limited-sideboarding
 title: Limited Sideboarding
 published: '2004-08-30'
 column_slug: limitedinformation

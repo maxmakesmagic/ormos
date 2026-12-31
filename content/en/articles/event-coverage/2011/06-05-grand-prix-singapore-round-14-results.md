@@ -2,7 +2,6 @@
 id: 49yckxc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-14-results
 title: Grand Prix Singapore Round 14 Results
 published: '2011-06-05'
 column_slug: event-coverage

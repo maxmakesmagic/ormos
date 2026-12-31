@@ -2,7 +2,6 @@
 id: f4p05qwx
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-2-results
 title: Championship Round 2 Results
 published: '2014-02-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 57vpqv7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-final-draft-pack-list
 title: 'Pro Tour Atlanta: Final Draft Pack List'
 published: '2005-03-12'
 column_slug: event-coverage

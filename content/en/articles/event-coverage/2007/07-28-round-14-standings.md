@@ -2,7 +2,6 @@
 id: yf14mseb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-14-standings
 title: Round 14 Standings
 published: '2007-07-28'
 column_slug: event-coverage

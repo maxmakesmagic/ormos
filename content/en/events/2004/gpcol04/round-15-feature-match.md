@@ -2,7 +2,6 @@
 id: qpk3waga
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-15-feature-match
 title: 'Round 15 Feature Match:'
 published: null
 column_slug: null

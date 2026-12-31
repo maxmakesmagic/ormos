@@ -2,7 +2,6 @@
 id: 65v8zccg
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-03-lock-it-up
 title: Lock It Up
 published: '2014-04-03'
 column_slug: feature

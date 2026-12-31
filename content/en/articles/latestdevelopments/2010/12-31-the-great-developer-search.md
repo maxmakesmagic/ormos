@@ -2,7 +2,6 @@
 id: adzpkjjz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/12-31-the-great-developer-search
 title: The Great Developer Search
 published: '2010-12-31'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: drzc40ny
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/deck-tech-sidisi-whip-with-thoralf-severin
 title: 'DECK TECH: SIDISI-WHIP WITH THORALF SEVERIN'
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: smxzxm8g
 kind: event
 lang: en
-path: /en/events/2004/gpyok04ja/draft-report-top-8-draft-pick-chart
 title: 'Draft Report: Top 8 Draft Pick Chart'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ce1ww45n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/03-31-round-3-standings
 title: Round 3 Standings
 published: '2007-03-31'
 column_slug: event-coverage

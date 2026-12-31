@@ -2,7 +2,6 @@
 id: k1kwv6zx
 kind: event
 lang: en
-path: /en/events/2008/gprim08/day-1-coverage
 title: Day 1 Coverage
 published: '2008-09-13'
 column_slug: null

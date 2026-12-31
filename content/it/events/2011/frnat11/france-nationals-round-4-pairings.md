@@ -2,7 +2,6 @@
 id: yyas9snb
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-4-pairings
 title: 'France Nationals: Round 4 Pairings'
 published: '2011-07-22'
 column_slug: null

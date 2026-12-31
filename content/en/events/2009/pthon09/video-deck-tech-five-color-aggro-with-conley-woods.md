@@ -2,7 +2,6 @@
 id: sqvwjw0q
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-deck-tech-five-color-aggro-with-conley-woods
 title: 'Video Deck Tech: Five-Color Aggro with Conley Woods'
 published: '2009-06-06'
 column_slug: null

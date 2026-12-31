@@ -2,7 +2,6 @@
 id: 8havdst1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/12-03-vintage-masters-boosters-by-player
 title: VINTAGE MASTERS BOOSTERS BY PLAYER
 published: '2014-12-03'
 column_slug: uncategorised

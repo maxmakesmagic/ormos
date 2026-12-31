@@ -2,7 +2,6 @@
 id: x9026fvx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/stats9-magic-pro-tour-hall-of-fame
 title: 'Stats9 : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

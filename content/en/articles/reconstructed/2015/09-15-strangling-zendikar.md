@@ -2,7 +2,6 @@
 id: 7kesbreg
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/09-15-strangling-zendikar
 title: Strangling Zendikar
 published: '2015-09-15'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 174vjmez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-day-one-wrap-up
 title: 'Day One: Wrap-Up'
 published: '2004-02-27'
 column_slug: event-coverage

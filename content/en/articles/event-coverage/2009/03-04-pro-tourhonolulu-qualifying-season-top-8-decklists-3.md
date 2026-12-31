@@ -2,7 +2,6 @@
 id: gmb4xy7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-04-pro-tourhonolulu-qualifying-season-top-8-decklists-3
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: '2009-03-04'
 column_slug: event-coverage

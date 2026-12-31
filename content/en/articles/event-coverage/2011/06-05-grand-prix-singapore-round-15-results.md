@@ -2,7 +2,6 @@
 id: 8mamgw14
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-15-results
 title: Grand Prix Singapore Round 15 Results
 published: '2011-06-05'
 column_slug: event-coverage

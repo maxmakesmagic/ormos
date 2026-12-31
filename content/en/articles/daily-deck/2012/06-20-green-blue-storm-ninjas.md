@@ -2,7 +2,6 @@
 id: 4zgevymh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-20-green-blue-storm-ninjas
 title: Green-Blue Storm Ninjas
 published: '2012-06-20'
 column_slug: daily-deck

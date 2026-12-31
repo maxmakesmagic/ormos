@@ -2,7 +2,6 @@
 id: cjqjgah2
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-news-disqualification-in-round-6
 title: 'News: Disqualification in Round 6'
 published: '2012-10-19'
 column_slug: feature

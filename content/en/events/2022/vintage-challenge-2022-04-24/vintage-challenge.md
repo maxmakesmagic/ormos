@@ -2,7 +2,6 @@
 id: yxcccyr3
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-04-24/vintage-challenge
 title: Vintage Challenge
 published: '2022-04-24'
 column_slug: null

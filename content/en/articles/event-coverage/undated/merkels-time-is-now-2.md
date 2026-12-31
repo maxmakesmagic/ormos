@@ -2,7 +2,6 @@
 id: rpwk2kv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/merkels-time-is-now-2
 title: Merkel’s Time is Now
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2tfvxb6k
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

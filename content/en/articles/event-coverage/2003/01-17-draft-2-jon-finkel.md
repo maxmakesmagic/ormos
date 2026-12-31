@@ -2,7 +2,6 @@
 id: vzb6kp1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-draft-2-jon-finkel
 title: 'Draft 2: Jon Finkel'
 published: '2003-01-17'
 column_slug: event-coverage

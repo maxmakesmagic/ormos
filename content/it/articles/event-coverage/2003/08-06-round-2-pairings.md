@@ -2,7 +2,6 @@
 id: 15f93gw1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-06-round-2-pairings
 title: Round 2 Pairings
 published: '2003-08-06'
 column_slug: event-coverage

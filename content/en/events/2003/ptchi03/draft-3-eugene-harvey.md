@@ -2,7 +2,6 @@
 id: xvp8avzm
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-3-eugene-harvey
 title: 'Draft 3: Eugene Harvey'
 published: null
 column_slug: null

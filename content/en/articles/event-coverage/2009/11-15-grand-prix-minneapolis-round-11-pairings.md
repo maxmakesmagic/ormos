@@ -2,7 +2,6 @@
 id: sk76wke8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-15-grand-prix-minneapolis-round-11-pairings
 title: 'Grand Prix Minneapolis: Round 11 Pairings'
 published: '2009-11-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p3912q9x
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-17-the-magic-panel-at-pax-east
 title: The Magic Panel at PAX East
 published: '2012-04-17'
 column_slug: arcana

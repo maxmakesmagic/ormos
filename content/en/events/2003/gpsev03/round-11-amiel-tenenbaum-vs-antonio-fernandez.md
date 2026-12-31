@@ -2,7 +2,6 @@
 id: kdtnaefc
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-11-amiel-tenenbaum-vs-antonio-fernandez
 title: 'Round 11: Amiel Tenenbaum vs. Antonio Fernandez'
 published: null
 column_slug: null

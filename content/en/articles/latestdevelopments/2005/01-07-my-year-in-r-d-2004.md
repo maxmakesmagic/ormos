@@ -2,7 +2,6 @@
 id: bfwaf2d5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/01-07-my-year-in-r-d-2004
 title: 'My Year in R&D: 2004'
 published: '2005-01-07'
 column_slug: latestdevelopments

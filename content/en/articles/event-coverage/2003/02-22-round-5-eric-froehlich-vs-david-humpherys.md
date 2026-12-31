@@ -2,7 +2,6 @@
 id: hgjmd5zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-5-eric-froehlich-vs-david-humpherys
 title: 'Round 5: Eric Froehlich vs. David Humpherys'
 published: '2003-02-22'
 column_slug: event-coverage

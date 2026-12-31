@@ -2,7 +2,6 @@
 id: 9gn254pw
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-02-01'
 column_slug: null

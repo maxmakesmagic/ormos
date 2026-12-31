@@ -2,7 +2,6 @@
 id: 7abzv6h6
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/10-07-nissas-resolve
 title: Nissa's Resolve
 published: '2015-10-07'
 column_slug: magic-story

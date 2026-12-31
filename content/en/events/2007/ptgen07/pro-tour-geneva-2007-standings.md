@@ -2,7 +2,6 @@
 id: hgr2j3w0
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/pro-tour-geneva-2007-standings
 title: PRO TOUR GENEVA 2007 STANDINGS
 published: '2007-02-11'
 column_slug: null

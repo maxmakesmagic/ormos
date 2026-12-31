@@ -2,7 +2,6 @@
 id: qf7dct7w
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-9-jon-finkel-vs-frank-karsten
 title: 'Round 9: Jon Finkel vs. Frank Karsten'
 published: null
 column_slug: null

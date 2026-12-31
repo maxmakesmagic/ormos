@@ -2,7 +2,6 @@
 id: 5w2e5j8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-2-james-elder-vs-ian-heinig
 title: 'Round 2: James Elder vs. Ian Heinig'
 published: '2003-06-28'
 column_slug: event-coverage

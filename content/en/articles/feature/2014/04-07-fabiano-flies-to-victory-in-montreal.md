@@ -2,7 +2,6 @@
 id: fmprbkk6
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-fabiano-flies-to-victory-in-montreal
 title: Fabiano Flies to Victory in Montreal
 published: '2014-04-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v5sbyp0d
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/2003-grand-prix-genova-top-8-decks
 title: 2003 Grand Prix Genova Top 8 Decks
 published: null
 column_slug: null

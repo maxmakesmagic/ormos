@@ -2,7 +2,6 @@
 id: p86zwrw9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/07-23-spiritual-ice-cream
 title: Spiritual Ice Cream
 published: '2009-07-23'
 column_slug: from-the-lab

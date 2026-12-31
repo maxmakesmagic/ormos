@@ -2,7 +2,6 @@
 id: mqsd1tp7
 kind: event
 lang: es
-path: /es/events/2007/ptval07/cuartos-de-final-giulio-barra-vs-makihito-mihara
 title: 'Cuartos de final: Giulio Barra vs Makihito Mihara'
 published: null
 column_slug: null

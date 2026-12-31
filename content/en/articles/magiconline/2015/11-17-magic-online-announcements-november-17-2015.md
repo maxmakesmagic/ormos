@@ -2,7 +2,6 @@
 id: t2g8whsd
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-17-magic-online-announcements-november-17-2015
 title: Magic Online Announcements November 17, 2015
 published: '2015-11-17'
 column_slug: magiconline

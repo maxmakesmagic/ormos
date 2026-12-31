@@ -2,7 +2,6 @@
 id: 6qp8wepn
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-15-mtg-arena-announcements-june-15-2022
 title: MTG Arena Announcements, June 15, 2022
 published: '2022-06-15'
 column_slug: mtg-arena

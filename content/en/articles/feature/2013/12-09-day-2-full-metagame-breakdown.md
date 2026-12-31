@@ -2,7 +2,6 @@
 id: aq5qjqtq
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-day-2-full-metagame-breakdown
 title: DAY 2 FULL METAGAME BREAKDOWN
 published: '2013-12-09'
 column_slug: feature

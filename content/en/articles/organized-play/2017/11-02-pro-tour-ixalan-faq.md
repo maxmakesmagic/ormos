@@ -2,7 +2,6 @@
 id: c2k8c57d
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/11-02-pro-tour-ixalan-faq
 title: Pro Tour Ixalan FAQ
 published: '2017-11-02'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: c0rn8rbm
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-3-phoenix-foundation-vs-www-mtgplanet-com
 title: 'Draft 3: Phoenix Foundation vs. www.mtgplanet.com'
 published: null
 column_slug: null

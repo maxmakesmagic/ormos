@@ -2,7 +2,6 @@
 id: v8m1j693
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

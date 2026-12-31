@@ -2,7 +2,6 @@
 id: ywzb0xmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-pairings-round-11
 title: Pairings Round 11
 published: '2012-02-11'
 column_slug: event-coverage

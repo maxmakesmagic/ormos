@@ -2,7 +2,6 @@
 id: 2db13dsc
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2004/11-30-2004-champs-kochi-ken
 title: '2004 Champs: Kochi-ken'
 published: '2004-11-30'
 column_slug: event-coverage

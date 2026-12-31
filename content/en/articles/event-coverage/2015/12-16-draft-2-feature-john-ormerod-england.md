@@ -2,7 +2,6 @@
 id: tfeg99jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-2-feature-john-ormerod-england
 title: 'Draft 2 Feature: John Ormerod (England)'
 published: '2015-12-16'
 column_slug: event-coverage

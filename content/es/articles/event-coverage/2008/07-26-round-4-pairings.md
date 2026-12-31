@@ -2,7 +2,6 @@
 id: fv7xqmtj
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-26-round-4-pairings
 title: Round 4 Pairings
 published: '2008-07-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: md02kr7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-6-green-results
 title: Round 6 Green Results
 published: '2010-05-22'
 column_slug: event-coverage

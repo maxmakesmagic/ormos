@@ -2,7 +2,6 @@
 id: qdzn3m2t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-01-kiki-jiki-bell-ringer
 title: Kiki-Jiki, Bell-Ringer
 published: '2013-11-01'
 column_slug: daily-deck

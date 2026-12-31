@@ -2,7 +2,6 @@
 id: kbzb24m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-4-feature-match-jamie-parke-vs-john-joseph-wilks
 title: Round 4 Feature Match - Jamie Parke vs. John-Joseph Wilks
 published: '2014-02-15'
 column_slug: event-coverage

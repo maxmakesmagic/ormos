@@ -2,7 +2,6 @@
 id: 8z3gpzv7
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/07-18-july-standard-deck-compendium
 title: July Standard Deck Compendium
 published: '2013-07-18'
 column_slug: perilous-research

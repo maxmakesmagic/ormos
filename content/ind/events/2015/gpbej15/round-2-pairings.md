@@ -2,7 +2,6 @@
 id: 1dafg1km
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-2-pairings
 title: Round 2 Pairings
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kfb9j89h
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-16-pro-tour-valence-2007
 title: Pro Tour Valence 2007
 published: '2007-07-16'
 column_slug: feature

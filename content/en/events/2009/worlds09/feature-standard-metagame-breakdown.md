@@ -2,7 +2,6 @@
 id: 3nn91f4m
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: '2009-11-19'
 column_slug: null

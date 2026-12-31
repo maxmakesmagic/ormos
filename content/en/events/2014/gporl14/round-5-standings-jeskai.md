@@ -2,7 +2,6 @@
 id: 1mz2n40x
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-5-standings-jeskai
 title: ROUND 5 STANDINGS - JESKAI
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v9ep32kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-top-8-decklists
 title: Top 8 - Decklists
 published: '2011-09-18'
 column_slug: event-coverage

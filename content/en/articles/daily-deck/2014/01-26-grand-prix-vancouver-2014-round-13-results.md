@@ -2,7 +2,6 @@
 id: efdmgkyy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-26-grand-prix-vancouver-2014-round-13-results
 title: Grand Prix Vancouver 2014 Round 13 Results
 published: '2014-01-26'
 column_slug: daily-deck

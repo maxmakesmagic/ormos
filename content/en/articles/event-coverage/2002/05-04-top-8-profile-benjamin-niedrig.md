@@ -2,7 +2,6 @@
 id: 5m2d3d6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-benjamin-niedrig
 title: 'Top 8 Profile: Benjamin Niedrig'
 published: '2002-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gby652nm
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-mirrodin
 title: Mirrodin
 published: '2008-08-08'
 column_slug: feature

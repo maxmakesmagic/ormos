@@ -2,7 +2,6 @@
 id: nsenggdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-2-izzet-time-for-an-izzet-pun-already
 title: 'Round 2: Izzet Time for an Izzet Pun Already?'
 published: '2006-11-29'
 column_slug: event-coverage

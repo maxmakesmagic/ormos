@@ -2,7 +2,6 @@
 id: s5vhqfeb
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-10-grand-prix-singapore-trial-schedule
 title: Grand Prix - Singapore Trial Schedule
 published: '2003-01-10'
 column_slug: feature

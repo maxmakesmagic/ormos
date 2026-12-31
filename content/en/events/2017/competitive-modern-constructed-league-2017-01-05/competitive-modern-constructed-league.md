@@ -2,7 +2,6 @@
 id: sj9rpnth
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2017-01-05/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-01-05'
 column_slug: null

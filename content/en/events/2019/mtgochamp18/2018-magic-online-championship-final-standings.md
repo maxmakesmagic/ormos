@@ -2,7 +2,6 @@
 id: qzsm4f86
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/2018-magic-online-championship-final-standings
 title: 2018 Magic Online Championship Final Standings
 published: '2019-05-19'
 column_slug: null

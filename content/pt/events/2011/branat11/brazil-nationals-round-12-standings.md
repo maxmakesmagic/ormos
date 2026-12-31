@@ -2,7 +2,6 @@
 id: b9ve31eb
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-12-standings
 title: Brazil Nationals Round 12 Standings
 published: '2011-09-18'
 column_slug: null

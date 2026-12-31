@@ -2,7 +2,6 @@
 id: 47knm9rg
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-5-electrical-storms
 title: 'Round 5: Electrical Storms'
 published: '2012-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0ne4651z
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-8-standings
 title: Round 8 Standings
 published: '2010-09-11'
 column_slug: null

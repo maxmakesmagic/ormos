@@ -2,7 +2,6 @@
 id: jajsdkb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-quarterfinals-grinding-out-a-victory
 title: 'Quarterfinals: Grinding Out a Victory'
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5bd0djeb
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-10-18/modern-challenge
 title: Modern Challenge
 published: '2021-10-18'
 column_slug: null

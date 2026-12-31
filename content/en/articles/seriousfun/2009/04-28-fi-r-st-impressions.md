@@ -2,7 +2,6 @@
 id: dm51y40h
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/04-28-fi-r-st-impressions
 title: Fi(r)st Impressions
 published: '2009-04-28'
 column_slug: seriousfun

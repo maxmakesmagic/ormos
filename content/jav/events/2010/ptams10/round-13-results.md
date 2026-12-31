@@ -2,7 +2,6 @@
 id: t0q2jm6z
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-13-results
 title: Round 13 Results
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2fbcwyme
 kind: deck
 lang: en
-path: /en/decks/mol336720-2fbcwyme
 title: Magic Online Premier Event Top 8 Decklists (mol336720)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4z3zxf21
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-25-announcing-theros-block
 title: Announcing Theros Block
 published: '2013-03-25'
 column_slug: arcana

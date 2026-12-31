@@ -2,7 +2,6 @@
 id: tpfq5ec9
 kind: event
 lang: en
-path: /en/events/2005/gpmats05ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vedv12b9
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-28-duskmourn-house-of-horror-commander-decklists
 title: 'Duskmourn: House of Horror Commander Decklists'
 published: '2024-06-28'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: ddqz8w53
 kind: event
 lang: nl
-path: /nl/events/2007/gpams07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

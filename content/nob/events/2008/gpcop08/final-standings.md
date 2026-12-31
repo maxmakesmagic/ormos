@@ -2,7 +2,6 @@
 id: 4h7kznv0
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/final-standings
 title: Final Standings
 published: null
 column_slug: null

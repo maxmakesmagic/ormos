@@ -2,7 +2,6 @@
 id: vy0gxfra
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-06-2005-pro-tourphiladelphia
 title: 2005 Pro Tour–Philadelphia
 published: '2004-12-06'
 column_slug: feature

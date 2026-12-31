@@ -2,7 +2,6 @@
 id: sdarz9fc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-manchester
 title: 2000 GRAND PRIX MANCHESTER
 published: null
 column_slug: event-coverage

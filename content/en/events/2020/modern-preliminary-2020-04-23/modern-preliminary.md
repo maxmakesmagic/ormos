@@ -2,7 +2,6 @@
 id: qdetr31h
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-04-23/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-23'
 column_slug: null

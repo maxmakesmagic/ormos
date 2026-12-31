@@ -2,7 +2,6 @@
 id: 15wvveec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-140-character-recap-cube-draft-rounds-10-12
 title: '140 Character Recap: Cube Draft Rounds 10-12'
 published: '2012-08-31'
 column_slug: event-coverage

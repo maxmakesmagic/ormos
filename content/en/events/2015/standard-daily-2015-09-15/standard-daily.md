@@ -2,7 +2,6 @@
 id: 4sfxcsp9
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-09-15/standard-daily
 title: Standard Daily
 published: '2015-09-15'
 column_slug: null

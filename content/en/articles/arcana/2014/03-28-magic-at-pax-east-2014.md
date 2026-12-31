@@ -2,7 +2,6 @@
 id: 17etspn4
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-28-magic-at-pax-east-2014
 title: Magic at PAX East 2014
 published: '2014-03-28'
 column_slug: arcana

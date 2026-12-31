@@ -2,7 +2,6 @@
 id: bnzmzh76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-alan-comer
 title: 'Top 8: Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

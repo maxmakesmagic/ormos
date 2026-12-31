@@ -2,7 +2,6 @@
 id: pdcn93gn
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-10-results
 title: Round 10 Results
 published: '2018-03-15'
 column_slug: null

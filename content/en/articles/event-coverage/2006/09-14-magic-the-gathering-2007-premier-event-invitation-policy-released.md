@@ -2,7 +2,6 @@
 id: 5g07mnx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-14-magic-the-gathering-2007-premier-event-invitation-policy-released
 title: 'Magic: The Gathering 2007 Premier Event Invitation Policy Released'
 published: '2006-09-14'
 column_slug: event-coverage

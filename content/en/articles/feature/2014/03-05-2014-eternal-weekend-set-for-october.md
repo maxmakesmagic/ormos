@@ -2,7 +2,6 @@
 id: 11a3110j
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-05-2014-eternal-weekend-set-for-october
 title: 2014 Eternal Weekend Set for October
 published: '2014-03-05'
 column_slug: feature

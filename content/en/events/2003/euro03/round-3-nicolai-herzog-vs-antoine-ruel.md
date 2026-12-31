@@ -2,7 +2,6 @@
 id: 6hj8w4j8
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-3-nicolai-herzog-vs-antoine-ruel
 title: 'Round 3: Nicolai Herzog vs. Antoine Ruel'
 published: null
 column_slug: null

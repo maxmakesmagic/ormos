@@ -2,7 +2,6 @@
 id: dvbhg967
 kind: event
 lang: en
-path: /en/events/2002/gplon02/day-2-card-breakdown
 title: Day 2 Card Breakdown
 published: null
 column_slug: null

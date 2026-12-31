@@ -2,7 +2,6 @@
 id: 8q75yf70
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/04-05-q-from-you-a-from-they
 title: '"Q" From You – "A" From They'
 published: '2007-04-05'
 column_slug: savortheflavor

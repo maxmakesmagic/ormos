@@ -2,7 +2,6 @@
 id: 6t55pgpd
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-6-vs
 title: 'Feature Match Round 6: 中村聡 vs. 藤田憲一'
 published: null
 column_slug: null

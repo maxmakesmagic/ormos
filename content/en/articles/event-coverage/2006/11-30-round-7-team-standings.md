@@ -2,7 +2,6 @@
 id: 4fv6zx07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-7-team-standings
 title: Round 7 Team Standings
 published: '2006-11-30'
 column_slug: event-coverage

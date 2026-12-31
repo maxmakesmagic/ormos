@@ -2,7 +2,6 @@
 id: 1wwtt988
 kind: event
 lang: nob
-path: /nob/events/2017/gpmet17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-08-26'
 column_slug: null

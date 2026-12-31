@@ -2,7 +2,6 @@
 id: 464gf4nb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-26-conspiracy-talk
 title: Conspiracy Talk
 published: '2014-05-26'
 column_slug: makingmagic

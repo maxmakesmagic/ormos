@@ -2,7 +2,6 @@
 id: jx6185q3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/03-27-fixing-the-environment
 title: Fixing the Environment
 published: '2009-03-27'
 column_slug: latestdevelopments

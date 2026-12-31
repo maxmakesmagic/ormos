@@ -2,7 +2,6 @@
 id: zkm2v4zs
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-6-results
 title: Round 6 Results
 published: '2007-03-17'
 column_slug: event-coverage

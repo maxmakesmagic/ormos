@@ -2,7 +2,6 @@
 id: c11bh8vc
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-14-tenth-edition-starter-game
 title: Tenth Edition Starter Game
 published: '2007-06-14'
 column_slug: arcana

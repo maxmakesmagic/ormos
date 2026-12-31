@@ -2,7 +2,6 @@
 id: 1hj9wah1
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

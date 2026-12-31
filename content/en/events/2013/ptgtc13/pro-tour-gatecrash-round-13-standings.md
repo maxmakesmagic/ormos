@@ -2,7 +2,6 @@
 id: ez6q28mm
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-13-standings
 title: Pro Tour Gatecrash Round 13 Standings
 published: '2013-02-16'
 column_slug: null

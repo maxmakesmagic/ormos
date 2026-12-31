@@ -2,7 +2,6 @@
 id: vhc016zy
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-top-5-cards-2
 title: TOP 5 CARDS
 published: '2014-04-13'
 column_slug: feature

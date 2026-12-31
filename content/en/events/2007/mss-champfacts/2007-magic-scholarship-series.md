@@ -2,7 +2,6 @@
 id: assn4k4d
 kind: event
 lang: en
-path: /en/events/2007/mss-champfacts/2007-magic-scholarship-series
 title: 2007 Magic Scholarship Series
 published: null
 column_slug: null

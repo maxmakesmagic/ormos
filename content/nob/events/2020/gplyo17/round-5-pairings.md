@@ -2,7 +2,6 @@
 id: hxn84y83
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-11-25'
 column_slug: null

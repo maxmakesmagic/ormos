@@ -2,7 +2,6 @@
 id: n07ybwgs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-1-standings
 title: Round 1 Standings
 published: '2007-11-17'
 column_slug: event-coverage

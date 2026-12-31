@@ -2,7 +2,6 @@
 id: n0dy1qz1
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-8-brock-parker-vs-tammy-ehrhart
 title: 'Round 8: Brock Parker vs. Tammy Ehrhart'
 published: null
 column_slug: null

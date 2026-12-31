@@ -2,7 +2,6 @@
 id: 70hskwd7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-07-extended-merfolk
 title: Extended Merfolk
 published: '2010-09-07'
 column_slug: daily-deck

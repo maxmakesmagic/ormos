@@ -2,7 +2,6 @@
 id: 6z7588n2
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

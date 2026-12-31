@@ -2,7 +2,6 @@
 id: fe602e59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-1-pairings
 title: Round 1 Pairings
 published: '2007-10-19'
 column_slug: event-coverage

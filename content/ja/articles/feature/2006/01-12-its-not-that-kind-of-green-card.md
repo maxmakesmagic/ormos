@@ -2,7 +2,6 @@
 id: x6v4vsm7
 kind: article
 lang: ja
-path: /ja/articles/feature/2006/01-12-its-not-that-kind-of-green-card
 title: そっちのグリーンカードじゃなくて
 published: '2006-01-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: r2reyfq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2011-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 42hnv49p
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-08-30'
 column_slug: null

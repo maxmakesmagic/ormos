@@ -2,7 +2,6 @@
 id: vhsg5sfe
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-14-standings
 title: Grand Prix Nagoya Round 14 Standings
 published: '2012-12-09'
 column_slug: null

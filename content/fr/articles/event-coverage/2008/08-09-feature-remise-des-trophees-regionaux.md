@@ -2,7 +2,6 @@
 id: 6tk1ws66
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-09-feature-remise-des-trophees-regionaux
 title: 'Feature: Remise des trophées régionaux'
 published: '2008-08-09'
 column_slug: event-coverage

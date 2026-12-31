@@ -2,7 +2,6 @@
 id: 2gak3x57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-13-results
 title: 'Grand Prix Paris 2009: Round 13 Results'
 published: '2009-11-07'
 column_slug: event-coverage

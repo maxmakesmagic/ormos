@@ -2,7 +2,6 @@
 id: qph8mynr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-18-surviving-the-rapture
 title: Surviving the Rapture
 published: '2013-06-18'
 column_slug: daily-deck

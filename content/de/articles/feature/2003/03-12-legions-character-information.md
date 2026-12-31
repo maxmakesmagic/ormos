@@ -2,7 +2,6 @@
 id: mbhdwe6h
 kind: article
 lang: de
-path: /de/articles/feature/2003/03-12-legions-character-information
 title: Informationen über die Charaktere
 published: '2003-03-12'
 column_slug: feature

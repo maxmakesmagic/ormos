@@ -2,7 +2,6 @@
 id: 3ztk59kd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-feature
 title: 'Feature: 日本勢、二日目総括'
 published: '2005-12-01'
 column_slug: event-coverage

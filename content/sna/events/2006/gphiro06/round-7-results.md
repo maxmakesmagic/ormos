@@ -2,7 +2,6 @@
 id: 4zermn65
 kind: event
 lang: sna
-path: /sna/events/2006/gphiro06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

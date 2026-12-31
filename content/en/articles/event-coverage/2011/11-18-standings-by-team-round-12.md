@@ -2,7 +2,6 @@
 id: d6y1dnbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-by-team-round-12
 title: 'Standings by Team: Round 12'
 published: '2011-11-18'
 column_slug: event-coverage

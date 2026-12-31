@@ -2,7 +2,6 @@
 id: tt16cynp
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-25-round-12-standings
 title: Round 12 Standings
 published: '2004-07-25'
 column_slug: event-coverage

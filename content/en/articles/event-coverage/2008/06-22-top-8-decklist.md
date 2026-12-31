@@ -2,7 +2,6 @@
 id: t6pws4bq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-22-top-8-decklist
 title: Top 8 Decklist
 published: '2008-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c6kj1fp4
 kind: event
 lang: nl
-path: /nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-15-standings
 title: Grand Prix Atlanta 2011 Round 15 Standings
 published: '2011-01-23'
 column_slug: null

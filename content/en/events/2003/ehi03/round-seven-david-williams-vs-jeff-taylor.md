@@ -2,7 +2,6 @@
 id: h9jthsm3
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-seven-david-williams-vs-jeff-taylor
 title: 'Round seven: David Williams vs. Jeff Taylor'
 published: null
 column_slug: null

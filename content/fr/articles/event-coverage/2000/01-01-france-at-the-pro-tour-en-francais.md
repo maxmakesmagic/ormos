@@ -2,7 +2,6 @@
 id: gy16janq
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-france-at-the-pro-tour-en-francais
 title: France at the Pro Tour (en Francais)
 published: '2000-01-01'
 column_slug: event-coverage

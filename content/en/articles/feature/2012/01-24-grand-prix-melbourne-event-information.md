@@ -2,7 +2,6 @@
 id: nraebvhk
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-24-grand-prix-melbourne-event-information
 title: Grand Prix Melbourne Event Information
 published: '2012-01-24'
 column_slug: feature

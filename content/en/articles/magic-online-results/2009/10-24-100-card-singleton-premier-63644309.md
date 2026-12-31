@@ -2,7 +2,6 @@
 id: and9jepx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-24-100-card-singleton-premier-63644309
 title: '100 Card Singleton Premier #63644309'
 published: '2009-10-24'
 column_slug: magic-online-results

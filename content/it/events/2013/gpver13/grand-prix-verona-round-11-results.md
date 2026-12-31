@@ -2,7 +2,6 @@
 id: p1nrf73m
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-11-results
 title: Grand Prix Verona Round 11 Results
 published: '2013-03-10'
 column_slug: null

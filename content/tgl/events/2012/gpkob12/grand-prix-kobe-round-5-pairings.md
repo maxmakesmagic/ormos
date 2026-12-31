@@ -2,7 +2,6 @@
 id: 2nw5avzd
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-5-pairings
 title: Grand Prix Kobe Round 5 Pairings
 published: '2012-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qn5knt1n
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/national-team-profile-2
 title: National Team Profile
 published: null
 column_slug: null

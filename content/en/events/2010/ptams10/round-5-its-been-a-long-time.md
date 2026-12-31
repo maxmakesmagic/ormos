@@ -2,7 +2,6 @@
 id: 0k1c9ezh
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-5-its-been-a-long-time
 title: 'Round 5: It''s Been a Long Time'
 published: '2010-09-03'
 column_slug: null

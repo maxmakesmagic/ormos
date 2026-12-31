@@ -2,7 +2,6 @@
 id: y1ba2b65
 kind: event
 lang: it
-path: /it/events/2004/gpbru04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

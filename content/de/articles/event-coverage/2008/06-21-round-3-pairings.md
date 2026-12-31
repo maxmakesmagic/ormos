@@ -2,7 +2,6 @@
 id: 6b5572yj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-21-round-3-pairings
 title: Round 3 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

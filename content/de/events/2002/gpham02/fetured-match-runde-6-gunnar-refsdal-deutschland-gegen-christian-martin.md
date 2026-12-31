@@ -2,7 +2,6 @@
 id: cpr083ed
 kind: event
 lang: de
-path: /de/events/2002/gpham02/fetured-match-runde-6-gunnar-refsdal-deutschland-gegen-christian-martin
 title: 'Fetured Match Runde 6: Gunnar Refsdal (Deutschland) gegen Christian Martin
   (Frankreich)'
 published: null

@@ -2,7 +2,6 @@
 id: 4k12yhye
 kind: event
 lang: en
-path: /en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-3
 title: Pro Tour–Charleston 06 Qualifiers
 published: null
 column_slug: null

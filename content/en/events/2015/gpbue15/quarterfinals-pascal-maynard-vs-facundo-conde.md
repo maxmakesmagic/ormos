@@ -2,7 +2,6 @@
 id: me5wz7mm
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/quarterfinals-pascal-maynard-vs-facundo-conde
 title: 'Quarterfinals: Pascal Maynard vs Facundo Conde'
 published: '2015-06-28'
 column_slug: null

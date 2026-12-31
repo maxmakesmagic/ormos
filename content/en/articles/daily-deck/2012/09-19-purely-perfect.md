@@ -2,7 +2,6 @@
 id: afdysshm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-19-purely-perfect
 title: Purely Perfect
 published: '2012-09-19'
 column_slug: daily-deck

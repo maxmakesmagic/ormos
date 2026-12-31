@@ -2,7 +2,6 @@
 id: 522hexz5
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/08-21-this-week-in-magic-history-aug-15-21
 title: 'This Week in Magic History: Aug 15-21'
 published: '2009-08-21'
 column_slug: this-week-in-magic-history

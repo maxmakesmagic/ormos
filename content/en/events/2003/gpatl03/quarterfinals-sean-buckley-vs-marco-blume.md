@@ -2,7 +2,6 @@
 id: dmx4kaq4
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/quarterfinals-sean-buckley-vs-marco-blume
 title: 'Quarterfinals: Sean Buckley vs. Marco Blume'
 published: null
 column_slug: null

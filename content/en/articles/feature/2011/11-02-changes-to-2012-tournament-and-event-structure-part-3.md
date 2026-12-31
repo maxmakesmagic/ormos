@@ -2,7 +2,6 @@
 id: 2rn37nbv
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-02-changes-to-2012-tournament-and-event-structure-part-3
 title: Changes to 2012 Tournament and Event Structure, Part 3
 published: '2011-11-02'
 column_slug: feature

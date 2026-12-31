@@ -2,7 +2,6 @@
 id: rbz3c0rq
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-11-grand-prix-detroit
 title: Grand Prix - Detroit
 published: '2003-03-11'
 column_slug: feature

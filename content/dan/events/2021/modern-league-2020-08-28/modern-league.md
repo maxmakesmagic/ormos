@@ -2,7 +2,6 @@
 id: 9w26b2hq
 kind: event
 lang: dan
-path: /dan/events/2021/modern-league-2020-08-28/modern-league
 title: Modern League
 published: '2020-08-28'
 column_slug: null

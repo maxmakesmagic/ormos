@@ -2,7 +2,6 @@
 id: k1rdn6a9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/10-30-there-can-only-be-fun-five-color-highlander-in-standard
 title: 'There Can Only Be Fun: Five-Color Highlander in Standard'
 published: '2006-10-30'
 column_slug: buildingonabudget

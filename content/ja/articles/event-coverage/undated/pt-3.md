@@ -2,7 +2,6 @@
 id: kc93s4sn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pt-3
 title: ＰＴ横浜レポート
 published: null
 column_slug: event-coverage

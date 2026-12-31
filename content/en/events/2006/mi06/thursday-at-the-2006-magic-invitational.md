@@ -2,7 +2,6 @@
 id: t0whyjta
 kind: event
 lang: en
-path: /en/events/2006/mi06/thursday-at-the-2006-magic-invitational
 title: Thursday at the 2006 Magic Invitational
 published: null
 column_slug: null

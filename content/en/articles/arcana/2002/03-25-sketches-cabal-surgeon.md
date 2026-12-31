@@ -2,7 +2,6 @@
 id: nm9avhs4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-25-sketches-cabal-surgeon
 title: 'Sketches: Cabal Surgeon'
 published: '2002-03-25'
 column_slug: arcana

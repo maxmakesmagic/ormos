@@ -2,7 +2,6 @@
 id: yjbr21k9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-day-2-player-list
 title: Day 2 Player List
 published: '2007-10-14'
 column_slug: event-coverage

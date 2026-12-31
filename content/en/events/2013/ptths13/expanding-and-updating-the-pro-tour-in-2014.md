@@ -2,7 +2,6 @@
 id: epm82c8b
 kind: event
 lang: en
-path: /en/events/2013/ptths13/expanding-and-updating-the-pro-tour-in-2014
 title: Expanding and Updating the Pro Tour in 2014
 published: '2013-10-12'
 column_slug: null

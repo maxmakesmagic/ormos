@@ -2,7 +2,6 @@
 id: epzaq9b1
 kind: event
 lang: en
-path: /en/events/2013/mocs12/standard-decklists
 title: Standard Decklists
 published: '2013-03-22'
 column_slug: null

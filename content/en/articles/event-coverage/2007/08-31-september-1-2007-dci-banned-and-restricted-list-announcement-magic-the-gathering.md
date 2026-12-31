@@ -2,7 +2,6 @@
 id: bpvx80nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-31-september-1-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'September 1, 2007 DCI Banned and Restricted List Announcement -- Magic: The
   Gathering'
 published: '2007-08-31'

@@ -2,7 +2,6 @@
 id: rjzh33x8
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-8-standings-3
 title: Round 8 Standings
 published: null
 column_slug: null

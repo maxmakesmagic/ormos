@@ -2,7 +2,6 @@
 id: fgd4myvk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-kai-budde-vs-brian-kibler
 title: 'Round 5: Kai Budde vs. Brian Kibler'
 published: '2015-09-02'
 column_slug: event-coverage

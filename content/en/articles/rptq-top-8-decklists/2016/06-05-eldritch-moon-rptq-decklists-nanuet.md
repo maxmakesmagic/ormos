@@ -2,7 +2,6 @@
 id: ch2v88ba
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/06-05-eldritch-moon-rptq-decklists-nanuet
 title: Eldritch Moon RPTQ Decklists Nanuet
 published: '2016-06-05'
 column_slug: rptq-top-8-decklists

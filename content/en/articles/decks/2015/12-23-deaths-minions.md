@@ -2,7 +2,6 @@
 id: 39hea432
 kind: article
 lang: en
-path: /en/articles/decks/2015/12-23-deaths-minions
 title: Death's Minions
 published: '2015-12-23'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: 1nq0qhta
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-11-the-kami-war
 title: The Kami War
 published: '2022-01-11'
 column_slug: feature

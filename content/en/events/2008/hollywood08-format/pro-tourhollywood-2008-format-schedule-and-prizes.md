@@ -2,7 +2,6 @@
 id: mnz0htnh
 kind: event
 lang: en
-path: /en/events/2008/hollywood08-format/pro-tourhollywood-2008-format-schedule-and-prizes
 title: Pro Tour–Hollywood 2008 Format, Schedule, and Prizes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1v1jwsd4
 kind: event
 lang: en
-path: /en/events/2007/kitakyuushuu07-trials/grand-prixkitakyuushuu
 title: Grand Prix–Kitakyuushuu
 published: null
 column_slug: null

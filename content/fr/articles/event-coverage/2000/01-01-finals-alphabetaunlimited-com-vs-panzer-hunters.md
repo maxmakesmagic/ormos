@@ -2,7 +2,6 @@
 id: gcvbwxev
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-finals-alphabetaunlimited-com-vs-panzer-hunters
 title: 'Finals: AlphaBetaUnlimited.com vs. Panzer Hunters'
 published: '2000-01-01'
 column_slug: event-coverage

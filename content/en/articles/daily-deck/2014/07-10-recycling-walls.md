@@ -2,7 +2,6 @@
 id: 9tma7h1x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-10-recycling-walls
 title: Recycling Walls
 published: '2014-07-10'
 column_slug: daily-deck

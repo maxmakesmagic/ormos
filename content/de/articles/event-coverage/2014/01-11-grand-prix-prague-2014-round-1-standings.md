@@ -2,7 +2,6 @@
 id: vcq9nqj5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-1-standings
 title: Grand Prix Prague 2014 Round 1 Standings
 published: '2014-01-11'
 column_slug: event-coverage

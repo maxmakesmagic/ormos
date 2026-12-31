@@ -2,7 +2,6 @@
 id: px7dmfbx
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2006/11-28-deconstructing-stasis
 title: Deconstructing Stasis
 published: '2006-11-28'
 column_slug: deconstructing-famous-decks

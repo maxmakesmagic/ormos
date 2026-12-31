@@ -2,7 +2,6 @@
 id: yy5xmz9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-terry-tsang-and-matt-vienneau
 title: 'Draft 1: Terry Tsang and Matt Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

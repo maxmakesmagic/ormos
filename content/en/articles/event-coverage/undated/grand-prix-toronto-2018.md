@@ -2,7 +2,6 @@
 id: 6mb3h4ye
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-toronto-2018
 title: Grand Prix Toronto 2018
 published: null
 column_slug: event-coverage

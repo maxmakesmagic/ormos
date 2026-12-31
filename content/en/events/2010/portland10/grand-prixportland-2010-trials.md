@@ -2,7 +2,6 @@
 id: psmw8rgv
 kind: event
 lang: en
-path: /en/events/2010/portland10/grand-prixportland-2010-trials
 title: Grand Prix–Portland 2010 Trials
 published: null
 column_slug: null

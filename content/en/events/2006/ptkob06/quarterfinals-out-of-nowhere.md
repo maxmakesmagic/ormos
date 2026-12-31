@@ -2,7 +2,6 @@
 id: q1acrf2g
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/quarterfinals-out-of-nowhere
 title: 'Quarterfinals: Out of Nowhere'
 published: null
 column_slug: null

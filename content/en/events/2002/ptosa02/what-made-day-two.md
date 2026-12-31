@@ -2,7 +2,6 @@
 id: m3smfjvw
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/what-made-day-two
 title: What Made Day Two?
 published: null
 column_slug: null

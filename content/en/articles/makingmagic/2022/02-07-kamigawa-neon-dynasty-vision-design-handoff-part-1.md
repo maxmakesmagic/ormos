@@ -2,7 +2,6 @@
 id: cde29peq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/02-07-kamigawa-neon-dynasty-vision-design-handoff-part-1
 title: 'Kamigawa: Neon Dynasty Vision Design Handoff, Part 1'
 published: '2022-02-07'
 column_slug: makingmagic

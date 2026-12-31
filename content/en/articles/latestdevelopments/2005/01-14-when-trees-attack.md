@@ -2,7 +2,6 @@
 id: rx918bwv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/01-14-when-trees-attack
 title: When Trees Attack
 published: '2005-01-14'
 column_slug: latestdevelopments

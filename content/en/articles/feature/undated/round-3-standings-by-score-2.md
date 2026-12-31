@@ -2,7 +2,6 @@
 id: q5gv7559
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-standings-by-score-2
 title: Round 3 Standings (by Score)
 published: null
 column_slug: feature

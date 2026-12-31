@@ -2,7 +2,6 @@
 id: 1dvfqpht
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-21-feats-of-flavor-in-oath-of-the-gatewatch
 title: Feats of Flavor in Oath of the Gatewatch
 published: '2016-01-21'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: efxf0vbg
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-09-16'
 column_slug: null

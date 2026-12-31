@@ -2,7 +2,6 @@
 id: hnxm02x5
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/03-07-a-more-consistent-extended-rotation
 title: Une rotation plus consistante de l’Étendu
 published: '2008-03-07'
 column_slug: feature

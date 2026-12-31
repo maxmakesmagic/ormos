@@ -2,7 +2,6 @@
 id: kzqb7syf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-3-big-names-face-early-elimination
 title: 'Round 3: Big Names Face Early Elimination'
 published: '2005-07-08'
 column_slug: event-coverage

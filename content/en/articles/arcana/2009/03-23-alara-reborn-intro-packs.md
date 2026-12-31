@@ -2,7 +2,6 @@
 id: js98nh44
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-23-alara-reborn-intro-packs
 title: Alara Reborn Intro Packs
 published: '2009-03-23'
 column_slug: arcana

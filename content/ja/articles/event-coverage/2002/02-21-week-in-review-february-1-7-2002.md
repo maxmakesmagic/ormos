@@ -2,7 +2,6 @@
 id: jbj1k9mg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/02-21-week-in-review-february-1-7-2002
 title: 'Week In Review: February 1-7, 2002'
 published: '2002-02-21'
 column_slug: event-coverage

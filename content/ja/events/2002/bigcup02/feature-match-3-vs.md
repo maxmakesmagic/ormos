@@ -2,7 +2,6 @@
 id: rd08qvcj
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-3-vs
 title: 'Feature Match ラウンド 3: 長岡崇之 vs. 東野将幸'
 published: null
 column_slug: null

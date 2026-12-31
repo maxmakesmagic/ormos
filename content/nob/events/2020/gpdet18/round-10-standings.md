@@ -2,7 +2,6 @@
 id: padbt3zf
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-10-standings
 title: Round 10 Standings
 published: '2018-09-07'
 column_slug: null

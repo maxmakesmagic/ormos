@@ -2,7 +2,6 @@
 id: qzkkgzzn
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-12-veerapat-sirilertvorakul-vs-bernard-mok
 title: 'Round 12: Veerapat Sirilertvorakul vs. Bernard Mok'
 published: null
 column_slug: null

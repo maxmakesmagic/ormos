@@ -2,7 +2,6 @@
 id: kdjrxfez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-player-profile-noah-boeken
 title: 'Player Profile: Noah Boeken'
 published: '2015-12-18'
 column_slug: event-coverage

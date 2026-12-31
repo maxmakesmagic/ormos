@@ -2,7 +2,6 @@
 id: 82aqqyh6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/03-20-wallpaper-of-the-week-call-of-the-nightwing
 title: 'Wallpaper of the Week: Call of the Nightwing'
 published: '2013-03-20'
 column_slug: wallpapers

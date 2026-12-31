@@ -2,7 +2,6 @@
 id: z133wm35
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-11-08'
 column_slug: null

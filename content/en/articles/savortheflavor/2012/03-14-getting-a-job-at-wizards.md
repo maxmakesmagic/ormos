@@ -2,7 +2,6 @@
 id: 6f15jy5r
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/03-14-getting-a-job-at-wizards
 title: Getting a Job at Wizards
 published: '2012-03-14'
 column_slug: savortheflavor

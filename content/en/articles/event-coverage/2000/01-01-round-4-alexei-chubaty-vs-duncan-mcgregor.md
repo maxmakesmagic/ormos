@@ -2,7 +2,6 @@
 id: 52a6r4mc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-alexei-chubaty-vs-duncan-mcgregor
 title: 'Round 4: Alexei Chubaty vs. Duncan McGregor'
 published: '2000-01-01'
 column_slug: event-coverage

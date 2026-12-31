@@ -2,7 +2,6 @@
 id: 29pxha2m
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

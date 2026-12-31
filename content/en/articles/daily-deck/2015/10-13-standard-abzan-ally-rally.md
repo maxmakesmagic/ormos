@@ -2,7 +2,6 @@
 id: 6cvb1mgj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-13-standard-abzan-ally-rally
 title: Standard Abzan Ally Rally
 published: '2015-10-13'
 column_slug: daily-deck

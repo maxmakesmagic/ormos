@@ -2,7 +2,6 @@
 id: 4ywgavmm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-30-elves
 title: ELVES!
 published: '2013-08-30'
 column_slug: daily-deck

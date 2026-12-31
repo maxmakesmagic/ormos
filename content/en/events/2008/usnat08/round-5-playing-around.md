@@ -2,7 +2,6 @@
 id: qr5m0ecc
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-5-playing-around
 title: 'Round 5: Playing Around'
 published: null
 column_slug: null

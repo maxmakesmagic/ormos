@@ -2,7 +2,6 @@
 id: xgavt0qf
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-05-02'
 column_slug: null

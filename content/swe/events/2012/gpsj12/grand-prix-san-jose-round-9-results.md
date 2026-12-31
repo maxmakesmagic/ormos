@@ -2,7 +2,6 @@
 id: asn09s3j
 kind: event
 lang: swe
-path: /swe/events/2012/gpsj12/grand-prix-san-jose-round-9-results
 title: Grand Prix San Jose Round 9 Results
 published: '2012-10-13'
 column_slug: null

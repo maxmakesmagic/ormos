@@ -2,7 +2,6 @@
 id: 3mf2w3bf
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-8-results
 title: Round 8 Results
 published: '2008-08-02'
 column_slug: event-coverage

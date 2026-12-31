@@ -2,7 +2,6 @@
 id: 72qdefjc
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

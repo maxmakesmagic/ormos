@@ -2,7 +2,6 @@
 id: 5652d35b
 kind: event
 lang: en
-path: /en/events/2021/sealed-khm-block-champ-qual-2021-02-22/sealed-khm-block-champ-qual
 title: Sealed KHM Block Champ Qual
 published: '2021-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t1b9sydm
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-17-dragons-of-tarkir-by-the-numbers
 title: Dragons of Tarkir by the Numbers
 published: '2015-03-17'
 column_slug: arcana

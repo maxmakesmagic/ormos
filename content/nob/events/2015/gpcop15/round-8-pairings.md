@@ -2,7 +2,6 @@
 id: 8q7es3w2
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-06-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w5hjy3m7
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-15-standings
 title: 'Grand Prix Minneapolis: Round 15 Standings'
 published: '2009-11-15'
 column_slug: null

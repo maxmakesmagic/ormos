@@ -2,7 +2,6 @@
 id: rd3wdja6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-jakub-slemr-vs-gabor-papp
 title: 'Round 14 Feature Match: Jakub Slemr vs. Gabor Papp'
 published: '2000-01-01'
 column_slug: event-coverage

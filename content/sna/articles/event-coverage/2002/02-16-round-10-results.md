@@ -2,7 +2,6 @@
 id: tnw98njt
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-16-round-10-results
 title: Round 10 Results
 published: '2002-02-16'
 column_slug: event-coverage

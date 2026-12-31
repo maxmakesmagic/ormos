@@ -2,7 +2,6 @@
 id: 48n8xvfh
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-04-30'
 column_slug: null

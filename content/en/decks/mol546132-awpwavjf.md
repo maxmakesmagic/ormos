@@ -2,7 +2,6 @@
 id: awpwavjf
 kind: deck
 lang: en
-path: /en/decks/mol546132-awpwavjf
 title: Magic Online Premier Event Top 8 Decklists (mol546132)
 published: null
 event_code: null

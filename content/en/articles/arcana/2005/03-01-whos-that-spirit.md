@@ -2,7 +2,6 @@
 id: 08d5jnb3
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-01-whos-that-spirit
 title: Who's That Spirit?
 published: '2005-03-01'
 column_slug: arcana

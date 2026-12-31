@@ -2,7 +2,6 @@
 id: 9xv47tky
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/10-30-draw-go-esper
 title: Draw, Go, Esper
 published: '2008-10-30'
 column_slug: buildingonabudget

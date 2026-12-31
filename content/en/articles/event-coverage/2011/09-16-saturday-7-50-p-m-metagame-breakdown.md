@@ -2,7 +2,6 @@
 id: rqxhsnd4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-16-saturday-7-50-p-m-metagame-breakdown
 title: Saturday, 7:50 p.m. - Metagame Breakdown
 published: '2011-09-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h5f2jpa8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-8-feature-match-masahiko-morita-vs-yuuki-murakami
 title: 'Round 8 Feature Match: Masahiko Morita vs. Yuuki Murakami'
 published: '2002-05-31'
 column_slug: event-coverage

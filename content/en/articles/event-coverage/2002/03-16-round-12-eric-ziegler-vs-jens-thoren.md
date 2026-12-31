@@ -2,7 +2,6 @@
 id: advd2k3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-12-eric-ziegler-vs-jens-thoren
 title: 'Round 12: Eric Ziegler vs. Jens Thoren'
 published: '2002-03-16'
 column_slug: event-coverage

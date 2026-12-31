@@ -2,7 +2,6 @@
 id: 0fetrfaf
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-13-zvi-mowshowitz-vs-joshua-wagener
 title: 'Round 13: Zvi Mowshowitz vs. Joshua Wagener'
 published: null
 column_slug: null

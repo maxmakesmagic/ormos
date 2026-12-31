@@ -2,7 +2,6 @@
 id: xzwdy66x
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-17-guild-t-shirts-now-available
 title: Guild T-Shirts Now Available
 published: '2012-10-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8yr01ke3
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/top-8-interview
 title: 'Top 8 Interview:'
 published: null
 column_slug: null

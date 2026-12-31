@@ -2,7 +2,6 @@
 id: bektyxwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-feature-hall-of-fame-induction-ceremony
 title: 'Feature: Hall of Fame Induction Ceremony'
 published: '2005-11-29'
 column_slug: event-coverage

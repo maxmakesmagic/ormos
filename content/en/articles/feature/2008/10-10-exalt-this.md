@@ -2,7 +2,6 @@
 id: 0ch5z09a
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-10-exalt-this
 title: Exalt THIS!
 published: '2008-10-10'
 column_slug: feature

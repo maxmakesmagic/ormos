@@ -2,7 +2,6 @@
 id: 6cqhq5t4
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-04-12'
 column_slug: null

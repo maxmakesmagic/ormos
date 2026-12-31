@@ -2,7 +2,6 @@
 id: 1w7kn1vw
 kind: event
 lang: en
-path: /en/events/2014/ptktk/sultai-sealed-secretsss
 title: SULTAI - SEALED SECRETSSS
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aspq2hav
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-03-ronald-be-canada-nationals-11
 title: Ronald Be, Canada Nationals '11
 published: '2014-12-03'
 column_slug: decks

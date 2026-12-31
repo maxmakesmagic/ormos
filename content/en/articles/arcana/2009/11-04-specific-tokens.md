@@ -2,7 +2,6 @@
 id: 5y4v841c
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-04-specific-tokens
 title: Specific Tokens
 published: '2009-11-04'
 column_slug: arcana

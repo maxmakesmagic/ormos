@@ -2,7 +2,6 @@
 id: mdv9yt0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-26-grand-prix-baltimore-day-2-blog
 title: Grand Prix Baltimore Day 2 Blog
 published: '2012-02-26'
 column_slug: event-coverage

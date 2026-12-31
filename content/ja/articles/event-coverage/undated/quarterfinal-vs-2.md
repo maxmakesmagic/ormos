@@ -2,7 +2,6 @@
 id: 6f45jqrd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal-vs-2
 title: 'Quarterfinal: 森勝洋 vs 山田屋耕平'
 published: null
 column_slug: event-coverage

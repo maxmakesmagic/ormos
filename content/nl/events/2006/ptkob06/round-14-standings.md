@@ -2,7 +2,6 @@
 id: jpnr0rng
 kind: event
 lang: nl
-path: /nl/events/2006/ptkob06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q71yawrh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-deck-tech-pyromancer-ascension-with-simon-gortzen
 title: 'Video Deck Tech: Pyromancer Ascension with Simon Görtzen'
 published: '2010-09-03'
 column_slug: event-coverage

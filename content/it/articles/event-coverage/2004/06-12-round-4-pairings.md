@@ -2,7 +2,6 @@
 id: wfwa646z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-4-pairings
 title: Round 4 Pairings
 published: '2004-06-12'
 column_slug: event-coverage

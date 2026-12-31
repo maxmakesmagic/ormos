@@ -2,7 +2,6 @@
 id: 4x4nhcnw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/09-12-designing-for-universes-beyond
 title: Designing for Universes Beyond
 published: '2022-09-12'
 column_slug: makingmagic

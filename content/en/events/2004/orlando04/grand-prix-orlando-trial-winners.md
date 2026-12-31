@@ -2,7 +2,6 @@
 id: ywy1p39b
 kind: event
 lang: en
-path: /en/events/2004/orlando04/grand-prix-orlando-trial-winners
 title: Grand Prix - Orlando Trial Winners
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nwerapw7
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-12-04'
 column_slug: null

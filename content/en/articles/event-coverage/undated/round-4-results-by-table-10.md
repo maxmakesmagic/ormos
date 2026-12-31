@@ -2,7 +2,6 @@
 id: j30hf998
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-by-table-10
 title: Round 4 Results (by Table)
 published: null
 column_slug: event-coverage

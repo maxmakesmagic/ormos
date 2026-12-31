@@ -2,7 +2,6 @@
 id: t32909z7
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/5-alex-shvartsman-vs-steaven-omahoney-schwaetz
 title: 'ラウンド 5: Alex Shvartsman vs. Steaven O''Mahoney-Schwaetz'
 published: null
 column_slug: null

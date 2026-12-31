@@ -2,7 +2,6 @@
 id: 39c9e6wh
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-3-courtneys-boys-vs-stalking-tiger-hidden-gibbon
 title: 'Draft 3: Courtney''s Boys vs. Stalking Tiger Hidden Gibbon'
 published: null
 column_slug: null

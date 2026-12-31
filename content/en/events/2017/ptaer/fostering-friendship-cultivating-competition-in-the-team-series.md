@@ -2,7 +2,6 @@
 id: et6d923e
 kind: event
 lang: en
-path: /en/events/2017/ptaer/fostering-friendship-cultivating-competition-in-the-team-series
 title: Fostering Friendship, Cultivating Competition in the Team Series
 published: '2017-02-03'
 column_slug: null

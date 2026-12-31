@@ -2,7 +2,6 @@
 id: 18p9xpm2
 kind: event
 lang: en
-path: /en/events/2003/gplon03/quarterfinals-josh-rider-vs-eivind-nitter
 title: 'Quarterfinals: Josh Rider vs. Eivind Nitter'
 published: null
 column_slug: null

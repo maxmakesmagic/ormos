@@ -2,7 +2,6 @@
 id: smx6g2g9
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-11-results
 title: Round 11 Results
 published: '2010-09-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d8rrrcvd
 kind: event
 lang: en
-path: /en/events/2019/standard-league-2019-11-14/standard-league
 title: Standard League
 published: '2019-11-14'
 column_slug: null

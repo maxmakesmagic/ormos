@@ -2,7 +2,6 @@
 id: vvp8rya6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-round-2-feature-match-trevor-blackwell-vs-ben-rubin
 title: 'Masters Round 2 Feature Match: Trevor Blackwell vs. Ben Rubin'
 published: '2000-01-01'
 column_slug: feature

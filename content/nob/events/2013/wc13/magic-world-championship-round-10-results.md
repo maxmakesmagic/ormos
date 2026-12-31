@@ -2,7 +2,6 @@
 id: str8rtgg
 kind: event
 lang: nob
-path: /nob/events/2013/wc13/magic-world-championship-round-10-results
 title: Magic World Championship Round 10 Results
 published: '2013-08-01'
 column_slug: null

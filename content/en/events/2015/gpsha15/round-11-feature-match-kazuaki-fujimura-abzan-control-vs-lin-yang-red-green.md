@@ -2,7 +2,6 @@
 id: f7cbkwmj
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-11-feature-match-kazuaki-fujimura-abzan-control-vs-lin-yang-red-green
 title: 'Round 11 Feature Match: Kazuaki Fujimura (Abzan Control) vs. Lin Yang (Red
   Green Devotion)'
 published: '2015-05-17'

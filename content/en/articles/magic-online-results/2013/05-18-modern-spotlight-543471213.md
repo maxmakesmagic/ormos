@@ -2,7 +2,6 @@
 id: p382mf3a
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/05-18-modern-spotlight-543471213
 title: 'Modern Spotlight #543471213'
 published: '2013-05-18'
 column_slug: magic-online-results

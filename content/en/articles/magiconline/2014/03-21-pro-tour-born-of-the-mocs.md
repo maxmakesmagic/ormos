@@ -2,7 +2,6 @@
 id: 5kkpx4xw
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-21-pro-tour-born-of-the-mocs
 title: Pro Tour Born of the MOCS
 published: '2014-03-21'
 column_slug: magiconline

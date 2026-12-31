@@ -2,7 +2,6 @@
 id: tfvcfvfp
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-1-ojutai-pairings
 title: ROUND 1 OJUTAI PAIRINGS
 published: '2015-06-13'
 column_slug: null

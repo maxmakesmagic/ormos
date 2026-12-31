@@ -2,7 +2,6 @@
 id: qb0qhh3t
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-02-heroic-red
 title: Heroic Red
 published: '2014-01-02'
 column_slug: feature

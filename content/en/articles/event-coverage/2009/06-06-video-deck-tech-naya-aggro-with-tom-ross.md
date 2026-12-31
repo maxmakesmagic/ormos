@@ -2,7 +2,6 @@
 id: 87t2y8s5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-video-deck-tech-naya-aggro-with-tom-ross
 title: 'Video Deck Tech: Naya Aggro with Tom Ross'
 published: '2009-06-06'
 column_slug: event-coverage

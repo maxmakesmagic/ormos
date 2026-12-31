@@ -2,7 +2,6 @@
 id: dbwqhhav
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-24-round-8-standings
 title: Round 8 Standings
 published: '2004-01-24'
 column_slug: event-coverage

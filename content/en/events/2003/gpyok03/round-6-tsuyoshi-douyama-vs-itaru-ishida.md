@@ -2,7 +2,6 @@
 id: bysjmbze
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-6-tsuyoshi-douyama-vs-itaru-ishida
 title: 'Round 6: Tsuyoshi Douyama vs. Itaru Ishida'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4nq25fq0
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/09-27-magic-online-announcements-september-27-2022
 title: Magic Online Announcements, September 27, 2022
 published: '2022-09-27'
 column_slug: magiconline

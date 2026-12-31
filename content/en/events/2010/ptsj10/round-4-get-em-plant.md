@@ -2,7 +2,6 @@
 id: cs01j29z
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-4-get-em-plant
 title: 'Round 4: Get ''Em, Plant!'
 published: '2010-05-28'
 column_slug: null

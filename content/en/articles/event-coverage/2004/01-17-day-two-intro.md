@@ -2,7 +2,6 @@
 id: 7sd40vdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-day-two-intro
 title: 'Day Two: Intro'
 published: '2004-01-17'
 column_slug: event-coverage

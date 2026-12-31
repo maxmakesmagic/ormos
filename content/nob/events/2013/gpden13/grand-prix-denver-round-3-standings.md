@@ -2,7 +2,6 @@
 id: mmsqky15
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-3-standings
 title: Grand Prix Denver Round 3 Standings
 published: '2013-01-05'
 column_slug: null

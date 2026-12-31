@@ -2,7 +2,6 @@
 id: 8r3akg0g
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-14-results
 title: Grand Prix Singapore Round 14 Results
 published: '2011-06-05'
 column_slug: null

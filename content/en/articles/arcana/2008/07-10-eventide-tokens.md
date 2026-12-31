@@ -2,7 +2,6 @@
 id: 1e28s6cg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-10-eventide-tokens
 title: Eventide Tokens
 published: '2008-07-10'
 column_slug: arcana

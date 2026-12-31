@@ -2,7 +2,6 @@
 id: gdxccxfr
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-28-like-cogwork
 title: Like Cogwork
 published: '2014-05-28'
 column_slug: feature

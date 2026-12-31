@@ -2,7 +2,6 @@
 id: f147kfza
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-deck-tech-commander-with-ken-nagle
 title: 'Video Deck Tech: Commander with Ken Nagle'
 published: '2011-06-11'
 column_slug: null

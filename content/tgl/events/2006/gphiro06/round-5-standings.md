@@ -2,7 +2,6 @@
 id: 31nwsryb
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

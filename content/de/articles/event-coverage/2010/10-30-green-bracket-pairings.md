@@ -2,7 +2,6 @@
 id: q2hvt4at
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/10-30-green-bracket-pairings
 title: Green Bracket - Pairings
 published: '2010-10-30'
 column_slug: event-coverage

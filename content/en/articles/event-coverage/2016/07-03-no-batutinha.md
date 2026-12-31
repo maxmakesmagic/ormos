@@ -2,7 +2,6 @@
 id: 2fsa967r
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/07-03-no-batutinha
 title: No Batutinha
 published: '2016-07-03'
 column_slug: event-coverage

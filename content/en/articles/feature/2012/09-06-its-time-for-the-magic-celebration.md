@@ -2,7 +2,6 @@
 id: 90ran8bf
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-06-its-time-for-the-magic-celebration
 title: It's Time For The Magic Celebration
 published: '2012-09-06'
 column_slug: feature

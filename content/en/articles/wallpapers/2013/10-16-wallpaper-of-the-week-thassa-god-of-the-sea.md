@@ -2,7 +2,6 @@
 id: revcz2g6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/10-16-wallpaper-of-the-week-thassa-god-of-the-sea
 title: 'Wallpaper of the Week: Thassa, God of the Sea'
 published: '2013-10-16'
 column_slug: wallpapers

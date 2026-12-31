@@ -2,7 +2,6 @@
 id: qstv8xz5
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-24-a-blessed-life
 title: A Blessed Life
 published: '2013-07-24'
 column_slug: feature

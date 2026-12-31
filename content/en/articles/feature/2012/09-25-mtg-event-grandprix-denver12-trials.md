@@ -2,7 +2,6 @@
 id: 61wz57yf
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-25-mtg-event-grandprix-denver12-trials
 title: mtg_event_grandprix_denver12_trials
 published: '2012-09-25'
 column_slug: feature

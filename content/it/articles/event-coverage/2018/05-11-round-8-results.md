@@ -2,7 +2,6 @@
 id: xmtx33a9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2018/05-11-round-8-results
 title: Round 8 Results
 published: '2018-05-11'
 column_slug: event-coverage

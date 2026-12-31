@@ -2,7 +2,6 @@
 id: j2dpxy8r
 kind: event
 lang: en
-path: /en/events/2008/belgnat08/deck-lists-top-8-deck-lists
 title: 'Deck Lists: Top 8 Deck Lists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zf3nxc3f
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-16-in-store-play-evolves
 title: In-Store Play Evolves
 published: '2017-07-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mq8bkfr3
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-02-19'
 column_slug: null

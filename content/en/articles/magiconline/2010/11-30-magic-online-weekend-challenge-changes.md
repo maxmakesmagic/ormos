@@ -2,7 +2,6 @@
 id: e3hq9se2
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/11-30-magic-online-weekend-challenge-changes
 title: Magic Online Weekend Challenge Changes
 published: '2010-11-30'
 column_slug: magiconline

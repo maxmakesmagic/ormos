@@ -2,7 +2,6 @@
 id: xcxnav0e
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-12-13'
 column_slug: null

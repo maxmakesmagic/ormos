@@ -2,7 +2,6 @@
 id: s4k5fd5a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-semifinals-comebacks-countered
 title: 'Semifinals: Comebacks Countered'
 published: '2013-05-19'
 column_slug: event-coverage

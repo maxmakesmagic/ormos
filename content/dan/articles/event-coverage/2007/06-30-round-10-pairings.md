@@ -2,7 +2,6 @@
 id: dxfdaz5b
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-10-pairings
 title: Round 10 Pairings
 published: '2007-06-30'
 column_slug: event-coverage

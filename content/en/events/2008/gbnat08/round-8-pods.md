@@ -2,7 +2,6 @@
 id: ajn84re8
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

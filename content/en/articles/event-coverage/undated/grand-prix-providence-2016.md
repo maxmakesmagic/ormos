@@ -2,7 +2,6 @@
 id: n479k1s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-providence-2016
 title: GRAND PRIX PROVIDENCE 2016
 published: null
 column_slug: event-coverage

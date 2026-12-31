@@ -2,7 +2,6 @@
 id: 183vncz3
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2019-07-28/modern-challenge
 title: Modern Challenge
 published: '2019-07-28'
 column_slug: null

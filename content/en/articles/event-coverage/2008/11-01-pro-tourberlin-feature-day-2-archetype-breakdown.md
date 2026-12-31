@@ -2,7 +2,6 @@
 id: 3rm8nfyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-feature-day-2-archetype-breakdown
 title: 'Pro Tour–Berlin Feature: Day 2 Archetype Breakdown'
 published: '2008-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 75g5pkms
 kind: event
 lang: en
-path: /en/events/2007/gpmalm06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

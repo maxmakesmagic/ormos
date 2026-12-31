@@ -2,7 +2,6 @@
 id: k90jtsfp
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/12-15-breakthrough
 title: Breakthrough
 published: '2016-12-15'
 column_slug: magic-story

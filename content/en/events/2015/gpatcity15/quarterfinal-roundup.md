@@ -2,7 +2,6 @@
 id: f5wfzbe5
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/quarterfinal-roundup
 title: Quarterfinal Roundup
 published: '2015-05-10'
 column_slug: null

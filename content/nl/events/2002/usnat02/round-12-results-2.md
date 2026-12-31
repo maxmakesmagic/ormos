@@ -2,7 +2,6 @@
 id: x86zgm30
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-12-results-2
 title: Round 12 Results
 published: null
 column_slug: null

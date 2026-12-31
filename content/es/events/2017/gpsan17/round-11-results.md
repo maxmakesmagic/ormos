@@ -2,7 +2,6 @@
 id: 449qyv6w
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-05-21'
 column_slug: null

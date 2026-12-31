@@ -2,7 +2,6 @@
 id: na5a2e8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-8-christoph-lippert-vs-raffaele-lo-moro
 title: 'Round 8: Christoph Lippert vs. Raffaele Lo Moro'
 published: '2002-04-07'
 column_slug: event-coverage

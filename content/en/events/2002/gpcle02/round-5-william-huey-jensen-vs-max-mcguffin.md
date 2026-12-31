@@ -2,7 +2,6 @@
 id: 63cnk4pm
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-5-william-huey-jensen-vs-max-mcguffin
 title: 'Round 5: William "Huey" Jensen vs. Max McGuffin'
 published: null
 column_slug: null

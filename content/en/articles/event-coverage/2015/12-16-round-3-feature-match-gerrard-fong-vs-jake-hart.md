@@ -2,7 +2,6 @@
 id: bvwr0njz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-3-feature-match-gerrard-fong-vs-jake-hart
 title: 'Round 3 Feature Match: Gerrard Fong vs Jake Hart'
 published: '2015-12-16'
 column_slug: event-coverage

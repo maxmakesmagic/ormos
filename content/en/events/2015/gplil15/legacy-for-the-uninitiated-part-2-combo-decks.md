@@ -2,7 +2,6 @@
 id: 8gg6wag5
 kind: event
 lang: en
-path: /en/events/2015/gplil15/legacy-for-the-uninitiated-part-2-combo-decks
 title: 'Legacy for the Uninitiated, Part 2: Combo Decks'
 published: '2015-07-04'
 column_slug: null

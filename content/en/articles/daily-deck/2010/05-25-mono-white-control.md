@@ -2,7 +2,6 @@
 id: hhdfwbze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-25-mono-white-control
 title: Mono-White Control
 published: '2010-05-25'
 column_slug: daily-deck

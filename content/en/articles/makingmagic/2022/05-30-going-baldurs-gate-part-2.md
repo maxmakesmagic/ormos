@@ -2,7 +2,6 @@
 id: 3jykeqrd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/05-30-going-baldurs-gate-part-2
 title: Going Baldur's Gate, Part 2
 published: '2022-05-30'
 column_slug: makingmagic

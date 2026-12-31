@@ -2,7 +2,6 @@
 id: 19v7sttx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-19-round-6-pairings
 title: Round 6 Pairings
 published: '2007-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rccyzgcd
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-31-duels-of-the-planeswalkers-2013-screenshots
 title: Duels of the Planeswalkers 2013 Screenshots
 published: '2012-05-31'
 column_slug: feature

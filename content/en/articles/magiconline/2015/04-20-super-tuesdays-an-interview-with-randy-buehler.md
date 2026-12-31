@@ -2,7 +2,6 @@
 id: zs0q4qdt
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-20-super-tuesdays-an-interview-with-randy-buehler
 title: 'Super Tuesdays: An Interview with Randy Buehler'
 published: '2015-04-20'
 column_slug: magiconline

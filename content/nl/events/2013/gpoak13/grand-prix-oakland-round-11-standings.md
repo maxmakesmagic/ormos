@@ -2,7 +2,6 @@
 id: mjcfyt4n
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-11-standings
 title: Grand Prix Oakland Round 11 Standings
 published: '2013-08-25'
 column_slug: null

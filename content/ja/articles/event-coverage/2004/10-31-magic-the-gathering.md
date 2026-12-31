@@ -2,7 +2,6 @@
 id: s8ewn7gr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/10-31-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2004-10-31'
 column_slug: event-coverage

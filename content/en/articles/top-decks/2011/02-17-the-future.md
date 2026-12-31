@@ -2,7 +2,6 @@
 id: 7f1vry2p
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/02-17-the-future
 title: The Future
 published: '2011-02-17'
 column_slug: top-decks

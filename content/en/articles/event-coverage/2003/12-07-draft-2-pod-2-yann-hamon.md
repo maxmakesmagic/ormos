@@ -2,7 +2,6 @@
 id: 32kchtp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-draft-2-pod-2-yann-hamon
 title: 'Draft 2, Pod 2: Yann Hamon'
 published: '2003-12-07'
 column_slug: event-coverage

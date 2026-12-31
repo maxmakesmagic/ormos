@@ -2,7 +2,6 @@
 id: vtmy0j3m
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/building-sealed-pool-2-david-ochoa
 title: 'BUILDING SEALED POOL #2: DAVID OCHOA'
 published: '2014-09-07'
 column_slug: null

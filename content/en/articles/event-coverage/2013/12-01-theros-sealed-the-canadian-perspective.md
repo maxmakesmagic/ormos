@@ -2,7 +2,6 @@
 id: w442awwd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-theros-sealed-the-canadian-perspective
 title: 'Theros Sealed: The Canadian Perspective'
 published: '2013-12-01'
 column_slug: event-coverage

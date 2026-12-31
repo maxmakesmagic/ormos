@@ -2,7 +2,6 @@
 id: 3jtwp6x3
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-02-what-an-ordeal
 title: What an Ordeal!
 published: '2013-10-02'
 column_slug: arcana

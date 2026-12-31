@@ -2,7 +2,6 @@
 id: 42bw444z
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-08-16'
 column_slug: event-coverage

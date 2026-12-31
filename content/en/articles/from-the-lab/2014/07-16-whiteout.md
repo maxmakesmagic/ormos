@@ -2,7 +2,6 @@
 id: 8xs0fcg5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/07-16-whiteout
 title: Whiteout
 published: '2014-07-16'
 column_slug: from-the-lab

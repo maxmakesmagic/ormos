@@ -2,7 +2,6 @@
 id: vvdxn6k7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/05-23-grand-prix-niigata-2009-round-9-pairings
 title: 'Grand Prix Niigata 2009: Round 9 Pairings'
 published: '2009-05-23'
 column_slug: event-coverage

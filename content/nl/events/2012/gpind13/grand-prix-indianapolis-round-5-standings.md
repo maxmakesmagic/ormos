@@ -2,7 +2,6 @@
 id: n7kffnpx
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-5-standings
 title: Grand Prix Indianapolis Round 5 Standings
 published: '2012-12-22'
 column_slug: null

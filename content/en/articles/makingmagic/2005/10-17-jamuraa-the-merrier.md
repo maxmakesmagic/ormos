@@ -2,7 +2,6 @@
 id: anvsgfrt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/10-17-jamuraa-the-merrier
 title: Jamuraa, the Merrier
 published: '2005-10-17'
 column_slug: makingmagic

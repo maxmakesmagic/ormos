@@ -2,7 +2,6 @@
 id: p0wpf565
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/05-19-vs-matej-zatlkaj
 title: 準々決勝：土地勝負 三原 槙仁(日本) vs. Matej Zatlkaj(スロバキア)
 published: '2013-05-19'
 column_slug: event-coverage

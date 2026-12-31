@@ -2,7 +2,6 @@
 id: w1xk5jkg
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

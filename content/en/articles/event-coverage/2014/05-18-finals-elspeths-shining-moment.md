@@ -2,7 +2,6 @@
 id: n4mk6mcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-finals-elspeths-shining-moment
 title: 'Finals: Elspeth''s Shining Moment'
 published: '2014-05-18'
 column_slug: event-coverage

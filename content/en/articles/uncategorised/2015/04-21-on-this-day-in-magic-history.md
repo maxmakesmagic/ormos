@@ -2,7 +2,6 @@
 id: 4tg5tm86
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/04-21-on-this-day-in-magic-history
 title: On This Day in Magic History
 published: '2015-04-21'
 column_slug: uncategorised

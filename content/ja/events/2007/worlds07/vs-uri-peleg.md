@@ -2,7 +2,6 @@
 id: wvjy5n95
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/vs-uri-peleg
 title: '準決勝: 大塚 高太郎（神奈川） vs. Uri Peleg(イスラエル)'
 published: null
 column_slug: null

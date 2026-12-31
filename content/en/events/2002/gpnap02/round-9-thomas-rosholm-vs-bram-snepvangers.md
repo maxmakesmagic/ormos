@@ -2,7 +2,6 @@
 id: qwsgpnt7
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-9-thomas-rosholm-vs-bram-snepvangers
 title: 'Round 9: Thomas Rosholm vs. Bram Snepvangers'
 published: null
 column_slug: null

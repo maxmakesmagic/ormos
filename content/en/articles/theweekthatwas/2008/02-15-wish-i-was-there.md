@@ -2,7 +2,6 @@
 id: bckzbn51
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/02-15-wish-i-was-there
 title: Wish I Was There
 published: '2008-02-15'
 column_slug: theweekthatwas

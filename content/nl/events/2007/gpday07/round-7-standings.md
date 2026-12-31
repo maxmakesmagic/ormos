@@ -2,7 +2,6 @@
 id: xxzg13sy
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

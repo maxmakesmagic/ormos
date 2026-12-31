@@ -2,7 +2,6 @@
 id: b9dadf1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-20-soi-prerelease-leagues-end
 title: SOI Prerelease Leagues End
 published: '2016-04-20'
 column_slug: event-coverage

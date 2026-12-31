@@ -2,7 +2,6 @@
 id: jed475s0
 kind: event
 lang: en
-path: /en/events/2009/gpmel09/grand-prix-melbourne-2009-round-12-results
 title: 'Grand Prix Melbourne 2009: Round 12 Results'
 published: '2009-10-11'
 column_slug: null

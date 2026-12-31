@@ -2,7 +2,6 @@
 id: wecrfe9s
 kind: event
 lang: nob
-path: /nob/events/2014/gpnas14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e7e5j9hq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-7-pairings
 title: Round 7 Pairings
 published: '2004-07-24'
 column_slug: event-coverage

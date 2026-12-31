@@ -2,7 +2,6 @@
 id: 670zdn7s
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/02-26-amonkhet-rptq-decklists-durham
 title: Amonkhet RPTQ Decklists Durham
 published: '2017-02-26'
 column_slug: rptq-top-8-decklists

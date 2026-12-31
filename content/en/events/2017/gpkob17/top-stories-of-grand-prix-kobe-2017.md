@@ -2,7 +2,6 @@
 id: kgg9ft9x
 kind: event
 lang: en
-path: /en/events/2017/gpkob17/top-stories-of-grand-prix-kobe-2017
 title: Top Stories of Grand Prix Kobe 2017
 published: '2017-05-28'
 column_slug: null

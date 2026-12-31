@@ -2,7 +2,6 @@
 id: 50kj0xs4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/11-10-new-cards-for-commander-2014-edition
 title: New Cards for Commander (2014 Edition)
 published: '2014-11-10'
 column_slug: uncategorised

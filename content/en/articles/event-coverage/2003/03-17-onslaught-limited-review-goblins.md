@@ -2,7 +2,6 @@
 id: 4ngvb171
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-17-onslaught-limited-review-goblins
 title: 'Onslaught Limited Review: Goblins'
 published: '2003-03-17'
 column_slug: event-coverage

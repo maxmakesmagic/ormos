@@ -2,7 +2,6 @@
 id: v927pb57
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-4-standings
 title: Round 4 Standings
 published: '2018-06-21'
 column_slug: null

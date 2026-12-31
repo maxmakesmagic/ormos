@@ -2,7 +2,6 @@
 id: 3e2qx1rw
 kind: event
 lang: pt
-path: /pt/events/2004/portoalegre04/grand-prix-porto-alegre
 title: Grand Prix - Porto Alegre
 published: null
 column_slug: null

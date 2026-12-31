@@ -2,7 +2,6 @@
 id: jatjfkx0
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-09-12/standard-challenge
 title: Standard Challenge
 published: '2022-09-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rr1z5sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-05-day-2-at-grand-prixprague
 title: Day 2 at Grand Prix–Prague
 published: '2009-09-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e107ad83
 kind: article
 lang: en
-path: /en/articles/duelist-excuse-me-mr-suitcase/1994/03-variations-on-a-theme-deck
 title: Variations on a Theme Deck
 published: '1994'
 column_slug: duelist-excuse-me-mr-suitcase

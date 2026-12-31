@@ -2,7 +2,6 @@
 id: px7t0y5m
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2017-05-09/vintage-daily
 title: Vintage Daily
 published: '2017-05-09'
 column_slug: null

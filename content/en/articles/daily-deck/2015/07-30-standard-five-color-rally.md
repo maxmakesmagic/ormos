@@ -2,7 +2,6 @@
 id: 8d4yker8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-30-standard-five-color-rally
 title: Standard Five-Color Rally
 published: '2015-07-30'
 column_slug: daily-deck

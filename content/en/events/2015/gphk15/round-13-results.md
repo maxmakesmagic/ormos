@@ -2,7 +2,6 @@
 id: r862yseg
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-08-10'
 column_slug: null

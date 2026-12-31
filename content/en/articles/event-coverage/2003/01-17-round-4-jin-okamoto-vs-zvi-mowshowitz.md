@@ -2,7 +2,6 @@
 id: sz8nsa19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-4-jin-okamoto-vs-zvi-mowshowitz
 title: 'Round 4: Jin Okamoto vs. Zvi Mowshowitz'
 published: '2003-01-17'
 column_slug: event-coverage

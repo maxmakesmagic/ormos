@@ -2,7 +2,6 @@
 id: p0gpe13q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-grand-prix-florence-round-3-blue-pairings
 title: Grand Prix-Florence Round 3 Blue Pairings
 published: '2010-11-27'
 column_slug: event-coverage

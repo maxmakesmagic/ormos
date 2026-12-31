@@ -2,7 +2,6 @@
 id: mwzp0rg7
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

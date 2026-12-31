@@ -2,7 +2,6 @@
 id: sqyg8y8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-sealed-deck-hugo-machado
 title: 'Sealed Deck: Hugo Machado'
 published: '2015-12-18'
 column_slug: event-coverage

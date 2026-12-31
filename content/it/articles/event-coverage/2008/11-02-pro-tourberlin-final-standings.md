@@ -2,7 +2,6 @@
 id: b4pkv1w1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-02-pro-tourberlin-final-standings
 title: Pro Tour–Berlin Final Standings
 published: '2008-11-02'
 column_slug: event-coverage

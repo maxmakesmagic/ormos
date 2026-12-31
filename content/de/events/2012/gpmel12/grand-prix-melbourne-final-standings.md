@@ -2,7 +2,6 @@
 id: d1g6hd72
 kind: event
 lang: de
-path: /de/events/2012/gpmel12/grand-prix-melbourne-final-standings
 title: Grand Prix Melbourne Final Standings
 published: '2012-03-30'
 column_slug: null

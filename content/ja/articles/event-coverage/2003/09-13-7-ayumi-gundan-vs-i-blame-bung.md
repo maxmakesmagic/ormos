@@ -2,7 +2,6 @@
 id: nkbtcnk4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-7-ayumi-gundan-vs-i-blame-bung
 title: 'ラウンド 7: Ayumi Gundan vs. I Blame Bung'
 published: '2003-09-13'
 column_slug: event-coverage

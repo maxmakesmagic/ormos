@@ -2,7 +2,6 @@
 id: xpe8anhv
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-14-jacob-wilson-vs-andrew-boswell
 title: 'ROUND 14: JACOB WILSON VS. ANDREW BOSWELL'
 published: '2014-07-27'
 column_slug: null

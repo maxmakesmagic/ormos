@@ -2,7 +2,6 @@
 id: s5cgb8b0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-21-walking-the-planes-redemption
 title: 'Walking the Planes: Redemption'
 published: '2013-08-21'
 column_slug: daily-deck

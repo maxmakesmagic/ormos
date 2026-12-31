@@ -2,7 +2,6 @@
 id: 34qmnqek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-13-feature-match-ichiro-shimura-v-tsuyoshi-fujita
 title: 'Round 13 Feature Match: Ichiro Shimura v. Tsuyoshi Fujita'
 published: '2002-10-13'
 column_slug: event-coverage

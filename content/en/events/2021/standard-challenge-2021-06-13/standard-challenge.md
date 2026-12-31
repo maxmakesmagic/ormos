@@ -2,7 +2,6 @@
 id: mhdfz97q
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-06-13/standard-challenge
 title: Standard Challenge
 published: '2021-06-13'
 column_slug: null

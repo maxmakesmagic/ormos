@@ -2,7 +2,6 @@
 id: dt95vmfn
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/semifinals-nicolai-herzog-vs-dustin-stern
 title: 'Semifinals: Nicolai Herzog vs. Dustin Stern'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7q3hz9wv
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tr2qm1c0
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/11-20-ultimate-shifts
 title: Ultimate Shifts
 published: '2018-11-20'
 column_slug: card-preview

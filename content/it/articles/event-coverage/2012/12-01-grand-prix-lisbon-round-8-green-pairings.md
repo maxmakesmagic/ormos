@@ -2,7 +2,6 @@
 id: 0httjs7d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/12-01-grand-prix-lisbon-round-8-green-pairings
 title: Grand Prix Lisbon Round 8 Green Pairings
 published: '2012-12-01'
 column_slug: event-coverage

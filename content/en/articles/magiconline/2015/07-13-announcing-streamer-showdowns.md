@@ -2,7 +2,6 @@
 id: 8ny9f3er
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-13-announcing-streamer-showdowns
 title: Announcing Streamer Showdowns
 published: '2015-07-13'
 column_slug: magiconline

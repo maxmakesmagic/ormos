@@ -2,7 +2,6 @@
 id: tfd93v3a
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/11-04-the-november-4-2016-update
 title: The November 4, 2016 Update
 published: '2016-11-04'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: tejmg84v
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-03-06'
 column_slug: null

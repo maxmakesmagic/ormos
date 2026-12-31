@@ -2,7 +2,6 @@
 id: fq1v1kz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-3-frederic-courtois-vs-pierre-malherbaud
 title: 'Round 3: Frederic Courtois vs. Pierre Malherbaud'
 published: '2003-05-03'
 column_slug: event-coverage

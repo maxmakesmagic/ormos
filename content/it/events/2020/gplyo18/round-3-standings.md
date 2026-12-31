@@ -2,7 +2,6 @@
 id: ear8mby3
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-3-standings
 title: Round 3 Standings
 published: '2018-02-14'
 column_slug: null

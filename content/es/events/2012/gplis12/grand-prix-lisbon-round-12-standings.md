@@ -2,7 +2,6 @@
 id: hx6nmgjy
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-12-standings
 title: Grand Prix Lisbon Round 12 Standings
 published: '2012-12-02'
 column_slug: null

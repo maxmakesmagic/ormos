@@ -2,7 +2,6 @@
 id: xkggpnpr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/04-25-playing-magic-like-an-alpha
 title: Playing Magic Like An Alpha
 published: '2006-04-25'
 column_slug: seriousfun

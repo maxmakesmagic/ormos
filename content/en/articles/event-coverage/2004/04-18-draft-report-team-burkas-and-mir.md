@@ -2,7 +2,6 @@
 id: qkb2jks3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-team-burkas-and-mir
 title: 'Draft Report: Team Burkas and $MIR'
 published: '2004-04-18'
 column_slug: event-coverage

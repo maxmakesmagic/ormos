@@ -2,7 +2,6 @@
 id: 0arctph8
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-24-the-red-zone
 title: The Red Zone
 published: '2002-10-24'
 column_slug: arcana

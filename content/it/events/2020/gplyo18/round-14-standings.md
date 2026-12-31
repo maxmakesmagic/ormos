@@ -2,7 +2,6 @@
 id: vwx7cfqp
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-14-standings
 title: Round 14 Standings
 published: '2018-02-14'
 column_slug: null

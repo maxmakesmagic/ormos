@@ -2,7 +2,6 @@
 id: 79sjvjc8
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/04-02-the-guardian
 title: The Guardian
 published: '2015-04-02'
 column_slug: magic-story

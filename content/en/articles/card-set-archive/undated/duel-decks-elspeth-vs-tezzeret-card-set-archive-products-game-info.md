@@ -2,7 +2,6 @@
 id: g7e4nx38
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-elspeth-vs-tezzeret-card-set-archive-products-game-info
 title: 'DUEL DECKS: ELSPETH VS. TEZZERET - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

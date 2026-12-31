@@ -2,7 +2,6 @@
 id: yqsjz552
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-10-magic-the-gathering-78
 title: '| MAGIC: THE GATHERING'
 published: '2003-02-10'
 column_slug: makingmagic

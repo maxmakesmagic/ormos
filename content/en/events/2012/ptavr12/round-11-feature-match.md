@@ -2,7 +2,6 @@
 id: 5q48kzh2
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-11-feature-match
 title: 'Round 11 Feature Match:'
 published: '2012-05-12'
 column_slug: null

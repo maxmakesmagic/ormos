@@ -2,7 +2,6 @@
 id: q35y7xm1
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/crewe-crowned-champion-in-melbourne
 title: Crewe Crowned Champion in Melbourne
 published: '2012-04-01'
 column_slug: null

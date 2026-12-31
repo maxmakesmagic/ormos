@@ -2,7 +2,6 @@
 id: phjtwebt
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-03-round-8-results-green
 title: Round 8 Results (Green)
 published: '2007-11-03'
 column_slug: event-coverage

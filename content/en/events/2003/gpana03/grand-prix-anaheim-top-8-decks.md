@@ -2,7 +2,6 @@
 id: vyx73c4k
 kind: event
 lang: en
-path: /en/events/2003/gpana03/grand-prix-anaheim-top-8-decks
 title: Grand Prix Anaheim Top 8 Decks
 published: null
 column_slug: null

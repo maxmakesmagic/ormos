@@ -2,7 +2,6 @@
 id: 3tkdkrqk
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

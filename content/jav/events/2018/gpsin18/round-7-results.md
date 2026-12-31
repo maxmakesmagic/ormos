@@ -2,7 +2,6 @@
 id: fxpkwbth
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-7-results
 title: Round 7 Results
 published: '2018-06-21'
 column_slug: null

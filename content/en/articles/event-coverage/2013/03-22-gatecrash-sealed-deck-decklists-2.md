@@ -2,7 +2,6 @@
 id: nyhjzyh7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-22-gatecrash-sealed-deck-decklists-2
 title: Gatecrash Sealed Deck Decklists
 published: '2013-03-22'
 column_slug: event-coverage

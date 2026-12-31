@@ -2,7 +2,6 @@
 id: 5mpwjqh8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/06-01-once-upon-a-time
 title: Once Upon a Time
 published: '2009-06-01'
 column_slug: makingmagic

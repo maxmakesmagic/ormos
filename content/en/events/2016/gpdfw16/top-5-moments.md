@@ -2,7 +2,6 @@
 id: c61m9gr5
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/top-5-moments
 title: Top 5 Moments
 published: '2016-11-06'
 column_slug: null

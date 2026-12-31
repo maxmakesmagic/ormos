@@ -2,7 +2,6 @@
 id: 04m97h4g
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-6-mark-ziegner-vs-victor-van-den-broek
 title: 'Round 6: Mark Ziegner vs. Victor van den Broek'
 published: null
 column_slug: null

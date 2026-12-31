@@ -2,7 +2,6 @@
 id: hpfpetvn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-25-mastering-blue-black-control
 title: Mastering Blue-Black Control
 published: '2013-10-25'
 column_slug: daily-deck

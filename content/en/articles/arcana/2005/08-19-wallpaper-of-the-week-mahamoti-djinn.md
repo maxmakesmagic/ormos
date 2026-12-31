@@ -2,7 +2,6 @@
 id: 5fjp1ebc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-19-wallpaper-of-the-week-mahamoti-djinn
 title: 'Wallpaper of the Week: Mahamoti Djinn'
 published: '2005-08-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 11hgem6e
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/photo-essay-the-2014-world-magic-cup
 title: 'PHOTO ESSAY: THE 2014 WORLD MAGIC CUP'
 published: '2014-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gwr27s27
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-13-lexicon-time-spiral-edition-2
 title: 'Lexicon: Time Spiral Edition'
 published: '2006-12-13'
 column_slug: arcana

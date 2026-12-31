@@ -2,7 +2,6 @@
 id: wkxakgkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-11-coverage-of-grand-prixmelbourne-2
 title: Coverage of Grand Prix–Melbourne
 published: '2009-10-11'
 column_slug: event-coverage

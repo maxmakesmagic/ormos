@@ -2,7 +2,6 @@
 id: 9rbzwdwh
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/2002-grand-prix-cleveland-top-8-decks
 title: 2002 Grand Prix Cleveland Top 8 Decks
 published: null
 column_slug: null

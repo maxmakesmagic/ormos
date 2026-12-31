@@ -2,7 +2,6 @@
 id: 571wvxwr
 kind: event
 lang: en
-path: /en/events/2021/standard-super-qualifier-2021-10-11/standard-super-qualifier
 title: Standard Super Qualifier
 published: '2021-10-11'
 column_slug: null

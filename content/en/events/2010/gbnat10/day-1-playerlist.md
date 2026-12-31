@@ -2,7 +2,6 @@
 id: cjhs2k39
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-08-20'
 column_slug: null

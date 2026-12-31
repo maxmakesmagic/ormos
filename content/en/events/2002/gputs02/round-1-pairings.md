@@ -2,7 +2,6 @@
 id: e3rasty3
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

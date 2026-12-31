@@ -2,7 +2,6 @@
 id: j8xr9kd9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-last-days-of-combo-winter
 title: 'The Last Days of Combo Winter:'
 published: null
 column_slug: event-coverage

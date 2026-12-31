@@ -2,7 +2,6 @@
 id: 0ms7q2q4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/04-13-mtg-arena-announcements-april-13-2022
 title: MTG Arena Announcements, April 13, 2022
 published: '2022-04-13'
 column_slug: mtg-arena

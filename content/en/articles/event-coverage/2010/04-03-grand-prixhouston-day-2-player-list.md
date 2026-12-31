@@ -2,7 +2,6 @@
 id: majfg8vy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-03-grand-prixhouston-day-2-player-list
 title: 'Grand Prix–Houston: Day 2 Player List'
 published: '2010-04-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mfe0atr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-team-rosters-and-byes
 title: Team Rosters and Byes
 published: '2015-12-18'
 column_slug: event-coverage

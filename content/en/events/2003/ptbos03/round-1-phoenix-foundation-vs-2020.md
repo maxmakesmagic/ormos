@@ -2,7 +2,6 @@
 id: jpbxvq68
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-1-phoenix-foundation-vs-2020
 title: 'Round 1: Phoenix Foundation vs. 2020'
 published: null
 column_slug: null

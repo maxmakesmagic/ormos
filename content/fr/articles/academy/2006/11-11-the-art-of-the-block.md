@@ -2,7 +2,6 @@
 id: mgv6z4ea
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/11-11-the-art-of-the-block
 title: L’art du bloc
 published: '2006-08-12'
 column_slug: academy

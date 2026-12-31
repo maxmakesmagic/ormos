@@ -2,7 +2,6 @@
 id: 7v1a6qza
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-japan-national-championships
 title: Live Coverage of 2003 Japan National Championships
 published: null
 column_slug: event-coverage

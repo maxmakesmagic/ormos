@@ -2,7 +2,6 @@
 id: tdgf4rxt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/08-14-the-core-of-the-multiverse-part-two
 title: The Core of the Multiverse, Part Two
 published: '2009-08-14'
 column_slug: latestdevelopments

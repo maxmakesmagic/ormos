@@ -2,7 +2,6 @@
 id: 5n9yksp0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-02-2008-regionals
 title: 2008 Regionals
 published: '2008-07-02'
 column_slug: event-coverage

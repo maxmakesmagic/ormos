@@ -2,7 +2,6 @@
 id: sa664v8y
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2016-05-15'
 column_slug: null

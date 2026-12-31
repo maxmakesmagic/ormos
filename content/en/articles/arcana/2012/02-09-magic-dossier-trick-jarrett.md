@@ -2,7 +2,6 @@
 id: gjtr9dyb
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-09-magic-dossier-trick-jarrett
 title: 'Magic Dossier: Trick Jarrett'
 published: '2012-02-09'
 column_slug: arcana

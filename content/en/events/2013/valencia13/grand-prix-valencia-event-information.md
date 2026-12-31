@@ -2,7 +2,6 @@
 id: 7dv8d3vf
 kind: event
 lang: en
-path: /en/events/2013/valencia13/grand-prix-valencia-event-information
 title: Grand Prix Valencia Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fjxncyg4
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-22-grand-prix-boston-worcester-2014-event-information
 title: Grand Prix Boston-Worcester 2014 Event Information
 published: '2014-04-22'
 column_slug: feature

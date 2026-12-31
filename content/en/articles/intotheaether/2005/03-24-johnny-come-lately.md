@@ -2,7 +2,6 @@
 id: jfhdhqan
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/03-24-johnny-come-lately
 title: Johnny Come Lately
 published: '2005-03-24'
 column_slug: intotheaether

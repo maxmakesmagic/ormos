@@ -2,7 +2,6 @@
 id: awzxp078
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-1-mark-ziegner-vs-mike-pustilnik
 title: 'Round 1: Mark Ziegner vs. Mike Pustilnik'
 published: null
 column_slug: null

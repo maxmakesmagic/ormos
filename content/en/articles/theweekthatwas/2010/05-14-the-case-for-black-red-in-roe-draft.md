@@ -2,7 +2,6 @@
 id: k2w4bhfj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/05-14-the-case-for-black-red-in-roe-draft
 title: The Case for Black-Red in ROE Draft
 published: '2010-05-14'
 column_slug: theweekthatwas

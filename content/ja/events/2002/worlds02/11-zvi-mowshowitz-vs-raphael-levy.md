@@ -2,7 +2,6 @@
 id: 20thwcz4
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/11-zvi-mowshowitz-vs-raphael-levy
 title: 'ラウンド 11: Zvi Mowshowitz vs Raphael Levy'
 published: null
 column_slug: null

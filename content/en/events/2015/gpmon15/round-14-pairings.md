@@ -2,7 +2,6 @@
 id: 8tf8vtn1
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-07-05'
 column_slug: null

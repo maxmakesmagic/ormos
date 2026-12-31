@@ -2,7 +2,6 @@
 id: 91c74b3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-6-blue-pairings
 title: Grand Prix London Round 6 Blue Pairings
 published: '2011-04-29'
 column_slug: event-coverage

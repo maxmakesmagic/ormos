@@ -2,7 +2,6 @@
 id: n0s7dgw4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-quarterfinal-3-kyle-boggemes-vs-jeffrey-pyka
 title: QUARTERFINAL 3 - KYLE BOGGEMES VS. JEFFREY PYKA
 published: '2014-03-23'
 column_slug: feature

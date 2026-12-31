@@ -2,7 +2,6 @@
 id: jhhcjmzb
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/blue-red-flyers-with-tamoharu-saito
 title: Blue-Red Flyers with Tamoharu Saito
 published: '2016-05-29'
 column_slug: null

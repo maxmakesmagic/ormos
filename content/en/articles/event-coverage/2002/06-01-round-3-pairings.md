@@ -2,7 +2,6 @@
 id: r1r4v4v9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-3-pairings
 title: Round 3 Pairings
 published: '2002-06-01'
 column_slug: event-coverage

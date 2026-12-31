@@ -2,7 +2,6 @@
 id: qjagrncm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-5-ben-stark-vs-antonio-de-rosa
 title: 'Gateway Round 5: Ben Stark vs. Antonio De Rosa'
 published: '2003-01-17'
 column_slug: event-coverage

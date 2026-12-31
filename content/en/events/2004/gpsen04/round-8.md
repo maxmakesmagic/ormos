@@ -2,7 +2,6 @@
 id: 28mbzh8f
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-8
 title: 'Round 8:'
 published: null
 column_slug: null

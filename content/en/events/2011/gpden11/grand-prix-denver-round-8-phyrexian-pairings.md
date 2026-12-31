@@ -2,7 +2,6 @@
 id: 4r9dexyx
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-8-phyrexian-pairings
 title: Grand Prix Denver Round 8 Phyrexian Pairings
 published: '2011-02-19'
 column_slug: null

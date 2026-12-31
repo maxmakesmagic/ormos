@@ -2,7 +2,6 @@
 id: bbtypr4n
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-11-17/modern-preliminary
 title: Modern Preliminary
 published: '2021-11-17'
 column_slug: null

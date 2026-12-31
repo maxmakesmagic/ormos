@@ -2,7 +2,6 @@
 id: 0zefy6h7
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/07-17-up-and-down-standard-hour-of-devastation
 title: 'Up and Down Standard: Hour of Devastation'
 published: '2017-07-17'
 column_slug: top-decks

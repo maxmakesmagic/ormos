@@ -2,7 +2,6 @@
 id: y445f8f6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-dirk-baberowski-vs-andrew-wolf
 title: 'Round 14: Dirk Baberowski vs. Andrew Wolf'
 published: '2000-01-01'
 column_slug: event-coverage

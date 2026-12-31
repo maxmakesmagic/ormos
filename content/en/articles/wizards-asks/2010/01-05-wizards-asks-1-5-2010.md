@@ -2,7 +2,6 @@
 id: 2chz7976
 kind: article
 lang: en
-path: /en/articles/wizards-asks/2010/01-05-wizards-asks-1-5-2010
 title: 'Wizards Asks: 1/5/2010'
 published: '2010-01-05'
 column_slug: wizards-asks

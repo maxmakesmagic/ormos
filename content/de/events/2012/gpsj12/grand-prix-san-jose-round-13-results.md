@@ -2,7 +2,6 @@
 id: 1nwx59tw
 kind: event
 lang: de
-path: /de/events/2012/gpsj12/grand-prix-san-jose-round-13-results
 title: Grand Prix San Jose Round 13 Results
 published: '2012-10-14'
 column_slug: null

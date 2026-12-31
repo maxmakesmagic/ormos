@@ -2,7 +2,6 @@
 id: 454rhr19
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory
 title: Angels Carry Hayne to Miraculous Victory
 published: '2012-05-13'
 column_slug: null

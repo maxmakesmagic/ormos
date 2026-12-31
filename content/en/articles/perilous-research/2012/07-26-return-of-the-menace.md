@@ -2,7 +2,6 @@
 id: 9t5mftzx
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/07-26-return-of-the-menace
 title: Return of the Menace
 published: '2012-07-26'
 column_slug: perilous-research

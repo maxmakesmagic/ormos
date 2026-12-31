@@ -2,7 +2,6 @@
 id: rnp4fvd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-14-feature-match-2
 title: 'Round 14 Feature Match:'
 published: '2006-01-29'
 column_slug: event-coverage

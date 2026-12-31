@@ -2,7 +2,6 @@
 id: 7vah330k
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/06-13-magic-online-news
 title: Magic Online News
 published: '2002-06-13'
 column_slug: magiconline

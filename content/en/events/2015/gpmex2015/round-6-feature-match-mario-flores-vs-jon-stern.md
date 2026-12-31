@@ -2,7 +2,6 @@
 id: h1mxr2zh
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-6-feature-match-mario-flores-vs-jon-stern
 title: 'Round 6 Feature Match: Mario Flores vs. Jon Stern'
 published: '2015-02-01'
 column_slug: null

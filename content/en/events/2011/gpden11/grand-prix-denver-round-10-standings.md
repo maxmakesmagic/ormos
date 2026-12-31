@@ -2,7 +2,6 @@
 id: x7v0dwy0
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-10-standings
 title: Grand Prix Denver Round 10 Standings
 published: '2011-02-20'
 column_slug: null

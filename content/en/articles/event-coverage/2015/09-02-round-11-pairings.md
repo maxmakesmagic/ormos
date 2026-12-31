@@ -2,7 +2,6 @@
 id: n21r5ydh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-pairings
 title: Round 11 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

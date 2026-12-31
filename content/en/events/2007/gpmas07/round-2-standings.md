@@ -2,7 +2,6 @@
 id: rr2jv77b
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zwqsjbk0
 kind: event
 lang: ja
-path: /ja/events/2003/yokohama03/grand-prix-yokohama
 title: グランプリ横浜
 published: null
 column_slug: null

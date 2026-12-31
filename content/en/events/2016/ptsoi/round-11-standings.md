@@ -2,7 +2,6 @@
 id: 5p0agxzy
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-04-23'
 column_slug: null

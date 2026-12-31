@@ -2,7 +2,6 @@
 id: rdg3dv9z
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-3-standings
 title: Grand Prix Detroit 05 - Round 3 Standings
 published: null
 column_slug: null

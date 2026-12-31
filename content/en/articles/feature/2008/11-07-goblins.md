@@ -2,7 +2,6 @@
 id: 00d3keyg
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-07-goblins
 title: Goblins!
 published: '2008-11-07'
 column_slug: feature

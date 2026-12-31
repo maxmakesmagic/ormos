@@ -2,7 +2,6 @@
 id: 04bydcgv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/10-23-grand-prix-amsterdam-2011-final-standings
 title: Grand Prix Amsterdam 2011 Final Standings
 published: '2011-10-23'
 column_slug: event-coverage

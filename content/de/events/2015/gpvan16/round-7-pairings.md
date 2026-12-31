@@ -2,7 +2,6 @@
 id: ej17eqbx
 kind: event
 lang: de
-path: /de/events/2015/gpvan16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-01-30'
 column_slug: null

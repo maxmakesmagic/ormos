@@ -2,7 +2,6 @@
 id: 7fv5dd3w
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vwc1xpr4
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-7-pink-standings
 title: Grand Prix Richmond Coverage Round 7 Pink Standings
 published: '2014-03-08'
 column_slug: null

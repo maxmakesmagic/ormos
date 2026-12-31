@@ -2,7 +2,6 @@
 id: g9m8h9mj
 kind: article
 lang: en
-path: /en/articles/podcasts/2009/11-19-podcasting-from-the-2009-world-championships
 title: Podcasting from the 2009 World Championships
 published: '2009-11-19'
 column_slug: podcasts

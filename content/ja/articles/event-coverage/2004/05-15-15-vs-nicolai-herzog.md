@@ -2,7 +2,6 @@
 id: cggbe3p4
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-15-vs-nicolai-herzog
 title: ラウンド 15：大礒 正嗣 vs. Nicolai Herzog
 published: '2004-05-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4t1xqxv7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-05-pro-tour-nice-final-standings
 title: Pro Tour Nice Final Standings
 published: '2002-05-05'
 column_slug: event-coverage

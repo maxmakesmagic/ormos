@@ -2,7 +2,6 @@
 id: jmf7qmvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-sealed-deck-1-p-s-2
 title: 'Sealed Deck 1: P.S.2'
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6tdzagth
 kind: event
 lang: cym
-path: /cym/events/2010/frnat10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-07-23'
 column_slug: null

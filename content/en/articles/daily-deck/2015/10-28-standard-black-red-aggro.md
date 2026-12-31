@@ -2,7 +2,6 @@
 id: vtjbfgjk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-28-standard-black-red-aggro
 title: Standard Black-Red Aggro
 published: '2015-10-28'
 column_slug: daily-deck

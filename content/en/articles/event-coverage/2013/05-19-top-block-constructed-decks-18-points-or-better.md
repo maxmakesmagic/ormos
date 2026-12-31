@@ -2,7 +2,6 @@
 id: 1pnwzr46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-top-block-constructed-decks-18-points-or-better
 title: Top Block Constructed Decks, 18 Points or Better
 published: '2013-05-19'
 column_slug: event-coverage

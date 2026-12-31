@@ -2,7 +2,6 @@
 id: bgb2k0yq
 kind: article
 lang: fr
-path: /fr/articles/limitedinformation/2007/03-20-combat-tactics
 title: Tactiques de combat
 published: '2007-03-20'
 column_slug: limitedinformation

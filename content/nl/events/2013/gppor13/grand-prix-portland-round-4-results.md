@@ -2,7 +2,6 @@
 id: 95skvcnk
 kind: event
 lang: nl
-path: /nl/events/2013/gppor13/grand-prix-portland-round-4-results
 title: Grand Prix Portland Round 4 Results
 published: '2013-05-11'
 column_slug: null

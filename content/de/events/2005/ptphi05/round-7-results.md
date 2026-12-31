@@ -2,7 +2,6 @@
 id: 6ca5d8ph
 kind: event
 lang: de
-path: /de/events/2005/ptphi05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

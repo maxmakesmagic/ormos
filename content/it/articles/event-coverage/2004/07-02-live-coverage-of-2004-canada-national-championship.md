@@ -2,7 +2,6 @@
 id: w4dvzqcw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/07-02-live-coverage-of-2004-canada-national-championship
 title: Live Coverage of 2004 Canada National Championship
 published: '2004-07-02'
 column_slug: event-coverage

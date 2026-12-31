@@ -2,7 +2,6 @@
 id: z8khqnwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-decklists-the-day-1-undefeated-decks
 title: 'Decklists: The Day 1 Undefeated Decks'
 published: '2004-07-25'
 column_slug: event-coverage

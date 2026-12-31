@@ -2,7 +2,6 @@
 id: 199w6crf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-draft-1-brian-kibler
 title: 'Draft 1: Brian Kibler'
 published: '2003-06-27'
 column_slug: event-coverage

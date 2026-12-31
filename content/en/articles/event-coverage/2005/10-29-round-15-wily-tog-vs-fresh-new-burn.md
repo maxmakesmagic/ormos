@@ -2,7 +2,6 @@
 id: gpe6rqan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-15-wily-tog-vs-fresh-new-burn
 title: 'Round 15: Wily ‘Tog vs. Fresh New Burn'
 published: '2005-10-29'
 column_slug: event-coverage

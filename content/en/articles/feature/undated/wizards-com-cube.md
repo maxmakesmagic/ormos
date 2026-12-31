@@ -2,7 +2,6 @@
 id: 4j76v382
 kind: article
 lang: en
-path: /en/articles/feature/undated/wizards-com-cube
 title: Wizards.com Cube
 published: null
 column_slug: feature

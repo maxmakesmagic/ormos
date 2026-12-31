@@ -2,7 +2,6 @@
 id: ajsvr2ma
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-october-4-october-11-2001
 title: 'Week in Review: October 4 - October 11, 2001'
 published: null
 column_slug: event-coverage

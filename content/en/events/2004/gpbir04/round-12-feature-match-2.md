@@ -2,7 +2,6 @@
 id: 5npesjc2
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-12-feature-match-2
 title: 'Round 12 Feature Match:'
 published: null
 column_slug: null

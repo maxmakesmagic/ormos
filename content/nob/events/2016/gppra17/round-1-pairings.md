@@ -2,7 +2,6 @@
 id: jd9jh1gj
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-01-28'
 column_slug: null

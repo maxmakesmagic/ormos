@@ -2,7 +2,6 @@
 id: vy9hpz3v
 kind: event
 lang: en
-path: /en/events/2003/jss03/finals-mitch-towner-vs-sam-stein
 title: 'Finals: Mitch Towner vs. Sam Stein'
 published: null
 column_slug: null

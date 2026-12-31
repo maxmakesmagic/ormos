@@ -2,7 +2,6 @@
 id: w44jjke9
 kind: event
 lang: it
-path: /it/events/2017/gppho17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-10-28'
 column_slug: null

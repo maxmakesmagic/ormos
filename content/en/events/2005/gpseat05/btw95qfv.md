@@ -2,7 +2,6 @@
 id: btw95qfv
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/btw95qfv
 title: Untitled document
 published: null
 column_slug: null

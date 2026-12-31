@@ -2,7 +2,6 @@
 id: z22mv1rz
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-05-m11-prerelease-primerputting-the-fun-in-fundamentals
 title: M11 Prerelease Primer—Putting the Fun in Fundamentals
 published: '2010-07-05'
 column_slug: feature

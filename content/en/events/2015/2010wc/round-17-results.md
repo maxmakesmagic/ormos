@@ -2,7 +2,6 @@
 id: cv482m5v
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-17-results
 title: Round 17 Results
 published: '2010-12-11'
 column_slug: null

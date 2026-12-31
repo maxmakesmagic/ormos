@@ -2,7 +2,6 @@
 id: er0re4vb
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-1-blue-pairings
 title: Grand Prix Lisbon Round 1 Blue Pairings
 published: '2012-12-01'
 column_slug: null

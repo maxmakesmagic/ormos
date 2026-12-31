@@ -2,7 +2,6 @@
 id: p58q5z45
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-pats-games-austin-texas
 title: 'Zendikar Game Day: Pat''s Games, Austin, Texas'
 published: null
 column_slug: null

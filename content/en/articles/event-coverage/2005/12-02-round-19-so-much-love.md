@@ -2,7 +2,6 @@
 id: qf69byv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-19-so-much-love
 title: 'Round 19: So Much Love'
 published: '2005-12-02'
 column_slug: event-coverage

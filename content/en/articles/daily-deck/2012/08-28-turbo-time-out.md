@@ -2,7 +2,6 @@
 id: 4m31jvz0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-28-turbo-time-out
 title: Turbo Time-Out
 published: '2012-08-28'
 column_slug: daily-deck

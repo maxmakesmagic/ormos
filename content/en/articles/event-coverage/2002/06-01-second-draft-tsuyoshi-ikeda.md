@@ -2,7 +2,6 @@
 id: q3qyp2pf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-second-draft-tsuyoshi-ikeda
 title: 'Second Draft: Tsuyoshi Ikeda'
 published: '2002-06-01'
 column_slug: event-coverage

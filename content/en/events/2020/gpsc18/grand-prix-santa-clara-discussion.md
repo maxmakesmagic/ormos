@@ -2,7 +2,6 @@
 id: mpdr0jn9
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/grand-prix-santa-clara-discussion
 title: Grand Prix Santa Clara Discussion
 published: '2018-01-06'
 column_slug: null

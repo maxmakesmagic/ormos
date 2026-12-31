@@ -2,7 +2,6 @@
 id: k8dhfq2g
 kind: event
 lang: es
-path: /es/events/2005/spnat05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

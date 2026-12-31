@@ -2,7 +2,6 @@
 id: hgwrhh6c
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-13-vs
 title: Round 13 :藤田 修（大阪） vs. 石田 格（東京）
 published: null
 column_slug: null

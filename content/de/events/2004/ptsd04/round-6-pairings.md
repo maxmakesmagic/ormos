@@ -2,7 +2,6 @@
 id: q0px5ckf
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

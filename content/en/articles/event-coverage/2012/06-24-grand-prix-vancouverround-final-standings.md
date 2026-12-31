@@ -2,7 +2,6 @@
 id: 8pfadkg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-final-standings
 title: Grand Prix VancouverRound Final Standings
 published: '2012-06-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vps91b5m
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-01-25'
 column_slug: null

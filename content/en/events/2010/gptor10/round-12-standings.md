@@ -2,7 +2,6 @@
 id: g92enszy
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-12-standings
 title: Round 12 Standings
 published: '2010-10-23'
 column_slug: null

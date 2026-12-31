@@ -2,7 +2,6 @@
 id: 6wnx0n04
 kind: event
 lang: en
-path: /en/events/2012/gpgnt12/grand-prix-ghent-day-1-coverage
 title: Grand Prix Ghent Day 1 Coverage
 published: '2012-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h9j3asj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-06-round-1-results
 title: Round 1 Results
 published: '2006-10-06'
 column_slug: event-coverage

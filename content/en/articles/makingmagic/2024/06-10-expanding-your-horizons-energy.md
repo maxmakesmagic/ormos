@@ -2,7 +2,6 @@
 id: vvj8s1td
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/06-10-expanding-your-horizons-energy
 title: 'Expanding Your Horizons: Energy'
 published: '2024-06-10'
 column_slug: makingmagic

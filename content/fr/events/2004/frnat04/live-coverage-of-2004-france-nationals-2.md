@@ -2,7 +2,6 @@
 id: 30zh68ns
 kind: event
 lang: fr
-path: /fr/events/2004/frnat04/live-coverage-of-2004-france-nationals-2
 title: Live Coverage of 2004 France Nationals
 published: null
 column_slug: null

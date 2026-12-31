@@ -2,7 +2,6 @@
 id: 3beng6ex
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-14-standings
 title: Grand Prix Shanghai Round 14 Standings
 published: '2012-07-29'
 column_slug: null

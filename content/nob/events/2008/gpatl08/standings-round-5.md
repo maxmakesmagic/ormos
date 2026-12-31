@@ -2,7 +2,6 @@
 id: xt1n02hf
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-5
 title: Standings Round 5
 published: '2008-10-18'
 column_slug: null

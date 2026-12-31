@@ -2,7 +2,6 @@
 id: cy4bkz82
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-cy4bkz82
 title: 9-32 DECKLISTS
 published: 2017-01-08
 event_code: null

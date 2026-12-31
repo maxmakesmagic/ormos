@@ -2,7 +2,6 @@
 id: 11xacjfg
 kind: event
 lang: en
-path: /en/events/2022/pauper-showcase-challenge-2022-07-31/pauper-showcase-challenge
 title: Pauper Showcase Challenge
 published: '2022-07-31'
 column_slug: null

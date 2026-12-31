@@ -2,7 +2,6 @@
 id: 35as8f0r
 kind: article
 lang: en
-path: /en/articles/columns/undated/latest-developments
 title: Latest Developments
 published: null
 column_slug: columns

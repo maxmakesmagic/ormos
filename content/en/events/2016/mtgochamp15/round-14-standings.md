@@ -2,7 +2,6 @@
 id: 243p9arj
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-14'
 column_slug: null

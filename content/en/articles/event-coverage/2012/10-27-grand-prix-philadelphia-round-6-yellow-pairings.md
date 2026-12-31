@@ -2,7 +2,6 @@
 id: en67jy3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-6-yellow-pairings
 title: Grand Prix Philadelphia Round 6 Yellow Pairings
 published: '2012-10-27'
 column_slug: event-coverage

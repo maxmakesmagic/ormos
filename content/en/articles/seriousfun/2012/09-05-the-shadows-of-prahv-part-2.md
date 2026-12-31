@@ -2,7 +2,6 @@
 id: n8zqr0c8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/09-05-the-shadows-of-prahv-part-2
 title: The Shadows of Prahv, Part 2
 published: '2012-09-05'
 column_slug: seriousfun

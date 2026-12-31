@@ -2,7 +2,6 @@
 id: aqzma906
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/02-05-born-of-the-gods-early-spotlights
 title: Born of the Gods Early Spotlights
 published: '2014-02-05'
 column_slug: limitedinformation

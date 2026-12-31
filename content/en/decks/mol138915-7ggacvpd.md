@@ -2,7 +2,6 @@
 id: 7ggacvpd
 kind: deck
 lang: en
-path: /en/decks/mol138915-7ggacvpd
 title: Magic Online Premier Event Top 8 Decklists (mol138915)
 published: null
 event_code: null

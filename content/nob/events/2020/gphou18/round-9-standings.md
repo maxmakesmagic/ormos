@@ -2,7 +2,6 @@
 id: a6rc5n2n
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-9-standings
 title: Round 9 Standings
 published: '2018-01-25'
 column_slug: null

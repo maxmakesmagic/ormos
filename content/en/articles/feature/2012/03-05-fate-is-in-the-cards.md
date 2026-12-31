@@ -2,7 +2,6 @@
 id: 6z5qpc5j
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-05-fate-is-in-the-cards
 title: Fate is in the Cards
 published: '2012-03-05'
 column_slug: feature

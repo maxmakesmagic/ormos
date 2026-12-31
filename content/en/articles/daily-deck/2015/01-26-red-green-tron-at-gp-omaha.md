@@ -2,7 +2,6 @@
 id: jezagqe2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-26-red-green-tron-at-gp-omaha
 title: Red-Green Tron at GP Omaha
 published: '2015-01-26'
 column_slug: daily-deck

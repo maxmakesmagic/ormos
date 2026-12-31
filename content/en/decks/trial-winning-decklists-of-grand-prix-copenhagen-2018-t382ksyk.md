@@ -2,7 +2,6 @@
 id: t382ksyk
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-copenhagen-2018-t382ksyk
 title: Trial Winning Decklists of Grand Prix Copenhagen 2018
 published: 2018-06-09
 event_code: null

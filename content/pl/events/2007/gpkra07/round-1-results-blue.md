@@ -2,7 +2,6 @@
 id: 92pfszxn
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-1-results-blue
 title: Round 1 Results (Blue)
 published: null
 column_slug: null

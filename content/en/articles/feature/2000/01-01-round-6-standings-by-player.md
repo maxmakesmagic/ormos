@@ -2,7 +2,6 @@
 id: txgfgwes
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-standings-by-player
 title: Round 6 Standings (by Player)
 published: '2000-01-01'
 column_slug: feature

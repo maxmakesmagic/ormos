@@ -2,7 +2,6 @@
 id: k9xzswgr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-22-round-15-vs
 title: 'Round 15: 有田 賢人(千葉) vs. 永見 陽一(東京)'
 published: '2012-06-22'
 column_slug: event-coverage

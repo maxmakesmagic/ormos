@@ -2,7 +2,6 @@
 id: xb39d7mg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-09-standard-besieged
 title: Standard Besieged
 published: '2011-02-09'
 column_slug: event-coverage

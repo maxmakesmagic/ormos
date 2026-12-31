@@ -2,7 +2,6 @@
 id: tf25m3mc
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-tuomo-nieminen-team-burkas-vs-jesse-cornelissen-team-schietkoe
 title: 'Final: Tuomo Nieminen (Team Burkas) vs. Jesse Cornelissen (Team Schietkoe)'
 published: '2004-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 18xvcmdt
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

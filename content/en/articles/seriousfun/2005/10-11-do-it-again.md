@@ -2,7 +2,6 @@
 id: 9xdqwkkm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/10-11-do-it-again
 title: Do It Again
 published: '2005-10-11'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 5tt5y24f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-6-feature-match-thomas-enevoldsen-vs-gregory-leloup
 title: Round 6 Feature Match - Thomas Enevoldsen vs. Grégory Leloup
 published: '2014-02-15'
 column_slug: event-coverage

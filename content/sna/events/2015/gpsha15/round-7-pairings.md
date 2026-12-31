@@ -2,7 +2,6 @@
 id: 16xncnph
 kind: event
 lang: sna
-path: /sna/events/2015/gpsha15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-05-16'
 column_slug: null

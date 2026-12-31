@@ -2,7 +2,6 @@
 id: swjttpxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/a-final-champion-crowned-2
 title: A Final Champion Crowned
 published: null
 column_slug: event-coverage

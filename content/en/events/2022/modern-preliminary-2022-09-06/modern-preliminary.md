@@ -2,7 +2,6 @@
 id: p8ar9df1
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-09-06/modern-preliminary
 title: Modern Preliminary
 published: '2022-09-06'
 column_slug: null

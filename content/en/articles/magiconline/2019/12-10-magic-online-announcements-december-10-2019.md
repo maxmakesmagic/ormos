@@ -2,7 +2,6 @@
 id: zmyh95ab
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/12-10-magic-online-announcements-december-10-2019
 title: Magic Online Announcements, December 10, 2019
 published: '2019-12-10'
 column_slug: magiconline

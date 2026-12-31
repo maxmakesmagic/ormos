@@ -2,7 +2,6 @@
 id: z4spkq3d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-20-modern-cats
 title: Modern Cats
 published: '2015-05-20'
 column_slug: daily-deck

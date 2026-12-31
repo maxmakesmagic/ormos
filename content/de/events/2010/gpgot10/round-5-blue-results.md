@@ -2,7 +2,6 @@
 id: xwp8sht8
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-5-blue-results
 title: Round 5 Blue Results
 published: '2010-08-28'
 column_slug: null

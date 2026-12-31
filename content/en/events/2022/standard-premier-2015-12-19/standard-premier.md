@@ -2,7 +2,6 @@
 id: 5d6fnq1j
 kind: event
 lang: en
-path: /en/events/2022/standard-premier-2015-12-19/standard-premier
 title: Standard Premier
 published: '2015-12-19'
 column_slug: null

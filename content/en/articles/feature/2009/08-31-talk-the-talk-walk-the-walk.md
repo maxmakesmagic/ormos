@@ -2,7 +2,6 @@
 id: 2yjn0sjh
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-31-talk-the-talk-walk-the-walk
 title: Talk the Talk, 'Walk the 'Walk
 published: '2009-08-31'
 column_slug: feature

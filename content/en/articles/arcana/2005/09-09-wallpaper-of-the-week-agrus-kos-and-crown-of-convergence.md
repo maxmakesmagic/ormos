@@ -2,7 +2,6 @@
 id: r618hw93
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-09-wallpaper-of-the-week-agrus-kos-and-crown-of-convergence
 title: 'Wallpaper of the Week: Agrus Kos and Crown of Convergence'
 published: '2005-09-09'
 column_slug: arcana

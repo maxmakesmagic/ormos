@@ -2,7 +2,6 @@
 id: pwtq56w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-21-2004-grand-prix-sendai-top-8-decks
 title: 2004 Grand Prix Sendai Top 8 Decks
 published: '2004-03-21'
 column_slug: event-coverage

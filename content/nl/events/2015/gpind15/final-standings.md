@@ -2,7 +2,6 @@
 id: ngyrw93r
 kind: event
 lang: nl
-path: /nl/events/2015/gpind15/final-standings
 title: FINAL STANDINGS
 published: '2015-11-02'
 column_slug: null

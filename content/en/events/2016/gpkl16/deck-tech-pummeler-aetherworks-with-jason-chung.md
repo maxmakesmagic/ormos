@@ -2,7 +2,6 @@
 id: mtf1ray3
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/deck-tech-pummeler-aetherworks-with-jason-chung
 title: 'Deck Tech: Pummeler Aetherworks with Jason Chung'
 published: '2016-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v35bp89f
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-05-06'
 column_slug: null

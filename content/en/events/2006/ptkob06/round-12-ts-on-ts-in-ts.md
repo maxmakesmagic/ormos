@@ -2,7 +2,6 @@
 id: j4z8qjak
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-12-ts-on-ts-in-ts
 title: 'Round 12: TS on TS in TS'
 published: null
 column_slug: null

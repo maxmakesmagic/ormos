@@ -2,7 +2,6 @@
 id: hxpq7my5
 kind: event
 lang: nl
-path: /nl/events/2014/gpvan14/grand-prix-vancouver-2014-round-12-standings
 title: Grand Prix Vancouver 2014 Round 12 Standings
 published: '2014-01-26'
 column_slug: null

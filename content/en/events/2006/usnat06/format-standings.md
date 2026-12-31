@@ -2,7 +2,6 @@
 id: 2aza8zx5
 kind: event
 lang: en
-path: /en/events/2006/usnat06/format-standings
 title: Format Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dv3hv8a7
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-7
 title: Standings Round 7
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q66vy5y0
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-15-grand-prixtampa-2009-trials
 title: Grand Prix–Tampa 2009 Trials
 published: '2009-10-15'
 column_slug: feature

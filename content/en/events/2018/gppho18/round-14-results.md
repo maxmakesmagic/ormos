@@ -2,7 +2,6 @@
 id: 82614x43
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-14-results
 title: Round 14 Results
 published: '2018-03-15'
 column_slug: null

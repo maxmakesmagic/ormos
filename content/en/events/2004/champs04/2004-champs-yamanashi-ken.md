@@ -2,7 +2,6 @@
 id: wrk12yv1
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-yamanashi-ken
 title: '2004 Champs: Yamanashi-ken'
 published: null
 column_slug: null

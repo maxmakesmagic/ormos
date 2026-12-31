@@ -2,7 +2,6 @@
 id: f674sn1p
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-4-results
 title: PINK ROUND 4 RESULTS
 published: '2014-03-09'
 column_slug: feature

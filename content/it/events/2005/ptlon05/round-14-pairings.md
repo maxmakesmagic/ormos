@@ -2,7 +2,6 @@
 id: 8y8e43c4
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

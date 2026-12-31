@@ -2,7 +2,6 @@
 id: z2cyfzrq
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-07-04/modern-preliminary
 title: Modern Preliminary
 published: '2020-07-04'
 column_slug: null

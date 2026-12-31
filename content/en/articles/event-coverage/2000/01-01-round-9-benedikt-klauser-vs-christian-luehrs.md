@@ -2,7 +2,6 @@
 id: mkp91c0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-benedikt-klauser-vs-christian-luehrs
 title: 'Round 9: Benedikt Klauser vs. Christian Luehrs'
 published: '2000-01-01'
 column_slug: event-coverage

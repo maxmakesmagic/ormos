@@ -2,7 +2,6 @@
 id: 39365vhc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/05-31-hug-a-tree-a-shy-voluptuous-tree
 title: Hug a Tree... a Shy, Voluptuous, Tree...
 published: '2007-05-31'
 column_slug: swimmingwithsharks

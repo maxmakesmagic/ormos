@@ -2,7 +2,6 @@
 id: hw5xsy1r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/12-20-out-of-the-shadows
 title: Out of the Shadows
 published: '2002-12-20'
 column_slug: latestdevelopments

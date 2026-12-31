@@ -2,7 +2,6 @@
 id: 183etxg7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-12-results
 title: Round 12 Results
 published: '2006-08-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3s15bqqn
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-15-results
 title: Round 15 Results
 published: '2018-07-18'
 column_slug: null

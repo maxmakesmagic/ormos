@@ -2,7 +2,6 @@
 id: 01ra8c02
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-semifinals-2
 title: GRAND PRIX VANCOUVER 2014 - SEMIFINALS 2
 published: '2014-01-29'
 column_slug: feature

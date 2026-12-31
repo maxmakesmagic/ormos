@@ -2,7 +2,6 @@
 id: q2ap02c6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-round-12-pairings
 title: Round 12 Pairings
 published: '2003-08-24'
 column_slug: event-coverage

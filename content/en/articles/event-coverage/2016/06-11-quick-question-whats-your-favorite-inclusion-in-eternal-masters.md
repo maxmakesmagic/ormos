@@ -2,7 +2,6 @@
 id: zahz60y9
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-quick-question-whats-your-favorite-inclusion-in-eternal-masters
 title: 'Quick Question: What’s your favorite inclusion in Eternal Masters?'
 published: '2016-06-11'
 column_slug: event-coverage

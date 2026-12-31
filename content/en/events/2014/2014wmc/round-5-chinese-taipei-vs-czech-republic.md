@@ -2,7 +2,6 @@
 id: w2a4m86f
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-5-chinese-taipei-vs-czech-republic
 title: 'ROUND 5: CHINESE TAIPEI VS. CZECH REPUBLIC'
 published: '2014-12-05'
 column_slug: null

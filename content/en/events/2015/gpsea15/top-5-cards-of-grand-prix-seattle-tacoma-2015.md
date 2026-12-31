@@ -2,7 +2,6 @@
 id: th4sc56v
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/top-5-cards-of-grand-prix-seattle-tacoma-2015
 title: Top 5 Cards of Grand Prix Seattle-Tacoma 2015
 published: '2015-11-08'
 column_slug: null

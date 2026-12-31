@@ -2,7 +2,6 @@
 id: d8fvh3yp
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/onslaught-card-set-archive-products-game-info
 title: ONSLAUGHT - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

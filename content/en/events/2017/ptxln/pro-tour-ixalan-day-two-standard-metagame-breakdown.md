@@ -2,7 +2,6 @@
 id: e7jk9454
 kind: event
 lang: en
-path: /en/events/2017/ptxln/pro-tour-ixalan-day-two-standard-metagame-breakdown
 title: Pro Tour Ixalan Day Two Standard Metagame Breakdown
 published: '2017-11-04'
 column_slug: null

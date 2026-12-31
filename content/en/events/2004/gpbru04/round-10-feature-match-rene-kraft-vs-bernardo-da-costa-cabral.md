@@ -2,7 +2,6 @@
 id: zx9ze4qp
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-10-feature-match-rene-kraft-vs-bernardo-da-costa-cabral
 title: 'Round 10 Feature Match: Rene Kraft vs. Bernardo da Costa Cabral'
 published: null
 column_slug: null

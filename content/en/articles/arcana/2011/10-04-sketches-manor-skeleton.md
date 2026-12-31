@@ -2,7 +2,6 @@
 id: 5wecc5s1
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-04-sketches-manor-skeleton
 title: 'Sketches: Manor Skeleton'
 published: '2011-10-04'
 column_slug: arcana

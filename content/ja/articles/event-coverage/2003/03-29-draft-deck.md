@@ -2,7 +2,6 @@
 id: ccxm0jjs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-29-draft-deck
 title: Draft Deck構築：大磯 正嗣
 published: '2003-03-29'
 column_slug: event-coverage

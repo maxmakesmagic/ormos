@@ -2,7 +2,6 @@
 id: bd75yd2a
 kind: event
 lang: en
-path: /en/events/2016/gppro/deck-tech-exploring-magic-and-green-blue-clues-with-chris-carpenter
 title: 'Deck Tech: Exploring Magic (and Green-Blue Clues) with Chris Carpenter'
 published: '2016-10-22'
 column_slug: null

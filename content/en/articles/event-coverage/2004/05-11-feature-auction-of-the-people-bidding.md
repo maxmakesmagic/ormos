@@ -2,7 +2,6 @@
 id: 6cmevsjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-feature-auction-of-the-people-bidding
 title: Feature - Auction of the People - Bidding
 published: '2004-05-11'
 column_slug: event-coverage

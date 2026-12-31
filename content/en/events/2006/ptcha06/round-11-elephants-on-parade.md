@@ -2,7 +2,6 @@
 id: 4jdt5nx8
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-11-elephants-on-parade
 title: 'Round 11: Elephants on Parade'
 published: null
 column_slug: null

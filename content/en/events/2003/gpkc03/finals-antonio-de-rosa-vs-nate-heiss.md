@@ -2,7 +2,6 @@
 id: ref26gmz
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/finals-antonio-de-rosa-vs-nate-heiss
 title: 'Finals: Antonio De Rosa vs. Nate Heiss'
 published: null
 column_slug: null

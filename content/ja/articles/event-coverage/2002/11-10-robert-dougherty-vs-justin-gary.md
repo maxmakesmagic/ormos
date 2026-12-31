@@ -2,7 +2,6 @@
 id: w61m07pn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-10-robert-dougherty-vs-justin-gary
 title: '決勝: Robert Dougherty vs. Justin Gary'
 published: '2002-11-10'
 column_slug: event-coverage

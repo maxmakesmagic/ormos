@@ -2,7 +2,6 @@
 id: bnj3wbeb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-4-feature-match-mario-pascoli-vs-kai-budde
 title: 'Round 4 Feature Match: Mario Pascoli vs. Kai Budde'
 published: '2004-05-29'
 column_slug: event-coverage

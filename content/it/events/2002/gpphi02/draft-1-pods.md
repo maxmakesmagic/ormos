@@ -2,7 +2,6 @@
 id: kft7qf3w
 kind: event
 lang: it
-path: /it/events/2002/gpphi02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

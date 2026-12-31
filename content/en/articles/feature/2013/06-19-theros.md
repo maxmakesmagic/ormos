@@ -2,7 +2,6 @@
 id: fsmk6xqq
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-19-theros
 title: Theros
 published: '2013-06-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6naz3qp2
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-where-to-draft
 title: 'Feature: Where to Draft?'
 published: null
 column_slug: null

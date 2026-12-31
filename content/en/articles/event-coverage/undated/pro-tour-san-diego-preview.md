@@ -2,7 +2,6 @@
 id: e9a0fb49
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-san-diego-preview
 title: Pro Tour-San Diego Preview
 published: null
 column_slug: event-coverage

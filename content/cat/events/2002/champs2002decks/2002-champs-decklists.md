@@ -2,7 +2,6 @@
 id: randa2hc
 kind: event
 lang: cat
-path: /cat/events/2002/champs2002decks/2002-champs-decklists
 title: 2002 Champs Decklists
 published: '2002-11-12'
 column_slug: null

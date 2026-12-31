@@ -2,7 +2,6 @@
 id: ktd8mner
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-past-invitational-winners-and-cards
 title: Past Invitational Winners and Cards
 published: '2005-05-17'
 column_slug: event-coverage

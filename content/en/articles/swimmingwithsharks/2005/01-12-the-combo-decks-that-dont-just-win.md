@@ -2,7 +2,6 @@
 id: cev1n9yc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/01-12-the-combo-decks-that-dont-just-win
 title: The Combo Decks That Don’t “Just Win”
 published: '2005-01-12'
 column_slug: swimmingwithsharks

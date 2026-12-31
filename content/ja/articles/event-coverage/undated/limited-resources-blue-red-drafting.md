@@ -2,7 +2,6 @@
 id: qn1cvdfm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/limited-resources-blue-red-drafting
 title: Limited Resources - Blue-Red Drafting
 published: null
 column_slug: event-coverage

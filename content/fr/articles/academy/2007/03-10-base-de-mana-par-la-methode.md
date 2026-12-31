@@ -2,7 +2,6 @@
 id: 9xatebvr
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/03-10-base-de-mana-par-la-methode
 title: Base de mana par la méthode
 published: '2007-03-10'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: me7epcws
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-07-the-seven-bells-part-1
 title: The Seven Bells, Part 1
 published: '2012-11-07'
 column_slug: seriousfun

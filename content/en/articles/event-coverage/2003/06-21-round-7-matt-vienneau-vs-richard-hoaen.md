@@ -2,7 +2,6 @@
 id: tjbsb7xc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-7-matt-vienneau-vs-richard-hoaen
 title: 'Round 7: Matt Vienneau vs. Richard Hoaen'
 published: '2003-06-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: chqbcecr
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-28-onslaught-poster
 title: Onslaught poster
 published: '2002-08-28'
 column_slug: arcana

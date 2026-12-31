@@ -2,7 +2,6 @@
 id: krt59ey3
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-day-two-wrap
 title: 'Video Feature: Day Two Wrap'
 published: '2012-10-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 935g74ag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-round-5-pairings
 title: Round 5 Pairings
 published: '2006-05-10'
 column_slug: event-coverage

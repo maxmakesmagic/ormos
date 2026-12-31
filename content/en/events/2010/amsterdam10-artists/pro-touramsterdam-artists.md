@@ -2,7 +2,6 @@
 id: bkr6wbn6
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-artists/pro-touramsterdam-artists
 title: Pro Tour–Amsterdam Artists
 published: null
 column_slug: null

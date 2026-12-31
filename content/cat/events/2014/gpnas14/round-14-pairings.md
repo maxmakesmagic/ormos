@@ -2,7 +2,6 @@
 id: 2kxvqjh7
 kind: event
 lang: cat
-path: /cat/events/2014/gpnas14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-11-02'
 column_slug: null

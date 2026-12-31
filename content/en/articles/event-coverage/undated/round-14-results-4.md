@@ -2,7 +2,6 @@
 id: jd7xvfvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-results-4
 title: Round 14 Results
 published: null
 column_slug: event-coverage

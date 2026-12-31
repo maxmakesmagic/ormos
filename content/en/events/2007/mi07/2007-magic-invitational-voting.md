@@ -2,7 +2,6 @@
 id: 5ft6tkym
 kind: event
 lang: en
-path: /en/events/2007/mi07/2007-magic-invitational-voting
 title: 2007 Magic Invitational Voting
 published: '2007-06-07'
 column_slug: null

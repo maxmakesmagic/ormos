@@ -2,7 +2,6 @@
 id: qpfjv402
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-worldwide-grand-prix-prize-structure
 title: Worldwide Grand Prix Prize Structure
 published: '2002-04-23'
 column_slug: feature

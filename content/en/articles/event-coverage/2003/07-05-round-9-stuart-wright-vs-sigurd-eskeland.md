@@ -2,7 +2,6 @@
 id: x9w8y13n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-9-stuart-wright-vs-sigurd-eskeland
 title: 'Round 9: Stuart Wright vs. Sigurd Eskeland'
 published: '2003-07-05'
 column_slug: event-coverage

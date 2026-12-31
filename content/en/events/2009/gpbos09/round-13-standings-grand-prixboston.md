@@ -2,7 +2,6 @@
 id: m0jhjk7c
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-13-standings-grand-prixboston
 title: Round 13 Standings - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

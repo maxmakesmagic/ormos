@@ -2,7 +2,6 @@
 id: hn1ynbxb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-round-15-results
 title: Pro Tour–Berlin Round 15 Results
 published: '2008-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gj5448yd
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

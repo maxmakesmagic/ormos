@@ -2,7 +2,6 @@
 id: gpbk1ayj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/06-20-week-in-review-527-63
 title: 'Week in Review: 5月27日～6月3日'
 published: '2003-06-20'
 column_slug: event-coverage

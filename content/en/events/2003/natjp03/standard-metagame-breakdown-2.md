@@ -2,7 +2,6 @@
 id: rkxym3h0
 kind: event
 lang: en
-path: /en/events/2003/natjp03/standard-metagame-breakdown-2
 title: Standard Metagame Breakdown
 published: null
 column_slug: null

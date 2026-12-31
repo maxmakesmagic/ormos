@@ -2,7 +2,6 @@
 id: 0vkh0tfw
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-16-pairings
 title: Grand Prix Ghent Round 16 Pairings
 published: '2012-07-22'
 column_slug: null

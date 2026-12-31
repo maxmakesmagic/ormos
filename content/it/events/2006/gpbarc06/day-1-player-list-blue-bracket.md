@@ -2,7 +2,6 @@
 id: dsb7hk25
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: null
 column_slug: null

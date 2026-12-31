@@ -2,7 +2,6 @@
 id: wa9s2t45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-finals-2020-vs-phoenix-foundation-2
 title: 'Finals: 2020 vs. Phoenix Foundation'
 published: '2002-09-29'
 column_slug: event-coverage

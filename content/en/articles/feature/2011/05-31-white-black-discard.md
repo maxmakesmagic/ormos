@@ -2,7 +2,6 @@
 id: dwcyn9db
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-31-white-black-discard
 title: White-Black Discard
 published: '2011-05-31'
 column_slug: feature

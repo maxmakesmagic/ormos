@@ -2,7 +2,6 @@
 id: 5g6dqfs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-01-all-time-mvps-hymn-to-tourach
 title: 'All-Time MVPs: Hymn to Tourach'
 published: '2003-07-01'
 column_slug: event-coverage

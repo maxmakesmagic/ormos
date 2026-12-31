@@ -2,7 +2,6 @@
 id: 5134n7hq
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-one-round-1-results
 title: STAGE ONE ROUND 1 RESULTS
 published: '2014-12-06'
 column_slug: null

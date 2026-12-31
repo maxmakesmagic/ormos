@@ -2,7 +2,6 @@
 id: az5jnbpn
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-19-happy-20th-anniversary-mark-rosewater
 title: Happy 20th Anniversary, Mark Rosewater!
 published: '2015-10-19'
 column_slug: arcana

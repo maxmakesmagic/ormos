@@ -2,7 +2,6 @@
 id: k89zzhyp
 kind: event
 lang: de
-path: /de/events/2011/gpmon11/grand-prix-montreal-round-2-elspeth-pairings
 title: Grand Prix Montreal Round 2 "Elspeth" Pairings
 published: '2011-09-17'
 column_slug: null

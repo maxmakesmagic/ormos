@@ -2,7 +2,6 @@
 id: kytct25g
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-10-the-legacy-weapon
 title: The Legacy Weapon
 published: '2007-07-10'
 column_slug: arcana

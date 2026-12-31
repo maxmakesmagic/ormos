@@ -2,7 +2,6 @@
 id: 4m1c09a2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-03-round-11-results
 title: Round 11 Results
 published: '2010-07-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: chban70k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-game-empire-vs-my-team-part-17
 title: 'Round 5: Game Empire vs. My Team Part 17'
 published: '2000-01-01'
 column_slug: event-coverage

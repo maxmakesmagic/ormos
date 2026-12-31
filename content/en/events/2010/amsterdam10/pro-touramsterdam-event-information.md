@@ -2,7 +2,6 @@
 id: qwk5xrn9
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10/pro-touramsterdam-event-information
 title: Pro Tour–Amsterdam Event Information
 published: '2010-07-09'
 column_slug: null

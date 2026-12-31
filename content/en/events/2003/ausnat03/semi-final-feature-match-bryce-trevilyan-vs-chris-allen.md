@@ -2,7 +2,6 @@
 id: jrnz66w1
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/semi-final-feature-match-bryce-trevilyan-vs-chris-allen
 title: 'Semi Final Feature Match: Bryce Trevilyan vs Chris Allen'
 published: null
 column_slug: null

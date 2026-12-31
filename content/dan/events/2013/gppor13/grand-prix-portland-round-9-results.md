@@ -2,7 +2,6 @@
 id: m75nz10z
 kind: event
 lang: dan
-path: /dan/events/2013/gppor13/grand-prix-portland-round-9-results
 title: Grand Prix Portland Round 9 Results
 published: '2013-05-11'
 column_slug: null

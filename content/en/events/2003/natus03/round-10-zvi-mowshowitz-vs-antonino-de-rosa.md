@@ -2,7 +2,6 @@
 id: f8bda0vb
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-10-zvi-mowshowitz-vs-antonino-de-rosa
 title: 'Round 10: Zvi Mowshowitz vs. Antonino De Rosa'
 published: null
 column_slug: null

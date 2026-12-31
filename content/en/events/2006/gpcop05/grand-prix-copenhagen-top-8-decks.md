@@ -2,7 +2,6 @@
 id: e4mn8g9j
 kind: event
 lang: en
-path: /en/events/2006/gpcop05/grand-prix-copenhagen-top-8-decks
 title: 'Grand Prix Copenhagen: Top 8 Decks'
 published: null
 column_slug: null

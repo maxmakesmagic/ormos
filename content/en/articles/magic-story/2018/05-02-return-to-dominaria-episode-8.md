@@ -2,7 +2,6 @@
 id: dedcdxy7
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/05-02-return-to-dominaria-episode-8
 title: 'Return to Dominaria: Episode 8'
 published: '2018-05-02'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: rdmxra8e
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-02-18'
 column_slug: null

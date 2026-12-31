@@ -2,7 +2,6 @@
 id: 5p1cxsm5
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trials-winning-decklists-5p1cxsm5
 title: GRAND PRIX TRIALS WINNING DECKLISTS
 published: 2015-01-03
 event_code: null

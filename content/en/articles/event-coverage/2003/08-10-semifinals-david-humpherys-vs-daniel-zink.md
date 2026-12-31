@@ -2,7 +2,6 @@
 id: 10wbtzw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-semifinals-david-humpherys-vs-daniel-zink
 title: 'Semifinals: David Humpherys vs. Daniel Zink'
 published: '2003-08-10'
 column_slug: event-coverage

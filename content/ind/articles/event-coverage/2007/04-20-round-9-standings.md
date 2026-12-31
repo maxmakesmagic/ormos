@@ -2,7 +2,6 @@
 id: 5088x7px
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-20-round-9-standings
 title: Round 9 Standings
 published: '2007-04-20'
 column_slug: event-coverage

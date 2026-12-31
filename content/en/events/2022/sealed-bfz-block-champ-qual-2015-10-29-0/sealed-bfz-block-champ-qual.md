@@ -2,7 +2,6 @@
 id: ak9hyeda
 kind: event
 lang: en
-path: /en/events/2022/sealed-bfz-block-champ-qual-2015-10-29-0/sealed-bfz-block-champ-qual
 title: Sealed BFZ Block Champ Qual
 published: '2015-10-29'
 column_slug: null

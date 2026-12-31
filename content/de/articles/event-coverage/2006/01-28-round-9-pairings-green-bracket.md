@@ -2,7 +2,6 @@
 id: btqs1f17
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/01-28-round-9-pairings-green-bracket
 title: 'Round 9: Pairings (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

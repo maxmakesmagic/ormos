@@ -2,7 +2,6 @@
 id: j5hpkwnp
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/09-29-uyo-silent-prophet
 title: Uyo, Silent Prophet
 published: '2004-09-29'
 column_slug: singlecardstrategies

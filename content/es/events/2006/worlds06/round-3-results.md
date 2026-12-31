@@ -2,7 +2,6 @@
 id: d8qzr0gf
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9c448qpf
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-06-grand-prix-montreal-2011-trials
 title: Grand Prix Montreal 2011 Trials
 published: '2011-07-06'
 column_slug: feature

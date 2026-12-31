@@ -2,7 +2,6 @@
 id: dg9ygszt
 kind: event
 lang: en
-path: /en/events/2017/pthou/videos
 title: Videos
 published: null
 column_slug: null

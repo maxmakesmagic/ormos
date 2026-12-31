@@ -2,7 +2,6 @@
 id: tyzta04j
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-15-grand-prix-chicago-trials
 title: Grand Prix - Chicago Trials
 published: '2004-09-15'
 column_slug: feature

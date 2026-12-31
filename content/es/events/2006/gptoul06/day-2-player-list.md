@@ -2,7 +2,6 @@
 id: ytfg0xs4
 kind: event
 lang: es
-path: /es/events/2006/gptoul06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

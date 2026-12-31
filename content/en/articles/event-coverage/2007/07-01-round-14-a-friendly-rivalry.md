@@ -2,7 +2,6 @@
 id: m7ey775c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-round-14-a-friendly-rivalry
 title: 'Round 14: A Friendly Rivalry'
 published: '2007-07-01'
 column_slug: event-coverage

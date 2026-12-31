@@ -2,7 +2,6 @@
 id: 2f5pq2tz
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-7-you-must-craft-metal-or-metal-will-craft-you
 title: 'Round 7: You Must Craft Metal, or Metal Will Craft You'
 published: '2010-12-09'
 column_slug: null

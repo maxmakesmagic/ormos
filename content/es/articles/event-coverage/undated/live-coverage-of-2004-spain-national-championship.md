@@ -2,7 +2,6 @@
 id: anbzneym
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/live-coverage-of-2004-spain-national-championship
 title: Live Coverage of 2004 Spain National Championship
 published: null
 column_slug: event-coverage

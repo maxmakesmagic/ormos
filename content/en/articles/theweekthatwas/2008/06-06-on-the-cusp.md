@@ -2,7 +2,6 @@
 id: 27e3czq3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/06-06-on-the-cusp
 title: On the Cusp
 published: '2008-06-06'
 column_slug: theweekthatwas

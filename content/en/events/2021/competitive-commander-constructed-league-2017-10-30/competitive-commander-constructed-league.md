@@ -2,7 +2,6 @@
 id: 84n6p9dt
 kind: event
 lang: en
-path: /en/events/2021/competitive-commander-constructed-league-2017-10-30/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2017-10-30'
 column_slug: null

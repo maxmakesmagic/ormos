@@ -2,7 +2,6 @@
 id: fhf67xa6
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-4-results-blue-bracket
 title: Round 4 Results (Blue Bracket)
 published: null
 column_slug: null

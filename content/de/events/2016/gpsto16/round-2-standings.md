@@ -2,7 +2,6 @@
 id: 9150gn4x
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-07-08'
 column_slug: null

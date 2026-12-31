@@ -2,7 +2,6 @@
 id: s7jxr5m0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/03-08-breathe-deep-smell-the-words
 title: Breathe Deep, Smell the Words
 published: '2007-03-08'
 column_slug: savortheflavor

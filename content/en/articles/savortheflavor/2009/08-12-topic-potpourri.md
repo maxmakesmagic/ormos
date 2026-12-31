@@ -2,7 +2,6 @@
 id: p36h6qnm
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/08-12-topic-potpourri
 title: Topic Potpourri
 published: '2009-08-12'
 column_slug: savortheflavor

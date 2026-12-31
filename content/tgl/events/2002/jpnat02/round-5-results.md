@@ -2,7 +2,6 @@
 id: hntthfjm
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-5-results
 title: Round 5 Results
 published: '2002-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n73wyssy
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

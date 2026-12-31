@@ -2,7 +2,6 @@
 id: 4edywv8t
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

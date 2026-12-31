@@ -2,7 +2,6 @@
 id: jypj30cg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/blitz-2017-18-team-series
 title: Blitz | 2017-18 Team Series
 published: null
 column_slug: event-coverage

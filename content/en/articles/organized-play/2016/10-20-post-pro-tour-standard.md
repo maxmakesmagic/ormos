@@ -2,7 +2,6 @@
 id: 9stp6vnt
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-20-post-pro-tour-standard
 title: Post-Pro Tour Standard
 published: '2016-10-20'
 column_slug: organized-play

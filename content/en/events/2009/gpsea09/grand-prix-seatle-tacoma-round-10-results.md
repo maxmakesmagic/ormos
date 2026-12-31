@@ -2,7 +2,6 @@
 id: mj7j6c4r
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seatle-tacoma-round-10-results
 title: 'Grand-Prix Seatle-Tacoma: Round 10 Results'
 published: '2009-05-31'
 column_slug: null

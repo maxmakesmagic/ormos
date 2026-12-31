@@ -2,7 +2,6 @@
 id: qpm1bybb
 kind: article
 lang: fr
-path: /fr/articles/latestdevelopments/2008/01-11-butin-du-caveau
 title: Butin du caveau
 published: '2008-01-11'
 column_slug: latestdevelopments

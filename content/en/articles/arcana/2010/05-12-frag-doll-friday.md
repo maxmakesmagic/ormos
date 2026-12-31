@@ -2,7 +2,6 @@
 id: zxayspta
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-12-frag-doll-friday
 title: Frag Doll Friday
 published: '2010-05-12'
 column_slug: arcana

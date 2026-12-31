@@ -2,7 +2,6 @@
 id: s71y6mk3
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-7-pairings
 title: LEGACY ROUND 7 PAIRINGS
 published: '2014-10-25'
 column_slug: null

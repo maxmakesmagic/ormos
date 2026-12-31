@@ -2,7 +2,6 @@
 id: cz902v5m
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/08-06-round-5-results
 title: Round 5 Results
 published: '2005-08-06'
 column_slug: event-coverage

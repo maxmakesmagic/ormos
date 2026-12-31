@@ -2,7 +2,6 @@
 id: zjg3e3cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-lisbon-winners-list
 title: Grand Prix-Lisbon Winners List
 published: null
 column_slug: event-coverage

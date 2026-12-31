@@ -2,7 +2,6 @@
 id: aygsq2zw
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/07-26-selecting-tenth-edition-week-7
 title: Selecting Tenth Edition Week 7
 published: '2006-07-26'
 column_slug: selecting10e

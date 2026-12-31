@@ -2,7 +2,6 @@
 id: 2wehtge7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-07-live-art-with-aleksi-briclot
 title: Live Art with Aleksi Briclot
 published: '2011-07-07'
 column_slug: arcana

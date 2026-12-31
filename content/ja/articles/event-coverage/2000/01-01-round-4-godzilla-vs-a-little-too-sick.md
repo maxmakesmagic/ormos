@@ -2,7 +2,6 @@
 id: jrswppwx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-godzilla-vs-a-little-too-sick
 title: 'Round 4: Godzilla vs. A Little Too Sick'
 published: '2000-01-01'
 column_slug: event-coverage

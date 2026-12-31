@@ -2,7 +2,6 @@
 id: 201xmbt1
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-08-guildmages-then-and-now
 title: Guildmages Then and Now
 published: '2012-11-08'
 column_slug: arcana

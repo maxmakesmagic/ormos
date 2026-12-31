@@ -2,7 +2,6 @@
 id: e4pap0ja
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-12-11'
 column_slug: null

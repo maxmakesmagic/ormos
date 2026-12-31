@@ -2,7 +2,6 @@
 id: k22d812g
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/odyssey-block-team-rochester
 title: Odyssey Block Team Rochester
 published: null
 column_slug: null

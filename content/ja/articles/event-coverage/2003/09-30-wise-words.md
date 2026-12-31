@@ -2,7 +2,6 @@
 id: 1ncbcs9m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-30-wise-words
 title: Wise Words：遠征
 published: '2003-09-30'
 column_slug: event-coverage

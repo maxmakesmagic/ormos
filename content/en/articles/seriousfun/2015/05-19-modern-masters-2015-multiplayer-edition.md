@@ -2,7 +2,6 @@
 id: qe8k4wg5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/05-19-modern-masters-2015-multiplayer-edition
 title: 'Modern Masters 2015: Multiplayer Edition'
 published: '2015-05-19'
 column_slug: seriousfun

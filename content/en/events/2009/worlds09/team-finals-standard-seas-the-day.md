@@ -2,7 +2,6 @@
 id: e1wbx8y0
 kind: event
 lang: en
-path: /en/events/2009/worlds09/team-finals-standard-seas-the-day
 title: 'Team Finals, Standard: Seas the Day'
 published: '2009-11-22'
 column_slug: null

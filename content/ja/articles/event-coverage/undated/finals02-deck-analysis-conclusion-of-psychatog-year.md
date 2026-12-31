@@ -2,7 +2,6 @@
 id: dkynn6c1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/finals02-deck-analysis-conclusion-of-psychatog-year
 title: Finals'02 Deck Analysis - Conclusion of Psychatog Year
 published: null
 column_slug: event-coverage

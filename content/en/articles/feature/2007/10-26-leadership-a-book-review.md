@@ -2,7 +2,6 @@
 id: d94wy4sd
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-26-leadership-a-book-review
 title: 'Leadership: A Book Review'
 published: '2007-10-26'
 column_slug: feature

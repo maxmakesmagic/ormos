@@ -2,7 +2,6 @@
 id: 5qvmfb6m
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/11-03-building-on-a-budget-aggro-control
 title: Building On A Budget - Aggro-Control
 published: '2003-11-03'
 column_slug: buildingonabudget

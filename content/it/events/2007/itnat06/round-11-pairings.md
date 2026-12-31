@@ -2,7 +2,6 @@
 id: 8c09ttam
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

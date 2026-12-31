@@ -2,7 +2,6 @@
 id: zxf2mhc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-las-vegas
 title: 2001 Grand Prix Las Vegas
 published: '2000-01-01'
 column_slug: event-coverage

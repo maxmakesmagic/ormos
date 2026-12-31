@@ -2,7 +2,6 @@
 id: zzcvea5p
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-07-30'
 column_slug: null

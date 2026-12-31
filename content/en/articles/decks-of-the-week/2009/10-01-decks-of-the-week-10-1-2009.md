@@ -2,7 +2,6 @@
 id: 19a704c2
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/10-01-decks-of-the-week-10-1-2009
 title: 'Decks of the Week: 10/1/2009'
 published: '2009-10-01'
 column_slug: decks-of-the-week

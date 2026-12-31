@@ -2,7 +2,6 @@
 id: yqmkgr3y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-1-vs-2
 title: 'Round 1: 佐野文彦 vs. 和賀裕幸'
 published: '2000-01-01'
 column_slug: event-coverage

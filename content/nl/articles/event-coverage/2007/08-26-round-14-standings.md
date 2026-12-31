@@ -2,7 +2,6 @@
 id: y855vzgj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-26-round-14-standings
 title: Round 14 Standings
 published: '2007-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rd4crkvb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-14-standings-by-score
 title: Round 14 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

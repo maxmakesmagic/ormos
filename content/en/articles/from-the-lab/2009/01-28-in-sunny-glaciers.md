@@ -2,7 +2,6 @@
 id: 6vnbx3hq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/01-28-in-sunny-glaciers
 title: In Sunny Glaciers
 published: '2009-01-28'
 column_slug: from-the-lab

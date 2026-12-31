@@ -2,7 +2,6 @@
 id: z0cdsf5t
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-06-05/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-06-05'
 column_slug: null

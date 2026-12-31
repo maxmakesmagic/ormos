@@ -2,7 +2,6 @@
 id: ymek1m4p
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-08-10'
 column_slug: null

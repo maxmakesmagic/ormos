@@ -2,7 +2,6 @@
 id: g3em5c76
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-10-mark-zajdner-vs-jason-simard
 title: 'Round 10: Mark Zajdner vs. Jason Simard'
 published: null
 column_slug: null

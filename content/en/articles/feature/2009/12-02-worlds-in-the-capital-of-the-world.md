@@ -2,7 +2,6 @@
 id: r9dkdxn3
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-02-worlds-in-the-capital-of-the-world
 title: Worlds in the Capital of the World
 published: '2009-12-02'
 column_slug: feature

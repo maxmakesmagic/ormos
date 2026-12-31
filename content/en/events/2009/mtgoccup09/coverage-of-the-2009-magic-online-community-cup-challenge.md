@@ -2,7 +2,6 @@
 id: 7e78saa3
 kind: event
 lang: en
-path: /en/events/2009/mtgoccup09/coverage-of-the-2009-magic-online-community-cup-challenge
 title: Coverage of the 2009 Magic Online Community Cup Challenge
 published: '2009-11-05'
 column_slug: null

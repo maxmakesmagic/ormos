@@ -2,7 +2,6 @@
 id: tv9rcbpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-twelve-dave-hupherys-vs-david-rood
 title: Feature Match Round Twelve - Dave Hupherys vs David Rood
 published: null
 column_slug: event-coverage

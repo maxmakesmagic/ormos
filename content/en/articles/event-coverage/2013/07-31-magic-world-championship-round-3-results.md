@@ -2,7 +2,6 @@
 id: dfg7jv6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-3-results
 title: Magic World Championship Round 3 Results
 published: '2013-07-31'
 column_slug: event-coverage

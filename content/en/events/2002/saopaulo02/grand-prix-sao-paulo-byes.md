@@ -2,7 +2,6 @@
 id: ybs71vk7
 kind: event
 lang: en
-path: /en/events/2002/saopaulo02/grand-prix-sao-paulo-byes
 title: Grand Prix Sao Paulo Byes
 published: null
 column_slug: null

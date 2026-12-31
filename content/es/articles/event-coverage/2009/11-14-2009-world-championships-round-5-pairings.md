@@ -2,7 +2,6 @@
 id: nqjmt6s7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-14-2009-world-championships-round-5-pairings
 title: '2009 World Championships: Round 5 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 55cweysc
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-11-on-the-mirrodin-site-february-5-11-2011
 title: 'On the Mirrodin Site: February 5-11, 2011'
 published: '2011-02-11'
 column_slug: feature

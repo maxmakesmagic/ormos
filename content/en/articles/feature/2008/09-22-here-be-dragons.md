@@ -2,7 +2,6 @@
 id: bq4amfjs
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-22-here-be-dragons
 title: Here Be Dragons!
 published: '2008-09-22'
 column_slug: feature

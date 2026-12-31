@@ -2,7 +2,6 @@
 id: 55g99hpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-final-standings
 title: Final Standings
 published: '2002-06-02'
 column_slug: event-coverage

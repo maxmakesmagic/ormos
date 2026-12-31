@@ -2,7 +2,6 @@
 id: qky5nbzv
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-draft-tech-mirrodin-besieged-with-patrick-chapin
 title: 'Video Draft Tech: Mirrodin Besieged with Patrick Chapin'
 published: '2011-02-11'
 column_slug: null

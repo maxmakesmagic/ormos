@@ -2,7 +2,6 @@
 id: w0rfvpst
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/welcome
 title: Welcome!
 published: null
 column_slug: event-coverage

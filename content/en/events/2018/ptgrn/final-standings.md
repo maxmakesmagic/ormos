@@ -2,7 +2,6 @@
 id: v3zv9wm2
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/final-standings
 title: Final Standings
 published: '2018-11-11'
 column_slug: null

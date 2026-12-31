@@ -2,7 +2,6 @@
 id: f8cafhty
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/11-03-50-50-and-the-perfect-foil
 title: 50/50 and the Perfect Foil
 published: '2011-11-03'
 column_slug: top-decks

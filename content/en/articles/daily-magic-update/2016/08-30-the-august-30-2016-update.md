@@ -2,7 +2,6 @@
 id: 1yyjnyrc
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/08-30-the-august-30-2016-update
 title: The August 30, 2016 Update
 published: '2016-08-30'
 column_slug: daily-magic-update

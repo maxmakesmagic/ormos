@@ -2,7 +2,6 @@
 id: x3tc95rj
 kind: event
 lang: swe
-path: /swe/events/2014/gppor14/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4p6z309m
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-08-dark-ascension-on-ultrapro
 title: Dark Ascension on UltraPro
 published: '2011-12-08'
 column_slug: arcana

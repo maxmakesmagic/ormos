@@ -2,7 +2,6 @@
 id: 49k1r70w
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-05-06'
 column_slug: null

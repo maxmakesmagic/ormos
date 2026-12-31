@@ -2,7 +2,6 @@
 id: jgt9d3g1
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-treehouse-with-brian-kibler
 title: 'Video Deck Tech: Treehouse with Brian Kibler'
 published: '2010-09-04'
 column_slug: null

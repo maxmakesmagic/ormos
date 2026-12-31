@@ -2,7 +2,6 @@
 id: xtg64w0g
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-08-2003-regionals-survey
 title: 2003 Regionals Survey
 published: '2003-05-08'
 column_slug: feature

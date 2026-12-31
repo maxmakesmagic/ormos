@@ -2,7 +2,6 @@
 id: aapn8g02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-03-german-nationals-recap
 title: German Nationals Recap
 published: '2003-06-03'
 column_slug: event-coverage

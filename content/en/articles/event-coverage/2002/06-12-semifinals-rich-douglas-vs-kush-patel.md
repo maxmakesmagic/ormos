@@ -2,7 +2,6 @@
 id: 1c415kee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-semifinals-rich-douglas-vs-kush-patel
 title: 'Semifinals: Rich Douglas vs. Kush Patel'
 published: '2002-06-12'
 column_slug: event-coverage

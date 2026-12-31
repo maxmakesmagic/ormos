@@ -2,7 +2,6 @@
 id: 3z9r5fcj
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-1-standings
 title: Round 1 Standings
 published: '2018-04-24'
 column_slug: null

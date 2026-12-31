@@ -2,7 +2,6 @@
 id: w1yamztf
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-2-standings
 title: Round 2 Standings
 published: '2013-11-30'
 column_slug: event-coverage

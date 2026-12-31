@@ -2,7 +2,6 @@
 id: b3wwtgw1
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/07-22-jace-telepath-unbound
 title: Jace, Telepath Unbound
 published: '2015-07-22'
 column_slug: wallpapers

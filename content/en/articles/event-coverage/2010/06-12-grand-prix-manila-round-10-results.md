@@ -2,7 +2,6 @@
 id: w5d9egs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-12-grand-prix-manila-round-10-results
 title: Grand Prix-Manila Round 10 Results
 published: '2010-06-12'
 column_slug: event-coverage

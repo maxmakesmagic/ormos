@@ -2,7 +2,6 @@
 id: wztkvdrr
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-08-24'
 column_slug: null

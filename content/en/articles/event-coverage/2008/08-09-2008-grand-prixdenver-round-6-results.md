@@ -2,7 +2,6 @@
 id: 8bdwppnj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-6-results
 title: 2008 Grand Prix–Denver Round 6 Results
 published: '2008-08-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bb30em3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-eight-dale-taylor-vs-ken-bearl
 title: Feature Match Round Eight - Dale Taylor vs Ken Bearl
 published: '2000-01-01'
 column_slug: event-coverage

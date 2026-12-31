@@ -2,7 +2,6 @@
 id: e2p34w91
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/06-11-potpaurai
 title: Potpaurai
 published: '2010-06-11'
 column_slug: latestdevelopments

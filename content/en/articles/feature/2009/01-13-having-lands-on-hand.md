@@ -2,7 +2,6 @@
 id: tgpcsddg
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-13-having-lands-on-hand
 title: Having Lands on Hand
 published: '2009-01-13'
 column_slug: feature

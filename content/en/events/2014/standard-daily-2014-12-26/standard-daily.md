@@ -2,7 +2,6 @@
 id: tt4k4q9b
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-12-26/standard-daily
 title: Standard Daily
 published: '2014-12-26'
 column_slug: null

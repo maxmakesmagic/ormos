@@ -2,7 +2,6 @@
 id: t4bb3hfa
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2001-grand-prix-yokohama
 title: 2001 Grand Prix Yokohama
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q23mxd7r
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-8-results
 title: Round 8 Results
 published: '2010-09-03'
 column_slug: null

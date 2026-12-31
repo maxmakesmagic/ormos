@@ -2,7 +2,6 @@
 id: 0g7h2ezb
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-07-27'
 column_slug: null

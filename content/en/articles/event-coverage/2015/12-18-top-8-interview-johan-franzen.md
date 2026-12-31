@@ -2,7 +2,6 @@
 id: 64e1402j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-interview-johan-franzen
 title: Top 8 Interview - Johan Franzen
 published: '2015-12-18'
 column_slug: event-coverage

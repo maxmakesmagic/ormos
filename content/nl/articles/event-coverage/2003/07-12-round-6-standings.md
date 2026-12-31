@@ -2,7 +2,6 @@
 id: 1gnq54cm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-12-round-6-standings
 title: Round 6 Standings
 published: '2003-07-12'
 column_slug: event-coverage

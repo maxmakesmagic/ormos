@@ -2,7 +2,6 @@
 id: 2zdgetdn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-15-the-art-of-making-friends-in-multiplayer
 title: The Art of Making Friends in Multiplayer
 published: '2014-10-15'
 column_slug: arcana

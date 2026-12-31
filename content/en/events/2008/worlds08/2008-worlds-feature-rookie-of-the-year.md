@@ -2,7 +2,6 @@
 id: fyrhwm3h
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-rookie-of-the-year
 title: '2008 Worlds Feature: Rookie of the Year'
 published: null
 column_slug: null

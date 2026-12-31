@@ -2,7 +2,6 @@
 id: p1rnp1a5
 kind: event
 lang: en
-path: /en/events/2012/tpc12/decklists-magic-2013-pod-2
 title: 'Decklists: Magic 2013, Pod 2'
 published: '2012-08-30'
 column_slug: null

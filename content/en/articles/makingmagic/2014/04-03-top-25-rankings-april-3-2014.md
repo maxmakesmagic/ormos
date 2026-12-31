@@ -2,7 +2,6 @@
 id: hzzn38ta
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-03-top-25-rankings-april-3-2014
 title: 'Top 25 Rankings: April 3, 2014'
 published: '2014-04-03'
 column_slug: makingmagic

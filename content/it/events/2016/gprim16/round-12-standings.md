@@ -2,7 +2,6 @@
 id: 5mpx35gc
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-08-14'
 column_slug: null

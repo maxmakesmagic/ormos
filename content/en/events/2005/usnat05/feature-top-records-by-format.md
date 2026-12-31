@@ -2,7 +2,6 @@
 id: ftbjjetn
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-top-records-by-format
 title: 'Feature: Top Records by Format'
 published: null
 column_slug: null

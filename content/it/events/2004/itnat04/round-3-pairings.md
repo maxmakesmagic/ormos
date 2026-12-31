@@ -2,7 +2,6 @@
 id: q60d5nr7
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

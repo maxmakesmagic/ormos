@@ -2,7 +2,6 @@
 id: cr5cynsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-7-yellow-pairings
 title: Grand Prix Philadelphia Round 7 Yellow Pairings
 published: '2012-10-27'
 column_slug: event-coverage

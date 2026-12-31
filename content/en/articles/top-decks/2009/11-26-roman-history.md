@@ -2,7 +2,6 @@
 id: c3vgnzmx
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/11-26-roman-history
 title: Roman History
 published: '2009-11-26'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: jkwmx92d
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/02-17-getting-it-right-2
 title: Getting it Right
 published: '2004-02-17'
 column_slug: inside-magic-online

@@ -2,7 +2,6 @@
 id: a7tkbvpj
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2013/05-06-draft-simulator-5-6-2013
 title: 'Draft Simulator: 5/6/2013'
 published: '2013-05-06'
 column_slug: draft-simulator

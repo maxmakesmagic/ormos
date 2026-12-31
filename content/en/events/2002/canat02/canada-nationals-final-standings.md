@@ -2,7 +2,6 @@
 id: 525qwrfm
 kind: event
 lang: en
-path: /en/events/2002/canat02/canada-nationals-final-standings
 title: Canada Nationals Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4qvb4stf
 kind: event
 lang: dan
-path: /dan/events/2007/gpday07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

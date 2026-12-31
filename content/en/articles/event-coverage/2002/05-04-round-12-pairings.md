@@ -2,7 +2,6 @@
 id: 7y76nhp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-12-pairings
 title: Round 12 Pairings
 published: '2002-05-04'
 column_slug: event-coverage

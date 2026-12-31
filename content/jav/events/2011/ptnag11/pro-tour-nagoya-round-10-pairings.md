@@ -2,7 +2,6 @@
 id: 74z5ps39
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-10-pairings
 title: Pro Tour Nagoya Round 10 Pairings
 published: '2011-06-11'
 column_slug: null

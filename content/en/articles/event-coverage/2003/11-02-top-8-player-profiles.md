@@ -2,7 +2,6 @@
 id: 96f1r2ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2003-11-02'
 column_slug: event-coverage

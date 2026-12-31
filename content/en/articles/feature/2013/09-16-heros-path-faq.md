@@ -2,7 +2,6 @@
 id: epbnr4sm
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-16-heros-path-faq
 title: Hero's Path FAQ
 published: '2013-09-16'
 column_slug: feature

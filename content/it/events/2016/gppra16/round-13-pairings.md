@@ -2,7 +2,6 @@
 id: ers73g1a
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-06-12'
 column_slug: null

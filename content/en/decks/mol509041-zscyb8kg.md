@@ -2,7 +2,6 @@
 id: zscyb8kg
 kind: deck
 lang: en
-path: /en/decks/mol509041-zscyb8kg
 title: Magic Online Premier Event Top 8 Decklists (mol509041)
 published: null
 event_code: null

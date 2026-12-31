@@ -2,7 +2,6 @@
 id: tzg6tkra
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-24-july-through-september-fnm-promo-update
 title: July Through September FNM Promo Update
 published: '2016-06-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a80961qf
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ak1kj9vz
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-quarterfinal-1-huang-hao-shan-vs-wei-yifan
 title: QUARTERFINAL 1 - HUANG HAO-SHAN VS. WEI YIFAN
 published: '2014-03-02'
 column_slug: feature

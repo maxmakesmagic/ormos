@@ -2,7 +2,6 @@
 id: hrdrbg2b
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-10-honest-battles
 title: 'Round 10: Honest Battles'
 published: '2013-08-01'
 column_slug: feature

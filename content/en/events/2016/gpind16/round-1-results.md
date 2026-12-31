@@ -2,7 +2,6 @@
 id: x3441hbj
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-08-27'
 column_slug: null

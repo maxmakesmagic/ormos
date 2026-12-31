@@ -2,7 +2,6 @@
 id: 1c67fxse
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-16-round-11-standings
 title: Round 11 Standings
 published: '2018-05-16'
 column_slug: event-coverage

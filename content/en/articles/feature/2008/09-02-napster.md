@@ -2,7 +2,6 @@
 id: z6kghtcq
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-02-napster
 title: Napster
 published: '2008-09-02'
 column_slug: feature

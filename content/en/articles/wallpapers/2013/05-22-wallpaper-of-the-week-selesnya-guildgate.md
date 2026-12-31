@@ -2,7 +2,6 @@
 id: 08pe1vfp
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/05-22-wallpaper-of-the-week-selesnya-guildgate
 title: 'Wallpaper of the Week: Selesnya Guildgate'
 published: '2013-05-22'
 column_slug: wallpapers

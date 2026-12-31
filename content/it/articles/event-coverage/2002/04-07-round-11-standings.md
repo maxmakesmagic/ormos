@@ -2,7 +2,6 @@
 id: ysq0df60
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-11-standings
 title: Round 11 Standings
 published: '2002-04-07'
 column_slug: event-coverage

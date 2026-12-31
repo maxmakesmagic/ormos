@@ -2,7 +2,6 @@
 id: zx6pdq0k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/05-18-golden-oldies
 title: Golden Oldies
 published: '2009-05-18'
 column_slug: makingmagic

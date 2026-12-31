@@ -2,7 +2,6 @@
 id: ps845w62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-katsuhiro-mori-vs-tadayoshi-komiya
 title: 'Round 5 Feature Match: Katsuhiro Mori vs. Tadayoshi Komiya'
 published: '2000-01-01'
 column_slug: event-coverage

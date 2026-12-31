@@ -2,7 +2,6 @@
 id: rhj1y35f
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-26-grand-prix-updates-for-2018-promos-schedules-and-the-day-two-cut
 title: 'Grand Prix Updates for 2018: Promos, Schedules, and the Day Two Cut'
 published: '2017-10-26'
 column_slug: organized-play

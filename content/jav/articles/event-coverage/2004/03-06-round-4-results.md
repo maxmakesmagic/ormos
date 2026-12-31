@@ -2,7 +2,6 @@
 id: dzn9vkzr
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-06-round-4-results
 title: Round 4 Results
 published: '2004-03-06'
 column_slug: event-coverage

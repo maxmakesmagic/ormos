@@ -2,7 +2,6 @@
 id: fdtym9vp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2000/01-01-grand-prix-cologne-player-list
 title: Grand Prix Cologne Player List
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ydp6hk91
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-19-round-1-results
 title: Round 1 Results
 published: '2007-05-19'
 column_slug: event-coverage

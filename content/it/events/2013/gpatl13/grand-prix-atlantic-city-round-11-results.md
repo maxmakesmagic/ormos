@@ -2,7 +2,6 @@
 id: frba7asv
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-11-results
 title: Grand Prix Atlantic City Round 11 Results
 published: '2013-01-13'
 column_slug: null

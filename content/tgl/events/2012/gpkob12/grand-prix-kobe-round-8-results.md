@@ -2,7 +2,6 @@
 id: b8sgvgpm
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-8-results
 title: Grand Prix Kobe Round 8 Results
 published: '2012-02-18'
 column_slug: null

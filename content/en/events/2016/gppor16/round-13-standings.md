@@ -2,7 +2,6 @@
 id: g163bsby
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-08-09'
 column_slug: null

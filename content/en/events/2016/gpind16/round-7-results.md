@@ -2,7 +2,6 @@
 id: f0pm7dsv
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02w9h7e6
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-07-31'
 column_slug: null

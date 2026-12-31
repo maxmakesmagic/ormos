@@ -2,7 +2,6 @@
 id: garrytgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-01-pro-tourcharleston-qualifying-season-top-4-decklists
 title: 'Pro Tour–Charleston Qualifying Season: Top 4 Decklists'
 published: '2006-05-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9pp07dwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gerry-t-rocks-denver-2
 title: Gerry T Rocks Denver!
 published: null
 column_slug: event-coverage

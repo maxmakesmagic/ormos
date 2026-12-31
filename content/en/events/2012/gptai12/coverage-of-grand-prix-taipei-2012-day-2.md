@@ -2,7 +2,6 @@
 id: 8rctsx7m
 kind: event
 lang: en
-path: /en/events/2012/gptai12/coverage-of-grand-prix-taipei-2012-day-2
 title: Coverage of Grand Prix Taipei 2012 Day 2
 published: '2012-11-25'
 column_slug: null

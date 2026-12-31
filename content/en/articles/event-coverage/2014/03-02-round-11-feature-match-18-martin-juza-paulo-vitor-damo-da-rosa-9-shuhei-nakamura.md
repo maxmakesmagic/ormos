@@ -2,7 +2,6 @@
 id: pqvewbaa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-round-11-feature-match-18-martin-juza-paulo-vitor-damo-da-rosa-9-shuhei-nakamura
 title: Round 11 Feature Match – (18) Martin Jůza, Paulo Vitor Damo da Rosa, (9) Shuhei
   Nakamura vs. Ori Horev, Boaz Havron, Yaniv Perry
 published: '2014-03-02'

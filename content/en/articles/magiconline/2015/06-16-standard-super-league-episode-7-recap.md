@@ -2,7 +2,6 @@
 id: 1esxks3g
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-16-standard-super-league-episode-7-recap
 title: Standard Super League Episode 7 Recap
 published: '2015-06-16'
 column_slug: magiconline

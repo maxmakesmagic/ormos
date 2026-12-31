@@ -2,7 +2,6 @@
 id: skbpsfmd
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-09-10'
 column_slug: null

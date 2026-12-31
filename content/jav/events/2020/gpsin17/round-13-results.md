@@ -2,7 +2,6 @@
 id: h326xpjx
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-12-17'
 column_slug: null

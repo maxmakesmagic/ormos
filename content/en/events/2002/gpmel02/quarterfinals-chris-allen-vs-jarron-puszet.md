@@ -2,7 +2,6 @@
 id: b21dzkja
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/quarterfinals-chris-allen-vs-jarron-puszet
 title: 'Quarterfinals: Chris Allen vs. Jarron Puszet'
 published: null
 column_slug: null

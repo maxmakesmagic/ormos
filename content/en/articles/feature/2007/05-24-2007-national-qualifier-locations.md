@@ -2,7 +2,6 @@
 id: ahpsrew8
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-24-2007-national-qualifier-locations
 title: 2007 National Qualifier Locations
 published: '2007-05-24'
 column_slug: feature

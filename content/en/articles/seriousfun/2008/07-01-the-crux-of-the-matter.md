@@ -2,7 +2,6 @@
 id: mgjyk1sj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/07-01-the-crux-of-the-matter
 title: The Crux of the Matter
 published: '2008-07-01'
 column_slug: seriousfun

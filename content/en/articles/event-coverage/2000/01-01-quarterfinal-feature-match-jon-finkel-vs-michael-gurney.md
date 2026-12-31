@@ -2,7 +2,6 @@
 id: parh8074
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-jon-finkel-vs-michael-gurney
 title: 'Quarterfinal Feature Match: Jon Finkel vs. Michael Gurney'
 published: '2000-01-01'
 column_slug: event-coverage

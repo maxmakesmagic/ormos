@@ -2,7 +2,6 @@
 id: b70x4nbj
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/quarterfinals-sam-gomersall-vs-kai-budde
 title: 'Quarterfinals: Sam Gomersall vs. Kai Budde'
 published: null
 column_slug: null

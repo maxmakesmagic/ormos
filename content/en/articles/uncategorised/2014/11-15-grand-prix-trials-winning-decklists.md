@@ -2,7 +2,6 @@
 id: tmdw16ca
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/11-15-grand-prix-trials-winning-decklists
 title: GRAND PRIX TRIALS WINNING DECKLISTS
 published: '2014-11-15'
 column_slug: uncategorised

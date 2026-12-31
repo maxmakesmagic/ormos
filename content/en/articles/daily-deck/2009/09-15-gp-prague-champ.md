@@ -2,7 +2,6 @@
 id: r4q6brz5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-15-gp-prague-champ
 title: GP-Prague Champ
 published: '2009-09-15'
 column_slug: daily-deck

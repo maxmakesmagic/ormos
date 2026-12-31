@@ -2,7 +2,6 @@
 id: 7nx9npd4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/05-25-grand-prix-guadalajara-round-5-results
 title: Grand Prix Guadalajara Round 5 Results
 published: '2013-05-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x0debn98
 kind: event
 lang: en
-path: /en/events/2012/tpc12/an-intro-to-the-cube
 title: An Intro to the Cube
 published: '2012-08-28'
 column_slug: null

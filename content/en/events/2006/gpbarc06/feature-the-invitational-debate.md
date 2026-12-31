@@ -2,7 +2,6 @@
 id: 36kag92z
 kind: event
 lang: en
-path: /en/events/2006/gpbarc06/feature-the-invitational-debate
 title: 'Feature: The Invitational Debate'
 published: null
 column_slug: null

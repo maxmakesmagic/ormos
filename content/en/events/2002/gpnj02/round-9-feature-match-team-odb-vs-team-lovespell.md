@@ -2,7 +2,6 @@
 id: 6szw7jry
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-9-feature-match-team-odb-vs-team-lovespell
 title: 'Round 9 Feature Match: Team ODB vs Team Lovespell'
 published: null
 column_slug: null

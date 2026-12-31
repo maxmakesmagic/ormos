@@ -2,7 +2,6 @@
 id: jrddw08h
 kind: deck
 lang: en
-path: /en/decks/mol104612-jrddw08h
 title: Magic Online Premier Event Top 8 Decklists (mol104612)
 published: null
 event_code: null

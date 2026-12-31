@@ -2,7 +2,6 @@
 id: k2sfk2g2
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judge-points-pro-tour-chicago-2003
 title: 'JUDGE POINTS: Pro Tour Chicago 2003'
 published: '2015-12-07'
 column_slug: feature

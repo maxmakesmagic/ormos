@@ -2,7 +2,6 @@
 id: ktkd9cek
 kind: article
 lang: ru
-path: /ru/articles/how-to-build/2017/02-22-ktkd9cek
 title: Как собрать агро-колоду
 published: '2017-02-22'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: 03t8etw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-semifinals-mitch-towner-vs-kyle-goodman
 title: 'Semifinals: Mitch Towner vs. Kyle Goodman'
 published: '2003-06-29'
 column_slug: event-coverage

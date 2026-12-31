@@ -2,7 +2,6 @@
 id: ys0r2ka3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-08-grand-prix-las-vegas-coverage
 title: Grand Prix Las Vegas Coverage
 published: '2001-12-08'
 column_slug: event-coverage

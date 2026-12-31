@@ -2,7 +2,6 @@
 id: jwz3be9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-16-team-standings
 title: Round 16 Team Standings
 published: '2005-12-01'
 column_slug: event-coverage

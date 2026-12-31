@@ -2,7 +2,6 @@
 id: kwcbw3sm
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-19-war-of-the-spark-magic-online-edition
 title: 'War of the Spark: Magic Online Edition'
 published: '2019-04-19'
 column_slug: magiconline

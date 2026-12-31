@@ -2,7 +2,6 @@
 id: 03qyny6q
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-4-standings
 title: Grand Prix Denver Round 4 Standings
 published: '2013-01-05'
 column_slug: null

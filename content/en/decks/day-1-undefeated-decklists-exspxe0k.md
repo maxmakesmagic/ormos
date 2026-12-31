@@ -2,7 +2,6 @@
 id: exspxe0k
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-exspxe0k
 title: Day 1 Undefeated Decklists
 published: 2015-06-21
 event_code: null

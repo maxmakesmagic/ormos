@@ -2,7 +2,6 @@
 id: h6ryp375
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-30'
 column_slug: null

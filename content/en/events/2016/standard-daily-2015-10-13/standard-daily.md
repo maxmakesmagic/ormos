@@ -2,7 +2,6 @@
 id: bxn7a46e
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2015-10-13/standard-daily
 title: Standard Daily
 published: '2015-10-13'
 column_slug: null

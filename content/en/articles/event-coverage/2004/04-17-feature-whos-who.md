@@ -2,7 +2,6 @@
 id: x3tjv2xs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-feature-whos-who
 title: 'Feature: Who''s Who'
 published: '2004-04-17'
 column_slug: event-coverage

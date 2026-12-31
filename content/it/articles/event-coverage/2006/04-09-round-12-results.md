@@ -2,7 +2,6 @@
 id: 829skyrg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-12-results
 title: Round 12 Results
 published: '2006-04-09'
 column_slug: event-coverage

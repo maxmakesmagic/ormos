@@ -2,7 +2,6 @@
 id: 3xpf2h5b
 kind: event
 lang: en
-path: /en/events/2003/gpams03/2003-grand-prix-amsterdam-photo-coverage
 title: 2003 Grand Prix Amsterdam Photo Coverage
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: faa2h8k4
 kind: event
 lang: de
-path: /de/events/2017/gppho17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-10-28'
 column_slug: null

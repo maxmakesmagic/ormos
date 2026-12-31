@@ -2,7 +2,6 @@
 id: ajbchck9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-deck-lists-top-4-national-teams
 title: 'Deck Lists: Top 4 National Teams'
 published: '2009-11-21'
 column_slug: event-coverage

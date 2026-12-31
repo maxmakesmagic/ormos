@@ -2,7 +2,6 @@
 id: bpncq1pp
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-07-the-june-7-2016-update
 title: The June 7, 2016 update
 published: '2016-06-07'
 column_slug: daily-magic-update

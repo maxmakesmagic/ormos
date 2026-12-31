@@ -2,7 +2,6 @@
 id: 8khnexgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-7-the-frenchman-and-the-englishman
 title: 'Round 7: The Frenchman and the Englishman'
 published: '2006-10-20'
 column_slug: event-coverage

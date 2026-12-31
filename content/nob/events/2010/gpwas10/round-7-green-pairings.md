@@ -2,7 +2,6 @@
 id: 6k4mnjer
 kind: event
 lang: nob
-path: /nob/events/2010/gpwas10/round-7-green-pairings
 title: Round 7 Green Pairings
 published: '2010-05-22'
 column_slug: null

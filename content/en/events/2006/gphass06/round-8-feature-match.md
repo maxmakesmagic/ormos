@@ -2,7 +2,6 @@
 id: 6a9v5ht7
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-8-feature-match
 title: 'Round 8 Feature Match:'
 published: null
 column_slug: null

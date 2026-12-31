@@ -2,7 +2,6 @@
 id: xvagfb41
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-2004-grand-prix-bochum-county-breakdown
 title: 2004 Grand Prix Bochum County Breakdown
 published: '2004-04-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cbr71y18
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-18-tezzeret-combo
 title: Tezzeret Combo
 published: '2011-07-18'
 column_slug: daily-deck

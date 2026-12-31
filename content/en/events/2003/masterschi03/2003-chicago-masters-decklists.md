@@ -2,7 +2,6 @@
 id: 25gpb0hq
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/2003-chicago-masters-decklists
 title: 2003 Chicago Masters Decklists
 published: null
 column_slug: null

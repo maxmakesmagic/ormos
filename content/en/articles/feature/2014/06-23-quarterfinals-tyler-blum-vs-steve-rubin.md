@@ -2,7 +2,6 @@
 id: krzg5rtp
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-23-quarterfinals-tyler-blum-vs-steve-rubin
 title: 'Quarterfinals: Tyler Blum vs. Steve Rubin'
 published: '2014-06-23'
 column_slug: feature

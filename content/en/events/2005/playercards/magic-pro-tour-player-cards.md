@@ -2,7 +2,6 @@
 id: 5a88edcf
 kind: event
 lang: en
-path: /en/events/2005/playercards/magic-pro-tour-player-cards
 title: Magic Pro Tour Player Cards
 published: null
 column_slug: null

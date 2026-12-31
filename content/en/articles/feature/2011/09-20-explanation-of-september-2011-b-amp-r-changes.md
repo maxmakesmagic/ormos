@@ -2,7 +2,6 @@
 id: s7p5kzmx
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-20-explanation-of-september-2011-b-amp-r-changes
 title: Explanation of September 2011 B&amp;R Changes
 published: '2011-09-20'
 column_slug: feature

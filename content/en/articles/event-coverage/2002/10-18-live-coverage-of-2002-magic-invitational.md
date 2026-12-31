@@ -2,7 +2,6 @@
 id: 3pexkttg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-live-coverage-of-2002-magic-invitational
 title: Live Coverage of 2002 Magic Invitational
 published: '2002-10-18'
 column_slug: event-coverage

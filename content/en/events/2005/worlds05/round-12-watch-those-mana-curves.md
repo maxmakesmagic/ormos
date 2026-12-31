@@ -2,7 +2,6 @@
 id: 025v6mvb
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-12-watch-those-mana-curves
 title: 'Round 12: Watch Those Mana Curves'
 published: null
 column_slug: null

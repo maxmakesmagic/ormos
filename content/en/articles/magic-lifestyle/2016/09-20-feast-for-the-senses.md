@@ -2,7 +2,6 @@
 id: yja941qh
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/09-20-feast-for-the-senses
 title: Feast for the Senses
 published: '2016-09-20'
 column_slug: magic-lifestyle

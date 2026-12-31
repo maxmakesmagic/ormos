@@ -2,7 +2,6 @@
 id: q8cvbzss
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-11-11'
 column_slug: null

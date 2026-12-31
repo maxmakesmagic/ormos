@@ -2,7 +2,6 @@
 id: hcjj4x1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-ben-rubin-vs-jon-finkel
 title: 'Semifinal Feature Match: Ben Rubin vs. Jon Finkel'
 published: '2000-01-01'
 column_slug: event-coverage

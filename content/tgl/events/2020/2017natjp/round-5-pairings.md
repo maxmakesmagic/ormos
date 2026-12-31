@@ -2,7 +2,6 @@
 id: a715c4bc
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-09-09'
 column_slug: null

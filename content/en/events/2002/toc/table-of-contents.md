@@ -2,7 +2,6 @@
 id: 8j5j45tf
 kind: event
 lang: en
-path: /en/events/2002/toc/table-of-contents
 title: Table of Contents
 published: null
 column_slug: null

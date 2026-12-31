@@ -2,7 +2,6 @@
 id: 347z3z2b
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-27-designing-the-magic-the-gathering-fallout-commander-decks
 title: 'Designing the Magic: The Gathering® – Fallout® Commander Decks'
 published: '2024-02-27'
 column_slug: feature

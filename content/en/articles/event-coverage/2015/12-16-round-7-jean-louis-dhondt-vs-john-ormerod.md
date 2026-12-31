@@ -2,7 +2,6 @@
 id: j2gdv82n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-jean-louis-dhondt-vs-john-ormerod
 title: 'Round 7: Jean-Louis D''Hondt vs. John Ormerod'
 published: '2015-12-16'
 column_slug: event-coverage

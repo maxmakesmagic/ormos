@@ -2,7 +2,6 @@
 id: a8j63sb3
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/results-round-4
 title: Results Round 4
 published: '2008-09-13'
 column_slug: null

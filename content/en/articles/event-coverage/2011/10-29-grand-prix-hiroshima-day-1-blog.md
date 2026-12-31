@@ -2,7 +2,6 @@
 id: 4c5pna02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-29-grand-prix-hiroshima-day-1-blog
 title: Grand Prix Hiroshima Day 1 Blog
 published: '2011-10-29'
 column_slug: event-coverage

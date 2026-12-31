@@ -2,7 +2,6 @@
 id: 2p8fdepd
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-08-06'
 column_slug: null

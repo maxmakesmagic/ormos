@@ -2,7 +2,6 @@
 id: 7gehe1k6
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-2-pairings
 title: Round 2 Pairings
 published: '2015-10-24'
 column_slug: null

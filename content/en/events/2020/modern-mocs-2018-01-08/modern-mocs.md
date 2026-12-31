@@ -2,7 +2,6 @@
 id: e3f2cpp6
 kind: event
 lang: en
-path: /en/events/2020/modern-mocs-2018-01-08/modern-mocs
 title: Modern MOCS
 published: '2018-01-08'
 column_slug: null

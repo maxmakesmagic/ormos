@@ -2,7 +2,6 @@
 id: 124hsk1h
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-27-pt-honolulu-giveaway-winner
 title: PT Honolulu Giveaway Winner
 published: '2006-02-27'
 column_slug: arcana

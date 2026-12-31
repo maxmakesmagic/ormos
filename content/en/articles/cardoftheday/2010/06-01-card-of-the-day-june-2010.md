@@ -2,7 +2,6 @@
 id: j4sd955p
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2010/06-01-card-of-the-day-june-2010
 title: Card of the Day - June, 2010
 published: '2010-06-01'
 column_slug: cardoftheday

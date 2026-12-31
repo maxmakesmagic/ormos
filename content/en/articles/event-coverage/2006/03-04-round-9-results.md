@@ -2,7 +2,6 @@
 id: epjsy6pf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-9-results
 title: 'Round 9: Results'
 published: '2006-03-04'
 column_slug: event-coverage

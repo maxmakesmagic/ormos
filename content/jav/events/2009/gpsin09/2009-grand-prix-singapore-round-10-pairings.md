@@ -2,7 +2,6 @@
 id: 9x12a010
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-10-pairings
 title: '2009 Grand Prix Singapore: Round 10 Pairings'
 published: '2009-03-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g33kyw5y
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-10-prodigy-vs-ubermenschen
 title: 'Round 10: Prodigy vs. Ubermenschen'
 published: null
 column_slug: null

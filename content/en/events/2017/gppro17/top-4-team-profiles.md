@@ -2,7 +2,6 @@
 id: 0683qhch
 kind: event
 lang: en
-path: /en/events/2017/gppro17/top-4-team-profiles
 title: Top 4 Team Profiles
 published: '2017-10-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5h5wgc84
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-day-2-player-list
 title: 'Grand Prix–Houston: Day 2 Player List'
 published: '2010-04-03'
 column_slug: null

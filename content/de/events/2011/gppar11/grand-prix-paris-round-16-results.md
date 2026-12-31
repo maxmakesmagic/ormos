@@ -2,7 +2,6 @@
 id: d28gfc68
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-16-results
 title: Grand Prix Paris Round 16 Results
 published: '2011-02-13'
 column_slug: null

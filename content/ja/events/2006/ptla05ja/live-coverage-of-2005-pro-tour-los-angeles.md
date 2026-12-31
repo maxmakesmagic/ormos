@@ -2,7 +2,6 @@
 id: sqkez225
 kind: event
 lang: ja
-path: /ja/events/2006/ptla05ja/live-coverage-of-2005-pro-tour-los-angeles
 title: Live Coverage of 2005 Pro Tour Los Angeles
 published: null
 column_slug: null

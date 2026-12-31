@@ -2,7 +2,6 @@
 id: ee02cgf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-quarterfinals-yujian-zhou-vs-edsel-alvarez
 title: 'Quarterfinals: Yujian Zhou vs. Edsel Alvarez'
 published: '2002-03-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3gdxm94g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/01-20-hooked-on-a-feeling
 title: Hooked on a Feeling
 published: '2012-01-20'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 94qzx06q
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/first-draft-pick-jon-finkel
 title: First Draft Pick ：Jon Finkel
 published: null
 column_slug: event-coverage

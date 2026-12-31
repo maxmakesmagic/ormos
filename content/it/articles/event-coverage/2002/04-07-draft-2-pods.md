@@ -2,7 +2,6 @@
 id: dbmgv313
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-draft-2-pods
 title: Draft 2 Pods
 published: '2002-04-07'
 column_slug: event-coverage

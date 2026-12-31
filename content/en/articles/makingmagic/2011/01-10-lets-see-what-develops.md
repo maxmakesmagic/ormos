@@ -2,7 +2,6 @@
 id: 6yzwkayh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/01-10-lets-see-what-develops
 title: Let's See What Develops
 published: '2011-01-10'
 column_slug: makingmagic

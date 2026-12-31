@@ -2,7 +2,6 @@
 id: ahrh2fk7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-interview-noah-boeken
 title: Top 8 Interview - Noah Boeken
 published: '2015-12-18'
 column_slug: event-coverage

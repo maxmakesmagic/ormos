@@ -2,7 +2,6 @@
 id: sqedf433
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/01-25-decks-of-the-week-1-25-2013
 title: 'Decks of the Week: 1/25/2013'
 published: '2013-01-25'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: cq58exhz
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-27-the-january-27-2017-update
 title: The January 27, 2017 Update
 published: '2017-01-27'
 column_slug: daily-magic-update

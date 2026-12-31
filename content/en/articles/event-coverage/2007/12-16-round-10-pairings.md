@@ -2,7 +2,6 @@
 id: vv4m3mmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-16-round-10-pairings
 title: Round 10 Pairings
 published: '2007-12-16'
 column_slug: event-coverage

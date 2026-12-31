@@ -2,7 +2,6 @@
 id: 4cn2zf9c
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-10-lorwyn-lore
 title: Lorwyn Lore
 published: '2007-09-10'
 column_slug: feature

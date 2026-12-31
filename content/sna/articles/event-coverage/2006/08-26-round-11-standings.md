@@ -2,7 +2,6 @@
 id: 1d26q1wq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-26-round-11-standings
 title: Round 11 Standings
 published: '2006-08-26'
 column_slug: event-coverage

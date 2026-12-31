@@ -2,7 +2,6 @@
 id: vph8mwd7
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2021-03-25/standard-league
 title: Standard League
 published: '2021-03-25'
 column_slug: null

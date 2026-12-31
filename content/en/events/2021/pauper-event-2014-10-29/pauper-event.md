@@ -2,7 +2,6 @@
 id: 7kzdaqym
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-10-29/pauper-event
 title: Pauper Event
 published: '2014-10-29'
 column_slug: null

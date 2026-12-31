@@ -2,7 +2,6 @@
 id: qdgcqtd9
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-13-standings
 title: Round 13 Standings
 published: '2019-01-03'
 column_slug: null

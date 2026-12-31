@@ -2,7 +2,6 @@
 id: 8z02434d
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-4-standings
 title: Pro Tour–Berlin Round 4 Standings
 published: null
 column_slug: null

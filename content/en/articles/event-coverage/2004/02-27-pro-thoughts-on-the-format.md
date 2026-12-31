@@ -2,7 +2,6 @@
 id: xmdrd5tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-pro-thoughts-on-the-format
 title: Pro Thoughts on the Format
 published: '2004-02-27'
 column_slug: event-coverage

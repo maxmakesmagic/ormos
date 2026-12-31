@@ -2,7 +2,6 @@
 id: t1nqttea
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-7-standings
 title: Grand Prix Moscow 2014 Coverage Round 7 Standings
 published: '2014-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: az42ffps
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2015-08-01'
 column_slug: null

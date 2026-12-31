@@ -2,7 +2,6 @@
 id: 905jrscn
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-4-pairings
 title: Grand Prix Indianapolis Round 4 Pairings
 published: '2012-03-10'
 column_slug: null

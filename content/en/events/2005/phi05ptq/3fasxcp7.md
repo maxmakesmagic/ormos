@@ -2,7 +2,6 @@
 id: 3fasxcp7
 kind: event
 lang: en
-path: /en/events/2005/phi05ptq/3fasxcp7
 title: Untitled document
 published: null
 column_slug: null

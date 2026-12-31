@@ -2,7 +2,6 @@
 id: 0venx2yj
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

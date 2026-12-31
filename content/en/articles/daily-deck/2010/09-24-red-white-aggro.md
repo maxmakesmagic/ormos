@@ -2,7 +2,6 @@
 id: wnnhb3af
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-24-red-white-aggro
 title: Red-White Aggro
 published: '2010-09-24'
 column_slug: daily-deck

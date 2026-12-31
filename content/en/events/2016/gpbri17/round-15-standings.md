@@ -2,7 +2,6 @@
 id: qfqjyfsg
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-02-19'
 column_slug: null

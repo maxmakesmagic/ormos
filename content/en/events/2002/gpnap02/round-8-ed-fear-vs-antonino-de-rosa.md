@@ -2,7 +2,6 @@
 id: bysw00r8
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-8-ed-fear-vs-antonino-de-rosa
 title: 'Round 8: Ed Fear vs. Antonino De Rosa'
 published: null
 column_slug: null

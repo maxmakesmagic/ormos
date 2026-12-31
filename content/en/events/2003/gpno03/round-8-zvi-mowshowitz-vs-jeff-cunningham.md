@@ -2,7 +2,6 @@
 id: bdy5kswf
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-8-zvi-mowshowitz-vs-jeff-cunningham
 title: 'Round 8: Zvi Mowshowitz vs. Jeff Cunningham'
 published: null
 column_slug: null

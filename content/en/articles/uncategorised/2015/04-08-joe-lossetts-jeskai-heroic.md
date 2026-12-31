@@ -2,7 +2,6 @@
 id: dr3fkwjx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/04-08-joe-lossetts-jeskai-heroic
 title: Joe Lossett's Jeskai Heroic
 published: '2015-04-08'
 column_slug: uncategorised

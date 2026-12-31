@@ -2,7 +2,6 @@
 id: 51b7wdeg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-10-goblins
 title: Goblins
 published: '2011-03-10'
 column_slug: daily-deck

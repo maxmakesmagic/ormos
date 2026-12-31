@@ -2,7 +2,6 @@
 id: hg76k3gs
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-10-pairings
 title: Grand Prix-Florence Round 10 Pairings
 published: '2010-11-28'
 column_slug: null

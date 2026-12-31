@@ -2,7 +2,6 @@
 id: baxxnm06
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events
 title: PRO TOUR KHANS OF TARKIR - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

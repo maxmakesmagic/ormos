@@ -2,7 +2,6 @@
 id: 0z1t3qtc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-grand-prix-manchester-2014-coverage-round-13-results
 title: Grand Prix Manchester 2014 Coverage Round 13 Results
 published: '2014-06-01'
 column_slug: event-coverage

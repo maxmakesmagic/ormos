@@ -2,7 +2,6 @@
 id: t5343n3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-deck-tech-black-white-tokens-with-rob-dougherty
 title: 'Video Deck Tech: Black-White Tokens with Rob Dougherty'
 published: '2012-02-10'
 column_slug: event-coverage

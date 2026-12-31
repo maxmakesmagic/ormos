@@ -2,7 +2,6 @@
 id: a7azz29y
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-30-final-every-angle-covered
 title: 'FINAL: EVERY ANGLE COVERED'
 published: '2014-03-30'
 column_slug: magiconline

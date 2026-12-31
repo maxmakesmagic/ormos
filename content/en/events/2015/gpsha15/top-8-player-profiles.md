@@ -2,7 +2,6 @@
 id: 232arn8g
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-05-17'
 column_slug: null

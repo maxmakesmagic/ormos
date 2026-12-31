@@ -2,7 +2,6 @@
 id: 26epc1b2
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-time-spiral-theme-decks
 title: Time Spiral Theme Decks
 published: '2008-08-18'
 column_slug: feature

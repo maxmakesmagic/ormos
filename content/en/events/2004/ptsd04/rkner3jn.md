@@ -2,7 +2,6 @@
 id: rkner3jn
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/rkner3jn
 title: Untitled document
 published: null
 column_slug: null

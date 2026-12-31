@@ -2,7 +2,6 @@
 id: qe7qxe83
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-28-round-8-green-pairings
 title: Round 8 Green Pairings
 published: '2010-08-28'
 column_slug: event-coverage

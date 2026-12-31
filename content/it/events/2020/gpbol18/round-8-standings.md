@@ -2,7 +2,6 @@
 id: vn9rnc8f
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-8-standings
 title: Round 8 Standings
 published: '2018-04-24'
 column_slug: null

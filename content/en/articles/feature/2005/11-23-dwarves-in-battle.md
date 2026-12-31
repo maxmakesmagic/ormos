@@ -2,7 +2,6 @@
 id: 1gfw7na0
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-23-dwarves-in-battle
 title: Dwarves in Battle
 published: '2005-11-23'
 column_slug: feature

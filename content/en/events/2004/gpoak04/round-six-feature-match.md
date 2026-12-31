@@ -2,7 +2,6 @@
 id: 8xzs9xy1
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-six-feature-match
 title: 'Round Six Feature Match:'
 published: null
 column_slug: null

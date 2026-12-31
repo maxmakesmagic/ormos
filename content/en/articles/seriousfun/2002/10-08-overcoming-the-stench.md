@@ -2,7 +2,6 @@
 id: 015zhfcc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/10-08-overcoming-the-stench
 title: Overcoming the Stench
 published: '2002-10-08'
 column_slug: seriousfun

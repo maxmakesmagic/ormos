@@ -2,7 +2,6 @@
 id: c9d0n8rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-4-noah-boeken-vs-pieter-pesie
 title: 'Round 4: Noah Boeken vs Pieter Pesie'
 published: '2003-04-27'
 column_slug: event-coverage

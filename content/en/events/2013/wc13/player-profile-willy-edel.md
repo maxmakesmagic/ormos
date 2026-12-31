@@ -2,7 +2,6 @@
 id: aswe4nkd
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-willy-edel
 title: 'Player Profile: Willy Edel'
 published: null
 column_slug: null

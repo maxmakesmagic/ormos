@@ -2,7 +2,6 @@
 id: pvw21hnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sydney-2016
 title: GRAND PRIX SYDNEY 2016
 published: null
 column_slug: event-coverage

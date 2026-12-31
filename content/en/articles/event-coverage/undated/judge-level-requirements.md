@@ -2,7 +2,6 @@
 id: pna0ry9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/judge-level-requirements
 title: Judge Level Requirements
 published: null
 column_slug: event-coverage

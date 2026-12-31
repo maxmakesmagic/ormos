@@ -2,7 +2,6 @@
 id: dsdawxdf
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-16-podcasting-from-pro-tour-charleston
 title: Podcasting from Pro Tour-Charleston
 published: '2006-06-16'
 column_slug: feature

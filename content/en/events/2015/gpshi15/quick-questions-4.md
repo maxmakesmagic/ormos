@@ -2,7 +2,6 @@
 id: 0x4q7sxt
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2015-01-10'
 column_slug: null

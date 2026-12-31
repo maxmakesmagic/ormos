@@ -2,7 +2,6 @@
 id: n2yhhsny
 kind: event
 lang: es
-path: /es/events/2010/spnat10/carbonero-conquers-in-spain
 title: Carbonero Conquers in Spain!
 published: '2010-08-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7841b54n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-top-8-draft
 title: Top 8 Draft
 published: '2002-10-13'
 column_slug: event-coverage

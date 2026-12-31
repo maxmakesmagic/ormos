@@ -2,7 +2,6 @@
 id: fyvsex3j
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/01-07-fate-reforged-game-day-and-more
 title: Fate Reforged Game Day and More
 published: '2015-01-07'
 column_slug: organized-play

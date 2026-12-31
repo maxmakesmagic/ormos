@@ -2,7 +2,6 @@
 id: fhb01xyv
 kind: event
 lang: en
-path: /en/events/2007/kobe06ptq/pro-tourkobe-qualifying-season-top-8-decklists-16
 title: 'Pro Tour–Kobe Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

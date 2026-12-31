@@ -2,7 +2,6 @@
 id: b4g21t2m
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-27-mindslicer
 title: Mindslicer
 published: '2005-07-27'
 column_slug: feature

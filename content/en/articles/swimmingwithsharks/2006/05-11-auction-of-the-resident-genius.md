@@ -2,7 +2,6 @@
 id: sf7tdz5x
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/05-11-auction-of-the-resident-genius
 title: Auction of the Resident Genius
 published: '2006-05-11'
 column_slug: swimmingwithsharks

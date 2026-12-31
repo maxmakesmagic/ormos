@@ -2,7 +2,6 @@
 id: y05a1mez
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-10-results
 title: Round 10 Results
 published: '2007-03-17'
 column_slug: event-coverage

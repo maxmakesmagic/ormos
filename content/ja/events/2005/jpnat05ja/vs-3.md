@@ -2,7 +2,6 @@
 id: sw7jnm9m
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs-3
 title: '準々決勝: 廣澤 遊太 vs. 彌永 淳也'
 published: '2005-09-02'
 column_slug: null

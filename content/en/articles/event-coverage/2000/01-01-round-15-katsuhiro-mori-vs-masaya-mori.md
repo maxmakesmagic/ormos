@@ -2,7 +2,6 @@
 id: a2sv1g7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-15-katsuhiro-mori-vs-masaya-mori
 title: 'Round 15: Katsuhiro Mori vs. Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

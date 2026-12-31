@@ -2,7 +2,6 @@
 id: z1mx96a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-3-team-standings
 title: Round 3 Team Standings
 published: '2002-08-13'
 column_slug: event-coverage

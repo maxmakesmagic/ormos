@@ -2,7 +2,6 @@
 id: xv38cggx
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/03-25-mtg-arena-announcements-march-25-2024
 title: MTG Arena Announcements – March 25, 2024
 published: '2024-03-25'
 column_slug: mtg-arena

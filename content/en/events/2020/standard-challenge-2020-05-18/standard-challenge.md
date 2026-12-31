@@ -2,7 +2,6 @@
 id: ypt4fhsc
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-05-18/standard-challenge
 title: Standard Challenge
 published: '2020-05-18'
 column_slug: null

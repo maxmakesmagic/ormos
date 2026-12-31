@@ -2,7 +2,6 @@
 id: 0jfwzwbj
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-29-masters-edition-update-bulletin
 title: Masters Edition Update Bulletin
 published: '2007-08-29'
 column_slug: feature

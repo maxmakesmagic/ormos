@@ -2,7 +2,6 @@
 id: 6cvqrckk
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-pairings
 title: Grand Prix Philadelphia Round 9 Blue Pairings
 published: '2012-10-27'
 column_slug: null

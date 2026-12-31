@@ -2,7 +2,6 @@
 id: y47p4fp6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-jon-finkel-vs-ryan-fuller
 title: 'Quarterfinal Feature Match: Jon Finkel vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ysyx5yr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-1-standard-decks
 title: Day 1 Standard Decks
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xga16spa
 kind: event
 lang: en
-path: /en/events/2005/gpphi05/a-legacy-is-established-2
 title: A Legacy is Established!
 published: null
 column_slug: null

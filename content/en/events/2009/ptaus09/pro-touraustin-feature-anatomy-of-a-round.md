@@ -2,7 +2,6 @@
 id: hzw0x3wg
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-feature-anatomy-of-a-round
 title: 'Pro Tour–Austin Feature: Anatomy of a Round'
 published: '2009-10-16'
 column_slug: null

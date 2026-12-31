@@ -2,7 +2,6 @@
 id: s66w73t4
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-03-11'
 column_slug: null

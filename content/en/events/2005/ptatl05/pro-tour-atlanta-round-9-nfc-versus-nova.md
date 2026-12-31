@@ -2,7 +2,6 @@
 id: sm3c737w
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-9-nfc-versus-nova
 title: 'Pro Tour Atlanta Round 9: NFC versus Nova'
 published: null
 column_slug: null

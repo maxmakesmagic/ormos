@@ -2,7 +2,6 @@
 id: 81653qcv
 kind: event
 lang: de
-path: /de/events/2013/gppit13/grand-prix-pittsburgh-round-14-pairings
 title: Grand Prix Pittsburgh Round 14 Pairings
 published: '2013-03-24'
 column_slug: null

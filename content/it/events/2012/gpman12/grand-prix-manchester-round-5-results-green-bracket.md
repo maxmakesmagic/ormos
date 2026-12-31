@@ -2,7 +2,6 @@
 id: hz0e0wrv
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-5-results-green-bracket
 title: Grand Prix Manchester Round 5 Results Green Bracket
 published: '2012-04-21'
 column_slug: null

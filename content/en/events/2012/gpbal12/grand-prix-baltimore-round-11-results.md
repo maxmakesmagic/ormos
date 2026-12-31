@@ -2,7 +2,6 @@
 id: hss53kqf
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-11-results
 title: Grand Prix Baltimore Round 11 Results
 published: '2012-02-25'
 column_slug: null

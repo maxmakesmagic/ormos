@@ -2,7 +2,6 @@
 id: 4v4047mj
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-04-19'
 column_slug: null

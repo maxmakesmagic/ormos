@@ -2,7 +2,6 @@
 id: n300t72c
 kind: event
 lang: de
-path: /de/events/2012/gpsan12/grand-prix-san-antonio-round-11-results
 title: Grand Prix San Antonio Round 11 Results
 published: '2012-11-25'
 column_slug: null

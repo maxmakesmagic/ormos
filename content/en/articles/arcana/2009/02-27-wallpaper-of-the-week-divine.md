@@ -2,7 +2,6 @@
 id: xw7bmyqp
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-27-wallpaper-of-the-week-divine
 title: 'Wallpaper of the Week: Divine'
 published: '2009-02-27'
 column_slug: arcana

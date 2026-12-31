@@ -2,7 +2,6 @@
 id: gyxrx002
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-10-results
 title: Round 10 Results
 published: '2010-08-29'
 column_slug: null

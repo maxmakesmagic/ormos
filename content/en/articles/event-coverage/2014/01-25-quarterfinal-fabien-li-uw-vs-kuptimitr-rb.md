@@ -2,7 +2,6 @@
 id: 2nx9sx7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-quarterfinal-fabien-li-uw-vs-kuptimitr-rb
 title: Quarterfinal – Fabien Li (UW) vs Kuptimitr (RB)
 published: '2014-01-25'
 column_slug: event-coverage

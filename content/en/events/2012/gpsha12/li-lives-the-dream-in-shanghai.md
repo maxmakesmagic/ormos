@@ -2,7 +2,6 @@
 id: 71cb2vvz
 kind: event
 lang: en
-path: /en/events/2012/gpsha12/li-lives-the-dream-in-shanghai
 title: Li Lives the Dream in Shanghai!
 published: '2012-07-29'
 column_slug: null

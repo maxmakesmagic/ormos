@@ -2,7 +2,6 @@
 id: m7dgp4g5
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-11-11'
 column_slug: null

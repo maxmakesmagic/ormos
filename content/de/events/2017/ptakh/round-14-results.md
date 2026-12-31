@@ -2,7 +2,6 @@
 id: rzvrgngr
 kind: event
 lang: de
-path: /de/events/2017/ptakh/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-05-13'
 column_slug: null

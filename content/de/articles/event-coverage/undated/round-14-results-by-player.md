@@ -2,7 +2,6 @@
 id: b3kqhnjs
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-14-results-by-player
 title: Round 14 Results (by Player)
 published: null
 column_slug: event-coverage

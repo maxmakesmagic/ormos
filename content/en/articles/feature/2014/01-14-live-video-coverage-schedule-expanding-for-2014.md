@@ -2,7 +2,6 @@
 id: n3dg61ew
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-14-live-video-coverage-schedule-expanding-for-2014
 title: Live Video Coverage Schedule Expanding for 2014
 published: '2014-01-14'
 column_slug: feature

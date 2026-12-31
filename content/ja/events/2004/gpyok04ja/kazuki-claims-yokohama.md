@@ -2,7 +2,6 @@
 id: k0yw9xzd
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/kazuki-claims-yokohama
 title: Kazuki Claims Yokohama!
 published: null
 column_slug: null

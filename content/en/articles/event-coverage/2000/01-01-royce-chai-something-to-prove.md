@@ -2,7 +2,6 @@
 id: rrxqhe66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-royce-chai-something-to-prove
 title: 'Royce Chai: Something to Prove'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ty2k756a
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/final-standings
 title: Final Standings
 published: null
 column_slug: null

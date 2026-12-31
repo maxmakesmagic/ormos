@@ -2,7 +2,6 @@
 id: qmx7k6vc
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2007/09-13-un-avant-gout-de-lorwyn
 title: Un avant-goût de Lorwyn
 published: '2007-09-13'
 column_slug: tastethemagic

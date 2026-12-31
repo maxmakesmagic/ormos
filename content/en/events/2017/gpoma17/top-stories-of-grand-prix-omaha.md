@@ -2,7 +2,6 @@
 id: 9x7kj515
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/top-stories-of-grand-prix-omaha
 title: Top Stories of Grand Prix Omaha
 published: '2017-06-04'
 column_slug: null

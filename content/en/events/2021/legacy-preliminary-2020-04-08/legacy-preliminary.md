@@ -2,7 +2,6 @@
 id: p3m05ssv
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-04-08/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-04-08'
 column_slug: null

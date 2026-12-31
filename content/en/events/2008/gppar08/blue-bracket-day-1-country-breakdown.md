@@ -2,7 +2,6 @@
 id: pdgm2rvg
 kind: event
 lang: en
-path: /en/events/2008/gppar08/blue-bracket-day-1-country-breakdown
 title: 'Blue Bracket: Day 1 Country Breakdown'
 published: '2008-10-18'
 column_slug: null

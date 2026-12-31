@@ -2,7 +2,6 @@
 id: 1xz7g29x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-2-results
 title: Grand Prix YokohamaRound 2 Results
 published: '2012-06-23'
 column_slug: event-coverage

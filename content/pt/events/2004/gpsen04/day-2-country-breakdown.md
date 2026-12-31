@@ -2,7 +2,6 @@
 id: 0q9hzx3h
 kind: event
 lang: pt
-path: /pt/events/2004/gpsen04/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

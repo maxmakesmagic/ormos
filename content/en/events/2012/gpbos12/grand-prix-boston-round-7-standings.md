@@ -2,7 +2,6 @@
 id: cb5b2sq7
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-7-standings
 title: Grand Prix Boston Round 7 Standings
 published: '2012-08-25'
 column_slug: null

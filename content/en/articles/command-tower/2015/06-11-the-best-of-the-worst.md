@@ -2,7 +2,6 @@
 id: jw4e04ga
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/06-11-the-best-of-the-worst
 title: The Best of the Worst
 published: '2015-06-11'
 column_slug: command-tower

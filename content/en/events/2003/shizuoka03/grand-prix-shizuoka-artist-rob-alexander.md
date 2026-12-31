@@ -2,7 +2,6 @@
 id: 28qwvvhd
 kind: event
 lang: en
-path: /en/events/2003/shizuoka03/grand-prix-shizuoka-artist-rob-alexander
 title: 'Grand Prix Shizuoka Artist: Rob Alexander'
 published: null
 column_slug: null

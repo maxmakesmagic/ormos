@@ -2,7 +2,6 @@
 id: sk8sjtcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-25-day-2-coverage
 title: Day 2 Coverage
 published: '2013-11-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a7xxmktt
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-02-01'
 column_slug: null

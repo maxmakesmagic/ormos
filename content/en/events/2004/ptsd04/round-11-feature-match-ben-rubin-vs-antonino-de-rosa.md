@@ -2,7 +2,6 @@
 id: cjngz0wq
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-11-feature-match-ben-rubin-vs-antonino-de-rosa
 title: 'Round 11 Feature Match: Ben Rubin vs. Antonino De Rosa'
 published: null
 column_slug: null

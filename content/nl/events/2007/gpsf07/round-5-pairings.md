@@ -2,7 +2,6 @@
 id: zdqrf2b8
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

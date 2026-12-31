@@ -2,7 +2,6 @@
 id: s9jaz0sr
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-s9jaz0sr
 title: TOP 8 DECKLISTS
 published: 2016-05-01
 event_code: null

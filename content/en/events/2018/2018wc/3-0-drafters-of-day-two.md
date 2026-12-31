@@ -2,7 +2,6 @@
 id: 73kvpeye
 kind: event
 lang: en
-path: /en/events/2018/2018wc/3-0-drafters-of-day-two
 title: 3-0 Drafters of Day Two
 published: '2018-09-23'
 column_slug: null

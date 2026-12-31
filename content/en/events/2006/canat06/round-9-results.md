@@ -2,7 +2,6 @@
 id: m889q70b
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

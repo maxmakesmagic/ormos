@@ -2,7 +2,6 @@
 id: 4qjf20f9
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/01-24-meliras-return-to-modern
 title: Melira's Return to Modern
 published: '2013-01-24'
 column_slug: perilous-research

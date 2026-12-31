@@ -2,7 +2,6 @@
 id: 46fp929g
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

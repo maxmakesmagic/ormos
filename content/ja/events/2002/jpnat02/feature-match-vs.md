@@ -2,7 +2,6 @@
 id: 4yvcvq9p
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/feature-match-vs
 title: Feature Match 準々決勝 岡本弘毅 vs. 小野田倫久
 published: '2002-06-02'
 column_slug: null

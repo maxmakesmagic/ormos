@@ -2,7 +2,6 @@
 id: 4xm00wtt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-quarterfinals-vengeful
 title: 'Quarterfinals: Vengeful'
 published: '2009-06-07'
 column_slug: event-coverage

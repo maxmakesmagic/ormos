@@ -2,7 +2,6 @@
 id: ejawgnf5
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-5-pairings
 title: Round 5 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dz01ere6
 kind: event
 lang: en
-path: /en/events/2015/gpman15/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2015-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3zsgfr3x
 kind: event
 lang: nob
-path: /nob/events/2009/usnat09/round-7-pairings-2009-us-national-championship
 title: 'Round 7 Pairings: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

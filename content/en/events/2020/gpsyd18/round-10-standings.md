@@ -2,7 +2,6 @@
 id: 4sjjtsed
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-10-standings
 title: Round 10 Standings
 published: '2018-04-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fvsh735c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-18-grand-prix-kobe-round-9-standings
 title: 'Grand-Prix Kobe: Round 9 Standings'
 published: '2009-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t4jgmgjp
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/building-sealed-pool-1-josh-utter-leyton
 title: 'BUILDING SEALED POOL #1: JOSH UTTER-LEYTON'
 published: '2014-09-06'
 column_slug: null

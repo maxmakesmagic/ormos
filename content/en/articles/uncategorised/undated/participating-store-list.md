@@ -2,7 +2,6 @@
 id: sj1ne379
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/participating-store-list
 title: Participating Store List
 published: null
 column_slug: uncategorised

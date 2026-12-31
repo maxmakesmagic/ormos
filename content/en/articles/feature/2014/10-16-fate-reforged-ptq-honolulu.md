@@ -2,7 +2,6 @@
 id: 9703dzvx
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-16-fate-reforged-ptq-honolulu
 title: Fate Reforged PTQ Honolulu
 published: '2014-10-16'
 column_slug: feature

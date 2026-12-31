@@ -2,7 +2,6 @@
 id: 5qm9g0py
 kind: event
 lang: en
-path: /en/events/2008/hollywood08/pro-tourhollywood-2008
 title: Pro Tour–Hollywood 2008
 published: null
 column_slug: null

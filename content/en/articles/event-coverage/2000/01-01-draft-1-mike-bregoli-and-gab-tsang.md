@@ -2,7 +2,6 @@
 id: qr36t84v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-mike-bregoli-and-gab-tsang
 title: 'Draft 1: Mike Bregoli and Gab Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

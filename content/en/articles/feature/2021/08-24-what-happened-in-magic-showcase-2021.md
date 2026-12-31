@@ -2,7 +2,6 @@
 id: few7vbd2
 kind: article
 lang: en
-path: /en/articles/feature/2021/08-24-what-happened-in-magic-showcase-2021
 title: What Happened in Magic Showcase 2021?
 published: '2021-08-24'
 column_slug: feature

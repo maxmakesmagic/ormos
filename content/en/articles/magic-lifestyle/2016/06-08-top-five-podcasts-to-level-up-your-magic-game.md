@@ -2,7 +2,6 @@
 id: 1hkbqw4r
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/06-08-top-five-podcasts-to-level-up-your-magic-game
 title: Top Five Podcasts to Level Up Your Magic Game
 published: '2016-06-08'
 column_slug: magic-lifestyle

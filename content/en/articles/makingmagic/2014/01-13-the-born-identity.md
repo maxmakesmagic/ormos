@@ -2,7 +2,6 @@
 id: dks9w36e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-13-the-born-identity
 title: The Born Identity
 published: '2014-01-13'
 column_slug: makingmagic

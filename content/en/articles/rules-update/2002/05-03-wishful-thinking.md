@@ -2,7 +2,6 @@
 id: 1ass2gqn
 kind: article
 lang: en
-path: /en/articles/rules-update/2002/05-03-wishful-thinking
 title: Wishful Thinking
 published: '2002-05-03'
 column_slug: rules-update

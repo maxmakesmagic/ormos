@@ -2,7 +2,6 @@
 id: g0b8vhhw
 kind: event
 lang: en
-path: /en/events/2012/toronto12/grand-prix-toronto-event-information
 title: Grand Prix Toronto Event Information
 published: null
 column_slug: null

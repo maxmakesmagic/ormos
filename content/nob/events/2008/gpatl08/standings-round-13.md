@@ -2,7 +2,6 @@
 id: mah27qhs
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-13
 title: Standings Round 13
 published: '2008-10-18'
 column_slug: null

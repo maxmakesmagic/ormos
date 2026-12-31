@@ -2,7 +2,6 @@
 id: y6zdh6tw
 kind: deck
 lang: en
-path: /en/decks/mol261274-y6zdh6tw
 title: Magic Online Premier Event Top 8 Decklists (mol261274)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 0jh10rmq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-14-mtg-arena-announcements-july-14-2021
 title: MTG Arena Announcements, July 14, 2021
 published: '2021-07-14'
 column_slug: mtg-arena

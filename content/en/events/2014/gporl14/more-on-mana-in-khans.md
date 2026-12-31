@@ -2,7 +2,6 @@
 id: k6hk7dpv
 kind: event
 lang: en
-path: /en/events/2014/gporl14/more-on-mana-in-khans
 title: MORE ON MANA IN KHANS
 published: '2014-10-05'
 column_slug: null

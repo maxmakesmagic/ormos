@@ -2,7 +2,6 @@
 id: 11qb6bee
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-1st-draft-pod-1
 title: '1st Draft:Pod # 1'
 published: '2000-01-01'
 column_slug: event-coverage

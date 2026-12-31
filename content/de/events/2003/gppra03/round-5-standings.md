@@ -2,7 +2,6 @@
 id: wctqrhgr
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

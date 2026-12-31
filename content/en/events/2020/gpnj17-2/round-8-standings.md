@@ -2,7 +2,6 @@
 id: tdbw5qw3
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-12-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2p3sehep
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-player-profile-kai-budde
 title: 'Player Profile: Kai Budde'
 published: '2000-01-01'
 column_slug: feature

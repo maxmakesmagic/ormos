@@ -2,7 +2,6 @@
 id: 5apnzrxf
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xkf43kes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-stage-1-round-1-team-standings
 title: Stage 1 Round 1 Team Standings
 published: '2013-08-02'
 column_slug: event-coverage

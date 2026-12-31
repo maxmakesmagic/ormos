@@ -2,7 +2,6 @@
 id: bgm4nstw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-19-mtg-arena-announcements-december-19-2022
 title: MTG Arena Announcements, December 19, 2022
 published: '2022-12-19'
 column_slug: mtg-arena

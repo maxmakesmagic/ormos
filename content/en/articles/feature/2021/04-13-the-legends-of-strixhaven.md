@@ -2,7 +2,6 @@
 id: qcqjp08d
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-13-the-legends-of-strixhaven
 title: The Legends of Strixhaven
 published: '2021-04-13'
 column_slug: feature

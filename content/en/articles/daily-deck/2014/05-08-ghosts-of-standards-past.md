@@ -2,7 +2,6 @@
 id: fzncghtd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-08-ghosts-of-standards-past
 title: Ghosts of Standard's Past
 published: '2014-05-08'
 column_slug: daily-deck

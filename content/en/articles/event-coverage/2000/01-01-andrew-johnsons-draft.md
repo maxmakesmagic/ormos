@@ -2,7 +2,6 @@
 id: vn7ct37y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-andrew-johnsons-draft
 title: Andrew Johnson's Draft
 published: '2000-01-01'
 column_slug: event-coverage

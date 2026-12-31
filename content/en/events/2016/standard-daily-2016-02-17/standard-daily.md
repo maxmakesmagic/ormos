@@ -2,7 +2,6 @@
 id: 3grsn1vn
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-17/standard-daily
 title: Standard Daily
 published: '2016-02-17'
 column_slug: null

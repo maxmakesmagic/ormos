@@ -2,7 +2,6 @@
 id: w4ekc5z8
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-15-captain-hero
 title: Captain Hero!
 published: '2008-09-15'
 column_slug: feature

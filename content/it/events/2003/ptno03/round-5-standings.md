@@ -2,7 +2,6 @@
 id: s5jzpp1g
 kind: event
 lang: it
-path: /it/events/2003/ptno03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

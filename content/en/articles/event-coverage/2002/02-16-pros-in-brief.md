@@ -2,7 +2,6 @@
 id: qvavgyvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-pros-in-brief
 title: Pros in Brief
 published: '2002-02-16'
 column_slug: event-coverage

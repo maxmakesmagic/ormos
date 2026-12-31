@@ -2,7 +2,6 @@
 id: h6843vv3
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/02-08-kamigawa-neon-dynasty-commander
 title: 'Kamigawa: Neon Dynasty Commander'
 published: '2022-02-08'
 column_slug: card-image-gallery

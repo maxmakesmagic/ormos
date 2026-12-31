@@ -2,7 +2,6 @@
 id: xvyq8597
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-29-nicol-bolas-commander
 title: Nicol Bolas Commander
 published: '2012-03-29'
 column_slug: daily-deck

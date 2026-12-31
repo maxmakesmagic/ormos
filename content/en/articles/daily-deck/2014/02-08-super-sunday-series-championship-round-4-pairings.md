@@ -2,7 +2,6 @@
 id: nq5scch1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-super-sunday-series-championship-round-4-pairings
 title: Super Sunday Series Championship Round 4 Pairings
 published: '2014-02-08'
 column_slug: daily-deck

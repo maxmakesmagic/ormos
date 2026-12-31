@@ -2,7 +2,6 @@
 id: 55368zz9
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/04-15-love-is-a-battlefield-thaumaturge
 title: Love is a Battlefield Thaumaturge
 published: '2014-04-15'
 column_slug: reconstructed

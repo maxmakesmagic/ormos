@@ -2,7 +2,6 @@
 id: 2yk1sq61
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/final-standings
 title: Final Standings
 published: '2017-10-29'
 column_slug: null

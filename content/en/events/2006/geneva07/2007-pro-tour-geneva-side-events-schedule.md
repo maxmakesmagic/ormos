@@ -2,7 +2,6 @@
 id: 12a0zfjf
 kind: event
 lang: en
-path: /en/events/2006/geneva07/2007-pro-tour-geneva-side-events-schedule
 title: 2007 Pro Tour-Geneva Side Events Schedule
 published: null
 column_slug: null

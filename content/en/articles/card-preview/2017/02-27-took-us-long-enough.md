@@ -2,7 +2,6 @@
 id: zwdesxgg
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/02-27-took-us-long-enough
 title: Took Us Long Enough
 published: '2017-02-27'
 column_slug: card-preview

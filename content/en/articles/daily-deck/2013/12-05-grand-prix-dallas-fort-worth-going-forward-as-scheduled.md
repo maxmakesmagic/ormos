@@ -2,7 +2,6 @@
 id: wmfegc2s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-05-grand-prix-dallas-fort-worth-going-forward-as-scheduled
 title: Grand Prix Dallas-Fort Worth Going Forward as Scheduled
 published: '2013-12-05'
 column_slug: daily-deck

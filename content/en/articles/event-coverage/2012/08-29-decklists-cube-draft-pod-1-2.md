@@ -2,7 +2,6 @@
 id: bdy5z1sr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-decklists-cube-draft-pod-1-2
 title: 'Decklists: Cube Draft, Pod 1'
 published: '2012-08-29'
 column_slug: event-coverage

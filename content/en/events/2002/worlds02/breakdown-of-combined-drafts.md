@@ -2,7 +2,6 @@
 id: b9t0vjrp
 kind: event
 lang: en
-path: /en/events/2002/worlds02/breakdown-of-combined-drafts
 title: Breakdown of Combined Drafts
 published: null
 column_slug: null

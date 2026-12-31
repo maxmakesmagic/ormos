@@ -2,7 +2,6 @@
 id: 0013tc6n
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-05-wallpaper-of-the-week-fang-skulkin
 title: 'Wallpaper of the Week: Fang Skulkin'
 published: '2008-09-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9jh977z5
 kind: event
 lang: ja
-path: /ja/events/2005/ptphi05ja/day-1-introduction
 title: Day 1 Introduction
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7bcgpnkz
 kind: event
 lang: en
-path: /en/events/2002/canat02/semifinal-david-rood-vs-jon-stern
 title: 'Semifinal: David Rood vs. Jon Stern'
 published: null
 column_slug: null

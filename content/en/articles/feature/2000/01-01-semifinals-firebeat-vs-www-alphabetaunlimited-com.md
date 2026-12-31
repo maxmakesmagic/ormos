@@ -2,7 +2,6 @@
 id: r5bx1yb3
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-firebeat-vs-www-alphabetaunlimited-com
 title: 'Semifinals: FireBeat vs. www.AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: feature

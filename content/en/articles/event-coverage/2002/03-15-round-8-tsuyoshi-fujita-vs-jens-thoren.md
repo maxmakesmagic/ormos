@@ -2,7 +2,6 @@
 id: g4kwqnpj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-8-tsuyoshi-fujita-vs-jens-thoren
 title: 'Round 8: Tsuyoshi Fujita vs. Jens Thoren'
 published: '2002-03-15'
 column_slug: event-coverage

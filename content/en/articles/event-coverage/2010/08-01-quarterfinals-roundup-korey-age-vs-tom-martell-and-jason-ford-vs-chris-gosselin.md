@@ -2,7 +2,6 @@
 id: v8w66tg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-quarterfinals-roundup-korey-age-vs-tom-martell-and-jason-ford-vs-chris-gosselin
 title: Quarterfinals Roundup – Korey Age vs. Tom Martell and Jason Ford vs. Chris
   Gosselin
 published: '2010-08-01'

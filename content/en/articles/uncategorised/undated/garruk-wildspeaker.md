@@ -2,7 +2,6 @@
 id: 5gxt2vep
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/garruk-wildspeaker
 title: Garruk Wildspeaker
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 5q5nnn2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/comeback-kid-controls-minneapolis-2
 title: Comeback Kid Controls Minneapolis!
 published: null
 column_slug: event-coverage

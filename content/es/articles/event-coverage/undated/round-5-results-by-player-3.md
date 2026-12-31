@@ -2,7 +2,6 @@
 id: bwn595w2
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-5-results-by-player-3
 title: Round 5 Results (by Player)
 published: null
 column_slug: event-coverage

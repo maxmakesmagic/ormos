@@ -2,7 +2,6 @@
 id: jqst62mq
 kind: event
 lang: en
-path: /en/events/2010/usnat10/utter-leyton-crowned-u-s-champ
 title: Utter-Leyton Crowned U.S. Champ
 published: '2010-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 44bc4hd1
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-11-2002-grand-prix-copenhagen
 title: 2002 Grand Prix Copenhagen
 published: '2002-09-11'
 column_slug: feature

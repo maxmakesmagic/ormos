@@ -2,7 +2,6 @@
 id: 79eqqvkm
 kind: article
 lang: en
-path: /en/articles/announcements/2023/01-05-dominaria-remastered-product-delays
 title: Dominaria Remastered Product Delays
 published: '2023-01-05'
 column_slug: announcements

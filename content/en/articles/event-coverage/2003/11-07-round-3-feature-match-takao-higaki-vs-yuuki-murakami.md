@@ -2,7 +2,6 @@
 id: 6tstevg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-07-round-3-feature-match-takao-higaki-vs-yuuki-murakami
 title: 'Round 3 Feature Match: Takao Higaki vs. Yuuki Murakami'
 published: '2003-11-07'
 column_slug: event-coverage

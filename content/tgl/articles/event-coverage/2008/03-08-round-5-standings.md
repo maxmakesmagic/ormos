@@ -2,7 +2,6 @@
 id: hzejjdjw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-5-standings
 title: Round 5 Standings
 published: '2008-03-08'
 column_slug: event-coverage

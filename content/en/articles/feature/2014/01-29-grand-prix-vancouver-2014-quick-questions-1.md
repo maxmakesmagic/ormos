@@ -2,7 +2,6 @@
 id: 9hd3v1gm
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-quick-questions-1
 title: 'GRAND PRIX VANCOUVER 2014 - QUICK QUESTIONS #1'
 published: '2014-01-29'
 column_slug: feature

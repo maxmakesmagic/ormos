@@ -2,7 +2,6 @@
 id: tv5vbbc7
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-08-10'
 column_slug: null

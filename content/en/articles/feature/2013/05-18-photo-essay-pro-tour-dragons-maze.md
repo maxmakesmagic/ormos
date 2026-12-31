@@ -2,7 +2,6 @@
 id: c5qz7g1t
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-photo-essay-pro-tour-dragons-maze
 title: 'Photo Essay: Pro Tour Dragon''s Maze'
 published: '2013-05-18'
 column_slug: feature

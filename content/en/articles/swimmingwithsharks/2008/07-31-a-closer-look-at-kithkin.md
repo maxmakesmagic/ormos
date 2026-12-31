@@ -2,7 +2,6 @@
 id: 71vw5ff3
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/07-31-a-closer-look-at-kithkin
 title: A Closer Look at Kithkin
 published: '2008-07-31'
 column_slug: swimmingwithsharks

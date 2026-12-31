@@ -2,7 +2,6 @@
 id: 0gc21hrm
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/quarterfinals-mattias-jorstedt-vs-richard-hoaen
 title: 'Quarterfinals: Mattias Jorstedt vs. Richard Hoaen'
 published: null
 column_slug: null

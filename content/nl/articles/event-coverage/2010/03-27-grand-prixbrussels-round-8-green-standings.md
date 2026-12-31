@@ -2,7 +2,6 @@
 id: g0h89sth
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-8-green-standings
 title: 'Grand Prix–Brussels: Round 8 Green Standings'
 published: '2010-03-27'
 column_slug: event-coverage

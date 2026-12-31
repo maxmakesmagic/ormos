@@ -2,7 +2,6 @@
 id: nqarbc47
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-7-results
 title: Super Sunday Series Championship Round 7 Results
 published: '2014-02-09'
 column_slug: null

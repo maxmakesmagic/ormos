@@ -2,7 +2,6 @@
 id: f2hmwnyw
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-12-tsuyoshi-ikeda-vs-jon-finkel
 title: 'Round 12: Tsuyoshi Ikeda vs. Jon Finkel'
 published: null
 column_slug: null

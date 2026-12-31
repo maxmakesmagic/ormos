@@ -2,7 +2,6 @@
 id: 5dzhy7nd
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-7-standings
 title: Grand Prix Beijing Round 7 Standings
 published: '2013-05-11'
 column_slug: null

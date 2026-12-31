@@ -2,7 +2,6 @@
 id: v5jantzt
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/02-17-joel-larsson-vs-ben-stark
 title: 準決勝：回り回れぬコントロール戦Joel Larsson(スウェーデン) vs. Ben Stark(アメリカ)
 published: '2013-02-17'
 column_slug: event-coverage

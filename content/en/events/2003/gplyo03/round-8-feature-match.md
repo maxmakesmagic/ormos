@@ -2,7 +2,6 @@
 id: 9wvn8zm7
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-8-feature-match
 title: 'Round 8 Feature Match:'
 published: null
 column_slug: null

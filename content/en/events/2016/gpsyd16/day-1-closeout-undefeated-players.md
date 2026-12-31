@@ -2,7 +2,6 @@
 id: jskknkrd
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/day-1-closeout-undefeated-players
 title: 'Day 1 Closeout: Undefeated Players'
 published: '2016-07-30'
 column_slug: null

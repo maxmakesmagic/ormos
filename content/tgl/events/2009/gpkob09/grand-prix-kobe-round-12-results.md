@@ -2,7 +2,6 @@
 id: 8va8mrb9
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-12-results
 title: 'Grand-Prix Kobe: Round 12 Results'
 published: null
 column_slug: null

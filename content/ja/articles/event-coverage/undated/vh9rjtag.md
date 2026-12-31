@@ -2,7 +2,6 @@
 id: vh9rjtag
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/vh9rjtag
 title: マジック：ザ・ギャザリング プレリリース大会
 published: null
 column_slug: event-coverage

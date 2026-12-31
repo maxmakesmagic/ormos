@@ -2,7 +2,6 @@
 id: zyfr02nc
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

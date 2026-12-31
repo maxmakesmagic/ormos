@@ -2,7 +2,6 @@
 id: 1mj02wh3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-03-red-white-firewalker
 title: Red-White Firewalker
 published: '2010-02-03'
 column_slug: daily-deck

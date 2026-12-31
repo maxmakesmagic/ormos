@@ -2,7 +2,6 @@
 id: kd4zn4t5
 kind: event
 lang: nob
-path: /nob/events/2017/gpcle17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-06-24'
 column_slug: null

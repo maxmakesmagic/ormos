@@ -2,7 +2,6 @@
 id: 47y2rpfr
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

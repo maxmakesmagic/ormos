@@ -2,7 +2,6 @@
 id: g3n8ye0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-chris-kwan-vs-james-white
 title: 'Round 5: Chris Kwan vs. James White'
 published: null
 column_slug: event-coverage

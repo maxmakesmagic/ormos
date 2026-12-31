@@ -2,7 +2,6 @@
 id: edx9afwm
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-26-playing-with-strangers
 title: Playing With Strangers
 published: '2002-12-26'
 column_slug: magiconline

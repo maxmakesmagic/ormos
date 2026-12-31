@@ -2,7 +2,6 @@
 id: gdafy8h2
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-9-vs
 title: 'Round 9 : 森 勝洋（東京） vs. 有田 隆一（東京）'
 published: null
 column_slug: null

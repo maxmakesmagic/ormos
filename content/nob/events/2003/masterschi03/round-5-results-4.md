@@ -2,7 +2,6 @@
 id: gs635pxq
 kind: event
 lang: nob
-path: /nob/events/2003/masterschi03/round-5-results-4
 title: Round 5 Results
 published: null
 column_slug: null

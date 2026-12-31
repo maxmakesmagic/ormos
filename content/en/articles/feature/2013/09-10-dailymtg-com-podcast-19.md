@@ -2,7 +2,6 @@
 id: 7g4ta7ph
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-10-dailymtg-com-podcast-19
 title: 'DailyMTG.com Podcast #19'
 published: '2013-09-10'
 column_slug: feature

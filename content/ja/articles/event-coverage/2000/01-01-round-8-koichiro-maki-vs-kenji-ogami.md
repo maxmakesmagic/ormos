@@ -2,7 +2,6 @@
 id: bnt6fgb0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-8-koichiro-maki-vs-kenji-ogami
 title: 'Round 8: Koichiro Maki Vs. Kenji Ogami'
 published: '2000-01-01'
 column_slug: event-coverage

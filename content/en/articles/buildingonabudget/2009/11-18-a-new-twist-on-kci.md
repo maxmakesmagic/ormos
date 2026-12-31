@@ -2,7 +2,6 @@
 id: ctczg2td
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/11-18-a-new-twist-on-kci
 title: A New Twist on KCI
 published: '2009-11-18'
 column_slug: buildingonabudget

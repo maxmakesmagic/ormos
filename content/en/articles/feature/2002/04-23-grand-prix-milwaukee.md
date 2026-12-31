@@ -2,7 +2,6 @@
 id: f8aby2a3
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-milwaukee
 title: Grand Prix - Milwaukee
 published: '2002-04-23'
 column_slug: feature

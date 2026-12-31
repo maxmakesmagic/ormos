@@ -2,7 +2,6 @@
 id: zr03qg9y
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-16-why-all-the-negativity
 title: Why All the Negativity?
 published: '2007-03-16'
 column_slug: latestdevelopments

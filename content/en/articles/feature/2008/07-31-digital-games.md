@@ -2,7 +2,6 @@
 id: 0npm6tcg
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-31-digital-games
 title: Digital Games
 published: '2008-07-31'
 column_slug: feature

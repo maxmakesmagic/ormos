@@ -2,7 +2,6 @@
 id: mqes78kf
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-01-29'
 column_slug: null

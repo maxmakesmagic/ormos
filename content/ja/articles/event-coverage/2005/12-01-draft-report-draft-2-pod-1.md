@@ -2,7 +2,6 @@
 id: 4597k57v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-draft-report-draft-2-pod-1
 title: 'Draft Report: Draft 2- Pod 1 浅原 晃'
 published: '2005-12-01'
 column_slug: event-coverage

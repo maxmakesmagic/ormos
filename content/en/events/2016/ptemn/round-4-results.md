@@ -2,7 +2,6 @@
 id: 5twbkp2d
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-08-05'
 column_slug: null

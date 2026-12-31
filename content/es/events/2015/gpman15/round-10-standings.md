@@ -2,7 +2,6 @@
 id: sxv5ww61
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wygejha3
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

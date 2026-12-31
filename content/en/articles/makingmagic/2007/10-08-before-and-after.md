@@ -2,7 +2,6 @@
 id: chfm52sj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/10-08-before-and-after
 title: Before and After
 published: '2007-10-08'
 column_slug: makingmagic

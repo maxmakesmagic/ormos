@@ -2,7 +2,6 @@
 id: pa2rt33g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-2-pairings
 title: Round 2 Pairings
 published: '2004-01-16'
 column_slug: event-coverage

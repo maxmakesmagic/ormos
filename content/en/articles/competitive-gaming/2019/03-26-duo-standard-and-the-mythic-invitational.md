@@ -2,7 +2,6 @@
 id: r42y4v6p
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-26-duo-standard-and-the-mythic-invitational
 title: Duo Standard and the Mythic Invitational
 published: '2019-03-26'
 column_slug: competitive-gaming

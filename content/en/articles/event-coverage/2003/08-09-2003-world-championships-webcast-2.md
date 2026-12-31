@@ -2,7 +2,6 @@
 id: 5rj5y9xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-2003-world-championships-webcast-2
 title: 2003 World Championships Webcast
 published: '2003-08-09'
 column_slug: event-coverage

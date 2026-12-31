@@ -2,7 +2,6 @@
 id: 8ks7h87n
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-29-round-12-standings
 title: Round 12 Standings
 published: '2005-10-29'
 column_slug: event-coverage

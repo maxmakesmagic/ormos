@@ -2,7 +2,6 @@
 id: 0fvmnt0t
 kind: event
 lang: en
-path: /en/events/2002/gputs02/top-8-draft-decks
 title: Top 8 Draft Decks
 published: null
 column_slug: null

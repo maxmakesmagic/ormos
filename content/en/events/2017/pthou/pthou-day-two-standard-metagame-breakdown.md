@@ -2,7 +2,6 @@
 id: 3ygagybp
 kind: event
 lang: en
-path: /en/events/2017/pthou/pthou-day-two-standard-metagame-breakdown
 title: PTHOU Day Two Standard Metagame Breakdown
 published: '2017-07-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kbchtt4g
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-04-17'
 column_slug: null

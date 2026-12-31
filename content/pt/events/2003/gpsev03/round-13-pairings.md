@@ -2,7 +2,6 @@
 id: ww0gcpkn
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4sbv431e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-pro-tour-valencia-video
 title: Pro Tour-Valencia Video
 published: '2007-10-12'
 column_slug: event-coverage

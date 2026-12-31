@@ -2,7 +2,6 @@
 id: e7anvwed
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/a-fine-vintage
 title: A Fine Vintage
 published: '2015-05-31'
 column_slug: null

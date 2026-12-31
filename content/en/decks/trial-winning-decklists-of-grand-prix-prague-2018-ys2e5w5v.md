@@ -2,7 +2,6 @@
 id: ys2e5w5v
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-prague-2018-ys2e5w5v
 title: Trial Winning Decklists of Grand Prix Prague 2018
 published: 2018-08-25
 event_code: null

@@ -2,7 +2,6 @@
 id: yrvekbbz
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/top-8-profile
 title: Top 8 Profile
 published: null
 column_slug: null

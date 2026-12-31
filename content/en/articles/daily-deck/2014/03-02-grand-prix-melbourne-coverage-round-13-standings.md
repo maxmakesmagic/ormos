@@ -2,7 +2,6 @@
 id: hqsrnzm2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-grand-prix-melbourne-coverage-round-13-standings
 title: Grand Prix Melbourne Coverage Round 13 Standings
 published: '2014-03-02'
 column_slug: daily-deck

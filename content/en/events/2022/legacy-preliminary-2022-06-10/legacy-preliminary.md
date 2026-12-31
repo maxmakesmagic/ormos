@@ -2,7 +2,6 @@
 id: 53e8dzt7
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-06-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-06-10'
 column_slug: null

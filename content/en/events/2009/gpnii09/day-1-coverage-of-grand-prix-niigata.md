@@ -2,7 +2,6 @@
 id: sajwky07
 kind: event
 lang: en
-path: /en/events/2009/gpnii09/day-1-coverage-of-grand-prix-niigata
 title: Day 1 Coverage of Grand Prix Niigata
 published: '2009-08-28'
 column_slug: null

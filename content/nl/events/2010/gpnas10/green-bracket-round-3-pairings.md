@@ -2,7 +2,6 @@
 id: tq5ng2h8
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/green-bracket-round-3-pairings
 title: GREEN BRACKET ROUND 3 PAIRINGS
 published: '2010-11-20'
 column_slug: null

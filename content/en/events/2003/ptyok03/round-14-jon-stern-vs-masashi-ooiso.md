@@ -2,7 +2,6 @@
 id: hh5grzw2
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-14-jon-stern-vs-masashi-ooiso
 title: 'Round 14: Jon Stern vs. Masashi Ooiso'
 published: null
 column_slug: null

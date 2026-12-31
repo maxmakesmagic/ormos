@@ -2,7 +2,6 @@
 id: jw9p249k
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-11-standings
 title: Round 11 Standings
 published: '2018-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jyw4ftr7
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

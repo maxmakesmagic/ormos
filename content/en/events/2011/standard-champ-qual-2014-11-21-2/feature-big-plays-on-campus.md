@@ -2,7 +2,6 @@
 id: rmx6fw26
 kind: event
 lang: en
-path: /en/events/2011/standard-champ-qual-2014-11-21-2/feature-big-plays-on-campus
 title: 'Feature: Big Plays on Campus'
 published: '2011-06-10'
 column_slug: null

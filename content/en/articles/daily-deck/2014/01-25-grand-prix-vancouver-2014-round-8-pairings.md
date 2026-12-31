@@ -2,7 +2,6 @@
 id: fth47x37
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-25-grand-prix-vancouver-2014-round-8-pairings
 title: Grand Prix Vancouver 2014 Round 8 Pairings
 published: '2014-01-25'
 column_slug: daily-deck

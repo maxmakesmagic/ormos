@@ -2,7 +2,6 @@
 id: 4ds4hxk1
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-07-wallpaper-of-the-week-mind-stone
 title: 'Wallpaper of the Week: Mind Stone'
 published: '2003-11-07'
 column_slug: feature

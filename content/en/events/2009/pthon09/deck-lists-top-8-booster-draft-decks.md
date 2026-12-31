@@ -2,7 +2,6 @@
 id: hqr3f6hq
 kind: event
 lang: en
-path: /en/events/2009/pthon09/deck-lists-top-8-booster-draft-decks
 title: 'Deck Lists: Top 8 Booster Draft Decks'
 published: '2009-06-07'
 column_slug: null

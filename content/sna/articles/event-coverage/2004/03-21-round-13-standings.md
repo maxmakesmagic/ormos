@@ -2,7 +2,6 @@
 id: ecdc6vhc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-round-13-standings
 title: Round 13 Standings
 published: '2004-03-21'
 column_slug: event-coverage

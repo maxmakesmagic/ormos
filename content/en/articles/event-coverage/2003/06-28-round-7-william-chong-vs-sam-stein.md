@@ -2,7 +2,6 @@
 id: gaz838ch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-7-william-chong-vs-sam-stein
 title: 'Round 7: William Chong vs. Sam Stein'
 published: '2003-06-28'
 column_slug: event-coverage

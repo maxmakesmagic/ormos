@@ -2,7 +2,6 @@
 id: 6x4m841m
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-06-15'
 column_slug: null

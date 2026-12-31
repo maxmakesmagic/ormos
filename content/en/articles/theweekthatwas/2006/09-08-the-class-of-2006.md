@@ -2,7 +2,6 @@
 id: 3vee3pqn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/09-08-the-class-of-2006
 title: The Class of 2006
 published: '2006-09-08'
 column_slug: theweekthatwas

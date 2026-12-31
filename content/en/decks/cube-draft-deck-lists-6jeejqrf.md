@@ -2,7 +2,6 @@
 id: 6jeejqrf
 kind: deck
 lang: en
-path: /en/decks/cube-draft-deck-lists-6jeejqrf
 title: Cube Draft Deck Lists
 published: 2012-10-24
 event_code: null

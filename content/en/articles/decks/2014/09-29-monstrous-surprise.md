@@ -2,7 +2,6 @@
 id: a8m4ydfj
 kind: article
 lang: en
-path: /en/articles/decks/2014/09-29-monstrous-surprise
 title: MONSTROUS SURPRISE
 published: '2014-09-29'
 column_slug: decks

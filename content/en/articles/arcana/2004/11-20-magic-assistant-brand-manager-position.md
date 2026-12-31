@@ -2,7 +2,6 @@
 id: a66p49gb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-20-magic-assistant-brand-manager-position
 title: Magic Assistant Brand Manager Position
 published: '2004-11-20'
 column_slug: arcana

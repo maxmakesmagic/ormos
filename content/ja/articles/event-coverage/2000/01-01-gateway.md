@@ -2,7 +2,6 @@
 id: vxrvgcqn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-gateway
 title: 日本勢 Gateway 総括
 published: '2000-01-01'
 column_slug: event-coverage

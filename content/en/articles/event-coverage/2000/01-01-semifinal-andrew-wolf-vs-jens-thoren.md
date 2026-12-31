@@ -2,7 +2,6 @@
 id: yfx9cmc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-andrew-wolf-vs-jens-thoren
 title: 'Semifinal: Andrew Wolf vs. Jens Thoren'
 published: '2000-01-01'
 column_slug: event-coverage

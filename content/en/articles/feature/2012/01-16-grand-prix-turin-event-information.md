@@ -2,7 +2,6 @@
 id: z4bptz5n
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-16-grand-prix-turin-event-information
 title: Grand Prix Turin Event Information
 published: '2012-01-16'
 column_slug: feature

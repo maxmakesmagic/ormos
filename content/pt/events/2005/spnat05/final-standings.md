@@ -2,7 +2,6 @@
 id: csa2re6d
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3hx445rg
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/vs
 title: '準決勝 : 三田村 和弥（千葉） vs. 齋藤 友晴（東京）'
 published: null
 column_slug: null

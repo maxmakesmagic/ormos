@@ -2,7 +2,6 @@
 id: q5j3d53f
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-cube-drafts-and-ravnica-drafts-return
 title: Cube Drafts and Ravnica Drafts Return!
 published: '2013-12-08'
 column_slug: feature

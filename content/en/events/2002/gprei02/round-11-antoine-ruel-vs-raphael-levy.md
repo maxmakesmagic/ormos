@@ -2,7 +2,6 @@
 id: ecqv5pf0
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-11-antoine-ruel-vs-raphael-levy
 title: 'Round 11: Antoine Ruel vs. Raphael Levy'
 published: null
 column_slug: null

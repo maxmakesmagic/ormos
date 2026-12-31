@@ -2,7 +2,6 @@
 id: 5rbwn0qr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-2
 title: Round 6 Results
 published: null
 column_slug: event-coverage

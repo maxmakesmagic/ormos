@@ -2,7 +2,6 @@
 id: tgj1fbs8
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-round-8-standings
 title: Championship Round 8 Standings
 published: '2014-02-09'
 column_slug: feature

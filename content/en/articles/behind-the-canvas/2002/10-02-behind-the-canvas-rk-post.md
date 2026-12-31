@@ -2,7 +2,6 @@
 id: zbw7rdk5
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2002/10-02-behind-the-canvas-rk-post
 title: 'Behind the Canvas: rk post'
 published: '2002-10-02'
 column_slug: behind-the-canvas

@@ -2,7 +2,6 @@
 id: v5g9hpdz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-quarterfinals
 title: Quarterfinals
 published: '2014-02-22'
 column_slug: daily-deck

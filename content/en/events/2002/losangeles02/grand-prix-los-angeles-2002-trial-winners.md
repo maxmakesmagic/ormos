@@ -2,7 +2,6 @@
 id: 5zzqd33c
 kind: event
 lang: en
-path: /en/events/2002/losangeles02/grand-prix-los-angeles-2002-trial-winners
 title: Grand Prix - Los Angeles 2002 Trial Winners
 published: '2002-11-05'
 column_slug: null

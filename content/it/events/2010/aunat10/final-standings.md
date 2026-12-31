@@ -2,7 +2,6 @@
 id: qhry04pq
 kind: event
 lang: it
-path: /it/events/2010/aunat10/final-standings
 title: Final Standings
 published: '2010-07-25'
 column_slug: null

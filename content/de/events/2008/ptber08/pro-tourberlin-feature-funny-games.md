@@ -2,7 +2,6 @@
 id: bqfxx00h
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-feature-funny-games
 title: 'Pro Tour–Berlin Feature: Funny Games'
 published: null
 column_slug: null

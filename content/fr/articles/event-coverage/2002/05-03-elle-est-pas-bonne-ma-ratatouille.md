@@ -2,7 +2,6 @@
 id: 8jw897k3
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/05-03-elle-est-pas-bonne-ma-ratatouille
 title: Elle est pas bonne ma ratatouille?
 published: '2002-05-03'
 column_slug: event-coverage

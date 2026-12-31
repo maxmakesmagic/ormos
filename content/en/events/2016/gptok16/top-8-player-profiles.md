@@ -2,7 +2,6 @@
 id: hks0bymd
 kind: event
 lang: en
-path: /en/events/2016/gptok16/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-05-08'
 column_slug: null

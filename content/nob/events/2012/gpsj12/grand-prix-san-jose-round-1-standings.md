@@ -2,7 +2,6 @@
 id: k5djr1xe
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-1-standings
 title: Grand Prix San Jose Round 1 Standings
 published: '2012-10-13'
 column_slug: null

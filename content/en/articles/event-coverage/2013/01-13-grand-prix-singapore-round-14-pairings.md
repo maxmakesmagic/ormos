@@ -2,7 +2,6 @@
 id: 8wra4mf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-singapore-round-14-pairings
 title: Grand Prix Singapore Round 14 Pairings
 published: '2013-01-13'
 column_slug: event-coverage

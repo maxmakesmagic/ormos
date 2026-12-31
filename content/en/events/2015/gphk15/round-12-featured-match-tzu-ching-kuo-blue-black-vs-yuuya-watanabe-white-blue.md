@@ -2,7 +2,6 @@
 id: z3ehggy2
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-12-featured-match-tzu-ching-kuo-blue-black-vs-yuuya-watanabe-white-blue
 title: 'Round 12 Featured Match: Tzu Ching Kuo (Blue Black) vs. Yuuya Watanabe (White
   Blue)'
 published: '2015-08-09'

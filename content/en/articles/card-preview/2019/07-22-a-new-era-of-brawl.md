@@ -2,7 +2,6 @@
 id: 1p7gtgha
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/07-22-a-new-era-of-brawl
 title: A New Era of Brawl
 published: '2019-07-22'
 column_slug: card-preview

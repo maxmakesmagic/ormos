@@ -2,7 +2,6 @@
 id: v41mtjv8
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-07-18'
 column_slug: null

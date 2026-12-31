@@ -2,7 +2,6 @@
 id: vf614h8j
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/11-21-walk-of-ages-volume-one-3
 title: Walk of Ages, Volume One
 published: '2006-11-21'
 column_slug: limitedinformation

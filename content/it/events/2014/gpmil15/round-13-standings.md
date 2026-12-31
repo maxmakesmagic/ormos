@@ -2,7 +2,6 @@
 id: 4rk0xdxc
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-12-14'
 column_slug: null

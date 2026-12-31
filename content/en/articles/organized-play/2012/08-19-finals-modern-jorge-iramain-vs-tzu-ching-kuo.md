@@ -2,7 +2,6 @@
 id: 4xjzwy8e
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-finals-modern-jorge-iramain-vs-tzu-ching-kuo
 title: 'Finals Modern: Jorge Iramain vs. Tzu Ching Kuo'
 published: '2012-08-19'
 column_slug: organized-play

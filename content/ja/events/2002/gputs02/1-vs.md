@@ -2,7 +2,6 @@
 id: 2f53zxa1
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/1-vs
 title: 'ラウンド 1: 熊谷真一 vs. 深井弘一'
 published: null
 column_slug: null

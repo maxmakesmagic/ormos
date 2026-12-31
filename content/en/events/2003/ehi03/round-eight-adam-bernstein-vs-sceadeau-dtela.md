@@ -2,7 +2,6 @@
 id: t4jc1yy4
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-eight-adam-bernstein-vs-sceadeau-dtela
 title: 'Round eight: Adam Bernstein vs. Sceadeau D’Tela'
 published: null
 column_slug: null

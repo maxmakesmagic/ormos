@@ -2,7 +2,6 @@
 id: y02xp0yj
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-12-04'
 column_slug: null

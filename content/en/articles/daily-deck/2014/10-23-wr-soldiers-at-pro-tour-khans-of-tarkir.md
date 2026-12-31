@@ -2,7 +2,6 @@
 id: n1kshpf4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-23-wr-soldiers-at-pro-tour-khans-of-tarkir
 title: WR Soldiers at Pro Tour Khans of Tarkir
 published: '2014-10-23'
 column_slug: daily-deck

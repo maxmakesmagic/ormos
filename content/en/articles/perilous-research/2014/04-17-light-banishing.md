@@ -2,7 +2,6 @@
 id: ezptbdx9
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/04-17-light-banishing
 title: Light Banishing
 published: '2014-04-17'
 column_slug: perilous-research

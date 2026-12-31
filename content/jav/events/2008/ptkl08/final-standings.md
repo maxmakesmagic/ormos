@@ -2,7 +2,6 @@
 id: 110dpxyp
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/final-standings
 title: Final Standings
 published: null
 column_slug: null

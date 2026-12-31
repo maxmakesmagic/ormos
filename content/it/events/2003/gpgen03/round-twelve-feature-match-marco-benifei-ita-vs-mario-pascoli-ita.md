@@ -2,7 +2,6 @@
 id: b15v8248
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-twelve-feature-match-marco-benifei-ita-vs-mario-pascoli-ita
 title: 'Round Twelve Feature Match: Marco Benifei (ITA) vs. Mario Pascoli (ITA)'
 published: null
 column_slug: null

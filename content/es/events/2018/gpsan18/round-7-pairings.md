@@ -2,7 +2,6 @@
 id: b7p42n6d
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-03-08'
 column_slug: null

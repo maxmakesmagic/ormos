@@ -2,7 +2,6 @@
 id: f6cbjsqk
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-4-standings
 title: Round 4 Standings
 published: '2018-11-15'
 column_slug: null

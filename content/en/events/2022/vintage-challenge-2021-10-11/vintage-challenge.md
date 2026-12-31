@@ -2,7 +2,6 @@
 id: 6rtxr8b3
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2021-10-11/vintage-challenge
 title: Vintage Challenge
 published: '2021-10-11'
 column_slug: null

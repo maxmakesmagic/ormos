@@ -2,7 +2,6 @@
 id: femhatgv
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-23-empty-vessels-no-longer
 title: Empty Vessels No Longer
 published: '2016-03-23'
 column_slug: card-preview

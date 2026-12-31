@@ -2,7 +2,6 @@
 id: wfcfphky
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-grand-prix-melbourne-coverage-round-5-pairings
 title: Grand Prix Melbourne Coverage Round 5 Pairings
 published: '2014-03-01'
 column_slug: event-coverage

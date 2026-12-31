@@ -2,7 +2,6 @@
 id: m3cmmv3g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-tadayoshi-komiya-vs-clifford-tsiang-ming-yap
 title: 'Round 2 Feature Match: Tadayoshi Komiya vs. Clifford Tsiang Ming Yap'
 published: null
 column_slug: event-coverage

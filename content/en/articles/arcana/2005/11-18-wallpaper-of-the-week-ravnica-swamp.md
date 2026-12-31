@@ -2,7 +2,6 @@
 id: skz1k9f0
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-18-wallpaper-of-the-week-ravnica-swamp
 title: 'Wallpaper of the Week: Ravnica Swamp'
 published: '2005-11-18'
 column_slug: arcana

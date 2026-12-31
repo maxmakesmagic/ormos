@@ -2,7 +2,6 @@
 id: 0x3qppk8
 kind: event
 lang: nob
-path: /nob/events/2015/gplon15/round-6-green-pairings
 title: ROUND 6 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

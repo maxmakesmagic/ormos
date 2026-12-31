@@ -2,7 +2,6 @@
 id: 8ngxyj2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-round-2-pairings
 title: Round 2 Pairings
 published: '2010-08-20'
 column_slug: event-coverage

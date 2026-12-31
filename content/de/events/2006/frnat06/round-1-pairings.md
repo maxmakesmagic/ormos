@@ -2,7 +2,6 @@
 id: a4bc20ye
 kind: event
 lang: de
-path: /de/events/2006/frnat06/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

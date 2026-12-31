@@ -2,7 +2,6 @@
 id: 22cbbynb
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-10-commanders-arsenal
 title: Commander's Arsenal
 published: '2012-08-10'
 column_slug: arcana

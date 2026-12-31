@@ -2,7 +2,6 @@
 id: 3jx4k2en
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/05-06-mirage-block-and-tempest-block-return-to-magic-online
 title: Mirage Block and Tempest Block Return to Magic Online
 published: '2011-05-06'
 column_slug: magiconline

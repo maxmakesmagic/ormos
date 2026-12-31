@@ -2,7 +2,6 @@
 id: p3hpdq2z
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-02-27'
 column_slug: null

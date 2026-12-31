@@ -2,7 +2,6 @@
 id: s59kvzzr
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-12-03/pioneer-league
 title: Pioneer League
 published: '2020-12-03'
 column_slug: null

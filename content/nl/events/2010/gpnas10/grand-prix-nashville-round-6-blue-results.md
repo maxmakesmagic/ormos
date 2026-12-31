@@ -2,7 +2,6 @@
 id: nyfhy2wg
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-6-blue-results
 title: Grand Prix-Nashville Round 6 Blue Results
 published: '2010-11-20'
 column_slug: null

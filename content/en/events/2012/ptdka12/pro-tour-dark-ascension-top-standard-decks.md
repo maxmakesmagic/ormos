@@ -2,7 +2,6 @@
 id: 9ee35mkt
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/pro-tour-dark-ascension-top-standard-decks
 title: Pro Tour Dark Ascension Top Standard Decks
 published: '2012-02-11'
 column_slug: null

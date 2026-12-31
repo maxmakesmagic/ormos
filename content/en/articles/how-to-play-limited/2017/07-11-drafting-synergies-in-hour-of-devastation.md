@@ -2,7 +2,6 @@
 id: em02m10n
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/07-11-drafting-synergies-in-hour-of-devastation
 title: Drafting Synergies in Hour of Devastation
 published: '2017-07-11'
 column_slug: how-to-play-limited

@@ -2,7 +2,6 @@
 id: 93jddmwy
 kind: event
 lang: en
-path: /en/events/2011/barcelona11/grand-prix-barcelona-2011-trials
 title: Grand Prix Barcelona 2011 Trials
 published: null
 column_slug: null

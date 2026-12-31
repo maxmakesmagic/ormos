@@ -2,7 +2,6 @@
 id: vs0se68a
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

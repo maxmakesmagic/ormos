@@ -2,7 +2,6 @@
 id: k3etwmrq
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-2011-ukraine-national-championship
 title: 2011 Ukraine National Championship
 published: '2009-04-27'
 column_slug: feature

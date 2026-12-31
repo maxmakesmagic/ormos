@@ -2,7 +2,6 @@
 id: mq5p6tbs
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/draft-1
 title: Draft 1
 published: null
 column_slug: null

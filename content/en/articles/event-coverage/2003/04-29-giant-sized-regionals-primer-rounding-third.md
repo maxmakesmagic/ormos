@@ -2,7 +2,6 @@
 id: 5r69f1jh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-29-giant-sized-regionals-primer-rounding-third
 title: 'Giant Sized Regionals Primer: Rounding Third'
 published: '2003-04-29'
 column_slug: event-coverage

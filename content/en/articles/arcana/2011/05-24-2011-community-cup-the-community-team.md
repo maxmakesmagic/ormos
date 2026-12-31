@@ -2,7 +2,6 @@
 id: j87qkdzt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-24-2011-community-cup-the-community-team
 title: '2011 Community Cup: The Community Team'
 published: '2011-05-24'
 column_slug: arcana

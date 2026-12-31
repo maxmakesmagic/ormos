@@ -2,7 +2,6 @@
 id: nyeh6fhr
 kind: event
 lang: nob
-path: /nob/events/2015/legacychamp15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-08-22'
 column_slug: null

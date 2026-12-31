@@ -2,7 +2,6 @@
 id: znjt45pp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-16-announcing-from-the-vault-angels
 title: 'Announcing From the Vault: Angels'
 published: '2015-02-16'
 column_slug: arcana

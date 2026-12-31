@@ -2,7 +2,6 @@
 id: pr5tszct
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-10-standings
 title: Grand Prix Detroit 05 - Round 10 Standings
 published: null
 column_slug: null

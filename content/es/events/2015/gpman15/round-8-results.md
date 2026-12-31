@@ -2,7 +2,6 @@
 id: c0y5ns5h
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-01-03'
 column_slug: null

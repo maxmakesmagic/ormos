@@ -2,7 +2,6 @@
 id: xwbs77f1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-01-autumn-scene
 title: Autumn Scene
 published: '2007-05-01'
 column_slug: arcana

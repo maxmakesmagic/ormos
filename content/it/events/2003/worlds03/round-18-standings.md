@@ -2,7 +2,6 @@
 id: 81kb8ne4
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-18-standings
 title: Round 18 Standings
 published: null
 column_slug: null

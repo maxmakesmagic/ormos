@@ -2,7 +2,6 @@
 id: zh0htd76
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-10-26'
 column_slug: null

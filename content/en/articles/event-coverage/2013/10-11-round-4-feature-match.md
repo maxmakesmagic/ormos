@@ -2,7 +2,6 @@
 id: bq5936m5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-11-round-4-feature-match
 title: Round 4 Feature Match
 published: '2013-10-11'
 column_slug: event-coverage

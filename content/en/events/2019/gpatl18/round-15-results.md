@@ -2,7 +2,6 @@
 id: fj37kgtr
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-15-results
 title: Round 15 Results
 published: '2018-10-31'
 column_slug: null

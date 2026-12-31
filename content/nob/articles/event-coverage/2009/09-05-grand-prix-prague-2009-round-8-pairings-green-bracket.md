@@ -2,7 +2,6 @@
 id: naa33sr8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-8-pairings-green-bracket
 title: 'Grand Prix Prague 2009: Round 8 Pairings, Green Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

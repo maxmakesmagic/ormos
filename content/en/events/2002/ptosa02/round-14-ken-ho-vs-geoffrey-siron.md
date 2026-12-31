@@ -2,7 +2,6 @@
 id: fnqs4znf
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-14-ken-ho-vs-geoffrey-siron
 title: 'Round 14: Ken Ho vs. Geoffrey Siron'
 published: null
 column_slug: null

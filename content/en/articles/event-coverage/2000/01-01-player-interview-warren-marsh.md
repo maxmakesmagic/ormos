@@ -2,7 +2,6 @@
 id: zq6wh3sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-player-interview-warren-marsh
 title: 'Player Interview: Warren Marsh'
 published: '2000-01-01'
 column_slug: event-coverage

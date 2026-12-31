@@ -2,7 +2,6 @@
 id: k0c4ke8q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-8-alan-comer-vs-billy-moreno
 title: 'Round 8: Alan Comer (アメリカ) vs. Billy Moreno (アメリカ)'
 published: '2005-11-30'
 column_slug: event-coverage

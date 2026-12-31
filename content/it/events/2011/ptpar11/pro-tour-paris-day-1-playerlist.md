@@ -2,7 +2,6 @@
 id: xxs2xsa5
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-day-1-playerlist
 title: Pro Tour Paris Day 1 Playerlist
 published: '2011-02-10'
 column_slug: null

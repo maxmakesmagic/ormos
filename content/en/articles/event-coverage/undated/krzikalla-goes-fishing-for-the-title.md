@@ -2,7 +2,6 @@
 id: 07kvz0t6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/krzikalla-goes-fishing-for-the-title
 title: Krzikalla Goes Fishing For The Title
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 72et410g
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 90q1b5tq
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/abzan-a-retrospective
 title: 'Abzan: A Retrospective'
 published: '2016-01-10'
 column_slug: null

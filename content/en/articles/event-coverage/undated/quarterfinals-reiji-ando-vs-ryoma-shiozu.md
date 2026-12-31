@@ -2,7 +2,6 @@
 id: rxx7jd72
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-reiji-ando-vs-ryoma-shiozu
 title: 'Quarterfinals: Reiji Ando vs. Ryoma Shiozu'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 43yvvgbc
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/02-25-stargazing-on-a-budget
 title: Stargazing on a Budget
 published: '2014-02-25'
 column_slug: reconstructed

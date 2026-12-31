@@ -2,7 +2,6 @@
 id: 0n4p3swh
 kind: event
 lang: en
-path: /en/events/2020/gppra18/round-12-results
 title: Round 12 Results
 published: '2018-08-24'
 column_slug: null

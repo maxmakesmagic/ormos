@@ -2,7 +2,6 @@
 id: 72rwe7a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-1-results-by-player
 title: Round 1 Results By Player
 published: '2015-12-16'
 column_slug: event-coverage

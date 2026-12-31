@@ -2,7 +2,6 @@
 id: 0357szmj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-11-it-is-fated
 title: It is Fated!
 published: '2014-03-11'
 column_slug: arcana

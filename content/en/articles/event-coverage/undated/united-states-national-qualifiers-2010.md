@@ -2,7 +2,6 @@
 id: jd9f3w8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/united-states-national-qualifiers-2010
 title: United States National Qualifiers 2010
 published: null
 column_slug: event-coverage

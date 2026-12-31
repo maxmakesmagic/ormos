@@ -2,7 +2,6 @@
 id: prvt16df
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/finals-christian-calcano-grixis-delver-vs-jarvis-yu-lands
 title: 'Finals: Christian Calcano (Grixis Delver) vs. Jarvis Yu (Lands)'
 published: '2015-11-08'
 column_slug: null

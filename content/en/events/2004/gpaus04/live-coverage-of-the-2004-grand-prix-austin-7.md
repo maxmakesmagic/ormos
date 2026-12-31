@@ -2,7 +2,6 @@
 id: 5398n87g
 kind: event
 lang: en
-path: /en/events/2004/gpaus04/live-coverage-of-the-2004-grand-prix-austin-7
 title: Live Coverage of the 2004 Grand Prix Austin
 published: null
 column_slug: null

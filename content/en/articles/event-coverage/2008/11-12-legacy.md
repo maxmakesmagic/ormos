@@ -2,7 +2,6 @@
 id: vahhjzsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-legacy
 title: Legacy
 published: '2008-11-12'
 column_slug: event-coverage

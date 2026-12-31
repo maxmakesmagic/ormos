@@ -2,7 +2,6 @@
 id: 8rggaz6w
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-5-blue-results
 title: Round 5 Blue Results
 published: '2010-07-31'
 column_slug: null

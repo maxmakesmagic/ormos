@@ -2,7 +2,6 @@
 id: tdekvrz1
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-29-kaladesh-rptq-decklists-tokyo
 title: Kaladesh RPTQ Decklists Tokyo
 published: '2016-08-29'
 column_slug: rptq-top-8-decklists

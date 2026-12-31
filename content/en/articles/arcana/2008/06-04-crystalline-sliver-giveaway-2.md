@@ -2,7 +2,6 @@
 id: vy1rj4gn
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-04-crystalline-sliver-giveaway-2
 title: Crystalline Sliver Giveaway
 published: '2008-06-04'
 column_slug: arcana

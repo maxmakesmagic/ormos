@@ -2,7 +2,6 @@
 id: rmyq65mw
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-new-hampshire-standard
 title: '2010 National Qualifiers: New Hampshire, Standard'
 published: null
 column_slug: null

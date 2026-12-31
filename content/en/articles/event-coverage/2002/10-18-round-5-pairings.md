@@ -2,7 +2,6 @@
 id: fsk8f3v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-5-pairings
 title: Round 5 Pairings
 published: '2002-10-18'
 column_slug: event-coverage

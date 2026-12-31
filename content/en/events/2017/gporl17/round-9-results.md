@@ -2,7 +2,6 @@
 id: xxxqhaws
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-03-25'
 column_slug: null

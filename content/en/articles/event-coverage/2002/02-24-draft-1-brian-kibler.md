@@ -2,7 +2,6 @@
 id: xept0jv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-draft-1-brian-kibler
 title: 'Draft 1: Brian Kibler'
 published: '2002-02-24'
 column_slug: event-coverage

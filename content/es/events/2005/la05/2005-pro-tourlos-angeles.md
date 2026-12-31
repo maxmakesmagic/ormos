@@ -2,7 +2,6 @@
 id: g20jva0w
 kind: event
 lang: es
-path: /es/events/2005/la05/2005-pro-tourlos-angeles
 title: 2005 Pro Tour–Los Angeles
 published: null
 column_slug: null

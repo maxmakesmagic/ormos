@@ -2,7 +2,6 @@
 id: bd4r7hw0
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-3-results
 title: '2009 Pro Tour–Kyoto: Round 3 Results'
 published: '2009-02-27'
 column_slug: null

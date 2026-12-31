@@ -2,7 +2,6 @@
 id: pj112pck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-2-results
 title: Round 2 Results
 published: '2018-04-05'
 column_slug: event-coverage

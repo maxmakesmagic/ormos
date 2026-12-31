@@ -2,7 +2,6 @@
 id: 3ggptvqj
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-23-what-if-with-odyssey-art
 title: '"What If?" with Odyssey art'
 published: '2002-12-23'
 column_slug: arcana

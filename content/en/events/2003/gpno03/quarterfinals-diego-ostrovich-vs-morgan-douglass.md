@@ -2,7 +2,6 @@
 id: ttnf7c07
 kind: event
 lang: en
-path: /en/events/2003/gpno03/quarterfinals-diego-ostrovich-vs-morgan-douglass
 title: 'Quarterfinals: Diego Ostrovich vs. Morgan Douglass'
 published: null
 column_slug: null

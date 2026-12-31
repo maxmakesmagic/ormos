@@ -2,7 +2,6 @@
 id: a1sd3aj3
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/04-10-phenomenal-cosmic-powers
 title: Phenomenal Cosmic Powers
 published: '2014-04-10'
 column_slug: command-tower

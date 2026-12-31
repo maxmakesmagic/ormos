@@ -2,7 +2,6 @@
 id: 4x7kdkjy
 kind: story
 lang: en
-path: /story/planeswalkers/ob-nixilis
 title: OB NIXILIS
 published: null
 authors: []

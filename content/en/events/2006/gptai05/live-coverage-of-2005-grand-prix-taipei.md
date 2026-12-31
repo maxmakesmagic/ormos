@@ -2,7 +2,6 @@
 id: ek61gx2n
 kind: event
 lang: en
-path: /en/events/2006/gptai05/live-coverage-of-2005-grand-prix-taipei
 title: Live Coverage of 2005 Grand Prix Taipei!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6rzm0fk4
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-13-mystery-art-descriptions-2
 title: 'Mystery Art Descriptions #2'
 published: '2007-12-13'
 column_slug: arcana

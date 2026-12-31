@@ -2,7 +2,6 @@
 id: wgrqm27t
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-10-04'
 column_slug: null

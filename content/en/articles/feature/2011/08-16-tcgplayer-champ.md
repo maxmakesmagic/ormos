@@ -2,7 +2,6 @@
 id: 5btec64d
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-16-tcgplayer-champ
 title: TCGPlayer Champ
 published: '2011-08-16'
 column_slug: feature

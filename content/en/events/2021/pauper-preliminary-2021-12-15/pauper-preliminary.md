@@ -2,7 +2,6 @@
 id: za5a5fkg
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-12-15/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-12-15'
 column_slug: null

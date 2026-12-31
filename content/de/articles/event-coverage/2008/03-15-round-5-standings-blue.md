@@ -2,7 +2,6 @@
 id: s8s7hy1z
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

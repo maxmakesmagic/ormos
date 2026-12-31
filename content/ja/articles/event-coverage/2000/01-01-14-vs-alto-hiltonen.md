@@ -2,7 +2,6 @@
 id: v489j0j4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-14-vs-alto-hiltonen
 title: 'ラウンド 14: 岡本尋 vs. Alto Hiltonen'
 published: '2000-01-01'
 column_slug: event-coverage

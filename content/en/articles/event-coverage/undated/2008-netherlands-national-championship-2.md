@@ -2,7 +2,6 @@
 id: hn4jbzzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-netherlands-national-championship-2
 title: 2008 Netherlands National Championship
 published: null
 column_slug: event-coverage

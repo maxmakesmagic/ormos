@@ -2,7 +2,6 @@
 id: 7w5y1c03
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-03-12'
 column_slug: null

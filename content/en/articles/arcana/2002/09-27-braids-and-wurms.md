@@ -2,7 +2,6 @@
 id: jc9vj4ja
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-27-braids-and-wurms
 title: Braids and Wurms
 published: '2002-09-27'
 column_slug: arcana

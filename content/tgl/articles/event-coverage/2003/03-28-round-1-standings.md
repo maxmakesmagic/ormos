@@ -2,7 +2,6 @@
 id: 6yax0xfb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-1-standings
 title: Round 1 Standings
 published: '2003-03-28'
 column_slug: event-coverage

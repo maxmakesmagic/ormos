@@ -2,7 +2,6 @@
 id: z3qzqq60
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2003-08-07'
 column_slug: event-coverage

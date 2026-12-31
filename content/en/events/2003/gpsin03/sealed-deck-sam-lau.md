@@ -2,7 +2,6 @@
 id: j9brdded
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/sealed-deck-sam-lau
 title: 'Sealed Deck: Sam Lau'
 published: null
 column_slug: null

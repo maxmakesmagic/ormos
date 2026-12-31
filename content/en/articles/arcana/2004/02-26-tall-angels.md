@@ -2,7 +2,6 @@
 id: m3txb0vx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-26-tall-angels
 title: Tall Angels
 published: '2004-02-26'
 column_slug: arcana

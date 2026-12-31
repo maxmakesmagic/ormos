@@ -2,7 +2,6 @@
 id: gkwggcc8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-19-modern-the-enchanted
 title: Modern, the Enchanted
 published: '2014-02-19'
 column_slug: daily-deck

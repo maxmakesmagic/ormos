@@ -2,7 +2,6 @@
 id: 23n6sz0n
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-player-profiles-part-3
 title: PLAYER PROFILES, PART 3
 published: '2014-03-24'
 column_slug: feature

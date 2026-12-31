@@ -2,7 +2,6 @@
 id: 51w6h3jf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-block-constructed-land-count
 title: Block Constructed Land Count
 published: '2002-08-16'
 column_slug: event-coverage

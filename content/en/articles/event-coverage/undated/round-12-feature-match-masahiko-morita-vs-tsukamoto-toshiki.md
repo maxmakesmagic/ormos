@@ -2,7 +2,6 @@
 id: 84bf63ww
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-masahiko-morita-vs-tsukamoto-toshiki
 title: 'Round 12 Feature Match: Masahiko Morita vs. Tsukamoto Toshiki'
 published: null
 column_slug: event-coverage

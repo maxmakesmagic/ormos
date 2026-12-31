@@ -2,7 +2,6 @@
 id: 79jbzz3s
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-10-results
 title: Round 10 Results
 published: '2019-02-19'
 column_slug: null

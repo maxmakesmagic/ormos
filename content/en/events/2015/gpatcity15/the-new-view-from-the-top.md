@@ -2,7 +2,6 @@
 id: fna2gvpe
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/the-new-view-from-the-top
 title: The (New) View From The Top
 published: '2015-05-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kccbeayq
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-26-summer-of-magic-7
 title: Summer of Magic
 published: '2003-06-26'
 column_slug: feature

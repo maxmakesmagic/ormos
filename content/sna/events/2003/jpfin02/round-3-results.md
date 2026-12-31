@@ -2,7 +2,6 @@
 id: 0g1mfrng
 kind: event
 lang: sna
-path: /sna/events/2003/jpfin02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

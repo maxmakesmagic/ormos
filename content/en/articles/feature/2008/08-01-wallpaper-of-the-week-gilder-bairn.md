@@ -2,7 +2,6 @@
 id: n4775fgf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-01-wallpaper-of-the-week-gilder-bairn
 title: 'Wallpaper of the Week: Gilder Bairn'
 published: '2008-08-01'
 column_slug: feature

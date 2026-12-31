@@ -2,7 +2,6 @@
 id: meznqfrx
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-public-events-sunday-legacy
 title: '2010 Magic: The Gathering World Championships Public Events: Sunday Legacy
   Constructed'
 published: '2010-12-12'

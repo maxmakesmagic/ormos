@@ -2,7 +2,6 @@
 id: je5g1e5v
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-7-results
 title: Round 7 Results
 published: '2015-11-01'
 column_slug: null

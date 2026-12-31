@@ -2,7 +2,6 @@
 id: t6h2znnq
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-6-standings-by-score-2
 title: Round 6 Standings (by Score)
 published: null
 column_slug: feature

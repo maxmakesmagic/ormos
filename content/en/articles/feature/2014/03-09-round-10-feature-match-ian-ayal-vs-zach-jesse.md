@@ -2,7 +2,6 @@
 id: d0fz2snr
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-round-10-feature-match-ian-ayal-vs-zach-jesse
 title: ROUND 10 FEATURE MATCH - IAN AYAL VS. ZACH JESSE
 published: '2014-03-09'
 column_slug: feature

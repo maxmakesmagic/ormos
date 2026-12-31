@@ -2,7 +2,6 @@
 id: zx47s2rk
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

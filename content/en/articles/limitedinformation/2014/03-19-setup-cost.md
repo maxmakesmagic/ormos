@@ -2,7 +2,6 @@
 id: hbds7pm6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/03-19-setup-cost
 title: Setup Cost
 published: '2014-03-19'
 column_slug: limitedinformation

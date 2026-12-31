@@ -2,7 +2,6 @@
 id: ffpeqqr5
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-25-canada-national-champ
 title: Canada National Champ
 published: '2011-08-25'
 column_slug: feature

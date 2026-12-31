@@ -2,7 +2,6 @@
 id: 5kbbq4yx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-27-week-in-review-aug-14-20
 title: 'Week in Review: Aug. 14-20'
 published: '2003-09-27'
 column_slug: event-coverage

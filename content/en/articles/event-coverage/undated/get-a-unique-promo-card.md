@@ -2,7 +2,6 @@
 id: y6c0xzjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/get-a-unique-promo-card
 title: Get a UNIQUE promo card!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fm0n7m45
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-15-feature-match-bo-sun-vs-lee-shi-tian
 title: 'ROUND 15 FEATURE MATCH: BO SUN VS. LEE SHI TIAN'
 published: '2015-01-11'
 column_slug: null

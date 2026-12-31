@@ -2,7 +2,6 @@
 id: s91k7pt4
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-09-conflux-design-feature-article-2
 title: Conflux Design Feature Article
 published: '2009-02-09'
 column_slug: feature

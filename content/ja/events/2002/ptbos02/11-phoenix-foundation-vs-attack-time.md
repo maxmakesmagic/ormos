@@ -2,7 +2,6 @@
 id: wtbybg5x
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/11-phoenix-foundation-vs-attack-time
 title: 'ラウンド 11: Phoenix Foundation vs. Attack Time'
 published: null
 column_slug: null

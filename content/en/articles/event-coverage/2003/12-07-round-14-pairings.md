@@ -2,7 +2,6 @@
 id: d4khe1jz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-14-pairings
 title: Round 14 Pairings
 published: '2003-12-07'
 column_slug: event-coverage

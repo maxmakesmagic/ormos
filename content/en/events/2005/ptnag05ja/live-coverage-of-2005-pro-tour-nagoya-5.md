@@ -2,7 +2,6 @@
 id: crrc1zhh
 kind: event
 lang: en
-path: /en/events/2005/ptnag05ja/live-coverage-of-2005-pro-tour-nagoya-5
 title: Live Coverage of 2005 Pro Tour Nagoya
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m0h85fdy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2
 title: Ten Things Every Game Needs, Part 1 & Part 2
 published: '2011-12-19'
 column_slug: makingmagic

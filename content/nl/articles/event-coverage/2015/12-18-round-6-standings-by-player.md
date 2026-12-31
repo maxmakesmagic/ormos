@@ -2,7 +2,6 @@
 id: vxc66v1p
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-18-round-6-standings-by-player
 title: Round 6 Standings by Player
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6r1rqhyc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/10-30-green-bracket-results
 title: Green Bracket - Results
 published: '2010-10-30'
 column_slug: event-coverage

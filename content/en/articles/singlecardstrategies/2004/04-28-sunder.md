@@ -2,7 +2,6 @@
 id: 3ehrg49e
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/04-28-sunder
 title: Sunder
 published: '2004-04-28'
 column_slug: singlecardstrategies

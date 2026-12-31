@@ -2,7 +2,6 @@
 id: 9mtwhcm8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-michael-pustilnik-vs-noah-boeken
 title: 'Round 4: Michael Pustilnik vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

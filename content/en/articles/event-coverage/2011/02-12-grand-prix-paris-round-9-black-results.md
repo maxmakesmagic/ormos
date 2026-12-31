@@ -2,7 +2,6 @@
 id: ryav51rp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-9-black-results
 title: Grand Prix Paris Round 9 Black Results
 published: '2011-02-12'
 column_slug: event-coverage

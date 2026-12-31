@@ -2,7 +2,6 @@
 id: cm6rw1w6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/07-22-on-repeat
 title: On Repeat
 published: '2011-07-22'
 column_slug: latestdevelopments

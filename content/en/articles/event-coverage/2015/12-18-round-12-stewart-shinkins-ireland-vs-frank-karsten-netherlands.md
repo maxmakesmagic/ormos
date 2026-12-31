@@ -2,7 +2,6 @@
 id: x2xq4076
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-stewart-shinkins-ireland-vs-frank-karsten-netherlands
 title: 'Round 12: Stewart Shinkins (Ireland) vs. Frank Karsten (Netherlands)'
 published: '2015-12-18'
 column_slug: event-coverage

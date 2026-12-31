@@ -2,7 +2,6 @@
 id: t4kwttd6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-16-lands-multiplayer-hall-of-fame
 title: LANDS - MULTIPLAYER HALL OF FAME
 published: '2014-10-16'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: w55akcen
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-02-draft-dgm-gtc-rtr-champs-549274813
 title: 'Draft DGM GTC RTR Champs #549274813'
 published: '2013-06-02'
 column_slug: magic-online-results

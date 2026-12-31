@@ -2,7 +2,6 @@
 id: wh6a10qa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i
 title: Cosmic Encounter, Part I
 published: '2008-10-13'
 column_slug: makingmagic

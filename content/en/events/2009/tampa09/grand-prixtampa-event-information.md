@@ -2,7 +2,6 @@
 id: waxqxgfc
 kind: event
 lang: en
-path: /en/events/2009/tampa09/grand-prixtampa-event-information
 title: Grand Prix–Tampa Event Information
 published: '2009-09-01'
 column_slug: null

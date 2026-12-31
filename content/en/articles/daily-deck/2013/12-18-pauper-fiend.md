@@ -2,7 +2,6 @@
 id: gh5k8k78
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-18-pauper-fiend
 title: Pauper Fiend
 published: '2013-12-18'
 column_slug: daily-deck

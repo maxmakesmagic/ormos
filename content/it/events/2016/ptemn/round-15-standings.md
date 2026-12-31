@@ -2,7 +2,6 @@
 id: 03xped3k
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-08-06'
 column_slug: null

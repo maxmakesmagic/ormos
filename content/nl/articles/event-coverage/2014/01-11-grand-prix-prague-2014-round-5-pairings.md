@@ -2,7 +2,6 @@
 id: js9a5pgh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-5-pairings
 title: Grand Prix Prague 2014 Round 5 Pairings
 published: '2014-01-11'
 column_slug: event-coverage

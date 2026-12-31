@@ -2,7 +2,6 @@
 id: x3549gx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-kenichi-fujita-vs-satoshi-nakamura
 title: 'Round 14 Feature Match: Kenichi Fujita vs. Satoshi Nakamura'
 published: '2000-01-01'
 column_slug: event-coverage

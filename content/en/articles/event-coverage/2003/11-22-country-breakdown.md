@@ -2,7 +2,6 @@
 id: h1vm5skn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-country-breakdown
 title: Country Breakdown
 published: '2003-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5r8xm7b8
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-02-enchantress
 title: Enchantress
 published: '2010-12-02'
 column_slug: feature

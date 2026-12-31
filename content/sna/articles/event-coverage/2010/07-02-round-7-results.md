@@ -2,7 +2,6 @@
 id: z1jsharp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-7-results
 title: Round 7 Results
 published: '2010-07-02'
 column_slug: event-coverage

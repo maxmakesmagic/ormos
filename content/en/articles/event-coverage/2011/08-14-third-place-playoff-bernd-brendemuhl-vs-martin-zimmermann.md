@@ -2,7 +2,6 @@
 id: zwxv4k5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-third-place-playoff-bernd-brendemuhl-vs-martin-zimmermann
 title: Third-place playoff - Bernd Brendemühl vs. Martin Zimmermann
 published: '2011-08-14'
 column_slug: event-coverage

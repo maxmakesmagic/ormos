@@ -2,7 +2,6 @@
 id: dqmrvjyq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-8-ayumi-gundan-vs-31-1-1
 title: 'ラウンド 8: Ayumi Gundan vs (3×1)-1+1'
 published: '2003-09-13'
 column_slug: event-coverage

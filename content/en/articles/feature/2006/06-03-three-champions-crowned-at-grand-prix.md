@@ -2,7 +2,6 @@
 id: jdcm8gne
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-03-three-champions-crowned-at-grand-prix
 title: Three Champions Crowned at Grand Prix
 published: '2006-06-03'
 column_slug: feature

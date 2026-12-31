@@ -2,7 +2,6 @@
 id: c1gxpkk6
 kind: event
 lang: nl
-path: /nl/events/2012/gpslc12/grand-prix-salt-lake-city-round-6-results
 title: Grand Prix Salt Lake City Round 6 Results
 published: '2012-03-31'
 column_slug: null

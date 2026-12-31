@@ -2,7 +2,6 @@
 id: rz7h4rpc
 kind: event
 lang: en
-path: /en/events/2017/ptaer/quarterfinals-stage-2-liu-yuchen-mardu-vehicles-vs-eduardo-sajgalik-mardu
 title: 'Quarterfinals Stage 2: Liu Yuchen (Mardu Vehicles) vs. Eduardo Sajgalik (Mardu
   Vehicles)'
 published: '2017-02-05'

@@ -2,7 +2,6 @@
 id: 5s5ybs7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-friday-6-30-p-m-drafting-with-jonathan-randle
 title: 'Friday, 6:30 p.m.: Drafting with Jonathan Randle'
 published: '2011-08-19'
 column_slug: event-coverage

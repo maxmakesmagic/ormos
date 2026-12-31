@@ -2,7 +2,6 @@
 id: n5d1bn0w
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-13-back-from-the-dead
 title: Back from the Dead
 published: '2014-02-13'
 column_slug: feature

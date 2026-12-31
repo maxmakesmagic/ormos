@@ -2,7 +2,6 @@
 id: y9wfbevx
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-16-cosplay-and-you-a-worldwide-community
 title: 'Cosplay and You: A Worldwide Community'
 published: '2016-02-16'
 column_slug: magic-lifestyle

@@ -2,7 +2,6 @@
 id: m6tbw8a8
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-28-webcomic-sneak-peek
 title: Webcomic Sneak Peek
 published: '2007-05-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3sab1d0s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-1-pairings
 title: Round 1 Pairings
 published: '2004-06-12'
 column_slug: event-coverage

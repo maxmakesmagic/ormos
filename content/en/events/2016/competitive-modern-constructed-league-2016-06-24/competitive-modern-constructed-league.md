@@ -2,7 +2,6 @@
 id: fhdv1xav
 kind: event
 lang: en
-path: /en/events/2016/competitive-modern-constructed-league-2016-06-24/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2016-06-24'
 column_slug: null

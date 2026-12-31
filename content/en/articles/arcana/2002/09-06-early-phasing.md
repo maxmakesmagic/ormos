@@ -2,7 +2,6 @@
 id: c81dv9hs
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-06-early-phasing
 title: Early phasing
 published: '2002-09-06'
 column_slug: arcana

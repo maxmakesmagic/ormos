@@ -2,7 +2,6 @@
 id: maj68hes
 kind: event
 lang: en
-path: /en/events/2015/gppar15/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2015-05-09'
 column_slug: null

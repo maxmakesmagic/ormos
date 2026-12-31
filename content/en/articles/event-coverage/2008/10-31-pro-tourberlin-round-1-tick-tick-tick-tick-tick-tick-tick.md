@@ -2,7 +2,6 @@
 id: hdm6pq6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-1-tick-tick-tick-tick-tick-tick-tick
 title: 'Pro Tour–Berlin Round 1: Tick Tick Tick Tick Tick Tick Tick....'
 published: '2008-10-31'
 column_slug: event-coverage

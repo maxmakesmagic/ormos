@@ -2,7 +2,6 @@
 id: bpbsx5b5
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

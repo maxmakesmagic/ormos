@@ -2,7 +2,6 @@
 id: rsty6wg7
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-12-boyd-hardie-vs-jason-howden
 title: 'Round 12: Boyd Hardie vs. Jason Howden'
 published: null
 column_slug: null

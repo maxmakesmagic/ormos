@@ -2,7 +2,6 @@
 id: 9wf7g60p
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-9wf7g60p
 title: TOP 8 DECKLISTS
 published: 2017-02-19
 event_code: null

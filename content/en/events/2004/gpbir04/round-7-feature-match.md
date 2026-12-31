@@ -2,7 +2,6 @@
 id: ggt8z5ey
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-7-feature-match
 title: 'Round 7 Feature Match:'
 published: null
 column_slug: null

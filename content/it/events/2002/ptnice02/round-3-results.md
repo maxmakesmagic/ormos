@@ -2,7 +2,6 @@
 id: f10yj9zz
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

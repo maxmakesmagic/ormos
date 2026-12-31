@@ -2,7 +2,6 @@
 id: q4p5hajq
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-grand-prix-toronto-2013-trials
 title: Grand Prix Toronto 2013 Trials
 published: '2013-05-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wnx7gsw7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-17-mtg-arena-announcements-august-17-2022
 title: MTG Arena Announcements, August 17, 2022
 published: '2022-08-17'
 column_slug: mtg-arena

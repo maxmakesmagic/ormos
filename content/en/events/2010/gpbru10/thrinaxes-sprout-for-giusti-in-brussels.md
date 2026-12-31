@@ -2,7 +2,6 @@
 id: a1t7geta
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/thrinaxes-sprout-for-giusti-in-brussels
 title: Thrinaxes Sprout for Giusti in Brussels
 published: '2010-03-28'
 column_slug: null

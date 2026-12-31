@@ -2,7 +2,6 @@
 id: 9043194c
 kind: article
 lang: en
-path: /en/articles/duelist-dominian-chronicles/1998/24-the-lurkers-guide-to-the-stronghold
 title: The Lurker's Guide to the Stronghold
 published: '1998'
 column_slug: duelist-dominian-chronicles

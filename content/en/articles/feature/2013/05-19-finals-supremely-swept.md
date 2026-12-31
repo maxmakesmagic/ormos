@@ -2,7 +2,6 @@
 id: 0apqbf0g
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-finals-supremely-swept
 title: 'Finals: Supremely Swept'
 published: '2013-05-19'
 column_slug: feature

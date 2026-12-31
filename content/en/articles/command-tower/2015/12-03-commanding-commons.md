@@ -2,7 +2,6 @@
 id: vrj2q3fj
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/12-03-commanding-commons
 title: Commanding Commons
 published: '2015-12-03'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: ekpx7jqp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-1-jon-finkel-jon-finkel-and-the-table-of-death
 title: 'Draft 1: Jon Finkel Jon Finkel and the Table of Death'
 published: '2000-01-01'
 column_slug: feature

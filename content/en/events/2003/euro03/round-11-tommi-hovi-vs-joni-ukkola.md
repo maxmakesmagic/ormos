@@ -2,7 +2,6 @@
 id: v5qkp6gc
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-11-tommi-hovi-vs-joni-ukkola
 title: 'Round 11: Tommi Hovi vs. Joni Ukkola'
 published: null
 column_slug: null

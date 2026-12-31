@@ -2,7 +2,6 @@
 id: tdbraz40
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-12-results
 title: Round 12 Results
 published: '2004-01-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7fjztx1r
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-01-28'
 column_slug: null

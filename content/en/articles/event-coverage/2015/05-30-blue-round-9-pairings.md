@@ -2,7 +2,6 @@
 id: grcajnj8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/05-30-blue-round-9-pairings
 title: BLUE ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4fzk7p29
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-17-conflux-fat-pack
 title: Conflux Fat Pack
 published: '2008-12-17'
 column_slug: arcana

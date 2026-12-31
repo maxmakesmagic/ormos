@@ -2,7 +2,6 @@
 id: pmpy668x
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/02-15-day-two-standard-metagame-breakdown
 title: Day Two Standard Metagame Breakdown
 published: '2013-02-15'
 column_slug: uncategorised

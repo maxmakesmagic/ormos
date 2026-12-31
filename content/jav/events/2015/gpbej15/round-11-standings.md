@@ -2,7 +2,6 @@
 id: w685g9jk
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-11-standings
 title: Round 11 Standings
 published: '2015-10-25'
 column_slug: null

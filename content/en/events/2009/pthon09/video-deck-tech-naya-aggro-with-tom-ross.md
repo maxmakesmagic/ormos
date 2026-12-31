@@ -2,7 +2,6 @@
 id: m31wp24s
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-deck-tech-naya-aggro-with-tom-ross
 title: 'Video Deck Tech: Naya Aggro with Tom Ross'
 published: '2009-06-06'
 column_slug: null

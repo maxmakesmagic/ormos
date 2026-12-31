@@ -2,7 +2,6 @@
 id: ebexvsd3
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

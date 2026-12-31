@@ -2,7 +2,6 @@
 id: h0d7gysd
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-11-landing-face-down
 title: 'Round 11: Landing Face Down'
 published: null
 column_slug: null

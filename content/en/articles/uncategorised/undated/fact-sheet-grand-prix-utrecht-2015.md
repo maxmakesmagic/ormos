@@ -2,7 +2,6 @@
 id: a9w0vx1f
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-utrecht-2015
 title: FACT SHEET GRAND PRIX UTRECHT 2015
 published: null
 column_slug: uncategorised

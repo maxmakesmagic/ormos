@@ -2,7 +2,6 @@
 id: 65hnbftw
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-25-darksteel
 title: Darksteel
 published: '2003-04-25'
 column_slug: arcana

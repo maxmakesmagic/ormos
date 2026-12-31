@@ -2,7 +2,6 @@
 id: vpjf32ec
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-08-19'
 column_slug: null

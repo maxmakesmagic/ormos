@@ -2,7 +2,6 @@
 id: kys9g2yh
 kind: event
 lang: nob
-path: /nob/events/2007/gpnj06/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

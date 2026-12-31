@@ -2,7 +2,6 @@
 id: t4h2zhw2
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-t4h2zhw2
 title: Tournament Results & Decklists
 published: null
 event_code: null

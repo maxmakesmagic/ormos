@@ -2,7 +2,6 @@
 id: m1kfw0y6
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-17-faerie-fire
 title: '2008 Worlds Round 17: Faerie Fire'
 published: null
 column_slug: null

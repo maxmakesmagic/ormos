@@ -2,7 +2,6 @@
 id: wrd303d0
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

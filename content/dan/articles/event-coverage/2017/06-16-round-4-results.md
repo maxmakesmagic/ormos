@@ -2,7 +2,6 @@
 id: scshndme
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-16-round-4-results
 title: ROUND 4 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

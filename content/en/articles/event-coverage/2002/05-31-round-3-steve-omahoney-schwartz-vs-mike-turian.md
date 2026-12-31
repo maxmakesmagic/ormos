@@ -2,7 +2,6 @@
 id: ews2hfhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-3-steve-omahoney-schwartz-vs-mike-turian
 title: 'Round 3: Steve O''Mahoney-Schwartz vs. Mike Turian'
 published: '2002-05-31'
 column_slug: event-coverage

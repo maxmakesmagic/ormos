@@ -2,7 +2,6 @@
 id: aaac65g1
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-08-wallpaper-of-the-week-illusory-angel
 title: 'Wallpaper of the Week: Illusory Angel'
 published: '2012-06-08'
 column_slug: arcana

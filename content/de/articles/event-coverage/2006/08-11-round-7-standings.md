@@ -2,7 +2,6 @@
 id: q4bytcqj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-7-standings
 title: Round 7 Standings
 published: '2006-08-11'
 column_slug: event-coverage

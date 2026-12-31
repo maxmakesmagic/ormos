@@ -2,7 +2,6 @@
 id: 006n8266
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-28-legions-goblin-token
 title: Legions Goblin token
 published: '2003-03-28'
 column_slug: arcana

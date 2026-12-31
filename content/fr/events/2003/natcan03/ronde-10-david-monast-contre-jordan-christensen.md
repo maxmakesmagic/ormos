@@ -2,7 +2,6 @@
 id: 77y08cm3
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-10-david-monast-contre-jordan-christensen
 title: 'Ronde 10 : David Monast contre Jordan Christensen'
 published: null
 column_slug: null

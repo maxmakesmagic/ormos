@@ -2,7 +2,6 @@
 id: 62g6gvn7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-31-magic-online-championship-winning-decklist
 title: Magic Online Championship Winning Decklist
 published: '2014-03-31'
 column_slug: daily-deck

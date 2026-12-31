@@ -2,7 +2,6 @@
 id: c2hr0vs7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/07-17-wacky-winchester
 title: Wacky Winchester
 published: '2012-07-17'
 column_slug: seriousfun

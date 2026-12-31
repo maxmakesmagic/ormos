@@ -2,7 +2,6 @@
 id: bq883j4t
 kind: event
 lang: en
-path: /en/events/2014/gpphx14/grand-prix-phoenix-day-2-coverage
 title: Grand Prix Phoenix Day 2 Coverage
 published: '2014-04-06'
 column_slug: null

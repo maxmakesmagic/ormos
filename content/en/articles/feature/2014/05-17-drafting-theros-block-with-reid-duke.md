@@ -2,7 +2,6 @@
 id: s5fkqrg0
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-drafting-theros-block-with-reid-duke
 title: DRAFTING THEROS BLOCK WITH REID DUKE
 published: '2014-05-17'
 column_slug: feature

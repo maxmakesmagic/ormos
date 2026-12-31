@@ -2,7 +2,6 @@
 id: pqm6za14
 kind: event
 lang: de
-path: /de/events/2004/gpvie04/live-coverage-of-the-2004-grand-prix-vienna-33
 title: Live Coverage of the 2004 Grand Prix Vienna
 published: null
 column_slug: null

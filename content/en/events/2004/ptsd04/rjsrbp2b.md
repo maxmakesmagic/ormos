@@ -2,7 +2,6 @@
 id: rjsrbp2b
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/rjsrbp2b
 title: Untitled document
 published: null
 column_slug: null

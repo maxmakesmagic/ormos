@@ -2,7 +2,6 @@
 id: tt6s5atq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-by-table
 title: Gateway Round 5 (By Table)
 published: '2000-01-01'
 column_slug: event-coverage

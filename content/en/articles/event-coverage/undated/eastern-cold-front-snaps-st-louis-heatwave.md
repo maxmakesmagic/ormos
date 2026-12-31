@@ -2,7 +2,6 @@
 id: 5x08m8z4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/eastern-cold-front-snaps-st-louis-heatwave
 title: Eastern Cold Front Snaps St. Louis Heatwave!
 published: null
 column_slug: event-coverage

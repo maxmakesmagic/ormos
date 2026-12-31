@@ -2,7 +2,6 @@
 id: d8ag4a1b
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-finals-return-to-glory
 title: 'Finals: Return to Glory'
 published: '2013-08-04'
 column_slug: feature

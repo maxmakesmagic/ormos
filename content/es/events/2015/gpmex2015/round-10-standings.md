@@ -2,7 +2,6 @@
 id: 9vwq9wc2
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-02-01'
 column_slug: null

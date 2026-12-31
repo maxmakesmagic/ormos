@@ -2,7 +2,6 @@
 id: xvgr3pre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-quarterfinals-blue-sunday-jon-sonne-vs-alex-lieberman
 title: 'Quarterfinals: Blue Sunday:Jon Sonne vs. Alex Lieberman'
 published: '2005-08-14'
 column_slug: event-coverage

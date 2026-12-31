@@ -2,7 +2,6 @@
 id: wevze48b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-24-razing-the-stakes
 title: Razing the Stakes
 published: '2013-07-24'
 column_slug: daily-deck

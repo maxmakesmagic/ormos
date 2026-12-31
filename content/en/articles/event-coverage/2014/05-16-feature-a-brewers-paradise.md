@@ -2,7 +2,6 @@
 id: b0tnnk7s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-a-brewers-paradise
 title: 'Feature: A Brewer''s Paradise?'
 published: '2014-05-16'
 column_slug: event-coverage

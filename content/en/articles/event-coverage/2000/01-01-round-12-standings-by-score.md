@@ -2,7 +2,6 @@
 id: 5svpq9k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-standings-by-score
 title: Round 12 Standings (by Score)
 published: '2000-01-01'
 column_slug: event-coverage

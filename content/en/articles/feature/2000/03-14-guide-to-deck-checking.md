@@ -2,7 +2,6 @@
 id: 0e6pztxv
 kind: article
 lang: en
-path: /en/articles/feature/2000/03-14-guide-to-deck-checking
 title: Guide to Deck-Checking
 published: '2000-03-14'
 column_slug: feature

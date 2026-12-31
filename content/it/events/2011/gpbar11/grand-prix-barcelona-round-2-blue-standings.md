@@ -2,7 +2,6 @@
 id: tne72za5
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-2-blue-standings
 title: Grand Prix Barcelona Round 2 Blue Standings
 published: '2011-03-26'
 column_slug: null

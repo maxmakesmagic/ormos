@@ -2,7 +2,6 @@
 id: 8x895dzw
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/08-28-its-just-dumb
 title: It's Just Dumb
 published: '2008-08-28'
 column_slug: from-the-lab

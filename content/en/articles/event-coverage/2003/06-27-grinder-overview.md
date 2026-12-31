@@ -2,7 +2,6 @@
 id: 9aznmsjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-overview
 title: Grinder Overview
 published: '2003-06-27'
 column_slug: event-coverage

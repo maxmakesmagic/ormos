@@ -2,7 +2,6 @@
 id: ywcpj2hv
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/deck-construction-the-togit-connection
 title: 'Deck Construction: The TOGIT Connection'
 published: null
 column_slug: null

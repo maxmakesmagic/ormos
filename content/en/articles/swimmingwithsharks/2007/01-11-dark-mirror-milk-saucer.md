@@ -2,7 +2,6 @@
 id: za2px3xj
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/01-11-dark-mirror-milk-saucer
 title: Dark Mirror Milk Saucer
 published: '2007-01-11'
 column_slug: swimmingwithsharks

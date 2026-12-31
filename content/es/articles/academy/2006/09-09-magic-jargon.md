@@ -2,7 +2,6 @@
 id: 3tq1ebs6
 kind: article
 lang: es
-path: /es/articles/academy/2006/09-09-magic-jargon
 title: Argot Magic
 published: '2006-09-09'
 column_slug: academy

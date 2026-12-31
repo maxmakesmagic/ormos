@@ -2,7 +2,6 @@
 id: 8ekrqqze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-15-grand-prix-minneapolis-round-15-results
 title: 'Grand Prix Minneapolis: Round 15 Results'
 published: '2009-11-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6ms9ew63
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-undefeated-standard-decks
 title: Undefeated Standard Decks
 published: '2002-05-31'
 column_slug: event-coverage

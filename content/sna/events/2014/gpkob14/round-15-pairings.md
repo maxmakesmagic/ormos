@@ -2,7 +2,6 @@
 id: zh7wx8e5
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-08-23'
 column_slug: null

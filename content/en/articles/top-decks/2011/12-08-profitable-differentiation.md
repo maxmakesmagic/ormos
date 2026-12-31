@@ -2,7 +2,6 @@
 id: g6gcq9ta
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/12-08-profitable-differentiation
 title: Profitable Differentiation
 published: '2011-12-08'
 column_slug: top-decks

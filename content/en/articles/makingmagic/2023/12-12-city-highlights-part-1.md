@@ -2,7 +2,6 @@
 id: gbmhqkv6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/12-12-city-highlights-part-1
 title: City Highlights, Part 1
 published: '2023-12-12'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 2fgw160b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-tsuyoshi-doyama-vs-katsuhiro-mori
 title: 'Round 7: Tsuyoshi Doyama vs. Katsuhiro Mori'
 published: null
 column_slug: event-coverage

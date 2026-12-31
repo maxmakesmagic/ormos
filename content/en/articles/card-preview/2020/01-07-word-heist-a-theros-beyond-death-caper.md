@@ -2,7 +2,6 @@
 id: 7p04wafh
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/01-07-word-heist-a-theros-beyond-death-caper
 title: 'Word Heist: A Theros Beyond Death Caper'
 published: '2020-01-07'
 column_slug: card-preview

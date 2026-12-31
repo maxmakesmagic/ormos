@@ -2,7 +2,6 @@
 id: 1zak5ex7
 kind: event
 lang: en
-path: /en/events/2015/gpden15/semifinals-valentin-mackl-vs-andrew-brown
 title: 'SEMIFINALS: VALENTIN MACKL VS. ANDREW BROWN'
 published: '2015-01-04'
 column_slug: null

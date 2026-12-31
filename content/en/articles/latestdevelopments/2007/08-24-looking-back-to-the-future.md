@@ -2,7 +2,6 @@
 id: m7yndmqy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/08-24-looking-back-to-the-future
 title: Looking Back to the Future
 published: '2007-08-24'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: y1mymz7m
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-08-28'
 column_slug: null

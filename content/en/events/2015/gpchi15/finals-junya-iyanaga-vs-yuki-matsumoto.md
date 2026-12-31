@@ -2,7 +2,6 @@
 id: kgdtgk9g
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/finals-junya-iyanaga-vs-yuki-matsumoto
 title: 'Finals: Junya Iyanaga vs. Yuki Matsumoto'
 published: '2015-05-31'
 column_slug: null

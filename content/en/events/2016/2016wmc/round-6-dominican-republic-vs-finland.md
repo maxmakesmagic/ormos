@@ -2,7 +2,6 @@
 id: sw1fer2e
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-6-dominican-republic-vs-finland
 title: 'Round 6: Dominican Republic vs. Finland'
 published: '2016-11-18'
 column_slug: null

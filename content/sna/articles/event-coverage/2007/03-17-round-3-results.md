@@ -2,7 +2,6 @@
 id: pk2b6f21
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-3-results
 title: Round 3 Results
 published: '2007-03-17'
 column_slug: event-coverage

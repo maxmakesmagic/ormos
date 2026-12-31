@@ -2,7 +2,6 @@
 id: 2cvpt7x7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-pods-round-ten
 title: 'Pods: Round Ten'
 published: '2004-01-17'
 column_slug: event-coverage

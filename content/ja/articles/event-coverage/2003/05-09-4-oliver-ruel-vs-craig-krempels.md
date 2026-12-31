@@ -2,7 +2,6 @@
 id: 84g6b86s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-4-oliver-ruel-vs-craig-krempels
 title: 'ラウンド 4: Oliver Ruel vs. Craig Krempels'
 published: '2003-05-09'
 column_slug: event-coverage

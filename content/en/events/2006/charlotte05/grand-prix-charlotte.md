@@ -2,7 +2,6 @@
 id: xb0a2r9s
 kind: event
 lang: en
-path: /en/events/2006/charlotte05/grand-prix-charlotte
 title: Grand Prix - Charlotte
 published: null
 column_slug: null

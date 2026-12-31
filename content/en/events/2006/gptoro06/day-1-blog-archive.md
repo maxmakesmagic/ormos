@@ -2,7 +2,6 @@
 id: 92j16n9x
 kind: event
 lang: en
-path: /en/events/2006/gptoro06/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

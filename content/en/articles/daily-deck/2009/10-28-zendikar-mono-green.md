@@ -2,7 +2,6 @@
 id: k9nw1pxj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-28-zendikar-mono-green
 title: Zendikar Mono-Green
 published: '2009-10-28'
 column_slug: daily-deck

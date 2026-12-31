@@ -2,7 +2,6 @@
 id: 003qv8wk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hour-of-devastation-invitation-list
 title: Pro Tour Hour of Devastation Invitation List
 published: null
 column_slug: event-coverage

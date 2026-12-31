@@ -2,7 +2,6 @@
 id: knhyfq9t
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-draft-1-pod-2
 title: 'Draft Report: Draft 1- Pod 2 浅原 晃&志村 一郎&中村 修平'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pkskrdx2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-15-som-block-constructed-daily-206462411
 title: 'SOM Block Constructed Daily #206462411'
 published: '2011-02-15'
 column_slug: magic-online-results

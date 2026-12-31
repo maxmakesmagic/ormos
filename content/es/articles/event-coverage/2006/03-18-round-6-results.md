@@ -2,7 +2,6 @@
 id: yfpsb3qm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-18-round-6-results
 title: Round 6 Results
 published: '2006-03-18'
 column_slug: event-coverage

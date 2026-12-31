@@ -2,7 +2,6 @@
 id: zxb1cd80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-5-jelger-wiegersma-vs-juan-vidal
 title: 'Round 5: Jelger Wiegersma vs. Juan Vidal'
 published: '2002-03-23'
 column_slug: event-coverage

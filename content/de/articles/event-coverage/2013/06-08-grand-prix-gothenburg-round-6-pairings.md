@@ -2,7 +2,6 @@
 id: wpqm1jse
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-6-pairings
 title: Grand Prix Gothenburg Round 6 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

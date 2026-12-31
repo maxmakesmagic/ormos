@@ -2,7 +2,6 @@
 id: k016sjmk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-new-york-1999
 title: Pro Tour-New York 1999
 published: null
 column_slug: event-coverage

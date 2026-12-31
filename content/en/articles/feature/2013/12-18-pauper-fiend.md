@@ -2,7 +2,6 @@
 id: efy047np
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-18-pauper-fiend
 title: Pauper Fiend
 published: '2013-12-18'
 column_slug: feature

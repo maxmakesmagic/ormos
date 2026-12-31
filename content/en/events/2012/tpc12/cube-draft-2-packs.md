@@ -2,7 +2,6 @@
 id: kxb4tv2m
 kind: event
 lang: en
-path: /en/events/2012/tpc12/cube-draft-2-packs
 title: 'Cube Draft 2: Packs'
 published: null
 column_slug: null

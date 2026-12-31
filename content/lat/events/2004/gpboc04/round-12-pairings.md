@@ -2,7 +2,6 @@
 id: 78gwmkjr
 kind: event
 lang: lat
-path: /lat/events/2004/gpboc04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ft2kpp6z
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2020-08-22/legacy-league
 title: Legacy League
 published: '2020-08-22'
 column_slug: null

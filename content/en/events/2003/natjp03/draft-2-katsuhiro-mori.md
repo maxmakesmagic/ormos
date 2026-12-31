@@ -2,7 +2,6 @@
 id: 8r9hjx3m
 kind: event
 lang: en
-path: /en/events/2003/natjp03/draft-2-katsuhiro-mori
 title: 'Draft 2: Katsuhiro Mori'
 published: null
 column_slug: null

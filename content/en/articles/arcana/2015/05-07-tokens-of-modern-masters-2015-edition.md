@@ -2,7 +2,6 @@
 id: by8npdh2
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-07-tokens-of-modern-masters-2015-edition
 title: Tokens of Modern Masters 2015 Edition
 published: '2015-05-07'
 column_slug: arcana

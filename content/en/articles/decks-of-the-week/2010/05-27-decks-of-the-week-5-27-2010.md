@@ -2,7 +2,6 @@
 id: ny24esaq
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/05-27-decks-of-the-week-5-27-2010
 title: 'Decks of the Week: 5/27/2010'
 published: '2010-05-27'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: weknmrvf
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-08-09'
 column_slug: null

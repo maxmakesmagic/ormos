@@ -2,7 +2,6 @@
 id: gwa2fe3e
 kind: event
 lang: en
-path: /en/events/2007/regionals07/2007-regionals-19
 title: 2007 Regionals
 published: null
 column_slug: null

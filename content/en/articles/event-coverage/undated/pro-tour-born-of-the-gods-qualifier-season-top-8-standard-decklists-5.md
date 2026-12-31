@@ -2,7 +2,6 @@
 id: 4fvsz62f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-born-of-the-gods-qualifier-season-top-8-standard-decklists-5
 title: 'Pro Tour BORN OF THE GODS Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z1vr7k2k
 kind: event
 lang: en
-path: /en/events/2006/worlds06/finals-team-draft-report-drawing-battle-lines
 title: 'Finals Team Draft Report: Drawing Battle Lines'
 published: null
 column_slug: null

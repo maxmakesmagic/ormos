@@ -2,7 +2,6 @@
 id: wxr5pdqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-8-kyle-goodman-vs-brian-tate
 title: 'Round 8: Kyle Goodman vs. Brian Tate'
 published: '2003-06-28'
 column_slug: event-coverage

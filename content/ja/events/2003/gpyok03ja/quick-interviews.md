@@ -2,7 +2,6 @@
 id: rvf5vjr7
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bmw9pffb
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-8-alan-comer-vs-billy-moreno
 title: 'Round 8: Alan Comer (アメリカ) vs. Billy Moreno (アメリカ)'
 published: null
 column_slug: null

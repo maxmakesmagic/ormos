@@ -2,7 +2,6 @@
 id: hmhxfbq1
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-07-05'
 column_slug: null

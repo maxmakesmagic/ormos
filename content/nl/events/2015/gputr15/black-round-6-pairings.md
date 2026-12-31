@@ -2,7 +2,6 @@
 id: awv6chxc
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-6-pairings
 title: BLACK ROUND 6 PAIRINGS
 published: '2015-05-30'
 column_slug: null

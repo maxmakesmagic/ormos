@@ -2,7 +2,6 @@
 id: a5gpb9ja
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

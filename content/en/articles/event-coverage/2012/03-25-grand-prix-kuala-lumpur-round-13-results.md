@@ -2,7 +2,6 @@
 id: z6b5cww6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-25-grand-prix-kuala-lumpur-round-13-results
 title: Grand Prix Kuala Lumpur Round 13 Results
 published: '2012-03-25'
 column_slug: event-coverage

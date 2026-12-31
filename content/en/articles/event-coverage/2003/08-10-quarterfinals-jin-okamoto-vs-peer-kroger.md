@@ -2,7 +2,6 @@
 id: 63k0cveq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-quarterfinals-jin-okamoto-vs-peer-kroger
 title: 'Quarterfinals: Jin Okamoto vs. Peer Kröger'
 published: '2003-08-10'
 column_slug: event-coverage

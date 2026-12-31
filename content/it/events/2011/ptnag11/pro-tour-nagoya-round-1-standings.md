@@ -2,7 +2,6 @@
 id: apn0twyv
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-1-standings
 title: Pro Tour Nagoya Round 1 Standings
 published: '2011-06-10'
 column_slug: null

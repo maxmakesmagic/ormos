@@ -2,7 +2,6 @@
 id: 1820asq7
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-5-standings-by-score
 title: Round 5 Standings (By Score)
 published: '2000-10-29'
 column_slug: event-coverage

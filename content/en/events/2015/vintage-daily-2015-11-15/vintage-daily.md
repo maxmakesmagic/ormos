@@ -2,7 +2,6 @@
 id: 4yme7qas
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-11-15/vintage-daily
 title: Vintage Daily
 published: '2015-11-15'
 column_slug: null

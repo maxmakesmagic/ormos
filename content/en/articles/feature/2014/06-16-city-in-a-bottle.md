@@ -2,7 +2,6 @@
 id: 7ws3bk5h
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-16-city-in-a-bottle
 title: City in a Bottle
 published: '2014-06-16'
 column_slug: feature

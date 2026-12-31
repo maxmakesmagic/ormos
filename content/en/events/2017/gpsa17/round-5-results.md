@@ -2,7 +2,6 @@
 id: hk4vtnpd
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-04-01'
 column_slug: null

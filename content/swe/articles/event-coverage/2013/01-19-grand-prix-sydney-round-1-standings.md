@@ -2,7 +2,6 @@
 id: 4eqdy8a5
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-19-grand-prix-sydney-round-1-standings
 title: Grand Prix Sydney Round 1 Standings
 published: '2013-01-19'
 column_slug: event-coverage

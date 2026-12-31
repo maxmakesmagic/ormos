@@ -2,7 +2,6 @@
 id: 7s442xsv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-2-standings
 title: Round 2 Standings
 published: '2003-07-12'
 column_slug: event-coverage

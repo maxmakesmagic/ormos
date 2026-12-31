@@ -2,7 +2,6 @@
 id: 4wkmkv06
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/day-one-undefeated-decks
 title: Day One Undefeated Decks
 published: null
 column_slug: null

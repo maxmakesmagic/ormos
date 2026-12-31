@@ -2,7 +2,6 @@
 id: 2g5234hr
 kind: event
 lang: en
-path: /en/events/2020/sealed-akh-block-mocs-2017-09-16/sealed-akh-block-mocs
 title: Sealed AKH Block MOCS
 published: '2017-09-16'
 column_slug: null

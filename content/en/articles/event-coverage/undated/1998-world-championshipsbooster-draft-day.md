@@ -2,7 +2,6 @@
 id: t5yc9prv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1998-world-championshipsbooster-draft-day
 title: 1998 World ChampionshipsBooster Draft Day
 published: null
 column_slug: event-coverage

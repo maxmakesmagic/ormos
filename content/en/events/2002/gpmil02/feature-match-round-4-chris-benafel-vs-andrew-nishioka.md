@@ -2,7 +2,6 @@
 id: 4wn0va5t
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-4-chris-benafel-vs-andrew-nishioka
 title: Feature Match Round 4 - Chris Benafel vs. Andrew Nishioka
 published: null
 column_slug: null

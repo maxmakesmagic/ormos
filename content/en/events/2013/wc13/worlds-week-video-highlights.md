@@ -2,7 +2,6 @@
 id: 8mj6130r
 kind: event
 lang: en
-path: /en/events/2013/wc13/worlds-week-video-highlights
 title: Worlds Week Video Highlights
 published: '2013-08-04'
 column_slug: null

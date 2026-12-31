@@ -2,7 +2,6 @@
 id: ay6bq4td
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/06-11-magic-online-announcements-june-11-2019
 title: Magic Online Announcements, June 11, 2019
 published: '2019-06-11'
 column_slug: magiconline

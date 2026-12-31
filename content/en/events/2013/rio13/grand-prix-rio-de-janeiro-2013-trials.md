@@ -2,7 +2,6 @@
 id: gth0g6xq
 kind: event
 lang: en
-path: /en/events/2013/rio13/grand-prix-rio-de-janeiro-2013-trials
 title: Grand Prix Rio de Janeiro 2013 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vj7xz9xh
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-super-qualifier-2020-04-01/sealed-thb-block-super-qualifier
 title: Sealed THB Block Super Qualifier
 published: '2020-04-01'
 column_slug: null

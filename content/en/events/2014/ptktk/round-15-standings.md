@@ -2,7 +2,6 @@
 id: 4mcgzv8f
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-10-12'
 column_slug: null

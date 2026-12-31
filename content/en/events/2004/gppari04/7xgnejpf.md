@@ -2,7 +2,6 @@
 id: 7xgnejpf
 kind: event
 lang: en
-path: /en/events/2004/gppari04/7xgnejpf
 title: Untitled document
 published: null
 column_slug: null

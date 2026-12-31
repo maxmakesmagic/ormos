@@ -2,7 +2,6 @@
 id: fd65edct
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-2-recap-2
 title: Day 2 Recap
 published: null
 column_slug: event-coverage

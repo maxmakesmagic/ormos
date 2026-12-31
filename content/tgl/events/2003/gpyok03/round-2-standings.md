@@ -2,7 +2,6 @@
 id: cdcbwpz2
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

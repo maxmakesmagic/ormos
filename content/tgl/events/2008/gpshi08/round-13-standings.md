@@ -2,7 +2,6 @@
 id: c178jnc8
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

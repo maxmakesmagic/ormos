@@ -2,7 +2,6 @@
 id: 5rfe63kr
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-top-8-profiles
 title: VINTAGE TOP 8 PROFILES
 published: '2014-10-26'
 column_slug: null

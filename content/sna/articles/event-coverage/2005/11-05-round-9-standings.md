@@ -2,7 +2,6 @@
 id: r5p5t1f7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-05-round-9-standings
 title: Round 9 Standings
 published: '2005-11-05'
 column_slug: event-coverage

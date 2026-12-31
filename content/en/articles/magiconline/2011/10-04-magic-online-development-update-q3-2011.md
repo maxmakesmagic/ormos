@@ -2,7 +2,6 @@
 id: bc08x5xm
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-04-magic-online-development-update-q3-2011
 title: Magic Online Development Update Q3 2011
 published: '2011-10-04'
 column_slug: magiconline

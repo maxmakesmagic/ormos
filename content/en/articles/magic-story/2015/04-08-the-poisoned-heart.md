@@ -2,7 +2,6 @@
 id: 96redbse
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/04-08-the-poisoned-heart
 title: The Poisoned Heart
 published: '2015-04-08'
 column_slug: magic-story

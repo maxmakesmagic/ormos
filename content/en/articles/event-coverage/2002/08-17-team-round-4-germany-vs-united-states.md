@@ -2,7 +2,6 @@
 id: 4cdddth8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-4-germany-vs-united-states
 title: 'Team Round 4: Germany vs. United States'
 published: '2002-08-17'
 column_slug: event-coverage

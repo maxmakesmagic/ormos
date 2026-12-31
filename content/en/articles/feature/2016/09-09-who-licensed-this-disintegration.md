@@ -2,7 +2,6 @@
 id: bpzv671b
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-09-who-licensed-this-disintegration
 title: Who Licensed This Disintegration?
 published: '2016-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jvm7sa99
 kind: event
 lang: en
-path: /en/events/2016/gppar16/semifinals-ryoichi-tamada-bant-company-vs-petr-sochurek-grixis
 title: 'Semifinals: Ryoichi Tamada (Bant Company) vs. Petr Sochůrek (Grixis)'
 published: '2016-03-20'
 column_slug: null

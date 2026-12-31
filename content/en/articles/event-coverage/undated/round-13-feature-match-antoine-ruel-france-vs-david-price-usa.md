@@ -2,7 +2,6 @@
 id: bkwryn9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-antoine-ruel-france-vs-david-price-usa
 title: 'Round 13 Feature Match: Antoine Ruel (France) vs. David Price (USA)'
 published: null
 column_slug: event-coverage

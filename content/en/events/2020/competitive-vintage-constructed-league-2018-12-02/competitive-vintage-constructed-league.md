@@ -2,7 +2,6 @@
 id: tcxfdq39
 kind: event
 lang: en
-path: /en/events/2020/competitive-vintage-constructed-league-2018-12-02/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: erg2gdry
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-16-feature-match-yuta-takahashi-abzan-vs-ryoichi-tamada-jeskai
 title: 'Round 16 Feature Match: Yuta Takahashi (Abzan) vs. Ryoichi Tamada (Jeskai)'
 published: '2015-10-18'
 column_slug: null

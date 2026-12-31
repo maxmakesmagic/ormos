@@ -2,7 +2,6 @@
 id: 1waz3rds
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/11-06-looking-at-the-tribes-part-ii
 title: Looking at the Tribes, Part II
 published: '2007-11-06'
 column_slug: seriousfun

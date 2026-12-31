@@ -2,7 +2,6 @@
 id: g9998tw4
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-03-13'
 column_slug: null

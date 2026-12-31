@@ -2,7 +2,6 @@
 id: ga7y887v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-17-the-states-of-esper
 title: The States of Esper
 published: '2012-10-17'
 column_slug: daily-deck

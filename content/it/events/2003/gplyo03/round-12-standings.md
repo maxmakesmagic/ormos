@@ -2,7 +2,6 @@
 id: 8k7j8606
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

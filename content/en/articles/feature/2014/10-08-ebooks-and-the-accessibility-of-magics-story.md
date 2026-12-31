@@ -2,7 +2,6 @@
 id: ksr383nz
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-08-ebooks-and-the-accessibility-of-magics-story
 title: eBooks and the Accessibility of Magic's Story
 published: '2014-10-08'
 column_slug: feature

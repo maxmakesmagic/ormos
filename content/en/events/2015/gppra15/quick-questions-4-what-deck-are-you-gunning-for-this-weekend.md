@@ -2,7 +2,6 @@
 id: r02cyf8s
 kind: event
 lang: en
-path: /en/events/2015/gppra15/quick-questions-4-what-deck-are-you-gunning-for-this-weekend
 title: 'Quick Questions #4: What deck are you gunning for this weekend?'
 published: '2015-08-30'
 column_slug: null

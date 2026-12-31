@@ -2,7 +2,6 @@
 id: 4mfdz31a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-23-pyrodriver
 title: Pyrodriver
 published: '2013-08-23'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: bb6ev7bj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/06-19-developing-alpha
 title: Developing Alpha
 published: '2009-06-19'
 column_slug: latestdevelopments

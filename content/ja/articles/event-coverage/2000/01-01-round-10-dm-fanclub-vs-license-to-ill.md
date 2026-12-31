@@ -2,7 +2,6 @@
 id: h6s725kd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-dm-fanclub-vs-license-to-ill
 title: 'Round 10: DM Fanclub vs. License to Ill'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 70bym5j9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-70bym5j9
 title: Top 8 Decklists
 published: 2015-08-23
 event_code: null

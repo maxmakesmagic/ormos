@@ -2,7 +2,6 @@
 id: 7fafh6cf
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-quick-hits-what-is-the-best-strategy-for-combating-black-devotion
 title: QUICK HITS - WHAT IS THE BEST STRATEGY FOR COMBATING BLACK DEVOTION?
 published: '2014-04-06'
 column_slug: feature

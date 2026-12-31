@@ -2,7 +2,6 @@
 id: m7cz8jst
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/sealed-deck-construction-william-jensen
 title: Sealed Deck Construction - William Jensen
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x9wrj365
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/02-13-expected-results
 title: Expected Results
 published: '2013-02-13'
 column_slug: limitedinformation

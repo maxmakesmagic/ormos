@@ -2,7 +2,6 @@
 id: tbcrxwpt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-09-grand-prix-richmond-coverage-round-12-pairings
 title: Grand Prix Richmond Coverage Round 12 Pairings
 published: '2014-03-09'
 column_slug: daily-deck

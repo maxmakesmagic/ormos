@@ -2,7 +2,6 @@
 id: cw8rthbd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-21-commander-lazav-dimir-control
 title: Commander Lazav Dimir Control
 published: '2015-07-21'
 column_slug: daily-deck

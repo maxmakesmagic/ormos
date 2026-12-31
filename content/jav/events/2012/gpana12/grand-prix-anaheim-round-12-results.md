@@ -2,7 +2,6 @@
 id: s0e6svht
 kind: event
 lang: jav
-path: /jav/events/2012/gpana12/grand-prix-anaheim-round-12-results
 title: Grand Prix Anaheim Round 12 Results
 published: '2012-05-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: br4hktke
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-br4hktke
 title: Grand Prix Trial Winning Decklists
 published: 2018-05-05
 event_code: null

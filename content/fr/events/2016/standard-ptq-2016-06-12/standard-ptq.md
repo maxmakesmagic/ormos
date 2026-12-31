@@ -2,7 +2,6 @@
 id: 110wvptk
 kind: event
 lang: fr
-path: /fr/events/2016/standard-ptq-2016-06-12/standard-ptq
 title: Standard PTQ
 published: '2016-06-12'
 column_slug: null

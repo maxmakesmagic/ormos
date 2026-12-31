@@ -2,7 +2,6 @@
 id: jhdn2y5y
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-5-pairings
 title: Grand Prix Bilbao Round 5 Pairings
 published: '2013-01-19'
 column_slug: null

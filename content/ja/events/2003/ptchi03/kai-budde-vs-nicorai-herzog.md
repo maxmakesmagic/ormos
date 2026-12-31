@@ -2,7 +2,6 @@
 id: h51h99ec
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/kai-budde-vs-nicorai-herzog
 title: '決勝: Kai Budde vs. Nicorai Herzog'
 published: null
 column_slug: null

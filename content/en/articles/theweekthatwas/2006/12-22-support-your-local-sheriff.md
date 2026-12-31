@@ -2,7 +2,6 @@
 id: wdpc5qg9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/12-22-support-your-local-sheriff
 title: Support Your Local Sheriff
 published: '2006-12-22'
 column_slug: theweekthatwas

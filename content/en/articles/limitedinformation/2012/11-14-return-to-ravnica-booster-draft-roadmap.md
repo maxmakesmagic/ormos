@@ -2,7 +2,6 @@
 id: p7p2fbbr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/11-14-return-to-ravnica-booster-draft-roadmap
 title: Return to Ravnica Booster Draft Roadmap
 published: '2012-11-14'
 column_slug: limitedinformation

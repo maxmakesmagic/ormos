@@ -2,7 +2,6 @@
 id: x2e0xs4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-ten-brian-hegstad-vs-dave-humpherys
 title: Feature Match Round Ten - Brian Hegstad vs. Dave Humpherys
 published: '2000-01-01'
 column_slug: event-coverage

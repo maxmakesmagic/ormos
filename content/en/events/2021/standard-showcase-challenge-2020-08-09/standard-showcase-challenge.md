@@ -2,7 +2,6 @@
 id: 2b8ynfbt
 kind: event
 lang: en
-path: /en/events/2021/standard-showcase-challenge-2020-08-09/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-08-09'
 column_slug: null

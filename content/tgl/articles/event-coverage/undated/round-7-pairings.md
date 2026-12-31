@@ -2,7 +2,6 @@
 id: j532x73g
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: event-coverage

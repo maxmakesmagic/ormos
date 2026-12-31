@@ -2,7 +2,6 @@
 id: jfk5bdvg
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-15-katsuhiro-mori-vs-tsuyoshi-fujita
 title: 'Round 15: Katsuhiro Mori vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

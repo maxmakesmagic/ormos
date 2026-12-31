@@ -2,7 +2,6 @@
 id: psq4ynvx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-17-standard-premier-160411410
 title: 'Standard Premier #160411410'
 published: '2010-09-17'
 column_slug: magic-online-results

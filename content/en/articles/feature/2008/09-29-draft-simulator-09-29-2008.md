@@ -2,7 +2,6 @@
 id: x5pk60yw
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-29-draft-simulator-09-29-2008
 title: 'Draft Simulator: 09/29/2008'
 published: '2008-09-29'
 column_slug: feature

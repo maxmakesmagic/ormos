@@ -2,7 +2,6 @@
 id: xbrz94y4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-03-sliver-me-timbers
 title: Sliver Me Timbers!
 published: '2008-10-03'
 column_slug: daily-deck

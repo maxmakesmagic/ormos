@@ -2,7 +2,6 @@
 id: b3qjdnsf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-17-goblins
 title: Goblins!
 published: '2010-03-17'
 column_slug: daily-deck

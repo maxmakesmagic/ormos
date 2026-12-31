@@ -2,7 +2,6 @@
 id: j1kk863g
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/at-the-end-of-day-1
 title: At the End of Day 1
 published: null
 column_slug: null

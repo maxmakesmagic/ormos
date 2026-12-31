@@ -2,7 +2,6 @@
 id: q65jfbh6
 kind: event
 lang: en
-path: /en/events/2020/pauper-mcq-2019-08-25/pauper-mcq
 title: Pauper MCQ
 published: '2019-08-25'
 column_slug: null

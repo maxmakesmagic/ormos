@@ -2,7 +2,6 @@
 id: nssx6wsc
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/04-09-the-shadows-of-prahv-part-2
 title: The Shadows of Prahv, Part 2
 published: '2012-04-09'
 column_slug: magic-story

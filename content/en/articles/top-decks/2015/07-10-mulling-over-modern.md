@@ -2,7 +2,6 @@
 id: xjtxjr70
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/07-10-mulling-over-modern
 title: Mulling over Modern
 published: '2015-07-10'
 column_slug: top-decks

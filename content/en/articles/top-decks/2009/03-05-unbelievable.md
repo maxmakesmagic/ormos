@@ -2,7 +2,6 @@
 id: 051sgw79
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/03-05-unbelievable
 title: Unbelievable
 published: '2009-03-05'
 column_slug: top-decks

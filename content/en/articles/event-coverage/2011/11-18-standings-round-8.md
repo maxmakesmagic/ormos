@@ -2,7 +2,6 @@
 id: p2pd41jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-round-8
 title: Standings Round 8
 published: '2011-11-18'
 column_slug: event-coverage

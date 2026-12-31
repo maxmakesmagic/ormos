@@ -2,7 +2,6 @@
 id: 7d5v344n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/12-04-taking-long-strides
 title: Taking Long Strides
 published: '2007-12-04'
 column_slug: limitedinformation

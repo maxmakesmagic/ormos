@@ -2,7 +2,6 @@
 id: w8hpmc0a
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/11-28-get-commander-cards-on-mtg-arena-by-playing-at-your-local-wpn-store
 title: Get Commander Cards on MTG Arena by Playing at Your Local WPN Store!
 published: '2023-11-28'
 column_slug: mtg-arena

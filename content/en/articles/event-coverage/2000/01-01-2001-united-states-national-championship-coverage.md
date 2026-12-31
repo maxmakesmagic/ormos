@@ -2,7 +2,6 @@
 id: fne1bgj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-united-states-national-championship-coverage
 title: 2001 United States National Championship Coverage
 published: '2000-01-01'
 column_slug: event-coverage

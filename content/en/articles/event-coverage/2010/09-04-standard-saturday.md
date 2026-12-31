@@ -2,7 +2,6 @@
 id: m36cge5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-standard-saturday
 title: 'Standard: Saturday'
 published: '2010-09-04'
 column_slug: event-coverage

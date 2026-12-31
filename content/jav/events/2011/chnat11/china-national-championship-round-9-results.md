@@ -2,7 +2,6 @@
 id: wgj9whcz
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-9-results
 title: China National Championship Round 9 Results
 published: '2011-07-01'
 column_slug: null

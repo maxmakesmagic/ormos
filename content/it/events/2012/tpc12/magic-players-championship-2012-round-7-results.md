@@ -2,7 +2,6 @@
 id: 0j1r1sz5
 kind: event
 lang: it
-path: /it/events/2012/tpc12/magic-players-championship-2012-round-7-results
 title: Magic Players Championship 2012 Round 7 Results
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t7hc5j1d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-1-kai-budde-vs-zvi-mowshowitz
 title: 'Round 1: Kai Budde vs. Zvi Mowshowitz'
 published: '2003-05-08'
 column_slug: event-coverage

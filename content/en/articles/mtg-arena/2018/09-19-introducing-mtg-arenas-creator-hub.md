@@ -2,7 +2,6 @@
 id: va3txjq1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/09-19-introducing-mtg-arenas-creator-hub
 title: Introducing MTG Arena's Creator Hub
 published: '2018-09-19'
 column_slug: mtg-arena

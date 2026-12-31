@@ -2,7 +2,6 @@
 id: 5eb13mzf
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-06-20'
 column_slug: null

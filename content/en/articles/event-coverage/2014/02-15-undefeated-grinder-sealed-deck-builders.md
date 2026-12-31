@@ -2,7 +2,6 @@
 id: 59vgkwn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-undefeated-grinder-sealed-deck-builders
 title: Undefeated Grinder Sealed Deck Builders
 published: '2014-02-15'
 column_slug: event-coverage

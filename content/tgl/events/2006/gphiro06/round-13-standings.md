@@ -2,7 +2,6 @@
 id: zx3mavmc
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

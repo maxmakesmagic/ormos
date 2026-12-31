@@ -2,7 +2,6 @@
 id: wyymkfev
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/03-03-i-cc-dead-people
 title: 'I cc: Dead People'
 published: '2003-03-03'
 column_slug: makingmagic

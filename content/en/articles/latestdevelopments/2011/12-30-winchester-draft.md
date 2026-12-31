@@ -2,7 +2,6 @@
 id: 8hn20v8g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/12-30-winchester-draft
 title: Winchester Draft
 published: '2011-12-30'
 column_slug: latestdevelopments

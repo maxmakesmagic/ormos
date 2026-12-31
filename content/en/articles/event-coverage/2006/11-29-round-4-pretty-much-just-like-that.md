@@ -2,7 +2,6 @@
 id: kahee5sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-4-pretty-much-just-like-that
 title: 'Round 4: "Pretty Much Just Like That"'
 published: '2006-11-29'
 column_slug: event-coverage

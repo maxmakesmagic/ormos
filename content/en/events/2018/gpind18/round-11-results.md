@@ -2,7 +2,6 @@
 id: 5cg95cd0
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-11-results
 title: Round 11 Results
 published: '2018-01-17'
 column_slug: null

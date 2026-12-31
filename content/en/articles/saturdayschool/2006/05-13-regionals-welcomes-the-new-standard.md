@@ -2,7 +2,6 @@
 id: sy3mm9ex
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/05-13-regionals-welcomes-the-new-standard
 title: Regionals Welcomes the New Standard
 published: '2006-05-13'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: 4c701y52
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-2-vs
 title: 'Round 2: 松崎 崇典 VS. 林 智加良'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cztk7j52
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-27-journey-into-nyx-inside-r-d
 title: Journey into Nyx Inside R&D
 published: '2014-05-27'
 column_slug: arcana

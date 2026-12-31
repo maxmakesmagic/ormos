@@ -2,7 +2,6 @@
 id: fjn78394
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-5-team-standings
 title: Round 5 Team Standings
 published: '2003-08-06'
 column_slug: event-coverage

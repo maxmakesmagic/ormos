@@ -2,7 +2,6 @@
 id: f19w0kbq
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/05-24-calca-yes
 title: Calca-Yes!
 published: '2012-05-24'
 column_slug: top-decks

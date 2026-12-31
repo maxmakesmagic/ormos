@@ -2,7 +2,6 @@
 id: c5a7aecv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/06-08-suicide-phyrexians
 title: Suicide Phyrexians
 published: '2011-06-08'
 column_slug: buildingonabudget

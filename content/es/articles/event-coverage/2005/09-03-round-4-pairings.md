@@ -2,7 +2,6 @@
 id: 40sppghe
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-4-pairings
 title: Round 4 Pairings
 published: '2005-09-03'
 column_slug: event-coverage

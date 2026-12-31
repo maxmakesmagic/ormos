@@ -2,7 +2,6 @@
 id: r2f8mb4k
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-draft-team-burkas-vs-team-schietkoe
 title: 'Final Draft: Team Burkas vs. Team Schietkoe'
 published: '2004-04-18'
 column_slug: event-coverage

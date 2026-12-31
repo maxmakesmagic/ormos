@@ -2,7 +2,6 @@
 id: tf2thyga
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/08-31-a-changing-landscape
 title: A Changing Landscape
 published: '2012-08-31'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: h89jzjm0
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-9-forty-what
 title: 'Round 9: Forty What?'
 published: null
 column_slug: null

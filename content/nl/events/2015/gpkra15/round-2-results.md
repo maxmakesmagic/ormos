@@ -2,7 +2,6 @@
 id: dnsew1ff
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-04-18'
 column_slug: null

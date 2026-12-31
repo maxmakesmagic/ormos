@@ -2,7 +2,6 @@
 id: v2dpykh0
 kind: event
 lang: en
-path: /en/events/2006/dortmund06/grand-prix-dortmund-2
 title: Grand Prix - Dortmund
 published: null
 column_slug: null

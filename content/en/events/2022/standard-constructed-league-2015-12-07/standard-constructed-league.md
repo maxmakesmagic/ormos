@@ -2,7 +2,6 @@
 id: srax52kf
 kind: event
 lang: en
-path: /en/events/2022/standard-constructed-league-2015-12-07/standard-constructed-league
 title: Standard Constructed League
 published: '2015-12-07'
 column_slug: null

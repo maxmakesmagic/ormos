@@ -2,7 +2,6 @@
 id: dmpkhdw5
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/6-vs-jonathan-sonne
 title: 'ラウンド 6: 岡本尋 vs. Jonathan Sonne'
 published: null
 column_slug: null

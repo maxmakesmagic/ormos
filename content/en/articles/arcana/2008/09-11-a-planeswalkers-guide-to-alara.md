@@ -2,7 +2,6 @@
 id: dm2gnqkd
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-11-a-planeswalkers-guide-to-alara
 title: A Planeswalker's Guide to Alara
 published: '2008-09-11'
 column_slug: arcana

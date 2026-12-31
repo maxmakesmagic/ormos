@@ -2,7 +2,6 @@
 id: wsnztjmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-draft-tech-rakdos-with-reid-duke
 title: 'Video Draft Tech: Rakdos with Reid Duke'
 published: '2012-10-20'
 column_slug: event-coverage

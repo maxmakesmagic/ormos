@@ -2,7 +2,6 @@
 id: bf5tdqq7
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-10-standings
 title: Grand Prix Bochum Round 10 Standings
 published: '2012-11-18'
 column_slug: null

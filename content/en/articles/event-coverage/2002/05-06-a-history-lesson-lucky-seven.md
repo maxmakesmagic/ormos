@@ -2,7 +2,6 @@
 id: e715cyv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-06-a-history-lesson-lucky-seven
 title: 'A History Lesson: Lucky Seven'
 published: '2002-05-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 89gsh9xm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/07-08-change-reaction
 title: Change Reaction
 published: '2005-07-08'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: q9y0s6hh
 kind: event
 lang: en
-path: /en/events/2022/sealed-iko-block-mocs-2020-05-11/sealed-iko-block-mocs
 title: Sealed IKO Block MOCS
 published: '2020-05-11'
 column_slug: null

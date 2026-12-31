@@ -2,7 +2,6 @@
 id: qv3t3jsv
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-5-results
 title: Grand Prix Salt Lake City Round 5 Results
 published: '2012-03-31'
 column_slug: null

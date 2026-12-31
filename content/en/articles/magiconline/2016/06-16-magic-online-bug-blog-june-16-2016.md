@@ -2,7 +2,6 @@
 id: sk59vvdt
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-16-magic-online-bug-blog-june-16-2016
 title: Magic Online Bug Blog June 16, 2016
 published: '2016-06-16'
 column_slug: magiconline

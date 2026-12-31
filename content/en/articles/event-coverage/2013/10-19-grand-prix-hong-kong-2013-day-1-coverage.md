@@ -2,7 +2,6 @@
 id: gknwpngh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-19-grand-prix-hong-kong-2013-day-1-coverage
 title: Grand Prix Hong Kong 2013 Day 1 Coverage
 published: '2013-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: adz6adnq
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/06-06-the-modern-canon
 title: The Modern Canon
 published: '2014-06-06'
 column_slug: perilous-research

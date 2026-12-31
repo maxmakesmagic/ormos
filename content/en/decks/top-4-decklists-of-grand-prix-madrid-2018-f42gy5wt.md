@@ -2,7 +2,6 @@
 id: f42gy5wt
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-of-grand-prix-madrid-2018-f42gy5wt
 title: Top 4 Decklists of Grand Prix Madrid 2018
 published: 2018-03-11
 event_code: null

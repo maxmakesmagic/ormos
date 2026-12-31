@@ -2,7 +2,6 @@
 id: kezjn8p9
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/06-21-2007-pro-tour-san-diego
 title: 2007 Pro Tour San Diego
 published: '2007-06-21'
 column_slug: event-coverage

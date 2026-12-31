@@ -2,7 +2,6 @@
 id: 9ewhnfkh
 kind: event
 lang: en
-path: /en/events/2007/aunat07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

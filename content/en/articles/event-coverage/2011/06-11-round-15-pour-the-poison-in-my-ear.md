@@ -2,7 +2,6 @@
 id: aweptc34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-round-15-pour-the-poison-in-my-ear
 title: 'Round 15: Pour the Poison in my Ear'
 published: '2011-06-11'
 column_slug: event-coverage

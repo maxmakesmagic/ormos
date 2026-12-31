@@ -2,7 +2,6 @@
 id: e3e4t4nb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-12-grand-prix-atlantic-city-round-9-results
 title: Grand Prix Atlantic City Round 9 Results
 published: '2013-01-12'
 column_slug: event-coverage

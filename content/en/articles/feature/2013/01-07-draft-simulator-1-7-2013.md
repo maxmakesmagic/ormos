@@ -2,7 +2,6 @@
 id: bmzaxpzx
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-07-draft-simulator-1-7-2013
 title: 'Draft Simulator: 1/7/2013'
 published: '2013-01-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cq9phqmp
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-pro-tour-los-angeles-1999-in-the-field-at-pro-tour-la-2-26-99
 title: 'Pro Tour-Los Angeles 1999 In the Field at Pro Tour LA: 2/26/99'
 published: '2016-01-05'
 column_slug: feature

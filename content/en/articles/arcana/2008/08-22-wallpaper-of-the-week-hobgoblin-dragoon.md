@@ -2,7 +2,6 @@
 id: km7d4qm0
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-22-wallpaper-of-the-week-hobgoblin-dragoon
 title: 'Wallpaper of the Week: Hobgoblin Dragoon'
 published: '2008-08-22'
 column_slug: arcana

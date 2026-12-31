@@ -2,7 +2,6 @@
 id: xmbey9hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-top-8-profile-carlos-eduardo-romao
 title: 'Top 8 Profile: Carlos Eduardo Romao'
 published: '2002-08-17'
 column_slug: event-coverage

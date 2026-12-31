@@ -2,7 +2,6 @@
 id: 576f1ysv
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-6-for-want-of-a-counter
 title: 'Pro Tour–Berlin Round 6: For Want of a Counter'
 published: null
 column_slug: null

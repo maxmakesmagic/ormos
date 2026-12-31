@@ -2,7 +2,6 @@
 id: pv4x32sd
 kind: event
 lang: en
-path: /en/events/2005/ptphi05ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

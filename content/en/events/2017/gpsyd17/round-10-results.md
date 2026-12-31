@@ -2,7 +2,6 @@
 id: f0n86bjz
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-06-25'
 column_slug: null

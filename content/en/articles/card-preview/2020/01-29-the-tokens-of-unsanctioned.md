@@ -2,7 +2,6 @@
 id: t8011ezg
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/01-29-the-tokens-of-unsanctioned
 title: The Tokens of Unsanctioned
 published: '2020-01-29'
 column_slug: card-preview

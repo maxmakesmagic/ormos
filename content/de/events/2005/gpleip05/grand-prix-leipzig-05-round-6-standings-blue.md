@@ -2,7 +2,6 @@
 id: xtbca1p3
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-6-standings-blue
 title: Grand Prix Leipzig 05 - Round 6 Standings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xn38c22p
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-7-standings
 title: Round 7 Standings
 published: '2007-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 46awrs2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-bob-maher-jr-usa-vs-bruno-ferreira-portugal
 title: 'Round 12 Feature Match: Bob Maher Jr. (USA) vs. Bruno Ferreira (Portugal)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1qvs8spf
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-25-product-information
 title: Product Information
 published: '2011-10-25'
 column_slug: feature

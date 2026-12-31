@@ -2,7 +2,6 @@
 id: p1k2nsyy
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/05-03-darts-avacyn-restored
 title: 'Darts: Avacyn Restored'
 published: '2012-05-03'
 column_slug: from-the-lab

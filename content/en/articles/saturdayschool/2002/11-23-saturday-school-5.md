@@ -2,7 +2,6 @@
 id: acp1pjzy
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/11-23-saturday-school-5
 title: 'Saturday School #5'
 published: '2002-11-23'
 column_slug: saturdayschool

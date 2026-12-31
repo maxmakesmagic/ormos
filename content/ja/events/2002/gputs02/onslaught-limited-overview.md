@@ -2,7 +2,6 @@
 id: ya38wfz9
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/onslaught-limited-overview
 title: Onslaught Limited Overview
 published: null
 column_slug: null

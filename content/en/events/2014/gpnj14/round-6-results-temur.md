@@ -2,7 +2,6 @@
 id: 9wphak19
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-6-results-temur
 title: ROUND 6 RESULTS - TEMUR
 published: '2014-11-16'
 column_slug: null

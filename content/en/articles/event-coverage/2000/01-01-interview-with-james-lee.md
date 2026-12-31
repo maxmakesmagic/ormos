@@ -2,7 +2,6 @@
 id: 32s1chxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-with-james-lee
 title: Interview with James Lee
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: darmqn6c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-11-wolf-run-ramp
 title: Wolf Run Ramp
 published: '2011-10-11'
 column_slug: daily-deck

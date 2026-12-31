@@ -2,7 +2,6 @@
 id: nbv4zz3x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-24-decks-of-the-week-1-24-2014
 title: 'Decks of the Week: 1/24/2014'
 published: '2014-01-24'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: kb0mxema
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-10-22'
 column_slug: null

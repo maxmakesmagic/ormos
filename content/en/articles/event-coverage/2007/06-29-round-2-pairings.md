@@ -2,7 +2,6 @@
 id: t79sfqvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-round-2-pairings
 title: Round 2 Pairings
 published: '2007-06-29'
 column_slug: event-coverage

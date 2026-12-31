@@ -2,7 +2,6 @@
 id: hxf9ea0e
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

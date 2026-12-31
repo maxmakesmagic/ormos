@@ -2,7 +2,6 @@
 id: 9qgt7h2j
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-5-alan-comer-vs-itaru-ishida
 title: 'Round 5: Alan Comer vs. Itaru Ishida'
 published: null
 column_slug: null

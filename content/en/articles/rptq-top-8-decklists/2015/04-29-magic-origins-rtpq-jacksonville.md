@@ -2,7 +2,6 @@
 id: c06eta55
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-jacksonville
 title: Magic Origins RTPQ Jacksonville
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: qh3rxy0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-11-pairings
 title: Grand Prix London Round 11 Pairings
 published: '2011-05-01'
 column_slug: event-coverage

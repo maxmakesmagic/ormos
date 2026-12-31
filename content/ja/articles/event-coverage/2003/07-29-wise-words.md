@@ -2,7 +2,6 @@
 id: f2rdt8jx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-29-wise-words
 title: Wise Words：ブースターかロチェスターか？
 published: '2003-07-29'
 column_slug: event-coverage

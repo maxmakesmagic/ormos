@@ -2,7 +2,6 @@
 id: 62w0b612
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-round-16-pairings
 title: Pro Tour–Berlin Round 16 Pairings
 published: '2008-11-01'
 column_slug: event-coverage

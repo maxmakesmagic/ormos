@@ -2,7 +2,6 @@
 id: s6yw1f0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-22-grand-prix-columbusround-10-results
 title: Grand Prix ColumbusRound 10 Results
 published: '2012-07-22'
 column_slug: event-coverage

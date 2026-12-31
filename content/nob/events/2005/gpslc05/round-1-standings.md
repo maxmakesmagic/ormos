@@ -2,7 +2,6 @@
 id: shbmvy6x
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

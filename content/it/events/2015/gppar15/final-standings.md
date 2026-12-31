@@ -2,7 +2,6 @@
 id: nk59mxys
 kind: event
 lang: it
-path: /it/events/2015/gppar15/final-standings
 title: FINAL STANDINGS
 published: '2015-05-12'
 column_slug: null

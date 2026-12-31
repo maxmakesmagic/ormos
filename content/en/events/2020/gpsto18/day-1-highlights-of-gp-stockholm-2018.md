@@ -2,7 +2,6 @@
 id: 2bnhj6cs
 kind: event
 lang: en
-path: /en/events/2020/gpsto18/day-1-highlights-of-gp-stockholm-2018
 title: Day 1 Highlights of GP Stockholm 2018
 published: '2018-09-15'
 column_slug: null

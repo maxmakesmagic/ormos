@@ -2,7 +2,6 @@
 id: mkk39zn7
 kind: article
 lang: en
-path: /en/articles/academy/2007/01-20-what-are-the-formats
 title: What Are The Formats?
 published: '2007-01-20'
 column_slug: academy

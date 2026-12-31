@@ -2,7 +2,6 @@
 id: k1ehss3h
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-9-standings
 title: Grand Prix Orlando Round 9 Standings
 published: '2012-01-14'
 column_slug: null

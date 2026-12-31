@@ -2,7 +2,6 @@
 id: jx51f7bs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-saturday-5-00-p-m-commander-roundtable
 title: Saturday, 5:00 p.m. – Commander Roundtable
 published: '2011-08-05'
 column_slug: event-coverage

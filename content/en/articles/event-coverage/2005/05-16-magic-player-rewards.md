@@ -2,7 +2,6 @@
 id: fkjbcezm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-16-magic-player-rewards
 title: Magic Player Rewards
 published: '2005-05-16'
 column_slug: event-coverage

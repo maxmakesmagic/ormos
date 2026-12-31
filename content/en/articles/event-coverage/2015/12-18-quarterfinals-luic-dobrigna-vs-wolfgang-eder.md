@@ -2,7 +2,6 @@
 id: 5ttqvmy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-luic-dobrigna-vs-wolfgang-eder
 title: 'Quarterfinals: Luic Dobrigna vs. Wolfgang Eder'
 published: '2015-12-18'
 column_slug: event-coverage

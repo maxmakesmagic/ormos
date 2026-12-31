@@ -2,7 +2,6 @@
 id: bz8vm4ek
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-02-sketches-symbiotic-beast
 title: 'Sketches: Symbiotic Beast'
 published: '2002-12-02'
 column_slug: arcana

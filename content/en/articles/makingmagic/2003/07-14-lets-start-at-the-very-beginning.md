@@ -2,7 +2,6 @@
 id: qr7mjq7b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/07-14-lets-start-at-the-very-beginning
 title: Let's Start at the Very Beginning
 published: '2003-07-14'
 column_slug: makingmagic

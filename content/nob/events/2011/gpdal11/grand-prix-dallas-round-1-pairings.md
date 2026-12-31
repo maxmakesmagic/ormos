@@ -2,7 +2,6 @@
 id: bhdcd9ea
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-1-pairings
 title: Grand Prix Dallas Round 1 Pairings
 published: '2011-04-09'
 column_slug: null

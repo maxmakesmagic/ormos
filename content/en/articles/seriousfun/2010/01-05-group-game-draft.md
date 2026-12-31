@@ -2,7 +2,6 @@
 id: b6c9zbvw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/01-05-group-game-draft
 title: Group Game Draft
 published: '2010-01-05'
 column_slug: seriousfun

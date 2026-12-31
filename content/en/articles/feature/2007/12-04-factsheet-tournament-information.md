@@ -2,7 +2,6 @@
 id: am4y59k3
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-04-factsheet-tournament-information
 title: Factsheet Tournament Information
 published: '2007-12-04'
 column_slug: feature

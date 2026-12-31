@@ -2,7 +2,6 @@
 id: e5dxcegp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-14-results
 title: Round 14 Results
 published: '2007-02-10'
 column_slug: event-coverage

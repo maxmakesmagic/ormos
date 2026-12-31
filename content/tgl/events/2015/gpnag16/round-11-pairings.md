@@ -2,7 +2,6 @@
 id: kyh2cbzq
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-01-31'
 column_slug: null

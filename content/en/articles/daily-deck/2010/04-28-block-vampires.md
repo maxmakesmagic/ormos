@@ -2,7 +2,6 @@
 id: fjhaycfr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-28-block-vampires
 title: Block Vampires
 published: '2010-04-28'
 column_slug: daily-deck

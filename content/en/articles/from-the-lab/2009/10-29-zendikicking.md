@@ -2,7 +2,6 @@
 id: 63gv7tp4
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/10-29-zendikicking
 title: Zendikicking
 published: '2009-10-29'
 column_slug: from-the-lab

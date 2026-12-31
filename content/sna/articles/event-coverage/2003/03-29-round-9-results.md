@@ -2,7 +2,6 @@
 id: d5ejctrq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/03-29-round-9-results
 title: Round 9 Results
 published: '2003-03-29'
 column_slug: event-coverage

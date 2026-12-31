@@ -2,7 +2,6 @@
 id: sxvvg80h
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/trust-tactics-and-teamwork
 title: TRUST, TACTICS, AND TEAMWORK
 published: '2014-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3mgajdvb
 kind: event
 lang: en
-path: /en/events/2019/vintage-league-2019-08-25/vintage-league
 title: Vintage League
 published: '2019-08-25'
 column_slug: null

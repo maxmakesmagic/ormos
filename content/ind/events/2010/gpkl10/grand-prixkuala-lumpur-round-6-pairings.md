@@ -2,7 +2,6 @@
 id: zwcgn2nb
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-6-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 6 Pairings'
 published: '2010-03-13'
 column_slug: null

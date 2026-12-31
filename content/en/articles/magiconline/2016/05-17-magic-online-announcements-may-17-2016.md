@@ -2,7 +2,6 @@
 id: 8mk5ezvq
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-17-magic-online-announcements-may-17-2016
 title: Magic Online Announcements May 17, 2016
 published: '2016-05-17'
 column_slug: magiconline

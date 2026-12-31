@@ -2,7 +2,6 @@
 id: 5h0yj0y1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-18-magic-2011-game-day-neutral-grounds-quezon-city-philippines
 title: 'Magic 2011 Game Day: Neutral Grounds, Quezon City, Philippines'
 published: '2010-08-18'
 column_slug: event-coverage

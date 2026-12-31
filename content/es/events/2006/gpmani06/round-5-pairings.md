@@ -2,7 +2,6 @@
 id: 3nfawk31
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xpdc9vea
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-grand-prix-antwerp-2002
 title: Grand Prix Antwerp 2002
 published: '2002-03-02'
 column_slug: event-coverage

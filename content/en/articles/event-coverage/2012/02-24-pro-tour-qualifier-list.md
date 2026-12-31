@@ -2,7 +2,6 @@
 id: nejpdsry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list
 title: Pro Tour Qualifier List
 published: '2012-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p0fvbnqx
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-7-a-quick-exit
 title: 'Round 7: A Quick Exit'
 published: null
 column_slug: null

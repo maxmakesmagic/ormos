@@ -2,7 +2,6 @@
 id: vgg7cdwz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-19-kids-play-part-2
 title: Kids Play, Part 2
 published: '2012-11-19'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: qq0xxe13
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-08-26/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yzrj85sh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-zvi-mowshowitz
 title: 'Top 8: Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6w370tms
 kind: event
 lang: en
-path: /en/events/2014/ptm15/top-8-chatroom
 title: TOP 8 CHATROOM
 published: '2014-08-03'
 column_slug: null

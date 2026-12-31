@@ -2,7 +2,6 @@
 id: 3n951sd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-semifinals-phoenix-foundation-vs-the-brockafellars
 title: 'Semifinals: Phoenix Foundation vs. The Brockafellars'
 published: '2003-09-14'
 column_slug: event-coverage

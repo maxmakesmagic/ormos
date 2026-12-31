@@ -2,7 +2,6 @@
 id: j3t6rc51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-cube-draft-decklists
 title: Cube Draft Decklists
 published: '2012-08-31'
 column_slug: event-coverage

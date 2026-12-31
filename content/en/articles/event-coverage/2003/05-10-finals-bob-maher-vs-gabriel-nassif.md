@@ -2,7 +2,6 @@
 id: tcn7142e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-finals-bob-maher-vs-gabriel-nassif
 title: 'Finals: Bob Maher vs. Gabriel Nassif'
 published: '2003-05-10'
 column_slug: event-coverage

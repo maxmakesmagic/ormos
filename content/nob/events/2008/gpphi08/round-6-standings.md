@@ -2,7 +2,6 @@
 id: pcf9c5wp
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

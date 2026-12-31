@@ -2,7 +2,6 @@
 id: xk4473m8
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/04-11-wafo-tapa-tops-them-all
 title: Wafo-Tapa Tops Them All!
 published: '2007-04-11'
 column_slug: event-coverage

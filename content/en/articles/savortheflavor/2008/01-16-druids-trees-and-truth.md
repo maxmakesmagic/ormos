@@ -2,7 +2,6 @@
 id: 4qxf0v3m
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/01-16-druids-trees-and-truth
 title: Druids, Trees, and Truth
 published: '2008-01-16'
 column_slug: savortheflavor

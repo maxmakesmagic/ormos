@@ -2,7 +2,6 @@
 id: fvg29bxr
 kind: event
 lang: ind
-path: /ind/events/2011/gppra11/grand-prix-prague-round-4-green-results
 title: Grand Prix Prague Round 4 Green Results
 published: '2011-05-21'
 column_slug: null

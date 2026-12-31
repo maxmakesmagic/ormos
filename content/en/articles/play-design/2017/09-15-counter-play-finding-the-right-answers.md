@@ -2,7 +2,6 @@
 id: veeb4naw
 kind: article
 lang: en
-path: /en/articles/play-design/2017/09-15-counter-play-finding-the-right-answers
 title: 'Counter Play: Finding the Right Answers'
 published: '2017-09-15'
 column_slug: play-design

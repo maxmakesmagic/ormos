@@ -2,7 +2,6 @@
 id: 1yk8snfe
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-08-celebrating-the-judge-program
 title: Celebrating the Judge Program!
 published: '2014-05-08'
 column_slug: arcana

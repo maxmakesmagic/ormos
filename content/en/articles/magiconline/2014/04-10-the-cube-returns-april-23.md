@@ -2,7 +2,6 @@
 id: 7xpe9k25
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/04-10-the-cube-returns-april-23
 title: The Cube Returns April 23
 published: '2014-04-10'
 column_slug: magiconline

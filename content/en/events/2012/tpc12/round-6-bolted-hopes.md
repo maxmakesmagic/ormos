@@ -2,7 +2,6 @@
 id: 7ymyqfqe
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-6-bolted-hopes
 title: 'Round 6: Bolted Hopes'
 published: '2012-08-29'
 column_slug: null

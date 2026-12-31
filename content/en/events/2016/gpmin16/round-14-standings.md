@@ -2,7 +2,6 @@
 id: g5ps2cxh
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-29'
 column_slug: null

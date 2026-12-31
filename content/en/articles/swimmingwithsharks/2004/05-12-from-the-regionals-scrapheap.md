@@ -2,7 +2,6 @@
 id: cjc4531k
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/05-12-from-the-regionals-scrapheap
 title: From the Regionals Scrapheap
 published: '2004-05-12'
 column_slug: swimmingwithsharks

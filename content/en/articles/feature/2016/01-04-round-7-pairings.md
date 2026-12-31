@@ -2,7 +2,6 @@
 id: 3z37r83d
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-7-pairings
 title: Round 7 Pairings
 published: '2016-01-04'
 column_slug: feature

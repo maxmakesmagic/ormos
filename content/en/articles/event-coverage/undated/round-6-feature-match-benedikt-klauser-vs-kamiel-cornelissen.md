@@ -2,7 +2,6 @@
 id: srspvhey
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-benedikt-klauser-vs-kamiel-cornelissen
 title: 'Round 6 Feature Match: Benedikt Klauser vs. Kamiel Cornelissen'
 published: null
 column_slug: event-coverage

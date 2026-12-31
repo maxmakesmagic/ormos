@@ -2,7 +2,6 @@
 id: bpfe6hpw
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-19-team-standings
 title: Round 19 Team Standings
 published: null
 column_slug: null

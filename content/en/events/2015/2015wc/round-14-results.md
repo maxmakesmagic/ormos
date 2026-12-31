@@ -2,7 +2,6 @@
 id: eb8ts8rm
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-08-28'
 column_slug: null

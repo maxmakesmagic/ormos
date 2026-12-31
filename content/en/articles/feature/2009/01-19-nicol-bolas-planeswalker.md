@@ -2,7 +2,6 @@
 id: 4qdjha92
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-19-nicol-bolas-planeswalker
 title: Nicol Bolas, Planeswalker
 published: '2009-01-19'
 column_slug: feature

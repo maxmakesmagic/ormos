@@ -2,7 +2,6 @@
 id: 35mzbyyz
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-23-national-championship-coverage
 title: National Championship Coverage
 published: '2010-07-23'
 column_slug: feature

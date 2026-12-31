@@ -2,7 +2,6 @@
 id: 2qpp2qd9
 kind: event
 lang: nl
-path: /nl/events/2004/nac04/2004-north-american-challenge-round-3-standings
 title: 2004 North American Challenge Round 3 Standings
 published: null
 column_slug: null

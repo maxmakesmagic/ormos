@@ -2,7 +2,6 @@
 id: 7g9fz0w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-14-results
 title: Grand Prix Providence Round 14 Results
 published: '2013-06-09'
 column_slug: event-coverage

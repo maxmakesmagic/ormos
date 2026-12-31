@@ -2,7 +2,6 @@
 id: w8h426e5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-11-standings
 title: Round 11 Standings
 published: '2002-06-01'
 column_slug: event-coverage

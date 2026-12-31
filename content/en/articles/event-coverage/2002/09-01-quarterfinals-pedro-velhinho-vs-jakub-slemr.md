@@ -2,7 +2,6 @@
 id: rqzzmaps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-quarterfinals-pedro-velhinho-vs-jakub-slemr
 title: 'Quarterfinals: Pedro Velhinho vs Jakub Slemr'
 published: '2002-09-01'
 column_slug: event-coverage

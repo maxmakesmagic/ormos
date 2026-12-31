@@ -2,7 +2,6 @@
 id: 1qd8020g
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-standings-round-8
 title: 'Green Bracket: Standings Round 8'
 published: '2008-10-18'
 column_slug: null

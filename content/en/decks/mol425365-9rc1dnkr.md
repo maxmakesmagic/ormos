@@ -2,7 +2,6 @@
 id: 9rc1dnkr
 kind: deck
 lang: en
-path: /en/decks/mol425365-9rc1dnkr
 title: Magic Online Premier Event Top 8 Decklists (mol425365)
 published: null
 event_code: null

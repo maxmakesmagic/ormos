@@ -2,7 +2,6 @@
 id: c736r0vq
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-12-alex-shvartsman-vs-terry-tsang
 title: 'Round 12: Alex Shvartsman vs. Terry Tsang'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qhsx0as1
 kind: event
 lang: nob
-path: /nob/events/2016/gpsto16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-07-08'
 column_slug: null

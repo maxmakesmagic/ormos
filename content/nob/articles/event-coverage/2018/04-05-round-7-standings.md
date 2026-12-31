@@ -2,7 +2,6 @@
 id: 2vhhb8j0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-7-standings
 title: Round 7 Standings
 published: '2018-04-05'
 column_slug: event-coverage

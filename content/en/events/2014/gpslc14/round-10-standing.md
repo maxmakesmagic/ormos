@@ -2,7 +2,6 @@
 id: wah4gsqp
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-10-standing
 title: ROUND 10 STANDING
 published: '2014-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 65eve0bn
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

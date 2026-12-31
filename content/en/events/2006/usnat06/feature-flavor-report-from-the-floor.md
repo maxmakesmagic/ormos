@@ -2,7 +2,6 @@
 id: tbfacss3
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-flavor-report-from-the-floor
 title: 'Feature: Flavor Report from the Floor'
 published: null
 column_slug: null

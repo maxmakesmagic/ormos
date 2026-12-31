@@ -2,7 +2,6 @@
 id: q4rg5cen
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/10-31-pro-tourberlin-runde-2-kenji-tsumura-vs-helmut-summersberger
 title: Pro Tour–Berlin Runde 2 – Kenji Tsumura vs. Helmut Summersberger
 published: '2008-10-31'
 column_slug: event-coverage

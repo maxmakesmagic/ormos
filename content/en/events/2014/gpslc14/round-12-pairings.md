@@ -2,7 +2,6 @@
 id: 9v8grs67
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-09-07'
 column_slug: null

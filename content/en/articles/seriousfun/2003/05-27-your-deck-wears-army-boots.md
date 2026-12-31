@@ -2,7 +2,6 @@
 id: w4v8cs4k
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/05-27-your-deck-wears-army-boots
 title: Your Deck Wears Army Boots
 published: '2003-05-27'
 column_slug: seriousfun

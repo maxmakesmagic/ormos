@@ -2,7 +2,6 @@
 id: fqaqtkmq
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2019-12-23/pioneer-challenge
 title: Pioneer Challenge
 published: '2019-12-23'
 column_slug: null

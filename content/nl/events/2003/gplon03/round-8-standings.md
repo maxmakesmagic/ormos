@@ -2,7 +2,6 @@
 id: m98mhn8y
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

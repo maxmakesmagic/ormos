@@ -2,7 +2,6 @@
 id: y3mks5wh
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: Des changements dans le monde des avant-premières
 published: '2008-06-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m2w434je
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z5cm07ef
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-02-mihara-storms-paris-for-world-title
 title: Mihara Storms Paris for World Title
 published: '2006-12-02'
 column_slug: feature

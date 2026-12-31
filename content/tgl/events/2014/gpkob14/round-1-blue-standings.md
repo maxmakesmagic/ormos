@@ -2,7 +2,6 @@
 id: ps5na5g2
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-1-blue-standings
 title: ROUND 1 BLUE STANDINGS
 published: '2014-08-22'
 column_slug: null

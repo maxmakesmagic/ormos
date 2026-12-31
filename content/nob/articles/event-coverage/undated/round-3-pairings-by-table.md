@@ -2,7 +2,6 @@
 id: mhqvtftr
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-3-pairings-by-table
 title: Round 3 Pairings (by Table)
 published: null
 column_slug: event-coverage

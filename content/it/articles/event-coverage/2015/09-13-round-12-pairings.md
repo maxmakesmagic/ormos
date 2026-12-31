@@ -2,7 +2,6 @@
 id: 764mwtye
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2fzp879t
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/12-07-feeling-blue
 title: Feeling Blue?
 published: '2010-12-07'
 column_slug: limitedinformation

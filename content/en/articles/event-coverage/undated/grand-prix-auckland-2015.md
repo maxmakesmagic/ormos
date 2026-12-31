@@ -2,7 +2,6 @@
 id: bv7vt86a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-auckland-2015
 title: GRAND PRIX AUCKLAND 2015
 published: null
 column_slug: event-coverage

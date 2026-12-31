@@ -2,7 +2,6 @@
 id: 8c3m18pe
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-07-the-moroii
 title: The Moroii
 published: '2005-11-07'
 column_slug: arcana

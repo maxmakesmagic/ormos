@@ -2,7 +2,6 @@
 id: wejvqha8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-13-the-first-hall
 title: The First Hall
 published: '2014-10-13'
 column_slug: arcana

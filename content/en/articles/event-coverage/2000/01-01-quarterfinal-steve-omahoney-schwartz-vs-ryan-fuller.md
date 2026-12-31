@@ -2,7 +2,6 @@
 id: 7z6hcxn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-steve-omahoney-schwartz-vs-ryan-fuller
 title: 'Quarterfinal: Steve O''Mahoney-Schwartz vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

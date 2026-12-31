@@ -2,7 +2,6 @@
 id: p1xpsbtt
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

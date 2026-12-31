@@ -2,7 +2,6 @@
 id: 7b1aw69a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-30-grand-prix-london-day-1-complete-coverage
 title: Grand Prix London Day 1 - Complete Coverage
 published: '2011-04-30'
 column_slug: event-coverage

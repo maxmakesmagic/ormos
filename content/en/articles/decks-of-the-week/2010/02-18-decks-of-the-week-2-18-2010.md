@@ -2,7 +2,6 @@
 id: 1kw1sd27
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/02-18-decks-of-the-week-2-18-2010
 title: 'Decks of the Week: 2/18/2010'
 published: '2010-02-18'
 column_slug: decks-of-the-week

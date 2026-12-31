@@ -2,7 +2,6 @@
 id: 6a4tjf44
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-06-sketches-ghoulraiser
 title: 'Sketches: Ghoulraiser'
 published: '2011-12-06'
 column_slug: arcana

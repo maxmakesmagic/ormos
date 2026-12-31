@@ -2,7 +2,6 @@
 id: tn4dtyx0
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/dutch-dinos-on-tour
 title: Dutch Dinos on Tour
 published: '2015-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w8rmjp0p
 kind: event
 lang: en
-path: /en/events/2009/bangkok09/grand-prixbangkok-event-information
 title: Grand Prix–Bangkok Event Information
 published: '2009-05-13'
 column_slug: null

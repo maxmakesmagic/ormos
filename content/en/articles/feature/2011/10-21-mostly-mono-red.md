@@ -2,7 +2,6 @@
 id: grexty95
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-21-mostly-mono-red
 title: Mostly Mono-Red
 published: '2011-10-21'
 column_slug: feature

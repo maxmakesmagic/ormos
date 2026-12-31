@@ -2,7 +2,6 @@
 id: g6v85kcc
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-08-09'
 column_slug: null

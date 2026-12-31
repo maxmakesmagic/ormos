@@ -2,7 +2,6 @@
 id: 6vjendnj
 kind: event
 lang: en
-path: /en/events/2003/worlds03/draft-2-william-jensen
 title: 'Draft 2: William Jensen'
 published: null
 column_slug: null

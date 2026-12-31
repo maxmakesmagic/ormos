@@ -2,7 +2,6 @@
 id: eysa8hf2
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-16-where-to-find-magic-the-gathering-fallout-previews
 title: 'Where to Find Magic: The Gathering® – Fallout® Previews'
 published: '2024-02-16'
 column_slug: feature

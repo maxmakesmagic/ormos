@@ -2,7 +2,6 @@
 id: djy32b7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-asia-pacific-championship-country-breakdown
 title: 2000 Asia Pacific Championship Country Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

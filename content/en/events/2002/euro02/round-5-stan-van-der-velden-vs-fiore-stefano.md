@@ -2,7 +2,6 @@
 id: 82nn1tja
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-5-stan-van-der-velden-vs-fiore-stefano
 title: 'Round 5: Stan van der Velden vs. Fiore Stefano'
 published: null
 column_slug: null

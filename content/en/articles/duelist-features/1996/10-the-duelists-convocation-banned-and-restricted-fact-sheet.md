@@ -2,7 +2,6 @@
 id: 61c92364
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/10-the-duelists-convocation-banned-and-restricted-fact-sheet
 title: The Duelists' Convocation Banned and Restricted Fact Sheet
 published: '1996'
 column_slug: duelist-features

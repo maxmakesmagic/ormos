@@ -2,7 +2,6 @@
 id: eh1q2gmr
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

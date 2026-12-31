@@ -2,7 +2,6 @@
 id: q4jhzkty
 kind: story
 lang: en
-path: /story/planeswalkers/xenagos
 title: XENAGOS
 published: null
 authors: []

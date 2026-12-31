@@ -2,7 +2,6 @@
 id: rmck8zmm
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-8-black-pairings
 title: ROUND 8 BLACK PAIRINGS
 published: '2015-04-17'
 column_slug: null

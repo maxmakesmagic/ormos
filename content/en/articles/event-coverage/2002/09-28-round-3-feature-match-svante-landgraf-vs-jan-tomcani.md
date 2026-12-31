@@ -2,7 +2,6 @@
 id: zay4xav8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-3-feature-match-svante-landgraf-vs-jan-tomcani
 title: 'Round 3 Feature Match: Svante Landgraf vs Jan Tomcani'
 published: '2002-09-28'
 column_slug: event-coverage

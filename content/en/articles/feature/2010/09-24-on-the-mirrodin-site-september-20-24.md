@@ -2,7 +2,6 @@
 id: j8891s9r
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-24-on-the-mirrodin-site-september-20-24
 title: 'On the Mirrodin Site: September 20-24'
 published: '2010-09-24'
 column_slug: feature

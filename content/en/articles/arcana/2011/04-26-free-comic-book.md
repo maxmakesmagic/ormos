@@ -2,7 +2,6 @@
 id: 3c8w61mc
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-26-free-comic-book
 title: Free Comic Book!
 published: '2011-04-26'
 column_slug: arcana

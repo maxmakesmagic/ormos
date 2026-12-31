@@ -2,7 +2,6 @@
 id: ydgqb8pc
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-3-standings
 title: Round 3 Standings
 published: '2018-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pprdn13h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-day-1-coverage
 title: Grand Prix Denver Day 1 Coverage
 published: '2011-02-19'
 column_slug: event-coverage

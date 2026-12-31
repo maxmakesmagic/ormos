@@ -2,7 +2,6 @@
 id: 5vf89r40
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-22-wallpaper-of-the-week-ghost-council-of-orzhova
 title: 'Wallpaper of the Week: Ghost Council of Orzhova'
 published: '2006-12-22'
 column_slug: arcana

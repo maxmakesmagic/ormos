@@ -2,7 +2,6 @@
 id: qs3byk33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-06-magic-online-pro-tour-qualifiers-magic-weekend-philadelphia-2011
 title: 'Magic Online Pro Tour Qualifiers: Magic Weekend Philadelphia 2011'
 published: '2011-04-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pyafw5w5
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-21-tezzerets-legacy
 title: Tezzeret's Legacy
 published: '2013-11-21'
 column_slug: feature

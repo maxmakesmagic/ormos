@@ -2,7 +2,6 @@
 id: q7bywwxp
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/09-21-unfinity-variant-card-image-gallery
 title: Unfinity Variant Card Image Gallery
 published: '2022-09-21'
 column_slug: card-image-gallery

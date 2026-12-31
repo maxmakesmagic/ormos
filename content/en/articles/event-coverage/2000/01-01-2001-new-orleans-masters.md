@@ -2,7 +2,6 @@
 id: f1hdqtxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-new-orleans-masters
 title: 2001 New Orleans Masters
 published: '2000-01-01'
 column_slug: event-coverage

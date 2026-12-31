@@ -2,7 +2,6 @@
 id: 2xv5gyaa
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-28-new-phyrexia-art-gallery
 title: New Phyrexia Art Gallery
 published: '2011-12-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 89dx9tke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-day-2-complete-coverage
 title: Grand Prix London Day 2 - Complete Coverage
 published: '2011-05-01'
 column_slug: event-coverage

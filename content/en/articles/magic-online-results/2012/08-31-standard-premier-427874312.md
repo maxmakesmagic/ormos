@@ -2,7 +2,6 @@
 id: r51rxge2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/08-31-standard-premier-427874312
 title: 'Standard Premier #427874312'
 published: '2012-08-31'
 column_slug: magic-online-results

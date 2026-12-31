@@ -2,7 +2,6 @@
 id: mxkaea5n
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-8-standings
 title: Round 8 Standings
 published: '2009-07-18'
 column_slug: event-coverage

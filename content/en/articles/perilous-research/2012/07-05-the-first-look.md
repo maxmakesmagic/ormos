@@ -2,7 +2,6 @@
 id: 8w2w3gv9
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/07-05-the-first-look
 title: The First Look
 published: '2012-07-05'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 67agcyck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-1-gary-krakower
 title: 'Draft 1: Gary Krakower'
 published: '2015-09-02'
 column_slug: event-coverage

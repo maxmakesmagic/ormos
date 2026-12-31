@@ -2,7 +2,6 @@
 id: 6myxmjxw
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

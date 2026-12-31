@@ -2,7 +2,6 @@
 id: dzjadmf6
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-10-gruesome-encores
 title: 'Round 10: “Gruesome Encores?”'
 published: '2011-02-10'
 column_slug: null

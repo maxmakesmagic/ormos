@@ -2,7 +2,6 @@
 id: rmdmy75t
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-11-16'
 column_slug: null

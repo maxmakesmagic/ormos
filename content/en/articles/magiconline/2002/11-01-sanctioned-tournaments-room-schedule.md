@@ -2,7 +2,6 @@
 id: rrffq049
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/11-01-sanctioned-tournaments-room-schedule
 title: Sanctioned Tournaments Room Schedule
 published: '2002-11-01'
 column_slug: magiconline

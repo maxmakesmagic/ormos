@@ -2,7 +2,6 @@
 id: pnqv5r7f
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-07-pro-tourvalencia-2007-artists
 title: Pro Tour–Valencia 2007 Artists
 published: '2007-08-07'
 column_slug: feature

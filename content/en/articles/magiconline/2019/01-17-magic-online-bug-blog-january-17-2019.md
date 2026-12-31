@@ -2,7 +2,6 @@
 id: cwbx0n97
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-17-magic-online-bug-blog-january-17-2019
 title: Magic Online Bug Blog January 17, 2019
 published: '2019-01-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: dny98z93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-semifinals-the-monks-of-war
 title: '2008 Worlds Semifinals: The Monks of War'
 published: '2008-12-14'
 column_slug: event-coverage

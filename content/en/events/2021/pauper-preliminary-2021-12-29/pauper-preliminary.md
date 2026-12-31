@@ -2,7 +2,6 @@
 id: vn0nyjje
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-12-29/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-12-29'
 column_slug: null

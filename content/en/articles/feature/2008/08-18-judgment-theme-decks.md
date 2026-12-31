@@ -2,7 +2,6 @@
 id: af435bhv
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-judgment-theme-decks
 title: Judgment Theme Decks
 published: '2008-08-18'
 column_slug: feature

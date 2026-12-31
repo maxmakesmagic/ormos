@@ -2,7 +2,6 @@
 id: g941jvjf
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/quarterfinals-claudio-barrientos-ochoa-abzan-aggro-vs-mateus-batista-de-melo
 title: 'Quarterfinals: Claudio Barrientos Ochoa (Abzan Aggro) vs. Mateus Batista de
   Melo (Esper Dragons)'
 published: '2015-05-03'

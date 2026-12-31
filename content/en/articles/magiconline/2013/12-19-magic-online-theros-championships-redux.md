@@ -2,7 +2,6 @@
 id: 0a4rdjyw
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-19-magic-online-theros-championships-redux
 title: Magic Online Theros Championships Redux
 published: '2013-12-19'
 column_slug: magiconline

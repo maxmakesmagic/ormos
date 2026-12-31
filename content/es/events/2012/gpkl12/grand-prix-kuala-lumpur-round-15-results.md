@@ -2,7 +2,6 @@
 id: qhykk88t
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-15-results
 title: Grand Prix Kuala Lumpur Round 15 Results
 published: null
 column_slug: null

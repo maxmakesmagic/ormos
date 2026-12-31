@@ -2,7 +2,6 @@
 id: zen6hxkn
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2004/07-24-live-coverage-of-2004-grand-prix-orlando-10
 title: Live Coverage of 2004 Grand Prix Orlando
 published: '2004-07-24'
 column_slug: event-coverage

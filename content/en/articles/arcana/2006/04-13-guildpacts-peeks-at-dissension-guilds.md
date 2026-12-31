@@ -2,7 +2,6 @@
 id: cr5kymq4
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-13-guildpacts-peeks-at-dissension-guilds
 title: Guildpact's Peeks at Dissension Guilds
 published: '2006-04-13'
 column_slug: arcana

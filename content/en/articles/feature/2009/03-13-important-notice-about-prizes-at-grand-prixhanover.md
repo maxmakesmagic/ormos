@@ -2,7 +2,6 @@
 id: 98w72af1
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-13-important-notice-about-prizes-at-grand-prixhanover
 title: Important Notice About Prizes at Grand Prix–Hanover
 published: '2009-03-13'
 column_slug: feature

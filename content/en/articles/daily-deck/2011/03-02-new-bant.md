@@ -2,7 +2,6 @@
 id: 6fksqxr2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-02-new-bant
 title: New Bant
 published: '2011-03-02'
 column_slug: daily-deck

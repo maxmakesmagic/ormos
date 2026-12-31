@@ -2,7 +2,6 @@
 id: x9hterqm
 kind: event
 lang: nl
-path: /nl/events/2013/gpatl13/grand-prix-atlantic-city-round-2-results
 title: Grand Prix Atlantic City Round 2 Results
 published: '2013-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 038b84kv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-04-round-8-standings
 title: Round 8 Standings
 published: '2002-05-04'
 column_slug: event-coverage

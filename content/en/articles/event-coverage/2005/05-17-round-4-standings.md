@@ -2,7 +2,6 @@
 id: 2h3w1v1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-round-4-standings
 title: Round 4 Standings
 published: '2005-05-17'
 column_slug: event-coverage

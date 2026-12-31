@@ -2,7 +2,6 @@
 id: xm56s4j5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/10-22-not-as-they-seem-bluffing-and-morphs-edition
 title: 'Not As They Seem: Bluffing and Morphs Edition'
 published: '2014-10-22'
 column_slug: limitedinformation

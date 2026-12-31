@@ -2,7 +2,6 @@
 id: ktcxkbc4
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/11-07-commander-2015-edition
 title: Commander (2015 Edition)
 published: '2015-11-07'
 column_slug: card-image-gallery

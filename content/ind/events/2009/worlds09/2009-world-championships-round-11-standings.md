@@ -2,7 +2,6 @@
 id: a36pzqzb
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-11-standings
 title: '2009 World Championships: Round 11 Standings'
 published: '2009-11-20'
 column_slug: null

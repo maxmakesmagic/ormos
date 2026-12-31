@@ -2,7 +2,6 @@
 id: 0bxmkmd2
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-13-what-type-is-winning
 title: What type is winning?
 published: '2002-02-13'
 column_slug: arcana

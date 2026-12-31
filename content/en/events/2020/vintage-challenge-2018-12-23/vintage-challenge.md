@@ -2,7 +2,6 @@
 id: kjpsgdj4
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2018-12-23/vintage-challenge
 title: Vintage Challenge
 published: '2018-12-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 42h4bm8c
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-20-teachings-of-the-kirin
 title: Teachings of the Kirin
 published: '2022-01-20'
 column_slug: feature

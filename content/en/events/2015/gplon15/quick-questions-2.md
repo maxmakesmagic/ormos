@@ -2,7 +2,6 @@
 id: 24c8ypxj
 kind: event
 lang: en
-path: /en/events/2015/gplon15/quick-questions-2
 title: 'Quick Questions #2'
 published: '2015-08-15'
 column_slug: null

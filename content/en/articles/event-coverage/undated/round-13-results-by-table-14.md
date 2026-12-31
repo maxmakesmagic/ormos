@@ -2,7 +2,6 @@
 id: n65cryra
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-table-14
 title: Round 13 Results (by Table)
 published: null
 column_slug: event-coverage

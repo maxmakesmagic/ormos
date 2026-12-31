@@ -2,7 +2,6 @@
 id: 3wyce8k0
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/05-29-third-turn-standard-kills
 title: Third Turn Standard Kills
 published: '2012-05-29'
 column_slug: reconstructed

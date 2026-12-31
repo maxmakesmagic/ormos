@@ -2,7 +2,6 @@
 id: jn51v6g6
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

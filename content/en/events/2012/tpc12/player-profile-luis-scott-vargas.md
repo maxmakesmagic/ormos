@@ -2,7 +2,6 @@
 id: 9w7hp210
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-luis-scott-vargas
 title: 'Player Profile: Luis Scott-Vargas'
 published: null
 column_slug: null

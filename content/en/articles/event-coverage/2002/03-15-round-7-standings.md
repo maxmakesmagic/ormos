@@ -2,7 +2,6 @@
 id: 4cb1f3qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-7-standings
 title: Round 7 Standings
 published: '2002-03-15'
 column_slug: event-coverage

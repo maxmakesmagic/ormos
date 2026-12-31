@@ -2,7 +2,6 @@
 id: gzvhtkkf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-18-aven-homage
 title: Aven homage
 published: '2002-02-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jx3pezpt
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-14-jordan-berkowitz-vs-peer-kroger
 title: 'Round 14: Jordan Berkowitz vs. Peer Kröger'
 published: null
 column_slug: null

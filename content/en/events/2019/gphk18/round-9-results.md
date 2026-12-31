@@ -2,7 +2,6 @@
 id: sgdp39fn
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-9-results
 title: Round 9 Results
 published: '2018-09-11'
 column_slug: null

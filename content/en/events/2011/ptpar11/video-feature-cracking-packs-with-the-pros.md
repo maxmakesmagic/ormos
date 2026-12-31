@@ -2,7 +2,6 @@
 id: ex9wg51v
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-feature-cracking-packs-with-the-pros
 title: 'Video Feature: Cracking Packs with the Pros'
 published: '2011-02-11'
 column_slug: null

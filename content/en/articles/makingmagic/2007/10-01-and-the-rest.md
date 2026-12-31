@@ -2,7 +2,6 @@
 id: f20fxt14
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/10-01-and-the-rest
 title: And the Rest
 published: '2007-10-01'
 column_slug: makingmagic

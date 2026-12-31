@@ -2,7 +2,6 @@
 id: j0905fha
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-christian-luhrs-germany-vs-nicolas-labarre-france
 title: 'Round 2: Christian Luhrs (Germany) vs. Nicolas Labarre (France)'
 published: '2000-01-01'
 column_slug: feature

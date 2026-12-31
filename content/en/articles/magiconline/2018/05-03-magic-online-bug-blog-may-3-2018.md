@@ -2,7 +2,6 @@
 id: 46gar4cd
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-03-magic-online-bug-blog-may-3-2018
 title: Magic Online Bug Blog May 3, 2018
 published: '2018-05-03'
 column_slug: magiconline

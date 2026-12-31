@@ -2,7 +2,6 @@
 id: cpyswt1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-5-jeff-fung-vs-noah-boeken
 title: 'Round 5: Jeff Fung vs. Noah Boeken'
 published: '2002-11-08'
 column_slug: event-coverage

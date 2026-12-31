@@ -2,7 +2,6 @@
 id: rz5qc118
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-3-pairings
 title: Round 3 Pairings
 published: '2019-02-19'
 column_slug: null

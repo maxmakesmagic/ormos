@@ -2,7 +2,6 @@
 id: n98fffc7
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-decks-to-draft-decks-to-avoid
 title: 'Feature: Decks to Draft, Decks to Avoid'
 published: '2011-06-11'
 column_slug: null

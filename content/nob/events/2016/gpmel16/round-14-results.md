@@ -2,7 +2,6 @@
 id: 8q5bjr4b
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-03-07'
 column_slug: null

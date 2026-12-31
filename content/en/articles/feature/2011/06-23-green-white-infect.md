@@ -2,7 +2,6 @@
 id: ke7yav9x
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-23-green-white-infect
 title: Green-White Infect
 published: '2011-06-23'
 column_slug: feature

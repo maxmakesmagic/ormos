@@ -2,7 +2,6 @@
 id: 86k0y65x
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-5-blue-pairings
 title: Grand Prix-Florence Round 5 Blue Pairings
 published: '2010-11-27'
 column_slug: null

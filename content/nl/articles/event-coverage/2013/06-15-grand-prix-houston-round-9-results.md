@@ -2,7 +2,6 @@
 id: 069k47na
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-15-grand-prix-houston-round-9-results
 title: Grand Prix Houston Round 9 Results
 published: '2013-06-15'
 column_slug: event-coverage

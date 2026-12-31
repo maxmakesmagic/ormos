@@ -2,7 +2,6 @@
 id: zj9an3xq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-round-4-ominous
 title: 'Pro Tour–Honolulu Round 4: Ominous!'
 published: '2009-06-05'
 column_slug: event-coverage

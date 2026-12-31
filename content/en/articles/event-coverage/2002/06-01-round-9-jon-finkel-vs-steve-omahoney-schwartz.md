@@ -2,7 +2,6 @@
 id: yjz7espb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-9-jon-finkel-vs-steve-omahoney-schwartz
 title: 'Round 9: Jon Finkel vs. Steve O’Mahoney-Schwartz'
 published: '2002-06-01'
 column_slug: event-coverage

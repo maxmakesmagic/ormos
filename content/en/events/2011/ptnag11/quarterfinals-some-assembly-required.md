@@ -2,7 +2,6 @@
 id: ajgb98dm
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/quarterfinals-some-assembly-required
 title: 'Quarterfinals: Some Assembly Required'
 published: '2011-06-11'
 column_slug: null

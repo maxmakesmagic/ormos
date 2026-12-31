@@ -2,7 +2,6 @@
 id: 6v8p6pgc
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-championship-series-season-4-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 4 Last Chance Qualifiers
 published: null
 column_slug: magiconline

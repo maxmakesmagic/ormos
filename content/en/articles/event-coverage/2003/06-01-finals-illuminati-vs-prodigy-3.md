@@ -2,7 +2,6 @@
 id: z7ar1cp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-finals-illuminati-vs-prodigy-3
 title: 'Finals: Illuminati vs. Prodigy'
 published: '2003-06-01'
 column_slug: event-coverage

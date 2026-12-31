@@ -2,7 +2,6 @@
 id: eg19g47n
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-godo-ungiven
 title: Godo Ungiven
 published: '2013-09-18'
 column_slug: feature

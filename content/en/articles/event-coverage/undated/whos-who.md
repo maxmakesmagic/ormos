@@ -2,7 +2,6 @@
 id: e5prk5zs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/whos-who
 title: Who's Who
 published: null
 column_slug: event-coverage

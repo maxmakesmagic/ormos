@@ -2,7 +2,6 @@
 id: ke0ynq9e
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-11-23'
 column_slug: null

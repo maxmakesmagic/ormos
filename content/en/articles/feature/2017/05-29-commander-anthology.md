@@ -2,7 +2,6 @@
 id: s30kjraj
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-29-commander-anthology
 title: Commander Anthology
 published: '2017-05-29'
 column_slug: feature

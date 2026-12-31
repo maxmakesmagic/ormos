@@ -2,7 +2,6 @@
 id: jkb1mppq
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-4-pairings
 title: Grand Prix ShanghaiRound 4 Pairings
 published: '2012-07-28'
 column_slug: event-coverage

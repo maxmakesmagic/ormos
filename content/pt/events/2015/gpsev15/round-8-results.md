@@ -2,7 +2,6 @@
 id: fayte4bk
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zjkee0ws
 kind: event
 lang: it
-path: /it/events/2003/gpdet03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bscs9dt2
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-nine-feature-match
 title: 'Round Nine Feature Match:'
 published: null
 column_slug: null

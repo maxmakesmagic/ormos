@@ -2,7 +2,6 @@
 id: t22v075w
 kind: event
 lang: nl
-path: /nl/events/2003/gpatl03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

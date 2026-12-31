@@ -2,7 +2,6 @@
 id: 4q565gex
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-1-pairings-by-player
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

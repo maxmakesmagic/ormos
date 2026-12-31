@@ -2,7 +2,6 @@
 id: 6mftv7bk
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/02-01-pro-tour-rivals-of-ixalan-faq
 title: Pro Tour Rivals of Ixalan FAQ
 published: '2018-02-01'
 column_slug: organized-play

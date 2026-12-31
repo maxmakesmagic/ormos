@@ -2,7 +2,6 @@
 id: gn5421s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-13-2011-grand-prix-san-diego-round-15-standings
 title: 2011 Grand Prix San Diego Round 15 Standings
 published: '2011-11-13'
 column_slug: event-coverage

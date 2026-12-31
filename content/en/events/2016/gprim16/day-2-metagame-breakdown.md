@@ -2,7 +2,6 @@
 id: rrt3g09z
 kind: event
 lang: en
-path: /en/events/2016/gprim16/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2016-08-14'
 column_slug: null

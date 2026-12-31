@@ -2,7 +2,6 @@
 id: vdah3g5t
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-15-developing-a-chaos-draft
 title: Developing a Chaos Draft
 published: '2018-08-15'
 column_slug: magiconline

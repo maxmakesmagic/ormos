@@ -2,7 +2,6 @@
 id: m5yk4mmr
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-18-feature-know-your-pool
 title: 'Feature: Know Your Pool'
 published: '2012-08-18'
 column_slug: feature

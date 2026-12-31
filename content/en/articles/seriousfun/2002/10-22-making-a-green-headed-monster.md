@@ -2,7 +2,6 @@
 id: akjpwgve
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/10-22-making-a-green-headed-monster
 title: Making a Green-Headed Monster
 published: '2002-10-22'
 column_slug: seriousfun

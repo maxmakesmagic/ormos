@@ -2,7 +2,6 @@
 id: np459vp4
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-30-draft-rtr-rtr-rtr-mocs-lcq-482541112
 title: 'Draft RTR RTR RTR MOCS LCQ #482541112'
 published: '2012-12-30'
 column_slug: magic-online-results

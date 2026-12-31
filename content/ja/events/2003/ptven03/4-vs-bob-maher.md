@@ -2,7 +2,6 @@
 id: jawk0wxb
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/4-vs-bob-maher
 title: 'ラウンド 4: 大礒正嗣 vs. Bob Maher'
 published: null
 column_slug: null

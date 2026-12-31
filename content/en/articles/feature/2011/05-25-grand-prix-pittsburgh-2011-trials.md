@@ -2,7 +2,6 @@
 id: rk824qxr
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-25-grand-prix-pittsburgh-2011-trials
 title: Grand Prix Pittsburgh 2011 Trials
 published: '2011-05-25'
 column_slug: feature

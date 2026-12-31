@@ -2,7 +2,6 @@
 id: 7zwc03bd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-eternal-magic-selangor-malaysia
 title: 'Magic 2011 Game Day: Eternal Magic, Selangor, Malaysia'
 published: '2010-08-17'
 column_slug: event-coverage

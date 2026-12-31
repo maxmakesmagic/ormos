@@ -2,7 +2,6 @@
 id: 9x5yn2xz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-10-wallpaper-of-the-week-dryad-militant
 title: 'Wallpaper of the Week: Dryad Militant'
 published: '2012-10-10'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: bp0w39a8
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-17-five-color-control
 title: Five-Color Control
 published: '2010-09-17'
 column_slug: feature

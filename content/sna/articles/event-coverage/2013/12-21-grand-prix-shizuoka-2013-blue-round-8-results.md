@@ -2,7 +2,6 @@
 id: fpqjmae0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-blue-round-8-results
 title: Grand Prix Shizuoka 2013 Blue Round 8 Results
 published: '2013-12-21'
 column_slug: event-coverage

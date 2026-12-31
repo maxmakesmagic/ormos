@@ -2,7 +2,6 @@
 id: rpy6qc51
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/second-sealed-deck-huey-ben-and-casey-ben-rubin-casey-mccarrel-william-jensen
 title: 'Second Sealed Deck: Huey, Ben, and Casey (Ben Rubin, Casey McCarrel, William
   Jensen)'
 published: null

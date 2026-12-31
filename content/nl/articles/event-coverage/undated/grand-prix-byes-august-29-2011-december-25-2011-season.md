@@ -2,7 +2,6 @@
 id: 95m5fhzj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season
 title: 'Grand Prix Byes: August 29, 2011 - December 25, 2011 Season'
 published: null
 column_slug: event-coverage

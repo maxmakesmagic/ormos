@@ -2,7 +2,6 @@
 id: 5scsmqmq
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-04-inside-the-wizards-stronghold
 title: Inside the Wizards' Stronghold
 published: '2012-06-04'
 column_slug: feature

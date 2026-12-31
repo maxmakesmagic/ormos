@@ -2,7 +2,6 @@
 id: 5ad12zyy
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

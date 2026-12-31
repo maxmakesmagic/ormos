@@ -2,7 +2,6 @@
 id: 796pdfzn
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-09-21/pauper-challenge
 title: Pauper Challenge
 published: '2020-09-21'
 column_slug: null

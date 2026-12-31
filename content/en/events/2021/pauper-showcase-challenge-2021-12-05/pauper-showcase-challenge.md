@@ -2,7 +2,6 @@
 id: jdjjsamg
 kind: event
 lang: en
-path: /en/events/2021/pauper-showcase-challenge-2021-12-05/pauper-showcase-challenge
 title: Pauper Showcase Challenge
 published: '2021-12-05'
 column_slug: null

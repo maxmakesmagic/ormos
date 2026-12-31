@@ -2,7 +2,6 @@
 id: 9ms2zcjv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/05-12-good-game
 title: Good Game
 published: '2009-05-12'
 column_slug: seriousfun

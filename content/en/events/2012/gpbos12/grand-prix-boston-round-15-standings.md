@@ -2,7 +2,6 @@
 id: rvvf6t34
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-15-standings
 title: Grand Prix Boston Round 15 Standings
 published: '2012-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47qv4kcq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/03-10-ending-block-on-block-violence
 title: Ending Block-on-Block Violence
 published: '2006-03-10'
 column_slug: latestdevelopments

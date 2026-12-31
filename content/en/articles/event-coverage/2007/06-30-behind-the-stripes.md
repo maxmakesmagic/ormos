@@ -2,7 +2,6 @@
 id: emstg839
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-behind-the-stripes
 title: Behind the Stripes
 published: '2007-06-30'
 column_slug: event-coverage

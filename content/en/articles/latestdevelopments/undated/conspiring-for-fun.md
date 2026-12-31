@@ -2,7 +2,6 @@
 id: gwq0k14p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/undated/conspiring-for-fun
 title: Conspiring For Fun
 published: null
 column_slug: latestdevelopments

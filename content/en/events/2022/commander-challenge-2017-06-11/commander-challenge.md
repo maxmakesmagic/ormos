@@ -2,7 +2,6 @@
 id: 1q8yv5kb
 kind: event
 lang: en
-path: /en/events/2022/commander-challenge-2017-06-11/commander-challenge
 title: Commander Challenge
 published: '2017-06-11'
 column_slug: null

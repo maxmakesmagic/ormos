@@ -2,7 +2,6 @@
 id: 51krvc22
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-7-pairings
 title: '2009 World Championships: Round 7 Pairings'
 published: '2009-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: frn28qq8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/07-14-every-card-has-a-story
 title: Every Card Has a Story
 published: '2008-07-14'
 column_slug: makingmagic

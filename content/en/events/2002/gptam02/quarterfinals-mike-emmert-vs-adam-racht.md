@@ -2,7 +2,6 @@
 id: 76feytd6
 kind: event
 lang: en
-path: /en/events/2002/gptam02/quarterfinals-mike-emmert-vs-adam-racht
 title: 'Quarterfinals: Mike Emmert vs. Adam Racht'
 published: null
 column_slug: null

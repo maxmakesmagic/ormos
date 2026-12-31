@@ -2,7 +2,6 @@
 id: c07px91y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-9-results
 title: Round 9 Results
 published: '2002-03-30'
 column_slug: event-coverage

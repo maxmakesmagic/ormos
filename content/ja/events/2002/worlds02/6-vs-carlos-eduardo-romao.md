@@ -2,7 +2,6 @@
 id: cg5b01dc
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/6-vs-carlos-eduardo-romao
 title: 'ラウンド 6: 岡本尋 vs Carlos Eduardo Romao'
 published: null
 column_slug: null

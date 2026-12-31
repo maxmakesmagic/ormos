@@ -2,7 +2,6 @@
 id: 15ewacd9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-blue-bracket-day-1-country-breakdown
 title: 'Blue Bracket: Day 1 Country Breakdown'
 published: '2008-10-18'
 column_slug: event-coverage

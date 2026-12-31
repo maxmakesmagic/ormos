@@ -2,7 +2,6 @@
 id: 4j2x8jth
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-blue-bracket-results
 title: Blue Bracket - Results
 published: '2010-11-27'
 column_slug: event-coverage

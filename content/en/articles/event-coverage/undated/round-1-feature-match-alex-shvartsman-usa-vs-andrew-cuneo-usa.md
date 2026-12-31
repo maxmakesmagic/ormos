@@ -2,7 +2,6 @@
 id: cqak0t8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-alex-shvartsman-usa-vs-andrew-cuneo-usa
 title: 'Round 1 Feature Match: Alex Shvartsman (USA) vs. Andrew Cuneo (USA)'
 published: null
 column_slug: event-coverage

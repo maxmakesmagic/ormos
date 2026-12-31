@@ -2,7 +2,6 @@
 id: ptakqcy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-15-results
 title: 'Grand-Prix Hanover: Round 15 Results'
 published: '2009-02-21'
 column_slug: event-coverage

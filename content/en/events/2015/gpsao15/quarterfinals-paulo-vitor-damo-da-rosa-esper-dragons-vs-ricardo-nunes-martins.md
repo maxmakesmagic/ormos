@@ -2,7 +2,6 @@
 id: m70av67t
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/quarterfinals-paulo-vitor-damo-da-rosa-esper-dragons-vs-ricardo-nunes-martins
 title: 'Quarterfinals: Paulo Vitor Damo Da Rosa (Esper Dragons) vs. Ricardo Nunes
   Martins (Esper Dragons)'
 published: '2015-05-03'

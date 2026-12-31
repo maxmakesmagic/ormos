@@ -2,7 +2,6 @@
 id: qnhnna5d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/03-01-semifinal
 title: Semifinal
 published: '2009-03-01'
 column_slug: event-coverage

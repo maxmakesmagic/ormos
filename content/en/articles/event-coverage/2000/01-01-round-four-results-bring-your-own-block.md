@@ -2,7 +2,6 @@
 id: 3d0s5qpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-four-results-bring-your-own-block
 title: Round Four Results (Bring Your Own Block)
 published: '2000-01-01'
 column_slug: event-coverage

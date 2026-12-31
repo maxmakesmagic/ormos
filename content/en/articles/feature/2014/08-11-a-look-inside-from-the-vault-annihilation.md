@@ -2,7 +2,6 @@
 id: ta9y09fx
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-11-a-look-inside-from-the-vault-annihilation
 title: 'A Look Inside From the Vault: Annihilation'
 published: '2014-08-11'
 column_slug: feature

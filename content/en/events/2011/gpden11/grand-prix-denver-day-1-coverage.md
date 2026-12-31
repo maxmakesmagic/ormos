@@ -2,7 +2,6 @@
 id: g4ftm4wq
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-day-1-coverage
 title: Grand Prix Denver Day 1 Coverage
 published: '2011-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hsxxa0dw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-gryfalias-aerie-bloomington-illinois
 title: 'Magic 2011 Game Day: Gryfalia''s Aerie, Bloomington, Illinois'
 published: '2010-08-17'
 column_slug: event-coverage

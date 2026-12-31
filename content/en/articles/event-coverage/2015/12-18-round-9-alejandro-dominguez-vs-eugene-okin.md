@@ -2,7 +2,6 @@
 id: xm1h87xd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-alejandro-dominguez-vs-eugene-okin
 title: 'Round 9: Alejandro Dominguez vs. Eugene Okin'
 published: '2015-12-18'
 column_slug: event-coverage

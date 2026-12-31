@@ -2,7 +2,6 @@
 id: xk0gz735
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-14-vs-2
 title: 'Round 14: 平山 大輔（千葉） vs. 石丸 健（熊本）'
 published: null
 column_slug: null

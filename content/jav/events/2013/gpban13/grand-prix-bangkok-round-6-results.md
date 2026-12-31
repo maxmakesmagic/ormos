@@ -2,7 +2,6 @@
 id: 064ggkp6
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-6-results
 title: Grand Prix Bangkok Round 6 Results
 published: '2013-06-22'
 column_slug: null

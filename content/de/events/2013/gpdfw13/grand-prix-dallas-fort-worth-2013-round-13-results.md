@@ -2,7 +2,6 @@
 id: mcp0h0m7
 kind: event
 lang: de
-path: /de/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-13-results
 title: Grand Prix Dallas-Fort Worth 2013 Round 13 Results
 published: '2013-12-08'
 column_slug: null

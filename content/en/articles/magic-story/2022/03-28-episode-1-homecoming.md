@@ -2,7 +2,6 @@
 id: k55qe0z9
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/03-28-episode-1-homecoming
 title: 'Episode 1: Homecoming'
 published: '2022-03-28'
 column_slug: magic-story

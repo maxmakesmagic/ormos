@@ -2,7 +2,6 @@
 id: v5xn9bk3
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-v5xn9bk3
 title: TOP 8 DECKLISTS
 published: 2016-10-10
 event_code: null

@@ -2,7 +2,6 @@
 id: 328z861v
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-feature-if-the-shoe-fits
 title: 'Pro Tour–Honolulu Feature: If The Shoe Fits ....'
 published: '2009-06-05'
 column_slug: null

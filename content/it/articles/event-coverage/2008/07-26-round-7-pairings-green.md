@@ -2,7 +2,6 @@
 id: 8wtxjevv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-7-pairings-green
 title: Round 7 Pairings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

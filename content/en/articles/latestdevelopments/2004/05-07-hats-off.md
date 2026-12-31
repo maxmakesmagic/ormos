@@ -2,7 +2,6 @@
 id: 1w1bz7k3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/05-07-hats-off
 title: Hat's Off
 published: '2004-05-07'
 column_slug: latestdevelopments

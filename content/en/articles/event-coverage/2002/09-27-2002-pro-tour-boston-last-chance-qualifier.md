@@ -2,7 +2,6 @@
 id: f9kw6wsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-2002-pro-tour-boston-last-chance-qualifier
 title: 2002 Pro Tour Boston Last Chance Qualifier
 published: '2002-09-27'
 column_slug: event-coverage

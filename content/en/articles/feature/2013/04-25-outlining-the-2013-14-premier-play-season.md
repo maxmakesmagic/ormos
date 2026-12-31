@@ -2,7 +2,6 @@
 id: v5vby14n
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-25-outlining-the-2013-14-premier-play-season
 title: Outlining the 2013-14 Premier Play Season
 published: '2013-04-25'
 column_slug: feature

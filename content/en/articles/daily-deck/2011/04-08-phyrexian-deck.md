@@ -2,7 +2,6 @@
 id: j2cbny3t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-08-phyrexian-deck
 title: Phyrexian Deck
 published: '2011-04-08'
 column_slug: daily-deck

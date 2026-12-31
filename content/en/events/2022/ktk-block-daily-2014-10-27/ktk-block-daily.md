@@ -2,7 +2,6 @@
 id: fas94ssy
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2014-10-27/ktk-block-daily
 title: KTK Block Daily
 published: '2014-10-27'
 column_slug: null

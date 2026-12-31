@@ -2,7 +2,6 @@
 id: gqs1vyx0
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-11-22'
 column_slug: null

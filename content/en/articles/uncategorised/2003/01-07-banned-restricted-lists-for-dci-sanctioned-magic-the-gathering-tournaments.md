@@ -2,7 +2,6 @@
 id: 40cy8prc
 kind: article
 lang: en
-path: /en/articles/uncategorised/2003/01-07-banned-restricted-lists-for-dci-sanctioned-magic-the-gathering-tournaments
 title: 'Banned / Restricted Lists for DCI-Sanctioned Magic: The Gathering Tournaments'
 published: '2003-01-07'
 column_slug: uncategorised

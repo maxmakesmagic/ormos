@@ -2,7 +2,6 @@
 id: j29qcjk5
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/9-phoenix-foundation-vs-3x1-1-1
 title: 'ラウンド 9: Phoenix Foundation vs (3x1)-1+1'
 published: null
 column_slug: null

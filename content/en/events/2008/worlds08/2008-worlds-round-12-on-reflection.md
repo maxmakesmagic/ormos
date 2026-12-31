@@ -2,7 +2,6 @@
 id: d4m2xbr8
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-12-on-reflection
 title: '2008 Worlds Round 12: On Reflection'
 published: null
 column_slug: null

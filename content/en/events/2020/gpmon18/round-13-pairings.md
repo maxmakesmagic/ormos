@@ -2,7 +2,6 @@
 id: ww1hpf47
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-10-04'
 column_slug: null

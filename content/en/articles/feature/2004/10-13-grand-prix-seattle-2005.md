@@ -2,7 +2,6 @@
 id: vajj6f28
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-13-grand-prix-seattle-2005
 title: Grand Prix - Seattle 2005
 published: '2004-10-13'
 column_slug: feature

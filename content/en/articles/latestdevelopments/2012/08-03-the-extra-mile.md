@@ -2,7 +2,6 @@
 id: ytdf38g5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/08-03-the-extra-mile
 title: The Extra Mile
 published: '2012-08-03'
 column_slug: latestdevelopments

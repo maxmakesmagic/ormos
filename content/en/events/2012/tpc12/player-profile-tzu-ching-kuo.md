@@ -2,7 +2,6 @@
 id: q5705sfh
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-tzu-ching-kuo
 title: 'Player Profile: Tzu-Ching Kuo'
 published: null
 column_slug: null

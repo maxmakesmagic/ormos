@@ -2,7 +2,6 @@
 id: asz04a2w
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/12-13-the-standard-showdown-gauntlet
 title: The Standard Showdown Gauntlet
 published: '2016-12-13'
 column_slug: uncategorised

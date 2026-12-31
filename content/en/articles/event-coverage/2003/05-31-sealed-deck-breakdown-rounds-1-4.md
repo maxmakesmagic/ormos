@@ -2,7 +2,6 @@
 id: yg32d5xv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-sealed-deck-breakdown-rounds-1-4
 title: 'Sealed Deck Breakdown: Rounds 1-4'
 published: '2003-05-31'
 column_slug: event-coverage

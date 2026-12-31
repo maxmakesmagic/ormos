@@ -2,7 +2,6 @@
 id: yec2wm7w
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

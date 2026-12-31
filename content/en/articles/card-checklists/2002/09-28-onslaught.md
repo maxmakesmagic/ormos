@@ -2,7 +2,6 @@
 id: 6jgckt22
 kind: article
 lang: en
-path: /en/articles/card-checklists/2002/09-28-onslaught
 title: Onslaught
 published: '2002-09-28'
 column_slug: card-checklists

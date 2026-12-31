@@ -2,7 +2,6 @@
 id: nb345eyk
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-10-silence-in-the-arena
 title: 'Round 10: Silence in the Arena'
 published: '2009-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n2fsddtg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-01-storm-combo
 title: Storm Combo
 published: '2011-09-01'
 column_slug: daily-deck

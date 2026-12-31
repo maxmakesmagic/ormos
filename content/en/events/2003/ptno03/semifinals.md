@@ -2,7 +2,6 @@
 id: 4sebbtvc
 kind: event
 lang: en
-path: /en/events/2003/ptno03/semifinals
 title: Semifinals
 published: null
 column_slug: null

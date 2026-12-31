@@ -2,7 +2,6 @@
 id: 5wf7389q
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-08-13'
 column_slug: null

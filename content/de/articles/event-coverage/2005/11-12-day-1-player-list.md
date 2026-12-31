@@ -2,7 +2,6 @@
 id: zyzfzcq0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-12-day-1-player-list
 title: Day 1 Player List
 published: '2005-11-12'
 column_slug: event-coverage

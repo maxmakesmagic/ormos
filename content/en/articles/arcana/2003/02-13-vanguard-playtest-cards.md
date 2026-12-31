@@ -2,7 +2,6 @@
 id: h3zjrrrf
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-13-vanguard-playtest-cards
 title: Vanguard playtest cards
 published: '2003-02-13'
 column_slug: arcana

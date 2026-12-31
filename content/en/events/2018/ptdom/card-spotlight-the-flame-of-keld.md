@@ -2,7 +2,6 @@
 id: addthapv
 kind: event
 lang: en
-path: /en/events/2018/ptdom/card-spotlight-the-flame-of-keld
 title: 'Card Spotlight: The Flame of Keld'
 published: '2018-06-01'
 column_slug: null

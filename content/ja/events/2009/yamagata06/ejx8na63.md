@@ -2,7 +2,6 @@
 id: ejx8na63
 kind: event
 lang: ja
-path: /ja/events/2009/yamagata06/ejx8na63
 title: グランプリ山形
 published: null
 column_slug: null

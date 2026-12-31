@@ -2,7 +2,6 @@
 id: 1655at63
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

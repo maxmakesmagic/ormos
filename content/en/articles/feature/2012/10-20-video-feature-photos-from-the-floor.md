@@ -2,7 +2,6 @@
 id: 1ffz8q04
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-video-feature-photos-from-the-floor
 title: 'Video Feature: Photos from the Floor'
 published: '2012-10-20'
 column_slug: feature

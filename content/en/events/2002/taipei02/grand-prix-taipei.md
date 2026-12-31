@@ -2,7 +2,6 @@
 id: eqv3cpzk
 kind: event
 lang: en
-path: /en/events/2002/taipei02/grand-prix-taipei
 title: Grand Prix - Taipei
 published: null
 column_slug: null

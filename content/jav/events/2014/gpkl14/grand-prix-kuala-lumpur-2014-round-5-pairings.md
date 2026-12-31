@@ -2,7 +2,6 @@
 id: 74sjxs9c
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-5-pairings
 title: Grand Prix Kuala Lumpur 2014 Round 5 Pairings
 published: '2014-01-25'
 column_slug: null

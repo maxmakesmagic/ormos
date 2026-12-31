@@ -2,7 +2,6 @@
 id: njbq73dc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-standings-by-team
 title: Round 7 Standings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

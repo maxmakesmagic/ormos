@@ -2,7 +2,6 @@
 id: 0fpj24dc
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-05-wallpaper-of-the-week-wolfbriar-elemental
 title: 'Wallpaper of the Week: Wolfbriar Elemental'
 published: '2010-03-05'
 column_slug: feature

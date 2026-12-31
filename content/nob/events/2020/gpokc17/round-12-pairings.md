@@ -2,7 +2,6 @@
 id: fx3rrwy3
 kind: event
 lang: nob
-path: /nob/events/2020/gpokc17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-12-10'
 column_slug: null

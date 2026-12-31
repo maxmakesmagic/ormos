@@ -2,7 +2,6 @@
 id: mthmscj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-quarterfinals-sean-buckley-vs-marco-blume
 title: 'Quarterfinals: Sean Buckley vs. Marco Blume'
 published: '2003-08-31'
 column_slug: event-coverage

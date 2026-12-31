@@ -2,7 +2,6 @@
 id: erv36dgw
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-16-twinstrike-colorization
 title: Twinstrike Colorization
 published: '2006-08-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qmjdd86h
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/01-16-this-week-in-magic-history-january-10-16
 title: 'This Week in Magic History: January 10-16'
 published: '2009-01-16'
 column_slug: this-week-in-magic-history

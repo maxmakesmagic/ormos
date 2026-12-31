@@ -2,7 +2,6 @@
 id: 04asn4qv
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-14-5-sol-malka-vs-jens-thoren
 title: ラウンド 5：Sol Malka vs. Jens Thoren
 published: '2004-05-14'
 column_slug: event-coverage

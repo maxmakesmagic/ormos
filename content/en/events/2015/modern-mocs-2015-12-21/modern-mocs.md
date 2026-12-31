@@ -2,7 +2,6 @@
 id: astcrnb5
 kind: event
 lang: en
-path: /en/events/2015/modern-mocs-2015-12-21/modern-mocs
 title: Modern MOCS
 published: '2015-12-21'
 column_slug: null

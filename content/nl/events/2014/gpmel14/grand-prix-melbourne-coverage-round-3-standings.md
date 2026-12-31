@@ -2,7 +2,6 @@
 id: ctagrtnj
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-3-standings
 title: Grand Prix Melbourne Coverage Round 3 Standings
 published: '2014-03-01'
 column_slug: null

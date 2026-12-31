@@ -2,7 +2,6 @@
 id: t3db4hqm
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/who-is-who-in-latin-american-magic
 title: Who is Who in Latin American Magic
 published: null
 column_slug: null

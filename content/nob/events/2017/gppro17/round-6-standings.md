@@ -2,7 +2,6 @@
 id: 9ek9qveg
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-09-30'
 column_slug: null

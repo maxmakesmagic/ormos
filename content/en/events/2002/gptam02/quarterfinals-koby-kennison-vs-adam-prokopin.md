@@ -2,7 +2,6 @@
 id: 0mn7yghx
 kind: event
 lang: en
-path: /en/events/2002/gptam02/quarterfinals-koby-kennison-vs-adam-prokopin
 title: 'Quarterfinals: Koby Kennison vs. Adam Prokopin'
 published: null
 column_slug: null

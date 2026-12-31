@@ -2,7 +2,6 @@
 id: 0hvj4qgd
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/05-05-color-me-impressed
 title: Color Me Impressed
 published: '2004-05-05'
 column_slug: swimmingwithsharks

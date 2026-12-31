@@ -2,7 +2,6 @@
 id: 63wkrtq4
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-4-pairings-green
 title: Grand Prix Lisbon 05 - Round 4 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8ns6wnew
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/04-30-scorched-earth
 title: Scorched Earth
 published: '2004-04-30'
 column_slug: buildingonabudget

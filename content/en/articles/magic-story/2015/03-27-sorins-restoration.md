@@ -2,7 +2,6 @@
 id: xj32fzj0
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/03-27-sorins-restoration
 title: Sorin's Restoration
 published: '2015-03-27'
 column_slug: magic-story

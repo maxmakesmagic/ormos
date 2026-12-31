@@ -2,7 +2,6 @@
 id: 4kveq2mw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-semifinals-rogier-maaten-vs-maarten-ferguson
 title: 'Semifinals: Rogier Maaten vs Maarten Ferguson'
 published: '2003-04-27'
 column_slug: event-coverage

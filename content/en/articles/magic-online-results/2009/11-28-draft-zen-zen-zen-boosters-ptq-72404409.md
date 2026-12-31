@@ -2,7 +2,6 @@
 id: y7mhztdv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-28-draft-zen-zen-zen-boosters-ptq-72404409
 title: 'Draft ZEN ZEN ZEN Boosters PTQ #72404409'
 published: '2009-11-28'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: wfmk3gcs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-19-classic-challenge-133521910
 title: 'Classic Challenge #133521910'
 published: '2010-06-19'
 column_slug: magic-online-results

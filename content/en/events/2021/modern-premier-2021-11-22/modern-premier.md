@@ -2,7 +2,6 @@
 id: rx30gj7x
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2021-11-22/modern-premier
 title: Modern Premier
 published: '2021-11-22'
 column_slug: null

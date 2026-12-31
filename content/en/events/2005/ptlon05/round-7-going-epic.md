@@ -2,7 +2,6 @@
 id: nz73ytec
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-7-going-epic
 title: 'Round 7: Going Epic'
 published: null
 column_slug: null

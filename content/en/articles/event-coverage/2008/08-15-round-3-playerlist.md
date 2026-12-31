@@ -2,7 +2,6 @@
 id: tpag5kp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-3-playerlist
 title: Round 3 Playerlist
 published: '2008-08-15'
 column_slug: event-coverage

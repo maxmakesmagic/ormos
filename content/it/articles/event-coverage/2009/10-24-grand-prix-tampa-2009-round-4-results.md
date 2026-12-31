@@ -2,7 +2,6 @@
 id: qswxsmc7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-4-results
 title: 'Grand Prix Tampa 2009: Round 4 Results'
 published: '2009-10-24'
 column_slug: event-coverage

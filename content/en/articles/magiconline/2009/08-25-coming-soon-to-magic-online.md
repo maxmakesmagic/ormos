@@ -2,7 +2,6 @@
 id: yhpym8mk
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/08-25-coming-soon-to-magic-online
 title: Coming Soon to Magic Online
 published: '2009-08-25'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: brshkffr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-round-10-scott-richards-vs-tim-he
 title: 'Round 10: Scott Richards vs. Tim He'
 published: '2002-11-25'
 column_slug: event-coverage

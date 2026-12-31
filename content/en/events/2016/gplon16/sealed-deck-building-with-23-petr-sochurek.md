@@ -2,7 +2,6 @@
 id: 9g0eqc1c
 kind: event
 lang: en
-path: /en/events/2016/gplon16/sealed-deck-building-with-23-petr-sochurek
 title: Sealed Deck Building with (23) Petr Sochůrek
 published: '2016-10-08'
 column_slug: null

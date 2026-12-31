@@ -2,7 +2,6 @@
 id: c74zr55b
 kind: event
 lang: jav
-path: /jav/events/2016/gpbei16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-04-16'
 column_slug: null

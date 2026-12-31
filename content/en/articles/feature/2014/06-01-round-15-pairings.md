@@ -2,7 +2,6 @@
 id: vajqtpf0
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-06-01'
 column_slug: feature

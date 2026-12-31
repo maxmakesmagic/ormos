@@ -2,7 +2,6 @@
 id: 7nsavcwj
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-10-the-treasure-test
 title: The Treasure Test
 published: '2017-11-10'
 column_slug: feature

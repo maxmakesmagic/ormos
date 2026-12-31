@@ -2,7 +2,6 @@
 id: yh6sm7pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-yusuke-sasaki-vs-ryoma-shiozu
 title: 'Round 6: Yusuke Sasaki vs. Ryoma Shiozu'
 published: '2000-01-01'
 column_slug: event-coverage

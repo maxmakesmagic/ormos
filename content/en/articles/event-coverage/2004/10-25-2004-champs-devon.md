@@ -2,7 +2,6 @@
 id: mcm53tm4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-devon
 title: '2004 Champs: Devon'
 published: '2004-10-25'
 column_slug: event-coverage

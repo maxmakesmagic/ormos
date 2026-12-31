@@ -2,7 +2,6 @@
 id: 98fyp3ft
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-26-theros-event-deck-decklist
 title: Theros Event Deck Decklist
 published: '2013-09-26'
 column_slug: arcana

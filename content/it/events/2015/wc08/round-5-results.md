@@ -2,7 +2,6 @@
 id: w9g3mbn5
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-5-results
 title: ROUND 5 RESULTS
 published: '2008-12-13'
 column_slug: null

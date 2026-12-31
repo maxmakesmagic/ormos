@@ -2,7 +2,6 @@
 id: 7e3rcmkz
 kind: article
 lang: en
-path: /en/articles/decks/2015/02-16-elspeth
 title: Elspeth
 published: '2015-02-16'
 column_slug: decks

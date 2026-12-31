@@ -2,7 +2,6 @@
 id: dcvv69pb
 kind: deck
 lang: en
-path: /en/decks/modern-decklists-dcvv69pb
 title: MODERN DECKLISTS
 published: 2014-12-02
 event_code: null

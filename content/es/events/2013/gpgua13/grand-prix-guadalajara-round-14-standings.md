@@ -2,7 +2,6 @@
 id: j8h0td05
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-14-standings
 title: Grand Prix Guadalajara Round 14 Standings
 published: '2013-05-26'
 column_slug: null

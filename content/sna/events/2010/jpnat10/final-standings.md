@@ -2,7 +2,6 @@
 id: n31mntqm
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/final-standings
 title: Final Standings
 published: '2010-07-03'
 column_slug: null

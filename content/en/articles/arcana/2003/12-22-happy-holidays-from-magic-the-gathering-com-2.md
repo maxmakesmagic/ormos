@@ -2,7 +2,6 @@
 id: asdwrhm1
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-22-happy-holidays-from-magic-the-gathering-com-2
 title: Happy Holidays from Magic The Gathering.com
 published: '2003-12-22'
 column_slug: arcana

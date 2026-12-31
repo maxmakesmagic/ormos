@@ -2,7 +2,6 @@
 id: 2fn382q6
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-12-feature-match-yoshii-tatsuro-vs-law-albertus-hui-chin
 title: 'Round 12 Feature Match: Yoshii Tatsuro vs Law, Albertus Hui Chin'
 published: null
 column_slug: event-coverage

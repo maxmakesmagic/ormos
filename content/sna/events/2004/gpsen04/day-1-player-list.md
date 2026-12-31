@@ -2,7 +2,6 @@
 id: 8n12dfe7
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cky5j16z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-18-planar-chaos-preview-sketches-ii
 title: Planar Chaos Preview Sketches II
 published: '2007-01-18'
 column_slug: arcana

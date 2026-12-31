@@ -2,7 +2,6 @@
 id: qtdjg8sa
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-10-22'
 column_slug: null

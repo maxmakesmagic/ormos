@@ -2,7 +2,6 @@
 id: b52herp2
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-09-07'
 column_slug: null

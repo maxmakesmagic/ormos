@@ -2,7 +2,6 @@
 id: kb7b3tv7
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/05-24-rarely-good-now
 title: Rarely Good Now
 published: '2006-05-24'
 column_slug: houseofcards

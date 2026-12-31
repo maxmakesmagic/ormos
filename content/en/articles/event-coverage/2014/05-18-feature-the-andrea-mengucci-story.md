@@ -2,7 +2,6 @@
 id: y6n87a7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-feature-the-andrea-mengucci-story
 title: 'Feature: The Andrea Mengucci Story'
 published: '2014-05-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w7edgsh7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-26-return-to-ravnica-sealed-results
 title: Return to Ravnica Sealed Results
 published: '2012-10-26'
 column_slug: event-coverage

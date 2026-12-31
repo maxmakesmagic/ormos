@@ -2,7 +2,6 @@
 id: vkjndbt7
 kind: event
 lang: en
-path: /en/events/2017/pauper-constructed-league-2017-08-23/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0pyqhrwc
 kind: event
 lang: en
-path: /en/events/2016/sealed-soi-block-ptq-2016-07-11/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-07-11'
 column_slug: null

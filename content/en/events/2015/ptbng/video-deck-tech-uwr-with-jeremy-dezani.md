@@ -2,7 +2,6 @@
 id: wewya3pg
 kind: event
 lang: en
-path: /en/events/2015/ptbng/video-deck-tech-uwr-with-jeremy-dezani
 title: 'Video Deck Tech: UWR with Jeremy Dezani'
 published: '2014-02-21'
 column_slug: null

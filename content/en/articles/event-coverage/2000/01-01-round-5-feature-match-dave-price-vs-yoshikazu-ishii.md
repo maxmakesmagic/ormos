@@ -2,7 +2,6 @@
 id: 95y59zrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-dave-price-vs-yoshikazu-ishii
 title: 'Round 5 Feature Match: Dave Price vs. Yoshikazu Ishii'
 published: '2000-01-01'
 column_slug: event-coverage

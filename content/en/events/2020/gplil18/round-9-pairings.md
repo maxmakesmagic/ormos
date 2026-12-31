@@ -2,7 +2,6 @@
 id: zj2j6rrj
 kind: event
 lang: en
-path: /en/events/2020/gplil18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0d4bm9qd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-20-modern-mono-red
 title: Modern Mono-Red
 published: '2011-06-20'
 column_slug: daily-deck

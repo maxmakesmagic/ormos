@@ -2,7 +2,6 @@
 id: r8w0heme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-11-jon-finkel-vs-yoshiaki-tashiro
 title: 'Round 11: Jon Finkel vs. Yoshiaki Tashiro'
 published: '2003-05-09'
 column_slug: event-coverage

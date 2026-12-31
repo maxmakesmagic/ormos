@@ -2,7 +2,6 @@
 id: 1kc36s9q
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-31-announcement-day
 title: Announcement Day
 published: '2016-08-31'
 column_slug: feature

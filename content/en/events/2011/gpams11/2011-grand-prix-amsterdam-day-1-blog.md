@@ -2,7 +2,6 @@
 id: 4p7mne6a
 kind: event
 lang: en
-path: /en/events/2011/gpams11/2011-grand-prix-amsterdam-day-1-blog
 title: 2011 Grand Prix Amsterdam Day 1 Blog
 published: '2011-10-22'
 column_slug: null

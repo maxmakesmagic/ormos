@@ -2,7 +2,6 @@
 id: 5zr0k95q
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-30-grand-prix-rio-de-janeiro-2013-trials
 title: Grand Prix Rio de Janeiro 2013 Trials
 published: '2012-10-30'
 column_slug: feature

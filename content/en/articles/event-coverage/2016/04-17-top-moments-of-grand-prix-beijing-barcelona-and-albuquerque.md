@@ -2,7 +2,6 @@
 id: radba5hk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-17-top-moments-of-grand-prix-beijing-barcelona-and-albuquerque
 title: Top Moments of Grand Prix Beijing, Barcelona, and Albuquerque
 published: '2016-04-17'
 column_slug: event-coverage

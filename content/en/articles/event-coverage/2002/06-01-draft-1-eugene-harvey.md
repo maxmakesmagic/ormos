@@ -2,7 +2,6 @@
 id: z334wzq6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-draft-1-eugene-harvey
 title: 'Draft 1: Eugene Harvey'
 published: '2002-06-01'
 column_slug: event-coverage

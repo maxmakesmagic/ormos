@@ -2,7 +2,6 @@
 id: 3tf2a3vv
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/01-11-niv-mizzet-the-fountainhead
 title: Niv-Mizzet, the Fountainhead
 published: '2006-01-11'
 column_slug: savortheflavor

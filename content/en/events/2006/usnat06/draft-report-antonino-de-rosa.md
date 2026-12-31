@@ -2,7 +2,6 @@
 id: yzjqdqk6
 kind: event
 lang: en
-path: /en/events/2006/usnat06/draft-report-antonino-de-rosa
 title: 'Draft Report: Antonino De Rosa'
 published: null
 column_slug: null

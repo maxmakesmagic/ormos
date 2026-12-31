@@ -2,7 +2,6 @@
 id: qfnbzvte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-feature-match-marco-blume-vs-gunnar-refsdal
 title: 'Round 1 Feature Match: Marco Blume vs. Gunnar Refsdal'
 published: '2015-09-02'
 column_slug: event-coverage

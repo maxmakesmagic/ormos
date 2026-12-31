@@ -2,7 +2,6 @@
 id: 3me4gm83
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-9-vs
 title: 'Feature Match Round 9: 藤田修 vs. 真木孝一郎'
 published: null
 column_slug: null

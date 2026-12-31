@@ -2,7 +2,6 @@
 id: dpwsjqe5
 kind: event
 lang: fr
-path: /fr/events/2016/pauper-constructed-league-2016-06-08/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-06-08'
 column_slug: null

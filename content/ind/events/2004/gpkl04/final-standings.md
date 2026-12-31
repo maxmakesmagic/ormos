@@ -2,7 +2,6 @@
 id: 3b8dtf11
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/final-standings
 title: Final Standings
 published: null
 column_slug: null

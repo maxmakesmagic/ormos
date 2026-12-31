@@ -2,7 +2,6 @@
 id: c1j983jm
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/05-22-the-bonds-after-battlebond
 title: The Bonds After Battlebond
 published: '2018-05-22'
 column_slug: card-preview

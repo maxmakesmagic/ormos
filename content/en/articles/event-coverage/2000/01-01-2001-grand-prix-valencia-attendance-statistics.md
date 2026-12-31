@@ -2,7 +2,6 @@
 id: hg2wzvbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-valencia-attendance-statistics
 title: 2001 Grand Prix Valencia Attendance Statistics
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qdyanb8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jelger-wiegersma-hall-of-fame-top-players
 title: JELGER WIEGERSMA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

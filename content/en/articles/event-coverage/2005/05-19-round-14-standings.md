@@ -2,7 +2,6 @@
 id: v5fseqvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-14-standings
 title: Round 14 Standings
 published: '2005-05-19'
 column_slug: event-coverage

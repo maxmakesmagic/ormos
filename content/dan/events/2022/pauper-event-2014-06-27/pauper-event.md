@@ -2,7 +2,6 @@
 id: 14asc30v
 kind: event
 lang: dan
-path: /dan/events/2022/pauper-event-2014-06-27/pauper-event
 title: Pauper Event
 published: '2014-06-27'
 column_slug: null

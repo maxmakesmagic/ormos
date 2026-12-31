@@ -2,7 +2,6 @@
 id: s5h0f4vr
 kind: deck
 lang: en
-path: /en/decks/grand-prix-seattle-2018-standard-top-16-decklists-s5h0f4vr
 title: Grand Prix Seattle 2018 (Standard) Top 16 Decklists
 published: 2018-04-09
 event_code: null

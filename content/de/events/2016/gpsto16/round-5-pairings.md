@@ -2,7 +2,6 @@
 id: 71nr10ys
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-07-08'
 column_slug: null

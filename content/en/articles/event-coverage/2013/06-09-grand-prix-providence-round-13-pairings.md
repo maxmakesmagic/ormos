@@ -2,7 +2,6 @@
 id: 3m3tz3cc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-13-pairings
 title: Grand Prix Providence Round 13 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

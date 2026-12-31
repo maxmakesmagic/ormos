@@ -2,7 +2,6 @@
 id: xtzqq92w
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-11-05/legacy-daily
 title: Legacy Daily
 published: '2015-11-05'
 column_slug: null

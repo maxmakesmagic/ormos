@@ -2,7 +2,6 @@
 id: 8s9gf5h1
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-20-goblins-are-delicious
 title: Goblins are Delicious
 published: '2008-10-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rdv4671y
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/gateway-round-4-tsuyoshi-fujita-vs-jon-finkel
 title: 'Gateway Round 4: Tsuyoshi Fujita vs. Jon Finkel'
 published: null
 column_slug: null

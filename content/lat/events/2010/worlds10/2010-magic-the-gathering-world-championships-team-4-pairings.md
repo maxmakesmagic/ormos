@@ -2,7 +2,6 @@
 id: 38xy98t6
 kind: event
 lang: lat
-path: /lat/events/2010/worlds10/2010-magic-the-gathering-world-championships-team-4-pairings
 title: '2010 Magic: The Gathering World Championships Team 4 Pairings'
 published: '2010-12-11'
 column_slug: null

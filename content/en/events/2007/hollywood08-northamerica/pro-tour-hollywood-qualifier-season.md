@@ -2,7 +2,6 @@
 id: ck8eqb5h
 kind: event
 lang: en
-path: /en/events/2007/hollywood08-northamerica/pro-tour-hollywood-qualifier-season
 title: Pro Tour Hollywood Qualifier Season
 published: null
 column_slug: null

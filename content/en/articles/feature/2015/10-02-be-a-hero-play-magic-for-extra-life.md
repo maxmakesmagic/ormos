@@ -2,7 +2,6 @@
 id: qyfw7p7b
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-02-be-a-hero-play-magic-for-extra-life
 title: Be a Hero. Play Magic for Extra Life!
 published: '2015-10-02'
 column_slug: feature

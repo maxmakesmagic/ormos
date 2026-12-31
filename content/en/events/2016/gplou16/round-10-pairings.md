@@ -2,7 +2,6 @@
 id: 5w6v8mkd
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-09-11'
 column_slug: null

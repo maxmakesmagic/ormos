@@ -2,7 +2,6 @@
 id: jh9zhcsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-round-5-restoring-order
 title: Round 5:Restoring Order
 published: '2012-08-17'
 column_slug: event-coverage

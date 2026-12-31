@@ -2,7 +2,6 @@
 id: pphkrww2
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/xmas-comes-early-for-gerry-t
 title: Xmas comes early for Gerry T!
 published: '2010-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 62ymhv5r
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-15-pairings
 title: Grand Prix Atlanta Round 15 Pairings
 published: '2012-07-01'
 column_slug: null

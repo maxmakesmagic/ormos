@@ -2,7 +2,6 @@
 id: mbf1agwc
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-2-blood-brawl
 title: 'Round 2: Blood Brawl'
 published: '2012-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tgjcdhsm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinal-results
 title: Semifinal Results
 published: '2000-01-01'
 column_slug: feature

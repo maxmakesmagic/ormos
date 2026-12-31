@@ -2,7 +2,6 @@
 id: 205t0j0m
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-15-pairings
 title: 'Grand-Prix Hanover: Round 15 Pairings'
 published: '2009-02-21'
 column_slug: null

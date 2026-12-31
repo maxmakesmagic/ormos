@@ -2,7 +2,6 @@
 id: 3htcs6tr
 kind: event
 lang: de
-path: /de/events/2015/gpind15/round-5-pairings
 title: Round 5 Pairings
 published: '2015-10-31'
 column_slug: null

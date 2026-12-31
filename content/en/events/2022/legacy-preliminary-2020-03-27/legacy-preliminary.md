@@ -2,7 +2,6 @@
 id: qbcp972g
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-03-27/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-27'
 column_slug: null

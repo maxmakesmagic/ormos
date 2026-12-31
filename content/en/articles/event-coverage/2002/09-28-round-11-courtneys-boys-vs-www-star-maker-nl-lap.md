@@ -2,7 +2,6 @@
 id: nyc5zkys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-11-courtneys-boys-vs-www-star-maker-nl-lap
 title: 'Round 11: Courtney''s Boys vs. www.star-maker.nl/lap'
 published: '2002-09-28'
 column_slug: event-coverage

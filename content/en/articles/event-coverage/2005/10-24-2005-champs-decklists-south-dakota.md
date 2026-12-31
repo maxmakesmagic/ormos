@@ -2,7 +2,6 @@
 id: 3gnyh6qh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-south-dakota
 title: '2005 Champs Decklists: South Dakota'
 published: '2005-10-24'
 column_slug: event-coverage

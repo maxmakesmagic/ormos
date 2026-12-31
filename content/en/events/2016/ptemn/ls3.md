@@ -2,7 +2,6 @@
 id: d5543pg9
 kind: event
 lang: en
-path: /en/events/2016/ptemn/ls3
 title: LS3
 published: '2016-08-06'
 column_slug: null

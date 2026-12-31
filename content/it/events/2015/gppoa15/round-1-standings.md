@@ -2,7 +2,6 @@
 id: fazq0gn2
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-1-standings
 title: Round 1 Standings
 published: '2015-11-01'
 column_slug: null

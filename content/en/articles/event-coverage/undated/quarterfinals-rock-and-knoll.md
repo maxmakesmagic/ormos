@@ -2,7 +2,6 @@
 id: trssrgt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-rock-and-knoll
 title: 'Quarterfinals: Rock and Knoll'
 published: null
 column_slug: event-coverage

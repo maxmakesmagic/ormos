@@ -2,7 +2,6 @@
 id: 1v26d4s0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/01-13-lessons-from-levy
 title: Lessons from Levy
 published: '2012-01-13'
 column_slug: theweekthatwas

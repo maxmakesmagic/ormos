@@ -2,7 +2,6 @@
 id: ntb7w72v
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-09-04'
 column_slug: null

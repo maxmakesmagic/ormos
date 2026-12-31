@@ -2,7 +2,6 @@
 id: mpej93fn
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-6-results
 title: Round 6 Results
 published: '2018-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xp06dwht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-15-results
 title: Round 15 Results
 published: '2018-05-11'
 column_slug: event-coverage

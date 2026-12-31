@@ -2,7 +2,6 @@
 id: pp3p6767
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-05-round-12-standings
 title: Round 12 Standings
 published: '2005-11-05'
 column_slug: event-coverage

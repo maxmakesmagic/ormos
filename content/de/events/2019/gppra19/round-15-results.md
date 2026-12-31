@@ -2,7 +2,6 @@
 id: w7vxhxta
 kind: event
 lang: de
-path: /de/events/2019/gppra19/round-15-results
 title: Round 15 Results
 published: '2019-01-09'
 column_slug: null

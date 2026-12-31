@@ -2,7 +2,6 @@
 id: wmmbryxn
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/11-vs-christophe-haim
 title: ラウンド 11：平林 和哉 vs. Christophe Haim
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: twc3q3s8
 kind: event
 lang: en
-path: /en/events/2007/worlds07/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

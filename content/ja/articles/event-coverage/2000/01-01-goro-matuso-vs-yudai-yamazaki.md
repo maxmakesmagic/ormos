@@ -2,7 +2,6 @@
 id: s575dtdv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-goro-matuso-vs-yudai-yamazaki
 title: Goro Matuso vs. Yudai Yamazaki
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v1tb630r
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-6-standings
 title: Round 6 Standings
 published: '2004-06-26'
 column_slug: event-coverage

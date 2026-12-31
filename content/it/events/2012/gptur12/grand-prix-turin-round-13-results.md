@@ -2,7 +2,6 @@
 id: zbc71xj4
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-13-results
 title: Grand Prix Turin Round 13 Results
 published: '2012-03-31'
 column_slug: null

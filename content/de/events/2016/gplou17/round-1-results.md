@@ -2,7 +2,6 @@
 id: x3hervqy
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-01-07'
 column_slug: null

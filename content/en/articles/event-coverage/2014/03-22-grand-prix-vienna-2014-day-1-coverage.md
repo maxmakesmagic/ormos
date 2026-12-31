@@ -2,7 +2,6 @@
 id: 2p0zn217
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-22-grand-prix-vienna-2014-day-1-coverage
 title: Grand Prix Vienna 2014 Day 1 Coverage
 published: '2014-03-22'
 column_slug: event-coverage

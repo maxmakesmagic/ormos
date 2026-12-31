@@ -2,7 +2,6 @@
 id: drj34v1f
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-11-as-seen-on-metal-fatigue
 title: As seen on Metal Fatigue
 published: '2004-02-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: n5tegk91
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-01-draft-strategies-2
 title: 'Draft Strategies #2'
 published: '2006-04-01'
 column_slug: olivierscorner

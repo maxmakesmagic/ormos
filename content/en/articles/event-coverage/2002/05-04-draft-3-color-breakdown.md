@@ -2,7 +2,6 @@
 id: evwv1916
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-3-color-breakdown
 title: Draft 3 Color Breakdown
 published: '2002-05-04'
 column_slug: event-coverage

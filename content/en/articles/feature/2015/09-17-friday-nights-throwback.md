@@ -2,7 +2,6 @@
 id: xp9gdamg
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-17-friday-nights-throwback
 title: 'Friday Nights: Throwback'
 published: '2015-09-17'
 column_slug: feature

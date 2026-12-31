@@ -2,7 +2,6 @@
 id: 5cy1ns50
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

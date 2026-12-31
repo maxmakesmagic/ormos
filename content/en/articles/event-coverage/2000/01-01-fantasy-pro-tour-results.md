@@ -2,7 +2,6 @@
 id: nmv6a9qh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-fantasy-pro-tour-results
 title: Fantasy Pro Tour Results
 published: '2000-01-01'
 column_slug: event-coverage

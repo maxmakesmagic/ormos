@@ -2,7 +2,6 @@
 id: t00efwdb
 kind: deck
 lang: en
-path: /en/decks/mol287827-t00efwdb
 title: Magic Online Premier Event Top 8 Decklists (mol287827)
 published: null
 event_code: null

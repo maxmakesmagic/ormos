@@ -2,7 +2,6 @@
 id: bv3vqpjq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/02-04-designing-for-boros
 title: Designing for Boros
 published: '2013-02-04'
 column_slug: makingmagic

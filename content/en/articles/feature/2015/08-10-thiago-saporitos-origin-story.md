@@ -2,7 +2,6 @@
 id: c5r6bej3
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-10-thiago-saporitos-origin-story
 title: Thiago Saporito's Origin Story
 published: '2015-08-10'
 column_slug: feature

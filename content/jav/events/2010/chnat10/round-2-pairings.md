@@ -2,7 +2,6 @@
 id: 3r2j6qgq
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-2-pairings
 title: Round 2 Pairings
 published: '2010-08-14'
 column_slug: null

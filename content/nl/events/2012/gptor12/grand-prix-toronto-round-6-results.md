@@ -2,7 +2,6 @@
 id: x58y9kva
 kind: event
 lang: nl
-path: /nl/events/2012/gptor12/grand-prix-toronto-round-6-results
 title: Grand Prix Toronto Round 6 Results
 published: '2012-12-08'
 column_slug: null

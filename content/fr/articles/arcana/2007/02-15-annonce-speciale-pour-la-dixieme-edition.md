@@ -2,7 +2,6 @@
 id: 5vhvtcf0
 kind: article
 lang: fr
-path: /fr/articles/arcana/2007/02-15-annonce-speciale-pour-la-dixieme-edition
 title: Annonce spéciale pour la Dixième édition
 published: '2007-02-15'
 column_slug: arcana

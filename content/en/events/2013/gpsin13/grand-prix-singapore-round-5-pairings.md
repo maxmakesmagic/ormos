@@ -2,7 +2,6 @@
 id: 9s5v7nsn
 kind: event
 lang: en
-path: /en/events/2013/gpsin13/grand-prix-singapore-round-5-pairings
 title: Grand Prix Singapore Round 5 Pairings
 published: '2013-01-12'
 column_slug: null

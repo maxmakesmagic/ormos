@@ -2,7 +2,6 @@
 id: k9yfbg2v
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-barcode-scanning-in-dci-reporter
 title: Barcode Scanning in DCI Reporter
 published: '2015-12-07'
 column_slug: feature

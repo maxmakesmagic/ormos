@@ -2,7 +2,6 @@
 id: 6xn136mp
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

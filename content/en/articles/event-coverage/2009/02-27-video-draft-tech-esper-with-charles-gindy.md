@@ -2,7 +2,6 @@
 id: vecdjfab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-video-draft-tech-esper-with-charles-gindy
 title: 'Video Draft Tech: Esper with Charles Gindy'
 published: '2009-02-27'
 column_slug: event-coverage

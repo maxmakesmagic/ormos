@@ -2,7 +2,6 @@
 id: nk5jsmqe
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-01-round-1-standings
 title: Round 1 Standings
 published: '2008-08-01'
 column_slug: event-coverage

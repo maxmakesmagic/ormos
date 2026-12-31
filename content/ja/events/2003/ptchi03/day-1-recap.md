@@ -2,7 +2,6 @@
 id: ctwztgy0
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

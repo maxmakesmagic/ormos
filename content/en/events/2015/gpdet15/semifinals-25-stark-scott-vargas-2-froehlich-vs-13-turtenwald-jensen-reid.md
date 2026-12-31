@@ -2,7 +2,6 @@
 id: nqf8gxz4
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/semifinals-25-stark-scott-vargas-2-froehlich-vs-13-turtenwald-jensen-reid
 title: 'Semifinals: (25) Stark/Scott-Vargas/(2)Froehlich vs. (13)Turtenwald/Jensen/Reid'
 published: '2015-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 19b54vxa
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/7-vs
 title: 'ラウンド 7: 池田 剛 vs. 岡本 尋'
 published: null
 column_slug: null

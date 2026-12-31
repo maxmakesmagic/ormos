@@ -2,7 +2,6 @@
 id: 8bkby3ad
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-31-extend-a-geddon
 title: Extend-a-Geddon
 published: '2009-03-31'
 column_slug: daily-deck

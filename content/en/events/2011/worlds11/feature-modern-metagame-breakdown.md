@@ -2,7 +2,6 @@
 id: v0r3zj5b
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-modern-metagame-breakdown
 title: 'Feature: Modern Metagame Breakdown'
 published: '2011-11-19'
 column_slug: null

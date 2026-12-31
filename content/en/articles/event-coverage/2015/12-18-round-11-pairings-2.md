@@ -2,7 +2,6 @@
 id: s6se6ndk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-11-pairings-2
 title: Round 11 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

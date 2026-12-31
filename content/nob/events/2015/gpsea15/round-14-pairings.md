@@ -2,7 +2,6 @@
 id: 27ng9dzq
 kind: event
 lang: nob
-path: /nob/events/2015/gpsea15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-11-09'
 column_slug: null

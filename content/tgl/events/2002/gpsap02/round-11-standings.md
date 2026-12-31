@@ -2,7 +2,6 @@
 id: bbfyd53t
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

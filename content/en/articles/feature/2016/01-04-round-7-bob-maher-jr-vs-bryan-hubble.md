@@ -2,7 +2,6 @@
 id: g2sxyr9x
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-7-bob-maher-jr-vs-bryan-hubble
 title: 'Round 7: Bob Maher, Jr. vs. Bryan Hubble'
 published: '2016-01-04'
 column_slug: feature

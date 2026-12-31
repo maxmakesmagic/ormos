@@ -2,7 +2,6 @@
 id: da2ts6s7
 kind: article
 lang: de
-path: /de/articles/makingmagic/2002/09-23-tribals-in-your-court
 title: Stämme im Heim
 published: '2002-10-03'
 column_slug: makingmagic

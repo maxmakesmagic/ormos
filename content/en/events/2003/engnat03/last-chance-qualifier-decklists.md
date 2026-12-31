@@ -2,7 +2,6 @@
 id: 6g1vdwc3
 kind: event
 lang: en
-path: /en/events/2003/engnat03/last-chance-qualifier-decklists
 title: Last Chance Qualifier Decklists
 published: null
 column_slug: null

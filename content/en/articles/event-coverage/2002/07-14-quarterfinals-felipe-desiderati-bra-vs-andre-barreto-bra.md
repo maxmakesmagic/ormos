@@ -2,7 +2,6 @@
 id: 4r8d482x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-quarterfinals-felipe-desiderati-bra-vs-andre-barreto-bra
 title: 'Quarterfinals: Felipe Desiderati (BRA) vs. André Barreto (BRA)'
 published: '2002-07-14'
 column_slug: event-coverage

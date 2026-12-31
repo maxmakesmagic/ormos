@@ -2,7 +2,6 @@
 id: 4trmes7z
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/4trmes7z
 title: Untitled document
 published: null
 column_slug: null

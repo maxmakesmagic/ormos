@@ -2,7 +2,6 @@
 id: k0k1wfwx
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-04-october-through-december-fnm-promo-update
 title: October Through December FNM Promo Update
 published: '2016-10-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aes6qjd6
 kind: event
 lang: de
-path: /de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-4-pairings
 title: Grand Prix Ghent Green Bracket Round 4 Pairings
 published: '2012-07-21'
 column_slug: null

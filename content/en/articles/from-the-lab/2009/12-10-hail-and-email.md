@@ -2,7 +2,6 @@
 id: 75yd5n88
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/12-10-hail-and-email
 title: Hail and Email
 published: '2009-12-10'
 column_slug: from-the-lab

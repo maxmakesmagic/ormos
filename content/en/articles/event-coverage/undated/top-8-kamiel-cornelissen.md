@@ -2,7 +2,6 @@
 id: m4sn4nmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-kamiel-cornelissen
 title: 'Top 8: Kamiel Cornelissen'
 published: null
 column_slug: event-coverage

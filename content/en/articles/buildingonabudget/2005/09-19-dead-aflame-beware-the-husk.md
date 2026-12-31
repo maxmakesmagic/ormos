@@ -2,7 +2,6 @@
 id: 3hxa9ht4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/09-19-dead-aflame-beware-the-husk
 title: 'Dead/Aflame: Beware The Husk'
 published: '2005-09-19'
 column_slug: buildingonabudget

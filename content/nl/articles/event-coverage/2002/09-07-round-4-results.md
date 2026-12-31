@@ -2,7 +2,6 @@
 id: z9d6t2xv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/09-07-round-4-results
 title: Round 4 Results
 published: '2002-09-07'
 column_slug: event-coverage

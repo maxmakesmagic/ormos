@@ -2,7 +2,6 @@
 id: pnegqh0b
 kind: event
 lang: nl
-path: /nl/events/2013/gptor13/grand-prix-toronto-2013-round-8-results
 title: Grand Prix Toronto 2013 Round 8 Results
 published: '2013-11-30'
 column_slug: null

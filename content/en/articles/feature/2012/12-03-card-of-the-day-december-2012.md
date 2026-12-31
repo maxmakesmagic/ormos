@@ -2,7 +2,6 @@
 id: 23ky7s3b
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-03-card-of-the-day-december-2012
 title: Card of the Day - December, 2012
 published: '2012-12-03'
 column_slug: feature

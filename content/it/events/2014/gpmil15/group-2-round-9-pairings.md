@@ -2,7 +2,6 @@
 id: 3g2hreds
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-9-pairings
 title: GROUP 2, ROUND 9 PAIRINGS
 published: '2014-12-13'
 column_slug: null

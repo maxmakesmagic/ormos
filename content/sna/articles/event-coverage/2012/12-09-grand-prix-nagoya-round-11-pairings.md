@@ -2,7 +2,6 @@
 id: m8wtvjwc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/12-09-grand-prix-nagoya-round-11-pairings
 title: Grand Prix Nagoya Round 11 Pairings
 published: '2012-12-09'
 column_slug: event-coverage

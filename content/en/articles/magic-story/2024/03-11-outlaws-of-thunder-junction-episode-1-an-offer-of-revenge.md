@@ -2,7 +2,6 @@
 id: c3357t2y
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-11-outlaws-of-thunder-junction-episode-1-an-offer-of-revenge
 title: 'Outlaws of Thunder Junction | Episode 1: An Offer of Revenge'
 published: '2024-03-11'
 column_slug: magic-story

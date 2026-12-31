@@ -2,7 +2,6 @@
 id: rpkna1mf
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/2nd-draft-analysis
 title: 2nd Draft Analysis：池田剛
 published: null
 column_slug: null

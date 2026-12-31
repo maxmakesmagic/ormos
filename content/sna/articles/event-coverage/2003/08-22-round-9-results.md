@@ -2,7 +2,6 @@
 id: hh0qzeqr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-9-results
 title: Round 9 Results
 published: '2003-08-22'
 column_slug: event-coverage

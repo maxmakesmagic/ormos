@@ -2,7 +2,6 @@
 id: 4423f2gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/from-the-ground-up-odyssey-sealed
 title: 'From the Ground Up: Odyssey Sealed'
 published: null
 column_slug: event-coverage

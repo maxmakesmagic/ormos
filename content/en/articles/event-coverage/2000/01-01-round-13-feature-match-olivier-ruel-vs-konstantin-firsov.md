@@ -2,7 +2,6 @@
 id: p07qtg0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-olivier-ruel-vs-konstantin-firsov
 title: 'Round 13 Feature Match: Olivier Ruel vs. Konstantin Firsov'
 published: '2000-01-01'
 column_slug: event-coverage

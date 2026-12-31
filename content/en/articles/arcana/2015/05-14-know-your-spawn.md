@@ -2,7 +2,6 @@
 id: 5bjpygny
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-14-know-your-spawn
 title: Know Your Spawn!
 published: '2015-05-14'
 column_slug: arcana

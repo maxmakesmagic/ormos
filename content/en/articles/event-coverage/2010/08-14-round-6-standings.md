@@ -2,7 +2,6 @@
 id: zmfgsf5a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-6-standings
 title: Round 6 Standings
 published: '2010-08-14'
 column_slug: event-coverage

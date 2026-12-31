@@ -2,7 +2,6 @@
 id: 5kv5hf90
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

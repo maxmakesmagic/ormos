@@ -2,7 +2,6 @@
 id: y1na4rsm
 kind: event
 lang: dan
-path: /dan/events/2019/legacy-challenge-2019-07-29/legacy-challenge
 title: Legacy Challenge
 published: '2019-07-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 787ppbae
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-standings-3
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rp7scanf
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-10-pairings
 title: Round 10 Pairings
 published: '2015-11-01'
 column_slug: null

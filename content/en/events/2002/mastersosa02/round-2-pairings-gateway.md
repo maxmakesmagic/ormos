@@ -2,7 +2,6 @@
 id: ansbw89v
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/round-2-pairings-gateway
 title: Round 2 Pairings - Gateway
 published: null
 column_slug: null

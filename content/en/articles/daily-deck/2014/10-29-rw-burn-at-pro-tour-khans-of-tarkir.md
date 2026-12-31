@@ -2,7 +2,6 @@
 id: knx10thw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-29-rw-burn-at-pro-tour-khans-of-tarkir
 title: RW Burn at Pro Tour Khans of Tarkir
 published: '2014-10-29'
 column_slug: daily-deck

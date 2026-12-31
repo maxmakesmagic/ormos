@@ -2,7 +2,6 @@
 id: b51j8wb8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal
 title: Quarterfinal
 published: null
 column_slug: event-coverage

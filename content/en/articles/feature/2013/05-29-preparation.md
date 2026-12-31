@@ -2,7 +2,6 @@
 id: 2pdz41n1
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-29-preparation
 title: Preparation
 published: '2013-05-29'
 column_slug: feature

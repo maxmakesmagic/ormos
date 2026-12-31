@@ -2,7 +2,6 @@
 id: b1ttz4me
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-13-the-italicized-world-of-guildpact
 title: The Italicized World of Guildpact
 published: '2006-02-13'
 column_slug: feature

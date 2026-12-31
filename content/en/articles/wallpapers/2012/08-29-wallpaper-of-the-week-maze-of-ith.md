@@ -2,7 +2,6 @@
 id: x4zwxkz7
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/08-29-wallpaper-of-the-week-maze-of-ith
 title: 'Wallpaper of the Week: Maze of Ith'
 published: '2012-08-29'
 column_slug: wallpapers

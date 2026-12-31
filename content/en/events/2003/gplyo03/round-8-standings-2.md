@@ -2,7 +2,6 @@
 id: x7f7vhq5
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-8-standings-2
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 29ec91jk
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/01-08-zero-to-sixty-commanding-aurelia
 title: 'Zero to Sixty: Commanding Aurelia'
 published: '2013-01-08'
 column_slug: reconstructed

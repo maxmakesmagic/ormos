@@ -2,7 +2,6 @@
 id: fa85bcvz
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-11-02'
 column_slug: null

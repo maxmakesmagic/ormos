@@ -2,7 +2,6 @@
 id: k281sdtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-ryan-fuller-vs-kristian-kockott
 title: 'Quarterfinal Feature Match: Ryan Fuller vs. Kristian Kockott'
 published: null
 column_slug: event-coverage

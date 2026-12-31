@@ -2,7 +2,6 @@
 id: xakvgw9f
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-02-04'
 column_slug: null

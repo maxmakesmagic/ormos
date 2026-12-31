@@ -2,7 +2,6 @@
 id: sab4fk1b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-5-vs
 title: 'Round 5: 大矢泰土 vs. 森勝洋'
 published: null
 column_slug: event-coverage

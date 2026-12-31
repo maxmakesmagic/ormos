@@ -2,7 +2,6 @@
 id: eq349xtk
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-05-tournament-fact-sheet
 title: Tournament Fact Sheet
 published: '2007-11-05'
 column_slug: feature

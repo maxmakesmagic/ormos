@@ -2,7 +2,6 @@
 id: sna9axnn
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-3-results
 title: ROUND 3 RESULTS
 published: '2013-07-31'
 column_slug: feature

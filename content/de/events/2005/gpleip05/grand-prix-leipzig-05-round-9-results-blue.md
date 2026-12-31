@@ -2,7 +2,6 @@
 id: bwmve7pg
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-9-results-blue
 title: Grand Prix Leipzig 05 - Round 9 Results (Blue)
 published: null
 column_slug: null

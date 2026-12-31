@@ -2,7 +2,6 @@
 id: 17694j8q
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/pro-tour-geneva-2007-results
 title: PRO TOUR GENEVA 2007 RESULTS
 published: '2007-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m5jmm17v
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/feature-match-round-five-mikey-pustilnik-usa-vs-andre-barreto-bra
 title: 'Feature Match Round Five: Mikey Pustilnik (USA) vs. Andre Barreto (BRA)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wjb87syw
 kind: event
 lang: en
-path: /en/events/2004/gpyok04/rochester-champ-repeat
 title: Rochester Champ Repeat
 published: null
 column_slug: null

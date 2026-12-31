@@ -2,7 +2,6 @@
 id: wqsr8hkx
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-01-sketches-kor-skyfisher
 title: 'Sketches: Kor Skyfisher'
 published: '2009-12-01'
 column_slug: arcana

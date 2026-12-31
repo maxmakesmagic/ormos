@@ -2,7 +2,6 @@
 id: w6ckw9v8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-4-pairings
 title: Round 4 Pairings
 published: '2006-10-14'
 column_slug: event-coverage

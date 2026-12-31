@@ -2,7 +2,6 @@
 id: 7bnr8qjc
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-08-24'
 column_slug: null

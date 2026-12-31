@@ -2,7 +2,6 @@
 id: y2sztdcd
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-2-sextuple-grapeshot-or-double-gifts
 title: 'Round 2: Sextuple Grapeshot or Double Gifts?'
 published: '2011-09-02'
 column_slug: null

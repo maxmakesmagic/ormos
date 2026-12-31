@@ -2,7 +2,6 @@
 id: 6x4zr1s2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-eldritch-moon-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Eldritch Moon - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

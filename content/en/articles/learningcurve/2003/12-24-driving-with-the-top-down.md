@@ -2,7 +2,6 @@
 id: 6f337yg6
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/12-24-driving-with-the-top-down
 title: Driving with the Top Down
 published: '2003-12-24'
 column_slug: learningcurve

@@ -2,7 +2,6 @@
 id: wk45w64w
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-01-grand-prix-barcelona-2011-trials
 title: Grand Prix Barcelona 2011 Trials
 published: '2011-02-01'
 column_slug: feature

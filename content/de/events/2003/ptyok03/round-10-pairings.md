@@ -2,7 +2,6 @@
 id: z3c67s86
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

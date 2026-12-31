@@ -2,7 +2,6 @@
 id: xhs2qmqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-25-quarterfinals-nobuaki-shikata-vs-satoshi-nakamura
 title: 'Quarterfinals: Nobuaki Shikata vs. Satoshi Nakamura'
 published: '2002-08-25'
 column_slug: event-coverage

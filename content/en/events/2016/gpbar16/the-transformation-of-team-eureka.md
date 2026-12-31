@@ -2,7 +2,6 @@
 id: nhah3dpg
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/the-transformation-of-team-eureka
 title: The Transformation of Team EUreka
 published: '2016-04-17'
 column_slug: null

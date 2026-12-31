@@ -2,7 +2,6 @@
 id: 5pacrf87
 kind: event
 lang: en
-path: /en/events/2006/gptai05/decklists-the-top-64-decks
 title: 'Decklists: The Top 64 Decks'
 published: null
 column_slug: null

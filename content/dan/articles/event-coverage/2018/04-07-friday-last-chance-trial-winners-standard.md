@@ -2,7 +2,6 @@
 id: 9h3cevg8
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2018/04-07-friday-last-chance-trial-winners-standard
 title: Friday Last Chance Trial Winners - Standard
 published: '2018-04-07'
 column_slug: event-coverage

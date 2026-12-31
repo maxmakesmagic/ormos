@@ -2,7 +2,6 @@
 id: mehwh1ez
 kind: event
 lang: en
-path: /en/events/2016/ptkld/video-deck-tech-with-willy-edel-red-green-energy
 title: 'Video Deck Tech with Willy Edel: Red-Green Energy'
 published: '2016-10-14'
 column_slug: null

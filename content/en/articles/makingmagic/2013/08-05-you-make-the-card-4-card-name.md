@@ -2,7 +2,6 @@
 id: 5fjfk2vm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-05-you-make-the-card-4-card-name
 title: 'You Make the Card 4: Card Name'
 published: '2013-08-05'
 column_slug: makingmagic

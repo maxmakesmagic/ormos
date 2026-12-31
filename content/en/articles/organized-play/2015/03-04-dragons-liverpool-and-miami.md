@@ -2,7 +2,6 @@
 id: azgh7r9d
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/03-04-dragons-liverpool-and-miami
 title: Dragons, Liverpool, and Miami
 published: '2015-03-04'
 column_slug: organized-play

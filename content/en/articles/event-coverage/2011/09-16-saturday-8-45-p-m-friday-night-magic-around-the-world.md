@@ -2,7 +2,6 @@
 id: 5k0n3g21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-16-saturday-8-45-p-m-friday-night-magic-around-the-world
 title: Saturday, 8:45 p.m. - Friday Night Magic Around the World
 published: '2011-09-16'
 column_slug: event-coverage

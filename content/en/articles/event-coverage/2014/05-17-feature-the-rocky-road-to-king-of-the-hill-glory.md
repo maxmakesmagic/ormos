@@ -2,7 +2,6 @@
 id: xm4rkczz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-the-rocky-road-to-king-of-the-hill-glory
 title: 'Feature: The Rocky Road to King of the Hill Glory'
 published: '2014-05-17'
 column_slug: event-coverage

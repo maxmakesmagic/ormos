@@ -2,7 +2,6 @@
 id: ytd3682p
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-10-30'
 column_slug: null

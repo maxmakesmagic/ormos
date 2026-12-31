@@ -2,7 +2,6 @@
 id: dd6wpj2m
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/06-05-hour-of-devastation-rptq-decklists-raleigh
 title: Hour of Devastation RPTQ Decklists Raleigh
 published: '2017-06-05'
 column_slug: rptq-top-8-decklists

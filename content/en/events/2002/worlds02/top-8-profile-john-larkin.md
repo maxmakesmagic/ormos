@@ -2,7 +2,6 @@
 id: kv9h8ckc
 kind: event
 lang: en
-path: /en/events/2002/worlds02/top-8-profile-john-larkin
 title: 'Top 8 Profile: John Larkin'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sepvx0n0
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-09-10'
 column_slug: null

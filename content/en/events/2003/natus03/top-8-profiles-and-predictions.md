@@ -2,7 +2,6 @@
 id: fr02x64s
 kind: event
 lang: en
-path: /en/events/2003/natus03/top-8-profiles-and-predictions
 title: Top 8 Profiles and Predictions
 published: null
 column_slug: null

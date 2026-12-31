@@ -2,7 +2,6 @@
 id: djjs8jkj
 kind: deck
 lang: en
-path: /en/decks/2008-japan-nationals-standard-decklists-lcq-djjs8jkj
 title: 2008 Japan Nationals Standard Decklists LCQ
 published: null
 event_code: null

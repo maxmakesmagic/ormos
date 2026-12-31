@@ -2,7 +2,6 @@
 id: 3cv4a62h
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-13-january-13-2020-banned-and-restricted-announcement
 title: January 13, 2020 Banned and Restricted Announcement
 published: '2020-01-13'
 column_slug: feature

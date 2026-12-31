@@ -2,7 +2,6 @@
 id: qm92yke6
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/04-28-spotlight-cube-series-pioneer-cube
 title: Spotlight Cube Series – Pioneer Cube
 published: '2021-04-28'
 column_slug: magiconline

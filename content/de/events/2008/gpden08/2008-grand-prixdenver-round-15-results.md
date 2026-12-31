@@ -2,7 +2,6 @@
 id: 03yr14bm
 kind: event
 lang: de
-path: /de/events/2008/gpden08/2008-grand-prixdenver-round-15-results
 title: 2008 Grand Prix–Denver Round 15 Results
 published: null
 column_slug: null

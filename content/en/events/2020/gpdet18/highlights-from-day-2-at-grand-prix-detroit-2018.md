@@ -2,7 +2,6 @@
 id: 239mtgk8
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/highlights-from-day-2-at-grand-prix-detroit-2018
 title: Highlights from Day 2 at Grand Prix Detroit 2018
 published: '2018-09-09'
 column_slug: null

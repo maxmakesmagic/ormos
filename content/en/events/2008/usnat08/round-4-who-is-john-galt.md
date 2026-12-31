@@ -2,7 +2,6 @@
 id: 3g99yckv
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-4-who-is-john-galt
 title: 'Round 4: Who is John Galt?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qyksfn4t
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/undated/multimedia-magic-pro-tour-hall-of-fame
 title: 'Multimedia : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

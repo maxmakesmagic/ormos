@@ -2,7 +2,6 @@
 id: 49ct4ef0
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-06-29'
 column_slug: null

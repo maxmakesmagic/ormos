@@ -2,7 +2,6 @@
 id: j39ed8vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-top-8-profile-victor-van-den-broek
 title: 'Top 8 Profile: Victor van den Broek'
 published: '2002-06-29'
 column_slug: event-coverage

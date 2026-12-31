@@ -2,7 +2,6 @@
 id: ttzkc2b7
 kind: event
 lang: en
-path: /en/events/2012/verona13/grand-prix-verona-2013-trials
 title: Grand Prix Verona 2013 Trials
 published: null
 column_slug: null

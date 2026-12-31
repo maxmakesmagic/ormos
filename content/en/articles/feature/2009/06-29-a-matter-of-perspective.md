@@ -2,7 +2,6 @@
 id: cf3wmd5s
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-29-a-matter-of-perspective
 title: A Matter of Perspective
 published: '2009-06-29'
 column_slug: feature

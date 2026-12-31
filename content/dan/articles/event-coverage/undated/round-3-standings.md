@@ -2,7 +2,6 @@
 id: yy6xgy5p
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: event-coverage

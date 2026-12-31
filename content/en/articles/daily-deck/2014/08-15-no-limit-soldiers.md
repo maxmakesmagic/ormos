@@ -2,7 +2,6 @@
 id: 0chk57w9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-15-no-limit-soldiers
 title: No Limit Soldiers
 published: '2014-08-15'
 column_slug: daily-deck

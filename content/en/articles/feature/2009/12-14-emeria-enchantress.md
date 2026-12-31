@@ -2,7 +2,6 @@
 id: hpndxr75
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-14-emeria-enchantress
 title: Emeria Enchantress
 published: '2009-12-14'
 column_slug: feature

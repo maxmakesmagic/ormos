@@ -2,7 +2,6 @@
 id: aekx3jnj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-27-verbs-of-the-gods
 title: Verbs of the Gods
 published: '2014-03-27'
 column_slug: arcana

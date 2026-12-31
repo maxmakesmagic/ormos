@@ -2,7 +2,6 @@
 id: xkmx74ka
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-8-allied-strategies
 title: 'Worlds 2009 Round 8: Allied Strategies'
 published: '2009-11-20'
 column_slug: null

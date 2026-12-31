@@ -2,7 +2,6 @@
 id: xkw9wbrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-5-mike-turian-vs-matt-linde
 title: 'Round 5: Mike Turian vs. Matt Linde'
 published: '2003-06-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8hyt3da5
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/8hyt3da5
 title: 大陸選手権の賞金分配に関して
 published: null
 column_slug: null

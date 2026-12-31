@@ -2,7 +2,6 @@
 id: 07hnfq5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-forges-de-lumiere-castanet-tolosan-france
 title: 'Scars of Mirrodin Game Day: Forges De Lumiere, Castanet Tolosan, France'
 published: '2010-11-03'
 column_slug: event-coverage

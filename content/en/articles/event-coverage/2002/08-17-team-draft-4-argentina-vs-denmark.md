@@ -2,7 +2,6 @@
 id: wrwr8c9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-draft-4-argentina-vs-denmark
 title: 'Team Draft 4: Argentina vs. Denmark'
 published: '2002-08-17'
 column_slug: event-coverage

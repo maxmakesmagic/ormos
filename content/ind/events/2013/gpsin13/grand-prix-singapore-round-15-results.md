@@ -2,7 +2,6 @@
 id: d5mnybqk
 kind: event
 lang: ind
-path: /ind/events/2013/gpsin13/grand-prix-singapore-round-15-results
 title: Grand Prix Singapore Round 15 Results
 published: '2013-01-13'
 column_slug: null

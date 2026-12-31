@@ -2,7 +2,6 @@
 id: t528w3w5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-5-standings-blue-bracket
 title: Round 5 Standings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

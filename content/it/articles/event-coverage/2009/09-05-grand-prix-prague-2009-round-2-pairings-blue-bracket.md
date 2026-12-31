@@ -2,7 +2,6 @@
 id: jqzac5vz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-2-pairings-blue-bracket
 title: 'Grand Prix Prague 2009: Round 2 Pairings, Blue Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 679dd8jm
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-26-zak-dolans-worlds-diary-2
 title: Zak Dolan's Worlds Diary
 published: '2004-08-26'
 column_slug: arcana

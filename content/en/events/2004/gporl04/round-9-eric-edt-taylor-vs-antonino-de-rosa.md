@@ -2,7 +2,6 @@
 id: 8nnz544z
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-9-eric-edt-taylor-vs-antonino-de-rosa
 title: 'Round 9: Eric "edt" Taylor vs. Antonino De Rosa'
 published: null
 column_slug: null

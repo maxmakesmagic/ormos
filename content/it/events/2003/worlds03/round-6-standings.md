@@ -2,7 +2,6 @@
 id: jfvky46y
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

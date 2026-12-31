@@ -2,7 +2,6 @@
 id: z40j9k49
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-10-28/standard-daily
 title: Standard Daily
 published: '2015-10-28'
 column_slug: null

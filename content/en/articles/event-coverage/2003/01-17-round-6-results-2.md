@@ -2,7 +2,6 @@
 id: d657smr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-6-results-2
 title: Round 6 Results
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ejz7wcvv
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

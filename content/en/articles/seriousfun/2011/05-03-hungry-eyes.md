@@ -2,7 +2,6 @@
 id: 6z5w1yf7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-03-hungry-eyes
 title: Hungry Eyes
 published: '2011-05-03'
 column_slug: seriousfun

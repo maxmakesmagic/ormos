@@ -2,7 +2,6 @@
 id: gve09b0k
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 46a8mqkd
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-18-round-12-results
 title: Round 12 Results
 published: '2005-09-18'
 column_slug: event-coverage

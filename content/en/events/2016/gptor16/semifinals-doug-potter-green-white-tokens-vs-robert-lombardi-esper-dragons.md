@@ -2,7 +2,6 @@
 id: ynmymv29
 kind: event
 lang: en
-path: /en/events/2016/gptor16/semifinals-doug-potter-green-white-tokens-vs-robert-lombardi-esper-dragons
 title: 'Semifinals: Doug Potter (Green-White Tokens) vs Robert Lombardi (Esper Dragons)'
 published: '2016-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0cpm45qz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-11-standings
 title: Grand Prix Portland Round 11 Standings
 published: '2013-05-12'
 column_slug: event-coverage

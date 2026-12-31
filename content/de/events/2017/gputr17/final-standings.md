@@ -2,7 +2,6 @@
 id: pk46qnrt
 kind: event
 lang: de
-path: /de/events/2017/gputr17/final-standings
 title: Final Standings
 published: '2017-02-27'
 column_slug: null

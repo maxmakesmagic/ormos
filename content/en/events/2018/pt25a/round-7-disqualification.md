@@ -2,7 +2,6 @@
 id: 02bmwktg
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-7-disqualification
 title: Round 7 Disqualification
 published: '2018-08-03'
 column_slug: null

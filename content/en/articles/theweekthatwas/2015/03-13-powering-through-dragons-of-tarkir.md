@@ -2,7 +2,6 @@
 id: 8ep0q532
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/03-13-powering-through-dragons-of-tarkir
 title: Powering Through Dragons of Tarkir
 published: '2015-03-13'
 column_slug: theweekthatwas

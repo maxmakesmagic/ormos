@@ -2,7 +2,6 @@
 id: nf0nrx5w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/04-24-readers-vapor-ops-answers
 title: Readers' Vapor Ops Answers
 published: '2003-04-24'
 column_slug: latestdevelopments

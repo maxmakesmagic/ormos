@@ -2,7 +2,6 @@
 id: 21wpjcbc
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-06-05/pauper-challenge
 title: Pauper Challenge
 published: '2017-06-05'
 column_slug: null

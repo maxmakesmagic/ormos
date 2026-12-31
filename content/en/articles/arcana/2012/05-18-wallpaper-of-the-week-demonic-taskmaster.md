@@ -2,7 +2,6 @@
 id: 9tzftsd4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-18-wallpaper-of-the-week-demonic-taskmaster
 title: 'Wallpaper of the Week: Demonic Taskmaster'
 published: '2012-05-18'
 column_slug: arcana

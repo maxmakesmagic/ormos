@@ -2,7 +2,6 @@
 id: yfvrd095
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/02-26-gp-madrid-in-the-books
 title: GP Madrid in the Books
 published: '2004-02-26'
 column_slug: weekinreview

@@ -2,7 +2,6 @@
 id: 5xy82z6r
 kind: event
 lang: en
-path: /en/events/2015/2015wc/finals-4-seth-manfield-vs-10-owen-turtenwald
 title: 'Finals: (4) Seth Manfield vs. (10) Owen Turtenwald'
 published: '2015-08-30'
 column_slug: null

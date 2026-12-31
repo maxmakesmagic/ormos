@@ -2,7 +2,6 @@
 id: ctp61mda
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/vs-osyp-lebedowicz
 title: '準々決勝: 鹿島彰浩 vs Osyp Lebedowicz'
 published: null
 column_slug: null

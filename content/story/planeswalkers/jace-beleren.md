@@ -2,7 +2,6 @@
 id: 6yt4p3tf
 kind: story
 lang: en
-path: /story/planeswalkers/jace-beleren
 title: JACE BELEREN
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: cv685t8z
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-18-highlight-on-game-support
 title: Highlight on Game Support
 published: '2013-12-18'
 column_slug: feature

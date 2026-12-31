@@ -2,7 +2,6 @@
 id: 7j4g3bw7
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-9-results
 title: Round 9 Results
 published: '2019-01-09'
 column_slug: null

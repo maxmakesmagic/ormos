@@ -2,7 +2,6 @@
 id: verwsjm4
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/modern-unified-constructed-results
 title: Modern Unified Constructed Results
 published: '2011-06-16'
 column_slug: null

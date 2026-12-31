@@ -2,7 +2,6 @@
 id: kbs68kz6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-round-10
 title: Standings Round 10
 published: '2011-11-18'
 column_slug: event-coverage

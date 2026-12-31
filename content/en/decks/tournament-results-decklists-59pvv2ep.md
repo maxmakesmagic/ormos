@@ -2,7 +2,6 @@
 id: 59pvv2ep
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-59pvv2ep
 title: Top 8 Decklists
 published: 2017-09-03
 event_code: null

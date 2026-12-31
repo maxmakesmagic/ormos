@@ -2,7 +2,6 @@
 id: x3zsadac
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/04-09-expounding-on-expansions
 title: Expounding on Expansions
 published: '2002-04-09'
 column_slug: seriousfun

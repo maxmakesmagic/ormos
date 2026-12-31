@@ -2,7 +2,6 @@
 id: fmx9barm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-semifinals-christoph-lippert-vs-carlos-barrado
 title: 'Semifinals: Christoph Lippert vs. Carlos Barrado'
 published: '2002-03-24'
 column_slug: event-coverage

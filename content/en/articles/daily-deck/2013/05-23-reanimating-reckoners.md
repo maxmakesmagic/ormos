@@ -2,7 +2,6 @@
 id: dv2exfgc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-23-reanimating-reckoners
 title: Reanimating Reckoners
 published: '2013-05-23'
 column_slug: daily-deck

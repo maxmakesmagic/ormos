@@ -2,7 +2,6 @@
 id: aan7hetv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/08-18-standard-premier-421308312
 title: 'Standard Premier #421308312'
 published: '2012-08-18'
 column_slug: magic-online-results

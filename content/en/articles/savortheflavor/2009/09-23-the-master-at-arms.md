@@ -2,7 +2,6 @@
 id: ve672kn1
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/09-23-the-master-at-arms
 title: The Master at Arms
 published: '2009-09-23'
 column_slug: savortheflavor

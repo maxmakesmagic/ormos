@@ -2,7 +2,6 @@
 id: bz4aw8dw
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-22-the-june-22-2016-update
 title: The June 22, 2016 Update
 published: '2016-06-22'
 column_slug: daily-magic-update

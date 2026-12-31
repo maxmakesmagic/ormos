@@ -2,7 +2,6 @@
 id: hate6t5h
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/11-13-more-regional-decks-and-what-to-watch
 title: More Regional Decks and What to Watch
 published: '2015-11-13'
 column_slug: organized-play

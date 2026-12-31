@@ -2,7 +2,6 @@
 id: e0yd23br
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-1-standings-blue-bracket
 title: Round 1 Standings (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 44m1mjxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-latin-america-championship-standard-decks
 title: Latin America Championship Standard Decks
 published: '2000-01-01'
 column_slug: event-coverage

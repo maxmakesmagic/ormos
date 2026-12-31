@@ -2,7 +2,6 @@
 id: 4ksdpexa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-quick-questions-2
 title: 'Quick Questions #2'
 published: '2014-11-29'
 column_slug: event-coverage

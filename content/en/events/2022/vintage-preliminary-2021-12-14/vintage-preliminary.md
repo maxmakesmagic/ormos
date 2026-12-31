@@ -2,7 +2,6 @@
 id: cp051t4r
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-12-14/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jma8sm4g
 kind: event
 lang: en
-path: /en/events/2016/gpden16/finals-6-steve-rubin-vs-matt-severa
 title: 'Finals: (6) Steve Rubin vs. Matt Severa'
 published: '2016-12-04'
 column_slug: null

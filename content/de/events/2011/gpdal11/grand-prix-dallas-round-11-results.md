@@ -2,7 +2,6 @@
 id: 7ac1czzq
 kind: event
 lang: de
-path: /de/events/2011/gpdal11/grand-prix-dallas-round-11-results
 title: Grand Prix Dallas Round 11 Results
 published: '2011-04-10'
 column_slug: null

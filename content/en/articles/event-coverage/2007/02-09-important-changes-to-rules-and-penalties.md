@@ -2,7 +2,6 @@
 id: 2pwt0xhq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-important-changes-to-rules-and-penalties
 title: Important Changes to Rules and Penalties
 published: '2007-02-09'
 column_slug: event-coverage

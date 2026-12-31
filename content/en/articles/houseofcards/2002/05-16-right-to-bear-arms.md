@@ -2,7 +2,6 @@
 id: yypzjb44
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/05-16-right-to-bear-arms
 title: Right to Bear Arms
 published: '2002-05-16'
 column_slug: houseofcards

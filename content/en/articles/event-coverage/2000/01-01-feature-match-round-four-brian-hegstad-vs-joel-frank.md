@@ -2,7 +2,6 @@
 id: 518ywb1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-four-brian-hegstad-vs-joel-frank
 title: Feature Match Round Four - Brian Hegstad vs Joel Frank
 published: '2000-01-01'
 column_slug: event-coverage

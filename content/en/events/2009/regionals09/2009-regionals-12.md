@@ -2,7 +2,6 @@
 id: 8050haxr
 kind: event
 lang: en
-path: /en/events/2009/regionals09/2009-regionals-12
 title: 2009 Regionals
 published: null
 column_slug: null

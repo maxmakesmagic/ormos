@@ -2,7 +2,6 @@
 id: kz7q8cxj
 kind: article
 lang: en
-path: /en/articles/feature/2002/06-03-caught-in-the-miraris-wake-part-3
 title: Caught in the Mirari's Wake, Part 3
 published: '2002-06-03'
 column_slug: feature

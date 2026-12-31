@@ -2,7 +2,6 @@
 id: f9cxsev2
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-2-when-hall-of-famers-collide
 title: 'Round 2: When Hall of Famers Collide'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vgjbb4kk
 kind: event
 lang: swe
-path: /swe/events/2007/gpday07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mma1nk8n
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-1-pairings
 title: Round 1 Pairings
 published: '2003-08-21'
 column_slug: event-coverage

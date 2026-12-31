@@ -2,7 +2,6 @@
 id: 8pt2aw1r
 kind: event
 lang: en
-path: /en/events/2016/gprot16/team-happys-deck-building-journal
 title: Team Happy's Deck-Building Journal
 published: '2016-11-12'
 column_slug: null

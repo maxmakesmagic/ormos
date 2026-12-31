@@ -2,7 +2,6 @@
 id: z42pev43
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8hed6z1f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-one-kai-budde
 title: 'Draft One: Kai Budde'
 published: '2000-01-01'
 column_slug: feature

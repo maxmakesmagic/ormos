@@ -2,7 +2,6 @@
 id: t9jzm112
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-feature-what-cards-get-better-in-two-on-two
 title: 'Feature: What Cards Get Better in Two-on-Two?'
 published: '2007-06-29'
 column_slug: event-coverage

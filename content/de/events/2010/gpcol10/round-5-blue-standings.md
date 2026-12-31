@@ -2,7 +2,6 @@
 id: 0c673mnt
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-5-blue-standings
 title: Round 5 Blue Standings
 published: '2010-07-31'
 column_slug: null

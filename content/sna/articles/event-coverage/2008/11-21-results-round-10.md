@@ -2,7 +2,6 @@
 id: m9062yhb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-results-round-10
 title: Results Round 10
 published: '2008-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xkdtj7r1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-25-myr-incubator
 title: Myr Incubator
 published: '2011-03-25'
 column_slug: daily-deck

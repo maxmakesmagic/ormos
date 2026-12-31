@@ -2,7 +2,6 @@
 id: bxwame7h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/03-12-quite-the-rarity
 title: Quite the Rarity
 published: '2018-03-12'
 column_slug: makingmagic

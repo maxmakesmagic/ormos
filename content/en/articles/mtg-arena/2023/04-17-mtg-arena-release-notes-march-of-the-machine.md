@@ -2,7 +2,6 @@
 id: qzvj4j95
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-17-mtg-arena-release-notes-march-of-the-machine
 title: MTG Arena Release Notes – March of the Machine
 published: '2023-04-17'
 column_slug: mtg-arena

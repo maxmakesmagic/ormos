@@ -2,7 +2,6 @@
 id: tvqd2gtn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-21-magic-pro-tour-hall-of-fame-statistics
 title: Magic Pro Tour Hall of Fame Statistics
 published: '2012-06-21'
 column_slug: event-coverage

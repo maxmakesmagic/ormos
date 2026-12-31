@@ -2,7 +2,6 @@
 id: b877hrgz
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-pairings-2
 title: Round 5 Pairings
 published: null
 column_slug: null

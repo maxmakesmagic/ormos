@@ -2,7 +2,6 @@
 id: bdf7vs7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hayne-reigns-supreme-in-calgary
 title: Hayne Reigns Supreme in Calgary
 published: null
 column_slug: event-coverage

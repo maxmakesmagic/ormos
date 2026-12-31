@@ -2,7 +2,6 @@
 id: 7mswvmv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/7mswvmv5
 title: Untitled document
 published: null
 column_slug: event-coverage

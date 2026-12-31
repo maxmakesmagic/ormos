@@ -2,7 +2,6 @@
 id: p1kehx5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-gp-trial-decks-3pm
 title: GP Trial Decks - 3PM
 published: '2003-12-13'
 column_slug: event-coverage

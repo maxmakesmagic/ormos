@@ -2,7 +2,6 @@
 id: q18sr4h1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-12-morgan-douglass-vs-jarod-burt
 title: 'Round 12: Morgan Douglass vs. Jarod Burt'
 published: '2003-01-05'
 column_slug: event-coverage

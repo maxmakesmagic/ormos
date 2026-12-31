@@ -2,7 +2,6 @@
 id: 2r5cnmzp
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/12-28-swap-or-not
 title: Swap or Not?
 published: '2005-12-28'
 column_slug: theplaysthething

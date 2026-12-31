@@ -2,7 +2,6 @@
 id: h59c5j96
 kind: event
 lang: fr
-path: /fr/events/2007/ptgen07fr/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

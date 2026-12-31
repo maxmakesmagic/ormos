@@ -2,7 +2,6 @@
 id: x3ssmvnp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-feature-match-jon-finkel-vs-donnie-gallitz
 title: Round 2 Feature Match - Jon Finkel vs. Donnie Gallitz
 published: '2000-01-01'
 column_slug: feature

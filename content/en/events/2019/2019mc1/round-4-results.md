@@ -2,7 +2,6 @@
 id: pbv6yvd8
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-4-results
 title: Round 4 Results
 published: '2019-02-19'
 column_slug: null

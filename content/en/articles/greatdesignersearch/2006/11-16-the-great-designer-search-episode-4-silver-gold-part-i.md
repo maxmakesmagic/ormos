@@ -2,7 +2,6 @@
 id: 0xsjwb0h
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/11-16-the-great-designer-search-episode-4-silver-gold-part-i
 title: 'The Great Designer Search Episode #4 "Silver & Gold", Part I'
 published: '2006-11-16'
 column_slug: greatdesignersearch

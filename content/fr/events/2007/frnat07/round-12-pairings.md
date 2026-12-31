@@ -2,7 +2,6 @@
 id: 4mdtxst1
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

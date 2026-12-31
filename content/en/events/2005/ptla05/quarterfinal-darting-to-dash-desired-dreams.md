@@ -2,7 +2,6 @@
 id: 6hhh787q
 kind: event
 lang: en
-path: /en/events/2005/ptla05/quarterfinal-darting-to-dash-desired-dreams
 title: 'Quarterfinal: Darting to Dash Desired Dreams'
 published: null
 column_slug: null

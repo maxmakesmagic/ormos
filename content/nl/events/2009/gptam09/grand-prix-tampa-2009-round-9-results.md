@@ -2,7 +2,6 @@
 id: evn1emhm
 kind: event
 lang: nl
-path: /nl/events/2009/gptam09/grand-prix-tampa-2009-round-9-results
 title: 'Grand Prix Tampa 2009: Round 9 Results'
 published: '2009-10-24'
 column_slug: null

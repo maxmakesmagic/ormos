@@ -2,7 +2,6 @@
 id: 7c8avxs0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-23-so-what-can-we-do
 title: So What Can We Do?
 published: '2010-11-23'
 column_slug: seriousfun

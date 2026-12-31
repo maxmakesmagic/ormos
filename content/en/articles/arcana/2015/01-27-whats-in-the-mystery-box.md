@@ -2,7 +2,6 @@
 id: 5h26caw5
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-27-whats-in-the-mystery-box
 title: What's in the Mystery Box?!
 published: '2015-01-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vvj84sc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-13-saturday-1-35-p-m-muller-genuine-draft
 title: Saturday, 1:35 p.m. – Müller Genuine Draft
 published: '2011-08-13'
 column_slug: event-coverage

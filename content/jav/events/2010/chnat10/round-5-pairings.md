@@ -2,7 +2,6 @@
 id: zvkqfwzs
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-5-pairings
 title: Round 5 Pairings
 published: '2010-08-14'
 column_slug: null

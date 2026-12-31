@@ -2,7 +2,6 @@
 id: 207yqbzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-introduction
 title: Introduction
 published: '2015-09-02'
 column_slug: event-coverage

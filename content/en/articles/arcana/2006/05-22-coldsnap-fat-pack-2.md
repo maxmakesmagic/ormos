@@ -2,7 +2,6 @@
 id: p0nzetke
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-22-coldsnap-fat-pack-2
 title: Coldsnap Fat Pack
 published: '2006-05-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0z7e3jce
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-16-almost-reprinted
 title: Almost Reprinted
 published: '2002-01-16'
 column_slug: arcana

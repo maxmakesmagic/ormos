@@ -2,7 +2,6 @@
 id: 573767tb
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-2-tarou-kageyama-vs-yue-wei-yang
 title: 'Round 2: Tarou Kageyama vs. Yue-Wei Yang'
 published: null
 column_slug: null

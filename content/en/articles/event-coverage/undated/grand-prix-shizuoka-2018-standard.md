@@ -2,7 +2,6 @@
 id: r9amhgw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-shizuoka-2018-standard
 title: Grand Prix Shizuoka 2018 Standard
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mm6mbpsd
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-11-leech-elves
 title: Leech Elves
 published: '2009-06-11'
 column_slug: feature

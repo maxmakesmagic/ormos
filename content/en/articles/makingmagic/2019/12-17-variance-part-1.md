@@ -2,7 +2,6 @@
 id: qfwfjkv9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/12-17-variance-part-1
 title: Variance, Part 1
 published: '2019-12-17'
 column_slug: makingmagic

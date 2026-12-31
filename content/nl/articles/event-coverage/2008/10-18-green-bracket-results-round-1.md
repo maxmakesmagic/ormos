@@ -2,7 +2,6 @@
 id: ynpjvdhc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/10-18-green-bracket-results-round-1
 title: 'Green Bracket: Results Round 1'
 published: '2008-10-18'
 column_slug: event-coverage

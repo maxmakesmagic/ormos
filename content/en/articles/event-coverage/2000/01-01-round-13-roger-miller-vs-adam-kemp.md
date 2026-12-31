@@ -2,7 +2,6 @@
 id: 0b6fjmn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-roger-miller-vs-adam-kemp
 title: 'Round 13: Roger Miller vs. Adam Kemp'
 published: '2000-01-01'
 column_slug: event-coverage

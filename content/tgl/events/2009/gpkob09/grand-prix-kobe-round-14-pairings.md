@@ -2,7 +2,6 @@
 id: vefvr4xg
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-14-pairings
 title: 'Grand-Prix Kobe: Round 14 Pairings'
 published: null
 column_slug: null

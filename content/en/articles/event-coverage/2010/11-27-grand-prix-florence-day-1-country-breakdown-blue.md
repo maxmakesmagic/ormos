@@ -2,7 +2,6 @@
 id: ta3myzx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-27-grand-prix-florence-day-1-country-breakdown-blue
 title: Grand Prix-Florence Day 1 Country Breakdown Blue
 published: '2010-11-27'
 column_slug: event-coverage

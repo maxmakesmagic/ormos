@@ -2,7 +2,6 @@
 id: 2t05gj11
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/fact-sheet-grand-prix-san-jose-2017
 title: FACT SHEET GRAND PRIX SAN JOSE 2017
 published: null
 column_slug: null

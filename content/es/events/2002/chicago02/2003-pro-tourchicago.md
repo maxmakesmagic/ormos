@@ -2,7 +2,6 @@
 id: n2z2fakp
 kind: event
 lang: es
-path: /es/events/2002/chicago02/2003-pro-tourchicago
 title: 2003 Pro Tour–Chicago
 published: '2002-12-18'
 column_slug: null

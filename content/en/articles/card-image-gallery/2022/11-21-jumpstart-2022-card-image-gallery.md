@@ -2,7 +2,6 @@
 id: nfbkcjnt
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/11-21-jumpstart-2022-card-image-gallery
 title: Jumpstart 2022 Card Image Gallery
 published: '2022-11-21'
 column_slug: card-image-gallery

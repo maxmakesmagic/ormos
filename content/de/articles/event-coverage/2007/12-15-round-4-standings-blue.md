@@ -2,7 +2,6 @@
 id: dj7a2919
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-4-standings-blue
 title: Round 4 Standings (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

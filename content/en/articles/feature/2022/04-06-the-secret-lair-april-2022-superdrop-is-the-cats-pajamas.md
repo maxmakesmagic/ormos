@@ -2,7 +2,6 @@
 id: 45kz5809
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-06-the-secret-lair-april-2022-superdrop-is-the-cats-pajamas
 title: The Secret Lair April 2022 Superdrop Is the Cat's Pajamas
 published: '2022-04-06'
 column_slug: feature

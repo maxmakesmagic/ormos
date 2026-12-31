@@ -2,7 +2,6 @@
 id: cw0wh66s
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-5-blue-pairings
 title: 'Grand Prix–Lyon: Round 5 Blue Pairings'
 published: '2010-05-08'
 column_slug: null

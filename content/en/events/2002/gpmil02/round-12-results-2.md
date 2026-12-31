@@ -2,7 +2,6 @@
 id: h5jcz95e
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-12-results-2
 title: Round 12 Results
 published: null
 column_slug: null

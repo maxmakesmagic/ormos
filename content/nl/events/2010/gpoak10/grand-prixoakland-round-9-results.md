@@ -2,7 +2,6 @@
 id: eem6v1db
 kind: event
 lang: nl
-path: /nl/events/2010/gpoak10/grand-prixoakland-round-9-results
 title: 'Grand Prix–Oakland: Round 9 Results'
 published: '2010-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vm9h3xkr
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-04-24/pauper-challenge
 title: Pauper Challenge
 published: '2022-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rajgntb1
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/3th-4th-playoff-match-yuusuke-sasaki-vs-yuuki-murakami
 title: '3th/4th Playoff Match: Yuusuke Sasaki vs. Yuuki Murakami'
 published: null
 column_slug: null

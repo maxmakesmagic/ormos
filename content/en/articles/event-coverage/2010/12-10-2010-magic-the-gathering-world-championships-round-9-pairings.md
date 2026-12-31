@@ -2,7 +2,6 @@
 id: 8zqkfzm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-2010-magic-the-gathering-world-championships-round-9-pairings
 title: '2010 Magic: The Gathering World Championships Round 9 Pairings'
 published: '2010-12-10'
 column_slug: event-coverage

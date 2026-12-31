@@ -2,7 +2,6 @@
 id: bfbb5ktq
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-9-standings
 title: Round 9 Standings
 published: '2018-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 33y26xta
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-26-planar-chaos-art-quiz
 title: Planar Chaos Art Quiz
 published: '2007-03-26'
 column_slug: arcana

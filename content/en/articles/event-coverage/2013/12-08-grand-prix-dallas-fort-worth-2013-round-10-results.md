@@ -2,7 +2,6 @@
 id: t5c1v2z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-08-grand-prix-dallas-fort-worth-2013-round-10-results
 title: Grand Prix Dallas-Fort Worth 2013 Round 10 Results
 published: '2013-12-08'
 column_slug: event-coverage

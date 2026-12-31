@@ -2,7 +2,6 @@
 id: z9jn4ay5
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar
 title: Magic Online Pro Tour Qualifiers for Pro Tour Battle for Zendikar
 published: null
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 40j3s8py
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-14-team-standings
 title: Round 14 Team Standings
 published: null
 column_slug: null

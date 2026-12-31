@@ -2,7 +2,6 @@
 id: hy1gs4f1
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-friday-extended-constructed
 title: 'Public Events: Friday Extended Constructed'
 published: '2010-12-13'
 column_slug: null

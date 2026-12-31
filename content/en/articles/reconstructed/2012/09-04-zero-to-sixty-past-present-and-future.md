@@ -2,7 +2,6 @@
 id: fevktna4
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/09-04-zero-to-sixty-past-present-and-future
 title: 'Zero to Sixty: Past, Present, and Future'
 published: '2012-09-04'
 column_slug: reconstructed

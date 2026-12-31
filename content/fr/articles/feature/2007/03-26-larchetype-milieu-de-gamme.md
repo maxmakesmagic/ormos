@@ -2,7 +2,6 @@
 id: mjf2ax13
 kind: article
 lang: fr
-path: /fr/articles/feature/2007/03-26-larchetype-milieu-de-gamme
 title: L'archétype milieu de gamme
 published: '2007-03-26'
 column_slug: feature

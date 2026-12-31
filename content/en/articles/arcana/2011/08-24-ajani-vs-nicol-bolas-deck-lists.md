@@ -2,7 +2,6 @@
 id: 1d6830tk
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-24-ajani-vs-nicol-bolas-deck-lists
 title: Ajani vs. Nicol Bolas Deck Lists
 published: '2011-08-24'
 column_slug: arcana

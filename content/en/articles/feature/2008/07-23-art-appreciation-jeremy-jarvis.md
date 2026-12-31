@@ -2,7 +2,6 @@
 id: ndsf8dfw
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-23-art-appreciation-jeremy-jarvis
 title: 'Art Appreciation: Jeremy Jarvis'
 published: '2008-07-23'
 column_slug: feature

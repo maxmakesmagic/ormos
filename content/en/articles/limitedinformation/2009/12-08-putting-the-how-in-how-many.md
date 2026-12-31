@@ -2,7 +2,6 @@
 id: s5cma12j
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/12-08-putting-the-how-in-how-many
 title: Putting the How in How Many
 published: '2009-12-08'
 column_slug: limitedinformation

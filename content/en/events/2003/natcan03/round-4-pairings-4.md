@@ -2,7 +2,6 @@
 id: 9k30cwct
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-4-pairings-4
 title: Round 4 Pairings
 published: null
 column_slug: null

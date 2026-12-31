@@ -2,7 +2,6 @@
 id: 816hye2c
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-08-conflux-wallpaper-1
 title: Conflux Wallpaper 1
 published: '2008-12-08'
 column_slug: feature

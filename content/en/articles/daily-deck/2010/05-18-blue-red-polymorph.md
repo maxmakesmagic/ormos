@@ -2,7 +2,6 @@
 id: ze3n9216
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-18-blue-red-polymorph
 title: Blue-Red Polymorph
 published: '2010-05-18'
 column_slug: daily-deck

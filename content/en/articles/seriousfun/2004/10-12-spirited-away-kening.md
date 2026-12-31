@@ -2,7 +2,6 @@
 id: 6ng7s6t8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/10-12-spirited-away-kening
 title: Spirited Away-kening
 published: '2004-10-12'
 column_slug: seriousfun

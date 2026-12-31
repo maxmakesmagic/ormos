@@ -2,7 +2,6 @@
 id: ykc0g10p
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/01-29-wallpaper-of-the-week-karametra-god-of-harvests-3
 title: 'Wallpaper of the Week: Karametra, God of Harvests'
 published: '2014-01-29'
 column_slug: wallpapers

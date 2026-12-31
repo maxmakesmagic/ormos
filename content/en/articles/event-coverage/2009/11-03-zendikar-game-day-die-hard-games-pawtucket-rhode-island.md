@@ -2,7 +2,6 @@
 id: m6nvfkxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-die-hard-games-pawtucket-rhode-island
 title: 'Zendikar Game Day: Die Hard Games, Pawtucket, Rhode Island'
 published: '2009-11-03'
 column_slug: event-coverage

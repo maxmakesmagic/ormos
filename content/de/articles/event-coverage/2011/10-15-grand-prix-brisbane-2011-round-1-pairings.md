@@ -2,7 +2,6 @@
 id: 93qt2nhn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2011/10-15-grand-prix-brisbane-2011-round-1-pairings
 title: Grand Prix Brisbane 2011 Round 1 Pairings
 published: '2011-10-15'
 column_slug: event-coverage

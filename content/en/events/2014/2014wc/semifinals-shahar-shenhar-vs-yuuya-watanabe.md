@@ -2,7 +2,6 @@
 id: c3cqrtc5
 kind: event
 lang: en
-path: /en/events/2014/2014wc/semifinals-shahar-shenhar-vs-yuuya-watanabe
 title: 'SEMIFINALS: SHAHAR SHENHAR VS. YUUYA WATANABE'
 published: '2014-12-07'
 column_slug: null

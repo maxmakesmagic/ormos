@@ -2,7 +2,6 @@
 id: 4m2eq47x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-13-round-1-standings
 title: Round 1 Standings
 published: '2005-05-13'
 column_slug: event-coverage

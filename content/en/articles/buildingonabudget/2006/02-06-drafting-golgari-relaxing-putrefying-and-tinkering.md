@@ -2,7 +2,6 @@
 id: a4t85nam
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/02-06-drafting-golgari-relaxing-putrefying-and-tinkering
 title: 'Drafting Golgari: Relaxing, Putrefying, and Tinkering'
 published: '2006-02-06'
 column_slug: buildingonabudget

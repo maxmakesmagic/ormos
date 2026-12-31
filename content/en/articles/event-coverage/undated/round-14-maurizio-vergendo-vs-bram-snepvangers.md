@@ -2,7 +2,6 @@
 id: 6kdrn7ty
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-maurizio-vergendo-vs-bram-snepvangers
 title: 'Round 14: Maurizio Vergendo vs. Bram Snepvangers'
 published: null
 column_slug: event-coverage

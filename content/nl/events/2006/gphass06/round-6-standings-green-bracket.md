@@ -2,7 +2,6 @@
 id: 1ya1wpha
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-6-standings-green-bracket
 title: 'Round 6: Standings (Green Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hm4jphr3
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/11-15-rogues-passage
 title: Rogue's Passage
 published: '2012-11-15'
 column_slug: magic-story

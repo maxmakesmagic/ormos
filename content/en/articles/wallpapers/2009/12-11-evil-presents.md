@@ -2,7 +2,6 @@
 id: c7pxj2ad
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/12-11-evil-presents
 title: Evil Presents
 published: '2009-12-11'
 column_slug: wallpapers

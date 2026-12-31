@@ -2,7 +2,6 @@
 id: 4c91614z
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/03-02-round-7-pairings
 title: Round 7 Pairings
 published: '2002-03-02'
 column_slug: event-coverage

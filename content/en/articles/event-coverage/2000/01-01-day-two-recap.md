@@ -2,7 +2,6 @@
 id: ztg3sc71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-two-recap
 title: Day Two Recap
 published: '2000-01-01'
 column_slug: event-coverage

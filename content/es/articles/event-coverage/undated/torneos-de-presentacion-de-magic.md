@@ -2,7 +2,6 @@
 id: 0kmwd6rb
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/torneos-de-presentacion-de-magic
 title: Torneos de Presentación de Magic
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: se3ktg01
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-10-zabutan-nemonau-vs-shenanigans
 title: 'Round 10: Zabutan Nemonau vs. Shenanigans'
 published: null
 column_slug: null

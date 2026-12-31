@@ -2,7 +2,6 @@
 id: 55mskr6s
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/04-09-grand-prix-dallas-round-2-results
 title: Grand Prix Dallas Round 2 Results
 published: '2011-04-09'
 column_slug: event-coverage

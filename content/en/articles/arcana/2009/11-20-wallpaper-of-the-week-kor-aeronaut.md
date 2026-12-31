@@ -2,7 +2,6 @@
 id: fy571jf2
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-20-wallpaper-of-the-week-kor-aeronaut
 title: 'Wallpaper of the Week: Kor Aeronaut'
 published: '2009-11-20'
 column_slug: arcana

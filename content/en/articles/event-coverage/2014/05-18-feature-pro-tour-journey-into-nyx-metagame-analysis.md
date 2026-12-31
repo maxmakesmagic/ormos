@@ -2,7 +2,6 @@
 id: qdsnvc5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-feature-pro-tour-journey-into-nyx-metagame-analysis
 title: 'Feature: Pro Tour Journey into Nyx Metagame Analysis'
 published: '2014-05-18'
 column_slug: event-coverage

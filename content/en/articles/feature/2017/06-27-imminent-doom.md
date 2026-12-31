@@ -2,7 +2,6 @@
 id: xeq7c63n
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-27-imminent-doom
 title: Imminent Doom
 published: '2017-06-27'
 column_slug: feature

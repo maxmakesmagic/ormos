@@ -2,7 +2,6 @@
 id: p9bs2sg9
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/info-day-one-wrap-up
 title: 'Info: Day One Wrap-Up'
 published: null
 column_slug: null

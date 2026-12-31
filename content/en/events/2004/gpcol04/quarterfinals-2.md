@@ -2,7 +2,6 @@
 id: a7sr6f0c
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/quarterfinals-2
 title: 'Quarterfinals:'
 published: null
 column_slug: null

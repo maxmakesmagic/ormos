@@ -2,7 +2,6 @@
 id: mzbhkmn6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-09-runechanter-blue
 title: Runechanter Blue
 published: '2012-01-09'
 column_slug: daily-deck

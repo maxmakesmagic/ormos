@@ -2,7 +2,6 @@
 id: rkz5zds0
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-29-magic-the-gathering-e-books
 title: 'Magic: The Gathering e-books'
 published: '2010-11-29'
 column_slug: feature

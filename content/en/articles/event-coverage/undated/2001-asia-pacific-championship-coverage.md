@@ -2,7 +2,6 @@
 id: pvr9dr9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-asia-pacific-championship-coverage
 title: 2001 Asia Pacific Championship Coverage
 published: null
 column_slug: event-coverage

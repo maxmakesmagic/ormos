@@ -2,7 +2,6 @@
 id: me5fbngh
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-10-spawn-more-overlords
 title: 'Round 10: Spawn More Overlords'
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s7kgbwc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-1-results
 title: Round 1 Results
 published: '2018-06-14'
 column_slug: event-coverage

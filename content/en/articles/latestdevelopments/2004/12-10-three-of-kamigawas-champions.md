@@ -2,7 +2,6 @@
 id: 9vykerag
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/12-10-three-of-kamigawas-champions
 title: Three of Kamigawa’s Champions
 published: '2004-12-10'
 column_slug: latestdevelopments

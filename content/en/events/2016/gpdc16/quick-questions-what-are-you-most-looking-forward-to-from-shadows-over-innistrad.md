@@ -2,7 +2,6 @@
 id: 8d9xmh94
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/quick-questions-what-are-you-most-looking-forward-to-from-shadows-over-innistrad
 title: 'Quick Questions: What are you most looking forward to from Shadows over Innistrad?'
 published: '2016-03-13'
 column_slug: null

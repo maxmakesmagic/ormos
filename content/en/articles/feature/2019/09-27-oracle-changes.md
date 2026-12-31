@@ -2,7 +2,6 @@
 id: f77jpd2z
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-27-oracle-changes
 title: Oracle Changes
 published: '2019-09-27'
 column_slug: feature

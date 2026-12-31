@@ -2,7 +2,6 @@
 id: q996jg4b
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-10-01'
 column_slug: null

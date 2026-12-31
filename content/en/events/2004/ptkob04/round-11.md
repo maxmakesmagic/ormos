@@ -2,7 +2,6 @@
 id: adev4m4n
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-11
 title: 'Round 11:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pq96yvrv
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/09-23-snakes-all-the-way-down
 title: Snakes All the Way Down
 published: '2014-09-23'
 column_slug: reconstructed

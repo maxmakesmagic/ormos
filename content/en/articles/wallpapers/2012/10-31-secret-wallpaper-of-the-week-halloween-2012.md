@@ -2,7 +2,6 @@
 id: atfsm2kx
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-31-secret-wallpaper-of-the-week-halloween-2012
 title: 'Secret Wallpaper of the Week: Halloween 2012'
 published: '2012-10-31'
 column_slug: wallpapers

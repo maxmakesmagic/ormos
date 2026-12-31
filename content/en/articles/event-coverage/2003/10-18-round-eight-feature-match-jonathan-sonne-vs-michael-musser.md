@@ -2,7 +2,6 @@
 id: wqspsjz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-eight-feature-match-jonathan-sonne-vs-michael-musser
 title: 'Round Eight Feature Match: Jonathan Sonne vs. Michael Musser'
 published: '2003-10-18'
 column_slug: event-coverage

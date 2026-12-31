@@ -2,7 +2,6 @@
 id: 6efreh0t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-26-brain-drain
 title: Brain Drain
 published: '2010-10-26'
 column_slug: daily-deck

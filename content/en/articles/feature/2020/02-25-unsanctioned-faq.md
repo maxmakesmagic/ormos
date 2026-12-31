@@ -2,7 +2,6 @@
 id: q50n63dm
 kind: article
 lang: en
-path: /en/articles/feature/2020/02-25-unsanctioned-faq
 title: Unsanctioned FAQ
 published: '2020-02-25'
 column_slug: feature

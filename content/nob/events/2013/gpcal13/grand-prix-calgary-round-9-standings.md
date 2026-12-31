@@ -2,7 +2,6 @@
 id: 6fe2ddsv
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-9-standings
 title: Grand Prix Calgary Round 9 Standings
 published: '2013-07-28'
 column_slug: null

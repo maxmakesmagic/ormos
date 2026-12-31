@@ -2,7 +2,6 @@
 id: mvfktq9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-8-adam-horvath-vs-shawn-regnier
 title: 'Round 8: Adam Horvath vs. Shawn Regnier'
 published: '2003-02-22'
 column_slug: event-coverage

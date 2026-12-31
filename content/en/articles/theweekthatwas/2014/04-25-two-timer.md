@@ -2,7 +2,6 @@
 id: 23db4mae
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/04-25-two-timer
 title: Two Timer
 published: '2014-04-25'
 column_slug: theweekthatwas

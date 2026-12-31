@@ -2,7 +2,6 @@
 id: zkx5g3jr
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-30-looking-inside-the-world-of-live-event-coverage
 title: Looking Inside the World of Live Event Coverage
 published: '2013-04-30'
 column_slug: feature

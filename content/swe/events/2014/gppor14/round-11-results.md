@@ -2,7 +2,6 @@
 id: xt947vq2
 kind: event
 lang: swe
-path: /swe/events/2014/gppor14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-08-10'
 column_slug: null

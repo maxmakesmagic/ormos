@@ -2,7 +2,6 @@
 id: xpxhehz1
 kind: event
 lang: en
-path: /en/events/2012/gpind12/grand-prix-indianapolis-round-11-results
 title: Grand Prix Indianapolis Round 11 Results
 published: '2012-03-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1wfdh4c2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-18-grand-prix-sacramento-2014-round-12-results
 title: Grand Prix Sacramento 2014 Round 12 Results
 published: '2014-01-18'
 column_slug: daily-deck

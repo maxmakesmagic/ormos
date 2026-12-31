@@ -2,7 +2,6 @@
 id: tvy0905j
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-testing-1-2-3
 title: 'Feature: Testing 1, 2, 3...'
 published: null
 column_slug: null

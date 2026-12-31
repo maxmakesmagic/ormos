@@ -2,7 +2,6 @@
 id: 639r3haz
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-one-round-3-pairings
 title: STAGE ONE ROUND 3 PAIRINGS
 published: '2014-12-06'
 column_slug: null

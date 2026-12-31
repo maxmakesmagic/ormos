@@ -2,7 +2,6 @@
 id: tasaq8y3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-14-magic-online-announcements-july-14-2015
 title: Magic Online Announcements July 14, 2015
 published: '2015-07-14'
 column_slug: magiconline

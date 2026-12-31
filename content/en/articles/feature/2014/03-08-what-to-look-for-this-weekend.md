@@ -2,7 +2,6 @@
 id: je2x8j7m
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-what-to-look-for-this-weekend
 title: WHAT TO LOOK FOR THIS WEEKEND
 published: '2014-03-08'
 column_slug: feature

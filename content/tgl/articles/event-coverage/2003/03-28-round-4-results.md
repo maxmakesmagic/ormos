@@ -2,7 +2,6 @@
 id: 6nnf333c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-4-results
 title: Round 4 Results
 published: '2003-03-28'
 column_slug: event-coverage

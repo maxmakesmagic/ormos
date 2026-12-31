@@ -2,7 +2,6 @@
 id: tcbr9f9y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-finals-2009
 title: The Finals 2009 チャンピオンシップ開催案内
 published: null
 column_slug: event-coverage

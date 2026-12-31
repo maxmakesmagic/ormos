@@ -2,7 +2,6 @@
 id: cvhb0wbz
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/06-22-big-parties
 title: Big Parties
 published: '2004-06-22'
 column_slug: onlineandenjoyingit

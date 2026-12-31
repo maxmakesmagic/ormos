@@ -2,7 +2,6 @@
 id: fqhc1h7p
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-4-black-pairings
 title: ROUND 4 BLACK PAIRINGS
 published: '2014-08-22'
 column_slug: null

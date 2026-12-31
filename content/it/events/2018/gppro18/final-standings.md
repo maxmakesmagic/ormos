@@ -2,7 +2,6 @@
 id: m5dxfm20
 kind: event
 lang: it
-path: /it/events/2018/gppro18/final-standings
 title: Final Standings
 published: '2018-08-20'
 column_slug: null

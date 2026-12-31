@@ -2,7 +2,6 @@
 id: qwexvb70
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/11-17-know-what
 title: Know What?
 published: '2015-11-17'
 column_slug: makingmagic

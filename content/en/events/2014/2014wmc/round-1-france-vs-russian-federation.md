@@ -2,7 +2,6 @@
 id: 9zr6cq57
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-1-france-vs-russian-federation
 title: 'ROUND 1: FRANCE VS. RUSSIAN FEDERATION'
 published: '2014-12-05'
 column_slug: null

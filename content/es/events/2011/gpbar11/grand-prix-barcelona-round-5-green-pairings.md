@@ -2,7 +2,6 @@
 id: g4tr18ha
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-5-green-pairings
 title: Grand Prix Barcelona Round 5 Green Pairings
 published: '2011-03-26'
 column_slug: null

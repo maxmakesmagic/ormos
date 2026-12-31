@@ -2,7 +2,6 @@
 id: baaw9w4y
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-new-mexico
 title: '2004 Champs: New Mexico'
 published: null
 column_slug: null

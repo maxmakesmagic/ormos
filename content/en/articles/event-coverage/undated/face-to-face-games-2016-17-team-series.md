@@ -2,7 +2,6 @@
 id: 0fh98c7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/face-to-face-games-2016-17-team-series
 title: Face to Face Games | 2016-17 Team Series
 published: null
 column_slug: event-coverage

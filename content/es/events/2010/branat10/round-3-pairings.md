@@ -2,7 +2,6 @@
 id: 1gzs404r
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-09-18'
 column_slug: null

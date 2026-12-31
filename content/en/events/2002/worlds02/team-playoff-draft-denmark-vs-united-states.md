@@ -2,7 +2,6 @@
 id: kdazpa57
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-playoff-draft-denmark-vs-united-states
 title: 'Team Playoff Draft: Denmark vs. United States'
 published: null
 column_slug: null

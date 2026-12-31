@@ -2,7 +2,6 @@
 id: pd7yz2ym
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-23-round-16-pairings
 title: Round 16 Pairings
 published: '2003-08-23'
 column_slug: event-coverage

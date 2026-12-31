@@ -2,7 +2,6 @@
 id: 29e3xq3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-10-masahiko-morita-vs-katsuhiro-mori
 title: 'Round 10: Masahiko Morita vs. Katsuhiro Mori'
 published: '2002-07-13'
 column_slug: event-coverage

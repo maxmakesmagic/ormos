@@ -2,7 +2,6 @@
 id: q1vzj951
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-03-grand-prix-boston-byes
 title: Grand Prix Boston Byes
 published: '2005-02-03'
 column_slug: feature

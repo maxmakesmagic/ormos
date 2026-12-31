@@ -2,7 +2,6 @@
 id: znh33rvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-5-stephan-meyer-vs-jelger-wiegersma
 title: 'Round 5: Stephan Meyer vs. Jelger Wiegersma'
 published: '2002-03-02'
 column_slug: event-coverage

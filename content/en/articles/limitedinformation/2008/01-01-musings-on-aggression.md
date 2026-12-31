@@ -2,7 +2,6 @@
 id: qnkhfm2j
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/01-01-musings-on-aggression
 title: Musings on Aggression
 published: '2008-01-01'
 column_slug: limitedinformation

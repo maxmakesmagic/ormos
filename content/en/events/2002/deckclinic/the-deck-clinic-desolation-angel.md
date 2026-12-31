@@ -2,7 +2,6 @@
 id: 93e6y4k7
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/the-deck-clinic-desolation-angel
 title: 'The Deck Clinic: Desolation Angel'
 published: '2002-04-10'
 column_slug: null

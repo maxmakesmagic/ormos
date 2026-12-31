@@ -2,7 +2,6 @@
 id: vfcggp6t
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-06-19/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cqja16ye
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/01-21-all-the-moving-parts
 title: All the Moving Parts
 published: '2015-01-21'
 column_slug: organized-play

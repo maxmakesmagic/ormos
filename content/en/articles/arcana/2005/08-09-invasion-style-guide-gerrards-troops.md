@@ -2,7 +2,6 @@
 id: 75nkp64z
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-09-invasion-style-guide-gerrards-troops
 title: 'Invasion Style Guide: Gerrard''s Troops'
 published: '2005-08-09'
 column_slug: arcana

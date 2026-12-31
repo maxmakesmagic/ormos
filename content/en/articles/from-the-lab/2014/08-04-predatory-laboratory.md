@@ -2,7 +2,6 @@
 id: enp5ezn4
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/08-04-predatory-laboratory
 title: Predatory Laboratory
 published: '2014-08-04'
 column_slug: from-the-lab

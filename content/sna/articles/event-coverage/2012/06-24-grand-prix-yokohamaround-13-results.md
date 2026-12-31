@@ -2,7 +2,6 @@
 id: 64s487rk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-13-results
 title: Grand Prix YokohamaRound 13 Results
 published: '2012-06-24'
 column_slug: event-coverage

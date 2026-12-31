@@ -2,7 +2,6 @@
 id: bjtzwpf0
 kind: event
 lang: en
-path: /en/events/2021/vintage-event-2019-05-08/vintage-event
 title: Vintage Event
 published: '2019-05-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 28g50thk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/luis-scott-vargas-magic-pro-tour-hall-of-fame
 title: 'Luis Scott-Vargas : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

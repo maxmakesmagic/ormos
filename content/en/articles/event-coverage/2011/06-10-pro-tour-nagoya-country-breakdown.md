@@ -2,7 +2,6 @@
 id: e9pwnb32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-country-breakdown
 title: Pro Tour Nagoya Country Breakdown
 published: '2011-06-10'
 column_slug: event-coverage

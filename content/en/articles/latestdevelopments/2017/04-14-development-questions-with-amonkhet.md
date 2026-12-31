@@ -2,7 +2,6 @@
 id: 2nm68w5e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/04-14-development-questions-with-amonkhet
 title: Development Questions with Amonkhet
 published: '2017-04-14'
 column_slug: latestdevelopments

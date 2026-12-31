@@ -2,7 +2,6 @@
 id: 3r6rxeey
 kind: event
 lang: en
-path: /en/events/2010/jpnat10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-07-03'
 column_slug: null

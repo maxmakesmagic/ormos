@@ -2,7 +2,6 @@
 id: mtr9xs93
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/12-11-its-the-end-of-the-year-as-we-know-it
 title: It's the End of the Year As We Know It
 published: '2014-12-11'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: y1jxxd2m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-22-building-block-blue
 title: Building Block Blue
 published: '2012-08-22'
 column_slug: daily-deck

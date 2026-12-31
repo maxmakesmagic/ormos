@@ -2,7 +2,6 @@
 id: e8ccknct
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-03-28/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-03-28'
 column_slug: null

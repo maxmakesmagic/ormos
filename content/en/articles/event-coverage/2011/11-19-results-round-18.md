@@ -2,7 +2,6 @@
 id: b0rakjk7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-round-18
 title: Results Round 18
 published: '2011-11-19'
 column_slug: event-coverage

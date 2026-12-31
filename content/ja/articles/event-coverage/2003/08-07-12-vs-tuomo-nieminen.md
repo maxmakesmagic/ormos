@@ -2,7 +2,6 @@
 id: be0te7v0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-12-vs-tuomo-nieminen
 title: 'ラウンド 12: 岡本尋 vs. Tuomo Nieminen'
 published: '2003-08-07'
 column_slug: event-coverage

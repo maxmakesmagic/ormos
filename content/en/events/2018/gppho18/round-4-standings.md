@@ -2,7 +2,6 @@
 id: 2mgn2g58
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-4-standings
 title: Round 4 Standings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rp6zwv7f
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-2-howling-owls
 title: 'Round 2: Howling Owls'
 published: null
 column_slug: null

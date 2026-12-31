@@ -2,7 +2,6 @@
 id: 22qvvfx8
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-05-02'
 column_slug: null

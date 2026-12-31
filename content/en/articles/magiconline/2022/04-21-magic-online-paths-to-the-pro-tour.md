@@ -2,7 +2,6 @@
 id: kkm14djg
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/04-21-magic-online-paths-to-the-pro-tour
 title: Magic Online Paths to the Pro Tour
 published: '2022-04-21'
 column_slug: magiconline

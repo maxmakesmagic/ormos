@@ -2,7 +2,6 @@
 id: 3s26tmjk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/07-27-on-the-double
 title: On the Double
 published: '2020-07-27'
 column_slug: makingmagic

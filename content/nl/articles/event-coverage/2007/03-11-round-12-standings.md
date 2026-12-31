@@ -2,7 +2,6 @@
 id: 4hwm3685
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-11-round-12-standings
 title: Round 12 Standings
 published: '2007-03-11'
 column_slug: event-coverage

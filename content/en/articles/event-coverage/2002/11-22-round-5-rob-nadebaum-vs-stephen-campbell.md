@@ -2,7 +2,6 @@
 id: k0qmhp6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-22-round-5-rob-nadebaum-vs-stephen-campbell
 title: 'Round 5: Rob Nadebaum vs. Stephen Campbell'
 published: '2002-11-22'
 column_slug: event-coverage

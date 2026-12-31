@@ -2,7 +2,6 @@
 id: dhcxe9e8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/03-25-in-ther-words
 title: In Æther Words…
 published: '2015-03-25'
 column_slug: uncategorised

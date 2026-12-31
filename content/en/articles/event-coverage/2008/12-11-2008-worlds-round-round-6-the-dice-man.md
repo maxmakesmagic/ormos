@@ -2,7 +2,6 @@
 id: v2p86rnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-round-round-6-the-dice-man
 title: '2008 Worlds Round Round 6: The Dice Man'
 published: '2008-12-11'
 column_slug: event-coverage

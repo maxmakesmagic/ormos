@@ -2,7 +2,6 @@
 id: eyerm2yx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-14-standings
 title: Round 14 Standings
 published: '2005-09-03'
 column_slug: event-coverage

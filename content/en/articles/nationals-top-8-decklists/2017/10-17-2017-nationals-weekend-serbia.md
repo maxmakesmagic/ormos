@@ -2,7 +2,6 @@
 id: 62gvqvd6
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-17-2017-nationals-weekend-serbia
 title: 2017 Nationals Weekend Serbia
 published: '2017-10-17'
 column_slug: nationals-top-8-decklists

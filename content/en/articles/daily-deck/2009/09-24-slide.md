@@ -2,7 +2,6 @@
 id: 41c3y6vm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-24-slide
 title: Slide
 published: '2009-09-24'
 column_slug: daily-deck

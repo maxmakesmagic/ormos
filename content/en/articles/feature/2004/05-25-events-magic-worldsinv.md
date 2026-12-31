@@ -2,7 +2,6 @@
 id: sawvmrzr
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-25-events-magic-worldsinv
 title: events_magic_worldsinv
 published: '2004-05-25'
 column_slug: feature

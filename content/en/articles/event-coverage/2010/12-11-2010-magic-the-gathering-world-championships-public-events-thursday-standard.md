@@ -2,7 +2,6 @@
 id: 5nx5nd7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-public-events-thursday-standard
 title: '2010 Magic: The Gathering World Championships Public Events: Thursday Standard
   Constructed'
 published: '2010-12-11'

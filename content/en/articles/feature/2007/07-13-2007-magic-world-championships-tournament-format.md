@@ -2,7 +2,6 @@
 id: j87zcjdv
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-13-2007-magic-world-championships-tournament-format
 title: 2007 Magic World Championships Tournament Format
 published: '2007-07-13'
 column_slug: feature

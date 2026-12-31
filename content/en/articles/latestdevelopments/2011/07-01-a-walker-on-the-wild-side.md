@@ -2,7 +2,6 @@
 id: n0q1ah4w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/07-01-a-walker-on-the-wild-side
 title: A 'Walker on the Wild Side
 published: '2011-07-01'
 column_slug: latestdevelopments

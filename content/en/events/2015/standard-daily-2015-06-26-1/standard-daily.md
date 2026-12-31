@@ -2,7 +2,6 @@
 id: ez2dj1rt
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-06-26-1/standard-daily
 title: Standard Daily
 published: '2015-06-26'
 column_slug: null

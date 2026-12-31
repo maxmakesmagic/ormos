@@ -2,7 +2,6 @@
 id: eycg29m1
 kind: event
 lang: fr
-path: /fr/events/2012/gpsj12/grand-prix-san-jose-round-9-pairings
 title: Grand Prix San Jose Round 9 Pairings
 published: '2012-10-13'
 column_slug: null

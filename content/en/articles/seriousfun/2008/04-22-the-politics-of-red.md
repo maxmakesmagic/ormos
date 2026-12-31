@@ -2,7 +2,6 @@
 id: 5nwkcys3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/04-22-the-politics-of-red
 title: The Politics of Red
 published: '2008-04-22'
 column_slug: seriousfun

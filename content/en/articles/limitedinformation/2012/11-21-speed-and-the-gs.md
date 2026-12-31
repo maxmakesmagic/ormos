@@ -2,7 +2,6 @@
 id: ebzztfwj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/11-21-speed-and-the-gs
 title: Speed and the Gs
 published: '2012-11-21'
 column_slug: limitedinformation

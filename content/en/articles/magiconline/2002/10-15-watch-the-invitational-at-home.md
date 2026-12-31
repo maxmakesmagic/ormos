@@ -2,7 +2,6 @@
 id: mgj8vqk1
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-15-watch-the-invitational-at-home
 title: Watch The Invitational At Home
 published: '2002-10-15'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: z3jdq7vw
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-z3jdq7vw
 title: TRIAL WINNING DECKLISTS
 published: 2015-01-03
 event_code: null

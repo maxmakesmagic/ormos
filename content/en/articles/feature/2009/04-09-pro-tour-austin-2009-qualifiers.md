@@ -2,7 +2,6 @@
 id: f75cs3qh
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-09-pro-tour-austin-2009-qualifiers
 title: Pro Tour Austin 2009 - Qualifiers
 published: '2009-04-09'
 column_slug: feature

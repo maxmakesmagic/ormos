@@ -2,7 +2,6 @@
 id: pkkf1adz
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/pkkf1adz
 title: 初日を終えて
 published: null
 column_slug: null

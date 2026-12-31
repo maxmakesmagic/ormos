@@ -2,7 +2,6 @@
 id: e3cbe47a
 kind: article
 lang: en
-path: /en/articles/duelist-enlightened-tutor/1998/22-the-art-of-magic
 title: 'The Art of Magic: Part One'
 published: '1998'
 column_slug: duelist-enlightened-tutor

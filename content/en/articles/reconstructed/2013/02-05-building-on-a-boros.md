@@ -2,7 +2,6 @@
 id: r0fbkp4r
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/02-05-building-on-a-boros
 title: Building on a Boros
 published: '2013-02-05'
 column_slug: reconstructed

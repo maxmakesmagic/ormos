@@ -2,7 +2,6 @@
 id: qns224kj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-olivier-ruel-vs-tsuyoshi-douyama
 title: 'Quarterfinals: Olivier Ruel vs. Tsuyoshi Douyama'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x90m7qfx
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/09-30-parts-and-parcel
 title: Parts and Parcel
 published: '2004-09-30'
 column_slug: houseofcards

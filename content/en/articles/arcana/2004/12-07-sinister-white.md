@@ -2,7 +2,6 @@
 id: 9qepagrc
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-07-sinister-white
 title: Sinister White?
 published: '2004-12-07'
 column_slug: arcana

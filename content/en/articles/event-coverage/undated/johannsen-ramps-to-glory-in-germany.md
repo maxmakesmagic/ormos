@@ -2,7 +2,6 @@
 id: d5ws23w2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/johannsen-ramps-to-glory-in-germany
 title: Johannsen Ramps to Glory in Germany
 published: null
 column_slug: event-coverage

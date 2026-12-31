@@ -2,7 +2,6 @@
 id: 1zhpvgp5
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-14-planeswalkers-guide-to-kaldheim-part-2
 title: Planeswalker's Guide to Kaldheim, Part 2
 published: '2021-01-14'
 column_slug: feature

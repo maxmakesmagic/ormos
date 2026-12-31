@@ -2,7 +2,6 @@
 id: 6tpv1hk1
 kind: event
 lang: en
-path: /en/events/2014/ptm15/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2014-08-03'
 column_slug: null

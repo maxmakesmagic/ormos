@@ -2,7 +2,6 @@
 id: mpb23txy
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-11-28/modern-preliminary
 title: Modern Preliminary
 published: '2020-11-28'
 column_slug: null

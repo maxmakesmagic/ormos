@@ -2,7 +2,6 @@
 id: 6mxaw8ma
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-05-dark-ascension-sketches
 title: Dark Ascension Sketches
 published: '2012-03-05'
 column_slug: arcana

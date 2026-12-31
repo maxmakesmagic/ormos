@@ -2,7 +2,6 @@
 id: da259d8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-new-orleans-masters-coverage
 title: 2001 New Orleans Masters Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n71rdrg6
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/current-standings
 title: CURRENT STANDINGS
 published: '2015-12-11'
 column_slug: null

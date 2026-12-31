@@ -2,7 +2,6 @@
 id: 6aytjabx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/04-19-slow-and-steady
 title: Slow and Steady
 published: '2004-04-19'
 column_slug: makingmagic

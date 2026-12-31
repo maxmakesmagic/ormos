@@ -2,7 +2,6 @@
 id: 096r5rp1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/08-08-body-snatchers-of-the-invasion
 title: Body Snatchers of the Invasion
 published: '2005-08-08'
 column_slug: makingmagic

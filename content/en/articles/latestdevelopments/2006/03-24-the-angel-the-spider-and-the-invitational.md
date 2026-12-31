@@ -2,7 +2,6 @@
 id: 38nb8ck3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/03-24-the-angel-the-spider-and-the-invitational
 title: The Angel, the Spider, and the Invitational
 published: '2006-03-24'
 column_slug: latestdevelopments

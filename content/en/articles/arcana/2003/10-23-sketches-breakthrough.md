@@ -2,7 +2,6 @@
 id: g4tzn8bn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-23-sketches-breakthrough
 title: 'Sketches: Breakthrough'
 published: '2003-10-23'
 column_slug: arcana

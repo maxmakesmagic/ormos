@@ -2,7 +2,6 @@
 id: h0pyxffq
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-joel-larsson-with-rg-elspeth
 title: 'Video Deck Tech: Joel Larsson with RG Elspeth'
 published: '2014-05-16'
 column_slug: null

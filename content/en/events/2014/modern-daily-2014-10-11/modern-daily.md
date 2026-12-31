@@ -2,7 +2,6 @@
 id: hsp7p2h7
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-10-11/modern-daily
 title: Modern Daily
 published: '2014-10-11'
 column_slug: null

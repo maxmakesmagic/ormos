@@ -2,7 +2,6 @@
 id: zve2v0z0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-12-results
 title: 'Round 12: Results'
 published: '2006-02-19'
 column_slug: event-coverage

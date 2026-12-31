@@ -2,7 +2,6 @@
 id: s2djrz95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grand-prix-new-jersey-round-10-pairings
 title: Grand Prix New Jersey Round 10 Pairings
 published: '2002-06-30'
 column_slug: event-coverage

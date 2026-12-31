@@ -2,7 +2,6 @@
 id: 8a2m9tw8
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

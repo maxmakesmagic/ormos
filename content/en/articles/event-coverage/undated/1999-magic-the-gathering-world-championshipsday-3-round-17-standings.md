@@ -2,7 +2,6 @@
 id: yg63jz7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-3-round-17-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 3 Round 17 Standings'
 published: null
 column_slug: event-coverage

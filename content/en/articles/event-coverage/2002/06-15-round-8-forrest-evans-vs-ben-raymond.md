@@ -2,7 +2,6 @@
 id: bq4prtk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-8-forrest-evans-vs-ben-raymond
 title: 'Round 8: Forrest Evans vs. Ben Raymond'
 published: '2002-06-15'
 column_slug: event-coverage

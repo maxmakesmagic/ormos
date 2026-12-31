@@ -2,7 +2,6 @@
 id: pkjc6g1q
 kind: event
 lang: it
-path: /it/events/2002/gplon02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

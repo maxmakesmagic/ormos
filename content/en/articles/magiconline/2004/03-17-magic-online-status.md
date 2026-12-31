@@ -2,7 +2,6 @@
 id: 0wmvf9w6
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-17-magic-online-status
 title: Magic Online Status
 published: '2004-03-17'
 column_slug: magiconline

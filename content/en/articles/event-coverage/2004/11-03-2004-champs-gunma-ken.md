@@ -2,7 +2,6 @@
 id: 0b6gdcr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-gunma-ken
 title: '2004 Champs: Gunma-ken'
 published: '2004-11-03'
 column_slug: event-coverage

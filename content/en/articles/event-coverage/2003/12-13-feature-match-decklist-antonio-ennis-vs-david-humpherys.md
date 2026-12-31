@@ -2,7 +2,6 @@
 id: vx8m18fk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-feature-match-decklist-antonio-ennis-vs-david-humpherys
 title: 'Feature Match Decklist: Antonio Ennis vs. David Humpherys'
 published: '2003-12-13'
 column_slug: event-coverage

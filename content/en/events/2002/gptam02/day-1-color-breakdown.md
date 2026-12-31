@@ -2,7 +2,6 @@
 id: 8h3j4fk0
 kind: event
 lang: en
-path: /en/events/2002/gptam02/day-1-color-breakdown
 title: Day 1 Color Breakdown
 published: null
 column_slug: null

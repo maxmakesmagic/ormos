@@ -2,7 +2,6 @@
 id: n8ysvny5
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-09-wallpaper-of-the-week-dragon-mage
 title: 'Wallpaper of the Week: Dragon Mage'
 published: '2004-04-09'
 column_slug: arcana

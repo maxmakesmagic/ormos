@@ -2,7 +2,6 @@
 id: cqkncjqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-taken-by-surprise
 title: Taken by Surprise
 published: '2015-12-18'
 column_slug: event-coverage

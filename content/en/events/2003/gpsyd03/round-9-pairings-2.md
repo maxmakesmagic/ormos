@@ -2,7 +2,6 @@
 id: vv5xemgq
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-9-pairings-2
 title: Round 9 Pairings
 published: null
 column_slug: null

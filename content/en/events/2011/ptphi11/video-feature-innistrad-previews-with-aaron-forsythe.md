@@ -2,7 +2,6 @@
 id: kzxew78g
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-feature-innistrad-previews-with-aaron-forsythe
 title: 'Video Feature: Innistrad Previews with Aaron Forsythe'
 published: '2011-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: czw4x3aq
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/draft-1-rob-nadebaum
 title: 'Draft 1: Rob Nadebaum'
 published: null
 column_slug: null

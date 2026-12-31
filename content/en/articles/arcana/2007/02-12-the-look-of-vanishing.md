@@ -2,7 +2,6 @@
 id: nmt6h768
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-12-the-look-of-vanishing
 title: The Look of Vanishing
 published: '2007-02-12'
 column_slug: arcana

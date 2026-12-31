@@ -2,7 +2,6 @@
 id: b08n05ph
 kind: article
 lang: en
-path: /en/articles/top-25/2014/08-21-top-25-rankings-august-21-2014
 title: Top 25 Rankings, August 21, 2014
 published: '2014-08-21'
 column_slug: top-25

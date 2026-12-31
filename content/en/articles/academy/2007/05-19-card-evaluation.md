@@ -2,7 +2,6 @@
 id: se68ysym
 kind: article
 lang: en
-path: /en/articles/academy/2007/05-19-card-evaluation
 title: Card Evaluation
 published: '2007-05-19'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: bwzwhy67
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-quarterfinals-experiment-successful
 title: 'Quarterfinals: Experiment Successful'
 published: '2013-05-19'
 column_slug: feature

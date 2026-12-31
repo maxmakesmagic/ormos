@@ -2,7 +2,6 @@
 id: ss4pqc0g
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-8-standings
 title: Round 8 Standings
 published: '2002-10-12'
 column_slug: event-coverage

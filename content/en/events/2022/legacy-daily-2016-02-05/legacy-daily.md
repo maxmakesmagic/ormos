@@ -2,7 +2,6 @@
 id: srhz00v3
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2016-02-05/legacy-daily
 title: Legacy Daily
 published: '2016-02-05'
 column_slug: null

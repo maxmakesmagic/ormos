@@ -2,7 +2,6 @@
 id: 8p0he36g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/06-11-the-tragedy-of-your-commons
 title: The Tragedy of Your Commons
 published: '2002-06-11'
 column_slug: seriousfun

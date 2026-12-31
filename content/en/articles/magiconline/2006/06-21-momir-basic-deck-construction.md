@@ -2,7 +2,6 @@
 id: h3g7dn27
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/06-21-momir-basic-deck-construction
 title: Momir Basic Deck Construction
 published: '2006-06-21'
 column_slug: magiconline

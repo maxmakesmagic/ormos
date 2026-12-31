@@ -2,7 +2,6 @@
 id: 54m8204s
 kind: event
 lang: en
-path: /en/events/2008/gpbir08/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

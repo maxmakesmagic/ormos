@@ -2,7 +2,6 @@
 id: mmaj2r8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-sunday-1-52-p-m-a-missing-melira
 title: Sunday, 1:52 p.m. – A Missing Melira
 published: '2014-05-11'
 column_slug: event-coverage

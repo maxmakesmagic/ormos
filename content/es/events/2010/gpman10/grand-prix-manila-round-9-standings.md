@@ -2,7 +2,6 @@
 id: phq1ndy4
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-9-standings
 title: Grand Prix-Manila Round 9 Standings
 published: '2010-06-12'
 column_slug: null

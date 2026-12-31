@@ -2,7 +2,6 @@
 id: k6qfsgv1
 kind: event
 lang: en
-path: /en/events/2006/prague06/2006-pro-tourprague-travel-recommendations
 title: 2006 Pro Tour–Prague Travel Recommendations
 published: null
 column_slug: null

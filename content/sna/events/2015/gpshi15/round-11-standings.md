@@ -2,7 +2,6 @@
 id: ddwmg7s2
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-01-11'
 column_slug: null

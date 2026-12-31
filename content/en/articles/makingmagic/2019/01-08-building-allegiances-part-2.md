@@ -2,7 +2,6 @@
 id: s7v44d57
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/01-08-building-allegiances-part-2
 title: Building Allegiances, Part 2
 published: '2019-01-08'
 column_slug: makingmagic

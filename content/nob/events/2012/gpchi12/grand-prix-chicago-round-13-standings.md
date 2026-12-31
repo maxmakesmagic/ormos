@@ -2,7 +2,6 @@
 id: ks4vr1pf
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-round-13-standings
 title: Grand Prix Chicago Round 13 Standings
 published: '2012-11-11'
 column_slug: null

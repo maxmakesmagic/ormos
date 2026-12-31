@@ -2,7 +2,6 @@
 id: 694g691t
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-5-pairings-blue
 title: Round 5 Pairings (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

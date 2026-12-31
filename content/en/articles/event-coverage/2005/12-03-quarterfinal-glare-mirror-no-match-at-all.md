@@ -2,7 +2,6 @@
 id: kfwdc7d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-quarterfinal-glare-mirror-no-match-at-all
 title: 'Quarterfinal: Glare Mirror No Match at All'
 published: '2005-12-03'
 column_slug: event-coverage

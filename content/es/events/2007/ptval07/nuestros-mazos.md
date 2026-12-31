@@ -2,7 +2,6 @@
 id: atzpxmsp
 kind: event
 lang: es
-path: /es/events/2007/ptval07/nuestros-mazos
 title: Nuestros Mazos
 published: null
 column_slug: null

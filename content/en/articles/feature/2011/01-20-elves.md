@@ -2,7 +2,6 @@
 id: w1rb0j5m
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-20-elves
 title: Elves!
 published: '2011-01-20'
 column_slug: feature

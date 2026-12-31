@@ -2,7 +2,6 @@
 id: va8jcsb6
 kind: event
 lang: en
-path: /en/events/2013/wc13/magic-2014-booster-draft-1-packs
 title: 'Magic 2014 Booster Draft 1: Packs'
 published: '2013-08-01'
 column_slug: null

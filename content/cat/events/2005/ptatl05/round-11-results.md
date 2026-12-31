@@ -2,7 +2,6 @@
 id: xz6fqkph
 kind: event
 lang: cat
-path: /cat/events/2005/ptatl05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

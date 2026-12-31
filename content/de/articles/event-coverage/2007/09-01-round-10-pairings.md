@@ -2,7 +2,6 @@
 id: eprmhprn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-10-pairings
 title: Round 10 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

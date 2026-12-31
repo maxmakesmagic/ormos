@@ -2,7 +2,6 @@
 id: 5g9t5jjv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-cleveland-2019-event-information
 title: Mythic Championship Cleveland 2019 Event Information
 published: null
 column_slug: event-coverage

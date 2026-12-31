@@ -2,7 +2,6 @@
 id: h0kqpx36
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/02-08-local-heroes
 title: Local Heroes
 published: '2007-02-08'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: ypjehjxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/masters-lifetime-top-8-by-player
 title: MASTERS LIFETIME TOP 8 BY PLAYER
 published: null
 column_slug: event-coverage

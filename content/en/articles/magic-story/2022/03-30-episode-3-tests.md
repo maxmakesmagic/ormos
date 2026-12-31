@@ -2,7 +2,6 @@
 id: ww63s2gb
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/03-30-episode-3-tests
 title: 'Episode 3: Tests'
 published: '2022-03-30'
 column_slug: magic-story

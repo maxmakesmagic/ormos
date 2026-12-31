@@ -2,7 +2,6 @@
 id: gmrzwwhp
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/top-4-profiles
 title: Top 4 Profiles
 published: '2018-03-04'
 column_slug: null

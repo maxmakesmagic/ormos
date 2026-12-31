@@ -2,7 +2,6 @@
 id: 9rppe2tc
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-1/iona-round-5-results
 title: IONA ROUND 5 RESULTS
 published: '2015-05-31'
 column_slug: null

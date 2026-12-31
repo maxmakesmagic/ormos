@@ -2,7 +2,6 @@
 id: debmwgyr
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-02-03/vintage-challenge
 title: Vintage Challenge
 published: '2019-02-03'
 column_slug: null

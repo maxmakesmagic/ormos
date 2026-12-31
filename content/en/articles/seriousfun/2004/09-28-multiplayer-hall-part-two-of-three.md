@@ -2,7 +2,6 @@
 id: fqs01hae
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/09-28-multiplayer-hall-part-two-of-three
 title: Multiplayer Hall, Part Two of Three
 published: '2004-09-28'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: sfq832aw
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/05-29-your-gauntlet
 title: Your Gauntlet
 published: '2008-05-29'
 column_slug: swimmingwithsharks

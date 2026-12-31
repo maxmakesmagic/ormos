@@ -2,7 +2,6 @@
 id: ryk5kre0
 kind: event
 lang: en
-path: /en/events/2003/gppit03/finals-illuminati-vs-prodigy-3
 title: 'Finals: Illuminati vs. Prodigy'
 published: null
 column_slug: null

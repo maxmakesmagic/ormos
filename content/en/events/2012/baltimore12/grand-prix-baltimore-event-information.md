@@ -2,7 +2,6 @@
 id: x8gdmjpb
 kind: event
 lang: en
-path: /en/events/2012/baltimore12/grand-prix-baltimore-event-information
 title: Grand Prix Baltimore Event Information
 published: null
 column_slug: null

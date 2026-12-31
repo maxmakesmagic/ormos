@@ -2,7 +2,6 @@
 id: 6c0sawsr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-18-round-6-standings
 title: Round 6 Standings
 published: '2006-03-18'
 column_slug: event-coverage

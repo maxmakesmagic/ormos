@@ -2,7 +2,6 @@
 id: bzhqkja6
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

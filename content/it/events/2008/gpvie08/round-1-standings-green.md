@@ -2,7 +2,6 @@
 id: 0pvbga2r
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-1-standings-green
 title: Round 1 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aj00gty9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-saturday-4-14-p-m-metagame-breakdown
 title: Saturday, 4:14 p.m. - Metagame Breakdown
 published: '2011-08-14'
 column_slug: event-coverage

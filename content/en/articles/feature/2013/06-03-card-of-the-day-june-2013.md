@@ -2,7 +2,6 @@
 id: xv0s1qvg
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-03-card-of-the-day-june-2013
 title: Card of the Day - June, 2013
 published: '2013-06-03'
 column_slug: feature

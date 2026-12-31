@@ -2,7 +2,6 @@
 id: h7t1jm1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-results-by-team
 title: Round 6 Results (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

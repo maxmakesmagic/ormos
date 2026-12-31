@@ -2,7 +2,6 @@
 id: 5nzj9nsg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-20-a-twist-in-the-maze
 title: A Twist in the Maze
 published: '2014-01-20'
 column_slug: daily-deck

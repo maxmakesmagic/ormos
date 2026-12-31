@@ -2,7 +2,6 @@
 id: 2c7g2qhw
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/02-23-red-decks-win
 title: Red Decks Win!
 published: '2005-02-23'
 column_slug: swimmingwithsharks

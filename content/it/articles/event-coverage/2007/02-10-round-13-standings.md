@@ -2,7 +2,6 @@
 id: nr5tcema
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-10-round-13-standings
 title: Round 13 Standings
 published: '2007-02-10'
 column_slug: event-coverage

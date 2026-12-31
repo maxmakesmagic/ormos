@@ -2,7 +2,6 @@
 id: 4sp1w1gn
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

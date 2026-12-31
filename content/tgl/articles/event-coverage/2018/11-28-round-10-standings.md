@@ -2,7 +2,6 @@
 id: a0sy6cak
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-10-standings
 title: Round 10 Standings
 published: '2018-11-28'
 column_slug: event-coverage

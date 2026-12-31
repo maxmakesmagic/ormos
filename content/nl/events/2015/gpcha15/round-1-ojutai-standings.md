@@ -2,7 +2,6 @@
 id: j3mdt8xc
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-1-ojutai-standings
 title: ROUND 1 OJUTAI STANDINGS
 published: '2015-06-13'
 column_slug: null

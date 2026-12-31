@@ -2,7 +2,6 @@
 id: qxa8p3w8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-25-dissension-token-art-2
 title: Dissension Token Art
 published: '2006-05-25'
 column_slug: arcana

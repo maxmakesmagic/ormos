@@ -2,7 +2,6 @@
 id: fcsvjw4k
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-3-results
 title: Japan National Championship Round 3 Results
 published: '2011-07-16'
 column_slug: null

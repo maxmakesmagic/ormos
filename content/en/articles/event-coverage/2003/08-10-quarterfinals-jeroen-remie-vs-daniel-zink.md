@@ -2,7 +2,6 @@
 id: 3bdnmc4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-quarterfinals-jeroen-remie-vs-daniel-zink
 title: 'Quarterfinals: Jeroen Remie vs. Daniel Zink'
 published: '2003-08-10'
 column_slug: event-coverage

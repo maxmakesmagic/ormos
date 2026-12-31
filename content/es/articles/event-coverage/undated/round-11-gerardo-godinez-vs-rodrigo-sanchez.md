@@ -2,7 +2,6 @@
 id: 4ykf3615
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-11-gerardo-godinez-vs-rodrigo-sanchez
 title: 'Round 11: Gerardo Godinez vs. Rodrigo Sanchez'
 published: null
 column_slug: event-coverage

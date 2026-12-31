@@ -2,7 +2,6 @@
 id: 40xj4tvk
 kind: event
 lang: en
-path: /en/events/2013/gpoak13/day-1-coverage-of-grand-prix-oakland
 title: Day 1 Coverage of Grand Prix Oakland
 published: '2013-08-25'
 column_slug: null

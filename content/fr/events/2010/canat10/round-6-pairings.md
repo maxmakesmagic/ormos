@@ -2,7 +2,6 @@
 id: q1pyzwy2
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-07-24'
 column_slug: null

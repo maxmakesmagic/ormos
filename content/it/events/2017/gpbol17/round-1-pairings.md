@@ -2,7 +2,6 @@
 id: bq6k5z9y
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-05-06'
 column_slug: null

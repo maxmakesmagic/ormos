@@ -2,7 +2,6 @@
 id: 6r7j7ar3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/11-11-legacy-of-the-game
 title: Legacy of the Game
 published: '2005-11-11'
 column_slug: theweekthatwas

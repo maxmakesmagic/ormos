@@ -2,7 +2,6 @@
 id: zyehj12a
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/quarterfinals-luis-scott-vargas-b-g-aristocrats-vs-shota-yasooka-esper-dragons
 title: 'Quarterfinals: Luis Scott-Vargas (B/G Aristocrats) vs. Shota Yasooka (Esper
   Dragons)'
 published: '2016-04-24'

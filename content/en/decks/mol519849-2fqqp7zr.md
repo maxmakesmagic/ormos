@@ -2,7 +2,6 @@
 id: 2fqqp7zr
 kind: deck
 lang: en
-path: /en/decks/mol519849-2fqqp7zr
 title: Magic Online Premier Event Top 8 Decklists (mol519849)
 published: null
 event_code: null

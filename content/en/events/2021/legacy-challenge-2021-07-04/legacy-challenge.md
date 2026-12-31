@@ -2,7 +2,6 @@
 id: abw7j6wj
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-07-04/legacy-challenge
 title: Legacy Challenge
 published: '2021-07-04'
 column_slug: null

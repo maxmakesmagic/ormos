@@ -2,7 +2,6 @@
 id: tfync73p
 kind: deck
 lang: en
-path: /en/decks/mol360250-tfync73p
 title: Magic Online Premier Event Top 8 Decklists (mol360250)
 published: null
 event_code: null

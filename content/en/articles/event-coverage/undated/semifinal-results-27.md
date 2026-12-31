@@ -2,7 +2,6 @@
 id: sz01mz5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-results-27
 title: Semifinal Results
 published: null
 column_slug: event-coverage

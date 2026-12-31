@@ -2,7 +2,6 @@
 id: qp94wegf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-1-standings
 title: Round 1 Standings
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: whsrtb1p
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/04-25-mtg-arena-0-14-00-00-patch-notes
 title: 'MTG Arena: 0.14.00.00 Patch Notes'
 published: '2019-04-25'
 column_slug: mtg-arena

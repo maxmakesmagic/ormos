@@ -2,7 +2,6 @@
 id: k6yvmt07
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-07-sleeper-agents-awaken
 title: Sleeper Agents Awaken!
 published: '2022-09-07'
 column_slug: feature

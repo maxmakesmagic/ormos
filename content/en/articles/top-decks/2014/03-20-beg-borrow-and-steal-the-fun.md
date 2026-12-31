@@ -2,7 +2,6 @@
 id: dp5dp2v5
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-20-beg-borrow-and-steal-the-fun
 title: Beg, Borrow, and Steal (The Fun)
 published: '2014-03-20'
 column_slug: top-decks

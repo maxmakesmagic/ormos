@@ -2,7 +2,6 @@
 id: cah0j15c
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-14-standings
 title: Grand Prix Boston Round 14 Standings
 published: '2012-08-26'
 column_slug: null

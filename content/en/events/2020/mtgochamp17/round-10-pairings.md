@@ -2,7 +2,6 @@
 id: 66vx2ghn
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2018-02-28'
 column_slug: null

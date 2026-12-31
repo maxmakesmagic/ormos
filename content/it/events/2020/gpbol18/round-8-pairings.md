@@ -2,7 +2,6 @@
 id: hb3fdn1k
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-04-24'
 column_slug: null

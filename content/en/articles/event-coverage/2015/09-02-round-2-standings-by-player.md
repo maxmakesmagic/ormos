@@ -2,7 +2,6 @@
 id: 1t89a5wt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-standings-by-player
 title: Round 2 Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

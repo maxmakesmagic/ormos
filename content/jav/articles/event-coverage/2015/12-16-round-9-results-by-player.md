@@ -2,7 +2,6 @@
 id: kf8d9ddc
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-9-results-by-player
 title: Round 9 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zsb3t5x6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/04-10-hoof-it-the-easy-way
 title: Hoof it the Easy Way
 published: '2012-04-10'
 column_slug: seriousfun

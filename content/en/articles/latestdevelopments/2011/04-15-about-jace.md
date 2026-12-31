@@ -2,7 +2,6 @@
 id: 78f2dm9a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/04-15-about-jace
 title: About Jace
 published: '2011-04-15'
 column_slug: latestdevelopments

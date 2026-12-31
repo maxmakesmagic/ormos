@@ -2,7 +2,6 @@
 id: c3cmzs3m
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-4-brian-kibler
 title: 'Draft 4: Brian Kibler'
 published: null
 column_slug: null

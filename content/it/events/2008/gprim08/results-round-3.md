@@ -2,7 +2,6 @@
 id: 3mnyg98f
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-3
 title: Results Round 3
 published: '2008-09-13'
 column_slug: null

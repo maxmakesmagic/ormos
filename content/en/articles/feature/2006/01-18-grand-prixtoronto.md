@@ -2,7 +2,6 @@
 id: eskadey7
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-18-grand-prixtoronto
 title: Grand Prix–Toronto
 published: '2006-01-18'
 column_slug: feature

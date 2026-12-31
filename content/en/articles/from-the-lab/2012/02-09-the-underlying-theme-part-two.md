@@ -2,7 +2,6 @@
 id: 2g4372wd
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/02-09-the-underlying-theme-part-two
 title: The Underlying Theme, Part Two
 published: '2012-02-09'
 column_slug: from-the-lab

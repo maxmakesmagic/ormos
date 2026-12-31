@@ -2,7 +2,6 @@
 id: keet2zm0
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-24-developing-eternal-masters
 title: Developing Eternal Masters
 published: '2016-05-24'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 2nr189j3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-26-whites-bears
 title: White's "Bears"
 published: '2003-05-26'
 column_slug: arcana

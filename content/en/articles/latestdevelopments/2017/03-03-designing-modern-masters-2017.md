@@ -2,7 +2,6 @@
 id: f337cv5w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/03-03-designing-modern-masters-2017
 title: Designing Modern Masters 2017
 published: '2017-03-03'
 column_slug: latestdevelopments

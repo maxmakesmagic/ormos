@@ -2,7 +2,6 @@
 id: ps1gnwn7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-18-worlds-2009-profilo-giocatori-italiani
 title: 'Worlds 2009: Profilo Giocatori Italiani'
 published: '2009-11-18'
 column_slug: event-coverage

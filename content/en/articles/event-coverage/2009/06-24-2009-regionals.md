@@ -2,7 +2,6 @@
 id: ctarcbg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-24-2009-regionals
 title: 2009 Regionals
 published: '2009-06-24'
 column_slug: event-coverage

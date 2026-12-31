@@ -2,7 +2,6 @@
 id: va65w9d5
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-02-no-just-kidding
 title: No, Just Kidding
 published: '2008-04-02'
 column_slug: arcana

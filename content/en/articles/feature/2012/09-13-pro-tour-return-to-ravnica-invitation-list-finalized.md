@@ -2,7 +2,6 @@
 id: 2m0fm3z3
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-13-pro-tour-return-to-ravnica-invitation-list-finalized
 title: Pro Tour Return to Ravnica Invitation List Finalized
 published: '2012-09-13'
 column_slug: feature

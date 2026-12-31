@@ -2,7 +2,6 @@
 id: rt9m5tbx
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-27-magic-online-v3-off-date-and-new-client-update
 title: Magic Online V3 Off Date and New Client Update
 published: '2014-06-27'
 column_slug: magiconline

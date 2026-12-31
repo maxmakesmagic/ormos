@@ -2,7 +2,6 @@
 id: 1zth44dj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-07-ravagli-control
 title: Ravagli Control
 published: '2009-08-07'
 column_slug: daily-deck

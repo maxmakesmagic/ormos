@@ -2,7 +2,6 @@
 id: tzayq6re
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-15-final-tobias-dreger-vs-helge-nelson
 title: 'Final: Tobias Dreger vs. Helge Nelson'
 published: '2011-08-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rtk40758
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-04-magic-online-announcements-august-4-2015
 title: Magic Online Announcements August 4, 2015
 published: '2015-08-04'
 column_slug: magiconline

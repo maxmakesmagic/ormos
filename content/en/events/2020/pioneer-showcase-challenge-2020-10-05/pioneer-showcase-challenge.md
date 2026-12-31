@@ -2,7 +2,6 @@
 id: mnd6f4wy
 kind: event
 lang: en
-path: /en/events/2020/pioneer-showcase-challenge-2020-10-05/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2020-10-05'
 column_slug: null

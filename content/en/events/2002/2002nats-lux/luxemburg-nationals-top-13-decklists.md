@@ -2,7 +2,6 @@
 id: 4bkenqex
 kind: event
 lang: en
-path: /en/events/2002/2002nats-lux/luxemburg-nationals-top-13-decklists
 title: Luxemburg Nationals Top 13 Decklists
 published: '2002-04-23'
 column_slug: null

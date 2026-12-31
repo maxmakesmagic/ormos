@@ -2,7 +2,6 @@
 id: kw6gxevx
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-round-7-pairings
 title: '2009 Grand Prix Chicago: Round 7 Pairings'
 published: '2009-03-07'
 column_slug: event-coverage

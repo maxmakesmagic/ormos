@@ -2,7 +2,6 @@
 id: 6y316xpb
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-12-feature-match
 title: Round 12 Feature Match
 published: '2013-10-12'
 column_slug: null

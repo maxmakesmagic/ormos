@@ -2,7 +2,6 @@
 id: em98xqeb
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-8-ryo-tamura-vs-olivier-ruel
 title: 'Round 8: Ryo Tamura vs. Olivier Ruel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h98exjtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-top-8-interviews
 title: Top 8 Interviews
 published: '2002-09-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ss5g3nbe
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/02-19-playing-with-cantrips
 title: Playing with Cantrips
 published: '2013-02-19'
 column_slug: seriousfun

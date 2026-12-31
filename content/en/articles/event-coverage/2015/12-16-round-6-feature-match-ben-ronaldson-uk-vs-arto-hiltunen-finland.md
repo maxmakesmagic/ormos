@@ -2,7 +2,6 @@
 id: ab11dq0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-ben-ronaldson-uk-vs-arto-hiltunen-finland
 title: 'Round 6 Feature Match: Ben Ronaldson (UK) vs. Arto Hiltunen (Finland)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8bcs3ywa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/09-24-lorwyn-one-for-the-team
 title: Lorwyn One for the Team
 published: '2007-09-24'
 column_slug: makingmagic

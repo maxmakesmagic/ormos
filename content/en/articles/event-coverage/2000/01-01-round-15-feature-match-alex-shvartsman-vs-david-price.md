@@ -2,7 +2,6 @@
 id: 17r41ybh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-15-feature-match-alex-shvartsman-vs-david-price
 title: 'Round 15 Feature Match: Alex Shvartsman vs. David Price'
 published: '2000-01-01'
 column_slug: event-coverage

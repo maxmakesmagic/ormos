@@ -2,7 +2,6 @@
 id: 1pr6yws2
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-2-pairings
 title: PINK ROUND 2 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

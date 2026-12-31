@@ -2,7 +2,6 @@
 id: wxckne92
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-26-evolving-reanimator
 title: Evolving Reanimator
 published: '2013-12-26'
 column_slug: feature

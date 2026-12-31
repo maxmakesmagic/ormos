@@ -2,7 +2,6 @@
 id: 68wvc92w
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/deck-lists-other-standard-lists-h-m
 title: 'Deck Lists: Other Standard Lists H-M'
 published: null
 column_slug: null
