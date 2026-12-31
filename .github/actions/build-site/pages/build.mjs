@@ -13,6 +13,7 @@ execFileSync("uv", [
   "run", "--locked", "--no-sync", "ormos-build", "--require-direct-downloads",
   "--output", join(root, "site"), "--inventory", join(root, "inventory.ndjson"),
   "--pagefind-cache", cache,
+  ...(publish ? ["--search-input", join(root, "search.msgpack")] : []),
   // A pull request with an empty cache has nowhere to save a first render.
   ...(publish || existsSync(html) ? ["--html-cache", html] : []),
 ], {

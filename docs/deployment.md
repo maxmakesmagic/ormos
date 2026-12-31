@@ -40,10 +40,28 @@ Pushes to `main` build the site in the `production` environment. If `main` moves
 
 The production job passes both `--site` and `--inventory` from the same build to `ormos-deploy --apply`. It checks the local filenames, sizes, modification times, redirects and serving metadata before it writes to R2. If you edit the site after the build, omit `--inventory` to force a full scan.
 
-The deploy verifies the bytes of each new or changed file before upload. It then deletes files in the deployment inventory that the new build omits. If the inventories match and no deployment is pending, the job makes no writes.
+The deploy verifies the bytes of each new or changed file before upload. It then deletes files in the deployment inventory that the new build omits. If the inventories match and no deployment is pending, the job makes no writes to R2.
 
 Pull requests run lint and tests. Changes to archive content, data, source code, build scripts, or dependencies also trigger a site build. The site build can also calculate a dry upload plan for pull requests from branches in this repository.
 When a pull request changes the inventory code, CI compares the generated inventory with a full local scan. Both files must match byte for byte.
+
+## Publish the SQLite search index
+
+After a successful site deployment, the workflow builds five compressed SQLite files from the rendered pages and transcripts. It uses the same page metadata and exclusions as Pagefind. The files stay outside the public site. Pagefind continues to serve public search.
+
+The deploy job signs in to Azure with the GitHub `production` environment. Restrict that environment to `main`. Configure the app registration to trust `https://token.actions.githubusercontent.com` for the subject `repo:maxmakesmagic/ormos:environment:production` and the audience `api://AzureADTokenExchange`. Grant the app's service principal `Storage Blob Data Contributor` on the private search container. Set these environment variables in GitHub.
+
+| Variable | Value |
+| --- | --- |
+| `AZURE_CLIENT_ID` | Application ID of the publisher |
+| `AZURE_TENANT_ID` | Directory ID |
+| `AZURE_SUBSCRIPTION_ID` | Subscription that holds the storage account |
+| `ORMOS_SEARCH_STORAGE_ACCOUNT` | Storage account name |
+| `ORMOS_SEARCH_CONTAINER` | Private container name |
+
+The publisher reuses identical files by SHA-256. It updates `current.json` only after all five files are available. Readers use `current.files` to look up all five blob names from one copy of the manifest. The publisher keeps the previous distinct snapshot and removes older index files.
+
+If an upload fails, the previous index stays available. Rerun the deployment for the latest commit on `main`. A rerun can reuse files from the interrupted upload.
 
 ## Set up Cloudflare R2 and GitHub Actions
 
