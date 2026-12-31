@@ -202,6 +202,35 @@ def archive(tmp_path: Path) -> tuple[_FakeR2, Path]:
     return _FakeR2(records), site
 
 
+def test_html_compression_updates_metadata_once(tmp_path: Path) -> None:
+    """Allow edge compression without changing HTML bytes or static asset metadata."""
+    site = tmp_path / "site"
+    site.mkdir()
+    html = write_html(site / KEEP, "<h1>Ormos</h1>")
+    (site / "archive.css").write_text("html {}")
+    css = SiteObject.from_file(site, "archive.css", None)
+    old = SiteObject.from_row(
+        {
+            "key": KEEP,
+            "size": html.size,
+            "sha256": html.sha256,
+            "content_type": "text/html",
+        }
+    )
+    assert old.cache_control == "public, max-age=300, no-transform"
+    client = _FakeR2([css, old])
+    candidate = tmp_path / INVENTORY
+    BuildInventory(site).write(candidate, {"/": html}, {})
+    client.run(site, tmp_path / "apply", inventory=candidate, apply=True)
+    assert client.uploaded == [KEEP]
+    assert client.objects[KEEP]["CacheControl"] == "public, max-age=300"
+    assert client.inventory()[KEEP].sha256 == html.sha256
+    assert client.inventory()["archive.css"] == css
+    client.site_requests.clear()
+    client.run(site, tmp_path / "repeat", apply=True)
+    assert not client.site_requests
+
+
 def test_dry_plan_reports_removals_without_mutating_r2(
     tmp_path: Path, archive: tuple[_FakeR2, Path]
 ) -> None:

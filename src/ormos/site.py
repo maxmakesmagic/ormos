@@ -3,7 +3,7 @@
 import json
 import re
 from collections import defaultdict
-from collections.abc import Mapping, Sequence
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import asdict, dataclass, replace
 from dataclasses import field as dataclass_field
 from datetime import date
@@ -49,6 +49,9 @@ from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
+# Googlebot counts response headers against its 2 MB uncompressed fetch limit.
+# Reserve Cloudflare's full 128 KiB header allowance.
+MAX_DIRECTORY_BYTES = 2_000_000 - 128 * 1024
 CountedLink = tuple[str, str, int]
 
 
@@ -237,6 +240,16 @@ class Contributions:
     written: list[Document] = dataclass_field(default_factory=list)
     translations: list[Document] = dataclass_field(default_factory=list)
 
+    def page_rows(self, start: int, end: int) -> dict[str, list[Document]]:
+        """Keep the writing and translation tables separate across a page break."""
+        offset = len(self.written)
+        return {
+            "written": self.written[start:end],
+            "translations": self.translations[
+                max(0, start - offset) : max(0, end - offset)
+            ],
+        }
+
 
 class Site:
     """Track the pages and redirects written to one site directory."""
@@ -420,6 +433,55 @@ class Site:
         self._record_path(document.path)
         self.entries[document.id] = document
 
+    def _listing_pages(
+        self,
+        path: str,
+        title: str,
+        template: str,
+        count: int,
+        select: Callable[[int, int], dict[str, Any]],
+        *,
+        page_size: int | None = None,
+        **context: Any,
+    ) -> int:
+        """Keep a directory together unless its complete HTML exceeds the limit."""
+        size = page_size or max(1, count)
+        while True:
+            pages = max(1, (count + size - 1) // size)
+            rendered = {}
+            for index in range(1, pages + 1):
+                page = _page_path(path, index)
+                start = (index - 1) * size
+                html = render_page(
+                    template,
+                    title if index == 1 else f"{title} (page {index})",
+                    page,
+                    heading=title,
+                    index=index,
+                    pages=pages,
+                    page_links=_numbered_page_links(path, index, pages)
+                    if pages > 1
+                    else (),
+                    previous=_page_path(path, index - 1) if index > 1 else "",
+                    next_page=_page_path(path, index + 1) if index < pages else "",
+                    **select(start, start + size),
+                    **context,
+                )
+                if len(html.encode("utf-8")) > MAX_DIRECTORY_BYTES:
+                    if size == 1:
+                        raise ValueError(
+                            f"Directory row exceeds the HTML limit: {page}"
+                        )
+                    # Retry with fewer rows. Page links and row lengths vary, so
+                    # measure every finished page before publishing any of them.
+                    size = (size + 1) // 2
+                    break
+                rendered[page] = html
+            else:
+                for page, html in rendered.items():
+                    self.page(page, html)
+                return pages
+
     def entries_page(
         self,
         path: str,
@@ -429,7 +491,6 @@ class Site:
         lang: str = "en",
         table_column: Literal["author", "column"] | None = None,
         history_series: str = "",
-        paginate: bool = True,
         formats: Sequence[CountedLink] = (),
         event_labels: Mapping[str, str] | None = None,
     ) -> int:
@@ -449,40 +510,24 @@ class Site:
                 reverse=True,
             )
         entries, editions = browse_rows(entries)
-        page_size = PAGE_SIZE if paginate else max(1, len(entries))
-        pages = max(1, (len(entries) + page_size - 1) // page_size)
-        for index in range(1, pages + 1):
-            page = _page_path(path, index)
-            selected = entries[(index - 1) * page_size : index * page_size]
-            page_title = title if index == 1 else f"{title} (page {index})"
-            self.page(
-                page,
-                render_page(
-                    "entries.html",
-                    page_title,
-                    page,
-                    lang=lang,
-                    script="/assets/column-sort.js"
-                    if table_column and selected
-                    else "",
-                    heading=title,
-                    records=selected,
-                    editions=editions,
-                    event_labels=event_labels,
-                    table_column=table_column,
-                    history_series=history_series,
-                    first_seen=first_seen,
-                    formats=formats if index == 1 else (),
-                    index=index,
-                    pages=pages,
-                    page_links=_numbered_page_links(path, index, pages)
-                    if pages > 1
-                    else (),
-                    previous=_page_path(path, index - 1) if index > 1 else "",
-                    next_page=_page_path(path, index + 1) if index < pages else "",
-                ),
-            )
-        return pages
+        return self._listing_pages(
+            path,
+            title,
+            "entries.html",
+            len(entries),
+            lambda start, end: {
+                "records": entries[start:end],
+                "formats": formats if start == 0 else (),
+            },
+            page_size=None if table_column else PAGE_SIZE,
+            lang=lang,
+            script="/assets/column-sort.js" if table_column and entries else "",
+            editions=editions,
+            event_labels=event_labels,
+            table_column=table_column,
+            history_series=history_series,
+            first_seen=first_seen,
+        )
 
     def groups_page(
         self,
@@ -494,16 +539,14 @@ class Site:
         column_directory: bool = False,
     ) -> None:
         """Write a directory page with links and document counts for each group."""
-        self.page(
+        self._listing_pages(
             path,
-            render_page(
-                "directory.html",
-                title,
-                path,
-                lang=lang,
-                groups=groups,
-                column_directory=column_directory,
-            ),
+            title,
+            "directory.html",
+            len(groups),
+            lambda start, end: {"groups": groups[start:end]},
+            lang=lang,
+            column_directory=column_directory,
         )
 
     def column_pages(
@@ -526,7 +569,6 @@ class Site:
             records,
             table_column="author",
             history_series=history_series,
-            paginate=False,
         )
 
         choices = []
@@ -538,7 +580,6 @@ class Site:
                 lang=lang,
                 table_column="author",
                 history_series=history_series,
-                paginate=False,
             )
             choices.append((lang, (path, title, _row_count(language_records))))
         return choices
@@ -726,20 +767,20 @@ class Site:
                     list({d.id: d for d in written + translations}.values())
                 )
                 directory.append((path, names[slug], count))
-            self.page(
+            written.sort(key=publication_order)
+            translations.sort(key=publication_order)
+            self._listing_pages(
                 path,
-                render_page(
-                    "author.html",
-                    names[slug],
-                    path,
-                    lang=lang or "en",
-                    script="/assets/column-sort.js",
-                    profile=self.author_profiles.get(slug),
-                    written=sorted(written, key=publication_order),
-                    translations=sorted(translations, key=publication_order),
-                    written_editions=written_editions,
-                    translated_editions=translated_editions,
-                ),
+                names[slug],
+                "author.html",
+                len(written) + len(translations),
+                Contributions(written, translations).page_rows,
+                lang=lang or "en",
+                script="/assets/column-sort.js",
+                profile=self.author_profiles.get(slug),
+                both_roles=bool(written and translations),
+                written_editions=written_editions,
+                translated_editions=translated_editions,
             )
 
         directory.sort(key=lambda row: (row[1].casefold(), row[0]))
