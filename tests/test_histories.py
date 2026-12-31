@@ -74,7 +74,7 @@ def test_article_histories(tmp_path: Path) -> None:
         "column_slug: player-rewards\ncolumn: Player Rewards\n---\nGuide",
     )
     output = tmp_path / "site"
-    ArchiveBuilder(source, data, output, 1, pagefind_cache=tmp_path / "cache").build()
+    ArchiveBuilder(source, data, output, 1).build()
 
     def page(path: str) -> str:
         return site_file(output, path).read_text(encoding="utf-8")

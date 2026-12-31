@@ -9,7 +9,6 @@ from ormos.build import ArchiveBuilder
 from ormos.check_paths import check_paths
 from ormos.content import ArticleSource
 from ormos.paths import write_new
-from ormos.search import PAGEFIND_VERSION
 
 
 def write_page(content: Path, route: str, fields: str) -> Path:
@@ -84,7 +83,6 @@ def test_rename_with_stale_reference(
     if reference == "search-plan.json":
         record = {
             "version": 1,
-            "pagefind_version": PAGEFIND_VERSION,
             "shards": [{"name": "part-001", "paths": [old]}],
         }
     else:

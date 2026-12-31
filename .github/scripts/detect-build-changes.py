@@ -26,7 +26,6 @@ def main() -> int:
             "package-lock.json",
             # Include build helpers explicitly and exclude other CI scripts.
             ".github/actions/build-site",
-            ".github/actions/setup-pagefind",
             ".github/scripts/prepare-runner.sh",
             ":(glob)**/*.py",
             ":(exclude,glob).github/scripts/**/*.py",
@@ -39,9 +38,8 @@ def main() -> int:
         b"src/ormos/deploy.py",
         b"src/ormos/paths.py",
         b"src/ormos/search.py",
-        b"src/ormos/search_order.py",
         b"src/ormos/upload_plan.py",
-        b".github/actions/build-site/pages/build.mjs",
+        b".github/actions/build-site/action.yml",
     }
     print(f"build_changed={str(bool(result.stdout)).lower()}")
     changed = any(path in inventory_inputs for path in result.stdout.split(b"\0"))

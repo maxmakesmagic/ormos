@@ -16,6 +16,7 @@
 {% endif -%}
 {% block metadata %}{% endblock -%}
 <link rel="stylesheet" href="/assets/archive.css">
+<script type="module" src="/assets/search-bar.js"></script>
 {% if puzzle is defined and puzzle -%}
 <link rel="stylesheet" href="/assets/crossword.css">
 <script type="module" src="/assets/{{ puzzle }}.js"></script>
@@ -32,7 +33,14 @@
 <header class="site-header">
 <div class="site-header-inner">
 <a href="/" class="site-name"><img src="/assets/ormos-wordmark.svg" alt="{{ config.site.name | escape_html }}" width="2974" height="519"></a>
-<nav aria-label="Archive"><ul>
+{% set search_path = "/search" if lang == "en" else "/search/" ~ lang|lower -%}
+<form id="search" class="site-search" role="search" action="{{ search_path }}" method="get">
+<button type="submit" aria-label="Search" title="Search"></button>
+<input type="search" id="query" name="q" placeholder="Search the archive" aria-label="Search the archive" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="/">
+<kbd aria-hidden="true">/</kbd>
+</form>
+<button type="button" class="nav-toggle" aria-label="Browse the archive" aria-controls="archive-nav" aria-expanded="false" hidden></button>
+<nav id="archive-nav" aria-label="Archive"><ul>
 {%- for item in config.navigation -%}
 <li>{{ link(item.path, item.label, {"aria-current": "page" if item.path == path else "location"} if item.path == section_path else {}) }}</li>
 {%- endfor -%}

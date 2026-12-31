@@ -15,7 +15,7 @@ If the deployment matches `inventory.ndjson`, use that file as the next baseline
 
 ## Reuse the build inventory
 
-The builder can save a local inventory alongside the site. It records the size and SHA-256 of the final HTML, copied assets and search files. It reads any remaining files from disk. Keep the inventory outside the site so it never becomes a public file.
+The builder can save a local inventory alongside the site. It records the size and SHA-256 of the final HTML and copied assets. It reads any remaining files from disk. Keep the inventory outside the site so it never becomes a public file.
 
 ```sh
 uv run --locked ormos-build --output ../ormos-site --inventory ../inventory.ndjson
@@ -47,7 +47,9 @@ When a pull request changes the inventory code, CI compares the generated invent
 
 ## Publish the SQLite search index
 
-After a successful site deployment, the workflow builds five compressed SQLite files from the rendered pages and transcripts. It uses the same page metadata and exclusions as Pagefind. The files stay outside the public site. Pagefind continues to serve public search.
+The search bar submits the query to the archive’s search page. That page sends the query, filters and sort order to `https://search.ormos.uk/v1/search`. The Azure Function reads the private SQLite index. As you type, the browser looks up authors and columns in `/assets/search-suggestions.json` on the archive.
+
+After a successful site deployment, the workflow builds five compressed SQLite files from the rendered pages and transcripts. The builder passes page metadata and transcripts to the indexer in `search.msgpack`. The indexer skips pages with a `search_exclusion` reason. The files stay outside the public site.
 
 The deploy job signs in to Azure with the GitHub `production` environment. Restrict that environment to `main`. Configure the app registration to trust `https://token.actions.githubusercontent.com` for the subject `repo:maxmakesmagic/ormos:environment:production` and the audience `api://AzureADTokenExchange`. Grant the app's service principal `Storage Blob Data Contributor` on the private search container. Set these environment variables in GitHub.
 

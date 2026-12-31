@@ -38,13 +38,12 @@ from .html import (
 )
 from .html_cache import HtmlCache
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
-from .media_search import MediaSearchIndex, MediaSearchRecord
+from .media_search import MediaSearchRecord, media_search_records
 from .paths import FileDigest, read_json_lines
 from .podcasts import PodcastLibrary
 from .profiles import read_author_profiles
 from .sealed_decks import SealedDecks
-from .search import SearchIndex
-from .search_order import write_search_order
+from .search import validate_search_plan
 from .sets import SET_MINISITES, SetCollection
 from .site import Site
 from .sitemap import Sitemap
@@ -81,6 +80,7 @@ SITE_ASSETS = (
     "ormos-mark.svg",
     "ormos-wordmark.svg",
     "random-article.js",
+    "search-bar.js",
     "search.js",
     ASSOCIATED_PAGES_SCRIPT,
     MEDIA_NOT_FOUND_SCRIPT,
@@ -137,20 +137,16 @@ class ArchiveBuilder:
     data: Path
     output: Path
     jobs: int
-    pagefind_cache: Path | None = None
     require_direct_downloads: bool = False
     html_cache: Path | None = None
     inventory: Path | None = None
     search_input: Path | None = None
 
     def build(self) -> BuildResult:
-        """Render the archive and publish the output after indexing succeeds."""
+        """Render the archive and publish the output after validation succeeds."""
         source = self.source.resolve()
         data = self.data.resolve()
         output = self.output.resolve()
-        cache = (
-            self.pagefind_cache.resolve() if self.pagefind_cache is not None else None
-        )
         content = source / "content"
         if not content.is_dir():
             raise ValueError(f"Expected a content directory in {source}")
@@ -169,8 +165,6 @@ class ArchiveBuilder:
                 )
         if output.exists() or self.output.is_symlink():
             raise FileExistsError(f"Destination already exists: {self.output}")
-        if cache is not None and (cache == output or output in cache.parents):
-            raise ValueError("The Pagefind cache must be outside the site destination")
         if self.inventory is not None:
             inventory = self.inventory.resolve()
             if inventory == output or output in inventory.parents:
@@ -224,8 +218,7 @@ class ArchiveBuilder:
         with TemporaryDirectory(
             prefix=f".{output.name}-", dir=output.parent
         ) as staging_directory:
-            media_search = MediaSearchIndex(Path(staging_directory))
-            media_records = media_search.records(library, podcasts)
+            media_records = media_search_records(library, podcasts)
             site = Site(
                 Path(staging_directory),
                 event_names,
@@ -306,28 +299,8 @@ class ArchiveBuilder:
             )
             plan = data / "search-plan.json"
             searchable = site.search_documents()
-            digests = records.digests if records else None
-            SearchIndex(
-                site.output,
-                cache,
-                html_digests=site.html_digests,
-                output_digests=digests,
-            ).build(searchable, plan if plan.is_file() else None)
-            if media_records:
-                media_search.build(media_records)
-            dates = {
-                document.path: document.published
-                if document.duelist_issue
-                else document.publication_key
-                for document in searchable
-                if document.year is not None
-            }
-            dates.update(
-                (record.url, record.published)
-                for record in media_records
-                if record.published
-            )
-            write_search_order(site.output, dates, digests)
+            if plan.is_file():
+                validate_search_plan(searchable, plan)
             if self.search_input is not None:
                 self.search_input.parent.mkdir(parents=True, exist_ok=True)
                 with self.search_input.open("xb") as stream:
@@ -521,9 +494,6 @@ def main() -> None:
         "--html-cache", type=Path, help="Directory for reusable Markdown pages"
     )
     parser.add_argument(
-        "--pagefind-cache", type=Path, help="Directory for reusable Pagefind shards"
-    )
-    parser.add_argument(
         "--jobs",
         type=int,
         default=min(8, os.cpu_count() or 1),
@@ -540,7 +510,6 @@ def main() -> None:
         args.data or args.source / "data",
         args.output,
         args.jobs,
-        args.pagefind_cache,
         require_direct_downloads=args.require_direct_downloads,
         html_cache=args.html_cache,
         inventory=args.inventory,

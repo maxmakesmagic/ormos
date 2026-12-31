@@ -2,38 +2,35 @@
 
 import json
 from dataclasses import replace
-from gzip import decompress
 from hashlib import sha1
 from html import unescape
 from pathlib import Path
 
 import pytest
+from msgspec import msgpack
 
 from ormos.build import ArchiveBuilder
 from ormos.card_links import CardLinks
+from ormos.content import Document
 from ormos.media_links import MediaLinks
+from ormos.media_search import MediaSearchRecord
 from ormos.paths import site_file, write_new
-from ormos.search import PAGEFIND_VERSION
 from ormos.sets import Release, SetCollection
 from ormos.site import Site
+from ormos.sqlite_search import page_text
 
 _URL = "http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros"
 _REPLAY = f"https://web.archive.org/web/20140615230007/{_URL}"
 
 
-def _search_records(output: Path, *, titles: bool) -> dict[str, dict]:
-    bundle = output / "pagefind"
-    manifest = (bundle / "titles" if titles else bundle) / "shards.json"
-    records = {}
-    for shard in json.loads(manifest.read_bytes())["en"]:
-        for path in (output / shard.strip("/") / "fragment").glob("*.pf_fragment"):
-            record = json.loads(
-                decompress(path.read_bytes()).removeprefix(b"pagefind_dcd")
-            )
-            url = record["url"].removesuffix("/index.html").rstrip("/")
-            assert url not in records
-            records[url] = record
-    return records
+def _build_search_pages(root: Path, output: Path) -> dict[str, Document]:
+    records = output.with_suffix(".msgpack")
+    ArchiveBuilder(root, root / "data", output, 1, search_input=records).build()
+    documents, _ = msgpack.decode(
+        records.read_bytes(), type=tuple[list[Document], tuple[MediaSearchRecord, ...]]
+    )
+    assert len({doc.path for doc in documents}) == len(documents)
+    return {doc.path: doc for doc in documents if not doc.search_exclusion}
 
 
 def test_product_hubs(tmp_path: Path) -> None:
@@ -126,7 +123,7 @@ layout:
         "  captured_at: '2013-09-12'\n---\n"
         f"[Read a sample chapter](https://web.archive.org/web/20130912/{chapter})\n",
     )
-    ArchiveBuilder(root, data, output, 1).build()
+    pages = _build_search_pages(root, output)
 
     def page(url: str) -> str:
         return site_file(output, url).read_text(encoding="utf-8")
@@ -199,27 +196,21 @@ layout:
     bucket = output / "assets/url-lookup" / f"{digest[:2]}.json"
     assert json.loads(bucket.read_bytes())[digest[2:]] == "/sets/theros"
 
-    text = _search_records(output, titles=False)
-    titles = _search_records(output, titles=True)
-    assert (
-        set(text)
-        == set(titles)
-        == {
-            "/sets/theros",
-            "/sets/theros/book",
-            "/sets/theros/minisite",
-            "/sets/theros/archive",
-            "/standalone",
-        }
-    )
-    for url, record in titles.items():
-        assert text[url]["meta"]["title"] == record["content"]
-    assert "Launch art" in text["/sets/theros/minisite"]["content"]
-    assert titles["/sets/theros/minisite"]["content"] == "Theros · Launch minisite"
-    assert "Earlier set" not in text["/sets/theros"]["content"]
-    assert "Launch minisite" not in text["/sets/theros/book"]["content"]
-    assert "Original description." in text["/sets/theros/archive"]["content"]
-    assert "Wingsteed Rider" in text["/standalone"]["content"]
+    assert set(pages) == {
+        "/sets/theros",
+        "/sets/theros/book",
+        "/sets/theros/minisite",
+        "/sets/theros/archive",
+        "/standalone",
+    }
+    assert all(doc.in_title_search for doc in pages.values())
+    text = {url: page_text(site_file(output, url)) for url in pages}
+    assert "Launch art" in text["/sets/theros/minisite"]
+    assert pages["/sets/theros/minisite"].title == "Theros · Launch minisite"
+    assert "Earlier set" not in text["/sets/theros"]
+    assert "Launch minisite" not in text["/sets/theros/book"]
+    assert "Original description." in text["/sets/theros/archive"]
+    assert "Wingsteed Rider" in text["/standalone"]
 
 
 def test_set_search_uses_article_metadata(tmp_path: Path) -> None:
@@ -253,30 +244,27 @@ def test_set_search_uses_article_metadata(tmp_path: Path) -> None:
         json.dumps(
             {
                 "version": 1,
-                "pagefind_version": PAGEFIND_VERSION,
                 "shards": [
                     {"name": "part-001", "paths": ["/sets/vanguard", "/sets/partial"]}
                 ],
             }
         ),
     )
-    ArchiveBuilder(root, data, output, 1, pagefind_cache=tmp_path / "cache").build()
-    for titles in (False, True):
-        results = _search_records(output, titles=titles)
-        assert set(results) == {"/sets/vanguard"}
-        record = results["/sets/vanguard"]
-        assert record["filters"] == {
-            "year": ["2008"],
-            "column": ["feature"],
-            "author": ["staff"],
-        }
-        assert record["meta"]["title"] == "Vanguard Series"
-        assert ("Restored text" in record["content"]) is not titles
+    pages = _build_search_pages(root, output)
+    assert set(pages) == {"/sets/vanguard"}
+    record = pages["/sets/vanguard"]
+    assert record.in_title_search
+    assert record.title == "Vanguard Series"
+    assert record.published == "2008-08-14"
+    assert {key: list(values) for key, values in record.search_filters.items()} == {
+        "year": ["2008"],
+        "column": ["feature"],
+        "author": ["staff"],
+    }
+    assert "Restored text" in page_text(site_file(output, record.path))
     assert site_file(output, article).exists()
     assert site_file(output, "/sets/partial").exists()
     assert site_file(output, hidden).exists()
-    order = json.loads((output / "pagefind/order/en.json").read_bytes())
-    assert list(order.values()) == [["Vanguard Series", "2008-08-14"]] * 2
 
 
 def test_reused_product_url(tmp_path: Path) -> None:
@@ -454,7 +442,7 @@ def test_mirage_oasis(tmp_path: Path) -> None:
         f"---\nlabel: Tales in the Sand\nsource:\n  url: {url}/Hakim/H1S.html\n"
         f"aliases:\n- {url}/Hakim/H1.html\n---\nThe first tale.\n",
     )
-    ArchiveBuilder(root, data, output, 1).build()
+    pages = _build_search_pages(root, output)
 
     def page(path: str) -> str:
         return site_file(output, path).read_text()
@@ -469,10 +457,10 @@ def test_mirage_oasis(tmp_path: Path) -> None:
     assert f'href="{base}/map"' in page(start)
     assert 'src="/assets/oasis.js"' in page(start)
     assert (output / "assets/oasis.js").is_file()
-    text = _search_records(output, titles=False)
-    assert text[start]["meta"]["title"] == "Mirage: Oasis · Tales in the Sand"
-    assert "The first tale" in text[start]["content"]
-    assert "Map and chapters" not in text[start]["content"]
+    text = page_text(site_file(output, start))
+    assert pages[start].title == "Mirage: Oasis · Tales in the Sand"
+    assert "The first tale" in text
+    assert "Map and chapters" not in text
 
 
 def test_visions_oracle(tmp_path: Path) -> None:
@@ -512,7 +500,7 @@ def test_visions_oracle(tmp_path: Path) -> None:
         f"---\nlabel: Endings\nsource:\n  url: {url}/Story.html\n---\n"
         "<details><summary>The emissaries</summary><p>The battle begins.</p></details>\n",
     )
-    ArchiveBuilder(root, data, output, 1).build()
+    pages = _build_search_pages(root, output)
 
     def page(path: str) -> str:
         return site_file(output, path).read_text()
@@ -531,10 +519,11 @@ def test_visions_oracle(tmp_path: Path) -> None:
     assert 'href="/assets/minisite.css"' in endings
     assert "oasis.js" not in endings
     assert "<details><summary>The emissaries</summary>" in endings
-    text = _search_records(output, titles=False)[f"{base}/endings"]
-    assert text["meta"]["title"] == "Visions: The Oracle · Endings"
-    assert "The battle begins" in text["content"]
-    assert "Rules and prizes" not in text["content"]
+    record = pages[f"{base}/endings"]
+    text = page_text(site_file(output, record.path))
+    assert record.title == "Visions: The Oracle · Endings"
+    assert "The battle begins" in text
+    assert "Rules and prizes" not in text
 
 
 def test_mirrodin_reports(tmp_path: Path) -> None:
@@ -579,7 +568,7 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
             f'  wayback_url: {replay}#post-{number}\n---\n<div id="post-{number}">\n\n'
             f"The report from {name}.\n\n</div>\n",
         )
-    ArchiveBuilder(root, data, output, 1).build()
+    pages = _build_search_pages(root, output)
 
     def page(path: str) -> str:
         return site_file(output, path).read_text()
@@ -611,7 +600,8 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
     for path in (product, article, f"{base}/geth", f"{base}/ezuri"):
         assert "mirrodin.js" not in page(path)
         assert "mirrodin-lands" not in page(path)
-    record = _search_records(output, titles=False)[f"{base}/ezuri"]
-    assert record["meta"]["title"] == "Scars of Mirrodin · Ezuri"
-    assert "The report from Ezuri." in record["content"]
-    assert "DavFlamerock" not in record["content"]
+    record = pages[f"{base}/ezuri"]
+    text = page_text(site_file(output, record.path))
+    assert record.title == "Scars of Mirrodin · Ezuri"
+    assert "The report from Ezuri." in text
+    assert "DavFlamerock" not in text

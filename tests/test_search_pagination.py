@@ -1,4 +1,4 @@
-"""Exercise the browser search pagination with controlled Pagefind responses."""
+"""Test browser search with controlled responses from the search API."""
 
 import shutil
 import subprocess
@@ -18,132 +18,105 @@ class Element {
     this.children = [];
     this.listeners = {};
     this.textContent = "";
+    this.value = "";
+    this.dataset = {};
+    this.parentElement = {};
   }
-
+  get options() { return this.children; }
+  get selectedOptions() { return this.options.filter(option => option.value === this.value); }
   addEventListener(event, callback) { this.listeners[event] = callback; }
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
-  after(...siblings) {
-    let previous = this;
-    for (const sibling of siblings) {
-      sibling.nextElementSibling = previous.nextElementSibling;
-      previous.nextElementSibling = sibling;
-      previous = sibling;
-    }
-  }
   setAttribute(name, value) { this[name] = value; }
+  getAttribute(name) { return this[name]; }
 }
 
-const form = new Element("form");
+function select(name, ...values) {
+  const el = new Element("select");
+  el.name = name;
+  el.append(...values.map(value => typeof value === "string" ? { value, dataset: {} } : value));
+  el.value = el.options[0].value;
+  return el;
+}
+
 const input = new Element("input");
-const scope = Object.assign(new Element("select"), { value: "article" });
-const sort = Object.assign(new Element("select"), { value: "relevance" });
+const scope = select("scope", "text", "titles", "article", "video", "podcast");
+const sort = select("sort", "relevance", "newest", "oldest", "title-asc", "title-desc");
+const language = select("lang",
+  {value: "en", dataset: {path: "/search"}}, {value: "fr", dataset: {path: "/search/fr"}},
+  {value: "hu", dataset: {path: "/search/hu", transcriptsOnly: ""}},
+  {value: "hun", dataset: {path: "/search/hun"}});
+const column = select("column", "", {
+  value: "magiconline", textContent: "Magic Online",
+  dataset: { scopes: "text titles", aliases: "mtgo-articles" },
+});
+const author = select("author", "", {
+  value: "writer", textContent: "Writer",
+  dataset: { scopes: "text titles", aliases: "old-name older-name" },
+});
+const filters = new Element("fieldset");
+filters.querySelectorAll = () => [column, author];
 const status = new Element("p");
 const results = new Element("ol");
-form.elements = { namedItem: () => scope };
-form.hasAttribute = () => false;
-
+const more = new Element("button");
+results.dataset.endpoint = "https://search.ormos.uk/v1/search";
 const controls = {
-  "#search": form,
+  "#search": new Element("form"),
   "#query": input,
-  "#search-language": Object.assign(new Element("select"), { options: [] }),
+  "#search-language": language,
+  "#search-scope": scope,
   "#search-sort": sort,
   "#search-status": status,
   "#search-results": results,
+  "#search-more": more,
+  "#search-filters": filters,
+  "#filter-toggle": new Element("button"),
+  ".search-tips": new Element("details"),
 };
-const column = Object.assign(new Element("select"), {
-  name: "column",
-  parentElement: {},
-  options: [
-    { value: "", dataset: {} },
-    { value: "magiconline", dataset: { scopes: "text titles", aliases: "mtgo-articles" } },
-  ],
-});
-const author = Object.assign(new Element("select"), {
-  name: "author",
-  parentElement: {},
-  options: [
-    { value: "", dataset: {} },
-    { value: "writer", dataset: { scopes: "text titles", aliases: "old-name older-name" } },
-  ],
-});
-controls["#search-filters"] = Object.assign(new Element("div"), {
-  querySelectorAll: () => [column, author],
-});
-const byTerm = new Map();
-const sortKeys = {};
+const requests = [];
 const timeouts = new Set();
 const browser = {
   document: {
     documentElement: { lang: "en" },
-    querySelector: (selector) => controls[selector],
-    createElement: (tagName) => new Element(tagName),
+    querySelector: selector => controls[selector],
+    querySelectorAll: () => column.options,
+    createElement: tag => new Element(tag),
   },
   window: new Element("window"),
-  location: new URL("https://archive.ormos.uk/en/search/"),
-  URL,
-  URLSearchParams,
-  setTimeout: (callback) => {
-    timeouts.add(callback);
-    return callback;
-  },
-  clearTimeout: (callback) => timeouts.delete(callback),
-  engine: { search: async (term) => ({ results: byTerm.get(term) ?? [] }) },
-  fetch: async (path) => {
-    assert.equal(path, "/pagefind/order/en.json");
-    return { ok: true, json: async () => sortKeys };
+  location: new URL("https://archive.ormos.uk/search"),
+  history: { pushState: (_, title, url) => { browser.location = url; } },
+  URL, URLSearchParams, AbortController,
+  setTimeout: callback => { timeouts.add(callback); return callback; },
+  clearTimeout: callback => timeouts.delete(callback),
+  fetch: async (url, options) => {
+    requests.push({ url, ...options, body: JSON.parse(options.body) });
+    return respond();
   },
 };
 const { search } = runInNewContext(
-  readFileSync(process.argv[2], "utf8") +
-    '\\nengines.set("articles", Promise.resolve(engine)); ({ search });',
-  browser,
+  readFileSync(process.argv[2], "utf8") + '\\n({ search });', browser,
 );
-const adjacent = [results.nextElementSibling, results.nextElementSibling?.nextElementSibling];
-const more = adjacent.find((element) => element?.tagName === "button");
-const pagingStatus = adjacent.find((element) => element?.role === "status");
-
-function page(id) { return { url: `/${id}/`, meta: { title: id } }; }
-
-function hit(id, date = "", read = () => page(id)) {
-  sortKeys[id] = [id, date];
-  const original = {
-    id,
-    async data() {
-      // A copied result must not substitute for the Pagefind result.
-      assert.equal(this, original);
-      return read();
-    },
-  };
-  return original;
+function response(items = [], more = false, page = 1) {
+  return { ok: true, status: 200, json: async () => ({items, more, page, revision: "abc"}) };
 }
-
-function searchFor(term, hits, order = "relevance") {
-  byTerm.set(term, hits);
+function error(status, error) {
+  return { ok: false, status, json: async () => ({error}) };
+}
+let respond = () => response();
+function hit(title) {
+  return {url: "/" + title, title, lang: "en", kind: "article", authors: ["Writer"],
+          column: "magiconline", date: "2002-09-23", excerpt: ""};
+}
+function searchFor(term, reply) {
   input.value = term;
-  sort.value = order;
+  respond = () => reply;
   return search();
 }
-
-function rows() {
-  return results.children.map((item) => [
-    item.children[0].textContent,
-    item.children.find((child) => child.tagName === "time" ||
-      child.textContent === "Undated")?.textContent ?? "",
-  ]);
+function showMore(reply) {
+  respond = () => reply;
+  return more.listeners.click();
 }
-
-function showMore() { return more.listeners.click(); }
-function pagingMessage() { return pagingStatus?.textContent; }
-function series(prefix, count) {
-  return Array.from({ length: count }, (_, index) => hit(`${prefix}-${index}`));
-}
-
-function deferred() {
-  let resolve;
-  const promise = new Promise((settle) => { resolve = settle; });
-  return { promise, resolve };
-}
+function titles() { return results.children.map(row => row.children[0].textContent); }
 """
 
 
@@ -166,189 +139,187 @@ def test_saved_search_uses_filter_aliases() -> None:
     """Restore renamed authors and columns without matching partial names."""
     _run_search(
         """
-scope.options = sort.options = [];
 browser.location.search = "?column=mtgo-articles&author=older-name";
-browser.window.listeners.pageshow();
+browser.window.listeners.pageshow({persisted: false});
 assert.equal(column.value, "magiconline");
 assert.equal(author.value, "writer");
+assert.deepEqual(requests[0].body.filters, {column:"magiconline", author:"writer"});
 browser.location.search = "?column=magiconline&author=old-name";
-browser.window.listeners.popstate();
+await browser.window.listeners.popstate();
 assert.equal(column.value, "magiconline");
 assert.equal(author.value, "writer");
 browser.location.search = "?column=unknown&author=name";
-browser.window.listeners.popstate();
+await browser.window.listeners.popstate();
 assert.equal(column.value, "");
 assert.equal(author.value, "");
+assert.equal(requests.length, 2);
+assert.deepEqual(titles(), []);
 """
     )
 
 
-def test_pagination_loads_available_rows_and_retries_rejections() -> None:
-    """Render available rows and count the rows that still cannot load."""
+def test_search_keeps_scope_query_and_language() -> None:
+    """Preserve query syntax and reset incompatible filters on a scope change."""
+    _run_search(
+        r"""
+const q = 'author:"Mark Rosewater" title:/^Tribal\\s/i';
+input.value = q;
+author.value = "writer";
+await filters.listeners.change();
+const first = requests[0];
+assert.equal(first.url, results.dataset.endpoint);
+assert.equal(first.method, "POST");
+assert.equal(first.headers["Content-Type"], "application/json");
+assert.deepEqual(first.body, {
+  q, scope:"text", lang:"en", sort:"relevance", filters:{author:"writer"}, page:1,
+});
+assert.equal(browser.location.searchParams.get("q"),q);
+scope.value = "video";
+await scope.listeners.change();
+assert.equal(author.disabled,true);
+assert.deepEqual(requests[1].body.filters,{});
+assert.equal(requests[1].body.scope,"video");
+let next;
+browser.location.assign = url => { next = url; };
+language.value = "fr";
+language.listeners.change();
+assert.equal(next.pathname,"/search/fr");
+assert.equal(next.searchParams.get("q"),q);
+assert.equal(next.searchParams.get("scope"),"video");
+assert.equal(requests.length,2);
+"""
+    )
+
+
+def test_transcript_language_label() -> None:
+    """Distinguish the Hungarian video transcripts from the Hungarian articles."""
     _run_search(
         """
-let transientReads = 0;
-let persistentReads = 0;
-const available = series("available", 23);
-await searchFor("Gideon", [
-  hit("transient", "", () => {
-    if (++transientReads === 1) throw new Error("Transient");
-    return page("transient");
-  }),
-  hit("persistent", "", () => {
-    persistentReads++;
-    throw new Error("Persistent");
-  }),
-  hit("null", "", () => null),
-  hit("external", "", () => ({
-    ...page("external"), url: "https://example.com/",
-  })),
-  ...available,
-]);
-
-assert.equal(transientReads, 2);
-assert.equal(persistentReads, 2);
-assert.deepEqual(rows(), [["transient", ""], ...available.slice(0, 21).map(
-  ({ id }) => [id, ""],
-)]);
-assert.equal(status.textContent, "Showing 22 of 27 results.");
-assert.equal(pagingMessage(), "3 results could not load. Reload the page to retry.");
-assert.equal(more.hidden, false);
-
-await showMore();
-assert.deepEqual(rows(), [["transient", ""], ...available.map(({ id }) => [id, ""])]);
-assert.equal(status.textContent, "Showing 24 of 27 results.");
-assert.equal(more.hidden, true);
+assert.equal(language.options.find(o => o.value === "hu").textContent, "Hungarian (transcripts only)");
+assert.equal(language.options.find(o => o.value === "hun").textContent, "Hungarian");
 """
     )
 
 
-def test_first_batch_failures_leave_later_results_available() -> None:
-    """Allow pagination after every result in the first batch fails."""
-    _run_search(
-        """
-const unavailable = Array.from({ length: 25 }, (_, index) =>
-  hit(`unavailable-${index}`, "", () => { throw new Error("Unavailable"); }),
-);
-await searchFor("Gideon", [...unavailable, hit("later")]);
-
-assert.deepEqual(rows(), []);
-assert.equal(status.textContent, "Showing 0 of 26 results.");
-assert.equal(pagingMessage(), "25 results could not load. Reload the page to retry.");
-assert.equal(more.hidden, false);
-assert.equal(more.disabled, false);
-
-await showMore();
-assert.deepEqual(rows(), [["later", ""]]);
-assert.equal(status.textContent, "Showing 1 of 26 results.");
-assert.equal(more.hidden, true);
-"""
-    )
-
-
-def test_stalled_page_does_not_change_a_new_search() -> None:
-    """Clear paging errors on a new search and ignore a stale result."""
-    _run_search(
-        """
-const started = deferred();
-const stalled = deferred();
-await searchFor("old", [
-  hit("unavailable", "", () => { throw new Error("Unavailable"); }),
-  ...series("old-article", 24),
-  hit("stalled", "", () => {
-    started.resolve();
-    return stalled.promise;
-  }),
-]);
-assert.equal(pagingMessage(), "1 result could not load. Reload the page to retry.");
-const oldPage = showMore();
-await started.promise;
-
-const replacement = series("new-article", 26);
-await searchFor("new", replacement);
-stalled.resolve(null);
-await oldPage;
-
-assert.deepEqual(rows(), replacement.slice(0, 25).map(({ id }) => [id, ""]));
-assert.equal(status.textContent, "Showing 25 of 26 results.");
-assert.equal(pagingMessage(), "");
-assert.equal(more.hidden, false);
-assert.equal(more.disabled, false);
-"""
-    )
-
-
-def test_stalled_result_times_out_without_blocking_its_page() -> None:
-    """Show the available row after a result stops responding."""
-    _run_search(
-        """
-const started = deferred();
-const pending = searchFor("Gideon", [
-  hit("stalled", "", () => {
-    started.resolve();
-    return new Promise(() => {});
-  }),
-  hit("available"),
-]);
-await started.promise;
-await new Promise(setImmediate);
-assert.equal(timeouts.size, 1);
-for (const timeout of timeouts) timeout();
-await pending;
-
-assert.deepEqual(rows(), [["available", ""]]);
-assert.equal(status.textContent, "Showing 1 of 2 results.");
-assert.equal(pagingMessage(), "1 result could not load. Reload the page to retry.");
-assert.equal(timeouts.size, 0);
-"""
-    )
-
-
-@pytest.mark.parametrize("order", ["newest", "oldest"])
-def test_date_sort_keeps_dates_across_pages(order: str) -> None:
-    """Keep the sorted rows and dates after the first result page."""
+@pytest.mark.parametrize(
+    "order", ["relevance", "newest", "oldest", "title-asc", "title-desc"]
+)
+def test_order_and_revision_across_pages(order: str) -> None:
+    """Keep the server order and the selected index when appending results."""
     _run_search(
         """
 const order = process.argv[3];
-const expected = Array.from({ length: 27 }, (_, index) => {
-  const day = String(index + 1).padStart(2, "0");
-  return [`article-${day}`, `2017-04-${day}`];
-});
-const hits = expected.map(([id, date]) => hit(id, date));
-if (order === "newest") expected.reverse();
-expected.push(["undated", "Undated"]);
-
-await searchFor("Gideon", [hit("undated"), ...hits.reverse()], order);
-assert.deepEqual(rows(), expected.slice(0, 25));
-assert.equal(more.hidden, false);
-
-await showMore();
-assert.deepEqual(rows(), expected);
-assert.equal(more.hidden, true);
+sort.value = order;
+const first = Array.from({length:25}, (_, i) => hit("article-" + (24 - i)));
+await searchFor("Gideon", response(first, true));
+assert.equal(requests[0].body.sort, order);
+assert.equal("revision" in requests[0].body,false);
+assert.deepEqual(titles(),first.map(item=>item.title));
+assert.equal(status.textContent,"Showing the first 25 results");
+assert.equal(more.hidden,false);
+await showMore(response([hit("last")],false,2));
+assert.deepEqual(requests[1].body, {...requests[0].body, page:2, revision:"abc"});
+assert.deepEqual(titles(),[...first.map(item=>item.title),"last"]);
+assert.equal(status.textContent,"26 results");
+assert.equal(more.hidden,true);
+await sort.listeners.change();
+assert.equal(requests[2].body.page,1);
+assert.equal(browser.location.searchParams.get("sort"), order === "relevance" ? null : order);
 """,
         order,
     )
 
 
-def test_date_sort_uses_available_results_when_sort_fallback_fails() -> None:
-    """Keep dated and undated rows when another result has no sort data."""
+def test_render_only_archive_links_and_plain_text() -> None:
+    """Treat text from the API as text and skip links to other sites."""
     _run_search(
         """
-const unavailable = hit("unavailable", "", () => { throw new Error("Unavailable"); });
-const undated = hit("undated");
-delete sortKeys[unavailable.id];
-delete sortKeys[undated.id];
-await searchFor("Gideon", [
-  unavailable,
-  undated,
-  hit("older", "2017-04-01"),
-  hit("newer", "2017-04-30"),
-], "newest");
+const article = {...hit("article"), title:"<img>", excerpt:"<b>Test</b>"};
+const video = {...hit("video"), date:"", column:"", kind:"video", lang:"ja",
+               event:"Pro Tour Kobe", authors:[]};
+const invalid = ["https://example.com", "//example.com", "/..//example.com"]
+  .map(url => ({...hit("bad"), url}));
+await searchFor("Magic", response([article,video,...invalid]));
+assert.deepEqual(titles(),["<img>","video"]);
+const [first,second] = results.children;
+assert.equal(first.children[0].href,"/article");
+assert.equal(first.children[2].textContent,"<b>Test</b>");
+assert.equal(first.children[1].children[0],"Writer · Magic Online · ");
+assert.equal(first.children[1].children[1].dateTime,"2002-09-23");
+assert.equal(second.children[1].children.join(""),"Video · Pro Tour Kobe · JA · Undated");
+scope.value = "titles";
+await searchFor("Magic", response([article]));
+assert.equal(results.children[0].children.length,2);
+"""
+    )
 
-assert.deepEqual(rows(), [
-  ["newer", "2017-04-30"], ["older", "2017-04-01"], ["undated", "Undated"],
-]);
-assert.equal(status.textContent, "Showing 3 of 4 results.");
-assert.equal(pagingMessage(), "1 result could not load. Reload the page to retry.");
+
+def test_failed_page_retries_and_expired_revision_restarts() -> None:
+    """Keep earlier results until the reader starts a fresh search."""
+    _run_search(
+        """
+await searchFor("Magic", response([hit("old")],true));
+await showMore(error(503,"Unavailable"));
+assert.deepEqual(titles(),["old"]);
+assert.equal(more.textContent,"Try again");
+assert.equal(more.disabled,false);
+await showMore(error(409,"This index expired."));
+assert.deepEqual(requests[1].body,requests[2].body);
+assert.equal(status.textContent,"This index expired.");
+assert.equal(more.textContent,"Restart search");
+assert.equal(more.hidden,false);
+await showMore(response([hit("new")]));
+assert.equal(requests[3].body.page,1);
+assert.equal("revision" in requests[3].body,false);
+assert.deepEqual(titles(),["new"]);
+assert.equal(status.textContent,"1 result");
+await searchFor("title:/",error(400,"Close the slashes."));
+assert.deepEqual(titles(),[]);
+assert.equal(status.textContent,"Close the slashes.");
+assert.equal(more.hidden,true);
+"""
+    )
+
+
+def test_stalled_page_does_not_change_a_new_search() -> None:
+    """Ignore a response that arrives after the reader starts another search."""
+    _run_search(
+        """
+await searchFor("old", response([hit("first")],true));
+let finish;
+const stale = showMore(new Promise(resolve => { finish = resolve; }));
+assert.equal(more.disabled,true);
+await searchFor("new",response([hit("replacement")]));
+assert.equal(requests[1].signal.aborted,true);
+finish(response([hit("obsolete")],true,2));
+await stale;
+assert.deepEqual(titles(),["replacement"]);
+assert.equal(status.textContent,"1 result");
+assert.equal(more.hidden,true);
+assert.equal(more.disabled,false);
+assert.equal(timeouts.size,0);
+"""
+    )
+
+
+def test_timeout_offers_retry() -> None:
+    """Cancel a stalled request and allow the reader to retry the same page."""
+    _run_search(
+        """
+input.value = "Magic";
+respond = () => new Promise((resolve,reject) => {
+  requests[0].signal.addEventListener("abort", () => reject(new Error("Aborted")));
+});
+const pending = search();
+assert.equal(timeouts.size,1);
+for (const timeout of timeouts) timeout();
+await pending;
+assert.equal(status.textContent,"Search timed out.");
+assert.equal(timeouts.size,0);
+assert.equal(more.hidden,false);
+await showMore(response([]));
+assert.deepEqual(requests[1].body, requests[0].body);
+assert.match(status.textContent,/No results/);
+assert.equal(more.hidden,true);
 """
     )

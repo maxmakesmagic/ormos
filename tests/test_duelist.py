@@ -11,7 +11,6 @@ from ormos.check_paths import expected_path
 from ormos.content import ArticleSource, Document
 from ormos.duelist import Duelist
 from ormos.paths import site_file, write_new
-from ormos.search import SearchIndex
 
 ORIGIN = "http://www.wizards.com/Duelist_Online"
 ARTICLE = "/en/articles/duelist-features/1994/01-circles-of-protection"
@@ -68,7 +67,7 @@ source_aliases:
     record = ArticleSource.read(article, content)
     assert expected_path(record) == article.relative_to(content)
     assert record.document.day is None
-    assert SearchIndex.document_filters(record.document)["year"] == {"1994": "1994"}
+    assert record.document.search_filters["year"] == {"1994": "1994"}
     report = "/en/articles/duelist-features/1994/01-report"
     write_new(
         content / f"{report[1:]}.md",
@@ -155,7 +154,7 @@ def test_year_without_issue() -> None:
         {"id": "example", "path": "/example", "kind": "article", "published": "1994"}
     )
     assert doc.year is None
-    assert SearchIndex.document_filters(doc)["year"] == {"undated": "Undated"}
+    assert doc.search_filters["year"] == {"undated": "Undated"}
 
 
 @pytest.mark.parametrize(

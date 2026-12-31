@@ -1,6 +1,0 @@
-name: Render and index the archive
-description: Fetch page records only for search shards that need rebuilding
-
-runs:
-  using: node24
-  main: build.mjs

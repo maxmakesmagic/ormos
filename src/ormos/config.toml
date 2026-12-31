@@ -1,6 +1,7 @@
 [site]
 name = "Ormos"
 archive_origin = "https://archive.ormos.uk"
+search_origin = "https://search.ormos.uk"
 encyclopedia_origin = "https://encyclopedia.ormos.uk"
 
 [home]
@@ -90,10 +91,6 @@ label = "Sets"
 [[navigation]]
 path = "/minisites"
 label = "Minisites"
-
-[[navigation]]
-path = "/search"
-label = "Search"
 
 [[navigation]]
 path = "/random"

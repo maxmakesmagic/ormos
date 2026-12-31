@@ -10,7 +10,6 @@ from ormos.build import ArchiveBuilder
 from ormos.check_paths import check_paths
 from ormos.content import ArticleSource
 from ormos.paths import site_file, write_new
-from ormos.search import SearchIndex
 from ormos.story import story_urls
 
 DIRECTORY = "/story/planeswalkers"
@@ -82,8 +81,8 @@ def test_story_pages(tmp_path: Path) -> None:
         bucket = output / "assets/url-lookup" / f"{key[:2]}.json"
         assert json.loads(bucket.read_bytes())[key[2:]] == "/id/garruk"
     document = ArticleSource.read(source, content).document
-    _, titles = next(SearchIndex._title_shards([document]))
-    assert titles[0]["url"] == PROFILE
+    assert document.in_title_search
+    assert document.path == PROFILE
 
 
 def test_story_alias_collision(tmp_path: Path) -> None:

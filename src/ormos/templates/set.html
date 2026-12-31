@@ -1,7 +1,7 @@
 {% extends "page.html" %}
 {% block metadata -%}
 <link rel="stylesheet" href="/assets/sets.css">
-<meta data-pagefind-meta="title[content]" property="og:title" content="{{ title }}">
+<meta property="og:title" content="{{ title }}">
 {% if product.art %}<meta property="og:image" content="{{ product.art }}">{% endif %}
 {% endblock %}
 {% macro set_navigation() %}

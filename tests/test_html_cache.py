@@ -63,7 +63,6 @@ def test_partial_build(
         build,
         output=tmp_path / "updated",
         inventory=tmp_path / "updated.ndjson",
-        pagefind_cache=tmp_path / "shards",
     )
     repeat = replace(
         updated, output=tmp_path / "repeat", inventory=tmp_path / "repeat.ndjson"
@@ -71,18 +70,16 @@ def test_partial_build(
     read = SiteObject.from_file
 
     def fallback(root: Path, key: str, redirect: str | None) -> SiteObject:
-        assert not key.endswith((".html", ".pf_fragment"))
-        assert not key.startswith(("pagefind/part-", "assets/mana/"))
+        assert not key.endswith(".html")
+        assert not key.startswith("assets/mana/")
         assert key != "assets/archive.css"
         return read(root, key, redirect)
 
     with monkeypatch.context() as patch:
         patch.setattr(SiteObject, "from_file", staticmethod(fallback))
-        caplog.set_level(logging.INFO, logger="ormos.search")
         updated.build()
         assert "Restored 1 of 3 HTML documents" in caplog.text
         repeat.build()
-    assert "Reused Pagefind shard" in caplog.text
     assert "Restored 3 of 3 HTML documents" in caplog.text
     clean = replace(build, output=tmp_path / "clean", html_cache=None)
     clean.build()

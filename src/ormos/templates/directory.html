@@ -28,8 +28,8 @@
   </header>
   <section class="archive-home-search" aria-labelledby="archive-search-heading">
     <h2 id="archive-search-heading">Search the archive</h2>
-    <form action="/search" method="get" role="search">
-      <input type="search" name="q" aria-labelledby="archive-search-heading" placeholder="Title or keyword" required>
+    <form id="search" action="/search" method="get" role="search">
+      <input type="search" id="query" name="q" aria-labelledby="archive-search-heading" placeholder="Title or keyword" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="/">
       <button type="submit">Search</button>
     </form>
   </section>

@@ -2,7 +2,6 @@
   "name": "ormos-archive",
   "private": true,
   "dependencies": {
-    "@ruffle-rs/ruffle": "0.8.0",
-    "pagefind": "1.6.0"
+    "@ruffle-rs/ruffle": "0.8.0"
   }
 }
