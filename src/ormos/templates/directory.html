@@ -27,7 +27,10 @@
     {{ home_description() }}
   </header>
   <section class="archive-home-search" aria-labelledby="archive-search-heading">
-    <h2 id="archive-search-heading">Search the archive</h2>
+    <div class="archive-search-heading">
+      <h2 id="archive-search-heading">Search the archive</h2>
+      <a href="/search">Advanced search</a>
+    </div>
     <form id="search" action="/search" method="get" role="search">
       <input type="search" id="query" name="q" aria-labelledby="archive-search-heading" placeholder="Title or keyword" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="/">
       <button type="submit">Search</button>

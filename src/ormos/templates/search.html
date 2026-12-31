@@ -1,49 +1,109 @@
 {% extends "page.html" %}
 {% from "components.html" import link %}
 
+{% macro icon(field) -%}
+{% set paths = {
+  "q": "M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6",
+  "title": "M4 7V4h16v3M12 4v16m-4 0h8",
+  "body": "M4 5h16M4 10h12M4 15h16M4 20h10",
+  "author": "M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2",
+  "column": "M3 4h18v16H3zM7 8h10m-10 4h3m-3 4h3m4-4h3m-3 4h3",
+  "year": "M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 14h2m4 0h2m-8 3h2",
+  "event": "M3 6h12v12H3zM15 10l6-3v10l-6-3",
+  "format": "M2 7l10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5",
+  "language": "M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM2 12h20M12 2c-5 5-5 15 0 20 5-5 5-15 0-20Z",
+  "edit": "M4 7h4m4 0h8M4 17h8m4 0h4M12 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm4 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"
+} -%}
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ paths[field] }}"/></svg>
+{%- endmacro %}
+
 {% block content -%}
-<div class="search-heading">
-  <h1>Search the archive</h1>
-  {{ link("/lookup", "Find an article by its old URL") }}
-</div>
-<div class="search-options">
-  <div>
-    <label for="search-scope">Search in</label>
-    <select id="search-scope" name="scope" form="search">
-      <option value="text" selected>Full text</option>
-      {% if has_transcripts %}<option value="article">Page text</option>{% endif %}
-      <option value="titles">Page titles</option>
-      {% if has_transcripts -%}
-      <option value="podcast">Podcasts</option>
-      <option value="video">Videos</option>
-      {%- endif %}
-    </select>
+<form id="advanced-search" autocomplete="off">
+  <div class="search-heading">
+    <h1>Advanced search</h1>
+    {{ link("/lookup", "Find an article by its old URL") }}
   </div>
-  <div>
-    <label for="search-language">Language</label>
-    <select id="search-language">
+  <div class="search-field">
+    <label for="search-terms">{{ icon("q") }}Keywords</label>
+    <input id="search-terms" name="q" type="search" placeholder="Words in the title or text">
+  </div>
+  <div class="search-field">
+    <label for="search-title">{{ icon("title") }}Title</label>
+    <input id="search-title" name="title" type="text" placeholder="A word or phrase in the title">
+  </div>
+  <div class="search-field">
+    <label for="search-body">{{ icon("body") }}Text</label>
+    <input id="search-body" name="body" type="text" placeholder="A word or phrase in the text">
+  </div>
+  <div class="search-field" role="group" aria-labelledby="format-label">
+    <span id="format-label">{{ icon("format") }}Format</span>
+    <div class="search-formats">
+      <label><input type="radio" name="kind" value="" checked>Any</label>
+      <label><input type="radio" name="kind" value="article">Articles</label>
+      {% if has_transcripts -%}
+      <label><input type="radio" name="kind" value="podcast">Podcasts</label>
+      <label><input type="radio" name="kind" value="video">Videos</label>
+      {% endif -%}
+    </div>
+  </div>
+  {% for name, label, options in filter_options -%}
+  <div class="search-field">
+    <label for="search-{{ name }}">{{ icon(name) }}{{ label }}</label>
+    {% if name == "year" -%}
+    <select name="year" id="search-year">
+      <option value="">Any year</option>
+      {% for value, text, scopes, aliases in options -%}
+      <option value="{{ value }}" data-scopes="{{ scopes }}">{{ text }}</option>
+      {% endfor -%}
+    </select>
+    {% else -%}
+    <input id="search-{{ name }}" name="{{ name }}" type="text" list="search-{{ name }}-options" placeholder="{{ {'author': 'Author’s name', 'column': 'Column name', 'event': 'Event name'}[name] }}">
+    <datalist id="search-{{ name }}-options">
+      {% for value, text, scopes, aliases in options -%}
+      <option data-key="{{ value }}" data-scopes="{{ scopes }}"{% if aliases %} data-aliases="{{ aliases|sort|join(' ') }}"{% endif %}>{{ text }}</option>
+      {% endfor -%}
+    </datalist>
+    {% endif -%}
+  </div>
+  {% endfor -%}
+  <div class="search-field">
+    <label for="search-language">{{ icon("language") }}Language</label>
+    <select id="search-language" name="lang">
+      <option value="any" data-path="/search">Any language</option>
       {% for language, href in search_pages.items() -%}
       <option value="{{ language }}" data-path="{{ href }}"{% if language in transcript_only_languages %} data-transcripts-only{% endif %}{% if language == lang %} selected{% endif %}>{{ language | upper }}</option>
       {% endfor -%}
     </select>
   </div>
-  <button type="button" id="filter-toggle" aria-controls="search-filters" aria-expanded="false" hidden>Filters</button>
+  <div class="search-actions">
+    <button type="submit">{{ icon("q") }}Search</button>
+    <button type="button" id="search-clear">Clear</button>
+    <button type="button" id="search-cancel" hidden>Back to results</button>
+  </div>
+</form>
+<div id="search-view" hidden>
+  <div class="search-heading">
+    <h1>Search results</h1>
+    <button type="button" id="edit-search">{{ icon("edit") }}Advanced search</button>
+  </div>
+  <div class="search-results-toolbar">
+    <p id="search-status" role="status"></p>
+    <label class="search-results-sort" for="search-sort" hidden>
+      Sort by
+      <select id="search-sort" name="sort">
+        <option value="relevance">Relevance</option>
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="title-asc">Title A–Z</option>
+        <option value="title-desc">Title Z–A</option>
+      </select>
+    </label>
+  </div>
+  <ol id="search-results" class="records" aria-label="Search results" data-endpoint="{{ config.site.search_origin }}/v1/search"></ol>
+  <button type="button" id="search-more" hidden>Show more results</button>
 </div>
-<fieldset id="search-filters" hidden>
-  <legend>Filter results</legend>
-  {% for name, label, options in filter_options -%}
-  <label for="search-{{ name }}">{{ label }}
-    <select id="search-{{ name }}" name="{{ name }}" form="search">
-      <option value="">All</option>
-      {% for value, text, scopes, aliases in options -%}
-      <option value="{{ value }}" data-scopes="{{ scopes }}"{% if aliases %} data-aliases="{{ aliases|sort|join(' ') }}"{% endif %}>{{ text }}</option>
-      {% endfor -%}
-    </select>
-  </label>
-  {% endfor -%}
-</fieldset>
 <details class="search-tips">
-  <summary>How to search</summary>
+  <summary>Search syntax</summary>
   <p>Put a phrase in quotes, as in <a href="?q=%22Black+Lotus%22">"Black Lotus"</a>. Add a field to narrow your search.</p>
   <ul>
     <li><a href="?q=author%3A%22Mark+Rosewater%22+year%3A2002">author:"Mark Rosewater" year:2002</a> finds Mark’s articles from 2002.</li>
@@ -52,20 +112,5 @@
   </ul>
   <p>Other fields include <code>column:</code>, <code>date:</code>, <code>kind:</code>, <code>event:</code>, <code>url:</code> and <code>fulltext:</code>. Use <code>lang:any</code> to search all languages.</p>
 </details>
-<div class="search-results-toolbar">
-  <p id="search-status" role="status"></p>
-  <label class="search-results-sort" for="search-sort" hidden>
-    Sort by
-    <select id="search-sort" name="sort">
-      <option value="relevance">Relevance</option>
-      <option value="newest">Newest first</option>
-      <option value="oldest">Oldest first</option>
-      <option value="title-asc">Title A–Z</option>
-      <option value="title-desc">Title Z–A</option>
-    </select>
-  </label>
-</div>
-<ol id="search-results" class="records" aria-label="Search results" data-endpoint="{{ config.site.search_origin }}/v1/search"></ol>
-<button type="button" id="search-more" hidden>Show more results</button>
 <noscript><p>Enable JavaScript to search the archive.</p></noscript>
 {% endblock %}
