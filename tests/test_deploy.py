@@ -5,10 +5,12 @@ import logging
 import os
 from base64 import b64encode
 from collections.abc import Iterator
+from dataclasses import replace
 from hashlib import md5, sha256
 from io import BytesIO, StringIO
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, cast
+from unittest.mock import MagicMock
 from zipfile import ZipFile
 
 import pytest
@@ -22,6 +24,7 @@ from ormos.deploy import (
     UPLOAD,
     R2Deployment,
     _deployment,
+    _parallel,
     main,
 )
 from ormos.paths import read_json_lines, write_html
@@ -75,6 +78,7 @@ class _FakeR2:
         self.site_requests: list[tuple[str, str]] = []
         self.conditions: list[tuple[str, str | None, str | None]] = []
         self.fail_deleting: str | None = None
+        self.get_paginator = MagicMock()
 
     def inventory(self) -> dict[str, SiteObject]:
         """Read the committed objects."""
@@ -158,6 +162,7 @@ class _FakeR2:
         """Delete objects and report per-key errors for a failed item."""
         assert Bucket == SITE_BUCKET
         assert Delete["Quiet"]
+        assert 1 <= len(Delete["Objects"]) <= 1_000
         assert {item["Key"] for item in Delete["Objects"]} <= set(
             self.saved_states[-1][REMOVED]
         )
@@ -361,6 +366,107 @@ def test_apply_preserves_an_object_that_differs_from_the_inventory(
     assert _archive_objects(client.state)[REMOVED] == [RESTORE, STALE]
 
 
+@pytest.fixture
+def directory_removal(tmp_path, monkeypatch):
+    """Exercise multiple batches and leave an unmanaged file under the prefix."""
+    monkeypatch.setattr("ormos.deploy.DELETE_BATCH_SIZE", 2)
+    site = tmp_path / "site"
+    site.mkdir()
+    (site / KEEP).write_text(KEEP)
+    keep = SiteObject.from_file(site, KEEP, None)
+    targets = [replace(keep, key=f"old/{name}") for name in ("a", "b", "c")]
+    client = _FakeR2([keep, *targets])
+    client.objects["old/absent-from-plan"] = client.objects[KEEP].copy()
+    return client, site
+
+
+def test_remove_directory_in_batches(tmp_path, directory_removal):
+    """Read one metadata stream, delete only planned keys and verify the prefix."""
+    client, site = directory_removal
+    listing = MagicMock()
+
+    def metadata(*, prefix):
+        assert prefix == "old/"
+        for key in sorted(client.objects):
+            if key.startswith(prefix):
+                if key == "old/c":
+                    assert client.deleted == ["old/a", "old/b"]
+                yield key, client.objects[key]
+
+    listing.objects.side_effect = metadata
+    paginator = client.get_paginator.return_value
+    paginator.paginate.return_value = [
+        {"IsTruncated": False, "Contents": [{"Key": "old/absent-from-plan"}]},
+    ]
+    client.run(site, tmp_path / "plan", apply=True, listing=listing)
+    listing.objects.assert_called_once_with(prefix="old/")
+    client.get_paginator.assert_called_once_with("list_objects_v2")
+    paginator.paginate.assert_called_once_with(Bucket=SITE_BUCKET, Prefix="old/")
+    assert client.deleted == ["old/a", "old/b", "old/c"]
+    assert not client.site_requests
+    assert set(client.objects) == {KEEP, "old/absent-from-plan"}
+    assert client.saved_states[-1] == {INVENTORY: [KEEP]}
+
+
+def test_interrupted_removal_listing_checks_only_unknown_keys(
+    tmp_path, directory_removal
+):
+    """Use HEAD for unconfirmed keys and skip a file that is already gone."""
+    client, site = directory_removal
+    del client.objects["old/b"]
+
+    def interrupted():
+        yield "old/a", client.objects["old/a"]
+        raise R2ListingError("test interruption")
+
+    listing = MagicMock()
+    listing.objects.return_value = interrupted()
+    client.get_paginator.return_value.paginate.return_value = [{"IsTruncated": False}]
+    client.run(site, tmp_path / "plan", apply=True, listing=listing)
+    assert client.deleted == ["old/a", "old/c"]
+    assert client.site_requests == [("HEAD", "old/b"), ("HEAD", "old/c")]
+
+
+def test_batched_removal_stops_on_drift(tmp_path, directory_removal):
+    """Confirm suspect metadata with HEAD before deleting anything in the batch."""
+    client, site = directory_removal
+    client.objects["old/b"]["CacheControl"] = "no-store"
+    listing = MagicMock()
+    listing.objects.return_value = (item for item in sorted(client.objects.items()))
+    with pytest.raises(ValueError, match="deployment inventory: old/b"):
+        client.run(site, tmp_path / "plan", apply=True, listing=listing)
+    assert client.site_requests == [("HEAD", "old/b")]
+    assert not client.deleted
+    assert REMOVED in _archive_objects(client.state)
+
+
+@pytest.mark.parametrize(
+    "pages, error",
+    [
+        ([{"IsTruncated": True}], "Incomplete R2 listing"),
+        ([{"IsTruncated": False, "KeyCount": 1}], "Incomplete R2 listing"),
+        (
+            [
+                {"IsTruncated": True},
+                {"IsTruncated": False, "Contents": [{"Key": "old/c"}]},
+            ],
+            "after deletion: old/c",
+        ),
+    ],
+)
+def test_failed_removal_verification_keeps_the_journal(
+    tmp_path, directory_removal, pages, error
+):
+    """Require a complete scan and stop if a later page still lists a deleted key."""
+    client, site = directory_removal
+    listing = MagicMock()
+    listing.objects.return_value = (item for item in sorted(client.objects.items()))
+    client.get_paginator.return_value.paginate.return_value = pages
+    with pytest.raises(ValueError, match=error):
+        client.run(site, tmp_path / "plan", apply=True, listing=listing)
+    assert REMOVED in _archive_objects(client.state)
+
+
 def test_apply_recovers_a_partial_delete_before_restoring_a_file(
     tmp_path: Path, archive: tuple[_FakeR2, Path]
 ) -> None:
@@ -383,6 +489,76 @@ def test_apply_recovers_a_partial_delete_before_restoring_a_file(
     assert client.uploaded == [RESTORE]
     assert client.deleted == [RESTORE, STALE]
     assert _archive_objects(client.state) == {INVENTORY: [KEEP, RESTORE]}
+
+
+def test_small_directory_removals_share_a_delete_batch(tmp_path):
+    """Keep scattered removals together and avoid a listing per directory."""
+    site = tmp_path / "site"
+    site.mkdir()
+    (site / KEEP).write_text(KEEP)
+    keep = SiteObject.from_file(site, KEEP, None)
+    records = [replace(keep, key=f"{name}/old") for name in ("one", "two")]
+    client = _FakeR2([keep, *records])
+    listing = MagicMock()
+    delete = MagicMock(wraps=client.delete_objects)
+    client.delete_objects = delete
+    client.run(site, tmp_path / "plan", apply=True, listing=listing)
+    listing.objects.assert_not_called()
+    client.get_paginator.assert_not_called()
+    delete.assert_called_once()
+    assert client.deleted == ["one/old", "two/old"]
+    for record in records:
+        assert client.site_requests.count(("HEAD", record.key)) == 2
+
+
+def test_upload_worker_override_only_applies_to_publishing(
+    tmp_path, archive, monkeypatch
+):
+    """Use the larger pool for uploads but keep the usual readback limit."""
+    client, site = archive
+    (site / "new.html").write_text("new")
+    monkeypatch.setattr("ormos.deploy.BATCH_READBACK_MIN_UPLOADS", 1)
+    parallel = MagicMock(wraps=_parallel)
+    monkeypatch.setattr("ormos.deploy._parallel", parallel)
+    listing = MagicMock()
+    listing.objects.return_value = MagicMock()
+    deployment = R2Deployment(
+        client, STATE_BUCKET, SITE_BUCKET, listing=listing, upload_workers=256
+    )
+    deployment.run(site, tmp_path / "plan", apply=True)
+    assert [call.kwargs["workers"] for call in parallel.call_args_list] == [256, 32]
+    assert ("HEAD", "new.html") in client.site_requests
+
+
+def test_upload_worker_override_sizes_the_s3_connection_pool(monkeypatch):
+    """Keep enough connections for both reads and writes."""
+    monkeypatch.setenv("ORMOS_R2_ACCOUNT_ID", "0" * 32)
+    monkeypatch.setenv("ORMOS_R2_STATE_BUCKET", STATE_BUCKET)
+    monkeypatch.setenv("AWS_ACCESS_KEY_ID", "test-key")
+    monkeypatch.setenv("AWS_SECRET_ACCESS_KEY", "test-secret")
+    deployment = _deployment(upload_workers=256)
+    assert deployment.workers == 32
+    assert deployment.client.meta.config.max_pool_connections == 256
+    assert _deployment(workers=8).client.meta.config.max_pool_connections == 8
+
+
+def test_upload_workers_must_be_positive(tmp_path, monkeypatch):
+    """Fail before connecting to R2 if the upload pool cannot start."""
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            "ormos-deploy",
+            "--site",
+            ".",
+            "--output",
+            str(tmp_path),
+            "--upload-workers",
+            "0",
+        ],
+    )
+    with pytest.raises(SystemExit) as failure:
+        main()
+    assert failure.value.code == 2
 
 
 def test_unbatched_uploads_check_metadata_and_condition_updates(

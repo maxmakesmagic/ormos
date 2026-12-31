@@ -72,7 +72,11 @@ If an upload fails, the previous index stays available. Rerun the deployment for
 3. Create an R2 Object Read token for the state bucket only. Store the key pair as the repository secrets `R2_STATE_READ_ACCESS_KEY_ID` and `R2_STATE_READ_SECRET_ACCESS_KEY`.
 4. Create the `production` environment. Restrict its deployment branches to `main`. Create an R2 Object Read & Write token for the site and state buckets. Store the key pair as the environment secrets `R2_DEPLOY_ACCESS_KEY_ID` and `R2_DEPLOY_SECRET_ACCESS_KEY`.
 
-To batch metadata checks before and after uploads, add the optional `R2_LIST_API_TOKEN` secret to `production`. Use a Cloudflare R2 Admin Read only bearer token. This token grants read access across the account's R2 buckets. The deploy uses batching for plans with at least 10,000 uploads. It uses S3 HEAD when the token is absent or the list cannot verify an object. Keep the bucket-scoped S3 key pair for deploy writes.
+To batch metadata checks, add the optional `R2_LIST_API_TOKEN` secret to `production`. Use a Cloudflare R2 Admin Read only bearer token. This token grants read access across the account's R2 buckets. Keep the bucket-scoped S3 key pair for deploy writes.
+
+The deployer uses R2 metadata listings for plans with at least 10,000 uploads or at least 1,000 removals in a single top-level directory. It uses S3 HEAD for missing or mismatched rows and when the token is absent.
+
+For large removals, the deployer compares each batch with the inventory and deletes only keys in the plan. It then lists the directory through S3 to make sure every deleted key is gone. An incomplete verification stops the deployment before it commits the inventory.
 
 To pack a verified inventory for the first deployment, run this command from the checkout.
 
@@ -82,7 +86,7 @@ uv run --locked python -m zipfile -c ../ormos-upload-plan/deployment.zip ../ormo
 
 ## Deployment limits and recovery
 
-The deploy command runs up to 32 R2 requests at a time. Use `--workers` to set the concurrency when you run it locally.
+The deploy command defaults to 32 concurrent requests. Use `--workers` to change the default. The production workflow sets `--upload-workers 256` for uploads and their inline checks. Separate verification and recovery steps keep the default. The deployment log reports the upload rate so you can compare runs.
 
 If an R2 listing stops, the warning gives the page number, the number of objects read across the bucket (`scanned`), and the number of requested keys still missing (`unseen_keys`). The deploy also uses S3 HEAD for objects whose metadata differs, so the HEAD count can exceed `unseen_keys`.
 
