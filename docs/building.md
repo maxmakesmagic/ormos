@@ -1,10 +1,10 @@
 # Build Ormos locally
 
-The builder reads the Markdown files in `content/` and writes a static website. It reads redirects, Wizards URL mappings, the list of search shards and video transcripts from `data/`. The checkout includes these files.
+The builder reads the Markdown files in `content/` and writes a static website. It reads redirects, Wizards URL mappings, the search plan and video transcripts from `data/`. The checkout includes these files.
 
 ## Build and preview the site
 
-Install uv, Node.js, and npm. The builder uses Pagefind to create the search index.
+Install uv, Node.js, and npm. The archive uses npm to install Ruffle for Flash content. Public searches use the [SQLite index on Azure](deployment.md#publish-the-sqlite-search-index).
 
 Run these commands from the checkout.
 
@@ -16,12 +16,14 @@ uv run --locked python -m http.server 8000 --directory ../ormos-site
 
 Open [the local site](http://localhost:8000/). For each new build, choose a fresh output directory and use the same directory in the server command.
 
+The local site supports author and column suggestions. The search API accepts browser requests from `https://archive.ormos.uk` only. To try a full search, use the [public search page](https://archive.ormos.uk/search).
+
 ## Reuse rendered pages
 
-Pass `--html-cache <directory>` to save the HTML and metadata for each Markdown document. Keep the cache outside the site and use a fresh output directory for each build. You can use both caches together.
+Pass `--html-cache <directory>` to save the HTML and metadata for each Markdown document. Keep the cache outside the site and use a fresh output directory for each build.
 
 ```sh
-uv run --locked ormos-build --output ../ormos-next --html-cache ../ormos-html --pagefind-cache ../ormos-search
+uv run --locked ormos-build --output ../ormos-next --html-cache ../ormos-html
 ```
 
 Ormos uses Git’s file IDs for tracked documents that match the index. It reads the contents of edited and untracked files. The same command works outside a Git checkout.
@@ -30,15 +32,16 @@ Changes to the renderer, templates or shared link maps invalidate all saved page
 
 Pull requests can read the cache from `main`. Only successful builds on `main` save it. The build log lists how many pages Ormos restored and how long it spent restoring and rendering pages.
 
-## Reuse the search index
+## Build the search index locally
 
-CI uses the static [pagefind-ormos binary](https://github.com/maxmakesmagic/pagefind-ormos/releases) for full-text search. To use it locally on Linux x86-64, set `ORMOS_PAGEFIND_BINARY` to the path of the executable. Without it the builder uses Node.js. Title and transcript search always use Node.js.
+The builder makes sure each canonical page appears once in `data/search-plan.json`, even if the page is excluded from search. The browser uses `/assets/search-suggestions.json` for local suggestions.
 
-To reuse full-text search indexes across local builds, pass `--pagefind-cache <directory>`. Keep the cache outside the published site. Each shard contains one group of pages in search plan order. Ormos can restore a finished shard when the pages, their order, the filters and the indexing settings match.
+To build the same SQLite files as the deployment workflow, use a new output directory for each step. Keep the search input and the index outside the site directory.
 
-With pagefind-ormos 0.3.0 or later, the same option also saves compressed records under `pages/<shard>/`. Ormos calculates a digest as it writes each HTML page. When a shard changes, Pagefind reads the HTML only for new or changed pages and any page with a missing or damaged record. It rebuilds the shard in the original order.
-
-CI restores the finished ZIP files together. It downloads page records separately for each shard that needs a rebuild. Pull requests only read the shared cache. Successful builds on `main` save the updated records. The test and build jobs share `PAGEFIND_ORMOS_VERSION` in [the setup action](../.github/actions/setup-pagefind/action.yml).
+```sh
+uv run --locked ormos-build --output ../ormos-site --search-input ../search.msgpack
+uv run --locked --group snapshot python -m ormos.sqlite_search ../ormos-site ../search.msgpack ../search-index
+```
 
 For changes to the archive, see [Editing the archive](editing.md). To compare a build with the deployed site, see [Deployment](deployment.md).
 

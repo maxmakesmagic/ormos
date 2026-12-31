@@ -41,12 +41,8 @@ runs:
         path: ${{ runner.temp }}/media-review.csv
         if-no-files-found: ignore
         retention-days: 7
-    - uses: ./.github/actions/setup-pagefind
-    - name: Install and test the GitHub Actions cache client
-      working-directory: .github/actions/build-site/pages
-      run: |
-        npm ci --ignore-scripts --no-audit --no-fund
-        node --test cache.test.mjs
+    - name: Install Ruffle
+      run: npm ci --ignore-scripts --no-audit --no-fund
       shell: bash
     - name: Restore rendered documents
       id: html-cache
@@ -57,18 +53,17 @@ runs:
         key: ormos-html-v1-${{ runner.os }}-${{ github.sha }}
         restore-keys: ormos-html-v1-${{ runner.os }}-
 
-    - name: Restore Pagefind cache
-      id: pagefind-cache
-      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-      continue-on-error: true
-      with:
-        path: ${{ runner.temp }}/pagefind-cache/*.zip
-        key: pagefind-ormos-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/.bin/pagefind-ormos') }}-${{ github.sha }}
-        restore-keys: pagefind-ormos-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/.bin/pagefind-ormos') }}-
-    - name: Render and index the archive
-      uses: ./.github/actions/build-site/pages
-      env:
-        PAGEFIND_CACHE_VERSION: ${{ hashFiles('node_modules/.bin/pagefind-ormos') }}
+    - name: Render the archive
+      shell: bash
+      run: |
+        args=()
+        if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/heads/main ]]; then
+          args+=(--search-input "$RUNNER_TEMP/search.msgpack" --html-cache "$RUNNER_TEMP/html-cache")
+        elif [[ -d "$RUNNER_TEMP/html-cache" ]]; then
+          args+=(--html-cache "$RUNNER_TEMP/html-cache")
+        fi
+        uv run --locked --no-sync ormos-build --require-direct-downloads \
+          --output "$RUNNER_TEMP/site" --inventory "$RUNNER_TEMP/inventory.ndjson" "${args[@]}"
     - name: Save rendered documents
       if: >-
         ${{ success() && github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -79,14 +74,3 @@ runs:
       with:
         path: ${{ runner.temp }}/html-cache
         key: ${{ steps.html-cache.outputs.cache-primary-key }}
-
-    - name: Save Pagefind cache
-      if: >-
-        ${{ success() && github.event_name == 'push' && github.ref == 'refs/heads/main'
-        && steps.pagefind-cache.outputs.cache-hit != 'true'
-        && steps.pagefind-cache.outputs.cache-primary-key != '' }}
-      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-      continue-on-error: true
-      with:
-        path: ${{ runner.temp }}/pagefind-cache/*.zip
-        key: ${{ steps.pagefind-cache.outputs.cache-primary-key }}

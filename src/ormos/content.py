@@ -545,6 +545,18 @@ class Document:
             yield remaining, ""
 
     @property
+    def search_filters(self) -> dict[str, dict[str, str]]:
+        """Return the search filter values and labels for this page."""
+        year = str(self.year or "undated")
+        filters = {
+            "author": {person.slug: person.name for person in self.authors},
+            "year": {year: "Undated" if year == "undated" else year},
+        }
+        if self.column_slug:
+            filters["column"] = {self.column_slug: self.column}
+        return filters
+
+    @property
     def in_title_search(self) -> bool:
         """Include page titles in search, leaving event and deck lists to full text."""
         return self.kind in {"article", "story", "site"}

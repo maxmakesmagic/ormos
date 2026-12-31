@@ -1,331 +1,189 @@
 const form = document.querySelector("#search");
 const input = document.querySelector("#query");
-const scope = form.elements.namedItem("scope");
+const scope = document.querySelector("#search-scope");
 const language = document.querySelector("#search-language");
-const sortControl = document.querySelector("#search-sort");
-const sortLabel = sortControl?.parentElement;
-const filterPanel = document.querySelector("#search-filters");
-const filterInputs = [...(filterPanel?.querySelectorAll("select") || [])];
+const sort = document.querySelector("#search-sort");
+const filters = document.querySelector("#search-filters");
+const toggle = document.querySelector("#filter-toggle");
 const status = document.querySelector("#search-status");
 const results = document.querySelector("#search-results");
-
-const pagingStatus = document.createElement("p");
-pagingStatus.setAttribute("role", "status");
-pagingStatus.hidden = true;
-const more = document.createElement("button");
-more.type = "button";
-more.textContent = "Show more results";
-more.hidden = true;
-results.after(pagingStatus, more);
-
-const batchSize = 25;
-const resultTimeout = 15_000;
+const more = document.querySelector("#search-more");
+const tips = document.querySelector(".search-tips");
 const locale = document.documentElement.lang.toLowerCase();
-const engines = new Map();
+const filterOptions = new Map([...filters.querySelectorAll("select")].map((select) =>
+  [select, [...select.options]]
+));
+const columnLabels = new Map(Array.from(document.querySelectorAll("#search-column option"),
+  (option) => [option.value, option.textContent]));
 const mediaLabels = new Map([["podcast", "Podcast"], ["video", "Video"]]);
-const manifests = {
-  articles: "/pagefind/shards.json",
-  titles: "/pagefind/titles/shards.json",
-  media: "/pagefind/media/shards.json",
-};
-const filterOptions = new Map(
-  filterInputs.map((select) => [select, [...select.options]]),
-);
-const facetLabels = Object.fromEntries(
-  [...filterOptions].map(([select, options]) => [
-    select.name,
-    new Map(options.map((option) => [option.value, option.textContent])),
-  ]),
-);
-let searchVersion = 0;
-let matches = [];
-let processed = 0;
-let unavailable = 0;
-let orderRequest;
+const dateFormat = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" });
+let current;
 
-function excerpt(html) {
-  const source = document.createElement("template");
-  source.innerHTML = html;
-  const summary = document.createElement("p");
-  for (const node of source.content.childNodes) {
-    if (node.nodeName === "MARK") {
-      const highlighted = document.createElement("mark");
-      highlighted.textContent = node.textContent;
-      summary.append(highlighted);
-    } else {
-      summary.append(node.textContent || "");
-    }
-  }
-  return summary;
-}
-
-function resultRow(documentResult, titlesOnly, date) {
-  if (typeof documentResult?.url !== "string" || !documentResult.url.trim()) return null;
-  const { url, meta, filters, excerpt: snippet } = documentResult;
-  const destination = new URL(url, location.origin);
-  if (destination.origin !== location.origin) return null;
-  const item = document.createElement("li");
+function resultRow(item, titlesOnly) {
+  if (typeof item.url !== "string" || !item.url.startsWith("/")) return null;
+  const destination = new URL(item.url, location.origin);
+  if (destination.origin !== location.origin || destination.pathname.startsWith("//")) return null;
+  const row = document.createElement("li");
   const link = document.createElement("a");
-  link.href = destination.pathname.replace(/\/index\.html$/, "/");
-  const mediaLabel = mediaLabels.get(meta.kind);
-  link.textContent = meta.title || mediaLabel || "Archived document";
-  item.append(link);
-  if (mediaLabel) {
-    const label = document.createElement("span");
-    label.className = "count";
-    label.textContent = mediaLabel;
-    item.append(" · ", label);
-  }
-  if (date !== undefined) {
-    const publication = document.createElement(date ? "time" : "span");
-    if (date) publication.dateTime = date;
-    publication.className = "count";
-    publication.textContent = date || "Undated";
-    item.append(" · ", publication);
-  }
-  if (titlesOnly) {
-    const details = ["author", "column", "year"].flatMap((field) =>
-      (filters?.[field] || []).map((value) => facetLabels[field]?.get(value)).filter(Boolean)
-    );
-    if (details.length) {
-      const byline = document.createElement("p");
-      byline.className = "record-meta";
-      byline.textContent = details.join(" · ");
-      item.append(byline);
-    }
-  } else if (snippet) {
-    item.append(excerpt(snippet));
-  }
-  return item;
-}
+  link.href = destination.pathname;
+  link.textContent = item.title || "Archived document";
+  row.append(link);
 
-async function loadResult(result) {
-  const data = Promise.resolve()
-    .then(() => result.data())
-    .catch(() => result.data());
-  let timeout;
-  try {
-    return await Promise.race([
-      data,
-      new Promise((_, reject) => {
-        timeout = setTimeout(() => reject(new Error("Search result timed out")), resultTimeout);
-      }),
-    ]);
-  } finally {
-    clearTimeout(timeout);
+  const details = [
+    mediaLabels.get(item.kind),
+    item.authors.join(", "),
+    (item.column && columnLabels.get(item.column)) || item.event,
+    item.lang !== locale ? item.lang.toUpperCase() : "",
+  ].filter(Boolean);
+  const meta = document.createElement("p");
+  meta.className = "record-meta";
+  if (details.length) meta.append(details.join(" · ") + " · ");
+  if (item.date && Number.isFinite(Date.parse(item.date))) {
+    const date = document.createElement("time");
+    date.dateTime = item.date;
+    date.textContent = dateFormat.format(new Date(item.date));
+    meta.append(date);
+  } else {
+    meta.append("Undated");
   }
-}
-
-async function showMore(version) {
-  if (version !== searchVersion || more.disabled || processed >= matches.length) return;
-  const batch = matches.slice(processed, processed + batchSize);
-  const titlesOnly = scope.value === "titles";
-  more.disabled = true;
-  try {
-    const loaded = await Promise.allSettled(batch.map(async (result) =>
-      resultRow(await loadResult(result), titlesOnly, result.date)
-    ));
-    if (version !== searchVersion) return;
-    const rows = loaded.flatMap(({ status, value }) =>
-      status === "fulfilled" && value ? [value] : []
-    );
-    const failed = batch.length - rows.length;
-    results.append(...rows);
-    processed += batch.length;
-    unavailable += failed;
-    status.textContent = `Showing ${(processed - unavailable).toLocaleString()} of ${matches.length.toLocaleString()} results.`;
-    if (failed) {
-      const label = unavailable === 1 ? "result" : "results";
-      pagingStatus.hidden = false;
-      pagingStatus.textContent = `${unavailable.toLocaleString()} ${label} could not load. Reload the page to retry.`;
-    }
-    more.hidden = processed >= matches.length;
-  } finally {
-    if (version === searchVersion) more.disabled = false;
+  row.append(meta);
+  if (item.excerpt && !titlesOnly) {
+    const excerpt = document.createElement("p");
+    excerpt.textContent = item.excerpt;
+    row.append(excerpt);
   }
-}
-
-async function loadEngine(source) {
-  const response = await fetch(manifests[source]);
-  if (!response.ok) throw new Error("Search index unavailable");
-  const shards = await response.json();
-  const paths = shards[locale];
-  if (!paths?.length) return null;
-  const [primary, ...remaining] = paths;
-  // Pagefind shares a WASM instance within a module. Isolate each source.
-  const module = await import(`/pagefind/pagefind.js?index=${source}`);
-  const instance = module.createInstance({ basePath: primary });
-  await instance.init();
-  await Promise.all(remaining.map((path) => instance.mergeIndex(path)));
-  return instance;
-}
-
-function engineFor(source) {
-  if (!engines.has(source)) {
-    engines.set(source, loadEngine(source).catch((error) => {
-      engines.delete(source);
-      throw error;
-    }));
-  }
-  return engines.get(source);
-}
-
-function loadSortKeys() {
-  if (!orderRequest) {
-    orderRequest = fetch(`/pagefind/order/${locale}.json`).then((response) => {
-      if (!response.ok) throw new Error("Search sort index unavailable");
-      return response.json();
-    }).catch((error) => {
-      orderRequest = null;
-      throw error;
-    });
-  }
-  return orderRequest;
-}
-
-async function sortMatches(results, order) {
-  const keys = await loadSortKeys();
-  const entries = results.map((result) => ({ result, key: keys[result.id] }));
-  await Promise.all(entries.filter(({ key }) => !Array.isArray(key)).map(async (entry) => {
-    const page = await loadResult(entry.result).catch(() => null);
-    entry.key = entry.key?.[page?.url] || [page?.meta?.title || "Archived document", ""];
-  }));
-  const byDate = order === "newest" || order === "oldest";
-  const dateDirection = order === "newest" ? -1 : 1;
-  const titleDirection = order === "title-desc" ? -1 : 1;
-  const collator = new Intl.Collator(locale, { sensitivity: "base", numeric: true });
-  entries.sort((a, b) => {
-    const [titleA, dateA] = a.key;
-    const [titleB, dateB] = b.key;
-    if (byDate && dateA !== dateB) {
-      if (!dateA) return 1;
-      if (!dateB) return -1;
-      return (dateA < dateB ? -1 : 1) * dateDirection;
-    }
-    return collator.compare(titleA, titleB) * titleDirection;
-  });
-  return entries.map(({ result, key }) => {
-    // Pagefind releases data callbacks when the original results are collected.
-    if (byDate) result.date = key[1];
-    return result;
-  });
+  return row;
 }
 
 function activeFilters() {
-  return Object.fromEntries(
-    filterInputs
-      .filter((select) => !select.disabled && select.value)
-      .map((select) => [select.name, select.value]),
-  );
+  return Object.fromEntries([...filterOptions.keys()]
+    .filter((select) => !select.disabled && select.value)
+    .map((select) => [select.name, select.value]));
+}
+
+function expandFilters(open) {
+  filters.hidden = !open || toggle.hidden;
+  toggle.setAttribute("aria-expanded", String(!filters.hidden));
 }
 
 function showFilters() {
-  if (!filterPanel) return;
   for (const [select, options] of filterOptions) {
     const value = select.value;
     const available = options.filter((option) =>
-      !option.value || (option.dataset.scopes || "titles").split(" ").includes(scope.value)
+      !option.value || option.dataset.scopes.split(" ").includes(scope.value)
     );
     select.replaceChildren(...available);
     select.value = available.some((option) => option.value === value) ? value : "";
     select.disabled = available.length < 2;
     select.parentElement.hidden = select.disabled;
   }
-  filterPanel.hidden = filterInputs.every((select) => select.disabled);
+  toggle.hidden = [...filterOptions.keys()].every((select) => select.disabled);
+  expandFilters(!filters.hidden);
 }
 
-async function search() {
-  const version = ++searchVersion;
-  const term = input.value.trim();
-  const selected = scope.value;
-  const order = sortControl?.value || "relevance";
-  const titlesOnly = selected === "titles";
-  const filters = activeFilters();
-  results.replaceChildren();
-  more.hidden = true;
-  more.disabled = false;
-  pagingStatus.hidden = true;
-  pagingStatus.textContent = "";
-  matches = [];
-  processed = 0;
-  unavailable = 0;
-  if (!term && !Object.keys(filters).length) {
-    status.textContent = "";
-    if (sortLabel) sortLabel.hidden = true;
-    return;
-  }
-  status.textContent = "Searching…";
+async function loadPage(state) {
+  const page = state.page + 1;
+  const controller = new AbortController();
+  state.controller = controller;
+  const timer = setTimeout(() => controller.abort(), 65000);
+  results.setAttribute("aria-busy", "true");
+  status.textContent = page === 1 ? "Searching…" : "Loading more results…";
+  more.disabled = true;
   try {
-    const searchArticles = titlesOnly || selected === "text" || selected === "article";
-    const mediaType = mediaLabels.has(selected) ? selected : null;
-    const searchMedia = form.hasAttribute("data-media-search") && (selected === "text" || mediaType !== null);
-    const [articles, media] = await Promise.all([
-      searchArticles && engineFor(titlesOnly ? "titles" : "articles"),
-      searchMedia && engineFor("media"),
-    ]);
-    if (version !== searchVersion) return;
-    const mediaFilters = mediaType ? { ...filters, media: mediaType } : filters;
-    const responses = await Promise.all([
-      articles && articles.search(term || null, { filters }),
-      media && media.search(term || null, { filters: mediaFilters }),
-    ]);
-    if (version !== searchVersion) return;
-    let found = responses.flatMap((response) => response?.results || []);
-    if (sortLabel) sortLabel.hidden = found.length === 0;
-    if (order !== "relevance" && found.length) {
-      found = await sortMatches(found, order);
-    } else if (articles && media) {
-      found.sort((a, b) => b.score - a.score);
+    const response = await fetch(results.dataset.endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...state.request, page, revision: state.revision }),
+      signal: controller.signal,
+    });
+    const data = await response.json();
+    if (state !== current) return;
+    if (response.status === 400 || response.status === 409) {
+      status.textContent = data.error;
+      more.hidden = response.status === 400;
+      if (response.status === 409) {
+        more.textContent = "Restart search";
+        state.expired = true;
+      }
+      return;
     }
-    if (version !== searchVersion) return;
-    matches = found;
-    if (matches.length) {
-      await showMore(version);
-    } else {
-      status.textContent = titlesOnly ? "No matching articles." : "No matching documents.";
-    }
+    if (!response.ok || data.page !== page || !data.revision ||
+        (state.revision && state.revision !== data.revision)) throw new Error("Search unavailable");
+    const rows = data.items.map((item) => resultRow(item, state.request.scope === "titles")).filter(Boolean);
+    results.append(...rows);
+    state.page = page;
+    state.revision = data.revision;
+    const count = results.children.length;
+    status.textContent = count
+      ? (data.more ? "Showing the first " : "") + count + (count === 1 ? " result" : " results")
+      : "No results. Try a different search or remove a filter.";
+    sort.parentElement.hidden = count === 0;
+    more.hidden = !data.more;
+    more.textContent = "Show more results";
   } catch {
-    if (version === searchVersion) status.textContent = "Search could not load. Please retry.";
+    if (state !== current) return;
+    status.textContent = controller.signal.aborted ? "Search timed out." : "Could not load results.";
+    more.textContent = "Try again";
+    more.hidden = false;
+  } finally {
+    clearTimeout(timer);
+    if (state === current) {
+      results.setAttribute("aria-busy", "false");
+      more.disabled = false;
+    }
   }
+}
+
+function search() {
+  current?.controller?.abort();
+  const request = {
+    q: input.value, lang: locale, scope: scope.value, sort: sort.value, filters: activeFilters(),
+  };
+  current = { request, page: 0 };
+  results.replaceChildren();
+  results.setAttribute("aria-busy", "false");
+  more.hidden = true;
+  status.textContent = "";
+  const empty = !request.q.trim() && !Object.keys(request.filters).length;
+  sort.parentElement.hidden = empty;
+  tips.open = empty;
+  if (!empty) return loadPage(current);
 }
 
 function restoreQuery() {
   const query = new URLSearchParams(location.search);
   input.value = query.get("q") || "";
-  const selected = query.get("scope");
-  scope.value = [...scope.options].some((option) => option.value === selected) ? selected : "text";
-  if (sortControl) {
-    const order = query.get("sort");
-    sortControl.value = [...sortControl.options].some((option) => option.value === order)
-      ? order : "relevance";
+  for (const control of [scope, sort]) {
+    const selected = query.get(control.name);
+    control.value = [...control.options].some((option) => option.value === selected)
+      ? selected : control.options[0].value;
   }
   language.value = locale;
   showFilters();
-  for (const select of filterInputs) {
+  for (const select of filterOptions.keys()) {
     const value = query.get(select.name);
     const match = [...select.options].find((option) =>
       option.value === value || option.dataset.aliases?.split(" ").includes(value)
     );
     select.value = match?.value || "";
   }
-  search();
+  expandFilters(!input.value || Object.keys(activeFilters()).length > 0);
+  return search();
 }
 
 function updateQuery() {
-  const local = language.value === locale;
   const query = new URLSearchParams(activeFilters());
   if (scope.value !== "text") query.set("scope", scope.value);
-  if (sortControl && sortControl.value !== "relevance") query.set("sort", sortControl.value);
-  const term = input.value.trim();
-  if (term) query.set("q", term);
+  if (sort.value !== "relevance") query.set("sort", sort.value);
+  if (input.value.trim()) query.set("q", input.value);
   const url = new URL(language.selectedOptions[0].dataset.path, location.origin);
   url.search = query;
-  if (!local) {
+  if (language.value !== locale) {
     location.assign(url);
     return;
   }
   if (location.href !== url.href) history.pushState(null, "", url);
-  search();
+  return search();
 }
 
 form.addEventListener("submit", (event) => {
@@ -335,15 +193,19 @@ form.addEventListener("submit", (event) => {
 const languageNames = new Intl.DisplayNames(["en"], { type: "language" });
 for (const option of language.options) {
   const name = languageNames.of(option.value);
-  if (name !== option.value) option.textContent = name;
+  const label = name === option.value ? option.value.toUpperCase() : name;
+  option.textContent = "transcriptsOnly" in option.dataset ? label + " (transcripts only)" : label;
 }
+toggle.addEventListener("click", () => expandFilters(filters.hidden));
 scope.addEventListener("change", () => {
   showFilters();
   updateQuery();
 });
 language.addEventListener("change", updateQuery);
-sortControl?.addEventListener("change", updateQuery);
-filterPanel?.addEventListener("change", updateQuery);
-more.addEventListener("click", () => showMore(searchVersion));
+sort.addEventListener("change", updateQuery);
+filters.addEventListener("change", updateQuery);
+more.addEventListener("click", () => current.expired ? search() : loadPage(current));
 window.addEventListener("popstate", restoreQuery);
-window.addEventListener("pageshow", restoreQuery);
+window.addEventListener("pageshow", (event) => {
+  if (!event.persisted || results.getAttribute("aria-busy") === "true") restoreQuery();
+});

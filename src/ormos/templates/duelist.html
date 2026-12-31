@@ -16,7 +16,7 @@
 </nav>
 <header class="issue-heading">
   {% if current.cover %}<img src="{{ current.cover }}" alt="Cover of The Duelist #{{ current.number }}">{% endif %}
-  <div><h1 data-pagefind-meta="title">{{ title }}</h1>
+  <div><h1>{{ title }}</h1>
   <p>{{ current.date }}</p></div>
 </header>
 {% for online, entries in articles | groupby("duelist_online") %}
@@ -42,7 +42,7 @@
 {% endif %}
 {% else %}
 <a href="/minisites" data-pagefind-ignore>Minisites</a>
-<h1 data-pagefind-meta="title">The Duelist</h1>
+<h1>The Duelist</h1>
 <div class="article-index-intro">{{ body }}</div>
 <nav aria-label="Jump to year" data-pagefind-ignore><ul class="inline-links">
 {% for year, editions in issues | groupby("year") %}

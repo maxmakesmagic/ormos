@@ -9,9 +9,9 @@ from pathlib import Path
 import pytest
 
 from ormos.content import ArticleSource, Document, Person
+from ormos.media_search import MediaSearchRecord
 from ormos.paths import site_file, write_new
 from ormos.profiles import AuthorProfile
-from ormos.search import SearchIndex
 from ormos.site import Site
 from ormos.videos import VideoLibrary
 
@@ -383,7 +383,8 @@ def test_articles_landing_page(tmp_path: Path) -> None:
 
     for entry in articles + other_records:
         assert f'href="{entry.path}"' not in landing
-    assert "<script" not in landing
+    assert landing.count("<script") == 1
+    assert 'src="/assets/search-bar.js"' in landing
 
 
 def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
@@ -413,7 +414,24 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
     english = site_file(tmp_path, "/search").read_text(encoding="utf-8")
     translated = site_file(tmp_path, "/search/fr").read_text(encoding="utf-8")
     assert '<option value="titles">Page titles</option>' in english
-    assert '<input type="search" id="query" name="q">' in english
+    assert '<input type="search" id="query" name="q"' in english
+    for panel in (english, translated):
+        assert panel.count('id="query"') == 1
+        assert "connect-src 'self' https://search.ormos.uk;" in panel
+        assert 'data-endpoint="https://search.ormos.uk/v1/search"' in panel
+        assert 'name="scope" form="search"' in panel
+        assert 'name="author" form="search"' in panel
+    for page in ("/", "/articles", "/authors", "/columns", dated.path, french.path):
+        content = site_file(tmp_path, page).read_text()
+        action = "/search/fr" if page == french.path else "/search"
+        assert f'action="{action}"' in content
+        assert content.count('id="query"') == 1
+        assert 'src="/assets/search-bar.js"' in content
+        assert "https://search.ormos.uk" not in content
+    suggestions = json.loads((tmp_path / "assets/search-suggestions.json").read_text())
+    assert suggestions["/authors/markrosewater"] == "Mark Rosewater"
+    assert suggestions["/columns/makingmagic"] == "Making Magic"
+    assert all(site_file(tmp_path, path).exists() for path in suggestions)
     assert '<fieldset id="search-filters" hidden>' in english
     assert english.count('value="markrosewater" data-scopes="article text titles"') == 1
     assert 'value="makingmagic" data-scopes="article text titles"' in english
@@ -429,6 +447,17 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
     )
     assert 'value="markrosewater"' not in translated
     assert 'value="2023"' in translated
+
+
+def test_search_identifies_transcript_only_languages(tmp_path: Path) -> None:
+    """Keep separate language codes when only one has archive pages."""
+    site = Site(tmp_path)
+    site.add_document(replace(_document("example", "2009-01-01"), lang="hun"))
+    clip = MediaSearchRecord("/videos/example", "Finals", "video", "hu", "Döntő")
+    site.search_navigation((clip,))
+    panel = site_file(tmp_path, "/search").read_text()
+    assert 'data-path="/search/hu" data-transcripts-only' in panel
+    assert 'data-path="/search/hun" data-transcripts-only' not in panel
 
 
 def test_search_exclusion_keeps_article_and_column(tmp_path: Path) -> None:
@@ -754,15 +783,14 @@ def test_joint_byline_links_each_author(tmp_path: Path, prefix: str) -> None:
     _write_navigation(tmp_path, [document])
     article = site_file(tmp_path, document.path).read_text(encoding="utf-8")
     assert (
-        '<a href="/en/authors/carmen">Carmen Handy</a> &amp; '
-        '<a href="/en/authors/aaron">Aaron Sorrells</a>' in article
+        f'<span>{prefix} <a href="/en/authors/carmen">Carmen Handy</a> &amp; '
+        '<a href="/en/authors/aaron">Aaron Sorrells</a></span>' in article
     )
-    assert f'<span>{prefix} <span data-pagefind-meta="author">' in article
     assert (
         f'property="og:description" content="{prefix} Carmen Handy &amp; Aaron Sorrells"'
         in article
     )
-    assert SearchIndex.document_filters(document)["author"] == {
+    assert document.search_filters["author"] == {
         "carmen": "Carmen Klomparens",
         "aaron": "Aaron Sorrells",
     }
@@ -815,11 +843,11 @@ def test_translator_credits_and_profiles(tmp_path: Path) -> None:
 
     article = site_file(tmp_path, translated.path).read_text(encoding="utf-8")
     author_link = '<a href="/ja/authors/alice">Alice</a>'
-    assert f'<span data-pagefind-meta="author">{author_link}</span>' in article
+    assert f"<span>By {author_link}</span>" in article
     credits = article.partition("Translated by")[2].partition("</div>")[0]
     assert '<a href="/ja/authors/bob">B. Smith</a>' in credits
     assert '<a href="/ja/authors/carol">Carol</a>' in credits
-    assert SearchIndex.document_filters(translated)["author"] == {"alice": "Alice"}
+    assert translated.search_filters["author"] == {"alice": "Alice"}
 
     directory = site_file(tmp_path, "/authors").read_text(encoding="utf-8")
     assert 'href="/authors/bob">Bob</a> <span class="count">2</span>' in directory
@@ -888,7 +916,7 @@ def test_column_tables_show_all_articles_in_date_order(
         encoding="utf-8"
     )
     assert f'href="{articles["english"].path}"' in english_column
-    assert 'href="/en/articles/feature" data-pagefind-meta="column"' in english_article
+    assert 'href="/en/articles/feature"' in english_article
 
     for column, rows in (
         ("/columns/feature", ("early", "english", "late", "undated")),

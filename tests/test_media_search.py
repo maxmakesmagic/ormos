@@ -1,8 +1,7 @@
-"""Check that media transcript search builds separately from article search."""
+"""Exercise transcript export and the filters on the archive search page."""
 
 import json
 import re
-from gzip import decompress
 from hashlib import sha256
 from pathlib import Path
 
@@ -10,11 +9,10 @@ from msgspec import msgpack
 
 from ormos.build import ArchiveBuilder
 from ormos.content import ArticleSource, Document
-from ormos.media_search import MediaSearchIndex, MediaSearchRecord
+from ormos.media_search import MediaSearchRecord, media_search_records
 from ormos.paths import site_file, write_new
 from ormos.podcasts import PodcastLibrary
-from ormos.search import PAGEFIND_VERSION, SearchIndex
-from ormos.videos import VideoLibrary
+from ormos.videos import VideoLibrary, VideoTranscript
 
 VIDEO = "a" * 64
 PODCAST = "b" * 64
@@ -94,16 +92,6 @@ def _media_fixtures(data: Path) -> None:
         )
 
 
-def _article_index(site: Path) -> dict[Path, str]:
-    bundle = site / "pagefind"
-    return {
-        path.relative_to(bundle): sha256(path.read_bytes()).hexdigest()
-        for path in bundle.rglob("*")
-        if path.is_file()
-        and path.relative_to(bundle).parts[0] not in {"media", "order"}
-    }
-
-
 def _select(page: str, selector: str) -> re.Match[str]:
     match = re.search(
         rf'<select\b([^>]*\bid="{selector}"[^>]*)>(.*?)</select>', page, re.DOTALL
@@ -112,13 +100,12 @@ def _select(page: str, selector: str) -> re.Match[str]:
     return match
 
 
-def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
-    """Index verified media text in its own language bundles during a site build."""
+def test_media_search_keeps_the_article_plan(tmp_path: Path) -> None:
+    """Export transcripts with the articles and keep the search plan unchanged."""
     data = tmp_path / "data"
     _media_fixtures(data)
     source = tmp_path / "source"
     articles = []
-    baseline = tmp_path / "baseline"
     for lang, slug, title in (
         ("en", "lotus", "Black Lotus"),
         ("en", "mox", "Mox Sapphire"),
@@ -135,14 +122,12 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
             markdown, f"---\n{json.dumps(metadata)}\n---\nThe archive records {slug}.\n"
         )
         article = ArticleSource.read(markdown, source / "content")
-        write_new(site_file(baseline, article.document.path), article.render())
         articles.append(article.document)
     plan = data / "search-plan.json"
     plan.write_text(
         json.dumps(
             {
                 "version": 1,
-                "pagefind_version": PAGEFIND_VERSION,
                 "shards": [
                     {
                         "name": "part-001",
@@ -154,10 +139,8 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
         encoding="utf-8",
     )
     planned = plan.read_bytes()
-    SearchIndex(baseline).build(articles, plan)
     site = tmp_path / "site"
-    index = MediaSearchIndex(site)
-    records = index.records(VideoLibrary.read(data), PodcastLibrary.read(data))
+    records = media_search_records(VideoLibrary.read(data), PodcastLibrary.read(data))
     assert {
         (row.url, row.title, row.kind, row.language, row.content) for row in records
     } == {
@@ -182,33 +165,19 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
     assert not (site / search_input.name).exists()
 
     assert plan.read_bytes() == planned
-    assert _article_index(site) == _article_index(baseline)
-    manifest = json.loads((site / "pagefind/media/shards.json").read_bytes())
-    assert manifest == {"en": ["/pagefind/media/en/"], "ja": ["/pagefind/media/ja/"]}
-    expected_filters = {
-        "en": {"media": ["podcast"], "year": ["2014"]},
-        "ja": {"media": ["video"], "event": ["Pro Tour Kobe (2004)"]},
+    assert not (site / "pagefind").exists()
+    assert {row.language: row.search_filters for row in transcripts} == {
+        "en": {"year": {"2014": "2014"}},
+        "ja": {"event": {"Pro Tour Kobe (2004)": "Pro Tour Kobe (2004)"}},
     }
-    for language, (directory,) in manifest.items():
-        index_path = site / directory.lstrip("/")
-        entry = json.loads((index_path / "pagefind-entry.json").read_bytes())
-        assert {
-            code: details["page_count"] for code, details in entry["languages"].items()
-        } == {language: 1}
-        (fragment,) = index_path.glob("fragment/*.pf_fragment")
-        payload = decompress(fragment.read_bytes()).removeprefix(b"pagefind_dcd")
-        assert json.loads(payload)["filters"] == expected_filters[language]
-        order = json.loads((site / f"pagefind/order/{language}.json").read_bytes())
-        assert (
-            order[fragment.stem]
-            == {
-                "en": ["Drive to Work", "2014-05-05"],
-                "ja": ["Pro Tour Kobe (2004) · Finals", ""],
-            }[language]
-        )
+    assert {row.kind: row.published for row in transcripts} == {
+        "podcast": "2014-05-05",
+        "video": "",
+    }
     assert not site_file(site, "/media/search").exists()
     media = site_file(site, "/media").read_text(encoding="utf-8")
-    assert 'href="/search"' in media
+    assert 'action="/search"' in media
+    assert (site / "assets/search-bar.js").is_file()
     assert 'href="/media/search"' not in media
 
     for route, locale in (("/search", "en"), ("/search/ja", "ja")):
@@ -255,14 +224,13 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
         assert selected == [locale]
 
 
-def test_cantonese_words_in_media_search(tmp_path: Path) -> None:
-    """Keep the Cantonese search page and allow matches inside a sentence."""
-    clip = MediaSearchRecord(
-        "/videos/example", "Opening ceremony", "video", "yue", "請大家欣賞。"
+def test_cantonese_transcript() -> None:
+    """Keep the original sentence and the primary language of the transcript."""
+    clip = MediaSearchRecord.from_transcript(
+        "/videos/example",
+        "Opening ceremony",
+        "video",
+        VideoTranscript("yue-HK", 2.0, "請大家欣賞。"),
     )
-    MediaSearchIndex(tmp_path).build([clip])
-    fragments = tmp_path / "pagefind/media/yue/fragment"
-    (file,) = fragments.glob("yue_*.pf_fragment")
-    record = json.loads(decompress(file.read_bytes()).removeprefix(b"pagefind_dcd"))
-    assert " 欣賞" in record["content"]
-    assert "請大家欣賞。" in record["content"].replace(" ", "")
+    assert clip.language == "yue"
+    assert clip.content == "請大家欣賞。"

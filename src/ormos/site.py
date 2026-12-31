@@ -45,7 +45,6 @@ from .paths import (
 )
 from .podcasts import PodcastLibrary
 from .profiles import AuthorProfile
-from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
@@ -955,11 +954,22 @@ class Site:
                 if document.in_title_search
                 else ("text", "article")
             )
-            add_options(
-                document.lang.lower(), SearchIndex.document_filters(document), *scopes
-            )
+            add_options(document.lang.lower(), document.search_filters, *scopes)
         for record in media_records:
             add_options(record.language, record.search_filters, "text", record.kind)
+
+        # Keep typeahead local. Only offer links to published directory pages.
+        suggestions = {}
+        for fields in options.values():
+            for (field, slug), (label, _) in fields.items():
+                if field in {"author", "column"}:
+                    target = f"/{field}s/{slug}"
+                    if target in self.paths:
+                        suggestions[target] = label
+        write_new(
+            self.output / "assets/search-suggestions.json",
+            json.dumps(suggestions, ensure_ascii=False, sort_keys=True),
+        )
 
         transcript_languages = {record.language for record in media_records}
         languages = {component(entry.lang).lower() for entry in self.entries.values()}
@@ -998,7 +1008,7 @@ class Site:
                     lang=language,
                     script="/assets/search.js",
                     has_transcripts=bool(transcript_languages),
-                    has_local_transcripts=language in transcript_languages,
+                    transcript_only_languages=transcript_languages - languages,
                     search_pages=search_pages,
                     filter_options=filter_options,
                 ),

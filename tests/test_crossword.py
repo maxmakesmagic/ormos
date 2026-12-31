@@ -1,7 +1,5 @@
 """Exercise the shared article and set crossword renderer."""
 
-import json
-from gzip import decompress
 from pathlib import Path
 
 import pytest
@@ -9,6 +7,7 @@ import pytest
 from ormos.build import ArchiveBuilder
 from ormos.content import render_body, render_content_page
 from ormos.paths import site_file, write_new
+from ormos.sqlite_search import page_text
 
 _PUZZLE = """<section class="crossword">
 
@@ -99,10 +98,8 @@ def test_crossword_pages(tmp_path: Path) -> None:
         assert "<script>alert(1)</script>" not in page
 
     indexed = [
-        json.loads(decompress(path.read_bytes()).removeprefix(b"pagefind_dcd"))[
-            "content"
-        ]
-        for path in (output / "pagefind").glob("part-*/fragment/*.pf_fragment")
+        page_text(site_file(output, url))
+        for url in (article, "/sets/future-sight/minisite/xword", "/sets/future-sight")
     ]
     assert sum("A Lorwyn clue" in text for text in indexed) == 2
     assert all("ABCDEFG" not in text for text in indexed)
@@ -189,10 +186,8 @@ def test_acrostic_minisite(tmp_path: Path) -> None:
     assert "First <em>answer</em>" in page
     assert page.index("<small>3</small>") < page.index("<small>1</small>")
     indexed = [
-        json.loads(decompress(file.read_bytes()).removeprefix(b"pagefind_dcd"))[
-            "content"
-        ]
-        for file in (output / "pagefind").glob("part-*/fragment/*.pf_fragment")
+        page_text(site_file(output, url))
+        for url in (article, path, "/sets/morningtide")
     ]
     assert sum("First answer" in text for text in indexed) == 1
     assert all(

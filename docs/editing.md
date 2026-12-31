@@ -109,8 +109,7 @@ The reason must be nonempty text. It stays in the source. Readers can still brow
 
 For Sealed Deck Builder articles, remove `search_exclusion` from each copy of the exercise when you restore even a partial pool in `data/sealed-decks.json`.
 
-The search plan records the order of pages within each shard. Keep that order when you edit `data/search-plan.json` because Pagefind uses it to assign page numbers.
-When you add a canonical page, append its path to a shard or add a shard for it.
+The builder compares `data/search-plan.json` with the canonical page URLs. It rejects missing, unknown and repeated paths. Keep existing paths in order. When you add a page, append its path to a shard or add a shard for it.
 
 ## Magic Online histories
 

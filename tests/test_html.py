@@ -205,14 +205,12 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
     assert 'property="article:published_time" content="2024-07-17"' in head
     assert 'property="article:section" content="Feature"' in head
     assert "<article data-pagefind-body>" in page
-    assert '<h1 data-pagefind-meta="title">Teferi' in page
+    assert "<h1>Teferi" in page
     assert (
-        'data-pagefind-meta="author"><a href="/fr/authors/example-author">Alice &amp; Bob, guest designers</a>'
+        '<span>By <a href="/fr/authors/example-author">Alice &amp; Bob, guest designers</a></span>'
         in page
     )
-    assert (
-        '<a href="/fr/articles/feature" data-pagefind-meta="column">Feature</a>' in page
-    )
+    assert '<a href="/fr/articles/feature">Feature</a>' in page
     assert '<time datetime="2024-07-17">17 July 2024</time>' in page
     assert (
         '<div class="article-body"><p>Some <strong>article text</strong>.</p>' in page
@@ -256,10 +254,7 @@ def test_article_template_handles_missing_preview_metadata() -> None:
     assert 'property="og:image"' not in page
     assert 'property="article:published_time"' not in page
     assert 'property="article:section"' not in page
-    assert (
-        '<a href="/en/events/2024/challenge" data-pagefind-meta="event">modern challenge</a>'
-        in page
-    )
+    assert '<a href="/en/events/2024/challenge">modern challenge</a>' in page
 
 
 def test_reprint_links_to_original_and_keeps_its_publication_day() -> None:
@@ -316,10 +311,7 @@ def test_italic_titles_keep_plain_page_metadata() -> None:
         document = Document.read(metadata | title_fields)
         page = ArticleSource(document, "Article text.").render()
         assert document.title == "Nights of the Round Table"
-        assert (
-            '<h1 data-pagefind-meta="title"><i>Nights</i> of the Round Table</h1>'
-            in page
-        )
+        assert "<h1><i>Nights</i> of the Round Table</h1>" in page
         assert "<title>Nights of the Round Table · Ormos</title>" in page
         assert 'property="og:title" content="Nights of the Round Table"' in page
 
@@ -336,7 +328,7 @@ def test_italic_title_escapes_unrelated_markup() -> None:
     )
     html = ArticleSource(document, "").render()
     assert (
-        '<h1 data-pagefind-meta="title"><i>Nights &amp; Day</i> '
+        "<h1><i>Nights &amp; Day</i> "
         "&lt;img src=x&gt; &lt;i onclick=&quot;run()&quot;&gt;Other&lt;/i&gt;</h1>"
     ) in html
 

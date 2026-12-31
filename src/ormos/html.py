@@ -79,6 +79,11 @@ def render_page(
         f"{SITE_NAME} · {home_title}" if path == "/" else f"{title} · {SITE_NAME}"
     )
     policy: str = _CONFIG["security"]["content_security_policy"]
+    if template == "search.html":
+        policy = policy.replace(
+            "connect-src 'self'",
+            f"connect-src 'self' {_CONFIG['site']['search_origin']}",
+        )
     if video_player or path.startswith((f"{VIDEO_ROUTE}/", f"{PODCAST_ROUTE}/")):
         policy += f"; media-src 'self' {MEDIA_ORIGIN}"
     if flash_player:

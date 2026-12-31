@@ -54,7 +54,7 @@ def pack(source: Path, target: Path) -> None:
 
 
 def page_text(path: Path) -> str:
-    """Read the same parts of the rendered page that Pagefind can search."""
+    """Extract the searchable text from the rendered page."""
     page = html.fromstring(path.read_text(encoding="utf-8"))
     for node in page.xpath(
         "//*[@data-pagefind-ignore]|//style|//script|//template|//noscript"

@@ -2,13 +2,14 @@
 {% from "components.html" import link %}
 
 {% block content -%}
-<h1>Search the archive</h1>
-<p>{{ link("/lookup", "Find an article by its old URL") }}</p>
-<form id="search" role="search" action="{{ path }}"{% if has_local_transcripts %} data-media-search{% endif %}>
+<div class="search-heading">
+  <h1>Search the archive</h1>
+  {{ link("/lookup", "Find an article by its old URL") }}
+</div>
 <div class="search-options">
   <div>
     <label for="search-scope">Search in</label>
-    <select id="search-scope" name="scope">
+    <select id="search-scope" name="scope" form="search">
       <option value="text" selected>Full text</option>
       {% if has_transcripts %}<option value="article">Page text</option>{% endif %}
       <option value="titles">Page titles</option>
@@ -22,19 +23,17 @@
     <label for="search-language">Language</label>
     <select id="search-language">
       {% for language, href in search_pages.items() -%}
-      <option value="{{ language }}" data-path="{{ href }}"{% if language == lang %} selected{% endif %}>{{ language | upper }}</option>
+      <option value="{{ language }}" data-path="{{ href }}"{% if language in transcript_only_languages %} data-transcripts-only{% endif %}{% if language == lang %} selected{% endif %}>{{ language | upper }}</option>
       {% endfor -%}
     </select>
   </div>
+  <button type="button" id="filter-toggle" aria-controls="search-filters" aria-expanded="false" hidden>Filters</button>
 </div>
-<label for="query">Search terms</label>
-<div class="search-input"><input type="search" id="query" name="q">
-<button type="submit">Search</button></div>
 <fieldset id="search-filters" hidden>
   <legend>Filter results</legend>
   {% for name, label, options in filter_options -%}
   <label for="search-{{ name }}">{{ label }}
-    <select id="search-{{ name }}" name="{{ name }}">
+    <select id="search-{{ name }}" name="{{ name }}" form="search">
       <option value="">All</option>
       {% for value, text, scopes, aliases in options -%}
       <option value="{{ value }}" data-scopes="{{ scopes }}"{% if aliases %} data-aliases="{{ aliases|sort|join(' ') }}"{% endif %}>{{ text }}</option>
@@ -43,7 +42,16 @@
   </label>
   {% endfor -%}
 </fieldset>
-</form>
+<details class="search-tips">
+  <summary>How to search</summary>
+  <p>Put a phrase in quotes, as in <a href="?q=%22Black+Lotus%22">"Black Lotus"</a>. Add a field to narrow your search.</p>
+  <ul>
+    <li><a href="?q=author%3A%22Mark+Rosewater%22+year%3A2002">author:"Mark Rosewater" year:2002</a> finds Mark’s articles from 2002.</li>
+    <li><a href="?q=title%3A%2F%5ETribal%2Fi">title:/^Tribal/i</a> finds titles that start with “Tribal”. The <code>i</code> ignores case.</li>
+    <li><a href="?q=body%3A%22vanguard%22">body:"vanguard"</a> finds the word “vanguard”. The regular expression <a href="?q=body%3A%2Fvanguard%2Fi">body:/vanguard/i</a> also finds “vanguards” and “Vanguard16”.</li>
+  </ul>
+  <p>Other fields include <code>column:</code>, <code>date:</code>, <code>kind:</code>, <code>event:</code>, <code>url:</code> and <code>fulltext:</code>. Use <code>lang:any</code> to search all languages.</p>
+</details>
 <div class="search-results-toolbar">
   <p id="search-status" role="status"></p>
   <label class="search-results-sort" for="search-sort" hidden>
@@ -57,6 +65,7 @@
     </select>
   </label>
 </div>
-<ol id="search-results" class="records" aria-label="Search results"></ol>
+<ol id="search-results" class="records" aria-label="Search results" data-endpoint="{{ config.site.search_origin }}/v1/search"></ol>
+<button type="button" id="search-more" hidden>Show more results</button>
 <noscript><p>Enable JavaScript to search the archive.</p></noscript>
 {% endblock %}
