@@ -133,7 +133,7 @@ Paul Cheon, 2-1
 
 Pairings
 
-[15](/fr/articles/event-coverage/2007/02-25-round-15-pairings) [14](/fr/articles/event-coverage/2007/02-25-round-14-pairings) [9](/en/articles/event-coverage/2007/02-24-round-9-pairings) [6](/en/articles/event-coverage/2007/02-24-round-6-pairings) [3](/en/articles/event-coverage/2007/02-24-round-3-pairings)
+[15](/en/articles/event-coverage/2007/02-25-round-15-pairings) [14](/en/articles/event-coverage/2007/02-25-round-14-pairings) [9](/en/articles/event-coverage/2007/02-24-round-9-pairings) [6](/en/articles/event-coverage/2007/02-24-round-6-pairings) [3](/en/articles/event-coverage/2007/02-24-round-3-pairings)
 
 Results
 

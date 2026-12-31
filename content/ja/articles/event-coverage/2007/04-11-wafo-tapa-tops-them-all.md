@@ -245,7 +245,7 @@ Kazuya Mitamura, 3-2
 
     *by Naoki Shimizu*
 
-*   [Info](/jav/articles/event-coverage/2007/04-20-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2007/04-20-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -297,7 +297,7 @@ Kazuya Mitamura, 3-2
 
     *by Keita Mori*
 
-*   [Info](/jav/articles/event-coverage/2007/04-19-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2007/04-19-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -313,11 +313,11 @@ Kazuya Mitamura, 3-2
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Guillaume Wafo-Tapa</b> [FRA]</td>&#10;			<td>$40,000</td>&#10;		</tr><tr><td>2. <b>Kazuya Mitamura</b> [JPN]</td>&#10;			<td>$22,000</td>&#10;		</tr><tr><td>3. <b>Mark Herberholz</b> [USA]</td>&#10;			<td>$15,000</td>&#10;		</tr><tr><td>4. <b>Tomoharu Saito</b> [JPN]</td>&#10;			<td>$14,000</td>&#10;		</tr><tr><td>5. <b>Paulo Carvalho</b> [PRT]</td>&#10;			<td>$11,500</td>&#10;		</tr><tr><td>6. <b>Raphael Levy</b> [FRA]</td>&#10;			<td>$11,000</td>&#10;		</tr><tr><td>7. <b>Masashi Oiso</b> [JPN]</td>&#10;			<td>$10,500</td>&#10;		</tr><tr><td>8. <b>Sebastian Thaler</b> [DEU]</td>&#10;			<td>$10,000</td>&#10;		</tr></tbody></table>
 
-[最終](/jav/articles/event-coverage/2007/04-22-final-standings)
+[最終](/en/articles/event-coverage/2007/04-22-final-standings)
 
 組合
 
-[16](/en/articles/event-coverage/2007/04-21-round-16-pairings) [15](/en/articles/event-coverage/2007/04-21-round-15-pairings) [14](/en/articles/event-coverage/2007/04-21-round-14-pairings) [13](/en/articles/event-coverage/2007/04-20-round-13-pairings) [12](/en/articles/event-coverage/2007/04-20-round-12-pairings) [11](/en/articles/event-coverage/2007/04-20-round-11-pairings) [10](/en/articles/event-coverage/2007/04-20-round-10-pairings) [9](/en/articles/event-coverage/2007/04-20-round-9-pairings) [8](https://web.archive.org/web/20161222034917/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2007-04-20) [7](/en/articles/event-coverage/2007/04-20-round-7-pairings) [6](/en/articles/event-coverage/2007/04-20-round-6-pairings) [5](/ind/articles/event-coverage/2007/04-19-round-5-pairings) [4](https://web.archive.org/web/20161222033920/http://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19) [3](https://web.archive.org/web/20161222034848/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2007-04-19) [2](https://web.archive.org/web/20161222034833/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2007-04-19) [1](/ind/articles/event-coverage/2007/04-19-round-1-pairings)
+[16](/en/articles/event-coverage/2007/04-21-round-16-pairings) [15](/en/articles/event-coverage/2007/04-21-round-15-pairings) [14](/en/articles/event-coverage/2007/04-21-round-14-pairings) [13](/en/articles/event-coverage/2007/04-20-round-13-pairings) [12](/en/articles/event-coverage/2007/04-20-round-12-pairings) [11](/en/articles/event-coverage/2007/04-20-round-11-pairings) [10](/en/articles/event-coverage/2007/04-20-round-10-pairings) [9](/en/articles/event-coverage/2007/04-20-round-9-pairings) [8](https://web.archive.org/web/20161222034917/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2007-04-20) [7](/en/articles/event-coverage/2007/04-20-round-7-pairings) [6](/en/articles/event-coverage/2007/04-20-round-6-pairings) [5](/en/articles/event-coverage/2007/04-19-round-5-pairings) [4](https://web.archive.org/web/20161222033920/http://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19) [3](https://web.archive.org/web/20161222034848/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2007-04-19) [2](https://web.archive.org/web/20161222034833/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2007-04-19) [1](/en/articles/event-coverage/2007/04-19-round-1-pairings)
 
 結果
 
@@ -325,4 +325,4 @@ Kazuya Mitamura, 3-2
 
 順位
 
-[16](/ind/articles/event-coverage/2007/04-21-round-16-standings) [15](/ind/articles/event-coverage/2007/04-21-round-15-standings) [14](/ind/articles/event-coverage/2007/04-21-round-14-standings) [13](/ind/articles/event-coverage/2007/04-21-round-13-standings) [12](/ind/articles/event-coverage/2007/04-20-round-12-standings) [11](/ind/articles/event-coverage/2007/04-20-round-11-standings) [10](/ind/articles/event-coverage/2007/04-20-round-10-standings) [9](/ind/articles/event-coverage/2007/04-20-round-9-standings) [8](/ind/articles/event-coverage/2007/04-20-round-8-standings) [7](/ind/articles/event-coverage/2007/04-20-round-7-standings) [6](/ind/articles/event-coverage/2007/04-20-round-6-standings) [5](/ind/articles/event-coverage/2007/04-20-round-5-standings) [4](/ind/articles/event-coverage/2007/04-19-round-4-standings) [3](/ind/articles/event-coverage/2007/04-19-round-3-standings) [2](/ind/articles/event-coverage/2007/04-19-round-2-standings) [1](/ind/articles/event-coverage/2007/04-19-round-1-standings)
+[16](/en/articles/event-coverage/2007/04-21-round-16-standings) [15](/en/articles/event-coverage/2007/04-21-round-15-standings) [14](/en/articles/event-coverage/2007/04-21-round-14-standings) [13](/en/articles/event-coverage/2007/04-21-round-13-standings) [12](/en/articles/event-coverage/2007/04-20-round-12-standings) [11](/en/articles/event-coverage/2007/04-20-round-11-standings) [10](/en/articles/event-coverage/2007/04-20-round-10-standings) [9](/en/articles/event-coverage/2007/04-20-round-9-standings) [8](/en/articles/event-coverage/2007/04-20-round-8-standings) [7](/en/articles/event-coverage/2007/04-20-round-7-standings) [6](/en/articles/event-coverage/2007/04-20-round-6-standings) [5](/en/articles/event-coverage/2007/04-20-round-5-standings) [4](/en/articles/event-coverage/2007/04-19-round-4-standings) [3](/en/articles/event-coverage/2007/04-19-round-3-standings) [2](/en/articles/event-coverage/2007/04-19-round-2-standings) [1](/en/articles/event-coverage/2007/04-19-round-1-standings)

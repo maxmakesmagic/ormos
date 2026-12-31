@@ -71,7 +71,7 @@ Let the Sealed Deck building and drafting begin! The latest Pro Tour Qualifier S
 
 *   **Pro Tour-Paris Qualifier Season (Scars of Mirrodin Booster Draft)**
     *   [All](https://web.archive.org/web/20101007000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Roanoke](/dan/articles/event-coverage/2010/10-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Roanoke](/en/articles/event-coverage/2010/10-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
 
 *   **Standard on Magic Online**
     *   [9/28/2010 (Event #1624232)](https://web.archive.org/web/20101007000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1624232)

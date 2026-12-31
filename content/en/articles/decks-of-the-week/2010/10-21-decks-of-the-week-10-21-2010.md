@@ -59,8 +59,8 @@ Find a qualifier near you and get your invitation to Pro Tour–Paris and the fi
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101021000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
     *   [Chicago, Illinois](/en/articles/event-coverage/2010/10-20-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Montreal, Quebec](/dan/articles/event-coverage/2010/10-20-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
-    *   [Sacramento, California](/dan/articles/event-coverage/2010/10-20-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Montreal, Quebec](/en/articles/event-coverage/2010/10-20-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
+    *   [Sacramento, California](/en/articles/event-coverage/2010/10-20-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
 
 *   **Standard on Magic Online**
     *   [10/12/2010 (Event #1657117)](https://web.archive.org/web/20101021000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1657117)

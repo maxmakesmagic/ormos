@@ -78,7 +78,7 @@ With the win, the Community team earned a free *Mirrodin* Block draft set to eve
     [Wednesday](/en/articles/event-coverage/2010/06-09-magic-online-community-cup-wednesday): *Mirrodin* draft action, touring Seattle, Community blogs, and more!
 *   *by Event Coverage Staff*
 
-    [Deck Lists](/dan/articles/event-coverage/2010/06-11-magic-online-community-cup-mirrodin-booster-draft-deck-lists): *Mirrodin* Booster Draft
+    [Deck Lists](/en/articles/event-coverage/2010/06-11-magic-online-community-cup-mirrodin-booster-draft-deck-lists): *Mirrodin* Booster Draft
 *   *by Joseph Hil
     [Profiles](/en/articles/feature/2010/06-02-2010-community-cup-wizards-of-the-coast-team-announced): Wizards Participants*
 

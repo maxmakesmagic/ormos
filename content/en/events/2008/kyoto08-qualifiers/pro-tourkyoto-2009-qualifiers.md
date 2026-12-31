@@ -59,8 +59,8 @@ render_recovery:
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Play the Game, See the World</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [North America](/en/events/2008/kyoto08-northamerica/pro-tour-kyoto-2009-qualifiers)
-*   [Latin America](/es/events/2008/kyoto08-latinamerica/pro-tour-kyoto-2009-qualifiers)
-*   [Europe](/es/events/2008/kyoto08-europe/pro-tour-kyoto-2009-qualifiers)
+*   [Latin America](/en/events/2008/kyoto08-latinamerica/pro-tour-kyoto-2009-qualifiers)
+*   [Europe](/en/events/2008/kyoto08-europe/pro-tour-kyoto-2009-qualifiers)
 *   [Great Britain & Ireland](/en/events/2009/kyoto08-uk/pro-tour-kyoto-2009-qualifiers)
 *   [Asia](https://web.archive.org/web/20090604061008/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto08-asia)
 *   [Japan](https://web.archive.org/web/20090604061010/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto08-japan)

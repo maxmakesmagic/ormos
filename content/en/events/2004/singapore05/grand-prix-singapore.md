@@ -129,7 +129,7 @@ www.suntecsingapore.com
 
 ### SIDE EVENTS
 
-*   **Grand Prix-Singapore Trials** ([Full List of Trials](/jav/events/2004/singapore05/grand-prix-singapore-trials))
+*   **Grand Prix-Singapore Trials** ([Full List of Trials](/en/events/2004/singapore05/grand-prix-singapore-trials))
     **Friday, March 18:** Trials start at 12:00 P.M., 2:00 P.M., 4:00 P.M., and 6:00 P.M. Registration closes 15 minutes prior to each Trial. Maximum 32 players per Trial, single-elimination. The top finisher receives a third-round bye at Grand Prix–Singapore and one display of *Betrayers of Kamigawa*TM boosters. The format is *Extended*. Cost: S$15
 *   **Pro Tour– Philadelphia Qualifier**
      **Sunday, March 20:** Registration closes at 9:15 A.M.; play begins at 9:30 A.M. The top finisher receives US$375 and an invitation to Pro Tour– Philadelphia. The format is *Extended*. Cost: S$20

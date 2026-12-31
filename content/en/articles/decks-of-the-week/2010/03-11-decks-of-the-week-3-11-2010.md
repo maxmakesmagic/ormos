@@ -72,7 +72,7 @@ Were you one of thousands of **Magic** players participating in *Worldwake* Game
 *   ***Worldwake* Game Day (Standard)**
 
 *   [All](https://web.archive.org/web/20100311000000/https://magic.wizards.com/en/events/coverage/worldwake-game-day)
-*   [Tucson, Arizona](/nob/articles/event-coverage/2010/03-09-worldwake-game-day-amazing-discoveries-tucson-arizona): Amazing Discoveries
+*   [Tucson, Arizona](/en/articles/event-coverage/2010/03-09-worldwake-game-day-amazing-discoveries-tucson-arizona): Amazing Discoveries
 *   [Berkeley, California](/en/articles/event-coverage/2010/03-09-worldwake-game-day-games-of-berkeley-berkeley-california): Games of Berkeley
 *   [Greenwood, Indiana](/en/articles/event-coverage/2010/03-08-worldwake-game-day-gamerz-greenwood-indiana): Gamerz
 *   [Bloomington, Illinois](/en/articles/event-coverage/2010/03-08-worldwake-game-day-gryfalias-aerie-bloomington-illinois): Gryfalia's Aerie
@@ -85,13 +85,13 @@ Were you one of thousands of **Magic** players participating in *Worldwake* Game
 *   [Virginia Beach, Virginia](/en/articles/event-coverage/2010/03-08-worldwake-game-day-comic-chest-virginia-beach-virginia): Comic Chest
 *   [Toronto, Ontario](/en/articles/event-coverage/2010/03-10-worldwake-game-day-401-games-toronto-ontario): 401 Games
 *   [Montreal, Quebec](/en/articles/event-coverage/2010/03-08-worldwake-game-day-hotel-y-montreal-quebec): Hotel Y
-*   [Wien, Austria](/nob/articles/event-coverage/2010/03-08-worldwake-game-day-spielraum-wien-austria): SpielRaum Wien
-*   [Lyon, France](/dan/articles/event-coverage/2010/03-08-worldwake-game-day-trollune-lyon-france): Trollune
+*   [Wien, Austria](/en/articles/event-coverage/2010/03-08-worldwake-game-day-spielraum-wien-austria): SpielRaum Wien
+*   [Lyon, France](/en/articles/event-coverage/2010/03-08-worldwake-game-day-trollune-lyon-france): Trollune
 *   [Athens, Greece](/en/articles/event-coverage/2010/03-08-worldwake-game-day-kaissa-amarousiou-athens-greece): Kaissa Amarousiou
 *   [Utrecht, Netherlands](/en/articles/event-coverage/2010/03-10-worldwake-game-day-the-joker-utrecht-netherlands): The Joker
 *   [Lodz, Poland](/en/articles/event-coverage/2010/03-08-worldwake-game-day-gamelord-lodz-poland): GameLord
 *   [Moscow, Russian Federation](/en/articles/event-coverage/2010/03-09-worldwake-game-day-white-unicorn-moscow-russian-federation): White Unicorn
-*   [Jaen, Spain](/dan/articles/event-coverage/2010/03-08-worldwake-game-day-club-millennium-jaen-spain): Club Millennium
+*   [Jaen, Spain](/en/articles/event-coverage/2010/03-08-worldwake-game-day-club-millennium-jaen-spain): Club Millennium
 *   [London, England](/en/articles/event-coverage/2010/03-08-worldwake-game-day-the-games-club-london-england): The Games Club
 *   [Tokyo, Japan](/en/articles/event-coverage/2010/03-10-worldwake-game-day-tokyo-multimedia-college-tokyo-japan): Tokyo Multimedia College
 *   [Kuala Lumpur, Malaysia](/en/articles/event-coverage/2010/03-09-worldwake-game-day-century-comic-enterprise-kuala-lumpur-malaysia): Century Comic Enterprise
@@ -100,7 +100,7 @@ Were you one of thousands of **Magic** players participating in *Worldwake* Game
 *   [Malate, Manila, Philippines](/en/articles/event-coverage/2010/03-09-worldwake-game-day-ongkecos-hobby-shop-malate-manila-philippines-2): Ongkeco's Hobby Shop (2)
 *   [Quezon City, Philippines](/en/articles/event-coverage/2010/03-08-worldwake-game-day-neutral-grounds-robinsons-galleria-quezon-city-philippines): Neutral Grounds Robinsons Galleria
 *   [Buenos Aires, Argentina](/en/articles/event-coverage/2010/03-10-worldwake-game-day-dima-game-buenos-aires-argentina): Dima Game
-*   [San Pedro San Jose, Costa Rica](/nob/articles/event-coverage/2010/03-10-worldwake-game-day-avalon-game-arena-san-pedro-san-jose-costa-rica): Avalon Game Arena
+*   [San Pedro San Jose, Costa Rica](/en/articles/event-coverage/2010/03-10-worldwake-game-day-avalon-game-arena-san-pedro-san-jose-costa-rica): Avalon Game Arena
 
 *   **Pro Tour–San Juan Qualifier (Extended)**
 

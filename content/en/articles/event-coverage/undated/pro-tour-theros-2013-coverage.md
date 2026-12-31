@@ -1153,7 +1153,7 @@ Kamiel Cornelissen
 
 ## Pairings, Results, and Standings
 
-[FINAL STANDINGS](/it/events/2013/ptthe/pro-tour-theros-final-standings) 
+[FINAL STANDINGS](/en/events/2013/ptthe/pro-tour-theros-final-standings) 
 
 PAIRINGS
 

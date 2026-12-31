@@ -155,7 +155,7 @@ Harada, Satoshi, 2-0
 
     *by Brian David-Marshall*
 
-*   [Draft 1](/tgl/articles/event-coverage/2003/11-08-draft-1-pods): Pods
+*   [Draft 1](/en/articles/event-coverage/2003/11-08-draft-1-pods): Pods
 
     *by Sideboard Staff*
 
@@ -211,7 +211,7 @@ Harada, Satoshi, 2-0
 
     *by Sideboard Staff*
 
-*   [Info](/tgl/articles/event-coverage/2003/11-07-player-list): Player List
+*   [Info](/en/articles/event-coverage/2003/11-07-player-list): Player List
 
     *by Sideboard Staff*
 
@@ -231,7 +231,7 @@ Results
 
 [14](/en/articles/event-coverage/2003/11-09-round-14-results) [13](/en/articles/event-coverage/2003/11-09-round-13-results) [12](/en/articles/event-coverage/2003/11-08-round-12-results) [11](https://web.archive.org/web/20200803152314/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2003-11-08) [10](/en/articles/event-coverage/2003/11-08-round-10-results) [9](/en/articles/event-coverage/2003/11-08-round-9-results)
 
-[8](https://web.archive.org/web/20211021000028/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2003-11-08) [7](/tgl/articles/event-coverage/2003/11-08-round-7-results) [6](/sna/articles/event-coverage/2003/11-08-round-6-results) [5](/sna/articles/event-coverage/2003/11-08-round-5-results) [4](/tgl/articles/event-coverage/2003/11-07-round-4-results) [3](https://web.archive.org/web/20200803152314/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2003-11-07) [2](https://web.archive.org/web/20171031031713/https://magic.wizards.com/en/node/786536) [1](https://web.archive.org/web/20171030183926/https://magic.wizards.com/en/node/786506)
+[8](https://web.archive.org/web/20211021000028/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2003-11-08) [7](/en/articles/event-coverage/2003/11-08-round-7-results) [6](/en/articles/event-coverage/2003/11-08-round-6-results) [5](/en/articles/event-coverage/2003/11-08-round-5-results) [4](/en/articles/event-coverage/2003/11-07-round-4-results) [3](https://web.archive.org/web/20200803152314/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2003-11-07) [2](https://web.archive.org/web/20171031031713/https://magic.wizards.com/en/node/786536) [1](https://web.archive.org/web/20171030183926/https://magic.wizards.com/en/node/786506)
 
 Standings
 

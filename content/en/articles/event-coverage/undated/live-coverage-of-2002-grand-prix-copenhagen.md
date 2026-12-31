@@ -53,7 +53,7 @@ In the end the draft got turned on its head as Maher and Krause found themselves
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Bob Maher, Jr.</b> (USA)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Jens Krause</b> (Germany)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Kai Budde</b> (Germany)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Fredrik Boberg</b> (Sweden)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Dirk Baberowski</b> (Germany)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Jens Thorén</b> (Sweden)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>David Linder</b> (Sweden)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Florent Jeudon</b> (France)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/nob/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-final-standings) for complete final standings)
 
  
 
@@ -155,7 +155,7 @@ Jens Krause, 2-0
 
     *by Stan van der Velden*
 
-*   [Danish-Language Coverage](/nob/articles/event-coverage/2002/10-13-runde-14-peter-laier-mod-nicolai-herzog): Runde 14: Peter Laier mod Nicolai Herzog
+*   [Danish-Language Coverage](/dan/articles/event-coverage/2002/10-13-runde-14-peter-laier-mod-nicolai-herzog): Runde 14: Peter Laier mod Nicolai Herzog
 
     *af Jörn Hajek*
 
@@ -191,7 +191,7 @@ Jens Krause, 2-0
 
     *by Wessel Oomens and Stan van der Velden*
 
-*   [Info](/nob/articles/event-coverage/2002/10-13-draft-2-pods): Draft 2 Pods
+*   [Info](/en/articles/event-coverage/2002/10-13-draft-2-pods): Draft 2 Pods
 
     *by Sideboard Staff*
 
@@ -215,7 +215,7 @@ Jens Krause, 2-0
 
     *by Olivier Ruel*
 
-*   [Info](/nob/articles/event-coverage/2002/10-13-draft-1-pods): Draft 1 Pods
+*   [Info](/en/articles/event-coverage/2002/10-13-draft-1-pods): Draft 1 Pods
 
     *by Sideboard Staff*
 
@@ -271,7 +271,7 @@ Jens Krause, 2-0
 
     *by Sideboard Staff*
 
-*   [Info](/de/articles/event-coverage/2002/10-12-2002-grand-prix-copenhagen-player-list): Player List
+*   [Info](/en/articles/event-coverage/2002/10-12-2002-grand-prix-copenhagen-player-list): Player List
 
     *by Sideboard Staff*
 

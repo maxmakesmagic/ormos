@@ -35313,4 +35313,4 @@ Decklists typed by Ben Bleiweiss
 
 * * *
 
-[Home](/lat/events/2002/champs2002decks/2002-champs-decklists-3)
+[Home](/en/events/2002/champs2002decks/2002-champs-decklists-3-2)

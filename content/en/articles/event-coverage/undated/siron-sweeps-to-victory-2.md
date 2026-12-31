@@ -209,7 +209,7 @@ Tsuyoshi Fujita, 3-0
 
     *by Ted Knutson*
 
-*   [Round 13](/it/articles/event-coverage/2005/07-09-round-13-pods): Pods
+*   [Round 13](/en/articles/event-coverage/2005/07-09-round-13-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -245,7 +245,7 @@ Tsuyoshi Fujita, 3-0
 
     *by Scott Johns*
 
-*   [Round 10](/it/articles/event-coverage/2005/07-09-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2005/07-09-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -287,7 +287,7 @@ Tsuyoshi Fujita, 3-0
 
     *by Paul Sottosanti*
 
-*   [Round 7](/it/articles/event-coverage/2005/07-08-round-7-pods): Pods
+*   [Round 7](/en/articles/event-coverage/2005/07-08-round-7-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -319,7 +319,7 @@ Tsuyoshi Fujita, 3-0
 
     *by Tim Willoughby*
 
-*   [Round 4](/it/articles/event-coverage/2005/07-08-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2005/07-08-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -346,7 +346,7 @@ Tsuyoshi Fujita, 3-0
 
     *by Tim Willoughby*
 
-*   [Round 1](/it/articles/event-coverage/2005/07-08-round-1-pods): Pods
+*   [Round 1](/en/articles/event-coverage/2005/07-08-round-1-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -354,7 +354,7 @@ Tsuyoshi Fujita, 3-0
 
     *by Brian David-Marshall*
 
-*   [Info](/it/articles/event-coverage/2005/07-08-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/07-08-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -372,22 +372,22 @@ Tsuyoshi Fujita, 3-0
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2005/07-10-final-standings)
+[Final](/en/articles/event-coverage/2005/07-10-final-standings)
 
 Pairings
 
 [15](/en/articles/event-coverage/2005/07-09-round-15-pairings) [14](/en/articles/event-coverage/2005/07-09-round-14-pairings) [13](/en/articles/event-coverage/2005/07-09-round-13-pairings) [12](/en/articles/event-coverage/2005/07-09-round-12-pairings) [11](/en/articles/event-coverage/2005/07-09-round-11-pairings) [10](/en/articles/event-coverage/2005/07-09-round-10-pairings) [9](/en/articles/event-coverage/2005/07-09-round-9-pairings) [8](/en/articles/event-coverage/2005/07-09-round-8-pairings)
 
-[7](/en/articles/event-coverage/2005/07-08-round-7-pairings) [6](/it/articles/event-coverage/2005/07-08-round-6-pairings) [5](/it/articles/event-coverage/2005/07-08-round-5-pairings) [4](/it/articles/event-coverage/2005/07-08-round-4-pairings) [3](/it/articles/event-coverage/2005/07-08-round-3-pairings) [2](https://web.archive.org/web/20221002034749/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2005-07-08) [1](/it/articles/event-coverage/2005/07-08-round-1-pairings)
+[7](/en/articles/event-coverage/2005/07-08-round-7-pairings) [6](/en/articles/event-coverage/2005/07-08-round-6-pairings) [5](/en/articles/event-coverage/2005/07-08-round-5-pairings) [4](/en/articles/event-coverage/2005/07-08-round-4-pairings) [3](/en/articles/event-coverage/2005/07-08-round-3-pairings) [2](https://web.archive.org/web/20221002034749/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2005-07-08) [1](/en/articles/event-coverage/2005/07-08-round-1-pairings)
 
 Results
 
 [15](/en/articles/event-coverage/2005/07-09-round-15-results) [14](/en/articles/event-coverage/2005/07-09-round-14-results) [13](/en/articles/event-coverage/2005/07-09-round-13-results) [12](/en/articles/event-coverage/2005/07-09-round-12-results) [11](/en/articles/event-coverage/2005/07-09-round-11-results) [10](/en/articles/event-coverage/2005/07-09-round-10-results) [9](/en/articles/event-coverage/2005/07-09-round-9-results) [8](/en/articles/event-coverage/2005/07-09-round-8-results)
 
-[7](/en/articles/event-coverage/2005/07-08-round-7-results) [6](/it/articles/event-coverage/2005/07-08-round-6-results) [5](/it/articles/event-coverage/2005/07-08-round-5-results) [4](/it/articles/event-coverage/2005/07-08-round-4-results) [3](/it/articles/event-coverage/2005/07-08-round-3-results) [2](/it/articles/event-coverage/2005/07-08-round-2-results) [1](/it/articles/event-coverage/2005/07-08-round-1-results)
+[7](/en/articles/event-coverage/2005/07-08-round-7-results) [6](/en/articles/event-coverage/2005/07-08-round-6-results) [5](/en/articles/event-coverage/2005/07-08-round-5-results) [4](/en/articles/event-coverage/2005/07-08-round-4-results) [3](/en/articles/event-coverage/2005/07-08-round-3-results) [2](/en/articles/event-coverage/2005/07-08-round-2-results) [1](/en/articles/event-coverage/2005/07-08-round-1-results)
 
 Standings
 
-[15](/it/articles/event-coverage/2005/07-09-round-15-standings) [14](/it/articles/event-coverage/2005/07-09-round-14-standings) [13](/it/articles/event-coverage/2005/07-09-round-13-standings) [12](/it/articles/event-coverage/2005/07-09-round-12-standings) [11](/it/articles/event-coverage/2005/07-09-round-11-standings) [10](/it/articles/event-coverage/2005/07-09-round-10-standings) [9](/it/articles/event-coverage/2005/07-09-round-9-standings) [8](/it/articles/event-coverage/2005/07-09-round-8-standings)
+[15](/en/articles/event-coverage/2005/07-09-round-15-standings) [14](/en/articles/event-coverage/2005/07-09-round-14-standings) [13](/en/articles/event-coverage/2005/07-09-round-13-standings) [12](/en/articles/event-coverage/2005/07-09-round-12-standings) [11](/en/articles/event-coverage/2005/07-09-round-11-standings) [10](/en/articles/event-coverage/2005/07-09-round-10-standings) [9](/en/articles/event-coverage/2005/07-09-round-9-standings) [8](/en/articles/event-coverage/2005/07-09-round-8-standings)
 
-[7](/it/articles/event-coverage/2005/07-08-round-7-standings) [6](/it/articles/event-coverage/2005/07-08-round-6-standings) [5](/it/articles/event-coverage/2005/07-08-round-5-standings) [4](/it/articles/event-coverage/2005/07-08-round-4-standings) [3](/it/articles/event-coverage/2005/07-08-round-3-standings) [2](/it/articles/event-coverage/2005/07-08-round-2-standings) [1](/it/articles/event-coverage/2005/07-08-round-1-standings)
+[7](/en/articles/event-coverage/2005/07-08-round-7-standings) [6](/en/articles/event-coverage/2005/07-08-round-6-standings) [5](/en/articles/event-coverage/2005/07-08-round-5-standings) [4](/en/articles/event-coverage/2005/07-08-round-4-standings) [3](/en/articles/event-coverage/2005/07-08-round-3-standings) [2](/en/articles/event-coverage/2005/07-08-round-2-standings) [1](/en/articles/event-coverage/2005/07-08-round-1-standings)

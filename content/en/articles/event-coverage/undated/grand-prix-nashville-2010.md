@@ -85,15 +85,15 @@ As Gerry Thompson shambled by Ari Lax he loudly grumbled, "DINOSAUURSS." Lax lau
 
 [Learn More](/en/articles/event-coverage/2010/11-20-semifinals-dinnosaauurrss-ari-lax-vs-gerard-fabiano)
 
-[Article](/fr/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010)
+[Article](/en/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010)
 
 November 20 2010 
 
-[Top 8 Decklists of Grand Prix Nashville 2010](/fr/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010) [by Event Coverage Staff](/fr/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010)
+[Top 8 Decklists of Grand Prix Nashville 2010](/en/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010) [by Event Coverage Staff](/en/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010)
 
 Gerard Fabiano - Grand Prix Nashville 2010 - Top 8 ...
 
-[Learn More](/fr/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010)
+[Learn More](/en/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010)
 
 [Nov 20 2010 
 

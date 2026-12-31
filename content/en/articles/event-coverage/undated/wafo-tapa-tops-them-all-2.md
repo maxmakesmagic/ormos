@@ -243,7 +243,7 @@ Kazuya Mitamura, 3-2
     [Feature](/en/articles/event-coverage/2007/04-20-feature-the-top-43): The Top 43
 *   *by Event Coverage Staff*
 
-    [Info](/jav/articles/event-coverage/2007/04-20-day-2-player-list): Day 2 Player List
+    [Info](/en/articles/event-coverage/2007/04-20-day-2-player-list): Day 2 Player List
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/event-coverage/2007/04-20-day-2-country-breakdown): Day 2 Country Breakdown
@@ -303,7 +303,7 @@ Kazuya Mitamura, 3-2
 
 *   *by Event Coverage Staff*
 
-    [Info](/jav/articles/event-coverage/2007/04-19-day-1-player-list): Day 1 Player List
+    [Info](/en/articles/event-coverage/2007/04-19-day-1-player-list): Day 1 Player List
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/event-coverage/2007/04-19-day-1-country-breakdown): Day 1 Country Breakdown
@@ -317,13 +317,13 @@ Kazuya Mitamura, 3-2
 
 ## pairings, results, standings
 
-[Final](/jav/articles/event-coverage/2007/04-22-final-standings)
+[Final](/en/articles/event-coverage/2007/04-22-final-standings)
 
 Pairings
 
 [16](/en/articles/event-coverage/2007/04-21-round-16-pairings) [15](/en/articles/event-coverage/2007/04-21-round-15-pairings) [14](/en/articles/event-coverage/2007/04-21-round-14-pairings) [13](/en/articles/event-coverage/2007/04-20-round-13-pairings) [12](/en/articles/event-coverage/2007/04-20-round-12-pairings) [11](/en/articles/event-coverage/2007/04-20-round-11-pairings) [10](/en/articles/event-coverage/2007/04-20-round-10-pairings) [9](/en/articles/event-coverage/2007/04-20-round-9-pairings)
 
-[8](https://web.archive.org/web/20220818011422/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2007-04-20) [7](/en/articles/event-coverage/2007/04-20-round-7-pairings) [6](/en/articles/event-coverage/2007/04-20-round-6-pairings) [5](/ind/articles/event-coverage/2007/04-19-round-5-pairings) [4](https://web.archive.org/web/20220516133333/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19) [3](https://web.archive.org/web/20220809071842/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2007-04-19) [2](https://web.archive.org/web/20220807224155/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2007-04-19) [1](/ind/articles/event-coverage/2007/04-19-round-1-pairings)
+[8](https://web.archive.org/web/20220818011422/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2007-04-20) [7](/en/articles/event-coverage/2007/04-20-round-7-pairings) [6](/en/articles/event-coverage/2007/04-20-round-6-pairings) [5](/en/articles/event-coverage/2007/04-19-round-5-pairings) [4](https://web.archive.org/web/20220516133333/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19) [3](https://web.archive.org/web/20220809071842/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2007-04-19) [2](https://web.archive.org/web/20220807224155/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2007-04-19) [1](/en/articles/event-coverage/2007/04-19-round-1-pairings)
 
 Results
 
@@ -333,6 +333,6 @@ Results
 
 Standings
 
-[16](/ind/articles/event-coverage/2007/04-21-round-16-standings) [15](/ind/articles/event-coverage/2007/04-21-round-15-standings) [14](/ind/articles/event-coverage/2007/04-21-round-14-standings) [13](/ind/articles/event-coverage/2007/04-21-round-13-standings) [12](/ind/articles/event-coverage/2007/04-20-round-12-standings) [11](/ind/articles/event-coverage/2007/04-20-round-11-standings) [10](/ind/articles/event-coverage/2007/04-20-round-10-standings) [9](/ind/articles/event-coverage/2007/04-20-round-9-standings)
+[16](/en/articles/event-coverage/2007/04-21-round-16-standings) [15](/en/articles/event-coverage/2007/04-21-round-15-standings) [14](/en/articles/event-coverage/2007/04-21-round-14-standings) [13](/en/articles/event-coverage/2007/04-21-round-13-standings) [12](/en/articles/event-coverage/2007/04-20-round-12-standings) [11](/en/articles/event-coverage/2007/04-20-round-11-standings) [10](/en/articles/event-coverage/2007/04-20-round-10-standings) [9](/en/articles/event-coverage/2007/04-20-round-9-standings)
 
-[8](/ind/articles/event-coverage/2007/04-20-round-8-standings) [7](/ind/articles/event-coverage/2007/04-20-round-7-standings) [6](/ind/articles/event-coverage/2007/04-20-round-6-standings) [5](/ind/articles/event-coverage/2007/04-20-round-5-standings) [4](/ind/articles/event-coverage/2007/04-19-round-4-standings) [3](/ind/articles/event-coverage/2007/04-19-round-3-standings) [2](/ind/articles/event-coverage/2007/04-19-round-2-standings) [1](/ind/articles/event-coverage/2007/04-19-round-1-standings)
+[8](/en/articles/event-coverage/2007/04-20-round-8-standings) [7](/en/articles/event-coverage/2007/04-20-round-7-standings) [6](/en/articles/event-coverage/2007/04-20-round-6-standings) [5](/en/articles/event-coverage/2007/04-20-round-5-standings) [4](/en/articles/event-coverage/2007/04-19-round-4-standings) [3](/en/articles/event-coverage/2007/04-19-round-3-standings) [2](/en/articles/event-coverage/2007/04-19-round-2-standings) [1](/en/articles/event-coverage/2007/04-19-round-1-standings)

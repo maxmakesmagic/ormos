@@ -247,7 +247,7 @@ Dive in to volumes of **Magic** history by reading in-depth coverage from past W
 *   [1998-99](https://web.archive.org/web/20100201000000/http://www.wizards.com/sideboard/article.asp?x=WORLDS99/welcome): Budde's First Steps of Success
 *   [1997-98](https://web.archive.org/web/20100201000000/http://www.wizards.com/sideboard/article.asp?x=WORLDS98/welcome): Selden, U.S. Dominate in Seattle
 *   [1996-97](https://web.archive.org/web/20100201000000/http://www.wizards.com/sideboard/article.asp?x=results/PTWORLDS97): Slemr Triumphant
-*   [1995-96](/de/events/2004/worlds96/final-standings): Chanpheng Crowned
+*   [1995-96](/en/events/2004/worlds96/final-standings): Chanpheng Crowned
 *   [1994](/en/articles/feature/2004/08-23-magics-first-world-championships): Magic's First World Championships
 
 ![](https://i.ormos.uk/fb/bf/fbbfccf8f68c8da74298bf9f17aa602fb39cdfc06314c523d535b33fd4326cdf.jpg)

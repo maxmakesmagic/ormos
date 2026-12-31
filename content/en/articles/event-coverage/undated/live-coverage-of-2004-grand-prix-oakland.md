@@ -215,7 +215,7 @@ David Humpherys, 2-0
 
     *by Brian David-Marshall*
 
-*   [Info](/it/articles/event-coverage/2004/02-07-round-1-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/02-07-round-1-player-list): Player List
 
     *by Sideboard Staff*
 

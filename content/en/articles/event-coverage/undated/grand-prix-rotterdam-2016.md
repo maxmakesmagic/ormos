@@ -658,27 +658,27 @@ Karsten / Vos / Melis
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/nl/events/2016/gprot16/final-standings)
+[FINAL STANDINGS](/en/events/2016/gprot16/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/en/events/2016/gprot16/round-1-pairings)  [2](/en/events/2016/gprot16/round-2-pairings)  [3](/en/events/2016/gprot16/round-3-pairings)  [4](/en/events/2016/gprot16/round-4-pairings)  [5](/en/events/2016/gprot16/round-5-pairings)  [6](/en/events/2016/gprot16/round-6-pairings)  [7](/en/events/2016/gprot16/round-7-pairings)  [8](/nob/events/2016/gprot16/round-8-pairings)  [9](/en/events/2016/gprot16/round-9-pairings) 
+DAY ONE:   [1](/en/events/2016/gprot16/round-1-pairings)  [2](/en/events/2016/gprot16/round-2-pairings)  [3](/en/events/2016/gprot16/round-3-pairings)  [4](/en/events/2016/gprot16/round-4-pairings)  [5](/en/events/2016/gprot16/round-5-pairings)  [6](/en/events/2016/gprot16/round-6-pairings)  [7](/en/events/2016/gprot16/round-7-pairings)  [8](/en/events/2016/gprot16/round-8-pairings)  [9](/en/events/2016/gprot16/round-9-pairings) 
 
-DAY TWO:   [10](https://web.archive.org/web/20211204180455/https://magic.wizards.com/en/events/coverage/gprot16/round-10-pairings-2016-11-13)  [11](/en/events/2016/gprot16/round-11-pairings)  [12](https://web.archive.org/web/20220929081259/https://magic.wizards.com/en/events/coverage/gprot16/round-12-pairings-2016-11-13)  [13](/en/events/2016/gprot16/round-13-pairings)  [14](/de/events/2016/gprot16/round-14-pairings) 
+DAY TWO:   [10](https://web.archive.org/web/20211204180455/https://magic.wizards.com/en/events/coverage/gprot16/round-10-pairings-2016-11-13)  [11](/en/events/2016/gprot16/round-11-pairings)  [12](https://web.archive.org/web/20220929081259/https://magic.wizards.com/en/events/coverage/gprot16/round-12-pairings-2016-11-13)  [13](/en/events/2016/gprot16/round-13-pairings)  [14](/en/events/2016/gprot16/round-14-pairings) 
 
 RESULTS
 
 DAY ONE:   [1](/en/events/2016/gprot16/round-1-results)  [2](/en/events/2016/gprot16/round-2-results)  [3](/en/events/2016/gprot16/round-3-results)  [4](/en/events/2016/gprot16/round-4-results)  [5](/en/events/2016/gprot16/round-5-results)  [6](/en/events/2016/gprot16/round-6-results)  [7](/en/events/2016/gprot16/round-7-results)  [8](/en/events/2016/gprot16/round-8-results)  [9](/en/events/2016/gprot16/round-9-results) 
 
-DAY TWO:   [10](/nob/events/2016/gprot16/round-10-results)  [11](/nob/events/2016/gprot16/round-11-results)  [12](/de/events/2016/gprot16/round-12-results)  [13](/de/events/2016/gprot16/round-13-results)  [14](/nob/events/2016/gprot16/round-14-results) 
+DAY TWO:   [10](/en/events/2016/gprot16/round-10-results)  [11](/en/events/2016/gprot16/round-11-results)  [12](/en/events/2016/gprot16/round-12-results)  [13](/en/events/2016/gprot16/round-13-results)  [14](/en/events/2016/gprot16/round-14-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/nl/events/2016/gprot16/round-1-standings)  [2](/nl/events/2016/gprot16/round-2-standings)  [3](/nl/events/2016/gprot16/round-3-standings)  [4](/nl/events/2016/gprot16/round-4-standings)  [5](/en/events/2016/gprot16/round-5-standings)  [6](/en/events/2016/gprot16/round-6-standings)  [7](/en/events/2016/gprot16/round-7-standings)  [8](/en/events/2016/gprot16/round-8-standings)  [9](/en/events/2016/gprot16/round-9-standings) 
+DAY ONE:   [1](/en/events/2016/gprot16/round-1-standings)  [2](/en/events/2016/gprot16/round-2-standings)  [3](/en/events/2016/gprot16/round-3-standings)  [4](/en/events/2016/gprot16/round-4-standings)  [5](/en/events/2016/gprot16/round-5-standings)  [6](/en/events/2016/gprot16/round-6-standings)  [7](/en/events/2016/gprot16/round-7-standings)  [8](/en/events/2016/gprot16/round-8-standings)  [9](/en/events/2016/gprot16/round-9-standings) 
 
-DAY TWO:   [10](/nl/events/2016/gprot16/round-10-standings)  [11](/nl/events/2016/gprot16/round-11-standings)  [12](/nl/events/2016/gprot16/round-12-standings)  [13](/nl/events/2016/gprot16/round-13-standings)  [14](/nl/events/2016/gprot16/round-14-standings) 
+DAY TWO:   [10](/en/events/2016/gprot16/round-10-standings)  [11](/en/events/2016/gprot16/round-11-standings)  [12](/en/events/2016/gprot16/round-12-standings)  [13](/en/events/2016/gprot16/round-13-standings)  [14](/en/events/2016/gprot16/round-14-standings) 
 
 ## SOCIAL MEDIA
 
@@ -740,13 +740,13 @@ Semifinals 1 Raphaël Lévy, Tomoharu Saito, and Jérémy Dezani Raphaël Lévy'
 
 After 14 rounds of Kaladesh Team Sealed, with a total of 699 other teams eliminated, only four remained in the running for the fame and the fortune, the title and the trophy. Find out more about...
 
-[](/nl/events/2016/gprot16/grand-prix-rotterdam-team-list) 
+[](/en/events/2016/gprot16/grand-prix-rotterdam-team-list) 
 
-[article GRAND PRIX ROTTERDAM 2016](/nl/events/2016/gprot16/grand-prix-rotterdam-team-list) November 13, 2016 
+[article GRAND PRIX ROTTERDAM 2016](/en/events/2016/gprot16/grand-prix-rotterdam-team-list) November 13, 2016 
 
-[Grand Prix Rotterdam Team List](/nl/events/2016/gprot16/grand-prix-rotterdam-team-list) 
+[Grand Prix Rotterdam Team List](/en/events/2016/gprot16/grand-prix-rotterdam-team-list) 
 
-[by Event Coverage Staff](/nl/events/2016/gprot16/grand-prix-rotterdam-team-list)
+[by Event Coverage Staff](/en/events/2016/gprot16/grand-prix-rotterdam-team-list)
 
 We've provided a list of each team who entered this weekend's Grand Prix. Each player is grouped into their respective team, sorted by name. Find out more in the table below! Team...
 

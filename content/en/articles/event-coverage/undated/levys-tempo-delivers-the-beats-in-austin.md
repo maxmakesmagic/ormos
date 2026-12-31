@@ -196,25 +196,25 @@ Follow live streaming video coverage of Grand Prix Austin at ggslive.com with Ra
 
 ## pairings, results, standings
 
-[Final](/nl/events/2012/gpaus12/grand-prix-austin-final-standings)
+[Final](/en/events/2012/gpaus12/grand-prix-austin-final-standings)
 
 Pairings
 
 [15](/en/events/2012/gpaus12/grand-prix-austin-round-15-pairings) [14](/en/events/2012/gpaus12/grand-prix-austin-round-14-pairings) [13](/en/events/2012/gpaus12/grand-prix-austin-round-13-pairings) [12](/en/events/2012/gpaus12/grand-prix-austin-round-12-pairings) [11](/en/events/2012/gpaus12/grand-prix-austin-round-11-pairings) [10](/en/events/2012/gpaus12/grand-prix-austin-round-10-pairings)
 
-[9](/en/events/2012/gpaus12/grand-prix-austin-round-9-pairings) [8](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-8-pairings) [7](/nob/articles/event-coverage/2012/01-07-grand-prix-austin-round-7-pairings) [6](/nob/articles/event-coverage/2012/01-07-grand-prix-austin-round-6-pairings) [5](/de/events/2012/gpaus12/grand-prix-austin-round-5-pairings) [4](/nl/events/2012/gpaus12/grand-prix-austin-round-4-pairings) [3](/nl/events/2012/gpaus12/grand-prix-austin-round-3-pairings) [2](/nl/events/2012/gpaus12/grand-prix-austin-round-2-pairings) [1](/nl/events/2012/gpaus12/grand-prix-austin-round-1-pairings)
+[9](/en/events/2012/gpaus12/grand-prix-austin-round-9-pairings) [8](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-8-pairings) [7](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-7-pairings) [6](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-6-pairings) [5](/en/events/2012/gpaus12/grand-prix-austin-round-5-pairings) [4](/en/events/2012/gpaus12/grand-prix-austin-round-4-pairings) [3](/en/events/2012/gpaus12/grand-prix-austin-round-3-pairings) [2](/en/events/2012/gpaus12/grand-prix-austin-round-2-pairings) [1](/en/events/2012/gpaus12/grand-prix-austin-round-1-pairings)
 
 Results
 
 [15](/en/events/2012/gpaus12/grand-prix-austin-round-15-results) [14](/en/events/2012/gpaus12/grand-prix-austin-round-14-results) [13](/en/events/2012/gpaus12/grand-prix-austin-round-13-results) [12](/en/events/2012/gpaus12/grand-prix-austin-round-12-results) [11](/en/events/2012/gpaus12/grand-prix-austin-round-11-results) [10](/en/events/2012/gpaus12/grand-prix-austin-round-10-results)
 
-[9](/en/events/2012/gpaus12/grand-prix-austin-round-9-results) [8](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-8-results) [7](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-7-results) [6](/de/events/2012/gpaus12/grand-prix-austin-round-6-results) [5](/de/articles/event-coverage/2012/01-07-grand-prix-austin-round-5-results) [4](/nl/events/2012/gpaus12/grand-prix-austin-round-4-results) [3](/nl/events/2012/gpaus12/grand-prix-austin-round-3-results) [2](/nl/events/2012/gpaus12/grand-prix-austin-round-2-results) [1](/nl/events/2012/gpaus12/grand-prix-austin-round-1-results)
+[9](/en/events/2012/gpaus12/grand-prix-austin-round-9-results) [8](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-8-results) [7](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-7-results) [6](/en/events/2012/gpaus12/grand-prix-austin-round-6-results) [5](/en/articles/event-coverage/2012/01-07-grand-prix-austin-round-5-results) [4](/en/events/2012/gpaus12/grand-prix-austin-round-4-results) [3](/en/events/2012/gpaus12/grand-prix-austin-round-3-results) [2](/en/events/2012/gpaus12/grand-prix-austin-round-2-results) [1](/en/events/2012/gpaus12/grand-prix-austin-round-1-results)
 
 Standings
 
-[15](/nl/events/2012/gpaus12/grand-prix-austin-round-15-standings) [14](/nl/events/2012/gpaus12/grand-prix-austin-round-14-standings) [13](/nl/events/2012/gpaus12/grand-prix-austin-round-13-standings) [12](/nl/events/2012/gpaus12/grand-prix-austin-round-12-standings) [11](/nl/events/2012/gpaus12/grand-prix-austin-round-11-standings) [10](/nl/events/2012/gpaus12/grand-prix-austin-round-10-standings)
+[15](/en/events/2012/gpaus12/grand-prix-austin-round-15-standings) [14](/en/events/2012/gpaus12/grand-prix-austin-round-14-standings) [13](/en/events/2012/gpaus12/grand-prix-austin-round-13-standings) [12](/en/events/2012/gpaus12/grand-prix-austin-round-12-standings) [11](/en/events/2012/gpaus12/grand-prix-austin-round-11-standings) [10](/en/events/2012/gpaus12/grand-prix-austin-round-10-standings)
 
-[9](/nl/events/2012/gpaus12/grand-prix-austin-round-9-standings) [8](/nl/events/2012/gpaus12/grand-prix-austin-round-8-standings) [7](/nl/events/2012/gpaus12/grand-prix-austin-round-7-standings) [6](/nl/events/2012/gpaus12/grand-prix-austin-round-6-standings) [5](/nl/events/2012/gpaus12/grand-prix-austin-round-5-standings) [4](/nl/events/2012/gpaus12/grand-prix-austin-round-4-standings) [3](/nl/events/2012/gpaus12/grand-prix-austin-round-3-standings) [2](/nl/events/2012/gpaus12/grand-prix-austin-round-2-standings) [1](/nl/events/2012/gpaus12/grand-prix-austin-round-1-standings)
+[9](/en/events/2012/gpaus12/grand-prix-austin-round-9-standings) [8](/en/events/2012/gpaus12/grand-prix-austin-round-8-standings) [7](/en/events/2012/gpaus12/grand-prix-austin-round-7-standings) [6](/en/events/2012/gpaus12/grand-prix-austin-round-6-standings) [5](/en/events/2012/gpaus12/grand-prix-austin-round-5-standings) [4](/en/events/2012/gpaus12/grand-prix-austin-round-4-standings) [3](/en/events/2012/gpaus12/grand-prix-austin-round-3-standings) [2](/en/events/2012/gpaus12/grand-prix-austin-round-2-standings) [1](/en/events/2012/gpaus12/grand-prix-austin-round-1-standings)
 
 ## Top 8 Player profiles
 

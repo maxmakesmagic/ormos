@@ -55,7 +55,7 @@ Tres de las cuatro barajas que llegaron a semifinales eran affinities, algo que 
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Aniol Alcaraz</b></td>&#10;		</tr><tr><td>2. <b>Adriano Rohner</b></td>&#10;		</tr><tr><td>3. <b>Omar Sagol</b></td>&#10;		</tr><tr><td>4. <b>Ferran Vila</b></td>&#10;		</tr><tr><td>5. <b>Raul Mestre</b></td>&#10;		</tr><tr><td>6. <b>David Carvajal Blanco</b></td>&#10;		</tr><tr><td>7. <b>German Francisco</b></td>&#10;		</tr><tr><td>8. <b>Javier Perez Fresnedo</b></td>&#10;		</tr></tbody></table>
 
-(Click [here](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-16) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-16) for complete final standings)
 
 ## top 8 bracket
 
@@ -159,7 +159,7 @@ Ferran Vila
 
     *by Xavi Gracia*
 
-*   [Round 10](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-24): Pods
+*   [Round 10](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-24): Pods
 
     *by Event Coverage Staff*
 
@@ -207,7 +207,7 @@ Ferran Vila
 
     *by Xavi Gracia*
 
-*   [Info](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-22): Player List
+*   [Info](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-22): Player List
 
     *by Event Coverage Staff*
 
@@ -217,32 +217,32 @@ Ferran Vila
 
 ## pairings, results, standings
 
-[Final](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-16)
+[Final](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-16)
 
 10
 
 Pairings
 
-[12](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-3) [11](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-2)
+[12](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-3) [11](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-2)
 
 Results
 
-[12](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-20) [11](/it/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals) [10](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-3)
+[12](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-20) [11](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals) [10](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-3-2)
 
 Standings
 
-[12](https://web.archive.org/web/20211129005608/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-spain-nationals-2004-07-18-28) [11](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-21) [10](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-13)
+[12](https://web.archive.org/web/20211129005608/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-spain-nationals-2004-07-18-28) [11](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-21) [10](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-13)
 
 7
 
 Pairings
 
-[9](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-2) [8](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-5) [6](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-17) [5](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-23) [4](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-20) [3](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-18) [2](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-4) [1](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-26)
+[9](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-2-2) [8](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-5) [6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-17) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-23) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-20) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-18) [2](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-4) [1](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-26)
 
 Results
 
-[9](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-27) [8](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-18) [7](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-4) [6](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-13) [5](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-10) [4](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-16) [3](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-5) [2](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-6) [1](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-14)
+[9](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-27) [8](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-18) [7](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-4) [6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-13) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-10) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-16) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-5) [2](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-6) [1](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-14)
 
 Standings
 
-[9](https://web.archive.org/web/20211129005608/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-spain-nationals-2004-07-18-31) [8](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-25) [7](/es/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-14) [6](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-11) [5](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-2) [4](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-7) [3](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-21) [2](/es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-12) [1](https://web.archive.org/web/20211129005608/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-spain-nationals-2004-07-17-17)
+[9](https://web.archive.org/web/20211129005608/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-spain-nationals-2004-07-18-31) [8](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-25) [7](/en/articles/event-coverage/2004/07-18-live-coverage-of-2004-spain-nationals-14) [6](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-11) [5](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-2) [4](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-7) [3](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-21) [2](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-12) [1](https://web.archive.org/web/20211129005608/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-spain-nationals-2004-07-17-17)

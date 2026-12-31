@@ -828,7 +828,7 @@ Jon Finkel is simply one of the all-time greatest players the game of **Magic** 
 
 "It's a great honor to be elected to the Pro Tour Hall of Fame," Finkel said. "Playing **Magic** was one of the best experiences of my life and prepared me for everything else I have done since. I am very happy to be recognized by the **Magic** community for my accomplishments in this game. " 
 
-Toward the end of that first Pro Tour season, Finkel had built up the confidence to get in the ring with the big boys. He swept through the Standard portion of U.S. Nationals 1996 with Blue-white Control – an archetype that would become his calling card – although he failed to make the Top 8. At [Worlds that year](/de/events/2004/worlds96/final-standings) (the event that put him on this first ballot), he finished ninth playing a modified Turbo Stasis that found room for an innovative Balance.
+Toward the end of that first Pro Tour season, Finkel had built up the confidence to get in the ring with the big boys. He swept through the Standard portion of U.S. Nationals 1996 with Blue-white Control – an archetype that would become his calling card – although he failed to make the Top 8. At [Worlds that year](/en/events/2004/worlds96/final-standings) (the event that put him on this first ballot), he finished ninth playing a modified Turbo Stasis that found room for an innovative Balance.
 
 The following season was a quiet one for Jonny Magic with "only" three Top 16 finishes to show for his efforts on the senior circuit. He did make the Top 8 at U.S. Nationals but lost out in his bid to be on the National team.
 
@@ -1013,7 +1013,7 @@ The consistency that marked Darwin's career is an impressive sight, recording an
 
 ### Tommi Hovi: 36 votes
 
-Like the two previous inductees, Tommi popped up on the radar during the first season of the Pro Tour. He made a quiet debut with his Top 8 appearance during [Worlds 1996](/de/events/2004/worlds96/final-standings) (one spot ahead of Finkel). His next appearance was anything but quiet as he won [Pro Tour-Los Angeles](https://web.archive.org/web/20050801000000/http://www.wizards.com/sideboard/article.asp?x=results/PTLA97) after a controversial judge call gave a match loss to his opponent David Mills in the finals. Mills had continually played his spells before tapping his mana and received repeated warnings from the judge staff, which eventually resulted in him losing the match in unprecedented fashion. Tommi never felt entirely comfortable with his win and yearned to "actually" win a Pro Tour.
+Like the two previous inductees, Tommi popped up on the radar during the first season of the Pro Tour. He made a quiet debut with his Top 8 appearance during [Worlds 1996](/en/events/2004/worlds96/final-standings) (one spot ahead of Finkel). His next appearance was anything but quiet as he won [Pro Tour-Los Angeles](https://web.archive.org/web/20050801000000/http://www.wizards.com/sideboard/article.asp?x=results/PTLA97) after a controversial judge call gave a match loss to his opponent David Mills in the finals. Mills had continually played his spells before tapping his mana and received repeated warnings from the judge staff, which eventually resulted in him losing the match in unprecedented fashion. Tommi never felt entirely comfortable with his win and yearned to "actually" win a Pro Tour.
 
 "At the time it didn't matter to me," explained Hovi. "But later I realized some people didn't consider it as a true win. I still didn't think people recognized me as a good player so I wanted to have more good finishes."
 

@@ -60,6 +60,6 @@ Rating used: Constructed, February 18, 2004
 
 To find the number of byes you have for Grand Prix-Brussels, go to the appropriate list below (sorted by last name):
 
-<table><tbody><tr><td><a href="/it/articles/event-coverage/undated/grand-prix-may-2004-season">A-G</a></td>&#10;<td><a href="/it/articles/event-coverage/undated/grand-prix-may-2004-season-2">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-may-2004-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-may-2004-season-3">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-may-2004-season-2">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-may-2004-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
 For questions about this page, please email John Grant at jgrant@wizards.com

@@ -207,7 +207,7 @@ Mikko Leiviska, 2-0
 
     *by Craig Jones*
 
-*   [Info](/fin/articles/event-coverage/2004/11-06-live-coverage-of-2004-grand-prix-helsinki-18): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/11-06-live-coverage-of-2004-grand-prix-helsinki-18): Day 1 Player List
 
     *by Event Coverage Staff*
 

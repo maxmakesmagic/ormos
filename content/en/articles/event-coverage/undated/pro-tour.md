@@ -91,7 +91,7 @@ This is where legends are born. Three annual worldwide stops make up the Tour, w
 *   [Lifetime Pro Points](/en/articles/event-coverage/undated/lifetime-pro-points)
 *   [Pro Standings Archive](/en/articles/event-coverage/undated/pro-standings-archive)
 *   [Past Pro Tour Coverage](/en/articles/event-coverage/undated/event-coverage-archive)
-*   [Pro Tour Top 8s by Season](/es/articles/event-coverage/undated/pro-tour-top-8-lists-2)
+*   [Pro Tour Top 8s by Season](/en/articles/event-coverage/undated/pro-tour-top-8-lists-2)
 *   [Pro Tour Top 8s by Player](/en/articles/event-coverage/undated/lifetime-pro-tour-top-8s)
 
 ### Pro Tour Archives & Announcements

@@ -78,8 +78,8 @@ Come join Wizards of the Coast for our next Pro Tour stop in Chicago This inform
 *   **[Artists](#artists)**
 *   **[Ancillary Events](#sides)**
 *   **[Player Contact](#contact)**
-*   **[Invitation List](/es/events/2002/chicago02/2003-pro-tourchicago)**
-*   **[Masters Series](/en/events/2002/masters/masters-series-3) and [Masters Gateway](/it/events/2002/masters/masters-series) Invitation List**
+*   **[Invitation List](/en/events/2002/chicago02/2003-pro-tourchicago-3)**
+*   **[Masters Series](/en/events/2002/masters/masters-series-3) and [Masters Gateway](/en/events/2002/masters/masters-series-7) Invitation List**
 
 ###  Tournament Location
 

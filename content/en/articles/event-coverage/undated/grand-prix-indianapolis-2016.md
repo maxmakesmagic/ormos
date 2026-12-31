@@ -991,13 +991,13 @@ Brandon Pascal
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/nob/events/2016/gpind16/final-standings)
+[FINAL STANDINGS](/en/events/2016/gpind16/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/nob/events/2016/gpind16/round-1-pairings)  [2](/en/events/2016/gpind16/round-2-pairings)  [3](/en/events/2016/gpind16/round-3-pairings)  [4](/nob/events/2016/gpind16/round-4-pairings)  [5](/en/events/2016/gpind16/round-5-pairings)  [6](/nob/events/2016/gpind16/round-6-pairings)  [7](/en/events/2016/gpind16/round-7-pairings)  [8](/en/events/2016/gpind16/round-8-pairings)  [9](/en/events/2016/gpind16/round-9-pairings) 
+DAY ONE:   [1](/en/events/2016/gpind16/round-1-pairings)  [2](/en/events/2016/gpind16/round-2-pairings)  [3](/en/events/2016/gpind16/round-3-pairings)  [4](/en/events/2016/gpind16/round-4-pairings)  [5](/en/events/2016/gpind16/round-5-pairings)  [6](/en/events/2016/gpind16/round-6-pairings)  [7](/en/events/2016/gpind16/round-7-pairings)  [8](/en/events/2016/gpind16/round-8-pairings)  [9](/en/events/2016/gpind16/round-9-pairings) 
 
 DAY TWO:   [10](/en/events/2016/gpind16/round-10-pairings)  [11](/en/events/2016/gpind16/round-11-pairings)  [12](/en/events/2016/gpind16/round-12-pairings)  [13](/en/events/2016/gpind16/round-13-pairings)  [14](/en/events/2016/gpind16/round-14-pairings)  [15](/en/events/2016/gpind16/round-15-pairings) 
 
@@ -1009,9 +1009,9 @@ DAY TWO:   [10](/en/events/2016/gpind16/round-10-results)  [11](/en/events/201
 
 STANDINGS
 
-DAY ONE:   [1](/nob/events/2016/gpind16/round-1-standings)  [2](/nob/events/2016/gpind16/round-2-standings)  [3](/nob/events/2016/gpind16/round-3-standings)  [4](/nob/events/2016/gpind16/round-4-standings)  [5](/nob/events/2016/gpind16/round-5-standings)  [6](/nob/events/2016/gpind16/round-6-standings)  [7](/nob/events/2016/gpind16/round-7-standings)  [8](/nob/events/2016/gpind16/round-8-standings)  [9](/nob/events/2016/gpind16/round-9-standings) 
+DAY ONE:   [1](/en/events/2016/gpind16/round-1-standings)  [2](/en/events/2016/gpind16/round-2-standings)  [3](/en/events/2016/gpind16/round-3-standings)  [4](/en/events/2016/gpind16/round-4-standings)  [5](/en/events/2016/gpind16/round-5-standings)  [6](/en/events/2016/gpind16/round-6-standings)  [7](/en/events/2016/gpind16/round-7-standings)  [8](/en/events/2016/gpind16/round-8-standings)  [9](/en/events/2016/gpind16/round-9-standings) 
 
-DAY TWO:   [10](/nob/events/2016/gpind16/round-10-standings)  [11](/nob/events/2016/gpind16/round-11-standings)  [12](/nob/events/2016/gpind16/round-12-standings)  [13](/en/events/2016/gpind16/round-13-standings)  [14](/nob/events/2016/gpind16/round-14-standings)  [15](/nob/events/2016/gpind16/round-15-standings) 
+DAY TWO:   [10](/en/events/2016/gpind16/round-10-standings)  [11](/en/events/2016/gpind16/round-11-standings)  [12](/en/events/2016/gpind16/round-12-standings)  [13](/en/events/2016/gpind16/round-13-standings)  [14](/en/events/2016/gpind16/round-14-standings)  [15](/en/events/2016/gpind16/round-15-standings) 
 
 ## SOCIAL MEDIA
 

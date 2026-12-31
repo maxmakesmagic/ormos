@@ -139,7 +139,7 @@ Ken Ishimaru
 
     *by Event Coverage Staff*
 
-*   [Round 4](/tgl/articles/event-coverage/2006/08-24-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2006/08-24-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -147,7 +147,7 @@ Ken Ishimaru
 
     *by Brian David-Marshall*
 
-*   [Info](/tgl/articles/event-coverage/2006/08-24-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/08-24-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -165,21 +165,21 @@ Ken Ishimaru
 
 Pairings
 
-[14](/sna/articles/event-coverage/2006/08-26-round-14-pairings) [13](/sna/articles/event-coverage/2006/08-26-round-13-pairings) [12](/sna/articles/event-coverage/2006/08-26-round-12-pairings) [11](/sna/articles/event-coverage/2006/08-25-round-11-pairings) [10](/sna/articles/event-coverage/2006/08-25-round-10-pairings) [9](/sna/articles/event-coverage/2006/08-25-round-9-pairings) [8](/sna/articles/event-coverage/2006/08-25-round-8-pairings)
+[14](/en/articles/event-coverage/2006/08-26-round-14-pairings) [13](/en/articles/event-coverage/2006/08-26-round-13-pairings) [12](/en/articles/event-coverage/2006/08-26-round-12-pairings) [11](/en/articles/event-coverage/2006/08-25-round-11-pairings) [10](/en/articles/event-coverage/2006/08-25-round-10-pairings) [9](/en/articles/event-coverage/2006/08-25-round-9-pairings) [8](/en/articles/event-coverage/2006/08-25-round-8-pairings)
 
-[7](/sna/articles/event-coverage/2006/08-25-round-7-pairings) [6](/sna/articles/event-coverage/2006/08-25-round-6-pairings) [5](/sna/articles/event-coverage/2006/08-25-round-5-pairings) [4](/sna/articles/event-coverage/2006/08-24-round-4-pairings) [3](/sna/articles/event-coverage/2006/08-24-round-3-pairings) [2](/sna/articles/event-coverage/2006/08-24-round-2-pairings) [1](/sna/articles/event-coverage/2006/08-24-round-1-pairings)
+[7](/en/articles/event-coverage/2006/08-25-round-7-pairings) [6](/en/articles/event-coverage/2006/08-25-round-6-pairings) [5](/en/articles/event-coverage/2006/08-25-round-5-pairings) [4](/en/articles/event-coverage/2006/08-24-round-4-pairings) [3](/en/articles/event-coverage/2006/08-24-round-3-pairings) [2](/en/articles/event-coverage/2006/08-24-round-2-pairings) [1](/en/articles/event-coverage/2006/08-24-round-1-pairings)
 
 Results
 
-[14](/sna/articles/event-coverage/2006/08-26-round-14-results) [13](/sna/articles/event-coverage/2006/08-26-round-13-results) [12](/sna/articles/event-coverage/2006/08-26-round-12-results) [11](/sna/articles/event-coverage/2006/08-26-round-11-results) [10](/sna/articles/event-coverage/2006/08-25-round-10-results) [9](/sna/articles/event-coverage/2006/08-25-round-9-results) [8](/sna/articles/event-coverage/2006/08-25-round-8-results)
+[14](/en/articles/event-coverage/2006/08-26-round-14-results) [13](/en/articles/event-coverage/2006/08-26-round-13-results) [12](/en/articles/event-coverage/2006/08-26-round-12-results) [11](/en/articles/event-coverage/2006/08-26-round-11-results) [10](/en/articles/event-coverage/2006/08-25-round-10-results) [9](/en/articles/event-coverage/2006/08-25-round-9-results) [8](/en/articles/event-coverage/2006/08-25-round-8-results)
 
-[7](/sna/articles/event-coverage/2006/08-25-round-7-results) [6](/sna/articles/event-coverage/2006/08-25-round-6-results) [5](/sna/articles/event-coverage/2006/08-25-round-5-results) [4](/sna/articles/event-coverage/2006/08-25-round-4-results) [3](/sna/articles/event-coverage/2006/08-24-round-3-results) [2](/sna/articles/event-coverage/2006/08-24-round-2-results) [1](/sna/articles/event-coverage/2006/08-24-round-1-results)
+[7](/en/articles/event-coverage/2006/08-25-round-7-results) [6](/en/articles/event-coverage/2006/08-25-round-6-results) [5](/en/articles/event-coverage/2006/08-25-round-5-results) [4](/en/articles/event-coverage/2006/08-25-round-4-results) [3](/en/articles/event-coverage/2006/08-24-round-3-results) [2](/en/articles/event-coverage/2006/08-24-round-2-results) [1](/en/articles/event-coverage/2006/08-24-round-1-results)
 
 Standings
 
-[14](/sna/articles/event-coverage/2006/08-26-round-14-standings) [13](/sna/articles/event-coverage/2006/08-26-round-13-standings) [12](/sna/articles/event-coverage/2006/08-26-round-12-standings) [11](/sna/articles/event-coverage/2006/08-26-round-11-standings) [10](/sna/articles/event-coverage/2006/08-25-round-10-standings) [9](/sna/articles/event-coverage/2006/08-25-round-9-standings) [8](https://web.archive.org/web/20220816071406/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-08-25)
+[14](/en/articles/event-coverage/2006/08-26-round-14-standings) [13](/en/articles/event-coverage/2006/08-26-round-13-standings) [12](/en/articles/event-coverage/2006/08-26-round-12-standings) [11](/en/articles/event-coverage/2006/08-26-round-11-standings) [10](/en/articles/event-coverage/2006/08-25-round-10-standings) [9](/en/articles/event-coverage/2006/08-25-round-9-standings) [8](https://web.archive.org/web/20220816071406/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-08-25)
 
-[7](https://web.archive.org/web/20211017013422/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-08-25) [6](https://web.archive.org/web/20211017180825/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2006-08-25) [5](/tgl/articles/event-coverage/2006/08-25-round-5-standings) [4](https://web.archive.org/web/20220815165353/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-08-25) [3](https://web.archive.org/web/20220812235439/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-08-24) [2](https://web.archive.org/web/20220817202815/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-08-24) [1](https://web.archive.org/web/20220820014407/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-standings-2006-08-24)
+[7](https://web.archive.org/web/20211017013422/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-08-25) [6](https://web.archive.org/web/20211017180825/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2006-08-25) [5](/en/articles/event-coverage/2006/08-25-round-5-standings) [4](https://web.archive.org/web/20220815165353/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-08-25) [3](https://web.archive.org/web/20220812235439/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-08-24) [2](https://web.archive.org/web/20220817202815/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-08-24) [1](https://web.archive.org/web/20220820014407/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-standings-2006-08-24)
 
 ## BLOG
 

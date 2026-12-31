@@ -55,7 +55,7 @@ IMY ホール・会議室
  名古屋市東区葵3-7-14  
 [http://www.imy.co.jp/kaigi/](http://www.imy.co.jp/kaigi/)
 
-[参加権利獲得者一覧](/tgl/articles/event-coverage/undated/the-finals-2011-season-regional-winners) 
+[参加権利獲得者一覧](/ja/articles/event-coverage/undated/the-finals-2011-season-regional-winners) 
 
 ２３日（金）に、上記の会場で本戦の参加権利をかけた直前予選が行われます。  
 **直前予選**  

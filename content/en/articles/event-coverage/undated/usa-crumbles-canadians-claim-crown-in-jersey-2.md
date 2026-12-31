@@ -164,15 +164,15 @@ Richard Hoaen, 2-0
 
 Pairings
 
-[15](/nob/articles/event-coverage/2006/11-12-round-15-pairings) [14](https://web.archive.org/web/20211129065141/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12) [13](/en/articles/event-coverage/2006/11-12-round-13-pairings) [12](/en/articles/event-coverage/2006/11-12-round-12-pairings) [11](/en/articles/event-coverage/2006/11-12-round-11-pairings) [10](/en/articles/event-coverage/2006/11-12-round-10-pairings)
+[15](/en/articles/event-coverage/2006/11-12-round-15-pairings) [14](https://web.archive.org/web/20211129065141/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12) [13](/en/articles/event-coverage/2006/11-12-round-13-pairings) [12](/en/articles/event-coverage/2006/11-12-round-12-pairings) [11](/en/articles/event-coverage/2006/11-12-round-11-pairings) [10](/en/articles/event-coverage/2006/11-12-round-10-pairings)
 
-[9](/nob/articles/event-coverage/2006/11-11-round-9-pairings) [8](/nob/articles/event-coverage/2006/11-11-round-8-pairings) [7](/en/articles/event-coverage/2006/11-11-round-7-pairings) [6](/en/articles/event-coverage/2006/11-11-round-6-pairings) [5](/nob/articles/event-coverage/2006/11-11-round-5-pairings) [4](/en/articles/event-coverage/2006/11-11-round-4-pairings) [3](/en/articles/event-coverage/2006/11-11-round-3-pairings) [2](/en/articles/event-coverage/2006/11-11-round-2-pairings) [1](/en/articles/event-coverage/2006/11-11-round-1-pairings)
+[9](/en/articles/event-coverage/2006/11-11-round-9-pairings) [8](/en/articles/event-coverage/2006/11-11-round-8-pairings) [7](/en/articles/event-coverage/2006/11-11-round-7-pairings) [6](/en/articles/event-coverage/2006/11-11-round-6-pairings) [5](/en/articles/event-coverage/2006/11-11-round-5-pairings) [4](/en/articles/event-coverage/2006/11-11-round-4-pairings) [3](/en/articles/event-coverage/2006/11-11-round-3-pairings) [2](/en/articles/event-coverage/2006/11-11-round-2-pairings) [1](/en/articles/event-coverage/2006/11-11-round-1-pairings)
 
 Results
 
-[15](/nob/articles/event-coverage/2006/11-12-round-15-results) [14](/en/articles/event-coverage/2006/11-12-round-14-results) [13](/en/articles/event-coverage/2006/11-12-round-13-results) [12](/en/articles/event-coverage/2006/11-12-round-12-results) [11](/en/articles/event-coverage/2006/11-12-round-11-results) [10](/en/articles/event-coverage/2006/11-12-round-10-results)
+[15](/en/articles/event-coverage/2006/11-12-round-15-results) [14](/en/articles/event-coverage/2006/11-12-round-14-results) [13](/en/articles/event-coverage/2006/11-12-round-13-results) [12](/en/articles/event-coverage/2006/11-12-round-12-results) [11](/en/articles/event-coverage/2006/11-12-round-11-results) [10](/en/articles/event-coverage/2006/11-12-round-10-results)
 
-[9](/nob/articles/event-coverage/2006/11-11-round-9-results) [8](/nob/articles/event-coverage/2006/11-11-round-8-results) [7](/en/articles/event-coverage/2006/11-11-round-7-results) [6](/en/articles/event-coverage/2006/11-11-round-6-results) [5](/nob/articles/event-coverage/2006/11-11-round-5-results) [4](/en/articles/event-coverage/2006/11-11-round-4-results) [3](/en/articles/event-coverage/2006/11-11-round-3-results) [2](/en/articles/event-coverage/2006/11-11-round-2-results) [1](/en/articles/event-coverage/2006/11-11-round-1-results)
+[9](/en/articles/event-coverage/2006/11-11-round-9-results) [8](/en/articles/event-coverage/2006/11-11-round-8-results) [7](/en/articles/event-coverage/2006/11-11-round-7-results) [6](/en/articles/event-coverage/2006/11-11-round-6-results) [5](/en/articles/event-coverage/2006/11-11-round-5-results) [4](/en/articles/event-coverage/2006/11-11-round-4-results) [3](/en/articles/event-coverage/2006/11-11-round-3-results) [2](/en/articles/event-coverage/2006/11-11-round-2-results) [1](/en/articles/event-coverage/2006/11-11-round-1-results)
 
 Standings
 

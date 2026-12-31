@@ -72,8 +72,8 @@ The new year brings a new Pro Tour Qualifier season, but before we get to that w
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20110106000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
     *   [Burnsville, Minnesota](/en/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Costa Mesa, California](/nob/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [San Antonio, Texas](/dan/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Costa Mesa, California](/en/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
+    *   [San Antonio, Texas](/en/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-4)
     *   [Seattle, Washington](/en/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
 
 *   **2010 World Championships, Main Event and Public Events (Extended)**

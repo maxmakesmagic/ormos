@@ -121,7 +121,7 @@ Mine is a weird one—when I'm confident of what I have in my hand and basically
 
 # Deck of the Day
 
-1.  [Blue-Red Zombie Emerge](/nob/events/2017/competitive-standard-constructed-league-2017-03-23/competitive-standard-constructed-league)
+1.  [Blue-Red Zombie Emerge](/en/events/2017/competitive-standard-constructed-league-2017-03-23/competitive-standard-constructed-league)
 
 As the format turns . . .
 

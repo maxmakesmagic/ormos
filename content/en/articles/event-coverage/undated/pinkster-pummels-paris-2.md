@@ -156,11 +156,11 @@ Bastien Perez, 2-0
 
     *by Bruno Ferreira*
 
-*   [Round 10](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-9): Pods
+*   [Round 10](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-9): Pods
 
     *by Event Coverage Staff*
 
-*   [Info](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-10): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-10): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -208,11 +208,11 @@ Bastien Perez, 2-0
 
     *by Rui Oliveira*
 
-*   [Info](/it/articles/event-coverage/2004/11-27-live-coverage-of-2004-grand-prix-paris-44): Day 1 Player List (division a)
+*   [Info](/en/articles/event-coverage/2004/11-27-live-coverage-of-2004-grand-prix-paris-44): Day 1 Player List (division a)
 
     *by Event Coverage Staff*
 
-*   [Info](/it/articles/event-coverage/2004/11-27-live-coverage-of-2004-grand-prix-paris-23): Day 1 Player List (division b)
+*   [Info](/en/articles/event-coverage/2004/11-27-live-coverage-of-2004-grand-prix-paris-23): Day 1 Player List (division b)
 
     *by Event Coverage Staff*
 
@@ -234,11 +234,11 @@ Bastien Perez, 2-0
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2004/11-29-live-coverage-of-2004-grand-prix-paris)
+[Final](/en/articles/event-coverage/2004/11-29-live-coverage-of-2004-grand-prix-paris)
 
 Pairings
 
-[15](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris) [14](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-5) [13](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2) [12](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-6) [11](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-7) [10](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris)
+[15](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris) [14](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-5-2) [13](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2-3) [12](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-6-2) [11](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-7-2) [10](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-11)
 
 [9a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair9a) [8a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair8a) [7a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair7a) [6a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair6a) [5a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair5a) [4a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair4a) [3a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair3a) [2a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair2a) [1a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/pair1a)
 
@@ -246,7 +246,7 @@ Pairings
 
 Results
 
-[15](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2-2) [14](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-4) [13](/it/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-8) [12](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2) [11](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-7) [10](https://web.archive.org/web/20220703153907/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10)
+[15](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2-2) [14](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-4-2) [13](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-8-2) [12](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2) [11](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-7) [10](https://web.archive.org/web/20220703153907/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10)
 
 [9a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res9a) [8a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res8a) [7a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res7a) [6a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res6a) [5a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res5a) [4a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res4a) [3a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res3a) [2a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res2a) [1a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res1a)
 
@@ -254,7 +254,7 @@ Results
 
 Standings
 
-[15](/nl/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-3) [14](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-3-2) [13](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-8) [12](/nl/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-4) [11](/nl/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2) [10](/nl/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris)
+[15](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-3-4) [14](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-3-2) [13](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-8) [12](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-4-3) [11](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-2-4) [10](/en/articles/event-coverage/2004/11-28-live-coverage-of-2004-grand-prix-paris-12)
 
 [9a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand9a) [8a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand8a) [7a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand7a) [6a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand6a) [5a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand5a) [4a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand4a) [3a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand3a) [2a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand2a) [1a](https://web.archive.org/web/20211218111701/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/stand1a)
 

@@ -56,7 +56,7 @@ render_recovery:
   - Island
   occurrences: 8
 ---
-Arnost Zidek of the Czech Republic started the day at the bottom of [the list of players](/nl/events/2005/ptlon05/day-2-player-list), but that's only because it was sorted alphabetically. One of only three undefeated players coming into Day Two, he went on to 3-0 his third table as well, putting him at a commanding 27 points of 27 points possible after Round 9. The thing is, nobody seems to know who this guys is. So, after the fourth draft, I pulled him aside for a few minutes to find out for myself.
+Arnost Zidek of the Czech Republic started the day at the bottom of [the list of players](/en/events/2005/ptlon05/day-2-player-list), but that's only because it was sorted alphabetically. One of only three undefeated players coming into Day Two, he went on to 3-0 his third table as well, putting him at a commanding 27 points of 27 points possible after Round 9. The thing is, nobody seems to know who this guys is. So, after the fourth draft, I pulled him aside for a few minutes to find out for myself.
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/81/dc/81dc4dd3b665975aced238f01f7f1c6c5d4d5680e31305269b6192c30b4df18a.jpg"></div><div><i>Zidek powered his way to an undefeated start into Saturday.</i></div></td></tr></tbody></table>
 

@@ -79,7 +79,7 @@ So many deck lists, so little time. So what are you waiting for? Start reading!
 *   [Calgary](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists-3)
 *   [Indianapolis](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists)
 *   [Nagano](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists-6)
-*   [Nashville](/fr/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists)
+*   [Nashville](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists-7)
 *   [Niigata](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists-5)
 *   [Ogden](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists-2)
 *   [Seattle](/en/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists-4)

@@ -67,10 +67,10 @@ render_recovery:
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Play the Game, See the World</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      &#10;      <li>&#10;        <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [North America](/en/events/2007/kualalumpur08-northamerica/pro-tour-kuala-lumpur-qualifier-season)
-*   [Europe](/fr/events/2007/kualalumpur08-europe/pro-tour-kuala-lumpur-08-qualifiers)
+*   [Europe](/en/events/2007/kualalumpur08-europe/pro-tour-kuala-lumpur-08-qualifiers-4)
 *   [Great Britain and Ireland](/en/events/2007/kualalumpur08-uk/pro-tour-kuala-lumpur-08-qualifiers)
-*   [Latin America](/es/events/2007/kualalumpur08-la/pro-tour-kuala-lumpur-2008-qualifiers)
-*   [Asia](/jav/events/2007/kualalumpur08-asia/pro-tour-kuala-lumpur-08-qualifiers)
+*   [Latin America](/en/events/2007/kualalumpur08-la/pro-tour-kuala-lumpur-2008-qualifiers-2)
+*   [Asia](/en/events/2007/kualalumpur08-asia/pro-tour-kuala-lumpur-08-qualifiers)
 *   [Japan](/en/events/2007/kualalumpur08-japan/pro-tour-kuala-lumpur-08-qualifiers)
 *   [Australia and New Zealand](/en/events/2007/kualalumpur08-aunz/pro-tour-kuala-lumpur-08-qualifiers)
 

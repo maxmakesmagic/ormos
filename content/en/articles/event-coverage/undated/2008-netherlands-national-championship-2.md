@@ -147,7 +147,7 @@ Frank Karsten
 
     *by Event Coverage Staff*
 
-*   [Day 2 Coverage](/nl/articles/event-coverage/2008/08-17-day-2-coverage): Featured Matches, drafting with the pros and more from Day 2's coverage.
+*   [Day 2 Coverage](/en/articles/event-coverage/2008/08-17-day-2-coverage-2): Featured Matches, drafting with the pros and more from Day 2's coverage.
 
     *by Event Coverage Staff*
 
@@ -165,25 +165,25 @@ Frank Karsten
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2008/08-17-final-standings)
+[Final](/en/articles/event-coverage/2008/08-17-final-standings-3)
 
 Pairings
 
-[12](/nl/articles/event-coverage/2008/08-16-round-12-pairings) [11](/nl/articles/event-coverage/2008/08-16-round-11-pairings) [10](/nl/articles/event-coverage/2008/08-16-round-10-pairings) [9](/nl/articles/event-coverage/2008/08-16-round-9-pairings) [8](/nl/articles/event-coverage/2008/08-16-round-8-pairings) [7](/nl/articles/event-coverage/2008/08-16-round-7-pairings) [6](/nl/articles/event-coverage/2008/08-16-round-6-pairings)
+[12](/en/articles/event-coverage/2008/08-16-round-12-pairings-2) [11](/en/articles/event-coverage/2008/08-16-round-11-pairings-2) [10](/en/articles/event-coverage/2008/08-16-round-10-pairings-2) [9](/en/articles/event-coverage/2008/08-16-round-9-pairings-2) [8](/en/articles/event-coverage/2008/08-16-round-8-pairings-2) [7](/en/articles/event-coverage/2008/08-16-round-7-pairings) [6](/en/articles/event-coverage/2008/08-16-round-6-pairings)
 
-[5](/nl/articles/event-coverage/2008/08-15-round-5-pairings) [4](/nl/articles/event-coverage/2008/08-15-round-4-pairings) [3](/nl/articles/event-coverage/2008/08-15-round-3-pairings) [2](/nl/articles/event-coverage/2008/08-15-round-2-pairings) [1](/nl/articles/event-coverage/2008/08-15-round-1-pairings)
+[5](/en/articles/event-coverage/2008/08-15-round-5-pairings-2) [4](/en/articles/event-coverage/2008/08-15-round-4-pairings-2) [3](/en/articles/event-coverage/2008/08-15-round-3-pairings-2) [2](/en/articles/event-coverage/2008/08-15-round-2-pairings-2) [1](/en/articles/event-coverage/2008/08-15-round-1-pairings-2)
 
 Results
 
-[12](/nl/articles/event-coverage/2008/08-16-round-12-results) [11](/nl/articles/event-coverage/2008/08-16-round-11-results) [10](/nl/articles/event-coverage/2008/08-16-round-10-results) [9](/nl/articles/event-coverage/2008/08-16-round-9-results) [8](/nl/articles/event-coverage/2008/08-16-round-8-results) [7](/nl/articles/event-coverage/2008/08-16-round-7-results) [6](/nl/articles/event-coverage/2008/08-16-round-6-results)
+[12](/en/articles/event-coverage/2008/08-16-round-12-results-2) [11](/en/articles/event-coverage/2008/08-16-round-11-results-2) [10](/en/articles/event-coverage/2008/08-16-round-10-results-2) [9](/en/articles/event-coverage/2008/08-16-round-9-results-2) [8](/en/articles/event-coverage/2008/08-16-round-8-results-2) [7](/en/articles/event-coverage/2008/08-16-round-7-results) [6](/en/articles/event-coverage/2008/08-16-round-6-results)
 
-[5](/nl/articles/event-coverage/2008/08-15-round-5-results) [4](/nl/articles/event-coverage/2008/08-15-round-4-results) [3](/nl/articles/event-coverage/2008/08-15-round-3-results) [2](/nl/articles/event-coverage/2008/08-15-round-2-results) [1](/nl/articles/event-coverage/2008/08-15-round-1-results)
+[5](/en/articles/event-coverage/2008/08-15-round-5-results-2) [4](/en/articles/event-coverage/2008/08-15-round-4-results-2) [3](/en/articles/event-coverage/2008/08-15-round-3-results-2) [2](/en/articles/event-coverage/2008/08-15-round-2-results-2) [1](/en/articles/event-coverage/2008/08-15-round-1-results-2)
 
 Standings
 
-[12](/nl/articles/event-coverage/2008/08-16-round-12-standings) [11](/nl/articles/event-coverage/2008/08-16-round-11-standings) [10](/nl/articles/event-coverage/2008/08-16-round-10-standings) [9](/nl/articles/event-coverage/2008/08-16-round-9-standings) [8](/nl/articles/event-coverage/2008/08-16-round-8-standings) [7](/nl/articles/event-coverage/2008/08-16-round-7-standings) [6](/nl/articles/event-coverage/2008/08-16-round-6-standings)
+[12](/en/articles/event-coverage/2008/08-16-round-12-standings-2) [11](/en/articles/event-coverage/2008/08-16-round-11-standings-2) [10](/en/articles/event-coverage/2008/08-16-round-10-standings-2) [9](/en/articles/event-coverage/2008/08-16-round-9-standings-2) [8](/en/articles/event-coverage/2008/08-16-round-8-standings-2) [7](/en/articles/event-coverage/2008/08-16-round-7-standings) [6](/en/articles/event-coverage/2008/08-16-round-6-standings)
 
-[5](/nl/articles/event-coverage/2008/08-15-round-5-standings) [4](/nl/articles/event-coverage/2008/08-15-round-4-standings) [3](/nl/articles/event-coverage/2008/08-15-round-3-standings) [2](/nl/articles/event-coverage/2008/08-15-round-2-standings) [1](/nl/articles/event-coverage/2008/08-15-round-1-standings)
+[5](/en/articles/event-coverage/2008/08-15-round-5-standings-2) [4](/en/articles/event-coverage/2008/08-15-round-4-standings-2) [3](/en/articles/event-coverage/2008/08-15-round-3-standings-2) [2](/en/articles/event-coverage/2008/08-15-round-2-standings-2) [1](/en/articles/event-coverage/2008/08-15-round-1-standings-2)
 
   
 

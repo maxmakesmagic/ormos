@@ -39,7 +39,7 @@ render_recovery:
 ---
 The Singaporeans stormed the Top 8, taking fully half the slots. The draft was chaotic, and only Alex Shvartsman seemed satisfied with his deck. That, plus his three other Grand Prix wins put him as the heavy favorite. With his elimination it was anyone's ballgame. Stepping up to claim his right was Ding Yuan Akuma Leong, whose lightning fast red-black deck sawed through control decks like nothing. He met Chang Chua, Shvartsman's destroyer in the finals, and though it went to three games, the outcome was never in doubt. Congratulations to Ding Yuen Akuma Leong, Grand Prix - Kuala Lumpur Champion!
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/9d/81/9d81392209688311cccdad11cad9d488b1d008c921665ed269fc558329f493a1.jpg"><i>Ding Yuen Leong</i></td>&#10;			<td>&#10;			<h3>Top 8 Final Standing</h3>&#10;&#10;			<table><tbody><tr><td>1. <b>Ding Yuen Leong</b></td>&#10;						<td>$2,400</td>&#10;					</tr><tr><td>2. <b>Chang Chua</b></td>&#10;						<td>$1,700</td>&#10;					</tr><tr><td>3. <b>Yujian Zhou</b></td>&#10;						<td>$1,200</td>&#10;					</tr><tr><td>4. <b>Veerapat Sirilertvorakul</b></td>&#10;						<td>$1,000</td>&#10;					</tr><tr><td>5. <b>Alex Shvartsman</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>6. <b>Nick Wong</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>7. <b>Tobey Tamber</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>8. <b>Edsel Alvarez</b></td>&#10;						<td>$800</td>&#10;					</tr></tbody></table><p>(Click <a href="/ind/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-final-standings">here</a> for complete final standings)</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9d/81/9d81392209688311cccdad11cad9d488b1d008c921665ed269fc558329f493a1.jpg"><i>Ding Yuen Leong</i></td>&#10;			<td>&#10;			<h3>Top 8 Final Standing</h3>&#10;&#10;			<table><tbody><tr><td>1. <b>Ding Yuen Leong</b></td>&#10;						<td>$2,400</td>&#10;					</tr><tr><td>2. <b>Chang Chua</b></td>&#10;						<td>$1,700</td>&#10;					</tr><tr><td>3. <b>Yujian Zhou</b></td>&#10;						<td>$1,200</td>&#10;					</tr><tr><td>4. <b>Veerapat Sirilertvorakul</b></td>&#10;						<td>$1,000</td>&#10;					</tr><tr><td>5. <b>Alex Shvartsman</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>6. <b>Nick Wong</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>7. <b>Tobey Tamber</b></td>&#10;						<td>$800</td>&#10;					</tr><tr><td>8. <b>Edsel Alvarez</b></td>&#10;						<td>$800</td>&#10;					</tr></tbody></table><p>(Click <a href="/en/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-final-standings">here</a> for complete final standings)</p>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -203,11 +203,11 @@ PAIRINGS
 *   [Draft 1](/en/articles/event-coverage/2002/03-30-draft-1-pods)
 *   [Round 7](/en/articles/event-coverage/2002/03-30-round-7-pairings)
 *   [Round 6](/en/articles/event-coverage/2002/03-30-round-6-pairings)
-*   [Round 5](/ind/articles/event-coverage/2002/03-30-round-5-pairings)
-*   [Round 4](/ind/articles/event-coverage/2002/03-30-round-4-pairings)
-*   [Round 3](/jav/articles/event-coverage/2002/03-29-round-3-pairings)
-*   [Round 2](/jav/articles/event-coverage/2002/03-29-round-2-pairings)
-*   [Round 1](/jav/articles/event-coverage/2002/03-29-round-1-pairings)
+*   [Round 5](/en/articles/event-coverage/2002/03-30-round-5-pairings)
+*   [Round 4](/en/articles/event-coverage/2002/03-30-round-4-pairings)
+*   [Round 3](/en/articles/event-coverage/2002/03-29-round-3-pairings)
+*   [Round 2](/en/articles/event-coverage/2002/03-29-round-2-pairings)
+*   [Round 1](/en/articles/event-coverage/2002/03-29-round-1-pairings)
 
 RESULTS
 
@@ -227,17 +227,17 @@ RESULTS
 
 STANDINGS
 
-*   [Final Standings](/ind/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-final-standings)
-*   [Round 13](/ind/articles/event-coverage/2002/03-31-round-13-standings)
-*   [Round 12](/ind/articles/event-coverage/2002/03-31-round-12-standings)
-*   [Round 11](/ind/articles/event-coverage/2002/03-31-round-11-standings)
-*   [Round 10](/ind/articles/event-coverage/2002/03-30-round-10-standings)
-*   [Round 9](/ind/articles/event-coverage/2002/03-30-round-9-standings)
-*   [Round 8](/ind/articles/event-coverage/2002/03-30-round-8-standings)
-*   [Round 7](/ind/articles/event-coverage/2002/03-30-round-7-standings)
-*   [Round 6](/ind/articles/event-coverage/2002/03-30-round-6-standings)
-*   [Round 5](/ind/articles/event-coverage/2002/03-30-round-5-standings)
-*   [Round 4](/ind/articles/event-coverage/2002/03-30-round-4-standings)
-*   [Round 3](/ind/articles/event-coverage/2002/03-30-round-3-standings)
+*   [Final Standings](/en/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-final-standings)
+*   [Round 13](/en/articles/event-coverage/2002/03-31-round-13-standings)
+*   [Round 12](/en/articles/event-coverage/2002/03-31-round-12-standings)
+*   [Round 11](/en/articles/event-coverage/2002/03-31-round-11-standings)
+*   [Round 10](/en/articles/event-coverage/2002/03-30-round-10-standings)
+*   [Round 9](/en/articles/event-coverage/2002/03-30-round-9-standings)
+*   [Round 8](/en/articles/event-coverage/2002/03-30-round-8-standings)
+*   [Round 7](/en/articles/event-coverage/2002/03-30-round-7-standings)
+*   [Round 6](/en/articles/event-coverage/2002/03-30-round-6-standings)
+*   [Round 5](/en/articles/event-coverage/2002/03-30-round-5-standings)
+*   [Round 4](/en/articles/event-coverage/2002/03-30-round-4-standings)
+*   [Round 3](/en/articles/event-coverage/2002/03-30-round-3-standings)
 *   [Round 2](https://web.archive.org/web/20201202033217/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2002-03-29)
 *   [Round 1](https://web.archive.org/web/20201202041045/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-standings-2002-03-29)

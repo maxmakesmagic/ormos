@@ -59,6 +59,6 @@ Membership level in the Pro Tour Players Club is used to determine invitations o
 *   [2000-2001 Season](/en/articles/event-coverage/undated/2000-2001-pro-tour-standings)
 *   [1999-2000 Season](/en/articles/event-coverage/undated/1999-2000-pro-tour-standings)
 *   [1998-1999 Season](/en/articles/event-coverage/undated/1998-1999-player-of-the-year-standings)
-*   [1997-1998 Season](/de/articles/event-coverage/undated/1997-1998-player-of-the-year-standings)
+*   [1997-1998 Season](/en/articles/event-coverage/undated/1997-1998-player-of-the-year-standings)
 *   1996-1997 Season
 *   [1995-1996 Season](/en/articles/event-coverage/undated/1995-1996-player-of-the-year-standings)

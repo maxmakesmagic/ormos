@@ -687,7 +687,7 @@ Note: final standings reflect the number of players participating in the event, 
 
 PAIRINGS
 
-DAY ONE:   [1](/de/events/2017/gpcle17/round-1-pairings)  [2](/nob/events/2017/gpsyd17/round-2-pairings)  [3](/nob/events/2017/gpsyd17/round-3-pairings)  [4](/nob/events/2017/gpsyd17/round-4-pairings)  [5](/nob/events/2017/gpsyd17/round-5-pairings)  [6](/nob/events/2017/gpsyd17/round-6-pairings)  [7](/nob/events/2017/gpsyd17/round-7-pairings)  [8](/en/events/2017/gpsyd17/round-8-pairings)  [9](/nob/events/2017/gpsyd17/round-9-pairings) 
+DAY ONE:   [1](/en/events/2017/gpcle17/round-1-pairings)  [2](/en/events/2017/gpsyd17/round-2-pairings)  [3](/en/events/2017/gpsyd17/round-3-pairings)  [4](/en/events/2017/gpsyd17/round-4-pairings)  [5](/en/events/2017/gpsyd17/round-5-pairings)  [6](/en/events/2017/gpsyd17/round-6-pairings)  [7](/en/events/2017/gpsyd17/round-7-pairings)  [8](/en/events/2017/gpsyd17/round-8-pairings)  [9](/en/events/2017/gpsyd17/round-9-pairings) 
 
 DAY TWO:   [10](/en/events/2017/gpsyd17/round-10-pairings)  [11](/en/events/2017/gpsyd17/round-11-pairings)  [12](/en/events/2017/gpsyd17/round-12-pairings)  [13](/en/events/2017/gpsyd17/round-13-pairings)  [14](/en/events/2017/gpsyd17/round-14-pairings) 
 

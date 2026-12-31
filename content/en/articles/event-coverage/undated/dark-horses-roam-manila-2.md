@@ -152,7 +152,7 @@ Jiro Francisco, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2006/03-17-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/03-17-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -166,25 +166,25 @@ Jiro Francisco, 2-0
 
 ## pairings, results, standings
 
-[Final](/es/articles/event-coverage/2006/03-19-final-standings)
+[Final](/en/articles/event-coverage/2006/03-19-final-standings)
 
 Pairings
 
 [13](/en/articles/event-coverage/2006/03-19-round-13-pairings) [12](/en/articles/event-coverage/2006/03-19-round-12-pairings) [11](/en/articles/event-coverage/2006/03-18-round-11-pairings) [10](/en/articles/event-coverage/2006/03-18-round-10-pairings) [9](/en/articles/event-coverage/2006/03-18-round-9-pairings) [8](/en/articles/event-coverage/2006/03-18-round-8-pairings)
 
-[7](/es/articles/event-coverage/2006/03-18-round-7-pairings) [6](https://web.archive.org/web/20220629172927/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-03-18) [5](/es/articles/event-coverage/2006/03-18-round-5-pairings) [4](/es/articles/event-coverage/2006/03-18-round-4-pairings) [3](/es/articles/event-coverage/2006/03-17-round-3-pairings) [2](/es/articles/event-coverage/2006/03-17-round-2-pairings) [1](/es/articles/event-coverage/2006/03-17-round-1-pairings)
+[7](/en/articles/event-coverage/2006/03-18-round-7-pairings) [6](https://web.archive.org/web/20220629172927/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-03-18) [5](/en/articles/event-coverage/2006/03-18-round-5-pairings) [4](/en/articles/event-coverage/2006/03-18-round-4-pairings) [3](/en/articles/event-coverage/2006/03-17-round-3-pairings) [2](/en/articles/event-coverage/2006/03-17-round-2-pairings) [1](/en/articles/event-coverage/2006/03-17-round-1-pairings)
 
 Results
 
 [13](/en/articles/event-coverage/2006/03-19-round-13-results) [12](/en/articles/event-coverage/2006/03-19-round-12-results) [11](/en/articles/event-coverage/2006/03-19-round-11-results) [10](/en/articles/event-coverage/2006/03-18-round-10-results) [9](/en/articles/event-coverage/2006/03-18-round-9-results) [8](/en/articles/event-coverage/2006/03-18-round-8-results)
 
-[7](/es/articles/event-coverage/2006/03-18-round-7-results) [6](/es/articles/event-coverage/2006/03-18-round-6-results) [5](/es/articles/event-coverage/2006/03-18-round-5-results) [4](/es/articles/event-coverage/2006/03-18-round-4-results) [3](/es/articles/event-coverage/2006/03-18-round-3-results) [2](/es/articles/event-coverage/2006/03-17-round-2-results) [1](/es/articles/event-coverage/2006/03-17-round-1-results)
+[7](/en/articles/event-coverage/2006/03-18-round-7-results) [6](/en/articles/event-coverage/2006/03-18-round-6-results) [5](/en/articles/event-coverage/2006/03-18-round-5-results) [4](/en/articles/event-coverage/2006/03-18-round-4-results) [3](/en/articles/event-coverage/2006/03-18-round-3-results) [2](/en/articles/event-coverage/2006/03-17-round-2-results) [1](/en/articles/event-coverage/2006/03-17-round-1-results)
 
 Standings
 
-[13](/es/articles/event-coverage/2006/03-19-round-13-standings) [12](/es/articles/event-coverage/2006/03-19-round-12-standings) [11](/es/articles/event-coverage/2006/03-19-round-11-standings) [10](/es/articles/event-coverage/2006/03-18-round-10-standings) [9](/es/articles/event-coverage/2006/03-18-round-9-standings) [8](/es/articles/event-coverage/2006/03-18-round-8-standings)
+[13](/en/articles/event-coverage/2006/03-19-round-13-standings) [12](/en/articles/event-coverage/2006/03-19-round-12-standings) [11](/en/articles/event-coverage/2006/03-19-round-11-standings) [10](/en/articles/event-coverage/2006/03-18-round-10-standings) [9](/en/articles/event-coverage/2006/03-18-round-9-standings) [8](/en/articles/event-coverage/2006/03-18-round-8-standings)
 
-[7](/es/articles/event-coverage/2006/03-18-round-7-standings) [6](/es/articles/event-coverage/2006/03-18-round-6-standings) [5](/es/articles/event-coverage/2006/03-18-round-5-standings) [4](/es/articles/event-coverage/2006/03-18-round-4-standings) [3](/es/articles/event-coverage/2006/03-18-round-3-standings) [2](/es/articles/event-coverage/2006/03-17-round-2-standings) [1](/es/articles/event-coverage/2006/03-17-round-1-standings)
+[7](/en/articles/event-coverage/2006/03-18-round-7-standings) [6](/en/articles/event-coverage/2006/03-18-round-6-standings) [5](/en/articles/event-coverage/2006/03-18-round-5-standings) [4](/en/articles/event-coverage/2006/03-18-round-4-standings) [3](/en/articles/event-coverage/2006/03-18-round-3-standings) [2](/en/articles/event-coverage/2006/03-17-round-2-standings) [1](/en/articles/event-coverage/2006/03-17-round-1-standings)
 
 ## BLOG
 

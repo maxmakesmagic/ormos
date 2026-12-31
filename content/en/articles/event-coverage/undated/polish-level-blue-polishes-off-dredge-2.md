@@ -139,11 +139,11 @@ Nikolaus Eigner, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/cym/articles/event-coverage/2008/03-15-day-1-player-list-green): Day 1 Playerlist (Green)
+*   [Info](/en/articles/event-coverage/2008/03-15-day-1-player-list-green): Day 1 Playerlist (Green)
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2008/03-15-day-1-player-list-blue): Day 1 Playerlist (Blue)
+*   [Info](/en/articles/event-coverage/2008/03-15-day-1-player-list-blue): Day 1 Playerlist (Blue)
 
     *by Event Coverage Staff*
 
@@ -157,7 +157,7 @@ Nikolaus Eigner, 2-0
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2008/03-16-final-standings)
+[Final](/en/articles/event-coverage/2008/03-16-final-standings-2)
 
 <>Day 2
 
@@ -165,43 +165,43 @@ Nikolaus Eigner, 2-0
 
 Pairings
 
-[15](/de/articles/event-coverage/2008/03-16-round-15-pairings) [14](/en/articles/event-coverage/2008/03-16-round-14-pairings) [13](/en/articles/event-coverage/2008/03-16-round-13-pairings-2) [12](/it/articles/event-coverage/2008/03-16-round-12-pairings) [11](/en/articles/event-coverage/2008/03-16-round-11-pairings) [10](/en/articles/event-coverage/2008/03-16-round-10-pairings-2)
+[15](/en/articles/event-coverage/2008/03-16-round-15-pairings-2) [14](/en/articles/event-coverage/2008/03-16-round-14-pairings) [13](/en/articles/event-coverage/2008/03-16-round-13-pairings-2) [12](/en/articles/event-coverage/2008/03-16-round-12-pairings-2) [11](/en/articles/event-coverage/2008/03-16-round-11-pairings) [10](/en/articles/event-coverage/2008/03-16-round-10-pairings-2)
 
 Results
 
-[15](/de/articles/event-coverage/2008/03-16-round-15-results) [14](/en/articles/event-coverage/2008/03-16-round-14-results-2) [13](https://web.archive.org/web/20220930224741/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0) [12](/it/articles/event-coverage/2008/03-16-round-12-results) [11](/it/articles/event-coverage/2008/03-16-round-11-results) [10](/it/articles/event-coverage/2008/03-16-round-10-results)
+[15](/en/articles/event-coverage/2008/03-16-round-15-results-2) [14](/en/articles/event-coverage/2008/03-16-round-14-results-2) [13](https://web.archive.org/web/20220930224741/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0) [12](/en/articles/event-coverage/2008/03-16-round-12-results-2) [11](/en/articles/event-coverage/2008/03-16-round-11-results-2) [10](/en/articles/event-coverage/2008/03-16-round-10-results-2)
 
 Standings
 
-[15](/it/articles/event-coverage/2008/03-16-round-15-standings) [14](/it/articles/event-coverage/2008/03-16-round-14-standings) [13](/it/articles/event-coverage/2008/03-16-round-13-standings) [12](/it/articles/event-coverage/2008/03-16-round-12-standings) [11](/it/articles/event-coverage/2008/03-16-round-11-standings) [10](/it/articles/event-coverage/2008/03-16-round-10-standings)
+[15](/en/articles/event-coverage/2008/03-16-round-15-standings-2) [14](/en/articles/event-coverage/2008/03-16-round-14-standings-2) [13](/en/articles/event-coverage/2008/03-16-round-13-standings-2) [12](/en/articles/event-coverage/2008/03-16-round-12-standings-2) [11](/en/articles/event-coverage/2008/03-16-round-11-standings-2) [10](/en/articles/event-coverage/2008/03-16-round-10-standings-2)
 
 Blue Bracket
 
 Pairings
 
-[9](/nob/articles/event-coverage/2008/03-15-round-9-pairings-blue) [8](/nob/articles/event-coverage/2008/03-15-round-8-pairings-blue) [7](https://web.archive.org/web/20220930232955/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15) [6](/de/articles/event-coverage/2008/03-15-round-6-pairings-blue) [5](/de/articles/event-coverage/2008/03-15-round-5-pairings-blue) [4](/de/articles/event-coverage/2008/03-15-round-4-pairings-blue) [3](/de/articles/event-coverage/2008/03-15-round-3-pairings-blue) [2](/de/articles/event-coverage/2008/03-15-round-2-pairings-blue) [1](/de/articles/event-coverage/2008/03-15-round-1-pairings-blue)
+[9](/en/articles/event-coverage/2008/03-15-round-9-pairings-blue) [8](/en/articles/event-coverage/2008/03-15-round-8-pairings-blue) [7](https://web.archive.org/web/20220930232955/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15) [6](/en/articles/event-coverage/2008/03-15-round-6-pairings-blue) [5](/en/articles/event-coverage/2008/03-15-round-5-pairings-blue) [4](/en/articles/event-coverage/2008/03-15-round-4-pairings-blue) [3](/en/articles/event-coverage/2008/03-15-round-3-pairings-blue) [2](/en/articles/event-coverage/2008/03-15-round-2-pairings-blue) [1](/en/articles/event-coverage/2008/03-15-round-1-pairings-blue)
 
 Results
 
-[9](/nob/articles/event-coverage/2008/03-15-round-9-results-blue) [8](/nob/articles/event-coverage/2008/03-15-round-8-results-blue) [7](/it/articles/event-coverage/2008/03-15-round-7-results-blue) [6](/nl/articles/event-coverage/2008/03-15-round-6-results-blue) [5](/de/articles/event-coverage/2008/03-15-round-5-results-blue) [4](/de/articles/event-coverage/2008/03-15-round-4-results-blue) [3](/de/articles/event-coverage/2008/03-15-round-3-results-blue) [2](/de/articles/event-coverage/2008/03-15-round-2-results-blue) [1](/de/articles/event-coverage/2008/03-15-round-1-results-blue)
+[9](/en/articles/event-coverage/2008/03-15-round-9-results-blue) [8](/en/articles/event-coverage/2008/03-15-round-8-results-blue) [7](/en/articles/event-coverage/2008/03-15-round-7-results-blue) [6](/en/articles/event-coverage/2008/03-15-round-6-results-blue) [5](/en/articles/event-coverage/2008/03-15-round-5-results-blue) [4](/en/articles/event-coverage/2008/03-15-round-4-results-blue) [3](/en/articles/event-coverage/2008/03-15-round-3-results-blue) [2](/en/articles/event-coverage/2008/03-15-round-2-results-blue) [1](/en/articles/event-coverage/2008/03-15-round-1-results-blue)
 
 Standings
 
-[9](/de/articles/event-coverage/2008/03-15-round-9-standings-blue) [8](/de/articles/event-coverage/2008/03-15-round-8-standings-blue) [7](/de/articles/event-coverage/2008/03-15-round-7-standings-blue) [6](/de/articles/event-coverage/2008/03-15-round-6-standings-blue) [5](/de/articles/event-coverage/2008/03-15-round-5-standings-blue) [4](/de/articles/event-coverage/2008/03-15-round-4-standings-blue) [3](/de/articles/event-coverage/2008/03-15-round-3-standings-blue) [2](/de/articles/event-coverage/2008/03-15-round-2-standings-blue) [1](/de/articles/event-coverage/2008/03-15-round-1-standings-blue)
+[9](/en/articles/event-coverage/2008/03-15-round-9-standings-blue) [8](/en/articles/event-coverage/2008/03-15-round-8-standings-blue) [7](/en/articles/event-coverage/2008/03-15-round-7-standings-blue) [6](/en/articles/event-coverage/2008/03-15-round-6-standings-blue) [5](/en/articles/event-coverage/2008/03-15-round-5-standings-blue) [4](/en/articles/event-coverage/2008/03-15-round-4-standings-blue) [3](/en/articles/event-coverage/2008/03-15-round-3-standings-blue) [2](/en/articles/event-coverage/2008/03-15-round-2-standings-blue) [1](/en/articles/event-coverage/2008/03-15-round-1-standings-blue)
 
 Green Bracket
 
 Pairings
 
-[9](/de/articles/event-coverage/2008/03-15-round-9-pairings-green) [8](/it/articles/event-coverage/2008/03-15-round-8-pairings-green) [7](/it/articles/event-coverage/2008/03-15-round-7-pairings-green) [6](/cym/articles/event-coverage/2008/03-15-round-6-pairings-green) [5](/it/articles/event-coverage/2008/03-15-round-5-pairings-green) [4](/it/articles/event-coverage/2008/03-15-round-4-pairings-green) [3](/cym/articles/event-coverage/2008/03-15-round-3-pairings-green) [2](/cym/articles/event-coverage/2008/03-15-round-2-pairings-green) [1](/cym/articles/event-coverage/2008/03-15-round-1-pairings-green)
+[9](/en/articles/event-coverage/2008/03-15-round-9-pairings-green) [8](/en/articles/event-coverage/2008/03-15-round-8-pairings-green) [7](/en/articles/event-coverage/2008/03-15-round-7-pairings-green) [6](/en/articles/event-coverage/2008/03-15-round-6-pairings-green) [5](/en/articles/event-coverage/2008/03-15-round-5-pairings-green) [4](/en/articles/event-coverage/2008/03-15-round-4-pairings-green) [3](/en/articles/event-coverage/2008/03-15-round-3-pairings-green) [2](/en/articles/event-coverage/2008/03-15-round-2-pairings-green) [1](/en/articles/event-coverage/2008/03-15-round-1-pairings-green)
 
 Results
 
-[9](/de/articles/event-coverage/2008/03-15-round-9-results-green) [8](/it/articles/event-coverage/2008/03-15-round-8-results-green) [7](https://web.archive.org/web/20220930222650/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-green-2008-03-15) [6](/cym/articles/event-coverage/2008/03-15-round-6-results-green) [5](/it/articles/event-coverage/2008/03-15-round-5-results-green) [4](/it/articles/event-coverage/2008/03-15-round-4-results-green) [3](/cym/articles/event-coverage/2008/03-15-round-3-results-green) [2](https://web.archive.org/web/20220930221615/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-green-2008-03-15) [1](/cym/articles/event-coverage/2008/03-15-round-1-results-green)
+[9](/en/articles/event-coverage/2008/03-15-round-9-results-green) [8](/en/articles/event-coverage/2008/03-15-round-8-results-green) [7](https://web.archive.org/web/20220930222650/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-green-2008-03-15) [6](/en/articles/event-coverage/2008/03-15-round-6-results-green) [5](/en/articles/event-coverage/2008/03-15-round-5-results-green) [4](/en/articles/event-coverage/2008/03-15-round-4-results-green) [3](/en/articles/event-coverage/2008/03-15-round-3-results-green) [2](https://web.archive.org/web/20220930221615/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-green-2008-03-15) [1](/en/articles/event-coverage/2008/03-15-round-1-results-green)
 
 Standings
 
-[9](/it/articles/event-coverage/2008/03-15-round-9-standings-green) [8](/it/articles/event-coverage/2008/03-15-round-8-standings-green) [7](/it/articles/event-coverage/2008/03-15-round-7-standings-green) [6](/it/articles/event-coverage/2008/03-15-round-6-standings-green) [5](/it/articles/event-coverage/2008/03-15-round-5-standings-green) [4](/it/articles/event-coverage/2008/03-15-round-4-standings-green) [3](/it/articles/event-coverage/2008/03-15-round-3-standings-green) [2](/it/articles/event-coverage/2008/03-15-round-2-standings-green) [1](/it/articles/event-coverage/2008/03-15-round-1-standings-green)
+[9](/en/articles/event-coverage/2008/03-15-round-9-standings-green) [8](/en/articles/event-coverage/2008/03-15-round-8-standings-green) [7](/en/articles/event-coverage/2008/03-15-round-7-standings-green) [6](/en/articles/event-coverage/2008/03-15-round-6-standings-green) [5](/en/articles/event-coverage/2008/03-15-round-5-standings-green) [4](/en/articles/event-coverage/2008/03-15-round-4-standings-green) [3](/en/articles/event-coverage/2008/03-15-round-3-standings-green) [2](/en/articles/event-coverage/2008/03-15-round-2-standings-green) [1](/en/articles/event-coverage/2008/03-15-round-1-standings-green)
 
 ## BLOG
 

@@ -60,7 +60,7 @@ Other cool stuff may be happening, too! Contact your local organizer for more in
 
 *\*NO PURCHASE NECESSARY. Offer requires* **Magic** 2014—*Duels of the Planeswalkers game and respective game account.*
 
- *Offer available in select countries only. Go to [http://www.wizards.com/dotp](/fr/events/2013/d14newplayertoolkit/magic-2014-duels-of-the-planeswalkers-new-player-toolkit) for a list. Code redeemable once per person. This offer is not transferable or good with any other offer, and may not be redeemed for cash. Wizards of the Coast reserves the right to modify, suspend, or cancel this offer for any reason.* 
+ *Offer available in select countries only. Go to [http://www.wizards.com/dotp](/en/events/2013/d14newplayertoolkit/magic-2014-duels-of-the-planeswalkers-new-player-toolkit) for a list. Code redeemable once per person. This offer is not transferable or good with any other offer, and may not be redeemed for cash. Wizards of the Coast reserves the right to modify, suspend, or cancel this offer for any reason.* 
 
 ### What Do I Get?
 

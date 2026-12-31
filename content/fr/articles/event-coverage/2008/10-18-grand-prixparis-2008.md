@@ -97,7 +97,7 @@ La saison des Grand Prix s’achève en beauté avec ce Grand Prix Paris ayant l
 
     *by Event Coverage Staff*
 
-*   [Info](/it/events/2008/gppar08/day-2-player-list): Day 2 Player List
+*   [Info](/en/events/2008/gppar08/day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -109,7 +109,7 @@ La saison des Grand Prix s’achève en beauté avec ce Grand Prix Paris ayant l
 
     *by Event Coverage Staff*
 
-*   [Info](/it/events/2008/gppar08/blue-bracket-day-1-player-list): Day 1 Player List (Blue Bracket)
+*   [Info](/en/events/2008/gppar08/blue-bracket-day-1-player-list): Day 1 Player List (Blue Bracket)
 
     *by Event Coverage Staff*
 
@@ -117,7 +117,7 @@ La saison des Grand Prix s’achève en beauté avec ce Grand Prix Paris ayant l
 
     *by Event Coverage Staff*
 
-*   [Info](/it/events/2008/gppar08/green-bracket-day-1-player-list): Day 1 Player List (Green Bracket)
+*   [Info](/en/events/2008/gppar08/green-bracket-day-1-player-list): Day 1 Player List (Green Bracket)
 
     *by Event Coverage Staff*
 
@@ -131,43 +131,43 @@ Day 2
 
 Pairings
 
-[15](/it/events/2008/gppar08/pairings-round-15) [14](/it/articles/event-coverage/2008/10-18-pairings-round-14) [13](/it/events/2008/gppar08/pairings-round-13) [12](/it/events/2008/gppar08/pairings-round-12) [11](/it/events/2008/gppar08/pairings-round-11) [10](/it/events/2008/gppar08/pairings-round-10) 
+[15](/en/events/2008/gppar08/pairings-round-15) [14](/en/articles/event-coverage/2008/10-18-pairings-round-14-2) [13](/en/events/2008/gppar08/pairings-round-13) [12](/en/events/2008/gppar08/pairings-round-12) [11](/en/events/2008/gppar08/pairings-round-11) [10](/en/events/2008/gppar08/pairings-round-10) 
 
 Results
 
-[15](/it/events/2008/gppar08/results-round-15) [14](/it/articles/event-coverage/2008/10-18-results-round-14) [13](/it/events/2008/gppar08/results-round-13) [12](/it/articles/event-coverage/2008/10-18-results-round-12) [11](/it/events/2008/gppar08/results-round-11) [10](/it/articles/event-coverage/2008/10-18-results-round-10) 
+[15](/en/events/2008/gppar08/results-round-15) [14](/en/articles/event-coverage/2008/10-18-results-round-14-3) [13](/en/events/2008/gppar08/results-round-13) [12](/en/articles/event-coverage/2008/10-18-results-round-12-2) [11](/en/events/2008/gppar08/results-round-11) [10](/en/articles/event-coverage/2008/10-18-results-round-10-2) 
 
 Standings
 
-[15](/it/events/2008/gppar08/standings-round-15) [14](/it/events/2008/gppar08/standings-round-14) [13](/it/events/2008/gppar08/standings-round-13) [12](/it/articles/event-coverage/2008/10-18-standings-round-12) [11](/it/events/2008/gppar08/standings-round-11) [10](/it/events/2008/gppar08/standings-round-10) 
+[15](/en/events/2008/gppar08/standings-round-15) [14](/en/events/2008/gppar08/standings-round-14) [13](/en/events/2008/gppar08/standings-round-13) [12](/en/articles/event-coverage/2008/10-18-standings-round-12-2) [11](/en/events/2008/gppar08/standings-round-11) [10](/en/events/2008/gppar08/standings-round-10) 
 
 Day 1 - Blue Bracket
 
 Pairings
 
-[9](/it/events/2008/gppar08/blue-bracket-pairings-round-9) [8](/it/events/2008/gppar08/blue-bracket-pairings-round-8) [7](/it/events/2008/gppar08/blue-bracket-pairings-round-7) [6](/it/events/2008/gppar08/blue-bracket-pairings-round-6) [5](/it/events/2008/gppar08/blue-bracket-pairings-round-5) [4](/it/events/2008/gppar08/blue-bracket-pairings-round-4) [3](/it/events/2008/gppar08/blue-bracket-pairings-round-3) [2](/it/events/2008/gppar08/blue-bracket-pairings-round-2) [1](/it/events/2008/gppar08/blue-bracket-pairings-round-1) 
+[9](/en/events/2008/gppar08/blue-bracket-pairings-round-9) [8](/en/events/2008/gppar08/blue-bracket-pairings-round-8) [7](/en/events/2008/gppar08/blue-bracket-pairings-round-7) [6](/en/events/2008/gppar08/blue-bracket-pairings-round-6) [5](/en/events/2008/gppar08/blue-bracket-pairings-round-5) [4](/en/events/2008/gppar08/blue-bracket-pairings-round-4) [3](/en/events/2008/gppar08/blue-bracket-pairings-round-3) [2](/en/events/2008/gppar08/blue-bracket-pairings-round-2) [1](/en/events/2008/gppar08/blue-bracket-pairings-round-1) 
 
 Results
 
-[9](/it/events/2008/gppar08/blue-bracket-results-round-9) [8](/it/events/2008/gppar08/blue-bracket-results-round-8) [7](/it/events/2008/gppar08/blue-bracket-results-round-7) [6](/it/events/2008/gppar08/blue-bracket-results-round-6) [5](/it/events/2008/gppar08/blue-bracket-results-round-5) [4](/it/events/2008/gppar08/blue-bracket-results-round-4) [3](/it/articles/event-coverage/2008/10-18-blue-bracket-results-round-3) [2](/it/events/2008/gppar08/blue-bracket-results-round-2) [1](/it/events/2008/gppar08/blue-bracket-results-round-1) 
+[9](/en/events/2008/gppar08/blue-bracket-results-round-9) [8](/en/events/2008/gppar08/blue-bracket-results-round-8) [7](/en/events/2008/gppar08/blue-bracket-results-round-7) [6](/en/events/2008/gppar08/blue-bracket-results-round-6) [5](/en/events/2008/gppar08/blue-bracket-results-round-5) [4](/en/events/2008/gppar08/blue-bracket-results-round-4) [3](/en/articles/event-coverage/2008/10-18-blue-bracket-results-round-3) [2](/en/events/2008/gppar08/blue-bracket-results-round-2) [1](/en/events/2008/gppar08/blue-bracket-results-round-1) 
 
 Standings
 
-[9](/it/events/2008/gppar08/blue-bracket-standings-round-9) [8](/it/events/2008/gppar08/blue-bracket-standings-round-8) [7](/it/events/2008/gppar08/blue-bracket-standings-round-7) [6](/it/events/2008/gppar08/blue-bracket-standings-round-6) [5](/it/events/2008/gppar08/blue-bracket-standings-round-5) [4](/it/events/2008/gppar08/blue-bracket-standings-round-4) [3](/it/events/2008/gppar08/blue-bracket-standings-round-3) [2](/it/events/2008/gppar08/blue-bracket-standings-round-2) [1](/it/events/2008/gppar08/blue-bracket-standings-round-1) 
+[9](/en/events/2008/gppar08/blue-bracket-standings-round-9) [8](/en/events/2008/gppar08/blue-bracket-standings-round-8) [7](/en/events/2008/gppar08/blue-bracket-standings-round-7) [6](/en/events/2008/gppar08/blue-bracket-standings-round-6) [5](/en/events/2008/gppar08/blue-bracket-standings-round-5) [4](/en/events/2008/gppar08/blue-bracket-standings-round-4) [3](/en/events/2008/gppar08/blue-bracket-standings-round-3) [2](/en/events/2008/gppar08/blue-bracket-standings-round-2) [1](/en/events/2008/gppar08/blue-bracket-standings-round-1) 
 
 Day 1 - Green Bracket
 
 Pairings
 
-[9](/nl/events/2008/gppar08/green-bracket-pairings-round-9) [8](/it/articles/event-coverage/2008/10-18-green-bracket-pairings-round-8) [7](/it/events/2008/gppar08/green-bracket-pairings-round-7) [6](/it/events/2008/gppar08/green-bracket-pairings-round-6) [5](/it/events/2008/gppar08/green-bracket-pairings-round-5) [4](/it/events/2008/gppar08/green-bracket-pairings-round-4) [3](/nl/articles/event-coverage/2008/10-18-green-bracket-pairings-round-3) [2](/it/articles/event-coverage/2008/10-18-green-bracket-pairings-round-2) [1](/it/articles/event-coverage/2008/10-18-green-bracket-pairings-round-1) 
+[9](/en/events/2008/gppar08/green-bracket-pairings-round-9) [8](/en/articles/event-coverage/2008/10-18-green-bracket-pairings-round-8) [7](/en/events/2008/gppar08/green-bracket-pairings-round-7) [6](/en/events/2008/gppar08/green-bracket-pairings-round-6) [5](/en/events/2008/gppar08/green-bracket-pairings-round-5) [4](/en/events/2008/gppar08/green-bracket-pairings-round-4) [3](/en/articles/event-coverage/2008/10-18-green-bracket-pairings-round-3) [2](/en/articles/event-coverage/2008/10-18-green-bracket-pairings-round-2) [1](/en/articles/event-coverage/2008/10-18-green-bracket-pairings-round-1) 
 
 Results
 
-[9](/nl/events/2008/gppar08/green-bracket-results-round-9) [8](/it/articles/event-coverage/2008/10-18-green-bracket-results-round-8) [7](/it/events/2008/gppar08/green-bracket-results-round-7) [6](/it/events/2008/gppar08/green-bracket-results-round-6) [5](/it/articles/event-coverage/2008/10-18-green-bracket-results-round-5) [4](/it/articles/event-coverage/2008/10-18-green-bracket-results-round-4) [3](/nl/articles/event-coverage/2008/10-18-green-bracket-results-round-3) [2](/nl/events/2008/gppar08/green-bracket-results-round-2) [1](/nl/articles/event-coverage/2008/10-18-green-bracket-results-round-1) 
+[9](/en/events/2008/gppar08/green-bracket-results-round-9) [8](/en/articles/event-coverage/2008/10-18-green-bracket-results-round-8) [7](/en/events/2008/gppar08/green-bracket-results-round-7) [6](/en/events/2008/gppar08/green-bracket-results-round-6) [5](/en/articles/event-coverage/2008/10-18-green-bracket-results-round-5) [4](/en/articles/event-coverage/2008/10-18-green-bracket-results-round-4) [3](/en/articles/event-coverage/2008/10-18-green-bracket-results-round-3) [2](/en/events/2008/gppar08/green-bracket-results-round-2) [1](/en/articles/event-coverage/2008/10-18-green-bracket-results-round-1) 
 
 Standings
 
-[9](/it/events/2008/gppar08/green-bracket-standings-round-9) [8](/it/events/2008/gppar08/green-bracket-standings-round-8) [7](/it/events/2008/gppar08/green-bracket-standings-round-7) [6](/it/events/2008/gppar08/green-bracket-standings-round-6) [5](/it/events/2008/gppar08/green-bracket-standings-round-5) [4](/it/events/2008/gppar08/green-bracket-standings-round-4) [3](/it/events/2008/gppar08/green-bracket-standings-round-3) [2](/it/events/2008/gppar08/green-bracket-standings-round-2) [1](/it/events/2008/gppar08/green-bracket-standings-round-1) 
+[9](/en/events/2008/gppar08/green-bracket-standings-round-9) [8](/en/events/2008/gppar08/green-bracket-standings-round-8) [7](/en/events/2008/gppar08/green-bracket-standings-round-7) [6](/en/events/2008/gppar08/green-bracket-standings-round-6) [5](/en/events/2008/gppar08/green-bracket-standings-round-5) [4](/en/events/2008/gppar08/green-bracket-standings-round-4) [3](/en/events/2008/gppar08/green-bracket-standings-round-3) [2](/en/events/2008/gppar08/green-bracket-standings-round-2) [1](/en/events/2008/gppar08/green-bracket-standings-round-1) 
 
   
 

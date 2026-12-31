@@ -46,9 +46,9 @@ render_recovery: []
 
 Additional statistical information can be found here:  
 
-*   Pro Tour Top 8s: [Lifetime](/en/articles/event-coverage/undated/lifetime-pro-tour-top-8s) | [By Event](/es/articles/event-coverage/undated/pro-tour-top-8-lists-2)
-*   Grand Prix Top 8s: [Lifetime](https://web.archive.org/web/20130511051314/http://www.wizards.com/Magic/Magazine/Events.aspx?x=grandprix/standings/top8byplayer) | [By Event](/jav/articles/event-coverage/undated/grand-prix-top-8-lists)
-*   Masters Series Top 8s: [Lifetime](/en/articles/event-coverage/undated/lifetime-masters-top-8-lists) | [By Event](/de/articles/event-coverage/undated/masters-top-8-lists)
+*   Pro Tour Top 8s: [Lifetime](/en/articles/event-coverage/undated/lifetime-pro-tour-top-8s) | [By Event](/en/articles/event-coverage/undated/pro-tour-top-8-lists-2)
+*   Grand Prix Top 8s: [Lifetime](https://web.archive.org/web/20130511051314/http://www.wizards.com/Magic/Magazine/Events.aspx?x=grandprix/standings/top8byplayer) | [By Event](/en/articles/event-coverage/undated/grand-prix-top-8-lists-5)
+*   Masters Series Top 8s: [Lifetime](/en/articles/event-coverage/undated/lifetime-masters-top-8-lists) | [By Event](/en/articles/event-coverage/undated/masters-top-8-lists)
 *   [Player of the Year Races](/en/articles/event-coverage/undated/player-and-rookie-of-the-year-winners)
 
 Note: Statistics updated through June 25, 2012.

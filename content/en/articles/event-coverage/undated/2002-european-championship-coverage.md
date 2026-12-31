@@ -47,7 +47,7 @@ It ended the same way a lot of Standard games have ended in the last few months:
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1.<b>David Brucker</b></td>&#10;			<td>$15,000</td>&#10;		</tr><tr><td>2.<b>Christophe Haim</b></td>&#10;			<td>$7,500</td>&#10;		</tr><tr><td>3.<b>Victor van den Broek</b></td>&#10;			<td>$5,500</td>&#10;		</tr><tr><td>4.<b>Marco Lombardi</b></td>&#10;			<td>$4,500</td>&#10;		</tr><tr><td>5.<b>Amiel Tenenbaum</b></td>&#10;			<td>$3,000</td>&#10;		</tr><tr><td>6.<b>Anton Jonsson</b></td>&#10;			<td>$2,500</td>&#10;		</tr><tr><td>7.<b>Roland Bode</b></td>&#10;			<td>$2,000</td>&#10;		</tr><tr><td>8.<b>Svend Geertsen</b></td>&#10;			<td>$1,500</td>&#10;		</tr></tbody></table>
 
-(Click [here](/it/articles/event-coverage/2002/06-30-european-championship-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2002/06-30-european-championship-final-standings) for complete final standings)
 
  
 
@@ -195,7 +195,7 @@ Christophe Haim
 
     *by Kim Eikefet*
 
-*   [Player List](/it/articles/event-coverage/2002/06-28-european-championship-player-list)
+*   [Player List](/en/articles/event-coverage/2002/06-28-european-championship-player-list)
 
     *by Sideboard Staff*
 
@@ -408,51 +408,51 @@ PAIRINGS
 *   [Round 14](/en/articles/event-coverage/2002/06-29-round-14-pairings)
 *   [Round 13](/en/articles/event-coverage/2002/06-29-round-13-pairings)
 *   [Round 12](/en/articles/event-coverage/2002/06-29-round-12-pairings)
-*   [Round 11](/it/articles/event-coverage/2002/06-29-round-11-pairings)
-*   [Round 10](/it/articles/event-coverage/2002/06-29-round-10-pairings)
-*   [Round 9](/it/articles/event-coverage/2002/06-29-round-9-pairings)
-*   [Round 8](/it/articles/event-coverage/2002/06-29-round-8-pairings)
-*   [Round 7](/it/articles/event-coverage/2002/06-28-round-7-pairings)
-*   [Round 6](/it/articles/event-coverage/2002/06-28-round-6-pairings)
-*   [Round 5](/it/articles/event-coverage/2002/06-28-round-5-pairings)
-*   [Draft 2 Pods](/it/articles/event-coverage/2002/06-28-draft-2-pods)
-*   [Round 4](/it/articles/event-coverage/2002/06-28-round-4-pairings)
-*   [Round 3](/it/articles/event-coverage/2002/06-28-round-3-pairings)
-*   [Round 2](/it/articles/event-coverage/2002/06-28-round-2-pairings)
-*   [Round 1](/it/articles/event-coverage/2002/06-28-round-1-pairings)
-*   [Draft 1 Pods](/it/articles/event-coverage/2002/06-28-draft-1-pods)
+*   [Round 11](/en/articles/event-coverage/2002/06-29-round-11-pairings)
+*   [Round 10](/en/articles/event-coverage/2002/06-29-round-10-pairings)
+*   [Round 9](/en/articles/event-coverage/2002/06-29-round-9-pairings)
+*   [Round 8](/en/articles/event-coverage/2002/06-29-round-8-pairings)
+*   [Round 7](/en/articles/event-coverage/2002/06-28-round-7-pairings)
+*   [Round 6](/en/articles/event-coverage/2002/06-28-round-6-pairings)
+*   [Round 5](/en/articles/event-coverage/2002/06-28-round-5-pairings)
+*   [Draft 2 Pods](/en/articles/event-coverage/2002/06-28-draft-2-pods)
+*   [Round 4](/en/articles/event-coverage/2002/06-28-round-4-pairings)
+*   [Round 3](/en/articles/event-coverage/2002/06-28-round-3-pairings)
+*   [Round 2](/en/articles/event-coverage/2002/06-28-round-2-pairings)
+*   [Round 1](/en/articles/event-coverage/2002/06-28-round-1-pairings)
+*   [Draft 1 Pods](/en/articles/event-coverage/2002/06-28-draft-1-pods)
 
 RESULTS
 
 *   [Round 14](/en/articles/event-coverage/2002/06-29-round-14-results)
 *   [Round 13](/en/articles/event-coverage/2002/06-29-round-13-results)
 *   [Round 12](/en/articles/event-coverage/2002/06-29-round-12-results)
-*   [Round 11](/it/articles/event-coverage/2002/06-29-round-11-results)
+*   [Round 11](/en/articles/event-coverage/2002/06-29-round-11-results)
 *   [Round 10](/en/articles/event-coverage/2002/06-29-round-10-results)
-*   [Round 9](/it/articles/event-coverage/2002/06-29-round-9-results)
-*   [Round 8](/it/articles/event-coverage/2002/06-29-round-8-results)
-*   [Round 7](/it/articles/event-coverage/2002/06-28-round-7-results)
-*   [Round 6](/it/articles/event-coverage/2002/06-28-round-6-results)
-*   [Round 5](/it/articles/event-coverage/2002/06-28-round-5-results)
-*   [Round 4](/it/articles/event-coverage/2002/06-28-round-4-results)
-*   [Round 3](/it/articles/event-coverage/2002/06-28-round-3-results)
-*   [Round 2](/it/articles/event-coverage/2002/06-28-round-2-results)
-*   [Round 1](/it/articles/event-coverage/2002/06-28-round-1-results)
+*   [Round 9](/en/articles/event-coverage/2002/06-29-round-9-results)
+*   [Round 8](/en/articles/event-coverage/2002/06-29-round-8-results)
+*   [Round 7](/en/articles/event-coverage/2002/06-28-round-7-results)
+*   [Round 6](/en/articles/event-coverage/2002/06-28-round-6-results)
+*   [Round 5](/en/articles/event-coverage/2002/06-28-round-5-results)
+*   [Round 4](/en/articles/event-coverage/2002/06-28-round-4-results)
+*   [Round 3](/en/articles/event-coverage/2002/06-28-round-3-results)
+*   [Round 2](/en/articles/event-coverage/2002/06-28-round-2-results)
+*   [Round 1](/en/articles/event-coverage/2002/06-28-round-1-results)
 
 STANDINGS
 
-*   [Final Standings](/it/articles/event-coverage/2002/06-30-european-championship-final-standings)
-*   [Round 14](/it/articles/event-coverage/2002/06-29-round-14-standings)
-*   [Round 13](/it/articles/event-coverage/2002/06-29-round-13-standings)
-*   [Round 12](/it/articles/event-coverage/2002/06-29-round-12-standings)
-*   [Round 11](/it/articles/event-coverage/2002/06-29-round-11-standings)
-*   [Round 10](/it/articles/event-coverage/2002/06-29-round-10-standings)
-*   [Round 9](/it/articles/event-coverage/2002/06-29-round-9-standings)
-*   [Round 8](/it/articles/event-coverage/2002/06-29-round-8-standings)
-*   [Round 7](/it/articles/event-coverage/2002/06-28-round-7-standings)
-*   [Round 6](/it/articles/event-coverage/2002/06-28-round-6-standings)
-*   [Round 5](/it/articles/event-coverage/2002/06-28-round-5-standings)
-*   [Round 4](/it/articles/event-coverage/2002/06-28-round-4-standings)
-*   [Round 3](/it/articles/event-coverage/2002/06-28-round-3-standings)
-*   [Round 2](/it/articles/event-coverage/2002/06-28-round-2-standings)
-*   [Round 1](/it/articles/event-coverage/2002/06-28-round-1-standings)
+*   [Final Standings](/en/articles/event-coverage/2002/06-30-european-championship-final-standings)
+*   [Round 14](/en/articles/event-coverage/2002/06-29-round-14-standings)
+*   [Round 13](/en/articles/event-coverage/2002/06-29-round-13-standings)
+*   [Round 12](/en/articles/event-coverage/2002/06-29-round-12-standings)
+*   [Round 11](/en/articles/event-coverage/2002/06-29-round-11-standings)
+*   [Round 10](/en/articles/event-coverage/2002/06-29-round-10-standings)
+*   [Round 9](/en/articles/event-coverage/2002/06-29-round-9-standings)
+*   [Round 8](/en/articles/event-coverage/2002/06-29-round-8-standings)
+*   [Round 7](/en/articles/event-coverage/2002/06-28-round-7-standings)
+*   [Round 6](/en/articles/event-coverage/2002/06-28-round-6-standings)
+*   [Round 5](/en/articles/event-coverage/2002/06-28-round-5-standings)
+*   [Round 4](/en/articles/event-coverage/2002/06-28-round-4-standings)
+*   [Round 3](/en/articles/event-coverage/2002/06-28-round-3-standings)
+*   [Round 2](/en/articles/event-coverage/2002/06-28-round-2-standings)
+*   [Round 1](/en/articles/event-coverage/2002/06-28-round-1-standings)

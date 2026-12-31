@@ -71,14 +71,14 @@ A big week of events on the Pro Tour–Paris Qualifier circuit saw the continued
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101111000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Calgary, Alberta](/nob/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Phoenix, Arizona](/dan/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Calgary, Alberta](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-8)
+    *   [Phoenix, Arizona](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-9)
     *   [Burnaby, British Columbia](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-6)
     *   [Boise, Idaho](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-4)
     *   [Des Moines, Iowa](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-5)
     *   [Burnsville, Minnesota](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
     *   [Hattiesburg, Mississippi](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
-    *   [Midwest City, Oklahoma](/dan/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
+    *   [Midwest City, Oklahoma](/en/articles/event-coverage/2010/11-10-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2-2)
 
 *   **Scars of Mirrodin Game Day (Standard)**
     *   [All](https://web.archive.org/web/20101111000000/https://magic.wizards.com/en/events/coverage/scars-mirrodin-game-day-deck-lists)

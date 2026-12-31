@@ -56,7 +56,7 @@ The great stories out of last weekend's [Grand Prix Oakland](https://web.archive
 
 *   **Grand Prix Oakland (Limited)**
     *   [Top 8 Decklists](https://web.archive.org/web/20130830000000/https://magic.wizards.com/en/events/coverage/he%E2%80%99s-back-jensen-shows-mastery-oakland)
-    *   [Grinder Decklists](/nl/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland)
+    *   [Grinder Decklists](/en/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland)
 
 *   **Grand Prix Kitakyūshū (Standard)**
     *   [Top 8 Decklists](https://web.archive.org/web/20130830000000/https://magic.wizards.com/en/events/coverage/tans-courage-crushes-kitakyushu)

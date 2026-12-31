@@ -325,7 +325,7 @@ Willy Edel, 3-1
 
     *by Noah Weil and Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2006/10-19-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/10-19-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -339,22 +339,22 @@ Willy Edel, 3-1
 
 ## pairings, results, standings
 
-**[Final](/it/articles/event-coverage/2006/10-22-final-standings)**
+**[Final](/en/articles/event-coverage/2006/10-22-final-standings)**
 
 Pairings
 
 [15](/en/articles/event-coverage/2006/10-21-round-15-pairings) [14](/en/articles/event-coverage/2006/10-21-round-14-pairings) [13](/en/articles/event-coverage/2006/10-21-round-13-pairings) [12](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2006-10-21) [11](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2006-10-20) [10](/en/articles/event-coverage/2006/10-20-round-10-pairings) [9](/en/articles/event-coverage/2006/10-20-round-9-pairings) [8](/en/articles/event-coverage/2006/10-20-round-8-pairings)
 
-**[7](/en/articles/event-coverage/2006/10-20-round-7-pairings) [6](/en/articles/event-coverage/2006/10-20-round-6-pairings) [5](/nl/articles/event-coverage/2006/10-20-round-5-pairings) [4](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-10-20) [3](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2006-10-19) [2](/it/articles/event-coverage/2006/10-19-round-2-pairings) [1](/it/articles/event-coverage/2006/10-19-round-1-pairings)** 
+**[7](/en/articles/event-coverage/2006/10-20-round-7-pairings) [6](/en/articles/event-coverage/2006/10-20-round-6-pairings) [5](/en/articles/event-coverage/2006/10-20-round-5-pairings) [4](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-10-20) [3](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2006-10-19) [2](/en/articles/event-coverage/2006/10-19-round-2-pairings) [1](/en/articles/event-coverage/2006/10-19-round-1-pairings)** 
 
 Results
 
 [15](/en/articles/event-coverage/2006/10-21-round-15-results) [14](/en/articles/event-coverage/2006/10-21-round-14-results) [13](/en/articles/event-coverage/2006/10-21-round-13-results) [12](/en/articles/event-coverage/2006/10-21-round-12-results) [11](/en/articles/event-coverage/2006/10-21-round-11-results) [10](/en/articles/event-coverage/2006/10-20-round-10-results) [9](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2006-10-20) [8](/en/articles/event-coverage/2006/10-20-round-8-results)
 
-[7](/en/articles/event-coverage/2006/10-20-round-7-results) [6](/nl/articles/event-coverage/2006/10-20-round-6-results) [5](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2006-10-20) [4](/it/articles/event-coverage/2006/10-20-round-4-results) [3](https://web.archive.org/web/20211019195452/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-10-20) [2](/es/articles/event-coverage/2006/10-19-round-2-results) [1](/es/articles/event-coverage/2006/10-19-round-1-results)
+[7](/en/articles/event-coverage/2006/10-20-round-7-results) [6](/en/articles/event-coverage/2006/10-20-round-6-results) [5](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2006-10-20) [4](/en/articles/event-coverage/2006/10-20-round-4-results) [3](https://web.archive.org/web/20211019195452/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-10-20) [2](/en/articles/event-coverage/2006/10-19-round-2-results) [1](/en/articles/event-coverage/2006/10-19-round-1-results)
 
 Standings
 
-[15](/it/articles/event-coverage/2006/10-21-round-15-standings) [14](/it/articles/event-coverage/2006/10-21-round-14-standings) [13](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-10-21) [12](/it/articles/event-coverage/2006/10-21-round-12-standings) [11](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-10-21) [10](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-10-20) [9](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-10-20) [8](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-10-20)
+[15](/en/articles/event-coverage/2006/10-21-round-15-standings) [14](/en/articles/event-coverage/2006/10-21-round-14-standings) [13](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-10-21) [12](/en/articles/event-coverage/2006/10-21-round-12-standings) [11](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-10-21) [10](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-10-20) [9](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-10-20) [8](https://web.archive.org/web/20220810193753/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-10-20)
 
-[7](/it/articles/event-coverage/2006/10-20-round-7-standings) [6](/it/articles/event-coverage/2006/10-20-round-6-standings) [5](/it/articles/event-coverage/2006/10-20-round-5-standings) [4](/it/articles/event-coverage/2006/10-20-round-4-standings) [3](/it/articles/event-coverage/2006/10-20-round-3-standings) [2](/it/articles/event-coverage/2006/10-19-round-2-standings) [1](/it/articles/event-coverage/2006/10-19-round-1-standings)
+[7](/en/articles/event-coverage/2006/10-20-round-7-standings) [6](/en/articles/event-coverage/2006/10-20-round-6-standings) [5](/en/articles/event-coverage/2006/10-20-round-5-standings) [4](/en/articles/event-coverage/2006/10-20-round-4-standings) [3](/en/articles/event-coverage/2006/10-20-round-3-standings) [2](/en/articles/event-coverage/2006/10-19-round-2-standings) [1](/en/articles/event-coverage/2006/10-19-round-1-standings)

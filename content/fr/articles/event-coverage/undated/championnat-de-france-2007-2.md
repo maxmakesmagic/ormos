@@ -153,13 +153,13 @@ Nicolas Boistard
 
 Pairings
 
-[12](/en/articles/event-coverage/2007/07-15-round-12-pairings) [11](/en/articles/event-coverage/2007/07-15-round-11-pairings) [10](/en/articles/event-coverage/2007/07-15-round-10-pairings) [9](/en/articles/event-coverage/2007/07-15-round-9-pairings) [8](/en/articles/event-coverage/2007/07-15-round-8-pairings) [7](/fr/articles/event-coverage/2007/07-15-round-7-pairings)
+[12](/en/articles/event-coverage/2007/07-15-round-12-pairings) [11](/en/articles/event-coverage/2007/07-15-round-11-pairings) [10](/en/articles/event-coverage/2007/07-15-round-10-pairings) [9](/en/articles/event-coverage/2007/07-15-round-9-pairings) [8](/en/articles/event-coverage/2007/07-15-round-8-pairings) [7](/en/articles/event-coverage/2007/07-15-round-7-pairings)
 
 [6](/en/articles/event-coverage/2007/07-14-round-6-pairings) [5](/en/articles/event-coverage/2007/07-14-round-5-pairings) [4](/en/articles/event-coverage/2007/07-14-round-4-pairings) [3](/en/articles/event-coverage/2007/07-14-round-3-pairings) [2](/en/articles/event-coverage/2007/07-14-round-2-pairings) [1](/en/articles/event-coverage/2007/07-14-round-1-pairings)
 
 Results
 
-[12](/en/articles/event-coverage/2007/07-15-round-12-results) [11](/en/articles/event-coverage/2007/07-15-round-11-results) [10](/en/articles/event-coverage/2007/07-15-round-10-results) [9](/fr/articles/event-coverage/2007/07-15-round-9-results) [8](/fr/articles/event-coverage/2007/07-15-round-8-results) [7](/en/articles/event-coverage/2007/07-15-round-7-results)
+[12](/en/articles/event-coverage/2007/07-15-round-12-results) [11](/en/articles/event-coverage/2007/07-15-round-11-results) [10](/en/articles/event-coverage/2007/07-15-round-10-results) [9](/en/articles/event-coverage/2007/07-15-round-9-results) [8](/en/articles/event-coverage/2007/07-15-round-8-results) [7](/en/articles/event-coverage/2007/07-15-round-7-results)
 
 [6](/en/articles/event-coverage/2007/07-14-round-6-results) [5](/en/articles/event-coverage/2007/07-14-round-5-results) [4](/en/articles/event-coverage/2007/07-14-round-4-results) [3](/en/articles/event-coverage/2007/07-14-round-3-results) [2](/en/articles/event-coverage/2007/07-14-round-2-results) [1](/en/articles/event-coverage/2007/07-14-round-1-results)
 

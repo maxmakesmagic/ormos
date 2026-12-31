@@ -474,7 +474,7 @@ Benはこの爽快なコンボを決めた勢いのままに2-1の逆転勝利�
 
 *by Keita Mori*
 
-第12回戦を終え、そろそろスイスラウンドも終わりが見えてきた。これから最終ドラフトを迎えるにあたって[順位表](/it/articles/event-coverage/2006/05-06-round-12-standings)をざっと眺めてみると、以下のようなデータが出てくる。
+第12回戦を終え、そろそろスイスラウンドも終わりが見えてきた。これから最終ドラフトを迎えるにあたって[順位表](/en/articles/event-coverage/2006/05-06-round-12-standings)をざっと眺めてみると、以下のようなデータが出てくる。
 
 <table><tbody><tr><td>11勝1敗</td>&#10;						<td>1人</td>&#10;						<td>Rasmus Sibast</td>&#10;					</tr><tr><td>10勝2敗</td>&#10;						<td>6人</td>&#10;						<td>Terry Soh、大澤 拓也、中村 修平</td>&#10;					</tr><tr><td>9勝2敗1分</td>&#10;						<td>3人</td>&#10;						<td>Olivier Ruel、David Brucker</td>&#10;					</tr><tr><td>9勝3敗</td>&#10;						<td>15人</td>&#10;						<td>Richard Hoaen、Geoffrey Siron、樽 元気</td>&#10;					</tr></tbody></table>
 

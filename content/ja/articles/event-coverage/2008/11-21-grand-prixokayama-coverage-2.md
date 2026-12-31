@@ -166,7 +166,7 @@ Mitamura, Kazuya, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/sna/articles/event-coverage/2008/11-21-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2008/11-21-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -184,25 +184,25 @@ Mitamura, Kazuya, 2-1
 
 ## pairings, results, standings
 
-[Final](/tgl/events/2008/gpoka08/grand-prix-okayama-final-standings)
+[Final](/en/events/2008/gpoka08/grand-prix-okayama-final-standings)
 
 Pairings
 
-[14](/en/articles/event-coverage/2008/11-21-pairings-round-14) [13](https://web.archive.org/web/20220705134753/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-13-2008-11-21-0) [12](/sna/articles/event-coverage/2008/11-21-pairings-round-12) [11](/sna/articles/event-coverage/2008/11-21-pairings-round-11) [10](/sna/articles/event-coverage/2008/11-21-pairings-round-10) [9](/sna/articles/event-coverage/2008/11-21-pairings-round-9) 
+[14](/en/articles/event-coverage/2008/11-21-pairings-round-14) [13](https://web.archive.org/web/20220705134753/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-13-2008-11-21-0) [12](/en/articles/event-coverage/2008/11-21-pairings-round-12) [11](/en/articles/event-coverage/2008/11-21-pairings-round-11) [10](/en/articles/event-coverage/2008/11-21-pairings-round-10) [9](/en/articles/event-coverage/2008/11-21-pairings-round-9) 
 
-[8](/sna/articles/event-coverage/2008/11-21-pairings-round-8) [7](https://web.archive.org/web/20211025011902/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-7-2008-11-21-0) [6](/tgl/events/2008/gpoka08/pairings-round-6) [5](https://web.archive.org/web/20220703002737/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-5-2008-11-21-0) [4](/tgl/events/2008/gpoka08/pairings-round-4) [3](/tgl/events/2008/gpoka08/pairings-round-3) [2](/tgl/events/2008/gpoka08/pairings-round-2) [1](https://web.archive.org/web/20211028055609/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-21-0) 
+[8](/en/articles/event-coverage/2008/11-21-pairings-round-8) [7](https://web.archive.org/web/20211025011902/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-7-2008-11-21-0) [6](/en/events/2008/gpoka08/pairings-round-6) [5](https://web.archive.org/web/20220703002737/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-5-2008-11-21-0) [4](/en/events/2008/gpoka08/pairings-round-4) [3](/en/events/2008/gpoka08/pairings-round-3) [2](/en/events/2008/gpoka08/pairings-round-2) [1](https://web.archive.org/web/20211028055609/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-21-0) 
 
 Results
 
-[14](/sna/articles/event-coverage/2008/11-21-results-round-14) [13](/sna/articles/event-coverage/2008/11-21-results-round-13) [12](/sna/articles/event-coverage/2008/11-21-results-round-12) [11](/sna/articles/event-coverage/2008/11-21-results-round-11) [10](/sna/articles/event-coverage/2008/11-21-results-round-10) [9](/sna/articles/event-coverage/2008/11-21-results-round-9) 
+[14](/en/articles/event-coverage/2008/11-21-results-round-14) [13](/en/articles/event-coverage/2008/11-21-results-round-13) [12](/en/articles/event-coverage/2008/11-21-results-round-12) [11](/en/articles/event-coverage/2008/11-21-results-round-11) [10](/en/articles/event-coverage/2008/11-21-results-round-10) [9](/en/articles/event-coverage/2008/11-21-results-round-9) 
 
-[8](/sna/articles/event-coverage/2008/11-21-results-round-8) [7](https://web.archive.org/web/20220704234733/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-11-21-0) [6](/tgl/events/2008/gpoka08/results-round-6) [5](/tgl/events/2008/gpoka08/results-round-5) [4](/tgl/events/2008/gpoka08/results-round-4) [3](/tgl/events/2008/gpoka08/results-round-3) [2](/tgl/events/2008/gpoka08/results-round-2) 
+[8](/en/articles/event-coverage/2008/11-21-results-round-8-2) [7](https://web.archive.org/web/20220704234733/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-11-21-0) [6](/en/events/2008/gpoka08/results-round-6) [5](/en/events/2008/gpoka08/results-round-5) [4](/en/events/2008/gpoka08/results-round-4) [3](/en/events/2008/gpoka08/results-round-3) [2](/en/events/2008/gpoka08/results-round-2) 
 
 Standings
 
-[14](/tgl/events/2008/gpoka08/standings-round-14) [13](/tgl/events/2008/gpoka08/standings-round-13) [12](/tgl/events/2008/gpoka08/standings-round-12) [11](/tgl/events/2008/gpoka08/standings-round-11) [10](/tgl/events/2008/gpoka08/standings-round-10) [9](/tgl/events/2008/gpoka08/standings-round-9) 
+[14](/en/events/2008/gpoka08/standings-round-14) [13](/en/events/2008/gpoka08/standings-round-13) [12](/en/events/2008/gpoka08/standings-round-12) [11](/en/events/2008/gpoka08/standings-round-11) [10](/en/events/2008/gpoka08/standings-round-10) [9](/en/events/2008/gpoka08/standings-round-9) 
 
-[8](/tgl/events/2008/gpoka08/standings-round-8) [7](/tgl/events/2008/gpoka08/standings-round-7) [6](/tgl/events/2008/gpoka08/standings-round-6) [5](/tgl/events/2008/gpoka08/standings-round-5) [4](/tgl/events/2008/gpoka08/standings-round-4) [3](/tgl/events/2008/gpoka08/standings-round-3) [2](/tgl/events/2008/gpoka08/standings-round-2) 
+[8](/en/events/2008/gpoka08/standings-round-8) [7](/en/events/2008/gpoka08/standings-round-7) [6](/en/events/2008/gpoka08/standings-round-6) [5](/en/events/2008/gpoka08/standings-round-5) [4](/en/events/2008/gpoka08/standings-round-4) [3](/en/events/2008/gpoka08/standings-round-3) [2](/en/events/2008/gpoka08/standings-round-2) 
 
   
   

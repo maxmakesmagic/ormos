@@ -162,7 +162,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/gppor10/day-1-playerlist): Day 1 Playerlist
+    [Info](/en/events/2010/gppor10/day-1-playerlist): Day 1 Playerlist
       
 *   *by Event Coverage Staff*
 

@@ -56,6 +56,6 @@ But hurry, this offer is limited to the first 20 or 30 people per store!
 ![](http://media.wizards.com/images/magic/tcg/products/dgm/rwixkxkwio/EN_BuyABox_Promo_Card.jpg) 
 
 *   [List of participating stores (North America)](/en/articles/event-coverage/undated/dragons-maze-booster-box-promotion-locations)
-*   [List of participating stores (Other)](/it/articles/event-coverage/undated/dragons-maze-booster-box-promotion-locations)
+*   [List of participating stores (Other)](/en/articles/event-coverage/undated/dragons-maze-booster-box-promotion-locations-2)
 
 \*While Supplies Last.

@@ -62,6 +62,6 @@ Rating used: Limited, February 9, 2005
 
 To find the number of byes you have for Grand Prix-Matsuyama, go to the appropriate list below (sorted by last name):
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050522073306/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-G</a></td>&#10;<td><a href="https://web.archive.org/web/20050308074211/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">H-N</a></td>&#10;<td><a href="/it/articles/event-coverage/undated/grand-prix-march-may-2005-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20050522073306/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-G</a></td>&#10;<td><a href="https://web.archive.org/web/20050308074211/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-march-may-2005-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
 For questions about this page, please email John Grant at jgrant@wizards.com

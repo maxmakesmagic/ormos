@@ -171,7 +171,7 @@ Day 1 - Green Bracket
 
 Pairings
 
-[9](/en/articles/event-coverage/2007/11-03-round-9-pairings-green) [8](/nl/articles/event-coverage/2007/11-03-round-8-pairings-green) [7](/en/articles/event-coverage/2007/11-03-round-7-pairings-green) [6](/en/articles/event-coverage/2007/11-03-round-6-pairings-green) [5](/en/articles/event-coverage/2007/11-03-round-5-pairings-green) [4](/en/articles/event-coverage/2007/11-03-round-4-pairings-green) [3](/en/articles/event-coverage/2007/11-03-round-3-pairings-green) [2](/en/articles/event-coverage/2007/11-03-round-2-pairings-green) [1](/en/articles/event-coverage/2007/11-03-round-1-pairings-green)
+[9](/en/articles/event-coverage/2007/11-03-round-9-pairings-green) [8](/en/articles/event-coverage/2007/11-03-round-8-pairings-green) [7](/en/articles/event-coverage/2007/11-03-round-7-pairings-green) [6](/en/articles/event-coverage/2007/11-03-round-6-pairings-green) [5](/en/articles/event-coverage/2007/11-03-round-5-pairings-green) [4](/en/articles/event-coverage/2007/11-03-round-4-pairings-green) [3](/en/articles/event-coverage/2007/11-03-round-3-pairings-green) [2](/en/articles/event-coverage/2007/11-03-round-2-pairings-green) [1](/en/articles/event-coverage/2007/11-03-round-1-pairings-green)
 
 Results
 
@@ -185,12 +185,12 @@ Day 1 - Blue Bracket
 
 Pairings
 
-[9](/en/articles/event-coverage/2007/11-03-round-9-pairings-blue) [8](/en/articles/event-coverage/2007/11-03-round-8-pairings-blue) [7](/pl/articles/event-coverage/2007/11-03-round-7-pairings-blue) [6](/pl/articles/event-coverage/2007/11-03-round-6-pairings-blue) [5](/pl/articles/event-coverage/2007/11-03-round-5-pairings-blue) [4](/pl/articles/event-coverage/2007/11-03-round-4-pairings-blue) [3](/en/articles/event-coverage/2007/11-03-round-3-pairings-blue) [2](/en/articles/event-coverage/2007/11-03-round-2-pairings-blue) [1](/en/articles/event-coverage/2007/11-03-round-1-pairings-blue)
+[9](/en/articles/event-coverage/2007/11-03-round-9-pairings-blue) [8](/en/articles/event-coverage/2007/11-03-round-8-pairings-blue) [7](/en/articles/event-coverage/2007/11-03-round-7-pairings-blue) [6](/en/articles/event-coverage/2007/11-03-round-6-pairings-blue) [5](/en/articles/event-coverage/2007/11-03-round-5-pairings-blue) [4](/en/articles/event-coverage/2007/11-03-round-4-pairings-blue) [3](/en/articles/event-coverage/2007/11-03-round-3-pairings-blue) [2](/en/articles/event-coverage/2007/11-03-round-2-pairings-blue) [1](/en/articles/event-coverage/2007/11-03-round-1-pairings-blue)
 
 Results
 
-[9](/en/articles/event-coverage/2007/11-03-round-9-results-blue) [8](/en/articles/event-coverage/2007/11-03-round-8-results-blue) [7](/pl/articles/event-coverage/2007/11-03-round-7-results-blue) [6](/pl/articles/event-coverage/2007/11-03-round-6-results-blue) [5](/pl/articles/event-coverage/2007/11-03-round-5-results-blue) [4](/it/articles/event-coverage/2007/11-03-round-4-results-blue) [3](/it/articles/event-coverage/2007/11-03-round-3-results-blue) [2](/en/articles/event-coverage/2007/11-03-round-2-results-blue) [1](/en/articles/event-coverage/2007/11-03-round-1-results-blue)
+[9](/en/articles/event-coverage/2007/11-03-round-9-results-blue) [8](/en/articles/event-coverage/2007/11-03-round-8-results-blue) [7](/en/articles/event-coverage/2007/11-03-round-7-results-blue) [6](/en/articles/event-coverage/2007/11-03-round-6-results-blue) [5](/en/articles/event-coverage/2007/11-03-round-5-results-blue) [4](/en/articles/event-coverage/2007/11-03-round-4-results-blue) [3](/en/articles/event-coverage/2007/11-03-round-3-results-blue) [2](/en/articles/event-coverage/2007/11-03-round-2-results-blue) [1](/en/articles/event-coverage/2007/11-03-round-1-results-blue)
 
 Standings
 
-[9](/it/articles/event-coverage/2007/11-03-round-9-standings-blue) [8](/it/articles/event-coverage/2007/11-03-round-8-standings-blue) [7](/it/articles/event-coverage/2007/11-03-round-7-standings-blue) [6](/it/articles/event-coverage/2007/11-03-round-6-standings-blue) [5](/it/articles/event-coverage/2007/11-03-round-5-standings-blue) [4](/it/articles/event-coverage/2007/11-03-round-4-standings-blue) [3](/it/articles/event-coverage/2007/11-03-round-3-standings-blue) [2](/it/articles/event-coverage/2007/11-03-round-2-standings-blue) [1](/it/articles/event-coverage/2007/11-03-round-1-standings-blue)
+[9](/en/articles/event-coverage/2007/11-03-round-9-standings-blue) [8](/en/articles/event-coverage/2007/11-03-round-8-standings-blue) [7](/en/articles/event-coverage/2007/11-03-round-7-standings-blue) [6](/en/articles/event-coverage/2007/11-03-round-6-standings-blue) [5](/en/articles/event-coverage/2007/11-03-round-5-standings-blue) [4](/en/articles/event-coverage/2007/11-03-round-4-standings-blue) [3](/en/articles/event-coverage/2007/11-03-round-3-standings-blue) [2](/en/articles/event-coverage/2007/11-03-round-2-standings-blue) [1](/en/articles/event-coverage/2007/11-03-round-1-standings-blue)

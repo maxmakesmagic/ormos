@@ -179,7 +179,7 @@ Ace Ten Off, 2-0
 
     *by Sideboard Staff*
 
-*   [Info](/de/articles/event-coverage/2003/06-07-team-list): Team List
+*   [Info](/en/articles/event-coverage/2003/06-07-team-list): Team List
 
     *by Sideboard Staff*
 

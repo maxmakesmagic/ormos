@@ -1085,7 +1085,7 @@ PAIRINGS
 
 DAY ONE:   [1](/en/events/2016/gppro16/round-1-pairings)   [2](/en/events/2016/gppro16/round-2-pairings)   [3](/en/events/2016/gppro16/round-3-pairings)   [4](/en/events/2016/gppro16/round-4-pairings)   [5](/en/events/2016/gppro16/round-5-pairings)   [6](/en/events/2016/gppro16/round-6-pairings)   [7](/en/events/2016/gppro16/round-7-pairings)   [8](/en/events/2016/gppro16/round-8-pairings)   [9](/en/events/2016/gppro16/round-9-pairings) 
 
-DAY TWO:   [10](/en/events/2016/gppro16/round-10-pairings)   [11](/en/events/2016/gppro16/round-11-pairings)   [12](/en/events/2016/gppro16/round-12-pairings)   [13](/en/events/2016/gppro16/round-13-pairings)   [14](/nob/events/2016/gppro16/round-14-pairings)   [15](/en/events/2016/gppro16/round-15-pairings) 
+DAY TWO:   [10](/en/events/2016/gppro16/round-10-pairings)   [11](/en/events/2016/gppro16/round-11-pairings)   [12](/en/events/2016/gppro16/round-12-pairings)   [13](/en/events/2016/gppro16/round-13-pairings)   [14](/en/events/2016/gppro16/round-14-pairings)   [15](/en/events/2016/gppro16/round-15-pairings) 
 
 RESULTS
 
@@ -1229,13 +1229,13 @@ Chris Carpenter came to Providence with a modest goal: win a match. A modest goa
 
 More than 1,100 players turned up in Providence for the first crack at post-Pro Tour Kaladesh Standard. It's a wild format that is still in flux after the largest Pro Tour in history set the stage...
 
-[](/nob/articles/event-coverage/2016/10-22-grand-prix-trial-decklists) 
+[](/en/articles/event-coverage/2016/10-22-grand-prix-trial-decklists) 
 
-[article GRAND PRIX PROVIDENCE 2016](/nob/articles/event-coverage/2016/10-22-grand-prix-trial-decklists) October 22, 2016 
+[article GRAND PRIX PROVIDENCE 2016](/en/articles/event-coverage/2016/10-22-grand-prix-trial-decklists) October 22, 2016 
 
-[Grand Prix Trial Decklists](/nob/articles/event-coverage/2016/10-22-grand-prix-trial-decklists) 
+[Grand Prix Trial Decklists](/en/articles/event-coverage/2016/10-22-grand-prix-trial-decklists) 
 
-[by Corbin Hosler](/nob/articles/event-coverage/2016/10-22-grand-prix-trial-decklists)
+[by Corbin Hosler](/en/articles/event-coverage/2016/10-22-grand-prix-trial-decklists)
 
 Before the Grand Prix, there’s the tournaments before the tournament. The Grand Prix Trials run on Friday before the main event, awarding players byes in the tournament if they can take down a...
 

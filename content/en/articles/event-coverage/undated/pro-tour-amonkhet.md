@@ -1162,7 +1162,7 @@ ERIC FROEHLICH
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/it/events/2017/ptakh/final-standings) 
+[FINAL STANDINGS](/en/events/2017/ptakh/final-standings) 
 
 [STANDINGS BY FORMAT](/en/events/2017/ptakh/standings-by-format) 
 
@@ -1182,9 +1182,9 @@ DAY TWO:   [9](/en/events/2017/ptakh/round-9-results)  [10](/en/events/2017/pt
 
 STANDINGS
 
-DAY ONE:   [1](/it/events/2017/ptakh/round-1-standings)  [2](/it/events/2017/ptakh/round-2-standings)  [3](/it/events/2017/ptakh/round-3-standings)  [4](/it/events/2017/ptakh/round-4-standings)  [5](/it/events/2017/ptakh/round-5-standings)  [6](/it/events/2017/ptakh/round-6-standings)  [7](/it/events/2017/ptakh/round-7-standings)  [8](/it/events/2017/ptakh/round-8-standings) 
+DAY ONE:   [1](/en/events/2017/ptakh/round-1-standings)  [2](/en/events/2017/ptakh/round-2-standings)  [3](/en/events/2017/ptakh/round-3-standings)  [4](/en/events/2017/ptakh/round-4-standings)  [5](/en/events/2017/ptakh/round-5-standings)  [6](/en/events/2017/ptakh/round-6-standings)  [7](/en/events/2017/ptakh/round-7-standings)  [8](/en/events/2017/ptakh/round-8-standings) 
 
-DAY TWO:   [9](/it/events/2017/ptakh/round-9-standings)  [10](/it/events/2017/ptakh/round-10-standings)  [11](/it/events/2017/ptakh/round-11-standings)  [12](/it/events/2017/ptakh/round-12-standings)  [13](/it/events/2017/ptakh/round-13-standings)  [14](/it/events/2017/ptakh/round-14-standings)  [15](/it/events/2017/ptakh/round-15-standings)  [16](/it/events/2017/ptakh/round-16-standings) 
+DAY TWO:   [9](/en/events/2017/ptakh/round-9-standings)  [10](/en/events/2017/ptakh/round-10-standings)  [11](/en/events/2017/ptakh/round-11-standings)  [12](/en/events/2017/ptakh/round-12-standings)  [13](/en/events/2017/ptakh/round-13-standings)  [14](/en/events/2017/ptakh/round-14-standings)  [15](/en/events/2017/ptakh/round-15-standings)  [16](/en/events/2017/ptakh/round-16-standings) 
 
 ## Pro Tour Amonkhet Discussion
 

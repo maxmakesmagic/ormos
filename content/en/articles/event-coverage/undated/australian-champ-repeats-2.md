@@ -142,7 +142,7 @@ Anthony Purdom
 
     *by Event Coverage Staff*
 
-*   [Day 2 Blog Archive](/nl/articles/event-coverage/2006/08-13-day-2-blog-archive) - Last Round Action, Photo-Essay, Top Pro Play, and More!
+*   [Day 2 Blog Archive](/en/articles/event-coverage/2006/08-13-day-2-blog-archive-2) - Last Round Action, Photo-Essay, Top Pro Play, and More!
 
     *by Event Coverage Staff*
 

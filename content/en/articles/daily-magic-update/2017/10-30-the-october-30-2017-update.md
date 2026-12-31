@@ -141,7 +141,7 @@ Uh, spoiler alert if you didn't watch Prof's video, I guess? Anyway, everyone lo
 
 # Deck of the Day
 
-1.  [Standard Black-Red Aggro](/dan/events/2022/standard-ptq-2017-10-29/standard-ptq)
+1.  [Standard Black-Red Aggro](/en/events/2022/standard-ptq-2017-10-29/standard-ptq)
 
 The latest *Magic Online* hotness is an evolution of the Mono-Black Aggro deck we looked at last week to incorporate red removal and burn, plus Hazoret the Fervent (because Hazoret), into a tight, aggressive, Rakdos-y package.
 

@@ -1030,27 +1030,27 @@ Arnaud Baglin
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/nob/events/2016/gppra16/final-standings)
+[FINAL STANDINGS](/en/events/2016/gppra16/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/swe/events/2016/gppra16/round-1-pairings)  [2](/nob/events/2016/gppra16/round-2-pairings)  [3](/swe/events/2016/gppra16/round-3-pairings)  [4](/nob/events/2016/gppra16/round-4-pairings)  [5](/nob/events/2016/gppra16/round-5-pairings)  [6](/swe/events/2016/gppra16/round-6-pairings)  [7](/swe/events/2016/gppra16/round-7-pairings)  [8](/swe/events/2016/gppra16/round-8-pairings)  [9](/de/events/2016/gppra16/round-9-pairings) 
+DAY ONE:   [1](/en/events/2016/gppra16/round-1-pairings)  [2](/en/events/2016/gppra16/round-2-pairings)  [3](/en/events/2016/gppra16/round-3-pairings)  [4](/en/events/2016/gppra16/round-4-pairings)  [5](/en/events/2016/gppra16/round-5-pairings)  [6](/en/events/2016/gppra16/round-6-pairings)  [7](/en/events/2016/gppra16/round-7-pairings)  [8](/en/events/2016/gppra16/round-8-pairings)  [9](/en/events/2016/gppra16/round-9-pairings) 
 
-DAY TWO:   [10](/it/events/2016/gppra16/round-10-pairings)  [11](/it/events/2016/gppra16/round-11-pairings)  [12](https://web.archive.org/web/20170415112930/http://magic.wizards.com/en/events/coverage/gppra16/round-12-pairings-2016-06-12)  [13](/it/events/2016/gppra16/round-13-pairings)  [14](/it/events/2016/gppra16/round-14-pairings)  [15](/it/events/2016/gppra16/round-15-pairings) 
+DAY TWO:   [10](/en/events/2016/gppra16/round-10-pairings)  [11](/en/events/2016/gppra16/round-11-pairings)  [12](https://web.archive.org/web/20170415112930/http://magic.wizards.com/en/events/coverage/gppra16/round-12-pairings-2016-06-12)  [13](/en/events/2016/gppra16/round-13-pairings)  [14](/en/events/2016/gppra16/round-14-pairings)  [15](/en/events/2016/gppra16/round-15-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](/nob/events/2016/gppra16/round-1-results)  [2](/nob/events/2016/gppra16/round-2-results)  [3](/swe/events/2016/gppra16/round-3-results)  [4](/swe/events/2016/gppra16/round-4-results)  [5](https://web.archive.org/web/20170415113222/http://magic.wizards.com/en/events/coverage/gppra16/round-5-results-2016-06-11)  [6](/swe/events/2016/gppra16/round-6-results)  [7](/swe/events/2016/gppra16/round-7-results)  [8](/swe/events/2016/gppra16/round-8-results)  [9](/de/events/2016/gppra16/round-9-results) 
+DAY ONE:   [1](/en/events/2016/gppra16/round-1-results)  [2](/en/events/2016/gppra16/round-2-results)  [3](/en/events/2016/gppra16/round-3-results)  [4](/en/events/2016/gppra16/round-4-results)  [5](https://web.archive.org/web/20170415113222/http://magic.wizards.com/en/events/coverage/gppra16/round-5-results-2016-06-11)  [6](/en/events/2016/gppra16/round-6-results)  [7](/en/events/2016/gppra16/round-7-results)  [8](/en/events/2016/gppra16/round-8-results)  [9](/en/events/2016/gppra16/round-9-results) 
 
-DAY TWO:   [10](/it/events/2016/gppra16/round-10-results)  [11](/it/events/2016/gppra16/round-11-results)  [12](https://web.archive.org/web/20160817211418/http://magic.wizards.com/en/events/coverage/gppra16/round-12-results-2016-06-12)  [13](/it/events/2016/gppra16/round-13-results)  [14](/it/events/2016/gppra16/round-14-results)  [15](/en/events/2016/gppra16/round-15-results) 
+DAY TWO:   [10](/en/events/2016/gppra16/round-10-results)  [11](/en/events/2016/gppra16/round-11-results)  [12](https://web.archive.org/web/20160817211418/http://magic.wizards.com/en/events/coverage/gppra16/round-12-results-2016-06-12)  [13](/en/events/2016/gppra16/round-13-results)  [14](/en/events/2016/gppra16/round-14-results)  [15](/en/events/2016/gppra16/round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/swe/events/2016/gppra16/round-1-standings)  [2](/swe/events/2016/gppra16/round-2-standings)  [3](/swe/events/2016/gppra16/round-3-standings)  [4](/swe/events/2016/gppra16/round-4-standings)  [5](/nob/events/2016/gppra16/round-5-standings)  [6](/nob/events/2016/gppra16/round-6-standings)  [7](/nob/events/2016/gppra16/round-7-standings)  [8](/nob/events/2016/gppra16/round-8-standings)  [9](/nob/events/2016/gppra16/round-9-standings) 
+DAY ONE:   [1](/en/events/2016/gppra16/round-1-standings)  [2](/en/events/2016/gppra16/round-2-standings)  [3](/en/events/2016/gppra16/round-3-standings)  [4](/en/events/2016/gppra16/round-4-standings)  [5](/en/events/2016/gppra16/round-5-standings)  [6](/en/events/2016/gppra16/round-6-standings)  [7](/en/events/2016/gppra16/round-7-standings)  [8](/en/events/2016/gppra16/round-8-standings)  [9](/en/events/2016/gppra16/round-9-standings) 
 
-DAY TWO:   [10](/nob/events/2016/gppra16/round-10-standings)  [11](/nob/events/2016/gppra16/round-11-standings)  [12](/nob/events/2016/gppra16/round-12-standings)  [13](/nob/events/2016/gppra16/round-13-standings)  [14](/nob/events/2016/gppra16/round-14-standings)  [15](/nob/events/2016/gppra16/round-15-standings) 
+DAY TWO:   [10](/en/events/2016/gppra16/round-10-standings)  [11](/en/events/2016/gppra16/round-11-standings)  [12](/en/events/2016/gppra16/round-12-standings)  [13](/en/events/2016/gppra16/round-13-standings)  [14](/en/events/2016/gppra16/round-14-standings)  [15](/en/events/2016/gppra16/round-15-standings) 
 
 ## SOCIAL MEDIA
 

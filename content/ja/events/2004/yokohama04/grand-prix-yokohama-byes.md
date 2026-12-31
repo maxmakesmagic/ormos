@@ -62,6 +62,6 @@ render_recovery:
 
 グランプリ横浜のバイリストを参照するには、下記のリンクをクリックしてください。（リストは、アルファベットでの名字順でそートされています。）
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20041214002211/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-G</a></td>&#10;<td><a href="https://web.archive.org/web/20041026223848/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">H-N</a></td>&#10;<td><a href="/it/articles/event-coverage/undated/grand-prix-march-may-2005-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20041214002211/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-G</a></td>&#10;<td><a href="https://web.archive.org/web/20041026223848/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-march-may-2005-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
 バイについてのご質問は、ロン・フォスター（日本組織化プレイマネージャー）までご連絡ください。

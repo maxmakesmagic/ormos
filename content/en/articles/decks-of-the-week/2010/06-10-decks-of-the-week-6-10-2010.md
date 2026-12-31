@@ -68,9 +68,9 @@ Congratulations to Brian Kibler, your [Grand Prix–Sendai](https://web.archive.
 *   **Pro Tour–Amsterdam Qualifier (Standard)**
 
 *   [All](https://web.archive.org/web/20100610000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists)
-*   [Albuquerque](/nob/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists)
+*   [Albuquerque](/en/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-69)
 *   [Boston](/en/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-11)
-*   [Burnaby](/nob/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-2)
+*   [Burnaby](/en/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-2-2)
 *   [Katy](/en/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-68)
 *   [Lexington](/en/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-49)
 *   [Los Angeles](/en/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists-27)

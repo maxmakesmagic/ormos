@@ -242,7 +242,7 @@ Yamamoto / Takahashi
 
     *by Bill Stark*
 
-*   [Info](/de/articles/event-coverage/2007/06-29-day-1-player-list-team-roster): Day 1 Player List / Team Roster
+*   [Info](/en/articles/event-coverage/2007/06-29-day-1-player-list-team-roster): Day 1 Player List / Team Roster
 
     *by Event Coverage Staff*
 
@@ -256,28 +256,28 @@ Yamamoto / Takahashi
 
 ## pairings, results, standings
 
-[Final](/nob/articles/event-coverage/2007/07-01-final-standings)
+[Final](/en/articles/event-coverage/2007/07-01-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2007/07-01-round-14) [13](/en/articles/event-coverage/2007/07-01-round-13-pairings)
 
-[12](/dan/articles/event-coverage/2007/06-30-round-12-pairings) [11](/dan/articles/event-coverage/2007/06-30-round-11-pairings) [10](/dan/articles/event-coverage/2007/06-30-round-10-pairings) [9](/dan/articles/event-coverage/2007/06-30-round-9-pairings) [8](/dan/articles/event-coverage/2007/06-30-round-8-pairings) [7](/dan/articles/event-coverage/2007/06-30-round-7-pairings)
+[12](/en/articles/event-coverage/2007/06-30-round-12-pairings) [11](/en/articles/event-coverage/2007/06-30-round-11-pairings) [10](/en/articles/event-coverage/2007/06-30-round-10-pairings) [9](/en/articles/event-coverage/2007/06-30-round-9-pairings) [8](/en/articles/event-coverage/2007/06-30-round-8-pairings) [7](/en/articles/event-coverage/2007/06-30-round-7-pairings)
 
-[6](/de/articles/event-coverage/2007/06-29-round-6-pairings) [5](/de/articles/event-coverage/2007/06-29-round-5-pairings) [4](/de/articles/event-coverage/2007/06-29-round-4-pairings) [3](/en/articles/event-coverage/2007/06-29-round-3-pairings) [2](/en/articles/event-coverage/2007/06-29-round-2-pairings) [1](/en/articles/event-coverage/2007/06-29-round-1-pairings)
+[6](/en/articles/event-coverage/2007/06-29-round-6-pairings) [5](/en/articles/event-coverage/2007/06-29-round-5-pairings) [4](/en/articles/event-coverage/2007/06-29-round-4-pairings) [3](/en/articles/event-coverage/2007/06-29-round-3-pairings) [2](/en/articles/event-coverage/2007/06-29-round-2-pairings) [1](/en/articles/event-coverage/2007/06-29-round-1-pairings)
 
 Results
 
 [14](/en/articles/event-coverage/2007/07-01-round-14-results) [13](/en/articles/event-coverage/2007/07-01-round-13-results)
 
-[12](/nob/articles/event-coverage/2007/06-30-round-12-results) [11](/dan/articles/event-coverage/2007/06-30-round-11-results) [10](/dan/articles/event-coverage/2007/06-30-round-10-results) [9](/dan/articles/event-coverage/2007/06-30-round-9-results) [8](https://web.archive.org/web/20211028135155/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2007-06-30) [7](/dan/articles/event-coverage/2007/06-30-round-7-results)
+[12](/en/articles/event-coverage/2007/06-30-round-12-results) [11](/en/articles/event-coverage/2007/06-30-round-11-results) [10](/en/articles/event-coverage/2007/06-30-round-10-results) [9](/en/articles/event-coverage/2007/06-30-round-9-results) [8](https://web.archive.org/web/20211028135155/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2007-06-30) [7](/en/articles/event-coverage/2007/06-30-round-7-results)
 
-[6](/de/articles/event-coverage/2007/06-29-round-6-results) [5](/de/articles/event-coverage/2007/06-29-round-5-results) [4](/de/articles/event-coverage/2007/06-29-round-4-results) [3](/en/articles/event-coverage/2007/06-29-round-3-results) [2](/en/articles/event-coverage/2007/06-29-round-2-results) [1](/en/articles/event-coverage/2007/06-29-round-1-results)
+[6](/en/articles/event-coverage/2007/06-29-round-6-results) [5](/en/articles/event-coverage/2007/06-29-round-5-results) [4](/en/articles/event-coverage/2007/06-29-round-4-results) [3](/en/articles/event-coverage/2007/06-29-round-3-results) [2](/en/articles/event-coverage/2007/06-29-round-2-results) [1](/en/articles/event-coverage/2007/06-29-round-1-results)
 
 Standings
 
-[14](/nob/articles/event-coverage/2007/07-01-round-14-standings) [13](/nob/articles/event-coverage/2007/07-01-round-13-standings)
+[14](/en/articles/event-coverage/2007/07-01-round-14-standings) [13](/en/articles/event-coverage/2007/07-01-round-13-standings)
 
-[12](/nob/articles/event-coverage/2007/06-30-round-12-standings) [11](/nob/articles/event-coverage/2007/06-30-round-11-standings) [10](/nob/articles/event-coverage/2007/06-30-round-10-standings) [9](/nob/articles/event-coverage/2007/06-30-round-9-standings) [8](/nob/articles/event-coverage/2007/06-30-round-8-standings) [7](/nob/articles/event-coverage/2007/06-30-round-7-standings)
+[12](/en/articles/event-coverage/2007/06-30-round-12-standings) [11](/en/articles/event-coverage/2007/06-30-round-11-standings) [10](/en/articles/event-coverage/2007/06-30-round-10-standings) [9](/en/articles/event-coverage/2007/06-30-round-9-standings) [8](/en/articles/event-coverage/2007/06-30-round-8-standings) [7](/en/articles/event-coverage/2007/06-30-round-7-standings)
 
-[6](/nob/articles/event-coverage/2007/06-29-round-6-standings) [5](/nob/articles/event-coverage/2007/06-29-round-5-standings) [4](/nob/articles/event-coverage/2007/06-29-round-4-standings) [3](/nob/articles/event-coverage/2007/06-29-round-3-standings) [2](/nob/articles/event-coverage/2007/06-29-round-2-standings) [1](/nob/articles/event-coverage/2007/06-29-round-1-standings)
+[6](/en/articles/event-coverage/2007/06-29-round-6-standings) [5](/en/articles/event-coverage/2007/06-29-round-5-standings) [4](/en/articles/event-coverage/2007/06-29-round-4-standings) [3](/en/articles/event-coverage/2007/06-29-round-3-standings) [2](/en/articles/event-coverage/2007/06-29-round-2-standings) [1](/en/articles/event-coverage/2007/06-29-round-1-standings)

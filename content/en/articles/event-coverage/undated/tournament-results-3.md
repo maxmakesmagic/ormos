@@ -46,27 +46,27 @@ render_recovery:
 ---
 ## Pairings, Results, and Standings
 
-[Final Standings](/tgl/articles/event-coverage/2018/12-03-final-standings)
+[Final Standings](/en/articles/event-coverage/2018/12-03-final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:  [1](/tgl/articles/event-coverage/2018/11-28-round-1-pairings-2)  [2](/tgl/articles/event-coverage/2018/11-28-round-2-pairings)  [3](/tgl/articles/event-coverage/2018/11-28-round-3-pairings)  [4](/tgl/articles/event-coverage/2018/11-28-round-4-pairings)  [5](/tgl/articles/event-coverage/2018/11-28-round-5-pairings-2)  [6](/tgl/articles/event-coverage/2018/11-28-round-6-pairings-2)  [7](/tgl/articles/event-coverage/2018/11-28-round-7-pairings)  [8](/tgl/articles/event-coverage/2018/11-28-round-8-pairings-2) 
+DAY ONE:  [1](/en/articles/event-coverage/2018/11-28-round-1-pairings-2)  [2](/en/articles/event-coverage/2018/11-28-round-2-pairings)  [3](/en/articles/event-coverage/2018/11-28-round-3-pairings)  [4](/en/articles/event-coverage/2018/11-28-round-4-pairings)  [5](/en/articles/event-coverage/2018/11-28-round-5-pairings-2)  [6](/en/articles/event-coverage/2018/11-28-round-6-pairings-2)  [7](/en/articles/event-coverage/2018/11-28-round-7-pairings)  [8](/en/articles/event-coverage/2018/11-28-round-8-pairings-2) 
 
-DAY TWO:  [9](/sna/articles/event-coverage/2018/11-28-round-9-pairings-2)  [10](/sna/articles/event-coverage/2018/11-28-round-10-pairings)  [11](/sna/articles/event-coverage/2018/11-28-round-11-pairings)  [12](/sna/articles/event-coverage/2018/11-28-round-12-pairings)  [13](/tgl/articles/event-coverage/2018/11-28-round-13-pairings)  [14](/sna/articles/event-coverage/2018/11-28-round-14-pairings-2)  [15](/sna/articles/event-coverage/2018/11-28-round-15-pairings-2) 
+DAY TWO:  [9](/en/articles/event-coverage/2018/11-28-round-9-pairings-2)  [10](/en/articles/event-coverage/2018/11-28-round-10-pairings)  [11](/en/articles/event-coverage/2018/11-28-round-11-pairings)  [12](/en/articles/event-coverage/2018/11-28-round-12-pairings)  [13](/en/articles/event-coverage/2018/11-28-round-13-pairings-2)  [14](/en/articles/event-coverage/2018/11-28-round-14-pairings-2)  [15](/en/articles/event-coverage/2018/11-28-round-15-pairings-2) 
 
 RESULTS
 
-DAY ONE:  [1](/tgl/articles/event-coverage/2018/11-28-round-1-results-2)  [2](/tgl/articles/event-coverage/2018/11-28-round-2-results)  [3](/tgl/articles/event-coverage/2018/11-28-round-3-results)  [4](/tgl/articles/event-coverage/2018/11-28-round-4-results-2)  [5](/tgl/articles/event-coverage/2018/11-28-round-5-results)  [6](/tgl/articles/event-coverage/2018/11-28-round-6-results)  [7](/tgl/articles/event-coverage/2018/11-28-round-7-results)  [8](/tgl/articles/event-coverage/2018/11-28-round-8-results-2) 
+DAY ONE:  [1](/en/articles/event-coverage/2018/11-28-round-1-results-2)  [2](/en/articles/event-coverage/2018/11-28-round-2-results)  [3](/en/articles/event-coverage/2018/11-28-round-3-results)  [4](/en/articles/event-coverage/2018/11-28-round-4-results-2)  [5](/en/articles/event-coverage/2018/11-28-round-5-results)  [6](/en/articles/event-coverage/2018/11-28-round-6-results)  [7](/en/articles/event-coverage/2018/11-28-round-7-results)  [8](/en/articles/event-coverage/2018/11-28-round-8-results-2) 
 
-DAY TWO:  [9](/sna/articles/event-coverage/2018/11-28-round-9-results)  [10](/sna/articles/event-coverage/2018/11-28-round-10-results-2)  [11](/sna/articles/event-coverage/2018/11-28-round-11-results-2)  [12](/sna/articles/event-coverage/2018/11-28-round-12-results-2)  [13](/sna/articles/event-coverage/2018/11-28-round-13-results)  [14](/sna/articles/event-coverage/2018/11-28-round-14-results)  [15](/sna/articles/event-coverage/2018/11-28-round-15-results) 
+DAY TWO:  [9](/en/articles/event-coverage/2018/11-28-round-9-results)  [10](/en/articles/event-coverage/2018/11-28-round-10-results-2)  [11](/en/articles/event-coverage/2018/11-28-round-11-results-2)  [12](/en/articles/event-coverage/2018/11-28-round-12-results-2)  [13](/en/articles/event-coverage/2018/11-28-round-13-results)  [14](/en/articles/event-coverage/2018/11-28-round-14-results)  [15](/en/articles/event-coverage/2018/11-28-round-15-results) 
 
 STANDINGS
 
-DAY ONE:  [1](/tgl/articles/event-coverage/2018/11-28-round-1-standings-2)  [2](/tgl/articles/event-coverage/2018/11-28-round-2-standings)  [3](/tgl/articles/event-coverage/2018/11-28-round-3-standings)  [4](/tgl/articles/event-coverage/2018/11-28-round-4-standings)  [5](/tgl/articles/event-coverage/2018/11-28-round-5-standings)  [6](/tgl/articles/event-coverage/2018/11-28-round-6-standings)  [7](/tgl/articles/event-coverage/2018/11-28-round-7-standings)  [8](/tgl/articles/event-coverage/2018/11-28-round-8-standings-2) 
+DAY ONE:  [1](/en/articles/event-coverage/2018/11-28-round-1-standings-2)  [2](/en/articles/event-coverage/2018/11-28-round-2-standings)  [3](/en/articles/event-coverage/2018/11-28-round-3-standings)  [4](/en/articles/event-coverage/2018/11-28-round-4-standings)  [5](/en/articles/event-coverage/2018/11-28-round-5-standings)  [6](/en/articles/event-coverage/2018/11-28-round-6-standings)  [7](/en/articles/event-coverage/2018/11-28-round-7-standings)  [8](/en/articles/event-coverage/2018/11-28-round-8-standings-2) 
 
-DAY TWO:  [9](/tgl/articles/event-coverage/2018/11-28-round-9-standings-2)  [10](/tgl/articles/event-coverage/2018/11-28-round-10-standings)  [11](/tgl/articles/event-coverage/2018/11-28-round-11-standings)  [12](/tgl/articles/event-coverage/2018/11-28-round-12-standings)  [13](/tgl/articles/event-coverage/2018/11-28-round-13-standings)  [14](/tgl/articles/event-coverage/2018/11-28-round-14-standings)  [15](/tgl/articles/event-coverage/2018/11-28-round-15-standings-2) 
+DAY TWO:  [9](/en/articles/event-coverage/2018/11-28-round-9-standings-2)  [10](/en/articles/event-coverage/2018/11-28-round-10-standings)  [11](/en/articles/event-coverage/2018/11-28-round-11-standings)  [12](/en/articles/event-coverage/2018/11-28-round-12-standings)  [13](/en/articles/event-coverage/2018/11-28-round-13-standings)  [14](/en/articles/event-coverage/2018/11-28-round-14-standings)  [15](/en/articles/event-coverage/2018/11-28-round-15-standings-2) 
 
 ## Top 8 Bracket
 

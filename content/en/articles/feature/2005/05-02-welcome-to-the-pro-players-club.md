@@ -167,7 +167,7 @@ The Players Club will be seeded with members based on the [Pro Tour-Philadelphia
 
 *Players with the appropriate number of points will be given the benefits of that Club level for the rest of 2005. [Click here](/en/articles/event-coverage/undated/2005-pro-tour-standings) to see how many points each player has already accumulated toward the Philadelphia Standings.* 
 
-The [2005 Player of the Year Standings](/it/articles/event-coverage/undated/2005-player-of-the-year-race) will be used to determine Club membership starting in 2006. Since this year's race has an extra Pro Tour in it, the thresholds are a little bit higher:
+The [2005 Player of the Year Standings](/en/articles/event-coverage/undated/2005-player-of-the-year-race-2) will be used to determine Club membership starting in 2006. Since this year's race has an extra Pro Tour in it, the thresholds are a little bit higher:
 
 *   Level 1: 1 point
 

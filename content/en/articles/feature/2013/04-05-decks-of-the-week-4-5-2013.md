@@ -82,7 +82,7 @@ There were no Grand Prix last weekend (Standard or otherwise) but that doesn't m
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
       
     *   [Lexington, South Carolina](/en/articles/event-coverage/2013/04-04-pro-tour-theros-qualifier-season-top-8-standard-decklists)
-    *   [Tupelo, Mississippi](/dan/articles/event-coverage/2013/04-04-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+    *   [Tupelo, Mississippi](/en/articles/event-coverage/2013/04-04-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
 
 *   **Pro Tour *Theros* **Magic Online** PTQ**
       

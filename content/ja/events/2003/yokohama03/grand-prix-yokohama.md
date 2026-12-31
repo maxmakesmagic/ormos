@@ -48,7 +48,7 @@ render_recovery: []
 **マジック：ザ・ギャザリング プロツアー・ニューオーリンズ予選  
  2003 年 8 月 22-24 日**
 
-[グランプリ横浜トライアル日程](/fr/events/2003/yokohama03/grand-prix-yokohama-trial-schedule-2)
+[グランプリ横浜トライアル日程](/ja/events/2003/yokohama03/grand-prix-yokohama-trial-schedule-2)
 
 **マジック：ザ・ギャザリング** ® のグランプリ・トーナメント・シリーズは、プロツアー ™ への招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。
 

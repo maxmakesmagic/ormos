@@ -174,7 +174,7 @@ Stuart Wright, 3-2
 
 ## pairings, results, standings
 
-[Final](/nob/articles/event-coverage/2007/07-29-final-standings)
+[Final](/en/articles/event-coverage/2007/07-29-final-standings)
 
 Pairings
 

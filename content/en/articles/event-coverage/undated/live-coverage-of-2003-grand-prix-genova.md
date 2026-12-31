@@ -49,7 +49,7 @@ Now all he needs to do is find a way to pack his brand new snowboard!
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Reinhard Blech</b> (Germany)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Jan Doise</b> (Belgium)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Stefano Fiore</b> (Italy)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Andre Mueller</b> (Germany)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Simone Carboni</b> (Italy)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Alessandro Vegna</b> (Italy)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Marco Benifei</b> (Italy)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Martin Heidemann</b> (Germany)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/it/articles/event-coverage/2003/09-14-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2003/09-14-final-standings) for complete final standings)
 
  
 
@@ -199,7 +199,7 @@ Jan Doise, 2-1
 
     *by Judging Staff*
 
-*   [Info](/it/articles/event-coverage/2003/09-13-2003-grand-prix-genova-player-list): Player List
+*   [Info](/en/articles/event-coverage/2003/09-13-2003-grand-prix-genova-player-list): Player List
 
     *by Sideboard Staff*
 
@@ -211,22 +211,22 @@ Jan Doise, 2-1
 
     *by Sideboard Staff*
 
-[Final](/it/articles/event-coverage/2003/09-14-final-standings)
+[Final](/en/articles/event-coverage/2003/09-14-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2003/09-14-round-14-pairings) [13](/en/articles/event-coverage/2003/09-14-round-13-pairings) [12](/en/articles/event-coverage/2003/09-14-round-12-pairings) [11](/en/articles/event-coverage/2003/09-14-round-11-pairings) [10](/en/articles/event-coverage/2003/09-14-round-10-pairings) [9](/en/articles/event-coverage/2003/09-14-round-9-pairings)
 
-[8](/it/articles/event-coverage/2003/09-13-round-8-pairings) [7](/it/articles/event-coverage/2003/09-13-round-7-pairings) [6](/it/articles/event-coverage/2003/09-13-round-6-pairings) [5](/it/articles/event-coverage/2003/09-13-round-5-pairings) [4](/it/articles/event-coverage/2003/09-13-round-4-pairings) [3](/it/articles/event-coverage/2003/09-13-round-3-pairings) [2](/it/articles/event-coverage/2003/09-13-round-2-pairings) [1](/it/articles/event-coverage/2003/09-13-round-1-pairings)
+[8](/en/articles/event-coverage/2003/09-13-round-8-pairings-2) [7](/en/articles/event-coverage/2003/09-13-round-7-pairings-2) [6](/en/articles/event-coverage/2003/09-13-round-6-pairings) [5](/en/articles/event-coverage/2003/09-13-round-5-pairings) [4](/en/articles/event-coverage/2003/09-13-round-4-pairings) [3](/en/articles/event-coverage/2003/09-13-round-3-pairings) [2](/en/articles/event-coverage/2003/09-13-round-2-pairings) [1](/en/articles/event-coverage/2003/09-13-round-1-pairings)
 
 Results
 
 [14](/en/articles/event-coverage/2003/09-14-round-14-results) [13](/en/articles/event-coverage/2003/09-14-round-13-results) [12](/en/articles/event-coverage/2003/09-14-round-12-results) [11](/en/articles/event-coverage/2003/09-14-round-11-results) [10](/en/articles/event-coverage/2003/09-14-round-10-results) [9](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-09-14)
 
-[8](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2003-09-13) [7](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2003-09-13) [6](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-09-13) [5](/it/articles/event-coverage/2003/09-13-round-5-results) [4](/it/articles/event-coverage/2003/09-13-round-4-results) [3](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2003-09-13) [2](/it/articles/event-coverage/2003/09-13-round-2-results) [1](/it/articles/event-coverage/2003/09-13-round-1-results)
+[8](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2003-09-13) [7](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2003-09-13) [6](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-09-13) [5](/en/articles/event-coverage/2003/09-13-round-5-results) [4](/en/articles/event-coverage/2003/09-13-round-4-results) [3](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2003-09-13) [2](/en/articles/event-coverage/2003/09-13-round-2-results) [1](/en/articles/event-coverage/2003/09-13-round-1-results)
 
 Standings
 
-[14](/it/articles/event-coverage/2003/09-14-round-14-standings) [13](/it/articles/event-coverage/2003/09-14-round-13-standings) [12](/it/articles/event-coverage/2003/09-14-round-12-standings) [11](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2003-09-14) [10](/it/articles/event-coverage/2003/09-14-round-10-standings) [9](/it/articles/event-coverage/2003/09-14-round-9-standings)
+[14](/en/articles/event-coverage/2003/09-14-round-14-standings) [13](/en/articles/event-coverage/2003/09-14-round-13-standings) [12](/en/articles/event-coverage/2003/09-14-round-12-standings) [11](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2003-09-14) [10](/en/articles/event-coverage/2003/09-14-round-10-standings) [9](/en/articles/event-coverage/2003/09-14-round-9-standings)
 
-[8](/it/articles/event-coverage/2003/09-13-round-8-standings) [7](/it/articles/event-coverage/2003/09-13-round-7-standings) [6](/it/articles/event-coverage/2003/09-13-round-6-standings) [5](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2003-09-13) [4](/it/articles/event-coverage/2003/09-13-round-4-standings) [3](/it/articles/event-coverage/2003/09-13-round-3-standings) [2](/it/articles/event-coverage/2003/09-13-round-2-standings) [1](/it/articles/event-coverage/2003/09-13-round-1-standings)
+[8](/en/articles/event-coverage/2003/09-13-round-8-standings-2) [7](/en/articles/event-coverage/2003/09-13-round-7-standings-2) [6](/en/articles/event-coverage/2003/09-13-round-6-standings) [5](https://web.archive.org/web/20210414142104/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2003-09-13) [4](/en/articles/event-coverage/2003/09-13-round-4-standings) [3](/en/articles/event-coverage/2003/09-13-round-3-standings) [2](/en/articles/event-coverage/2003/09-13-round-2-standings) [1](/en/articles/event-coverage/2003/09-13-round-1-standings)

@@ -44,7 +44,7 @@ The Limits 2009 チャンピオンシップは招待制のトーナメントと�
 *   昨年度の The Limits チャンピオンシップの優勝者（山崎雄毅）
 *   今年度の日本代表選手および指定交代選手（中村修平、渡辺雄也、塩田有真）
 *   今年度の年間最優秀プロプレイヤー（渡辺雄也）
-*   [プロプレイヤークラブレベル２以上のプレイヤー](/it/articles/event-coverage/undated/pro-players-club-2)（２００９年度世界選手権終了時点）
+*   [プロプレイヤークラブレベル２以上のプレイヤー](/en/articles/event-coverage/undated/pro-players-club-2-2)（２００９年度世界選手権終了時点）
 
 あらかじめ参加権利獲得者リストにご自分のお名前が記載されているかどうかをご確認の上でご来場ください。
 
@@ -58,7 +58,7 @@ The Limits 2009 チャンピオンシップは招待制のトーナメントと�
  [国立オリンピック記念青少年総合センター](https://web.archive.org/web/20130411224521/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://nyc.niye.go.jp/facilities/d7.html&origin=) 
 
 The Limits 2009 への招待をかけた最後の予選が１２月２０日に開催される関係で、通過者リストの完全版は、１２月２４日に掲載されます。  
-[参加権利獲得者一覧](/sna/articles/event-coverage/undated/the-limits-2009-regional-qualifier-winners)
+[参加権利獲得者一覧](/ja/articles/event-coverage/undated/the-limits-2009-regional-qualifier-winners)
 
 **予選ラウンド フォーマット**  
  予選スイスラウンドは、*ゼンディカー*を使用したシールドデッキ３回戦の後*ゼンディカー*を使用したブースタードラフト３回戦で行われます。

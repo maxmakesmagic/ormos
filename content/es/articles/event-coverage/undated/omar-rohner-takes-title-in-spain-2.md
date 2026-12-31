@@ -135,7 +135,7 @@ David Gacia Copete
 
     *by Event Coverage Staff*
 
-*   [Info](/pt/articles/event-coverage/2005/09-17-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/09-17-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -153,21 +153,21 @@ David Gacia Copete
 
 Pairings
 
-[12](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-09-18) [11](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-09-18) [10](/it/articles/event-coverage/2005/09-18-round-10-pairings) [9](/en/articles/event-coverage/2005/09-18-round-9-pairings) [8](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2005-09-18)
+[12](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-09-18) [11](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-09-18) [10](/en/articles/event-coverage/2005/09-18-round-10-pairings) [9](/en/articles/event-coverage/2005/09-18-round-9-pairings) [8](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2005-09-18)
 
 [7](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-09-18) [6](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2005-09-17) [5](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-09-17) [4](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2005-09-17) [3](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-09-17) [2](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2005-09-17) [1](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-09-17)
 
 Results
 
-[12](/es/articles/event-coverage/2005/09-18-round-12-results) [11](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2005-09-18) [10](/es/articles/event-coverage/2005/09-18-round-10-results) [9](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2005-09-18) [8](/en/articles/event-coverage/2005/09-18-round-8-results)
+[12](/en/articles/event-coverage/2005/09-18-round-12-results) [11](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2005-09-18) [10](/en/articles/event-coverage/2005/09-18-round-10-results) [9](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2005-09-18) [8](/en/articles/event-coverage/2005/09-18-round-8-results)
 
-[7](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2005-09-18) [6](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-09-18) [5](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2005-09-17) [4](/es/articles/event-coverage/2005/09-17-round-4-results) [3](/es/articles/event-coverage/2005/09-17-round-3-results) [2](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2005-09-17) [1](/es/articles/event-coverage/2005/09-17-round-1-results)
+[7](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2005-09-18) [6](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-09-18) [5](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2005-09-17) [4](/en/articles/event-coverage/2005/09-17-round-4-results) [3](/en/articles/event-coverage/2005/09-17-round-3-results) [2](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2005-09-17) [1](/en/articles/event-coverage/2005/09-17-round-1-results)
 
 Standings
 
 [12](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-09-18) [11](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2005-09-18) [10](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-09-18) [9](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-09-18) [8](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-09-18)
 
-[7](/pt/articles/event-coverage/2005/09-18-round-7-standings) [6](/pt/articles/event-coverage/2005/09-18-round-6-standings) [5](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-09-17) [4](/pt/articles/event-coverage/2005/09-17-round-4-standings) [3](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-09-17) [2](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2005-09-17) [1](/pt/articles/event-coverage/2005/09-17-round-1-standings)
+[7](/en/articles/event-coverage/2005/09-18-round-7-standings) [6](/en/articles/event-coverage/2005/09-18-round-6-standings) [5](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-09-17) [4](/en/articles/event-coverage/2005/09-17-round-4-standings) [3](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-09-17) [2](https://web.archive.org/web/20170803205851/http://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2005-09-17) [1](/en/articles/event-coverage/2005/09-17-round-1-standings)
 
 ## BLOG
 

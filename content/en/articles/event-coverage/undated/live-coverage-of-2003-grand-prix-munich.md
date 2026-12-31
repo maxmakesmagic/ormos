@@ -43,7 +43,7 @@ Hot on the heels of his [victory in Lyon](https://web.archive.org/web/2021041821
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Yann Hamon</b> (France)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Reinhard Blech</b> (Germany)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Georgios Kapalas</b> (Greece)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Stefan Schwaiger</b> (Germany)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Tobias Kroll</b> (Germany)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Hannes Scholz</b> (Germany)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Steven Gouin</b> (France)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Dirk Hein</b> (Germany)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/de/articles/event-coverage/2003/12-07-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2003/12-07-final-standings) for complete final standings)
 
   
   
@@ -219,7 +219,7 @@ Reinhard Blech, 2-1
 
     *by Sideboard Staff*
 
-*   [Info](/de/articles/event-coverage/2003/12-06-2003-grand-prix-munich-player-list): Player List
+*   [Info](/en/articles/event-coverage/2003/12-06-2003-grand-prix-munich-player-list): Player List
 
     *by Sideboard Staff*
 
@@ -227,22 +227,22 @@ Reinhard Blech, 2-1
 
     *by Sideboard Staff*
 
-[Final](/de/articles/event-coverage/2003/12-07-final-standings)
+[Final](/en/articles/event-coverage/2003/12-07-final-standings)
 
 Pairings
 
 [15](/en/articles/event-coverage/2003/12-07-round-15-pairings) [14](/en/articles/event-coverage/2003/12-07-round-14-pairings) [13](/en/articles/event-coverage/2003/12-07-round-13-pairings) [12](/en/articles/event-coverage/2003/12-07-round-12-pairings) [11](/en/articles/event-coverage/2003/12-07-round-11-pairings) [10](/en/articles/event-coverage/2003/12-06-round-10-pairings)
 
-[9](/de/articles/event-coverage/2003/12-06-round-9-pairings) [8](/de/articles/event-coverage/2003/12-06-round-8-pairings) [7](/de/articles/event-coverage/2003/12-06-round-7-pairings) [6](/de/articles/event-coverage/2003/12-06-round-6-pairings) [5](/de/articles/event-coverage/2003/12-06-round-5-pairings) [4](/de/articles/event-coverage/2003/12-06-round-4-pairings) [3](/de/articles/event-coverage/2003/12-06-round-3-pairings) [2](/de/articles/event-coverage/2003/12-06-round-2-pairings) [1](/de/articles/event-coverage/2003/12-06-round-1-pairings)
+[9](/en/articles/event-coverage/2003/12-06-round-9-pairings) [8](/en/articles/event-coverage/2003/12-06-round-8-pairings) [7](/en/articles/event-coverage/2003/12-06-round-7-pairings) [6](/en/articles/event-coverage/2003/12-06-round-6-pairings) [5](/en/articles/event-coverage/2003/12-06-round-5-pairings) [4](/en/articles/event-coverage/2003/12-06-round-4-pairings) [3](/en/articles/event-coverage/2003/12-06-round-3-pairings) [2](/en/articles/event-coverage/2003/12-06-round-2-pairings) [1](/en/articles/event-coverage/2003/12-06-round-1-pairings)
 
 Results
 
 [15](/en/articles/event-coverage/2003/12-07-round-15-results) [14](/en/articles/event-coverage/2003/12-07-round-14-results) [13](/en/articles/event-coverage/2003/12-07-round-13-results) [12](/en/articles/event-coverage/2003/12-07-round-12-results) [11](/en/articles/event-coverage/2003/12-07-round-11-results) [10](/en/articles/event-coverage/2003/12-07-round-10-results)
 
-[9](/de/articles/event-coverage/2003/12-06-round-9-results) [8](/de/articles/event-coverage/2003/12-06-round-8-results) [7](/de/articles/event-coverage/2003/12-06-round-7-results) [6](/de/articles/event-coverage/2003/12-06-round-6-results) [5](/de/articles/event-coverage/2003/12-06-round-5-results) [4](/de/articles/event-coverage/2003/12-06-round-4-results) [3](/de/articles/event-coverage/2003/12-06-round-3-results) [2](/de/articles/event-coverage/2003/12-06-round-2-results) [1](/de/articles/event-coverage/2003/12-06-round-1-results)
+[9](/en/articles/event-coverage/2003/12-06-round-9-results) [8](/en/articles/event-coverage/2003/12-06-round-8-results) [7](/en/articles/event-coverage/2003/12-06-round-7-results) [6](/en/articles/event-coverage/2003/12-06-round-6-results) [5](/en/articles/event-coverage/2003/12-06-round-5-results) [4](/en/articles/event-coverage/2003/12-06-round-4-results) [3](/en/articles/event-coverage/2003/12-06-round-3-results) [2](/en/articles/event-coverage/2003/12-06-round-2-results) [1](/en/articles/event-coverage/2003/12-06-round-1-results)
 
 Standings
 
-[15](/de/articles/event-coverage/2003/12-07-round-15-standings) [14](/de/articles/event-coverage/2003/12-07-round-14-standings) [13](/de/articles/event-coverage/2003/12-07-round-13-standings) [12](/de/articles/event-coverage/2003/12-07-round-12-standings) [11](/de/articles/event-coverage/2003/12-07-round-11-standings) [10](/de/articles/event-coverage/2003/12-07-round-10-standings)
+[15](/en/articles/event-coverage/2003/12-07-round-15-standings) [14](/en/articles/event-coverage/2003/12-07-round-14-standings) [13](/en/articles/event-coverage/2003/12-07-round-13-standings) [12](/en/articles/event-coverage/2003/12-07-round-12-standings) [11](/en/articles/event-coverage/2003/12-07-round-11-standings) [10](/en/articles/event-coverage/2003/12-07-round-10-standings)
 
-[9](/de/articles/event-coverage/2003/12-06-round-9-standings) [8](/de/articles/event-coverage/2003/12-06-round-8-standings) [7](/de/articles/event-coverage/2003/12-06-round-7-standings) [6](/de/articles/event-coverage/2003/12-06-round-6-standings) [5](/de/articles/event-coverage/2003/12-06-round-5-standings) [4](/de/articles/event-coverage/2003/12-06-round-4-standings) [3](/de/articles/event-coverage/2003/12-06-round-3-standings) [2](/de/articles/event-coverage/2003/12-06-round-2-standings) [1](/de/articles/event-coverage/2003/12-06-round-1-standings)
+[9](/en/articles/event-coverage/2003/12-06-round-9-standings) [8](/en/articles/event-coverage/2003/12-06-round-8-standings) [7](/en/articles/event-coverage/2003/12-06-round-7-standings) [6](/en/articles/event-coverage/2003/12-06-round-6-standings) [5](/en/articles/event-coverage/2003/12-06-round-5-standings) [4](/en/articles/event-coverage/2003/12-06-round-4-standings) [3](/en/articles/event-coverage/2003/12-06-round-3-standings) [2](/en/articles/event-coverage/2003/12-06-round-2-standings) [1](/en/articles/event-coverage/2003/12-06-round-1-standings)

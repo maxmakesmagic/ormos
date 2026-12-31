@@ -66,7 +66,7 @@ Congratulations are in order to Ken Yukuhiro and Jon Stern, winners of Grands Pr
 
 *   [1/12/2013 (Event #4877272)](https://web.archive.org/web/20130118000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4877272)
 *   [1/13/2013 (Event #4877273)](https://web.archive.org/web/20130118000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4877273)
-*   [Winnipeg, Mannitoba](/nl/articles/event-coverage/undated/pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists)
+*   [Winnipeg, Mannitoba](/en/articles/event-coverage/undated/pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists-62)
 
 *   **Standard on Magic Online**
 

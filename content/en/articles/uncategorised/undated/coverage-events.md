@@ -717,7 +717,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Canada National Championship](/en/articles/event-coverage/undated/live-coverage-of-2003-canada-national-championship) (June 20-22, 2003)  
 [Japan National Championship](/en/articles/event-coverage/undated/live-coverage-of-2003-japan-national-championships) (June 20-22, 2003)  
 [Australia National Championship](/en/articles/event-coverage/undated/coverage-of-2003-australia-nationals) (May 29, 2003)  
-[France National Championship](/fr/articles/event-coverage/undated/live-coverage-of-2003-france-national-championships) (May 3-4, 2003)  
+[France National Championship](/en/articles/event-coverage/undated/live-coverage-of-2003-france-national-championships) (May 3-4, 2003)  
 [England National Championship](/en/articles/event-coverage/undated/coverage-of-2003-english-nationals) (April 19-21, 2003)  
 [Netherlands National Championship](/en/articles/event-coverage/undated/coverage-of-2003-dutch-nationals) (April 18-20, 2003)  
 [Magic Invitational](/en/articles/event-coverage/undated/live-coverage-of-2002-magic-invitational) (Seattle, USA – Oct. 18-20, 2002)  
@@ -748,7 +748,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Sevilla, Spain](/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-sevilla) (February 22-23, 2003) – Sealed/Booster  
 [Hiroshima, Japan](/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-hiroshima) (January 25-26, 2003) – Extended  
 [New Orleans, USA](/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-new-orleans) (Jan. 3-4, 2003) – Extended  
-[Reims, France](/fr/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) – Extended  
+[Reims, France](/en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) – Extended  
 [Los Angeles, USA](/en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-los-angeles) (Nov. 23-24, 2002) – Rochester  
 [Melbourne, Australia](/en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-melbourne) (Nov. 23-24, 2002) – Rochester  
 [Philadelphia, USA](/en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-philadelphia) (Oct. 26-27, 2002) – Rochester  
@@ -914,10 +914,10 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Seattle, USA](/en/articles/event-coverage/undated/grand-prix-seattle-2000) (Jan. 15-16, 2000)  
 [Manila, Philippines](/en/articles/event-coverage/undated/grand-prix-manila) (Dec. 3-5, 1999)  
  Tours, France (Nov. 26-27, 1999)  
-[San Diego, USA](/nob/articles/event-coverage/undated/grand-prix-san-diego) (Nov. 19-21, 1999)  
+[San Diego, USA](/en/articles/event-coverage/undated/grand-prix-san-diego) (Nov. 19-21, 1999)  
 [Milan, Italy](/en/articles/event-coverage/undated/grand-prix-milan) (Nov. 6-7, 1999)  
 [Sao Paulo, Brazil](/en/articles/event-coverage/undated/grand-prix-sao-paulo) (Nov. 6-7, 1999)  
-[Kyushu, Japan](/tgl/articles/event-coverage/undated/grand-prix-kyushu) (Oct. 30-31, 1999)  
+[Kyushu, Japan](/en/articles/event-coverage/undated/grand-prix-kyushu) (Oct. 30-31, 1999)  
  Lisbon, Portugal (Sep. 25-27, 1999)  
 [Memphis, USA](/en/articles/event-coverage/undated/grand-prix-memphis-1999) (Sep. 17-19, 1999)  
 [Tohoku, Japan](https://web.archive.org/web/20160703221103/http://magic.wizards.com/en/events/coverage/gptoh99) (Sep. 11-12, 1999)
@@ -946,7 +946,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Vienna, Austria](https://web.archive.org/web/20160704152006/http://magic.wizards.com/en/events/coverage/grand-prix-vienna) (Mar. 13-14, 1999)  
 [Barcelona, Spain](https://web.archive.org/web/20160703202333/http://magic.wizards.com/en/events/coverage/gpbar99) (Feb. 4-7, 1999)  
 [San Francisco, USA](/en/articles/event-coverage/undated/grand-prix-san-francisco-coverage) (Jan. 23-24, 1999)  
-[Kyoto, Japan](/tgl/articles/event-coverage/undated/grand-prix-kyoto-winners-list) (Jan. 15-17, 1999)  
+[Kyoto, Japan](/en/articles/event-coverage/undated/grand-prix-kyoto-winners-list) (Jan. 15-17, 1999)  
 [Manila, Philippines](/en/articles/event-coverage/undated/grand-prix-manila-coverage) (Dec. 12-13, 1998)  
 [Austin, USA](/en/articles/event-coverage/1998/10-11-grand-prix-austin-1998) (Oct. 10-11, 1998)  
 [Lisbon, Portugal](https://web.archive.org/web/20160701105429/http://magic.wizards.com/en/events/coverage/gplis98) (Sep. 12-13, 1998)  

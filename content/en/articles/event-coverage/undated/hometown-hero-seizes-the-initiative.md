@@ -168,7 +168,7 @@ Pairings
 
 Results
 
-[16](/en/articles/event-coverage/2010/10-23-round-16-results) [15](/en/articles/event-coverage/2010/10-23-round-15-results) [14](/nl/events/2010/gptor10/round-14-results) [13](https://web.archive.org/web/20220705074010/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23) [12](/en/articles/event-coverage/2010/10-23-round-12-results) [11](/en/articles/event-coverage/2010/10-23-round-11-results)
+[16](/en/articles/event-coverage/2010/10-23-round-16-results) [15](/en/articles/event-coverage/2010/10-23-round-15-results) [14](/en/events/2010/gptor10/round-14-results) [13](https://web.archive.org/web/20220705074010/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23) [12](/en/articles/event-coverage/2010/10-23-round-12-results) [11](/en/articles/event-coverage/2010/10-23-round-11-results)
 
 Standings
 
@@ -178,11 +178,11 @@ White Bracket
 
 Pairings
 
-[10](/nob/events/2010/gptor10/round-10-white-pairings) [9](/nl/events/2010/gptor10/round-9-white-pairings) [8](/nob/articles/event-coverage/2010/10-23-round-8-white-pairings) [7](/en/events/2010/gptor10/round-7-white-pairings) [6](https://web.archive.org/web/20220629222527/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23) [5](/nob/articles/event-coverage/2010/10-23-round-5-white-pairings) [4](/en/articles/event-coverage/2010/10-23-round-4-white-pairings) [3](/en/events/2010/gptor10/round-3-white-pairings) [2](/en/events/2010/gptor10/round-2-white-pairings)
+[10](/en/events/2010/gptor10/round-10-white-pairings) [9](/en/events/2010/gptor10/round-9-white-pairings) [8](/en/articles/event-coverage/2010/10-23-round-8-white-pairings) [7](/en/events/2010/gptor10/round-7-white-pairings) [6](https://web.archive.org/web/20220629222527/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23) [5](/en/articles/event-coverage/2010/10-23-round-5-white-pairings) [4](/en/articles/event-coverage/2010/10-23-round-4-white-pairings) [3](/en/events/2010/gptor10/round-3-white-pairings) [2](/en/events/2010/gptor10/round-2-white-pairings)
 
 Results
 
-[10](/nob/events/2010/gptor10/round-10-white-results) [9](/nl/events/2010/gptor10/round-9-white-results) [8](/nl/events/2010/gptor10/round-8-white-results) [7](/en/events/2010/gptor10/round-7-white-results) [6](/nl/events/2010/gptor10/round-6-white-results) [5](/en/articles/event-coverage/2010/10-23-round-5-white-results) [4](/en/events/2010/gptor10/round-4-white-results) [3](/en/articles/event-coverage/2010/10-23-round-3-white-results) [2](/en/events/2010/gptor10/round-2-white-results) [1](/en/events/2010/gptor10/round-1-white-results)
+[10](/en/events/2010/gptor10/round-10-white-results) [9](/en/events/2010/gptor10/round-9-white-results) [8](/en/events/2010/gptor10/round-8-white-results) [7](/en/events/2010/gptor10/round-7-white-results) [6](/en/events/2010/gptor10/round-6-white-results) [5](/en/articles/event-coverage/2010/10-23-round-5-white-results) [4](/en/events/2010/gptor10/round-4-white-results) [3](/en/articles/event-coverage/2010/10-23-round-3-white-results) [2](/en/events/2010/gptor10/round-2-white-results) [1](/en/events/2010/gptor10/round-1-white-results)
 
 Standings
 
@@ -192,11 +192,11 @@ Blue Bracket
 
 Pairings
 
-[10](/en/articles/event-coverage/2010/10-23-round-10-blue-pairings) [9](/en/articles/event-coverage/2010/10-23-round-9-blue-pairings) [7](/it/articles/event-coverage/2010/10-23-round-7-blue-pairings) [6](/it/articles/event-coverage/2010/10-23-round-6-blue-pairings) [5](/it/articles/event-coverage/2010/10-23-round-5-blue-pairings) [4](/en/articles/event-coverage/2010/10-23-round-4-blue-pairings) [3](/en/events/2010/gptor10/round-3-blue-pairings) [2](/dan/events/2010/gptor10/round-2-blue-pairings)
+[10](/en/articles/event-coverage/2010/10-23-round-10-blue-pairings) [9](/en/articles/event-coverage/2010/10-23-round-9-blue-pairings) [7](/en/articles/event-coverage/2010/10-23-round-7-blue-pairings) [6](/en/articles/event-coverage/2010/10-23-round-6-blue-pairings) [5](/en/articles/event-coverage/2010/10-23-round-5-blue-pairings) [4](/en/articles/event-coverage/2010/10-23-round-4-blue-pairings) [3](/en/events/2010/gptor10/round-3-blue-pairings) [2](/en/events/2010/gptor10/round-2-blue-pairings)
 
 Results
 
-[10](/en/articles/event-coverage/2010/10-23-round-10-blue-results) [9](/en/articles/event-coverage/2010/10-23-round-9-blue-results) [8](/it/articles/event-coverage/2010/10-23-round-8-blue-results) [7](/it/articles/event-coverage/2010/10-23-round-7-blue-results) [6](/it/articles/event-coverage/2010/10-23-round-6-blue-results) [5](https://web.archive.org/web/20220810151036/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23) [4](/en/articles/event-coverage/2010/10-23-round-4-blue-results) [3](/en/events/2010/gptor10/round-3-blue-results) [2](/en/articles/event-coverage/2010/10-23-round-2-blue-results) [1](/en/events/2010/gptor10/round-1-blue-results)
+[10](/en/articles/event-coverage/2010/10-23-round-10-blue-results) [9](/en/articles/event-coverage/2010/10-23-round-9-blue-results) [8](/en/articles/event-coverage/2010/10-23-round-8-blue-results) [7](/en/articles/event-coverage/2010/10-23-round-7-blue-results) [6](/en/articles/event-coverage/2010/10-23-round-6-blue-results) [5](https://web.archive.org/web/20220810151036/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23) [4](/en/articles/event-coverage/2010/10-23-round-4-blue-results) [3](/en/events/2010/gptor10/round-3-blue-results) [2](/en/articles/event-coverage/2010/10-23-round-2-blue-results) [1](/en/events/2010/gptor10/round-1-blue-results)
 
 Standings
 

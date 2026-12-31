@@ -51,3 +51,35 @@ def test_old_markdown_redirects_are_omitted(tmp_path: Path) -> None:
         html = site_file(site.output, redirect["path"]).read_text(encoding="utf-8")
         assert f'<meta http-equiv="refresh" content="0; url={document.path}">' in html
         assert f'<link rel="canonical" href="{document.path}">' in html
+
+
+def test_retired_search_keeps_author_aliases(tmp_path: Path) -> None:
+    """Retire a language search without losing old names in the search filters."""
+    site = Site(tmp_path / "site")
+    site.add_document(
+        Document.read(
+            {
+                "id": "results",
+                "kind": "event",
+                "path": "/en/events/2004/gppari04/round-15-results",
+                "lang": "en",
+                "authors": [{"name": "Reporter", "slug": "reporter"}],
+            }
+        )
+    )
+    site.page("/authors/reporter", "Reporter")
+    data = tmp_path / "data"
+    write_new(
+        data / "redirects.jsonl",
+        '{"path":"/search/afr","target":"/search","kind":"path-history"}\n'
+        '{"path":"/authors/writer","target":"/authors/reporter","kind":"author-alias"}\n',
+    )
+
+    ArchiveBuilder._add_redirects(site, data)
+
+    search = site_file(site.output, "/search").read_text(encoding="utf-8")
+    assert 'data-aliases="writer">Reporter' in search
+    assert 'data-path="/search/afr"' not in search
+    assert site.redirects["/search/afr"].target == "/search"
+    redirect = site_file(site.output, "/search/afr").read_text(encoding="utf-8")
+    assert 'content="0; url=/search"' in redirect

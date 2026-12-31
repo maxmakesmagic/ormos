@@ -72,7 +72,7 @@ How about that new Extended format? The new four-year Extended made its premier-
 *   **Pro Tour–Amsterdam**
     *   [Top 8 (Extended)](/en/articles/event-coverage/2010/09-03-pro-touramsterdam-top-8-extended-decks)
     *   [Top Extended Decks (18 points or more)](/en/articles/event-coverage/2010/09-03-pro-touramsterdam-top-extended-decks)
-    *   [Standard (Generic Grand Prix Trial)](/fr/articles/event-coverage/2010/09-04-pro-tour-amsterdam-public-events-standard-generic-grand-prix-top-8-deck-lists)
+    *   [Standard (Generic Grand Prix Trial)](/en/articles/event-coverage/2010/09-04-pro-tour-amsterdam-public-events-standard-generic-grand-prix-top-8-deck-lists)
     *   [Standard (Foil Set)](/en/articles/event-coverage/2010/09-04-standard-saturday)
     *   [Standard (Last-Chance Qualifier)](/en/articles/event-coverage/2010/09-03-pro-touramsterdam-last-chance-qualifier-top-8-decks)
     *   [Legacy (Saturday: 10 *Revised* Dual Lands)](/en/articles/event-coverage/2010/09-04-pro-tour-amsterdam-public-events-saturday-legacy-top-8)

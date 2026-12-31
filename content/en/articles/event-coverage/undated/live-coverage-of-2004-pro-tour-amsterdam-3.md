@@ -282,7 +282,7 @@ Osamu Fujita, 3-2
 
     *by Toby Wachter*
 
-*   [Draft Report](/nob/articles/event-coverage/2004/01-17-day-two-draft-picks-table-three): Table Three - Draft Picks
+*   [Draft Report](/en/articles/event-coverage/2004/01-17-day-two-draft-picks-table-three): Table Three - Draft Picks
 
     *by Brian David-Marshall*
 
@@ -390,7 +390,7 @@ Osamu Fujita, 3-2
 
     *by Paul Sottosanti*
 
-*   [Draft Report](/nob/articles/event-coverage/2004/01-16-day-one-draft-picks-table-one): Table One - Draft Picks
+*   [Draft Report](/en/articles/event-coverage/2004/01-16-day-one-draft-picks-table-one): Table One - Draft Picks
 
     *by Brian David-Marshall*
 
@@ -418,7 +418,7 @@ Osamu Fujita, 3-2
 
     *by Josh Bennett*
 
-*   [Info](/de/articles/event-coverage/2004/01-16-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/01-16-player-list): Player List
 
     *by Sideboard Staff*
 
@@ -440,7 +440,7 @@ Pairings
 
 [15](/en/articles/event-coverage/2004/01-17-round-15-pairings) [14](/en/articles/event-coverage/2004/01-17-round-14-pairings) [13](/en/articles/event-coverage/2004/01-17-round-13-pairings) [12](/en/articles/event-coverage/2004/01-17-round-12-pairings) [11](/en/articles/event-coverage/2004/01-17-round-11-pairings) [10](https://web.archive.org/web/20211128124145/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2004-01-17) [9](/en/articles/event-coverage/2004/01-17-round-9-pairings) [8](/en/articles/event-coverage/2004/01-17-round-8-pairings)
 
-[7](/en/articles/event-coverage/2004/01-16-round-7-pairings) [6](/en/articles/event-coverage/2004/01-16-round-6-pairings) [5](/en/articles/event-coverage/2004/01-16-round-5-pairings) [4](/de/articles/event-coverage/2004/01-16-round-4-pairings) [3](https://web.archive.org/web/20220819050157/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2004-01-16) [2](https://web.archive.org/web/20211020042302/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2004-01-16) [1](/de/articles/event-coverage/2004/01-16-round-1-pairings)
+[7](/en/articles/event-coverage/2004/01-16-round-7-pairings) [6](/en/articles/event-coverage/2004/01-16-round-6-pairings) [5](/en/articles/event-coverage/2004/01-16-round-5-pairings) [4](/en/articles/event-coverage/2004/01-16-round-4-pairings) [3](https://web.archive.org/web/20220819050157/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2004-01-16) [2](https://web.archive.org/web/20211020042302/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2004-01-16) [1](/en/articles/event-coverage/2004/01-16-round-1-pairings)
 
 Results
 
@@ -450,6 +450,6 @@ Results
 
 Standings
 
-[15](/en/articles/event-coverage/2004/01-17-round-15-standings) [14](/en/articles/event-coverage/2004/01-17-round-14-standings) [13](/en/articles/event-coverage/2004/01-17-round-13-standings) [12](/de/articles/event-coverage/2004/01-17-round-12-standings) [11](/de/articles/event-coverage/2004/01-17-round-11-standings) [10](/de/articles/event-coverage/2004/01-17-round-10-standings) [9](/de/articles/event-coverage/2004/01-17-round-9-standings) [8](/de/articles/event-coverage/2004/01-17-round-8-standings)
+[15](/en/articles/event-coverage/2004/01-17-round-15-standings) [14](/en/articles/event-coverage/2004/01-17-round-14-standings) [13](/en/articles/event-coverage/2004/01-17-round-13-standings) [12](/en/articles/event-coverage/2004/01-17-round-12-standings) [11](/en/articles/event-coverage/2004/01-17-round-11-standings) [10](/en/articles/event-coverage/2004/01-17-round-10-standings) [9](/en/articles/event-coverage/2004/01-17-round-9-standings) [8](/en/articles/event-coverage/2004/01-17-round-8-standings)
 
-[7](/de/articles/event-coverage/2004/01-16-round-7-standings) [6](/de/articles/event-coverage/2004/01-16-round-6-standings) [5](/de/articles/event-coverage/2004/01-16-round-5-standings) [4](/de/articles/event-coverage/2004/01-16-round-4-standings) [3](/de/articles/event-coverage/2004/01-16-round-3-standings) [2](/de/articles/event-coverage/2004/01-16-round-2-standings) [1](/de/articles/event-coverage/2004/01-16-round-1-standings)
+[7](/en/articles/event-coverage/2004/01-16-round-7-standings) [6](/en/articles/event-coverage/2004/01-16-round-6-standings) [5](/en/articles/event-coverage/2004/01-16-round-5-standings) [4](/en/articles/event-coverage/2004/01-16-round-4-standings) [3](/en/articles/event-coverage/2004/01-16-round-3-standings) [2](/en/articles/event-coverage/2004/01-16-round-2-standings) [1](/en/articles/event-coverage/2004/01-16-round-1-standings)

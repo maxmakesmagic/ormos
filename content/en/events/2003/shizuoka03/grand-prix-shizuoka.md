@@ -71,7 +71,7 @@ render_recovery:
  November 8-9, 2003** 
 
 [日本語の案内ページ](https://web.archive.org/web/20090604051442/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/shizuoka03/facts,,ja)  
- [Trial Schedule](/jav/events/2003/shizuoka03/grand-prix-shizuoka-trial-schedule) 
+ [Trial Schedule](/en/events/2003/shizuoka03/grand-prix-shizuoka-trial-schedule) 
 
 The **Magic: The Gathering**® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour™ events.
 

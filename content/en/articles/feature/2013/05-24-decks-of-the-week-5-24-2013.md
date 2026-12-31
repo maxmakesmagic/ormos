@@ -79,7 +79,7 @@ Congratulations to Craig Wescoe, winner of [Pro Tour *Dragon's Maze*](https://we
 
 *   [Hyogo, Japan](/en/articles/event-coverage/2013/05-22-pro-tour-theros-qualifier-season-top-8-standard-decklists)
 *   [Tulsa, Oklahoma](/en/articles/event-coverage/2013/05-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
-*   [Villa Park, Illinois](/dan/articles/event-coverage/2013/05-22-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Villa Park, Illinois](/en/articles/event-coverage/2013/05-22-pro-tour-theros-qualifier-season-top-8-standard-decklists-3)
 
 *   **Standard on Magic Online**
 

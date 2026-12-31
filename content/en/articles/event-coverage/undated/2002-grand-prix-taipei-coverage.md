@@ -47,7 +47,7 @@ It was a fan-favorite finals. Amateur Sheng Hsun Hsia walked through the Top 8 l
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1.<b>Sheng Hsun Hsia</b> (Taiwan)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2.<b>Kang Nien Chiang</b> (Taiwan)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3.<b>Joe Yi Xiang Wang</b> (Taiwan)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4.<b>Albertus Hui Chin Law</b> (Singapore)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5.<b>Morris Song</b> (Taiwan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6.<b>Wen-Jien Hwang</b> (Taiwan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7.<b>Chang Ming Tung</b> (Taiwan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8.<b>Lucifar Sun</b> (Taiwan)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/jav/articles/event-coverage/2002/07-14-grand-prix-taipei-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2002/07-14-grand-prix-taipei-final-standings) for complete final standings)
 
  
 
@@ -201,13 +201,13 @@ PAIRINGS
 *   [Round 10](/en/articles/event-coverage/2002/07-13-round-10-pairings)
 *   [Round 9](/en/articles/event-coverage/2002/07-13-round-9-pairings)
 *   [Round 8](/en/articles/event-coverage/2002/07-13-round-8-pairings)
-*   [Round 7](/it/articles/event-coverage/2002/07-13-round-7-pairings)
-*   [Round 6](/it/articles/event-coverage/2002/07-13-round-6-pairings)
-*   [Round 5](/jav/articles/event-coverage/2002/07-13-round-5-pairings)
-*   [Round 4](/jav/articles/event-coverage/2002/07-13-round-4-pairings)
-*   [Round 3](/jav/articles/event-coverage/2002/07-12-round-3-pairings)
-*   [Round 2](/jav/articles/event-coverage/2002/07-12-round-2-pairings)
-*   [Round 1](/jav/articles/event-coverage/2002/07-12-round-1-pairings)
+*   [Round 7](/en/articles/event-coverage/2002/07-13-round-7-pairings)
+*   [Round 6](/en/articles/event-coverage/2002/07-13-round-6-pairings)
+*   [Round 5](/en/articles/event-coverage/2002/07-13-round-5-pairings)
+*   [Round 4](/en/articles/event-coverage/2002/07-13-round-4-pairings)
+*   [Round 3](/en/articles/event-coverage/2002/07-12-round-3-pairings)
+*   [Round 2](/en/articles/event-coverage/2002/07-12-round-2-pairings)
+*   [Round 1](/en/articles/event-coverage/2002/07-12-round-1-pairings)
 
 RESULTS
 
@@ -217,27 +217,27 @@ RESULTS
 *   [Round 10](/en/articles/event-coverage/2002/07-13-round-10-results)
 *   [Round 9](/en/articles/event-coverage/2002/07-13-round-9-results)
 *   [Round 8](/en/articles/event-coverage/2002/07-13-round-8-results)
-*   [Round 7](/it/articles/event-coverage/2002/07-13-round-7-results)
-*   [Round 6](/jav/articles/event-coverage/2002/07-13-round-6-results)
-*   [Round 5](/jav/articles/event-coverage/2002/07-13-round-5-results)
-*   [Round 4](/jav/articles/event-coverage/2002/07-13-round-4-results)
-*   [Round 3](/jav/articles/event-coverage/2002/07-13-round-3-results)
-*   [Round 2](/jav/articles/event-coverage/2002/07-12-round-2-results)
-*   [Round 1](/jav/articles/event-coverage/2002/07-12-round-1-results)
+*   [Round 7](/en/articles/event-coverage/2002/07-13-round-7-results-2)
+*   [Round 6](/en/articles/event-coverage/2002/07-13-round-6-results-2)
+*   [Round 5](/en/articles/event-coverage/2002/07-13-round-5-results-3)
+*   [Round 4](/en/articles/event-coverage/2002/07-13-round-4-results-2)
+*   [Round 3](/en/articles/event-coverage/2002/07-13-round-3-results-2)
+*   [Round 2](/en/articles/event-coverage/2002/07-12-round-2-results)
+*   [Round 1](/en/articles/event-coverage/2002/07-12-round-1-results)
 
 STANDINGS
 
-*   [Final Standings](/jav/articles/event-coverage/2002/07-14-grand-prix-taipei-final-standings)
-*   [Round 13](/jav/articles/event-coverage/2002/07-14-round-13-standings)
-*   [Round 12](/jav/articles/event-coverage/2002/07-14-round-12-standings)
-*   [Round 11](/jav/articles/event-coverage/2002/07-13-round-11-standings)
-*   [Round 10](/jav/articles/event-coverage/2002/07-13-round-10-standings)
-*   [Round 9](/jav/articles/event-coverage/2002/07-13-round-9-standings)
-*   [Round 8](/jav/articles/event-coverage/2002/07-13-round-8-standings)
-*   [Round 7](/jav/articles/event-coverage/2002/07-13-round-7-standings)
-*   [Round 6](/jav/articles/event-coverage/2002/07-13-round-6-standings)
-*   [Round 5](/jav/articles/event-coverage/2002/07-13-round-5-standings)
-*   [Round 4](/jav/articles/event-coverage/2002/07-13-round-4-standings)
-*   [Round 3](/jav/articles/event-coverage/2002/07-13-round-3-standings)
-*   [Round 2](/jav/articles/event-coverage/2002/07-12-round-2-standings)
-*   [Round 1](/jav/articles/event-coverage/2002/07-12-round-1-standings)
+*   [Final Standings](/en/articles/event-coverage/2002/07-14-grand-prix-taipei-final-standings)
+*   [Round 13](/en/articles/event-coverage/2002/07-14-round-13-standings-2)
+*   [Round 12](/en/articles/event-coverage/2002/07-14-round-12-standings-2)
+*   [Round 11](/en/articles/event-coverage/2002/07-13-round-11-standings)
+*   [Round 10](/en/articles/event-coverage/2002/07-13-round-10-standings)
+*   [Round 9](/en/articles/event-coverage/2002/07-13-round-9-standings)
+*   [Round 8](/en/articles/event-coverage/2002/07-13-round-8-standings)
+*   [Round 7](/en/articles/event-coverage/2002/07-13-round-7-standings-2)
+*   [Round 6](/en/articles/event-coverage/2002/07-13-round-6-standings-2)
+*   [Round 5](/en/articles/event-coverage/2002/07-13-round-5-standings)
+*   [Round 4](/en/articles/event-coverage/2002/07-13-round-4-standings-2)
+*   [Round 3](/en/articles/event-coverage/2002/07-13-round-3-standings-2)
+*   [Round 2](/en/articles/event-coverage/2002/07-12-round-2-standings)
+*   [Round 1](/en/articles/event-coverage/2002/07-12-round-1-standings)

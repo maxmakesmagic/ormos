@@ -175,15 +175,15 @@ It's not metaphorical. Japan is quite literally the exact other side of the worl
 
 [Learn More](/en/events/2016/gpsao16/tamada-and-his-minions)
 
-[Article](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
+[Article](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
 
 July 3 2016 
 
-[Grand Prix São Paulo 2016 Team List](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) [by Event Coverage Staff](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
+[Grand Prix São Paulo 2016 Team List](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) [by Event Coverage Staff](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
 
 Want to see who is competing in Grand Prix São Paulo 2016? You can find the team list below, featuring the full name of every player from each team. Players are ordered by player seating for each...
 
-[Learn More](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
+[Learn More](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
 
 Day 1 Coverage
 
@@ -834,27 +834,27 @@ Melamed / Martins / Martinello
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/it/events/2016/gpsao16/final-standings) 
+[FINAL STANDINGS](/en/events/2016/gpsao16/final-standings) 
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031291)  [2](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031296)  [3](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031301)  [4](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031306)  [5](/it/events/2016/gpsao16/round-5-pairings)   [6](/it/events/2016/gpsao16/round-6-pairings)   [7](/it/events/2016/gpsao16/round-7-pairings)   [8](/it/events/2016/gpsao16/round-8-pairings)   [9](/it/events/2016/gpsao16/round-9-pairings) 
+DAY ONE:   [1](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031291)  [2](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031296)  [3](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031301)  [4](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031306)  [5](/en/events/2016/gpsao16/round-5-pairings)   [6](/en/events/2016/gpsao16/round-6-pairings)   [7](/en/events/2016/gpsao16/round-7-pairings)   [8](/en/events/2016/gpsao16/round-8-pairings)   [9](/en/events/2016/gpsao16/round-9-pairings) 
 
-DAY TWO:   [10](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031336)  [11](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031341)  [12](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031346)  [13](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031351)  [14](/es/events/2016/gpsao16/round-14-pairings) 
+DAY TWO:   [10](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031336)  [11](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031341)  [12](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031346)  [13](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031351)  [14](/en/events/2016/gpsao16/round-14-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031366)  [2](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031371)  [3](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031386)  [4](/pt/events/2016/gpsao16/round-4-results)   [5](/it/events/2016/gpsao16/round-5-results)   [6](/it/events/2016/gpsao16/round-6-results)   [7](/it/events/2016/gpsao16/round-7-results)   [8](/it/events/2016/gpsao16/round-8-results)   [9](/it/events/2016/gpsao16/round-9-results) 
+DAY ONE:   [1](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031366)  [2](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031371)  [3](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031386)  [4](/en/events/2016/gpsao16/round-4-results)   [5](/en/events/2016/gpsao16/round-5-results)   [6](/en/events/2016/gpsao16/round-6-results)   [7](/en/events/2016/gpsao16/round-7-results)   [8](/en/events/2016/gpsao16/round-8-results)   [9](/en/events/2016/gpsao16/round-9-results) 
 
-DAY TWO:   [10](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031436)  [11](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031441)  [12](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031446)  [13](/es/events/2016/gpsao16/round-13-results)  [14](/es/events/2016/gpsao16/round-14-results) 
+DAY TWO:   [10](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031436)  [11](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031441)  [12](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031446)  [13](/en/events/2016/gpsao16/round-13-results)  [14](/en/events/2016/gpsao16/round-14-results) 
 
 STANDINGS
 
-DAY ONE:   [1](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031461)  [2](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031466)  [3](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031471)  [4](/it/events/2016/gpsao16/round-4-standings)   [5](/it/events/2016/gpsao16/round-5-standings)   [6](/it/events/2016/gpsao16/round-6-standings)   [7](/it/events/2016/gpsao16/round-7-standings)   [8](/it/events/2016/gpsao16/round-8-standings)   [9](/it/events/2016/gpsao16/round-9-standings) 
+DAY ONE:   [1](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031461)  [2](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031466)  [3](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031471)  [4](/en/events/2016/gpsao16/round-4-standings)   [5](/en/events/2016/gpsao16/round-5-standings)   [6](/en/events/2016/gpsao16/round-6-standings)   [7](/en/events/2016/gpsao16/round-7-standings)   [8](/en/events/2016/gpsao16/round-8-standings)   [9](/en/events/2016/gpsao16/round-9-standings) 
 
-DAY TWO:   [10](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031506)  [11](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031511)  [12](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031516)  [13](/it/events/2016/gpsao16/round-13-standings)  [14](/it/events/2016/gpsao16/round-14-standings) 
+DAY TWO:   [10](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031506)  [11](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031511)  [12](https://web.archive.org/web/20210503164615/https://magic.wizards.com/node/1031516)  [13](/en/events/2016/gpsao16/round-13-standings)  [14](/en/events/2016/gpsao16/round-14-standings) 
 
 ## SOCIAL MEDIA
 
@@ -946,13 +946,13 @@ Do you love spending time in the Magical world? We're all very much huge fans of
 
 It's not metaphorical. Japan is quite literally the exact other side of the world from São Paulo. 11,500 miles to be exact. To muddle your mind with some useless trivia, you could travel for 180...
 
-[](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
+[](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
 
-[article Grand Prix São Paulo 2016](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) July 3, 2016 
+[article Grand Prix São Paulo 2016](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) July 3, 2016 
 
-[Grand Prix São Paulo 2016 Team List](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
+[Grand Prix São Paulo 2016 Team List](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
 
-[by Event Coverage Staff](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
+[by Event Coverage Staff](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
 
 Want to see who is competing in Grand Prix São Paulo 2016? You can find the team list below, featuring the full name of every player from each team. Players are ordered by player seating for each...
 
@@ -996,13 +996,13 @@ Don't you just open a dozen boosters and hope that three decks magically fall in
 
 Team Limited is an immensely popular format which offers an experience unlike any other. Instead of going head-to-head, your two teammates and yourself are up against three other players! More...
 
-[](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
+[](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
 
-[article Grand Prix São Paulo 2016](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) July 3, 2016 
+[article Grand Prix São Paulo 2016](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) July 3, 2016 
 
-[Grand Prix São Paulo 2016 Team List](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
+[Grand Prix São Paulo 2016 Team List](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list) 
 
-[by Event Coverage Staff](/pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
+[by Event Coverage Staff](/en/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list)
 
 Want to see who is competing in Grand Prix São Paulo 2016? You can find the team list below, featuring the full name of every player from each team. Players are ordered by player seating for each...
 

@@ -164,7 +164,7 @@ Lucas Glavin, 2-1
 
     *by Rui Oliveira*
 
-*   [Info](/de/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-29): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -184,7 +184,7 @@ Pairings
 
 [15](/en/articles/event-coverage/2005/02-06-live-coverage-of-2005-grand-prix-boston-3) [14](/en/articles/event-coverage/2005/02-06-live-coverage-of-2005-grand-prix-boston-2) [13](/en/articles/event-coverage/2005/02-06-live-coverage-of-2005-grand-prix-boston-13) [12](/en/articles/event-coverage/2005/02-06-live-coverage-of-2005-grand-prix-boston-12) [11](/en/articles/event-coverage/2005/02-06-live-coverage-of-2005-grand-prix-boston-11) [10](/en/articles/event-coverage/2005/02-06-live-coverage-of-2005-grand-prix-boston-14)
 
-[9](/it/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston) [8](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-18) [7](/nl/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-2) [6](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-4) [5](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-4) [4](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-9) [3](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-8) [2](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-17) [1](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-2)
+[9](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-28) [8](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-18) [7](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-2-2) [6](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-4) [5](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-4) [4](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-9) [3](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-8) [2](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-17) [1](/en/articles/event-coverage/2005/02-05-live-coverage-of-2005-grand-prix-boston-2)
 
 Results
 

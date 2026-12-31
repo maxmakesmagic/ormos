@@ -88,7 +88,7 @@ All that, and [*Alara Reborn* is just around the corner](https://web.archive.org
 *   [Montreal](/en/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists-11)
 *   [Nagoya](/en/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists-4)
 *   [Sacramento](/en/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists)
-*   [Tokyo](/fr/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists)
+*   [Tokyo](/en/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists-15)
 *   [Yokohama (3/21)](/en/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists-14)
 *   [Yokohama (4/5)](/en/articles/event-coverage/2009/04-15-pro-tourhonolulu-qualifying-season-top-8-decklists-8)
 

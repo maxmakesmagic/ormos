@@ -319,7 +319,7 @@ render_recovery:
     [Day 1](/en/events/2011/chnat11/china-national-championship-day-1-coverage): Complete Coverage
 *   *by Event Coverage Staff*
 
-    [Info](/jav/events/2011/chnat11/china-national-championship-player-list): Player List
+    [Info](/en/events/2011/chnat11/china-national-championship-player-list): Player List
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/event-coverage/undated/2011-china-nationals-fact-sheet): Fact Sheet

@@ -75,7 +75,7 @@ S*cars of Mirrodin* has hit the streets and the Limited environment looks much d
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101014000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Louisville, Kentucky](/nob/articles/event-coverage/2010/10-13-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Louisville, Kentucky](/en/articles/event-coverage/2010/10-13-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
     *   [Richmond, Virginia](/en/articles/event-coverage/2010/10-13-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
 
 *   **Standard on Magic Online**

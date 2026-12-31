@@ -56,7 +56,7 @@ Twenty-fourth was just enough to earn him a very costly Pro Tour point that mean
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Tatsunori Kishi</b></td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Keisuke Hashimoto</b></td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Masami Ibamoto</b></td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Shun Iizuka</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Toru Takeshita</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Yuhi Kubota</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Masaki Yokoi</b></td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Tomoharu Saitou</b></td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/sna/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-final-standings) for complete final standings)
 
  
 
@@ -128,7 +128,7 @@ Keisuke Hashimoto, 2-1
 
 ## ROUND INFORMATION
 
-[Final](/sna/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-final-standings)
+[Final](/en/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-final-standings)
 
 Pairings
 

@@ -173,25 +173,25 @@ Jan Lorenz
 
 ## pairings, results, standings
 
-[Final](/de/events/2008/gernat08/final-standings)
+[Final](/en/events/2008/gernat08/final-standings)
 
 Pairings
 
-[14](/de/events/2008/gernat08/pairings-round-14) [13](/de/events/2008/gernat08/pairings-round-13) [12](/de/events/2008/gernat08/pairings-round-12) [11](/de/events/2008/gernat08/pairings-round-11) [10](/nob/articles/event-coverage/2008/08-29-pairings-round-10)
+[14](/en/events/2008/gernat08/pairings-round-14) [13](/en/events/2008/gernat08/pairings-round-13) [12](/en/events/2008/gernat08/pairings-round-12) [11](/en/events/2008/gernat08/pairings-round-11) [10](/en/articles/event-coverage/2008/08-29-pairings-round-10)
 
-[9](/de/events/2008/gernat08/pairings-round-9) [8](/de/events/2008/gernat08/pairings-round-8) [7](/de/events/2008/gernat08/pairings-round-7) [6](/de/events/2008/gernat08/pairings-round-6) [5](/de/events/2008/gernat08/pairings-round-5) [4](/de/events/2008/gernat08/pairings-round-4) [3](/de/events/2008/gernat08/pairings-round-3) [2](/de/events/2008/gernat08/pairings-round-2) [1](/de/events/2008/gernat08/pairings-round-1)
+[9](/en/events/2008/gernat08/pairings-round-9) [8](/en/events/2008/gernat08/pairings-round-8) [7](/en/events/2008/gernat08/pairings-round-7) [6](/en/events/2008/gernat08/pairings-round-6) [5](/en/events/2008/gernat08/pairings-round-5) [4](/en/events/2008/gernat08/pairings-round-4) [3](/en/events/2008/gernat08/pairings-round-3) [2](/en/events/2008/gernat08/pairings-round-2) [1](/en/events/2008/gernat08/pairings-round-1)
 
 Results
 
-[14](/de/events/2008/gernat08/results-round-14) [13](/nob/articles/event-coverage/2008/08-29-results-round-13) [12](/nob/articles/event-coverage/2008/08-29-results-round-12) [11](/de/events/2008/gernat08/results-round-11) [10](/de/events/2008/gernat08/results-round-10)
+[14](/en/events/2008/gernat08/results-round-14) [13](/en/articles/event-coverage/2008/08-29-results-round-13) [12](/en/articles/event-coverage/2008/08-29-results-round-12-2) [11](/en/events/2008/gernat08/results-round-11) [10](/en/events/2008/gernat08/results-round-10)
 
-[9](/de/events/2008/gernat08/results-round-9) [8](/de/events/2008/gernat08/results-round-8) [7](/de/events/2008/gernat08/results-round-7) [6](/de/events/2008/gernat08/results-round-6) [5](/de/events/2008/gernat08/results-round-5) [4](/de/events/2008/gernat08/results-round-4) [3](/de/events/2008/gernat08/results-round-3) [2](/de/events/2008/gernat08/results-round-2) [1](/de/events/2008/gernat08/results-round-1)
+[9](/en/events/2008/gernat08/results-round-9) [8](/en/events/2008/gernat08/results-round-8) [7](/en/events/2008/gernat08/results-round-7) [6](/en/events/2008/gernat08/results-round-6) [5](/en/events/2008/gernat08/results-round-5) [4](/en/events/2008/gernat08/results-round-4) [3](/en/events/2008/gernat08/results-round-3) [2](/en/events/2008/gernat08/results-round-2) [1](/en/events/2008/gernat08/results-round-1)
 
 Standings
 
-[14](/de/events/2008/gernat08/standings-round-14) [13](/de/events/2008/gernat08/standings-round-13) [12](/de/events/2008/gernat08/standings-round-12) [11](/de/events/2008/gernat08/standings-round-11) [10](/de/events/2008/gernat08/standings-round-10)
+[14](/en/events/2008/gernat08/standings-round-14) [13](/en/events/2008/gernat08/standings-round-13) [12](/en/events/2008/gernat08/standings-round-12) [11](/en/events/2008/gernat08/standings-round-11) [10](/en/events/2008/gernat08/standings-round-10)
 
-[9](/de/events/2008/gernat08/standings-round-9) [8](/de/events/2008/gernat08/standings-round-8) [7](/de/events/2008/gernat08/standings-round-7) [6](/de/events/2008/gernat08/standings-round-6) [5](/de/events/2008/gernat08/standings-round-5) [4](/de/events/2008/gernat08/standings-round-4) [3](/de/events/2008/gernat08/standings-round-3) [2](/de/events/2008/gernat08/standings-round-2) [1](/de/events/2008/gernat08/standings-round-1)
+[9](/en/events/2008/gernat08/standings-round-9) [8](/en/events/2008/gernat08/standings-round-8) [7](/en/events/2008/gernat08/standings-round-7) [6](/en/events/2008/gernat08/standings-round-6) [5](/en/events/2008/gernat08/standings-round-5) [4](/en/events/2008/gernat08/standings-round-4) [3](/en/events/2008/gernat08/standings-round-3) [2](/en/events/2008/gernat08/standings-round-2) [1](/en/events/2008/gernat08/standings-round-1)
 
  
 

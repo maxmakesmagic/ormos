@@ -83,7 +83,7 @@ The **Magic: The Gathering** New Zealand National Championship is an invitation-
   
   
 
-*   Players with [Pro Players Club level 2](/it/articles/event-coverage/undated/pro-players-club) or higher.
+*   Players with [Pro Players Club level 2](/en/articles/event-coverage/undated/pro-players-club-8) or higher.
 *   Top 75, DCI Composite–ranked players. Published June 10, 2009
 *   Top 75, DCI Total Rating–ranked players. Published June 10, 2009
 *   Winners of last chance qualifiers (grinders) July 3, 2009

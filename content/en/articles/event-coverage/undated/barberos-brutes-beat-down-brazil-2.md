@@ -111,7 +111,7 @@ Gabriel Caligaris, 2-0
 
     *by Rui Oliveira*
 
-*   [Round 11](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-22): Pods
+*   [Round 11](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-22): Pods
 
     *by Event Coverage Staff*
 
@@ -127,7 +127,7 @@ Gabriel Caligaris, 2-0
 
     *by Rui Oliveira*
 
-*   [Round 8](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-14): Pods
+*   [Round 8](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-14): Pods
 
     *by Event Coverage Staff*
 
@@ -135,7 +135,7 @@ Gabriel Caligaris, 2-0
 
     *by Event Coverage Staff*
 
-*   [Decklists](/es/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-3): The Undefeated Decks of Day 1
+*   [Decklists](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-3): The Undefeated Decks of Day 1
 
     *by Event Coverage Staff*
 
@@ -155,7 +155,7 @@ Gabriel Caligaris, 2-0
 
     *by Rui Oliveira*
 
-*   [Info](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-18): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-18): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -169,25 +169,25 @@ Gabriel Caligaris, 2-0
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-18)
+[Final](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-18)
 
 Pairings
 
-[13](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-16) [12](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-2) [11](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-6) [10](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-9) [9](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-5) [8](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-12)
+[13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-16) [12](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-2-2) [11](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-6) [10](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-9) [9](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-5-2) [8](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-12)
 
-[7](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-16) [6](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-9) [5](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-19) [4](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-17) [3](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-7) [2](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-2)
+[7](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-16) [6](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-9) [5](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-19) [4](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-17) [3](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-7) [2](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-2)
 
 Results
 
-[13](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-4) [12](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-8) [11](https://web.archive.org/web/20160818163221/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-9) [10](https://web.archive.org/web/20160818163328/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-8) [9](https://web.archive.org/web/20160818163255/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-13) [8](https://web.archive.org/web/20160818161047/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-12)
+[13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-4-2) [12](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-8) [11](https://web.archive.org/web/20160818163221/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-9) [10](https://web.archive.org/web/20160818163328/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-8) [9](https://web.archive.org/web/20160818163255/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-13) [8](https://web.archive.org/web/20160818161047/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-21-12)
 
-[7](/es/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre) [6](https://web.archive.org/web/20160818150921/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12) [5](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-4) [4](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-3) [3](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre) [2](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-5) [1](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-6)
+[7](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-21) [6](https://web.archive.org/web/20160818150921/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12) [5](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-4) [4](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-3-2) [3](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-20) [2](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-5) [1](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-6)
 
 Standings
 
-[13](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-17) [12](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-21) [11](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-19) [10](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-15) [9](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-3) [8](/it/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-11)
+[13](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-17) [12](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-21) [11](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-19) [10](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-15) [9](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-3-2) [8](/en/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-11)
 
-[7](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-15) [6](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-10) [5](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-11) [4](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-13) [3](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-12) [2](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-14) [1](/it/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-8)
+[7](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-15) [6](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-10) [5](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-11) [4](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-13) [3](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-12) [2](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-14) [1](/en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-porto-alegre-8)
 
 ## BLOG
 

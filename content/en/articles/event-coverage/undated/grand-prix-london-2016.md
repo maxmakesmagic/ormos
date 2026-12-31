@@ -916,27 +916,27 @@ Riccardo Picciafuochi
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/nob/events/2016/gplon16/final-standings)
+[FINAL STANDINGS](/en/events/2016/gplon16/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/nob/events/2016/gplon16/round-1-pairings)  [2](/nob/events/2016/gplon16/round-2-pairings)  [3](/nob/events/2016/gplon16/round-3-pairings)  [4](/nob/events/2016/gplon16/round-4-pairings)  [5](/nob/events/2016/gplon16/round-5-pairings)  [6](/en/events/2016/gplon16/round-6-pairings)  [7](/nob/events/2016/gplon16/round-7-pairings)  [8](/nob/events/2016/gplon16/round-8-pairings)  [9](/nob/events/2016/gplon16/round-9-pairings) 
+DAY ONE:   [1](/en/events/2016/gplon16/round-1-pairings)  [2](/en/events/2016/gplon16/round-2-pairings)  [3](/en/events/2016/gplon16/round-3-pairings)  [4](/en/events/2016/gplon16/round-4-pairings)  [5](/en/events/2016/gplon16/round-5-pairings)  [6](/en/events/2016/gplon16/round-6-pairings)  [7](/en/events/2016/gplon16/round-7-pairings)  [8](/en/events/2016/gplon16/round-8-pairings)  [9](/en/events/2016/gplon16/round-9-pairings) 
 
-DAY TWO:   [10](/nob/events/2016/gplon16/round-10-pairings)  [11](/nob/events/2016/gplon16/round-11-pairings)  [12](/nob/events/2016/gplon16/round-12-pairings)  [13](/nob/events/2016/gplon16/round-13-pairings)  [14](/nob/events/2016/gplon16/round-14-pairings)   [15](https://web.archive.org/web/20171029105921/https://magic.wizards.com/en/events/coverage/gplon16/round-15-pairings-2016-10-09) 
+DAY TWO:   [10](/en/events/2016/gplon16/round-10-pairings)  [11](/en/events/2016/gplon16/round-11-pairings)  [12](/en/events/2016/gplon16/round-12-pairings)  [13](/en/events/2016/gplon16/round-13-pairings)  [14](/en/events/2016/gplon16/round-14-pairings)   [15](https://web.archive.org/web/20171029105921/https://magic.wizards.com/en/events/coverage/gplon16/round-15-pairings-2016-10-09) 
 
 RESULTS
 
-DAY ONE:   [1](/en/events/2016/gplon16/round-1-results)  [2](https://web.archive.org/web/20171029125748/https://magic.wizards.com/en/events/coverage/gplon16/round-2-results-2016-10-08)  [3](/nob/events/2016/gplon16/round-3-results)  [4](/nob/events/2016/gplon16/round-4-results)  [5](/nob/events/2016/gplon16/round-5-results)  [6](/en/events/2016/gplon16/round-6-results)  [7](/nob/events/2016/gplon16/round-7-results)  [8](/nob/events/2016/gplon16/round-8-results)  [9](/en/events/2016/gplon16/round-9-results) 
+DAY ONE:   [1](/en/events/2016/gplon16/round-1-results)  [2](https://web.archive.org/web/20171029125748/https://magic.wizards.com/en/events/coverage/gplon16/round-2-results-2016-10-08)  [3](/en/events/2016/gplon16/round-3-results)  [4](/en/events/2016/gplon16/round-4-results)  [5](/en/events/2016/gplon16/round-5-results)  [6](/en/events/2016/gplon16/round-6-results)  [7](/en/events/2016/gplon16/round-7-results)  [8](/en/events/2016/gplon16/round-8-results)  [9](/en/events/2016/gplon16/round-9-results) 
 
-DAY TWO:   [10](/nob/events/2016/gplon16/round-10-results)  [11](/nob/events/2016/gplon16/round-11-results)  [12](/nob/events/2016/gplon16/round-12-results)  [13](https://web.archive.org/web/20171029110144/https://magic.wizards.com/en/events/coverage/gplon16/round-13-results-2016-10-09)   [14](/nob/events/2016/gplon16/round-14-results)   [15](/nob/events/2016/gplon16/round-15-results) 
+DAY TWO:   [10](/en/events/2016/gplon16/round-10-results)  [11](/en/events/2016/gplon16/round-11-results)  [12](/en/events/2016/gplon16/round-12-results)  [13](https://web.archive.org/web/20171029110144/https://magic.wizards.com/en/events/coverage/gplon16/round-13-results-2016-10-09)   [14](/en/events/2016/gplon16/round-14-results)   [15](/en/events/2016/gplon16/round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/nob/events/2016/gplon16/round-1-standings)  [2](/nob/events/2016/gplon16/round-2-standings)  [3](/nob/events/2016/gplon16/round-3-standings)  [4](/nob/events/2016/gplon16/round-4-standings)  [5](/nob/events/2016/gplon16/round-5-standings)  [6](/nob/events/2016/gplon16/round-6-standings)  [7](/nob/events/2016/gplon16/round-7-standings)  [8](/nob/events/2016/gplon16/round-8-standings)  [9](/nob/events/2016/gplon16/round-9-standings) 
+DAY ONE:   [1](/en/events/2016/gplon16/round-1-standings)  [2](/en/events/2016/gplon16/round-2-standings)  [3](/en/events/2016/gplon16/round-3-standings)  [4](/en/events/2016/gplon16/round-4-standings)  [5](/en/events/2016/gplon16/round-5-standings)  [6](/en/events/2016/gplon16/round-6-standings)  [7](/en/events/2016/gplon16/round-7-standings)  [8](/en/events/2016/gplon16/round-8-standings)  [9](/en/events/2016/gplon16/round-9-standings) 
 
-DAY TWO:   [10](/nob/events/2016/gplon16/round-10-standings)  [11](/nob/events/2016/gplon16/round-11-standings)  [12](/nob/events/2016/gplon16/round-12-standings)  [13](/nob/events/2016/gplon16/round-13-standings)   [14](/nob/events/2016/gplon16/round-14-standings)   [15](/nob/events/2016/gplon16/round-15-standings) 
+DAY TWO:   [10](/en/events/2016/gplon16/round-10-standings)  [11](/en/events/2016/gplon16/round-11-standings)  [12](/en/events/2016/gplon16/round-12-standings)  [13](/en/events/2016/gplon16/round-13-standings)   [14](/en/events/2016/gplon16/round-14-standings)   [15](/en/events/2016/gplon16/round-15-standings) 
 
 ## SOCIAL MEDIA
 

@@ -62,7 +62,7 @@ Valencia, España, es la cuarta parada de la temporada Pro Tour 2007. Pero no so
 El Pro Tour Valencia es un torneo de formato Extendido que se celebra del 12 al 14 de Octubre de 2007. El Clasificatorio Final se celebrará el jueves 11 de Octubre en el mismo sitio que el torneo. Las inscripciones comienzan a las 15:00 y se empieza a jugar a las 16:00. 
 
 *   [Temporada de clasificatorios para el Pro Tour Valencia](/en/events/2007/valencia07-qualifiers/pro-tourvalencia-07-qualifiers)
-*   [Lista de invitados al Pro Tour Valencia](/cat/events/2007/valencia07-invitations/pro-tourvalencia-2007)
+*   [Lista de invitados al Pro Tour Valencia](/en/events/2007/valencia07-invitations/pro-tourvalencia-2007-2)
 
 ### Lugar del torneo
 

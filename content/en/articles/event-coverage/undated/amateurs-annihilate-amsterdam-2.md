@@ -133,25 +133,25 @@ Tenenbaum / Nassif
 
 ## pairings, results, standings
 
-[Final](/de/articles/event-coverage/2007/03-11-final-standings)
+[Final](/en/articles/event-coverage/2007/03-11-final-standings)
 
 Pairings
 
-[13](/en/articles/event-coverage/2007/03-11-round-13-pairings) [12](/en/articles/event-coverage/2007/03-11-round-12-pairings) [11](/en/articles/event-coverage/2007/03-11-round-11-pairings) [10](/fr/articles/event-coverage/2007/03-11-round-10-pairings) [9](/en/articles/event-coverage/2007/03-11-round-9-pairings) [8](/en/articles/event-coverage/2007/03-11-round-8-pairings)
+[13](/en/articles/event-coverage/2007/03-11-round-13-pairings) [12](/en/articles/event-coverage/2007/03-11-round-12-pairings) [11](/en/articles/event-coverage/2007/03-11-round-11-pairings) [10](/en/articles/event-coverage/2007/03-11-round-10-pairings) [9](/en/articles/event-coverage/2007/03-11-round-9-pairings) [8](/en/articles/event-coverage/2007/03-11-round-8-pairings)
 
-[7](/dan/articles/event-coverage/2007/03-10-round-7-pairings) [6](/dan/articles/event-coverage/2007/03-10-round-6-pairings) [5](/de/articles/event-coverage/2007/03-10-round-5-pairings) [4](/nl/articles/event-coverage/2007/03-10-round-4-pairings) [3](/de/articles/event-coverage/2007/03-10-round-3-pairings) [2](/de/articles/event-coverage/2007/03-10-round-2-pairings) [1](/nl/articles/event-coverage/2007/03-10-round-1-pairings)
+[7](/en/articles/event-coverage/2007/03-10-round-7-pairings) [6](/en/articles/event-coverage/2007/03-10-round-6-pairings) [5](/en/articles/event-coverage/2007/03-10-round-5-pairings) [4](/en/articles/event-coverage/2007/03-10-round-4-pairings) [3](/en/articles/event-coverage/2007/03-10-round-3-pairings) [2](/en/articles/event-coverage/2007/03-10-round-2-pairings) [1](/en/articles/event-coverage/2007/03-10-round-1-pairings)
 
 Results
 
 [13](https://web.archive.org/web/20220116113512/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2007-03-11) [12](/en/articles/event-coverage/2007/03-11-round-12-results) [11](/en/articles/event-coverage/2007/03-11-round-11-results) [10](/en/articles/event-coverage/2007/03-11-round-10-results) [9](/en/articles/event-coverage/2007/03-11-round-9-results) [8](/en/articles/event-coverage/2007/03-11-round-8-results)
 
-[7](/de/articles/event-coverage/2007/03-10-round-7-results) [6](/dan/articles/event-coverage/2007/03-10-round-6-results) [5](/de/articles/event-coverage/2007/03-10-round-5-results) [4](/de/articles/event-coverage/2007/03-10-round-4-results) [3](/nl/articles/event-coverage/2007/03-10-round-3-results) [2](/nl/articles/event-coverage/2007/03-10-round-2-results) [1](/nl/articles/event-coverage/2007/03-10-round-1-results)
+[7](/en/articles/event-coverage/2007/03-10-round-7-results) [6](/en/articles/event-coverage/2007/03-10-round-6-results) [5](/en/articles/event-coverage/2007/03-10-round-5-results) [4](/en/articles/event-coverage/2007/03-10-round-4-results) [3](/en/articles/event-coverage/2007/03-10-round-3-results) [2](/en/articles/event-coverage/2007/03-10-round-2-results) [1](/en/articles/event-coverage/2007/03-10-round-1-results)
 
 Standings
 
-[13](/de/articles/event-coverage/2007/03-11-round-13-standings) [12](/nl/articles/event-coverage/2007/03-11-round-12-standings) [11](/nl/articles/event-coverage/2007/03-11-round-11-standings) [10](/nl/articles/event-coverage/2007/03-11-round-10-standings) [9](/nl/articles/event-coverage/2007/03-11-round-9-standings) [8](/nl/articles/event-coverage/2007/03-11-round-8-standings)
+[13](/en/articles/event-coverage/2007/03-11-round-13-standings) [12](/en/articles/event-coverage/2007/03-11-round-12-standings) [11](/en/articles/event-coverage/2007/03-11-round-11-standings) [10](/en/articles/event-coverage/2007/03-11-round-10-standings) [9](/en/articles/event-coverage/2007/03-11-round-9-standings) [8](/en/articles/event-coverage/2007/03-11-round-8-standings)
 
-[7](/nl/articles/event-coverage/2007/03-10-round-7-standings) [6](/nl/articles/event-coverage/2007/03-10-round-6-standings) [5](/nl/articles/event-coverage/2007/03-10-round-5-standings) [4](/nl/articles/event-coverage/2007/03-10-round-4-standings) [3](/nl/articles/event-coverage/2007/03-10-round-3-standings) [2](/de/articles/event-coverage/2007/03-10-round-2-standings) [1](/de/articles/event-coverage/2007/03-10-round-1-standings)
+[7](/en/articles/event-coverage/2007/03-10-round-7-standings) [6](/en/articles/event-coverage/2007/03-10-round-6-standings) [5](/en/articles/event-coverage/2007/03-10-round-5-standings) [4](/en/articles/event-coverage/2007/03-10-round-4-standings) [3](/en/articles/event-coverage/2007/03-10-round-3-standings) [2](/en/articles/event-coverage/2007/03-10-round-2-standings) [1](/en/articles/event-coverage/2007/03-10-round-1-standings)
 
 ## BLOG
 

@@ -134,11 +134,11 @@ Pairings
 
 Results
 
-[3](/nl/events/2011/gppro11/grand-prix-providence-blue-round-3-results) [2](/nl/events/2011/gppro11/grand-prix-providence-blue-round-2-results) [1](/nl/events/2011/gppro11/grand-prix-providence-blue-round-1-results) 
+[3](/en/events/2011/gppro11/grand-prix-providence-blue-round-3-results) [2](/en/events/2011/gppro11/grand-prix-providence-blue-round-2-results) [1](/en/events/2011/gppro11/grand-prix-providence-blue-round-1-results) 
 
 Standings
 
-[3](/nl/events/2011/gppro11/grand-prix-providence-blue-round-3-standings) [2](/nl/events/2011/gppro11/grand-prix-providence-blue-round-2-standings) [1](/nl/events/2011/gppro11/grand-prix-providence-blue-round-1-standings) 
+[3](/en/events/2011/gppro11/grand-prix-providence-blue-round-3-standings) [2](/en/events/2011/gppro11/grand-prix-providence-blue-round-2-standings) [1](/en/events/2011/gppro11/grand-prix-providence-blue-round-1-standings) 
 
   
 

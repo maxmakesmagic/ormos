@@ -176,11 +176,11 @@ render_recovery: []
 
     *by Event Coverage Staff*
 
-*   [Round 12](/sna/articles/event-coverage/2005/05-14-round-12-pods): Pods
+*   [Round 12](/en/articles/event-coverage/2005/05-14-round-12-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 9](/tgl/articles/event-coverage/2005/05-14-round-9-pods): Pods
+*   [Round 9](/en/articles/event-coverage/2005/05-14-round-9-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -192,7 +192,7 @@ render_recovery: []
 
     *by Event Coverage Staff*
 
-*   [Info](/sna/articles/event-coverage/2005/05-13-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/05-13-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -206,25 +206,25 @@ render_recovery: []
 
 ## 組合, 結果, 順位
 
-[最終](/tgl/articles/event-coverage/2005/05-15-final-standings)
+[最終](/en/articles/event-coverage/2005/05-15-final-standings)
 
 組合
 
-[14](https://web.archive.org/web/20220707131343/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15) [13](/sna/articles/event-coverage/2005/05-15-round-13-pairings) [12](https://web.archive.org/web/20220704025255/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14) [11](https://web.archive.org/web/20211017062150/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14) [10](/tgl/articles/event-coverage/2005/05-14-round-10-pairings) [9](/tgl/articles/event-coverage/2005/05-14-round-9-pairings)
+[14](https://web.archive.org/web/20220707131343/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15) [13](/en/articles/event-coverage/2005/05-15-round-13-pairings) [12](https://web.archive.org/web/20220704025255/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14) [11](https://web.archive.org/web/20211017062150/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14) [10](/en/articles/event-coverage/2005/05-14-round-10-pairings) [9](/en/articles/event-coverage/2005/05-14-round-9-pairings)
 
-[8](/sna/articles/event-coverage/2005/05-14-round-8-pairings) [7](/sna/articles/event-coverage/2005/05-14-round-7-pairings) [6](/sna/articles/event-coverage/2005/05-14-round-6-pairings) [5](/sna/articles/event-coverage/2005/05-14-round-5-pairings) [4](/sna/articles/event-coverage/2005/05-13-round-4-pairings) [3](https://web.archive.org/web/20220630223749/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13) [2](/sna/articles/event-coverage/2005/05-13-round-2-pairings) [1](https://web.archive.org/web/20211021103343/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13)
+[8](/en/articles/event-coverage/2005/05-14-round-8-pairings) [7](/en/articles/event-coverage/2005/05-14-round-7-pairings) [6](/en/articles/event-coverage/2005/05-14-round-6-pairings) [5](/en/articles/event-coverage/2005/05-14-round-5-pairings) [4](/en/articles/event-coverage/2005/05-13-round-4-pairings) [3](https://web.archive.org/web/20220630223749/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13) [2](/en/articles/event-coverage/2005/05-13-round-2-pairings) [1](https://web.archive.org/web/20211021103343/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13)
 
 結果
 
-[14](/sna/articles/event-coverage/2005/05-15-round-14-results) [13](/sna/articles/event-coverage/2005/05-15-round-13-results) [12](/sna/articles/event-coverage/2005/05-15-round-12-results) [11](/sna/articles/event-coverage/2005/05-14-round-11-results) [10](/sna/articles/event-coverage/2005/05-14-round-10-results) [9](/sna/articles/event-coverage/2005/05-14-round-9-results)
+[14](/en/articles/event-coverage/2005/05-15-round-14-results) [13](/en/articles/event-coverage/2005/05-15-round-13-results) [12](/en/articles/event-coverage/2005/05-15-round-12-results) [11](/en/articles/event-coverage/2005/05-14-round-11-results) [10](/en/articles/event-coverage/2005/05-14-round-10-results) [9](/en/articles/event-coverage/2005/05-14-round-9-results)
 
-[8](/sna/articles/event-coverage/2005/05-14-round-8-results) [7](/sna/articles/event-coverage/2005/05-14-round-7-results) [6](https://web.archive.org/web/20211024083327/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14) [5](/tgl/articles/event-coverage/2005/05-14-round-5-results) [4](/sna/articles/event-coverage/2005/05-14-round-4-results) [3](/sna/articles/event-coverage/2005/05-13-round-3-results) [2](/sna/articles/event-coverage/2005/05-13-round-2-results) [1](/sna/articles/event-coverage/2005/05-13-round-1-results)
+[8](/en/articles/event-coverage/2005/05-14-round-8-results) [7](/en/articles/event-coverage/2005/05-14-round-7-results) [6](https://web.archive.org/web/20211024083327/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14) [5](/en/articles/event-coverage/2005/05-14-round-5-results) [4](/en/articles/event-coverage/2005/05-14-round-4-results) [3](/en/articles/event-coverage/2005/05-13-round-3-results) [2](/en/articles/event-coverage/2005/05-13-round-2-results) [1](/en/articles/event-coverage/2005/05-13-round-1-results)
 
 順位
 
 [14](https://web.archive.org/web/20211022204841/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15) [13](https://web.archive.org/web/20220627121741/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15) [12](https://web.archive.org/web/20220628034835/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15) [11](https://web.archive.org/web/20220630200118/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2005-05-14) [10](https://web.archive.org/web/20211022080414/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14) [9](https://web.archive.org/web/20211017153353/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14)
 
-[8](https://web.archive.org/web/20220629230907/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14) [7](/tgl/events/2005/gpmats05/round-7-standings) [6](https://web.archive.org/web/20220629032552/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14) [5](https://web.archive.org/web/20220707045551/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14) [4](https://web.archive.org/web/20211023133651/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14) [3](https://web.archive.org/web/20211016125903/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13) [2](https://web.archive.org/web/20211016041248/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2005-05-13) [1](https://web.archive.org/web/20220627025211/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-standings-2005-05-13)
+[8](https://web.archive.org/web/20220629230907/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14) [7](/en/events/2005/gpmats05/round-7-standings) [6](https://web.archive.org/web/20220629032552/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14) [5](https://web.archive.org/web/20220707045551/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14) [4](https://web.archive.org/web/20211023133651/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14) [3](https://web.archive.org/web/20211016125903/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13) [2](https://web.archive.org/web/20211016041248/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2005-05-13) [1](https://web.archive.org/web/20220627025211/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-standings-2005-05-13)
 
 ## BLOG
 

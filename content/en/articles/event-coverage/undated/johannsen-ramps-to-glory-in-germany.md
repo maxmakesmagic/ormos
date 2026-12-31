@@ -184,7 +184,7 @@ Christian Hauck
 
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/gernat10/day-1-playerlist):
+    [Info](/en/events/2010/gernat10/day-1-playerlist):
 
     Day 1 Playerlist
 
@@ -194,25 +194,25 @@ Christian Hauck
 
 ## pairings, results, standings
 
-[Final](/de/events/2010/gernat10/final-standings)
+[Final](/en/events/2010/gernat10/final-standings)
 
 Pairings
 
-[14](/de/events/2010/gernat10/round-14-pairings) [13](/de/events/2010/gernat10/round-13-pairings) [12](/de/events/2010/gernat10/round-12-pairings) [11](/de/events/2010/gernat10/round-11-pairings) [10](/de/events/2010/gernat10/round-10-pairings) [9](/de/events/2010/gernat10/round-9-pairings) [8](/de/events/2010/gernat10/round-8-pairings)
+[14](/en/events/2010/gernat10/round-14-pairings) [13](/en/events/2010/gernat10/round-13-pairings) [12](/en/events/2010/gernat10/round-12-pairings) [11](/en/events/2010/gernat10/round-11-pairings) [10](/en/events/2010/gernat10/round-10-pairings) [9](/en/events/2010/gernat10/round-9-pairings) [8](/en/events/2010/gernat10/round-8-pairings)
 
-[7](/de/events/2010/gernat10/round-7-pairings) [6](/de/events/2010/gernat10/round-6-pairings) [5](/de/events/2010/gernat10/round-4-pairings) [4](/de/events/2010/gernat10/round-4-pairings) [3](/de/events/2010/gernat10/round-3-pairings) [2](/de/events/2010/gernat10/round-2-pairings) [1](/de/events/2010/gernat10/round-1-pairings)
+[7](/en/events/2010/gernat10/round-7-pairings) [6](/en/events/2010/gernat10/round-6-pairings) [5](/en/events/2010/gernat10/round-4-pairings) [4](/en/events/2010/gernat10/round-4-pairings) [3](/en/events/2010/gernat10/round-3-pairings) [2](/en/events/2010/gernat10/round-2-pairings) [1](/en/events/2010/gernat10/round-1-pairings)
 
 Results
 
-[14](/en/articles/event-coverage/2010/08-21-round-14-results-2) [13](/de/events/2010/gernat10/round-13-results) [12](/de/events/2010/gernat10/round-12-results) [11](/de/events/2010/gernat10/round-11-results) [10](/de/events/2010/gernat10/round-10-results) [9](/de/events/2010/gernat10/round-9-results) [8](/de/events/2010/gernat10/round-8-results)
+[14](/en/articles/event-coverage/2010/08-21-round-14-results-2) [13](/en/events/2010/gernat10/round-13-results) [12](/en/events/2010/gernat10/round-12-results) [11](/en/events/2010/gernat10/round-11-results) [10](/en/events/2010/gernat10/round-10-results) [9](/en/events/2010/gernat10/round-9-results) [8](/en/events/2010/gernat10/round-8-results)
 
-[7](/de/events/2010/gernat10/round-7-results) [6](/de/events/2010/gernat10/round-6-results) [5](/de/events/2010/gernat10/round-5-results) [4](/de/events/2010/gernat10/round-4-results) [3](/de/events/2010/gernat10/round-3-results) [2](/de/events/2010/gernat10/round-2-results) [1](/de/events/2010/gernat10/round-1-results)
+[7](/en/events/2010/gernat10/round-7-results) [6](/en/events/2010/gernat10/round-6-results) [5](/en/events/2010/gernat10/round-5-results) [4](/en/events/2010/gernat10/round-4-results) [3](/en/events/2010/gernat10/round-3-results) [2](/en/events/2010/gernat10/round-2-results) [1](/en/events/2010/gernat10/round-1-results)
 
 Standings
 
-[14](/de/events/2010/gernat10/round-14-standings) [13](/de/events/2010/gernat10/round-13-standings) [12](/de/events/2010/gernat10/round-12-standings) [11](/de/events/2010/gernat10/round-11-standings) [10](/de/events/2010/gernat10/round-10-standings) [9](/de/events/2010/gernat10/round-9-standings) [8](/de/events/2010/gernat10/round-8-standings)
+[14](/en/events/2010/gernat10/round-14-standings) [13](/en/events/2010/gernat10/round-13-standings) [12](/en/events/2010/gernat10/round-12-standings) [11](/en/events/2010/gernat10/round-11-standings) [10](/en/events/2010/gernat10/round-10-standings) [9](/en/events/2010/gernat10/round-9-standings) [8](/en/events/2010/gernat10/round-8-standings)
 
-[7](/de/events/2010/gernat10/round-7-standings) [6](/de/events/2010/gernat10/round-6-standings) [5](/de/events/2010/gernat10/round-5-standings) [4](/de/events/2010/gernat10/round-4-standings) [3](/de/events/2010/gernat10/round-3-standings) [2](/de/events/2010/gernat10/round-2-standings) [1](/de/events/2010/gernat10/round-1-standings)
+[7](/en/events/2010/gernat10/round-7-standings) [6](/en/events/2010/gernat10/round-6-standings) [5](/en/events/2010/gernat10/round-5-standings) [4](/en/events/2010/gernat10/round-4-standings) [3](/en/events/2010/gernat10/round-3-standings) [2](/en/events/2010/gernat10/round-2-standings) [1](/en/events/2010/gernat10/round-1-standings)
 
 ## Top 8 - Decklists
 

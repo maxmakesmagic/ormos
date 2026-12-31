@@ -144,7 +144,7 @@ Enjoy!
 
 *   [All](https://web.archive.org/web/20090820000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93austin-qualifying-season-top-8-decklists)
 *   [Oklahoma City](/en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-50)
-*   [Seattle](/dan/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists)
+*   [Seattle](/en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-67)
 
 *   **Standard on Magic Online**
 

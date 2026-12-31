@@ -84,7 +84,7 @@ After the last few weeks of many Pro Tour Qualifiers and a few Grand Prix, the *
 *   [Kitchener, Ontario](/en/articles/event-coverage/2011/11-15-pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists)
 *   [Roanoke, Virginia (November 12)](/en/articles/event-coverage/2011/11-15-pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists-3)
 *   [Roanoke, Virginia (November 13)](/en/articles/event-coverage/2011/11-15-pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists-5)
-*   [Tallahassee, Florida](/dan/articles/event-coverage/2011/11-15-pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists)
+*   [Tallahassee, Florida](/en/articles/event-coverage/2011/11-15-pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists-7)
 *   [Magic Online Event #3014335](https://web.archive.org/web/20130521082816/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/3014335)
 *   [Magic Online Event #3014339](https://web.archive.org/web/20130521105601/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/3014339)
 

@@ -161,7 +161,7 @@ Zoltan Szoke (2-0)
       
 *   *by Event Coverage Staff*
 
-    [Info](/nl/events/2010/gpbru10/grand-prixbrussels-day-1-blue-playerlist): Day 1 Blue Playerlist
+    [Info](/en/events/2010/gpbru10/grand-prixbrussels-day-1-blue-playerlist): Day 1 Blue Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -169,7 +169,7 @@ Zoltan Szoke (2-0)
       
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/gpbru10/grand-prixbrussels-day-1-green-playerlist): Day 1 Green Playerlist
+    [Info](/en/events/2010/gpbru10/grand-prixbrussels-day-1-green-playerlist): Day 1 Green Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -186,11 +186,11 @@ Zoltan Szoke (2-0)
 
 Pairings
 
-[16](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-pairings) [15](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-15-pairings) [14](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-14-pairings) [13](/nl/events/2010/gpbru10/grand-prixbrussels-round-13-pairings) [12](/nl/events/2010/gpbru10/grand-prixbrussels-round-12-pairings) [11](/nl/events/2010/gpbru10/grand-prixbrussels-round-11-pairings) [10](/nl/events/2010/gpbru10/grand-prixbrussels-round-10-pairings)
+[16](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-pairings) [15](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-15-pairings) [14](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-14-pairings) [13](/en/events/2010/gpbru10/grand-prixbrussels-round-13-pairings) [12](/en/events/2010/gpbru10/grand-prixbrussels-round-12-pairings) [11](/en/events/2010/gpbru10/grand-prixbrussels-round-11-pairings) [10](/en/events/2010/gpbru10/grand-prixbrussels-round-10-pairings)
 
 Results
 
-[16](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-results) [15](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-15-results) [14](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-14-results) [13](/nl/events/2010/gpbru10/grand-prixbrussels-round-13-results) [12](/nl/events/2010/gpbru10/grand-prixbrussels-round-12-results) [11](/nl/events/2010/gpbru10/grand-prixbrussels-round-11-results) [10](/nl/events/2010/gpbru10/grand-prixbrussels-round-10-results)
+[16](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-results) [15](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-15-results) [14](/en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-14-results) [13](/en/events/2010/gpbru10/grand-prixbrussels-round-13-results) [12](/en/events/2010/gpbru10/grand-prixbrussels-round-12-results) [11](/en/events/2010/gpbru10/grand-prixbrussels-round-11-results) [10](/en/events/2010/gpbru10/grand-prixbrussels-round-10-results)
 
 Standings
 
@@ -200,29 +200,29 @@ Blue Bracket
 
 Pairings
 
-[9](/it/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-blue-pairings) [8](/de/events/2010/gpbru10/grand-prixbrussels-round-8-blue-pairings) [7](/de/events/2010/gpbru10/grand-prixbrussels-round-7-blue-pairings) [6](/de/events/2010/gpbru10/grand-prixbrussels-round-6-blue-pairings) [5](/de/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-blue-pairings) [4](/de/events/2010/gpbru10/grand-prixbrussels-round-4-blue-pairings) [3](/de/events/2010/gpbru10/grand-prixbrussels-round-3-blue-pairings) [2](/de/events/2010/gpbru10/grand-prixbrussels-round-2-blue-pairings) [1](/de/events/2010/gpbru10/grand-prixbrussels-round-1-blue-pairings)
+[9](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-blue-pairings) [8](/en/events/2010/gpbru10/grand-prixbrussels-round-8-blue-pairings) [7](/en/events/2010/gpbru10/grand-prixbrussels-round-7-blue-pairings) [6](/en/events/2010/gpbru10/grand-prixbrussels-round-6-blue-pairings) [5](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-blue-pairings) [4](/en/events/2010/gpbru10/grand-prixbrussels-round-4-blue-pairings) [3](/en/events/2010/gpbru10/grand-prixbrussels-round-3-blue-pairings) [2](/en/events/2010/gpbru10/grand-prixbrussels-round-2-blue-pairings) [1](/en/events/2010/gpbru10/grand-prixbrussels-round-1-blue-pairings)
 
 Results
 
-[9](/it/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-blue-results) [8](/de/events/2010/gpbru10/grand-prixbrussels-round-8-blue-results) [7](/de/events/2010/gpbru10/grand-prixbrussels-round-7-blue-results) [6](/de/events/2010/gpbru10/grand-prixbrussels-round-6-blue-results) [5](/de/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-blue-results) [4](/de/events/2010/gpbru10/grand-prixbrussels-round-4-blue-results) [3](/de/events/2010/gpbru10/grand-prixbrussels-round-3-blue-results) [2](/de/events/2010/gpbru10/grand-prixbrussels-round-2-blue-results) [1](/de/events/2010/gpbru10/grand-prixbrussels-round-1-blue-results)
+[9](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-blue-results) [8](/en/events/2010/gpbru10/grand-prixbrussels-round-8-blue-results) [7](/en/events/2010/gpbru10/grand-prixbrussels-round-7-blue-results) [6](/en/events/2010/gpbru10/grand-prixbrussels-round-6-blue-results) [5](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-blue-results) [4](/en/events/2010/gpbru10/grand-prixbrussels-round-4-blue-results) [3](/en/events/2010/gpbru10/grand-prixbrussels-round-3-blue-results) [2](/en/events/2010/gpbru10/grand-prixbrussels-round-2-blue-results) [1](/en/events/2010/gpbru10/grand-prixbrussels-round-1-blue-results)
 
 Standings
 
-[9](/de/events/2010/gpbru10/grand-prixbrussels-round-9-blue-standings) [8](/de/events/2010/gpbru10/grand-prixbrussels-round-8-blue-standings) [7](/de/events/2010/gpbru10/grand-prixbrussels-round-7-blue-standings) [6](/de/events/2010/gpbru10/grand-prixbrussels-round-6-blue-standings) [5](/de/events/2010/gpbru10/grand-prixbrussels-round-5-blue-standings) [4](/de/events/2010/gpbru10/grand-prixbrussels-round-4-blue-standings) [3](/de/events/2010/gpbru10/grand-prixbrussels-round-3-blue-standings) [2](/de/events/2010/gpbru10/grand-prixbrussels-round-2-blue-standings) [1](/de/events/2010/gpbru10/grand-prixbrussels-round-1-blue-standings)
+[9](/en/events/2010/gpbru10/grand-prixbrussels-round-9-blue-standings) [8](/en/events/2010/gpbru10/grand-prixbrussels-round-8-blue-standings) [7](/en/events/2010/gpbru10/grand-prixbrussels-round-7-blue-standings) [6](/en/events/2010/gpbru10/grand-prixbrussels-round-6-blue-standings) [5](/en/events/2010/gpbru10/grand-prixbrussels-round-5-blue-standings) [4](/en/events/2010/gpbru10/grand-prixbrussels-round-4-blue-standings) [3](/en/events/2010/gpbru10/grand-prixbrussels-round-3-blue-standings) [2](/en/events/2010/gpbru10/grand-prixbrussels-round-2-blue-standings) [1](/en/events/2010/gpbru10/grand-prixbrussels-round-1-blue-standings)
 
 Green Bracket
 
 Pairings
 
-[9](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-green-pairings) [8](/de/events/2010/gpbru10/grand-prixbrussels-round-8-green-pairings) [7](/de/events/2010/gpbru10/grand-prixbrussels-round-7-green-pairings) [6](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-pairings) [5](/de/events/2010/gpbru10/grand-prixbrussels-round-5-green-pairings) [4](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-4-green-pairings) [3](/nl/events/2010/gpbru10/grand-prixbrussels-round-3-green-pairings) [2](/nl/events/2010/gpbru10/grand-prixbrussels-round-2-green-pairings) [1](/nl/events/2010/gpbru10/grand-prixbrussels-round-1-green-pairings)
+[9](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-green-pairings) [8](/en/events/2010/gpbru10/grand-prixbrussels-round-8-green-pairings) [7](/en/events/2010/gpbru10/grand-prixbrussels-round-7-green-pairings) [6](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-pairings) [5](/en/events/2010/gpbru10/grand-prixbrussels-round-5-green-pairings) [4](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-4-green-pairings) [3](/en/events/2010/gpbru10/grand-prixbrussels-round-3-green-pairings) [2](/en/events/2010/gpbru10/grand-prixbrussels-round-2-green-pairings) [1](/en/events/2010/gpbru10/grand-prixbrussels-round-1-green-pairings)
 
 Results
 
-[9](/nl/events/2010/gpbru10/grand-prixbrussels-round-9-green-results) [8](/nl/events/2010/gpbru10/grand-prixbrussels-round-8-green-results) [7](/de/events/2010/gpbru10/grand-prixbrussels-round-7-green-results) [6](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-results) [5](/de/events/2010/gpbru10/grand-prixbrussels-round-5-green-results) [4](/nl/events/2010/gpbru10/grand-prixbrussels-round-4-green-results) [3](/nl/events/2010/gpbru10/grand-prixbrussels-round-3-green-results) [2](/nl/events/2010/gpbru10/grand-prixbrussels-round-2-green-results) [1](/nl/events/2010/gpbru10/grand-prixbrussels-round-1-green-results)
+[9](/en/events/2010/gpbru10/grand-prixbrussels-round-9-green-results) [8](/en/events/2010/gpbru10/grand-prixbrussels-round-8-green-results) [7](/en/events/2010/gpbru10/grand-prixbrussels-round-7-green-results) [6](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-results) [5](/en/events/2010/gpbru10/grand-prixbrussels-round-5-green-results) [4](/en/events/2010/gpbru10/grand-prixbrussels-round-4-green-results) [3](/en/events/2010/gpbru10/grand-prixbrussels-round-3-green-results) [2](/en/events/2010/gpbru10/grand-prixbrussels-round-2-green-results) [1](/en/events/2010/gpbru10/grand-prixbrussels-round-1-green-results)
 
 Standings
 
-[9](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-green-standings) [8](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-8-green-standings) [7](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-7-green-standings) [6](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-standings) [5](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-green-standings) [4](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-4-green-standings) [3](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-3-green-standings) [2](/nl/events/2010/gpbru10/grand-prixbrussels-round-2-green-standings) [1](/nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-1-green-standings)
+[9](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-green-standings) [8](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-8-green-standings) [7](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-7-green-standings) [6](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-standings) [5](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-green-standings) [4](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-4-green-standings) [3](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-3-green-standings) [2](/en/events/2010/gpbru10/grand-prixbrussels-round-2-green-standings) [1](/en/articles/event-coverage/2010/03-27-grand-prixbrussels-round-1-green-standings)
 
 ## Quarter Final – Christophe Gregoir vs. Zoltan Szoke
 

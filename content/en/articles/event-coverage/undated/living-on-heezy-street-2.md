@@ -300,7 +300,7 @@ Craig Jones, 3-2
 
     *by Aaron Forsythe*
 
-*   [Info](/jav/articles/event-coverage/2006/03-03-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/03-03-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 

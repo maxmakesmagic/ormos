@@ -122,15 +122,15 @@ render_recovery:
 
 Pairings
 
-[9](/nob/events/2008/gpatl08/pairings-round-9) [8](/en/events/2008/gpatl08/pairings-round-8) [7](/en/events/2008/gpatl08/pairings-round-7) [6](/en/events/2008/gpatl08/pairings-round-6) [5](/nob/events/2008/gpatl08/pairings-round-5) [4](/nob/events/2008/gpatl08/pairings-round-4) [3](/nob/events/2008/gpatl08/pairings-round-3)
+[9](/en/events/2008/gpatl08/pairings-round-9) [8](/en/events/2008/gpatl08/pairings-round-8) [7](/en/events/2008/gpatl08/pairings-round-7) [6](/en/events/2008/gpatl08/pairings-round-6) [5](/en/events/2008/gpatl08/pairings-round-5) [4](/en/events/2008/gpatl08/pairings-round-4) [3](/en/events/2008/gpatl08/pairings-round-3)
 
 Results
 
-[9](/es/events/2008/gpatl08/results-round-9) [8](/en/events/2008/gpatl08/results-round-8) [7](/en/events/2008/gpatl08/results-round-7) [6](/en/events/2008/gpatl08/results-round-6) [5](/en/events/2008/gpatl08/results-round-5) [4](/nl/events/2008/gpatl08/results-round-4) [3](/nob/events/2008/gpatl08/results-round-3) [2](/nob/events/2008/gpatl08/results-round-2) [1](/nob/events/2008/gpatl08/results-round-1)
+[9](/en/events/2008/gpatl08/results-round-9) [8](/en/events/2008/gpatl08/results-round-8) [7](/en/events/2008/gpatl08/results-round-7) [6](/en/events/2008/gpatl08/results-round-6) [5](/en/events/2008/gpatl08/results-round-5) [4](/en/events/2008/gpatl08/results-round-4) [3](/en/events/2008/gpatl08/results-round-3) [2](/en/events/2008/gpatl08/results-round-2) [1](/en/events/2008/gpatl08/results-round-1)
 
 Standings
 
-[9](/nob/events/2008/gpatl08/standings-round-9) [8](/nob/events/2008/gpatl08/standings-round-8) [7](/nob/events/2008/gpatl08/standings-round-7) [6](/nob/events/2008/gpatl08/standings-round-6) [5](/nob/events/2008/gpatl08/standings-round-5) [4](/nob/events/2008/gpatl08/standings-round-4) [3](/nob/events/2008/gpatl08/standings-round-3) [2](/nob/events/2008/gpatl08/standings-round-2) [1](/nob/events/2008/gpatl08/standings-round-1)
+[9](/en/events/2008/gpatl08/standings-round-9) [8](/en/events/2008/gpatl08/standings-round-8) [7](/en/events/2008/gpatl08/standings-round-7) [6](/en/events/2008/gpatl08/standings-round-6) [5](/en/events/2008/gpatl08/standings-round-5) [4](/en/events/2008/gpatl08/standings-round-4) [3](/en/events/2008/gpatl08/standings-round-3) [2](/en/events/2008/gpatl08/standings-round-2) [1](/en/events/2008/gpatl08/standings-round-1)
 
   
 

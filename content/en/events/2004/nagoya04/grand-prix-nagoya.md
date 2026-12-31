@@ -68,7 +68,7 @@ render_recovery:
   occurrences: 1
 ---
 [日本語の案内ページ](https://web.archive.org/web/20090604034244/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/nagoya04/facts,,ja)  
- [Trial Schedule](/jav/events/2004/nagoya04/grand-prixnagoya-trial-schedule) 
+ [Trial Schedule](/en/events/2004/nagoya04/grand-prixnagoya-trial-schedule) 
 
 The **Magic: The Gathering**® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro TourTM events.
 

@@ -890,13 +890,13 @@ Daniel Cathro
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/de/articles/event-coverage/2017/06-18-final-standings)
+[FINAL STANDINGS](/en/articles/event-coverage/2017/06-18-final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/de/articles/event-coverage/2017/06-15-round-1-pairings)  [2](/de/articles/event-coverage/2017/06-15-round-2-pairings)  [3](/de/articles/event-coverage/2017/06-15-round-3-pairings)  [4](/de/articles/event-coverage/2017/06-15-round-4-pairings)  [5](/en/articles/event-coverage/2017/06-15-round-5-pairings)  [6](/en/articles/event-coverage/2017/06-15-round-6-pairings)  [7](/en/articles/event-coverage/2017/06-15-round-7-pairings)  [8](/en/articles/event-coverage/2017/06-15-round-8-pairings)  [9](/en/articles/event-coverage/2017/06-15-round-9-pairings) 
+DAY ONE:   [1](/en/articles/event-coverage/2017/06-15-round-1-pairings)  [2](/en/articles/event-coverage/2017/06-15-round-2-pairings)  [3](/en/articles/event-coverage/2017/06-15-round-3-pairings)  [4](/en/articles/event-coverage/2017/06-15-round-4-pairings)  [5](/en/articles/event-coverage/2017/06-15-round-5-pairings)  [6](/en/articles/event-coverage/2017/06-15-round-6-pairings)  [7](/en/articles/event-coverage/2017/06-15-round-7-pairings)  [8](/en/articles/event-coverage/2017/06-15-round-8-pairings)  [9](/en/articles/event-coverage/2017/06-15-round-9-pairings) 
 
 DAY TWO:   [10](/en/articles/event-coverage/2017/06-16-round-10-pairings)  [11](/en/articles/event-coverage/2017/06-16-round-11-pairings)  [12](https://web.archive.org/web/20170701170942/http://magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16)  [13](/en/articles/event-coverage/2017/06-16-round-13-pairings)  [14](/en/articles/event-coverage/2017/06-16-round-14-pairings)  [15](/en/articles/event-coverage/2017/06-16-round-15-pairings) 
 
@@ -908,9 +908,9 @@ DAY TWO:   [10](/en/articles/event-coverage/2017/06-16-round-10-results)  [11]
 
 STANDINGS
 
-DAY ONE:   [1](/de/articles/event-coverage/2017/06-15-round-1-standings)  [2](/de/articles/event-coverage/2017/06-15-round-2-standings)  [3](/de/articles/event-coverage/2017/06-15-round-3-standings)  [4](/de/articles/event-coverage/2017/06-15-round-4-standings)  [5](/de/articles/event-coverage/2017/06-15-round-5-standings)  [6](/de/articles/event-coverage/2017/06-15-round-6-standings)  [7](/de/articles/event-coverage/2017/06-15-round-7-standings)  [8](/de/articles/event-coverage/2017/06-15-round-8-standings)  [9](/de/articles/event-coverage/2017/06-15-round-9-standings) 
+DAY ONE:   [1](/en/articles/event-coverage/2017/06-15-round-1-standings)  [2](/en/articles/event-coverage/2017/06-15-round-2-standings)  [3](/en/articles/event-coverage/2017/06-15-round-3-standings)  [4](/en/articles/event-coverage/2017/06-15-round-4-standings)  [5](/en/articles/event-coverage/2017/06-15-round-5-standings)  [6](/en/articles/event-coverage/2017/06-15-round-6-standings)  [7](/en/articles/event-coverage/2017/06-15-round-7-standings)  [8](/en/articles/event-coverage/2017/06-15-round-8-standings)  [9](/en/articles/event-coverage/2017/06-15-round-9-standings) 
 
-DAY TWO:   [10](/de/articles/event-coverage/2017/06-17-round-10-standings)  [11](/de/articles/event-coverage/2017/06-17-round-11-standings)  [12](/de/articles/event-coverage/2017/06-17-round-12-standings)  [13](/de/articles/event-coverage/2017/06-17-round-13-standings)  [14](/de/articles/event-coverage/2017/06-17-round-14-standings)   [15](/de/articles/event-coverage/2017/06-17-round-15-standings) 
+DAY TWO:   [10](/en/articles/event-coverage/2017/06-17-round-10-standings)  [11](/en/articles/event-coverage/2017/06-17-round-11-standings)  [12](/en/articles/event-coverage/2017/06-17-round-12-standings-2)  [13](/en/articles/event-coverage/2017/06-17-round-13-standings)  [14](/en/articles/event-coverage/2017/06-17-round-14-standings)   [15](/en/articles/event-coverage/2017/06-17-round-15-standings) 
 
 ## Grand Prix Las Vegas Discussion
 

@@ -205,7 +205,7 @@ render_recovery:
   
   
 
-Tommi Hovi first popped up on the radar during the inaugural season of the Pro Tour. He made a quiet debut with his Top 8 appearance during [Worlds 1996](/de/events/2004/worlds96/final-standings), nudging Jon Finkel into ninth. 
+Tommi Hovi first popped up on the radar during the inaugural season of the Pro Tour. He made a quiet debut with his Top 8 appearance during [Worlds 1996](/en/events/2004/worlds96/final-standings), nudging Jon Finkel into ninth. 
 
 His next appearance was anything but quiet as he won [Pro Tour-Los Angeles](https://web.archive.org/web/20130511053741/http://www.wizards.com/sideboard/article.asp?x=results/PTLA97) after a controversial judge call gave a match loss to his opponent David Mills in the finals. (Mills had continually played his spells before tapping his mana – a procedural error by the floor rules at that time – and received repeated warnings from the judge staff, which eventually resulted in him losing the match in unprecedented fashion.) Tommi never felt entirely comfortable with his win and yearned to "actually" win a Pro Tour.
 

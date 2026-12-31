@@ -56,6 +56,6 @@ But hurry, this offer is limited to the first 20 or 30 people per store!
 ![](http://media.wizards.com/images/magic/tcg/products/dka/EN_DKA_BuyABox_CardImage.jpg) 
 
 *   [List of participating stores (North America)](/en/articles/event-coverage/undated/dark-ascension-booster-box-promotion-locations)
-*   [List of participating stores (Other)](/it/articles/event-coverage/undated/dark-ascension-booster-box-promotion-locations)
+*   [List of participating stores (Other)](/en/articles/event-coverage/undated/dark-ascension-booster-box-promotion-locations-2)
 
 \*While Supplies Last.

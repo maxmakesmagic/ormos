@@ -140,21 +140,21 @@ Jonathan Stocks, 2-0
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2007/08-26-final-standings)
+[Final](/en/articles/event-coverage/2007/08-26-final-standings)
 
 Pairings
 
 [15](/en/articles/event-coverage/2007/08-26-round-15-pairings) [14](/en/articles/event-coverage/2007/08-26-round-14-pairings) [13](/en/articles/event-coverage/2007/08-26-round-13-pairings) [12](/en/articles/event-coverage/2007/08-26-round-12-pairings) [11](/en/articles/event-coverage/2007/08-26-round-11-pairings) [10](/en/articles/event-coverage/2007/08-26-round-10-pairings)
 
-[9](/nob/articles/event-coverage/2007/08-25-round-9-pairings) [8](/nob/articles/event-coverage/2007/08-25-round-8-pairings) [5](/nl/articles/event-coverage/2007/08-25-round-5-pairings) [4](/nl/articles/event-coverage/2007/08-25-round-4-pairings) [3](/nl/articles/event-coverage/2007/08-25-round-3-pairings) [2](/nl/articles/event-coverage/2007/08-25-round-2-pairings) [1](/nl/articles/event-coverage/2007/08-25-round-1-pairings)
+[9](/en/articles/event-coverage/2007/08-25-round-9-pairings) [8](/en/articles/event-coverage/2007/08-25-round-8-pairings) [5](/en/articles/event-coverage/2007/08-25-round-5-pairings) [4](/en/articles/event-coverage/2007/08-25-round-4-pairings) [3](/en/articles/event-coverage/2007/08-25-round-3-pairings) [2](/en/articles/event-coverage/2007/08-25-round-2-pairings) [1](/en/articles/event-coverage/2007/08-25-round-1-pairings)
 
 Results
 
-[8](/nob/articles/event-coverage/2007/08-25-round-8-results) [7](/en/articles/event-coverage/2007/08-25-round-7-results) [6](/nl/articles/event-coverage/2007/08-25-round-6-results) [5](/en/articles/event-coverage/2007/08-25-round-5-results) [4](/nl/articles/event-coverage/2007/08-25-round-4-results) [3](/nl/articles/event-coverage/2007/08-25-round-3-results) [2](/nl/articles/event-coverage/2007/08-25-round-2-results) [1](/nl/articles/event-coverage/2007/08-25-round-1-results)
+[8](/en/articles/event-coverage/2007/08-25-round-8-results) [7](/en/articles/event-coverage/2007/08-25-round-7-results) [6](/en/articles/event-coverage/2007/08-25-round-6-results) [5](/en/articles/event-coverage/2007/08-25-round-5-results) [4](/en/articles/event-coverage/2007/08-25-round-4-results) [3](/en/articles/event-coverage/2007/08-25-round-3-results) [2](/en/articles/event-coverage/2007/08-25-round-2-results) [1](/en/articles/event-coverage/2007/08-25-round-1-results)
 
 Standings
 
-[15](/nl/articles/event-coverage/2007/08-26-round-15-standings) [14](/nl/articles/event-coverage/2007/08-26-round-14-standings) [13](/en/articles/event-coverage/2007/08-26-round-13-standings) [12](/en/articles/event-coverage/2007/08-26-round-12-standings) [11](/en/articles/event-coverage/2007/08-26-round-11-standings) [10](/en/articles/event-coverage/2007/08-26-round-10-standings)
+[15](/en/articles/event-coverage/2007/08-26-round-15-standings) [14](/en/articles/event-coverage/2007/08-26-round-14-standings) [13](/en/articles/event-coverage/2007/08-26-round-13-standings) [12](/en/articles/event-coverage/2007/08-26-round-12-standings) [11](/en/articles/event-coverage/2007/08-26-round-11-standings) [10](/en/articles/event-coverage/2007/08-26-round-10-standings)
 
 [9](/en/articles/event-coverage/2007/08-25-round-9-standings) [8](/en/articles/event-coverage/2007/08-25-round-8-standings) [7](/en/articles/event-coverage/2007/08-25-round-7-standings) [6](/en/articles/event-coverage/2007/08-25-round-6-standings) [5](/en/articles/event-coverage/2007/08-25-round-5-standings) [4](/en/articles/event-coverage/2007/08-25-round-4-standings) [3](/en/articles/event-coverage/2007/08-25-round-3-standings) [2](/en/articles/event-coverage/2007/08-25-round-2-standings) [1](/en/articles/event-coverage/2007/08-25-round-1-standings)
 

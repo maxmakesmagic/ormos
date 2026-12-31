@@ -154,7 +154,7 @@ Byes will be given to players in the Grand Prix based on the following criteria 
  
 
 *   Players with a [Players Club](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) level of 4 or higher
-*   Players ranked in the top 300 in the Planeswalker Points [2011 Competitive Points Season #3](/nl/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season) (August 29, 2011 – December 25, 2011).
+*   Players ranked in the top 300 in the Planeswalker Points [2011 Competitive Points Season #3](/en/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season) (August 29, 2011 – December 25, 2011).
 *   Players who have accumulated at least 1,200 Planeswalker Points in the 2012 Seasonal Award Season #1 (December 26, 2011 – April 1, 2012).
 *   Winners of Grand Prix Mexico City Trial tournaments.
 *   Members of the Pro Tour Hall of Fame
@@ -163,14 +163,14 @@ Byes will be given to players in the Grand Prix based on the following criteria 
  
 
 *   Players with a [Players Club](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) level of 2 or 3
-*   Players ranked in the top 2,000 in the Planeswalker Points [2011 Competitive Points Season #3](/nl/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season) (August 29, 2011 – December 25, 2011).
+*   Players ranked in the top 2,000 in the Planeswalker Points [2011 Competitive Points Season #3](/en/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season) (August 29, 2011 – December 25, 2011).
 *   Players who have accumulated at least 600 Planeswalker Points in the 2012 Seasonal Award Season #1 (December 26, 2011 – April 1, 2012).
 
 **First-Round Byes**  
  
 
 *   Players with a [Players Club](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) level of 1
-*   Players ranked in the top 15,000 in the Planeswalker Points [2011 Competitive Points Season #3](/nl/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season) (August 29, 2011 – December 25, 2011).
+*   Players ranked in the top 15,000 in the Planeswalker Points [2011 Competitive Points Season #3](/en/articles/event-coverage/undated/grand-prix-byes-august-29-2011-december-25-2011-season) (August 29, 2011 – December 25, 2011).
 *   Players who have accumulated at least 300 Planeswalker Points in the 2012 Seasonal Award Season #1 (December 26, 2011 – April 1, 2012).
 
 **Trial winners**  

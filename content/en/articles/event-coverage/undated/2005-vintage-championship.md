@@ -443,15 +443,15 @@ Alejandro Escribano's Controlled Squee Infestation is perhaps the most interesti
 
 ## Tournament Recap
 
-[Final](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-3)
+[Final](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-3-2)
 
 Results
 
-[7](/en/articles/event-coverage/2005/08-29-2005-vintage-championship) [6](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-3) [5](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-2) [4](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-4) [3](/de/events/2005/vintage05/2005-vintage-championship-2) [2](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-8) [1](/de/events/2005/vintage05/2005-vintage-championship)
+[7](/en/articles/event-coverage/2005/08-29-2005-vintage-championship) [6](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-3) [5](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-2) [4](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-4) [3](/en/events/2005/vintage05/2005-vintage-championship-2) [2](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-8) [1](/en/events/2005/vintage05/2005-vintage-championship-12)
 
 Standings
 
-[7](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-6) [6](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-7) [5](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-9) [4](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-2) [3](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-5) [2](/de/articles/event-coverage/2005/08-29-2005-vintage-championship) [1](/de/articles/event-coverage/2005/08-29-2005-vintage-championship-4)
+[7](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-6) [6](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-7) [5](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-9) [4](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-2-2) [3](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-5) [2](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-10) [1](/en/articles/event-coverage/2005/08-29-2005-vintage-championship-4-2)
 
  
 

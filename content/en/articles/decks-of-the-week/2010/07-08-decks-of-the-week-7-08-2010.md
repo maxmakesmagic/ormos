@@ -71,7 +71,7 @@ Japan staked an early claim as the favorite in the 2010 World Team Championship 
 
 *   **Japan National Championship (Standard and Booster Draft)**
 
-*   [Top 8 Decks (Standard)](/dan/articles/event-coverage/2010/07-03-top-8-decklists)
+*   [Top 8 Decks (Standard)](/en/articles/event-coverage/2010/07-03-top-8-decklists)
 *   [Top Standard Decks](/en/articles/event-coverage/2010/07-03-day-2-coverage)
 *   [Undefeated Booster Draft Decks](/en/articles/event-coverage/2010/07-03-day-2-coverage)
 *   [Standard Grinder Decks](/en/articles/event-coverage/2010/07-02-day-1-coverage)

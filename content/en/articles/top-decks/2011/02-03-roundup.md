@@ -256,7 +256,7 @@ He was a bit more aggressive with his non-Faeries sideboard creature package ...
 
   
 
-This is a Green-Blue [Scapeshift](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) / [Prismatic Omen](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen) deck very similar to the one that Jason Ford used to win [Grand Prix Atlanta](/nob/articles/event-coverage/2010/12-09-grand-prix-atlanta-2011-white-round-1-pairings).
+This is a Green-Blue [Scapeshift](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) / [Prismatic Omen](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen) deck very similar to the one that Jason Ford used to win [Grand Prix Atlanta](/en/articles/event-coverage/2010/12-09-grand-prix-atlanta-2011-white-round-1-pairings).
 
 The deck works by playing out [Prismatic Omen](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen) to "turn on" [Valakut, the Molten Pinnacle](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle), despite playing only one [Mountain](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). 
 

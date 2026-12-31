@@ -149,7 +149,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/nob/events/2009/gpsea09/grand-prix-seatle-tacoma-day-1-player-list): Day 1 Player List
+    [Info](/en/events/2009/gpsea09/grand-prix-seatle-tacoma-day-1-player-list): Day 1 Player List
 
      
 

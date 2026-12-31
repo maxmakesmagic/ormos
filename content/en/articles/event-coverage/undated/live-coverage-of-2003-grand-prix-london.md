@@ -265,7 +265,7 @@ Pairings
 
 [14](/en/articles/event-coverage/2003/08-24-round-14-pairings) [13](https://web.archive.org/web/20200805202600/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2003-08-24) [12](/en/articles/event-coverage/2003/08-24-round-12-pairings) [11](/en/articles/event-coverage/2003/08-24-round-11-pairings) [10](/en/articles/event-coverage/2003/08-24-round-10-pairings) [9](/en/articles/event-coverage/2003/08-24-round-9-pairings)
 
-[8](/it/articles/event-coverage/2003/08-23-round-8-pairings) [7](/it/articles/event-coverage/2003/08-23-round-7-pairings) [6](/en/articles/event-coverage/2003/08-23-round-6-pairings) [5](/en/articles/event-coverage/2003/08-23-round-5-pairings) [4](/en/articles/event-coverage/2003/08-23-round-4-pairings) [3](/en/articles/event-coverage/2003/08-23-round-3-pairings) [2](/en/articles/event-coverage/2003/08-23-round-2-pairings) [1](/en/articles/event-coverage/2003/08-23-round-1-pairings)
+[8](/en/articles/event-coverage/2003/08-23-round-8-pairings) [7](/en/articles/event-coverage/2003/08-23-round-7-pairings) [6](/en/articles/event-coverage/2003/08-23-round-6-pairings) [5](/en/articles/event-coverage/2003/08-23-round-5-pairings) [4](/en/articles/event-coverage/2003/08-23-round-4-pairings) [3](/en/articles/event-coverage/2003/08-23-round-3-pairings) [2](/en/articles/event-coverage/2003/08-23-round-2-pairings) [1](/en/articles/event-coverage/2003/08-23-round-1-pairings)
 
 Results
 

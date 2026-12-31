@@ -168,7 +168,7 @@ Follow live streaming video coverage of Grand Prix Atlanta at ggslive.com with R
 
 ## pairings, results, standings
 
-[Final](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-final-standings)
+[Final](/en/events/2011/gpatl11/grand-prix-atlanta-2011-final-standings)
 
 Pairings
 
@@ -180,21 +180,21 @@ Results
 
 Standings
 
-[15](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-15-standings) [14](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-14-standings) [13](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-13-standings) [12](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-round-12-standings) [11](/nl/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-11-standings) [10](/nl/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-10-standings)
+[15](/en/events/2011/gpatl11/grand-prix-atlanta-2011-round-15-standings) [14](/en/events/2011/gpatl11/grand-prix-atlanta-2011-round-14-standings) [13](/en/events/2011/gpatl11/grand-prix-atlanta-2011-round-13-standings) [12](/en/events/2011/gpatl11/grand-prix-atlanta-2011-round-12-standings) [11](/en/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-11-standings) [10](/en/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-10-standings)
 
 White Bracket
 
 Pairings
 
-[9](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-9-pairings) [8](/nob/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-pairings) [7](https://web.archive.org/web/20220925042413/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22) [6](/nob/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-6-pairings) [5](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-5-pairings) [4](/nl/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-4-pairings) [3](/nl/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-3-pairings) [2](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-pairings) [1](/nob/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-1-pairings)
+[9](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-9-pairings) [8](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-pairings) [7](https://web.archive.org/web/20220925042413/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22) [6](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-6-pairings) [5](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-5-pairings) [4](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-4-pairings) [3](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-3-pairings) [2](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-pairings) [1](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-1-pairings)
 
 Results
 
-[9](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-9-results) [8](/nob/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-results) [7](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-7-results) [6](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-6-results) [5](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-5-results) [4](/nl/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-4-results) [3](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-3-results) [2](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-results) [1](/de/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-1-results)
+[9](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-9-results) [8](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-results) [7](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-7-results) [6](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-6-results) [5](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-5-results) [4](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-4-results) [3](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-3-results) [2](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-results) [1](/en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-1-results)
 
 Standings
 
-[9](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-9-standings) [8](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-standings) [7](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-7-standings) [6](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-6-standings) [5](/de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-5-standings) [4](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-4-standings) [3](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-3-standings) [2](/nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-standings) [1](/nob/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-1-standings)
+[9](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-9-standings) [8](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-standings) [7](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-7-standings) [6](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-6-standings) [5](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-5-standings) [4](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-4-standings) [3](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-3-standings) [2](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-standings) [1](/en/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-1-standings)
 
 Pink Bracket
 

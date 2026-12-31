@@ -101,15 +101,15 @@ Antoine Ruel, 2-0
 
     *by Joao Barracha*
 
-*   [Round 13](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-15): Pods
+*   [Round 13](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-15): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 10](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-19): Pods
+*   [Round 10](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-19): Pods
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-12): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-12): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -117,7 +117,7 @@ Antoine Ruel, 2-0
 
     *by Rui Oliveira*
 
-*   [Info](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-17): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-17): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -131,25 +131,25 @@ Antoine Ruel, 2-0
 
 ## pairings, results, standings
 
-[Final](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-17)
+[Final](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-17)
 
 Pairings
 
-[15](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-3) [14](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-7) [13](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-16) [12](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-3) [11](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-20) [10](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-10)
+[15](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-3) [14](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-7) [13](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-16) [12](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-3-2) [11](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-20) [10](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-10)
 
-[9](/it/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna) [8](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-6) [7](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-16) [6](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-19) [5](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-13) [4](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-22) [3](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-7) [2](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-23) [1](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-21)
+[9](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-27) [8](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-6) [7](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-16) [6](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-19) [5](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-13) [4](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-22) [3](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-7) [2](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-23) [1](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-21)
 
 Results
 
-[15](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-18) [14](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-9) [13](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-14) [12](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-5) [11](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-11) [10](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-6)
+[15](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-18) [14](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-9) [13](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-14) [12](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-5) [11](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-11) [10](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-6)
 
-[9](https://web.archive.org/web/20211027110209/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-vienna-2004-10-09-17) [8](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-2) [7](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-2) [6](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-24) [5](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-18) [4](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-9) [3](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-3) [2](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-26) [1](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-25)
+[9](https://web.archive.org/web/20211027110209/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-vienna-2004-10-09-17) [8](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-2-2) [7](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-2) [6](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-24) [5](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-18) [4](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-9) [3](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-3) [2](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-26) [1](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-25)
 
 Standings
 
-[15](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-4) [14](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-21) [13](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-8) [12](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-13) [11](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-2) [10](/de/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna)
+[15](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-4-2) [14](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-21) [13](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-8) [12](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-13) [11](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-2-2) [10](/en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-vienna-22)
 
-[9](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna) [8](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-12) [7](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-10) [6](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-5) [5](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-20) [4](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-15) [3](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-14) [2](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-4) [1](/de/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-11)
+[9](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-28) [8](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-12) [7](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-10) [6](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-5) [5](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-20) [4](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-15) [3](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-14) [2](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-4) [1](/en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-vienna-11)
 
 ## BLOG
 

@@ -200,19 +200,19 @@ Todd Anderson 2-1
 
 ## pairings, results, standings
 
-[Final](/de/events/2012/gpnas12/grand-prix-nashville-final-standings)
+[Final](/en/events/2012/gpnas12/grand-prix-nashville-final-standings)
 
 Pairings
 
 [15](/en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-15-pairings) [14](/en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-14-pairings) [13](/en/events/2012/gpnas12/grand-prix-nashville-round-13-pairings) [12](/en/events/2012/gpnas12/grand-prix-nashville-round-12-pairings) [11](/en/events/2012/gpnas12/grand-prix-nashville-round-11-pairings) [10](/en/events/2012/gpnas12/grand-prix-nashville-round-10-pairings)
 
-[9](/en/events/2012/gpnas12/grand-prix-nashville-round-9-pairings) [8](/de/articles/event-coverage/2012/03-17-grand-prix-nashville-round-8-pairings) [7](/en/events/2012/gpnas12/grand-prix-nashville-round-7-pairings) [6](/en/events/2012/gpnas12/grand-prix-nashville-round-6-pairings) [5](/en/events/2012/gpnas12/grand-prix-nashville-round-5-pairings) [4](/en/events/2012/gpnas12/grand-prix-nashville-round-4-pairings) [3](/en/events/2012/gpnas12/grand-prix-nashville-round-3-pairings) [2](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-2-pairings) [1](/en/events/2012/gpnas12/grand-prix-nashville-round-1-pairings)
+[9](/en/events/2012/gpnas12/grand-prix-nashville-round-9-pairings) [8](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-8-pairings) [7](/en/events/2012/gpnas12/grand-prix-nashville-round-7-pairings) [6](/en/events/2012/gpnas12/grand-prix-nashville-round-6-pairings) [5](/en/events/2012/gpnas12/grand-prix-nashville-round-5-pairings) [4](/en/events/2012/gpnas12/grand-prix-nashville-round-4-pairings) [3](/en/events/2012/gpnas12/grand-prix-nashville-round-3-pairings) [2](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-2-pairings) [1](/en/events/2012/gpnas12/grand-prix-nashville-round-1-pairings)
 
 Results
 
 [15](/en/events/2012/gpnas12/grand-prix-nashville-round-15-results) [14](/en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-14-results) [13](/en/events/2012/gpnas12/grand-prix-nashville-round-13-results) [12](/en/events/2012/gpnas12/grand-prix-nashville-round-12-results) [11](/en/events/2012/gpnas12/grand-prix-nashville-round-11-results) [10](/en/events/2012/gpnas12/grand-prix-nashville-round-10-results)
 
-[9](/en/events/2012/gpnas12/grand-prix-nashville-round-9-results) [8](/de/events/2012/gpnas12/grand-prix-nashville-round-8-results) [7](/en/events/2012/gpnas12/grand-prix-nashville-round-7-results) [6](/en/events/2012/gpnas12/grand-prix-nashville-round-6-results) [5](/en/events/2012/gpnas12/grand-prix-nashville-round-5-results) [4](/en/events/2012/gpnas12/grand-prix-nashville-round-4-results) [3](/en/events/2012/gpnas12/grand-prix-nashville-round-3-results) [2](/en/events/2012/gpnas12/grand-prix-nashville-round-2-results) [1](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-1-results)
+[9](/en/events/2012/gpnas12/grand-prix-nashville-round-9-results) [8](/en/events/2012/gpnas12/grand-prix-nashville-round-8-results) [7](/en/events/2012/gpnas12/grand-prix-nashville-round-7-results) [6](/en/events/2012/gpnas12/grand-prix-nashville-round-6-results) [5](/en/events/2012/gpnas12/grand-prix-nashville-round-5-results) [4](/en/events/2012/gpnas12/grand-prix-nashville-round-4-results) [3](/en/events/2012/gpnas12/grand-prix-nashville-round-3-results) [2](/en/events/2012/gpnas12/grand-prix-nashville-round-2-results) [1](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-1-results)
 
 Standings
 

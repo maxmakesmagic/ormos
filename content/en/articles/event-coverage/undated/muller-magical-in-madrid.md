@@ -169,10 +169,10 @@ David Do Ahn (2-0)
     [Info](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-green-country-breakdown) : Green Country Breakdown
 *   *by Event Coverage Staff*
 
-    [Info](/pt/events/2010/gpmad10/grand-prixmadrid-blue-playerlist) : Blue Playerlist
+    [Info](/en/events/2010/gpmad10/grand-prixmadrid-blue-playerlist) : Blue Playerlist
 *   *by Event Coverage Staff*
 
-    [Info](/es/events/2010/gpmad10/grand-prixmadrid-green-playerlist) : Green Playerlist
+    [Info](/en/events/2010/gpmad10/grand-prixmadrid-green-playerlist) : Green Playerlist
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20211128115823/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93madrid-event-information-2010-01-05) : Fact Sheet
@@ -183,47 +183,47 @@ David Do Ahn (2-0)
 
 ## pairings, results, standings
 
-[Final](/pt/articles/event-coverage/2010/02-28-grand-prixmadrid-final-standings)
+[Final](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-final-standings)
 
 Pairings
 
-[17](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-17-pairings) [16](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-16-pairings) [15](/it/events/2010/gpmad10/grand-prixmadrid-round-15-pairings) [14](/it/events/2010/gpmad10/grand-prixmadrid-round-14-pairings) [13](/it/events/2010/gpmad10/grand-prixmadrid-round-13-pairings) [12](/it/events/2010/gpmad10/grand-prixmadrid-round-12-pairings) [11](/it/events/2010/gpmad10/grand-prixmadrid-round11-pairings) [10](/it/events/2010/gpmad10/grand-prixmadrid-round10-pairings)
+[17](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-17-pairings) [16](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-16-pairings) [15](/en/events/2010/gpmad10/grand-prixmadrid-round-15-pairings) [14](/en/events/2010/gpmad10/grand-prixmadrid-round-14-pairings) [13](/en/events/2010/gpmad10/grand-prixmadrid-round-13-pairings) [12](/en/events/2010/gpmad10/grand-prixmadrid-round-12-pairings) [11](/en/events/2010/gpmad10/grand-prixmadrid-round11-pairings) [10](/en/events/2010/gpmad10/grand-prixmadrid-round10-pairings)
 
 Results
 
-[17](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-17-results) [16](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-16-results) [15](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-15-results) [14](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-14-results) [13](/it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-13-results) [12](/it/events/2010/gpmad10/grand-prixmadrid-round-12-results) [11](/it/events/2010/gpmad10/grand-prixmadrid-round-11-results) [10](/it/events/2010/gpmad10/grand-prixmadrid-round-10-results)
+[17](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-17-results) [16](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-16-results) [15](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-15-results) [14](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-14-results) [13](/en/articles/event-coverage/2010/02-28-grand-prixmadrid-round-13-results) [12](/en/events/2010/gpmad10/grand-prixmadrid-round-12-results) [11](/en/events/2010/gpmad10/grand-prixmadrid-round-11-results) [10](/en/events/2010/gpmad10/grand-prixmadrid-round-10-results)
 
 Standings
 
-[17](/it/events/2010/gpmad10/grand-prixmadrid-round-17-standings) [16](/it/events/2010/gpmad10/grand-prixmadrid-round-16-standings) [15](/it/events/2010/gpmad10/grand-prixmadrid-round-15-standings) [14](/it/events/2010/gpmad10/grand-prixmadrid-round-14-standings) [13](/it/events/2010/gpmad10/grand-prixmadrid-round-13-standings) [12](/it/events/2010/gpmad10/grand-prixmadrid-round-12-standings) [11](/it/events/2010/gpmad10/grand-prixmadrid-round-11-standings) [10](/it/events/2010/gpmad10/grand-prixmadrid-round-10-standings)
+[17](/en/events/2010/gpmad10/grand-prixmadrid-round-17-standings) [16](/en/events/2010/gpmad10/grand-prixmadrid-round-16-standings) [15](/en/events/2010/gpmad10/grand-prixmadrid-round-15-standings) [14](/en/events/2010/gpmad10/grand-prixmadrid-round-14-standings) [13](/en/events/2010/gpmad10/grand-prixmadrid-round-13-standings) [12](/en/events/2010/gpmad10/grand-prixmadrid-round-12-standings) [11](/en/events/2010/gpmad10/grand-prixmadrid-round-11-standings) [10](/en/events/2010/gpmad10/grand-prixmadrid-round-10-standings)
 
 Blue Bracket
 
 Pairings
 
-[9](/it/events/2010/gpmad10/grand-prixmadrid-round-9-blue-pairings) [8](https://web.archive.org/web/20160809083044/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-8-blue-pairings-2010-02-27) [7](/it/events/2010/gpmad10/grand-prixmadrid-round-7-blue-pairings) [6](/it/events/2010/gpmad10/grand-prixmadrid-round-6-blue-pairings) [5](/it/events/2010/gpmad10/grand-prixmadrid-round-5-blue-pairings) [4](/pt/articles/event-coverage/2010/02-27-grand-prixmadrid-round-4-blue-pairings) [3](/pt/events/2010/gpmad10/grand-prixmadrid-round-3-blue-pairings) [2](/pt/events/2010/gpmad10/grand-prixmadrid-round-2-blue-pairings) [1](/pt/events/2010/gpmad10/grand-prixmadrid-round-1-blue-pairings)
+[9](/en/events/2010/gpmad10/grand-prixmadrid-round-9-blue-pairings) [8](https://web.archive.org/web/20160809083044/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-8-blue-pairings-2010-02-27) [7](/en/events/2010/gpmad10/grand-prixmadrid-round-7-blue-pairings) [6](/en/events/2010/gpmad10/grand-prixmadrid-round-6-blue-pairings) [5](/en/events/2010/gpmad10/grand-prixmadrid-round-5-blue-pairings) [4](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-4-blue-pairings) [3](/en/events/2010/gpmad10/grand-prixmadrid-round-3-blue-pairings) [2](/en/events/2010/gpmad10/grand-prixmadrid-round-2-blue-pairings) [1](/en/events/2010/gpmad10/grand-prixmadrid-round-1-blue-pairings)
 
 Results
 
-[9](/it/events/2010/gpmad10/grand-prixmadrid-round-9-blue-results) [8](/it/events/2010/gpmad10/grand-prixmadrid-round-8-blue-results) [7](/it/events/2010/gpmad10/grand-prixmadrid-round-7-blue-results) [6](/it/events/2010/gpmad10/grand-prixmadrid-round-6-blue-results) [5](/it/events/2010/gpmad10/grand-prixmadrid-round-5-blue-results) [4](/pt/events/2010/gpmad10/grand-prixmadrid-round-4-blue-results) [3](/pt/events/2010/gpmad10/grand-prixmadrid-round-3-blue-results) [2](/pt/events/2010/gpmad10/grand-prixmadrid-round-2-blue-results) [1](/pt/events/2010/gpmad10/grand-prixmadrid-round-1-blue-results)
+[9](/en/events/2010/gpmad10/grand-prixmadrid-round-9-blue-results) [8](/en/events/2010/gpmad10/grand-prixmadrid-round-8-blue-results) [7](/en/events/2010/gpmad10/grand-prixmadrid-round-7-blue-results) [6](/en/events/2010/gpmad10/grand-prixmadrid-round-6-blue-results) [5](/en/events/2010/gpmad10/grand-prixmadrid-round-5-blue-results) [4](/en/events/2010/gpmad10/grand-prixmadrid-round-4-blue-results) [3](/en/events/2010/gpmad10/grand-prixmadrid-round-3-blue-results) [2](/en/events/2010/gpmad10/grand-prixmadrid-round-2-blue-results) [1](/en/events/2010/gpmad10/grand-prixmadrid-round-1-blue-results)
 
 Standings
 
-[9](/pt/events/2010/gpmad10/grand-prixmadrid-round-9-blue-standings) [8](/pt/events/2010/gpmad10/grand-prixmadrid-round-8-blue-standings) [7](/pt/events/2010/gpmad10/grand-prixmadrid-round-7-blue-standings) [6](/pt/events/2010/gpmad10/grand-prixmadrid-round-6-blue-standings) [5](/pt/events/2010/gpmad10/grand-prixmadrid-round-5-blue-standings) [4](/pt/events/2010/gpmad10/grand-prixmadrid-round-4-blue-standings) [3](/pt/events/2010/gpmad10/grand-prixmadrid-round-3-blue-standings) [2](/pt/events/2010/gpmad10/grand-prixmadrid-round-2-blue-standings) [1](/pt/events/2010/gpmad10/grand-prixmadrid-round-1-blue-standings)
+[9](/en/events/2010/gpmad10/grand-prixmadrid-round-9-blue-standings) [8](/en/events/2010/gpmad10/grand-prixmadrid-round-8-blue-standings) [7](/en/events/2010/gpmad10/grand-prixmadrid-round-7-blue-standings) [6](/en/events/2010/gpmad10/grand-prixmadrid-round-6-blue-standings) [5](/en/events/2010/gpmad10/grand-prixmadrid-round-5-blue-standings) [4](/en/events/2010/gpmad10/grand-prixmadrid-round-4-blue-standings) [3](/en/events/2010/gpmad10/grand-prixmadrid-round-3-blue-standings) [2](/en/events/2010/gpmad10/grand-prixmadrid-round-2-blue-standings) [1](/en/events/2010/gpmad10/grand-prixmadrid-round-1-blue-standings)
 
 Green Bracket
 
 Pairings
 
-[9](/es/events/2010/gpmad10/grand-prixmadrid-round-9-green-pairings) [8](/es/events/2010/gpmad10/grand-prixmadrid-round-8-green-pairings) [7](/es/events/2010/gpmad10/grand-prixmadrid-round-7-green-pairings) [6](/es/events/2010/gpmad10/grand-prixmadrid-round-6-green-pairings) [5](/es/events/2010/gpmad10/grand-prixmadrid-round-5-green-pairings) [4](/es/events/2010/gpmad10/grand-prixmadrid-round-4-green-pairings) [3](/es/events/2010/gpmad10/grand-prixmadrid-round-3-green-pairings) [2](/es/events/2010/gpmad10/grand-prixmadrid-round-2-green-pairings) [1](/es/events/2010/gpmad10/grand-prixmadrid-round-1-green-pairings)
+[9](/en/events/2010/gpmad10/grand-prixmadrid-round-9-green-pairings) [8](/en/events/2010/gpmad10/grand-prixmadrid-round-8-green-pairings) [7](/en/events/2010/gpmad10/grand-prixmadrid-round-7-green-pairings) [6](/en/events/2010/gpmad10/grand-prixmadrid-round-6-green-pairings) [5](/en/events/2010/gpmad10/grand-prixmadrid-round-5-green-pairings) [4](/en/events/2010/gpmad10/grand-prixmadrid-round-4-green-pairings) [3](/en/events/2010/gpmad10/grand-prixmadrid-round-3-green-pairings) [2](/en/events/2010/gpmad10/grand-prixmadrid-round-2-green-pairings) [1](/en/events/2010/gpmad10/grand-prixmadrid-round-1-green-pairings)
 
 Results
 
-[9](/es/events/2010/gpmad10/grand-prixmadrid-round-9-green-results) [8](/es/events/2010/gpmad10/grand-prixmadrid-round-8-green-results) [7](/es/events/2010/gpmad10/grand-prixmadrid-round-7-green-results) [6](/es/events/2010/gpmad10/grand-prixmadrid-round-6-green-results) [5](/es/events/2010/gpmad10/grand-prixmadrid-round-5-green-results) [4](/es/events/2010/gpmad10/grand-prixmadrid-round-4-green-results) [3](/es/events/2010/gpmad10/grand-prixmadrid-round-3-green-results) [2](/es/events/2010/gpmad10/grand-prixmadrid-round-2-green-results) [1](/es/events/2010/gpmad10/grand-prixmadrid-round-1-green-results)
+[9](/en/events/2010/gpmad10/grand-prixmadrid-round-9-green-results) [8](/en/events/2010/gpmad10/grand-prixmadrid-round-8-green-results) [7](/en/events/2010/gpmad10/grand-prixmadrid-round-7-green-results) [6](/en/events/2010/gpmad10/grand-prixmadrid-round-6-green-results) [5](/en/events/2010/gpmad10/grand-prixmadrid-round-5-green-results) [4](/en/events/2010/gpmad10/grand-prixmadrid-round-4-green-results) [3](/en/events/2010/gpmad10/grand-prixmadrid-round-3-green-results) [2](/en/events/2010/gpmad10/grand-prixmadrid-round-2-green-results) [1](/en/events/2010/gpmad10/grand-prixmadrid-round-1-green-results)
 
 Standings
 
-[9](https://web.archive.org/web/20211018085402/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-9-green-standings-2010-02-27) [8](/es/events/2010/gpmad10/grand-prixmadrid-round-8-green-standings) [7](https://web.archive.org/web/20210618045509/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-7-green-standings-2010-02-27) [6](/it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-6-green-standings) [5](/it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-5-green-standings) [4](/it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-4-green-standings) [3](/it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-3-green-standings) [2](/it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-2-green-standings) [1](/it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-1-green-standings)
+[9](https://web.archive.org/web/20211018085402/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-9-green-standings-2010-02-27) [8](/en/events/2010/gpmad10/grand-prixmadrid-round-8-green-standings) [7](https://web.archive.org/web/20210618045509/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-7-green-standings-2010-02-27) [6](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-6-green-standings) [5](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-5-green-standings) [4](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-4-green-standings) [3](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-3-green-standings) [2](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-2-green-standings) [1](/en/articles/event-coverage/2010/02-27-grand-prixmadrid-round-1-green-standings)
 
 ## Top 8 - Deck Lists
 

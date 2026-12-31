@@ -136,7 +136,7 @@ Zac Hill, 2-1
 
     *by Brian David-Marshall*
 
-*   [Info](/de/articles/event-coverage/2006/07-22-day-1-player-list-2): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/07-22-day-1-player-list-2): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -156,13 +156,13 @@ Pairings
 
 [14](/en/articles/event-coverage/2006/07-23-round-14-pairings-2) [13](/en/articles/event-coverage/2006/07-23-round-13-pairings) [12](/en/articles/event-coverage/2006/07-23-round-12-pairings-2) [11](/en/articles/event-coverage/2006/07-23-round-11-pairings-2) [10](/en/articles/event-coverage/2006/07-23-round-10-pairings) [9](/en/articles/event-coverage/2006/07-23-round-9-pairings-2)
 
-[8](/en/articles/event-coverage/2006/07-22-round-8-pairings) [7](/nob/articles/event-coverage/2006/07-22-round-7-pairings) [6](/de/articles/event-coverage/2006/07-22-round-6-pairings-2) [5](/nl/articles/event-coverage/2006/07-22-round-5-pairings) [4](/de/articles/event-coverage/2006/07-22-round-4-pairings-2) [3](/de/articles/event-coverage/2006/07-22-round-3-pairings) [2](/en/articles/event-coverage/2006/07-22-round-2-pairings) [1](/nl/articles/event-coverage/2006/07-22-round-1-pairings)
+[8](/en/articles/event-coverage/2006/07-22-round-8-pairings) [7](/en/articles/event-coverage/2006/07-22-round-7-pairings) [6](/en/articles/event-coverage/2006/07-22-round-6-pairings-2) [5](/en/articles/event-coverage/2006/07-22-round-5-pairings-2) [4](/en/articles/event-coverage/2006/07-22-round-4-pairings-2) [3](/en/articles/event-coverage/2006/07-22-round-3-pairings) [2](/en/articles/event-coverage/2006/07-22-round-2-pairings) [1](/en/articles/event-coverage/2006/07-22-round-1-pairings-3)
 
 Results
 
 [14](/en/articles/event-coverage/2006/07-23-round-14-results-2) [12](/en/articles/event-coverage/2006/07-23-round-12-results-2) [11](/en/articles/event-coverage/2006/07-23-round-11-results-2) [10](/en/articles/event-coverage/2006/07-23-round-10-results-2) [9](/en/articles/event-coverage/2006/07-23-round-9-results)
 
-[8](/en/articles/event-coverage/2006/07-22-round-8-results) [7](/nl/articles/event-coverage/2006/07-22-round-7-results) [6](/de/articles/event-coverage/2006/07-22-round-6-results) [5](/nl/articles/event-coverage/2006/07-22-round-5-results) [4](/en/articles/event-coverage/2006/07-22-round-4-results) [3](/en/articles/event-coverage/2006/07-22-round-3-results) [2](/nl/articles/event-coverage/2006/07-22-round-2-results) [1](/nl/articles/event-coverage/2006/07-22-round-1-results)
+[8](/en/articles/event-coverage/2006/07-22-round-8-results) [7](/en/articles/event-coverage/2006/07-22-round-7-results-2) [6](/en/articles/event-coverage/2006/07-22-round-6-results) [5](/en/articles/event-coverage/2006/07-22-round-5-results-2) [4](/en/articles/event-coverage/2006/07-22-round-4-results) [3](/en/articles/event-coverage/2006/07-22-round-3-results) [2](/en/articles/event-coverage/2006/07-22-round-2-results-2) [1](/en/articles/event-coverage/2006/07-22-round-1-results-2)
 
 Standings
 

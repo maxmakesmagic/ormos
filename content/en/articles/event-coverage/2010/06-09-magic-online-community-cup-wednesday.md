@@ -64,7 +64,7 @@ Here's how the scoring works: For the two Limited formats and Standard, there wi
     [Wednesday, 6:18 p.m.](#3): Community Comes Through in Draft
 *   *by Event Coverage Staff*
 
-    [Deck Lists](/dan/articles/event-coverage/2010/06-11-magic-online-community-cup-mirrodin-booster-draft-deck-lists): *Mirrodin* Booster Draft
+    [Deck Lists](/en/articles/event-coverage/2010/06-11-magic-online-community-cup-mirrodin-booster-draft-deck-lists): *Mirrodin* Booster Draft
 *   *by Event Coverage Staff*
 
     [Draft Viewer](https://web.archive.org/web/20100609000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo1305680): *Mirrodin* Block, Pod 2

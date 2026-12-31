@@ -123,7 +123,7 @@
 {"code": "gpdet15", "name": "Grand Prix Detroit 2015", "source": "/en/articles/event-coverage/undated/grand-prix-detroit-2015"}
 {"code": "gpdet16", "name": "Grand Prix Detroit 2016", "source": "/en/articles/event-coverage/undated/grand-prix-detroit-2016"}
 {"code": "gpdet18", "name": "Grand Prix Detroit 2018", "source": "/en/articles/event-coverage/undated/grand-prix-detroit-2018"}
-{"code": "gpdfw13", "name": "Grand Prix Dallas-Fort Worth 2013", "source": "/de/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-10-pairings"}
+{"code": "gpdfw13", "name": "Grand Prix Dallas-Fort Worth 2013", "source": "/en/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-10-pairings"}
 {"code": "gpdfw16", "name": "Grand Prix Dallas 2016", "source": "/en/articles/event-coverage/undated/grand-prix-dallas-2016"}
 {"code": "gpdfw18", "name": "Grand Prix Dallas-Fort Worth 2018", "source": "/en/articles/event-coverage/undated/grand-prix-dallas-fort-worth-2018"}
 {"code": "gpflo10", "name": "Grand Prix Florence 2010", "source": "/en/events/2010/gpflo10/grand-prix-florence-day-1-coverage"}
@@ -153,7 +153,7 @@
 {"code": "gpkan11", "name": "Grand Prix Kansas City 2011", "source": "/en/events/2011/gpkan11/grand-prix-kansas-city-day-1-coverage"}
 {"code": "gpkc03", "name": "Grand Prix Kansas City 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-kansas-city"}
 {"code": "gpkc13", "name": "Grand Prix Kansas City 2013", "source": "/en/events/2013/gpkc13/grand-prix-kansas-city-round-10-pairings"}
-{"code": "gpkit09", "name": "Grand Prix Kitakyushu 2009", "source": "/sna/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-10-pairings"}
+{"code": "gpkit09", "name": "Grand Prix Kitakyushu 2009", "source": "/en/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-10-pairings"}
 {"code": "gpkl06", "name": "Grand Prix Kuala Lumpur 2006", "source": "/en/events/2006/gpkl06/coverage-of-2006-grand-prix-kuala-lumpur"}
 {"code": "gpkl10", "name": "Grand Prix Kuala Lumpur 2010", "source": "/en/events/2010/gpkl10/grand-prix-kuala-lumpur-day-2-blog"}
 {"code": "gpkl12", "name": "Grand Prix Kuala Lumpur 2012", "source": "/en/events/2012/gpkl12/grand-prix-kuala-lumpur-day-1-coverage"}
@@ -228,7 +228,7 @@
 {"code": "gpmex16", "name": "Grand Prix Mexico City 2016", "source": "/en/articles/event-coverage/undated/grand-prix-mexico-city-2016"}
 {"code": "gpmex17", "name": "Grand Prix Mexico City 2017", "source": "/en/articles/event-coverage/undated/grand-prix-mexico-city-2017"}
 {"code": "gpmex18", "name": "Grand Prix Mexico City 2018", "source": "/en/articles/event-coverage/undated/grand-prix-mexico-city-2018"}
-{"code": "gpmia13", "name": "Grand Prix Miami 2013", "source": "/it/events/2013/gpmia13/grand-prix-miami-round-15-standings"}
+{"code": "gpmia13", "name": "Grand Prix Miami 2013", "source": "/en/events/2013/gpmia13/grand-prix-miami-round-15-standings"}
 {"code": "gpmia15", "name": "Grand Prix Miami 2015", "source": "/en/articles/event-coverage/undated/grand-prix-miami-2015"}
 {"code": "gpmil02", "name": "Grand Prix Milwaukee 2002", "source": "/en/articles/event-coverage/undated/2002-grand-prix-milwaukee-coverage"}
 {"code": "gpmil11", "name": "Grand Prix Milan 2011", "source": "/en/events/2011/gpmil11/grand-prix-milan-2011-day-1-blog"}
@@ -256,7 +256,7 @@
 {"code": "gpnas10", "name": "Grand Prix Nashville 2010", "source": "/en/articles/event-coverage/undated/grand-prix-nashville-2010"}
 {"code": "gpnas12", "name": "Grand Prix Nashville 2012", "source": "/en/events/2012/gpnas12/grand-prix-nashville-day-1-coverage"}
 {"code": "gpnas14", "name": "Grand Prix Nashville 2014", "source": "/en/articles/event-coverage/undated/grand-prix-nashville-2014-coverage-events"}
-{"code": "gpnii09", "name": "Grand Prix Niigata 2009", "source": "/sna/events/2009/gpnii09/grand-prix-niigata-2009-round-10-pairings"}
+{"code": "gpnii09", "name": "Grand Prix Niigata 2009", "source": "/en/events/2009/gpnii09/grand-prix-niigata-2009-round-10-pairings"}
 {"code": "gpnj-2", "name": "Grand Prix New Jersey (December) 2017", "source": "/en/articles/event-coverage/undated/grand-prix-new-jersey-2017-2"}
 {"code": "gpnj02", "name": "Grand Prix New Jersey 2002", "source": "/en/articles/event-coverage/undated/2002-grand-prix-new-jersey-coverage"}
 {"code": "gpnj14", "name": "Grand Prix New Jersey 2014", "source": "/en/articles/event-coverage/undated/grand-prix-new-jersey-2014-coverage-events"}
@@ -319,7 +319,7 @@
 {"code": "gpqc13", "name": "Grand Prix Quebec City 2013", "source": "/en/events/2021/gpqc13/grand-prix-quebec-city-day-1-coverage"}
 {"code": "gpqc15", "name": "Grand Prix Quebec City 2015", "source": "/en/articles/event-coverage/undated/grand-prix-quebec-city-2015"}
 {"code": "gpque13", "name": "Grand Prix Quebec City 2013", "source": "/en/events/2013/gpque13/grand-prix-quebec-city-day-1-coverage"}
-{"code": "gprei02", "name": "Grand Prix Reims 2002", "source": "/fr/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-reims"}
+{"code": "gprei02", "name": "Grand Prix Reims 2002", "source": "/en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-reims"}
 {"code": "gpric14", "name": "Grand Prix Richmond 2014", "source": "/en/events/2021/gpric14/grand-prix-richmond-coverage-final-standings"}
 {"code": "gpric17", "name": "Grand Prix Richmond 2017", "source": "/en/articles/event-coverage/undated/grand-prix-richmond-2017"}
 {"code": "gprim04", "name": "Grand Prix Rimini 2004", "source": "/en/events/2004/gprim04/2004-grand-prix-rimini-decklists"}
@@ -371,7 +371,7 @@
 {"code": "gpslc12", "name": "Grand Prix Salt Lake City 2012", "source": "/en/events/2012/gpslc12/grand-prix-salt-lake-city-day-1-coverage"}
 {"code": "gpslc14", "name": "Grand Prix Salt Lake City 2014", "source": "/en/articles/event-coverage/undated/grand-prix-salt-lake-city-2014-coverage-events"}
 {"code": "gpsna14", "name": "Grand Prix San Antonio 2014", "source": "/en/articles/event-coverage/undated/grand-prix-san-antonio-2014-coverage-events"}
-{"code": "gpsnt13", "name": "Grand Prix Santiago 2013", "source": "/es/events/2013/gpsnt13/grand-prix-santiago-2013-round-1-pairings"}
+{"code": "gpsnt13", "name": "Grand Prix Santiago 2013", "source": "/en/events/2013/gpsnt13/grand-prix-santiago-2013-round-1-pairings"}
 {"code": "gpsp02", "name": "Grand Prix Sao Paulo 2002", "source": "/en/articles/event-coverage/undated/2002-grand-prix-sao-paulo-coverage"}
 {"code": "gpsp12", "name": "Grand Prix São Paulo 2012", "source": "/en/events/2012/gpsp12/grand-prix-sao-paulo-day-1-coverage"}
 {"code": "gpsto14", "name": "Grand Prix Stockholm 2014", "source": "/en/articles/event-coverage/undated/grand-prix-stockholm-2014-coverage-events"}
@@ -464,14 +464,14 @@
 {"code": "ptrtr12", "name": "Pro Tour Return to Ravnica 2012", "source": "/en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-10-pairings"}
 {"code": "ptsd04", "name": "Pro Tour San Diego 2004", "source": "/en/events/2004/ptsd04/live-coverage-of-2004-pro-tour-san-diego"}
 {"code": "ptsd04ja", "name": "Pro Tour San Diego 2004", "source": "/ja/events/2004/ptsd04ja/live-coverage-of-2004-pro-tour-san-diego"}
-{"code": "ptsdg07", "name": "Pro Tour San Diego 2007", "source": "/de/events/2007/ptsdg07/pro-tour-san-diego-2007-pairings"}
+{"code": "ptsdg07", "name": "Pro Tour San Diego 2007", "source": "/en/events/2007/ptsdg07/pro-tour-san-diego-2007-pairings"}
 {"code": "ptsea04", "name": "Pro Tour Seattle 2004", "source": "/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-seattle-2"}
 {"code": "ptsea04ja", "name": "Pro Tour Seattle 2004", "source": "/ja/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle-12"}
 {"code": "ptthe", "name": "Pro Tour Theros 2013", "source": "/en/articles/event-coverage/undated/pro-tour-theros-2013-coverage"}
-{"code": "ptval07", "name": "Pro Tour Valencia 2007", "source": "/it/events/2007/ptval07/pro-tour-valencia-2007-pairings"}
+{"code": "ptval07", "name": "Pro Tour Valencia 2007", "source": "/en/events/2007/ptval07/pro-tour-valencia-2007-pairings"}
 {"code": "ptven03", "name": "Pro Tour Venice 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-venice"}
 {"code": "ptyok03", "name": "Pro Tour Yokohama 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-yokohama"}
-{"code": "ptyok07", "name": "Pro Tour Yokohama 2007", "source": "/jav/events/2007/ptyok07/pro-tour-yokohama-2007-pairings"}
+{"code": "ptyok07", "name": "Pro Tour Yokohama 2007", "source": "/en/events/2007/ptyok07/pro-tour-yokohama-2007-pairings"}
 {"code": "spnat04", "name": "2004 Spain National Championship", "source": "/es/events/2004/spnat04/live-coverage-of-2004-spain-national-championship"}
 {"code": "spnat07", "name": "2007 Spain National Championship", "source": "/es/events/2007/spnat07/live-coverage-of-the-2007-spain-national-championship"}
 {"code": "usnat02", "name": "2002 US National Championship", "source": "/en/articles/event-coverage/undated/2002-us-national-championship-coverage"}

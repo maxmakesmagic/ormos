@@ -211,8 +211,8 @@ Nakamura, Shuuhei 2-0
 
     *by Event Coverage Staff*
 
-    [I](/it/articles/event-coverage/2008/09-13-day-2-player-list)
-*   [*by Event Coverage Staff*](/it/articles/event-coverage/2008/09-13-day-2-player-list)
+    [I](/en/articles/event-coverage/2008/09-13-day-2-player-list)
+*   [*by Event Coverage Staff*](/en/articles/event-coverage/2008/09-13-day-2-player-list)
 
     [Info:](/en/articles/event-coverage/2008/09-13-day-2-country-breakdown) Day 2 Country Breakdown
 *   *by David Sutcliffe*
@@ -234,25 +234,25 @@ Nakamura, Shuuhei 2-0
 
 ## pairings, results, standings
 
-[Final](/it/events/2008/gprim08/final-standings)
+[Final](/en/events/2008/gprim08/final-standings)
 
 Pairings
 
-[15](/en/articles/event-coverage/2008/09-13-pairings-round-15) [14](/en/articles/event-coverage/2008/09-13-pairings-round-14) [13](/it/articles/event-coverage/2008/09-13-pairings-round-13) [12](/it/events/2008/gprim08/pairings-round-12) [11](/it/events/2008/gprim08/pairings-round-11) [10](/it/events/2008/gprim08/pairings-round-10)
+[15](/en/articles/event-coverage/2008/09-13-pairings-round-15) [14](/en/articles/event-coverage/2008/09-13-pairings-round-14) [13](/en/articles/event-coverage/2008/09-13-pairings-round-13) [12](/en/events/2008/gprim08/pairings-round-12) [11](/en/events/2008/gprim08/pairings-round-11) [10](/en/events/2008/gprim08/pairings-round-10)
 
-[9](/it/events/2008/gprim08/pairings-round-9) [8](/it/events/2008/gprim08/pairings-round-8) [7](/it/events/2008/gprim08/pairings-round-7) [6](/it/events/2008/gprim08/pairings-round-6) [5](/it/events/2008/gprim08/pairings-round-5) [4](/it/events/2008/gprim08/pairings-round-4) [3](/it/events/2008/gprim08/pairings-round-3) [2](/it/events/2008/gprim08/pairings-round-2) [1](/it/events/2008/gprim08/pairings-round-1)
+[9](/en/events/2008/gprim08/pairings-round-9) [8](/en/events/2008/gprim08/pairings-round-8) [7](/en/events/2008/gprim08/pairings-round-7) [6](/en/events/2008/gprim08/pairings-round-6) [5](/en/events/2008/gprim08/pairings-round-5) [4](/en/events/2008/gprim08/pairings-round-4) [3](/en/events/2008/gprim08/pairings-round-3) [2](/en/events/2008/gprim08/pairings-round-2) [1](/en/events/2008/gprim08/pairings-round-1)
 
 Results
 
-[15](https://web.archive.org/web/20220813221640/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13) [14](/it/articles/event-coverage/2008/09-13-results-round-14) [13](/it/events/2008/gprim08/results-round-13) [12](/it/events/2008/gprim08/results-round-12) [11](/it/events/2008/gprim08/results-round-11) [10](/it/events/2008/gprim08/results-round-10)
+[15](https://web.archive.org/web/20220813221640/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13) [14](/en/articles/event-coverage/2008/09-13-results-round-14) [13](/en/events/2008/gprim08/results-round-13) [12](/en/events/2008/gprim08/results-round-12) [11](/en/events/2008/gprim08/results-round-11) [10](/en/events/2008/gprim08/results-round-10)
 
-[9](/it/events/2008/gprim08/results-round-9) [8](/it/events/2008/gprim08/results-round-8) [7](/it/events/2008/gprim08/results-round-7) [6](/it/events/2008/gprim08/results-round-6) [5](/it/events/2008/gprim08/results-round-5) [4](/it/events/2008/gprim08/results-round-4) [3](/it/events/2008/gprim08/results-round-3) [2](/it/events/2008/gprim08/results-round-2) [1](/it/events/2008/gprim08/results-round-1)
+[9](/en/events/2008/gprim08/results-round-9) [8](/en/events/2008/gprim08/results-round-8) [7](/en/events/2008/gprim08/results-round-7) [6](/en/events/2008/gprim08/results-round-6) [5](/en/events/2008/gprim08/results-round-5) [4](/en/events/2008/gprim08/results-round-4) [3](/en/events/2008/gprim08/results-round-3) [2](/en/events/2008/gprim08/results-round-2) [1](/en/events/2008/gprim08/results-round-1)
 
 Standings
 
-[15](/it/events/2008/gprim08/standings-round-15) [14](/it/events/2008/gprim08/standings-round-14) [13](/it/events/2008/gprim08/standings-round-13) [12](/it/events/2008/gprim08/standings-round-12) [11](/it/events/2008/gprim08/standings-round-11) [10](/it/events/2008/gprim08/standings-round-10)
+[15](/en/events/2008/gprim08/standings-round-15) [14](/en/events/2008/gprim08/standings-round-14) [13](/en/events/2008/gprim08/standings-round-13) [12](/en/events/2008/gprim08/standings-round-12) [11](/en/events/2008/gprim08/standings-round-11) [10](/en/events/2008/gprim08/standings-round-10)
 
-[9](/it/events/2008/gprim08/standings-round-9) [8](/it/events/2008/gprim08/standings-round-8) [7](https://web.archive.org/web/20220808185906/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round7-2008-09-13) [6](/it/events/2008/gprim08/standings-round-6) [5](/it/events/2008/gprim08/standings-round-5) [4](/it/events/2008/gprim08/standings-round-4) [3](/it/events/2008/gprim08/standings-round-3) [2](/it/events/2008/gprim08/standings-round-2) [1](/it/events/2008/gprim08/standings-round-1)
+[9](/en/events/2008/gprim08/standings-round-9) [8](/en/events/2008/gprim08/standings-round-8) [7](https://web.archive.org/web/20220808185906/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round7-2008-09-13) [6](/en/events/2008/gprim08/standings-round-6) [5](/en/events/2008/gprim08/standings-round-5) [4](/en/events/2008/gprim08/standings-round-4) [3](/en/events/2008/gprim08/standings-round-3) [2](/en/events/2008/gprim08/standings-round-2) [1](/en/events/2008/gprim08/standings-round-1)
 
 ## Info: Day One Undefeated Decklists
 

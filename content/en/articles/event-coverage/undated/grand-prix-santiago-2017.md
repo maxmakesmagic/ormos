@@ -814,25 +814,25 @@ Niels Noorlander
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/it/events/2017/gpsan17/final-standings)
+[FINAL STANDINGS](/en/events/2017/gpsan17/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/pt/events/2017/gpsan17/round-1-pairings)  [2](/es/events/2017/gpsan17/round-2-pairings)  [3](/es/events/2017/gpsan17/round-3-pairings)  [4](/es/events/2017/gpsan17/round-4-pairings)  [5](/es/events/2017/gpsan17/round-5-pairings)  [6](/es/events/2017/gpsan17/round-6-pairings)  [7](/pt/events/2017/gpsan17/round-7-pairings)  [8](/pt/events/2017/gpsan17/round-8-pairings)  [9](/pt/events/2017/gpsan17/round-9-pairings) 
+DAY ONE:   [1](/en/events/2017/gpsan17/round-1-pairings)  [2](/en/events/2017/gpsan17/round-2-pairings)  [3](/en/events/2017/gpsan17/round-3-pairings)  [4](/en/events/2017/gpsan17/round-4-pairings)  [5](/en/events/2017/gpsan17/round-5-pairings)  [6](/en/events/2017/gpsan17/round-6-pairings)  [7](/en/events/2017/gpsan17/round-7-pairings)  [8](/en/events/2017/gpsan17/round-8-pairings)  [9](/en/events/2017/gpsan17/round-9-pairings) 
 
-DAY TWO:   [10](/es/events/2017/gpsan17/round-10-pairings)  [11](/es/events/2017/gpsan17/round-11-pairings)  [12](/es/events/2017/gpsan17/round-12-pairings)  [13](/es/events/2017/gpsan17/round-13-pairings)  [14](/es/events/2017/gpsan17/round-14-pairings)  [15](/es/events/2017/gpsan17/round-15-pairings) 
+DAY TWO:   [10](/en/events/2017/gpsan17/round-10-pairings)  [11](/en/events/2017/gpsan17/round-11-pairings)  [12](/en/events/2017/gpsan17/round-12-pairings)  [13](/en/events/2017/gpsan17/round-13-pairings)  [14](/en/events/2017/gpsan17/round-14-pairings)  [15](/en/events/2017/gpsan17/round-15-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](/es/events/2017/gpsan17/round-1-results)  [2](/es/events/2017/gpsan17/round-2-results)  [3](/es/events/2017/gpsan17/round-3-results)  [4](/es/events/2017/gpsan17/round-4-results)  [5](/es/events/2017/gpsan17/round-5-results)  [6](/es/events/2017/gpsan17/round-6-results)  [7](/es/events/2017/gpsan17/round-7-results)  [8](/es/events/2017/gpsan17/round-8-results)  [9](/es/events/2017/gpsan17/round-9-results) 
+DAY ONE:   [1](/en/events/2017/gpsan17/round-1-results)  [2](/en/events/2017/gpsan17/round-2-results)  [3](/en/events/2017/gpsan17/round-3-results)  [4](/en/events/2017/gpsan17/round-4-results)  [5](/en/events/2017/gpsan17/round-5-results)  [6](/en/events/2017/gpsan17/round-6-results)  [7](/en/events/2017/gpsan17/round-7-results)  [8](/en/events/2017/gpsan17/round-8-results)  [9](/en/events/2017/gpsan17/round-9-results) 
 
-DAY TWO:   [10](/es/events/2017/gpsan17/round-10-results)  [11](/es/events/2017/gpsan17/round-11-results)  [12](/es/events/2017/gpsan17/round-12-results)  [13](/es/events/2017/gpsan17/round-13-results)  [14](/es/events/2017/gpsan17/round-14-results)  [15](/es/events/2017/gpsan17/round-15-results) 
+DAY TWO:   [10](/en/events/2017/gpsan17/round-10-results)  [11](/en/events/2017/gpsan17/round-11-results)  [12](/en/events/2017/gpsan17/round-12-results)  [13](/en/events/2017/gpsan17/round-13-results)  [14](/en/events/2017/gpsan17/round-14-results)  [15](/en/events/2017/gpsan17/round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](https://web.archive.org/web/20171030021513/https://magic.wizards.com/en/events/coverage/gpsan17/round-1-standings-2017-05-20)  [2](/es/events/2017/gpsan17/round-2-standings)  [3](/es/events/2017/gpsan17/round-3-standings)  [4](/es/events/2017/gpsan17/round-4-standings)  [5](/es/events/2017/gpsan17/round-5-standings)  [6](/es/events/2017/gpsan17/round-6-standings)  [7](https://web.archive.org/web/20171030091345/https://magic.wizards.com/en/events/coverage/gpsan17/round-7-standings-2017-05-20)  [8](https://web.archive.org/web/20200527225628/https://magic.wizards.com/en/events/coverage/gpsan17/round-8-standings-2017-05-20)  [9](/es/events/2017/gpsan17/round-9-standings) 
+DAY ONE:   [1](https://web.archive.org/web/20171030021513/https://magic.wizards.com/en/events/coverage/gpsan17/round-1-standings-2017-05-20)  [2](/en/events/2017/gpsan17/round-2-standings)  [3](/en/events/2017/gpsan17/round-3-standings)  [4](/en/events/2017/gpsan17/round-4-standings)  [5](/en/events/2017/gpsan17/round-5-standings)  [6](/en/events/2017/gpsan17/round-6-standings)  [7](https://web.archive.org/web/20171030091345/https://magic.wizards.com/en/events/coverage/gpsan17/round-7-standings-2017-05-20)  [8](https://web.archive.org/web/20200527225628/https://magic.wizards.com/en/events/coverage/gpsan17/round-8-standings-2017-05-20)  [9](/en/events/2017/gpsan17/round-9-standings) 
 
 DAY TWO:   [10](https://web.archive.org/web/20171030080927/https://magic.wizards.com/en/events/coverage/gpsan17/round-10-standings-2017-05-21)  [11](https://web.archive.org/web/20171030091011/https://magic.wizards.com/en/events/coverage/gpsan17/round-11-standings-2017-05-21)  [12](https://web.archive.org/web/20170625122438/http://magic.wizards.com/en/events/coverage/gpsan17/round-12-standings-2017-05-21)  [13](https://web.archive.org/web/20171030103146/https://magic.wizards.com/en/events/coverage/gpsan17/round-13-standings-2017-05-21)  [14](https://web.archive.org/web/20170625114550/http://magic.wizards.com/en/events/coverage/gpsan17/round-14-standings-2017-05-21)  [15](https://web.archive.org/web/20171030071344/https://magic.wizards.com/en/events/coverage/gpsan17/round-15-standings-2017-05-21) 
 

@@ -48,7 +48,7 @@ render_recovery: []
 **マジック：ザ・ギャザリング プロツアー・ベネチア予選  
  2003 年 1 月 25-26 日**
 
-[グランプリ広島トライアル日程](/es/events/2002/hiroshima02/grand-prix-hiroshima-trial-schedule)
+[グランプリ広島トライアル日程](/ja/events/2002/hiroshima02/grand-prix-hiroshima-trial-schedule)
 
 **マジック：ザ・ギャザリング** のグランプリ・トーナメント・シリーズは、プロツアー への招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。
 

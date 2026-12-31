@@ -54,13 +54,13 @@ render_recovery:
 ---
 ## Pairings, Results, and Standings
 
-[Final Standings](/nl/events/2020/gpmil18/final-standings)
+[Final Standings](/en/events/2020/gpmil18/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:  [1](/en/events/2020/gpmil18/round-1-pairings)   [2](/en/events/2020/gpmil18/round-2-pairings)   [3](/en/events/2020/gpmil18/round-3-pairings)   [4](/en/events/2020/gpmil18/round-4-pairings)   [5](/de/events/2020/gpmil18/round-5-pairings)   [6](/en/events/2020/gpmil18/round-6-pairings)   [7](/en/events/2020/gpmil18/round-7-pairings)   [8](/en/events/2020/gpmil18/round-8-pairings) 
+DAY ONE:  [1](/en/events/2020/gpmil18/round-1-pairings)   [2](/en/events/2020/gpmil18/round-2-pairings)   [3](/en/events/2020/gpmil18/round-3-pairings)   [4](/en/events/2020/gpmil18/round-4-pairings)   [5](/en/events/2020/gpmil18/round-5-pairings)   [6](/en/events/2020/gpmil18/round-6-pairings)   [7](/en/events/2020/gpmil18/round-7-pairings)   [8](/en/events/2020/gpmil18/round-8-pairings) 
 
 DAY TWO:  [9](/en/events/2020/gpmil18/round-9-pairings)   [10](/en/events/2020/gpmil18/round-10-pairings)   [11](/en/events/2020/gpmil18/round-11-pairings)   [12](/en/events/2020/gpmil18/round-12-pairings)   [13](/en/events/2020/gpmil18/round-13-pairings)   [14](/en/events/2020/gpmil18/round-14-pairings)   [15](/en/events/2020/gpmil18/round-15-pairings) 
 

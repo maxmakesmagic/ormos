@@ -68,7 +68,7 @@ Congratulations to 2006 Champs Triple Crown winners Thomas Evaristo (Delaware), 
 *   [Nova Scotia](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-40)
 *   [Ontario](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-9)
 *   [Prince Edward Island](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-35)
-*   [Quebec](/dan/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited)
+*   [Quebec](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-52)
 *   [Saskatchewan](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-26)
 
 ## United States
@@ -98,7 +98,7 @@ Congratulations to 2006 Champs Triple Crown winners Thomas Evaristo (Delaware), 
 *   [Minnesota](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-20)
 *   [Mississippi](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-43)
 *   [Missouri](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited)
-*   [Montana](/dan/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-2)
+*   [Montana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-2-2)
 *   [Nebraska](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-11)
 *   [Nevada](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-28)
 *   [New Hampshire](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-4)

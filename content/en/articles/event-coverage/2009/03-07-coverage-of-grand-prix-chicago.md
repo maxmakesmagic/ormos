@@ -136,21 +136,21 @@ Find out all weekend long, live from Grand Prix-Chicago!
 
 *   *by Event Coverage Staff*
 
-    [Info](/de/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-day-1-playerlist): Day 1 Player List
+    [Info](/en/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-day-1-playerlist): Day 1 Player List
 
 ## pairings, results, standings
 
 Pairings
 
-[7](https://web.archive.org/web/20220119111948/https://magic.wizards.com/en/articles/archive/event-coverage/2009-grand-prix-chicago-round-7-pairings-2009-03-07) [6](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-6-pairings) [5](/nl/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-round-5-pairings) [4](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-4-pairings) [3](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-3-pairings) [2](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-2-pairings) [1](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-1-pairings) 
+[7](https://web.archive.org/web/20220119111948/https://magic.wizards.com/en/articles/archive/event-coverage/2009-grand-prix-chicago-round-7-pairings-2009-03-07) [6](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-6-pairings) [5](/en/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-round-5-pairings) [4](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-4-pairings) [3](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-3-pairings) [2](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-2-pairings) [1](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-1-pairings) 
 
 Results
 
-[6](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-6-results) [5](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-5-results) [4](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-4-results) [3](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-3-results) [2](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-2-results) [1](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-1-results) 
+[6](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-6-results) [5](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-5-results) [4](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-4-results) [3](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-3-results) [2](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-2-results) [1](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-1-results) 
 
 Standings
 
-[6](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-6-standings) [5](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-5-standings) [4](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-4-standings) [3](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-3-standings) [2](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-2-standings) [1](/nl/events/2009/gpchi09/2009-grand-prix-chicago-round-1-standings) 
+[6](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-6-standings) [5](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-5-standings) [4](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-4-standings) [3](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-3-standings) [2](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-2-standings) [1](/en/events/2009/gpchi09/2009-grand-prix-chicago-round-1-standings) 
 
   
 

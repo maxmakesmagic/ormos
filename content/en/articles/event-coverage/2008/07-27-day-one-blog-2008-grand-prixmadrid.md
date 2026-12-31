@@ -88,7 +88,7 @@ render_recovery:
 
     *by Tobias Henke*
 
-*   [Info](/pt/events/2008/gpmad08/player-list): Player List
+*   [Info](/en/events/2008/gpmad08/player-list): Player List
 
     *by Event Coverage Staff*
 

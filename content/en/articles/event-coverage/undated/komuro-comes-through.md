@@ -135,25 +135,25 @@ Nakano, Yoshitaka: 2-1
 
 ## pairings, results, standings
 
-[Final](/jav/events/2008/gptai08/final-standings)
+[Final](/en/events/2008/gptai08/final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2008/11-27-pairings-round-14) [13](/en/articles/event-coverage/2008/11-27-pairings-round-13) [12](/en/articles/event-coverage/2008/11-27-pairings-round-12) [11](/en/articles/event-coverage/2008/11-27-pairings-round-11) [10](/en/articles/event-coverage/2008/11-27-pairings-round-10) [9](/en/articles/event-coverage/2008/11-27-pairings-round-9)
 
-[8](/jav/events/2008/gptai08/pairings-round-8) [7](/jav/events/2008/gptai08/pairings-round-7) [6](/jav/events/2008/gptai08/pairings-round-6) [5](/jav/events/2008/gptai08/pairings-round-5) [4](/jav/events/2008/gptai08/pairings-round-4) [3](/jav/events/2008/gptai08/pairings-round-3) [2](/jav/events/2008/gptai08/pairings-round-2) [1](/jav/events/2008/gptai08/pairings-round-1)
+[8](/en/events/2008/gptai08/pairings-round-8) [7](/en/events/2008/gptai08/pairings-round-7) [6](/en/events/2008/gptai08/pairings-round-6) [5](/en/events/2008/gptai08/pairings-round-5) [4](/en/events/2008/gptai08/pairings-round-4) [3](/en/events/2008/gptai08/pairings-round-3) [2](/en/events/2008/gptai08/pairings-round-2) [1](/en/events/2008/gptai08/pairings-round-1)
 
 Results
 
 [14](/en/articles/event-coverage/2008/11-27-results-round-14) [13](/en/articles/event-coverage/2008/11-27-results-round-13) [12](/en/articles/event-coverage/2008/11-27-results-round-12) [11](/en/articles/event-coverage/2008/11-27-results-round-11) [10](/en/articles/event-coverage/2008/11-27-results-round-10) [9](/en/articles/event-coverage/2008/11-27-results-round-9)
 
-[8](/jav/events/2008/gptai08/results-round-8) [7](/jav/events/2008/gptai08/results-round-7) [6](/jav/events/2008/gptai08/results-round-6) [5](/jav/events/2008/gptai08/results-round-5) [4](/jav/events/2008/gptai08/results-round-4) [3](/jav/events/2008/gptai08/results-round-3) [2](/jav/events/2008/gptai08/results-round-2) [1](/jav/events/2008/gptai08/results-round-1)
+[8](/en/events/2008/gptai08/results-round-8) [7](/en/events/2008/gptai08/results-round-7) [6](/en/events/2008/gptai08/results-round-6) [5](/en/events/2008/gptai08/results-round-5) [4](/en/events/2008/gptai08/results-round-4) [3](/en/events/2008/gptai08/results-round-3) [2](/en/events/2008/gptai08/results-round-2) [1](/en/events/2008/gptai08/results-round-1)
 
 Standings
 
-[14](/jav/events/2008/gptai08/standings-round-14) [13](/jav/events/2008/gptai08/standings-round-13) [12](/jav/events/2008/gptai08/standings-round-12) [11](/jav/events/2008/gptai08/standings-round-11) [10](/jav/events/2008/gptai08/standings-round-10) [9](/jav/events/2008/gptai08/standings-round-9)
+[14](/en/events/2008/gptai08/standings-round-14) [13](/en/events/2008/gptai08/standings-round-13) [12](/en/events/2008/gptai08/standings-round-12) [11](/en/events/2008/gptai08/standings-round-11) [10](/en/events/2008/gptai08/standings-round-10) [9](/en/events/2008/gptai08/standings-round-9)
 
-[8](/jav/events/2008/gptai08/standings-round-8) [7](/jav/events/2008/gptai08/standings-round-7) [6](/jav/events/2008/gptai08/standings-round-6) [5](/jav/events/2008/gptai08/standings-round-5) [4](/jav/events/2008/gptai08/standings-round-4) [3](/jav/events/2008/gptai08/standings-round-3) [2](/jav/events/2008/gptai08/standings-round-2) [1](/jav/events/2008/gptai08/standings-round-1)
+[8](/en/events/2008/gptai08/standings-round-8) [7](/en/events/2008/gptai08/standings-round-7) [6](/en/events/2008/gptai08/standings-round-6) [5](/en/events/2008/gptai08/standings-round-5) [4](/en/events/2008/gptai08/standings-round-4) [3](/en/events/2008/gptai08/standings-round-3) [2](/en/events/2008/gptai08/standings-round-2) [1](/en/events/2008/gptai08/standings-round-1)
 
   
 

@@ -107,7 +107,7 @@ Kurihara, Shingou, 2-1
 
     *by André Coimbra*
 
-*   [Info](/dan/articles/event-coverage/2007/10-28-top-8-decks): Top 8 Decks
+*   [Info](/en/articles/event-coverage/2007/10-28-top-8-decks): Top 8 Decks
 
     *by Event Coverage Staff*
 
@@ -123,7 +123,7 @@ Kurihara, Shingou, 2-1
 
     *by Ray "blisterguy" Walkinshaw*
 
-*   [Info](/jav/articles/event-coverage/2007/10-27-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2007/10-27-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -137,25 +137,25 @@ Kurihara, Shingou, 2-1
 
 ## pairings, results, standings
 
-[Final](/jav/articles/event-coverage/2007/10-28-final-standings)
+[Final](/en/articles/event-coverage/2007/10-28-final-standings)
 
 Pairings
 
 [14](/en/articles/event-coverage/2007/10-28-round-14-pairings) [13](/en/articles/event-coverage/2007/10-28-round-13-pairings) [12](/en/articles/event-coverage/2007/10-28-round-12-pairings) [11](/en/articles/event-coverage/2007/10-28-round-11-pairings) [10](/en/articles/event-coverage/2007/10-28-round-10-pairings) [9](/en/articles/event-coverage/2007/10-28-round-9-pairings)
 
-[8](/jav/articles/event-coverage/2007/10-27-round-8-pairings) [7](/jav/articles/event-coverage/2007/10-27-round-7-pairings) [6](/jav/articles/event-coverage/2007/10-27-round-6-pairings) [5](/jav/articles/event-coverage/2007/10-27-round-5-pairings) [4](/jav/articles/event-coverage/2007/10-27-round-4-pairings) [3](/jav/articles/event-coverage/2007/10-27-round-3-pairings) [2](/jav/articles/event-coverage/2007/10-27-round-2-pairings) [1](/jav/articles/event-coverage/2007/10-27-round-1-pairings)
+[8](/en/articles/event-coverage/2007/10-27-round-8-pairings) [7](/en/articles/event-coverage/2007/10-27-round-7-pairings) [6](/en/articles/event-coverage/2007/10-27-round-6-pairings) [5](/en/articles/event-coverage/2007/10-27-round-5-pairings) [4](/en/articles/event-coverage/2007/10-27-round-4-pairings) [3](/en/articles/event-coverage/2007/10-27-round-3-pairings) [2](/en/articles/event-coverage/2007/10-27-round-2-pairings) [1](/en/articles/event-coverage/2007/10-27-round-1-pairings)
 
 Results
 
 [14](/en/articles/event-coverage/2007/10-28-round-14-results) [13](/en/articles/event-coverage/2007/10-28-round-13-results) [12](/en/articles/event-coverage/2007/10-28-round-12-results) [11](/en/articles/event-coverage/2007/10-28-round-11-results) [10](/en/articles/event-coverage/2007/10-28-round-10-results) [9](/en/articles/event-coverage/2007/10-28-round-9-results)
 
-[8](/jav/articles/event-coverage/2007/10-27-round-8-results) [7](/jav/articles/event-coverage/2007/10-27-round-7-results) [6](/jav/articles/event-coverage/2007/10-27-round-6-results) [5](/jav/articles/event-coverage/2007/10-27-round-5-results) [4](/jav/articles/event-coverage/2007/10-27-round-4-results) [3](/jav/articles/event-coverage/2007/10-27-round-3-results) [2](/jav/articles/event-coverage/2007/10-27-round-2-results) [1](/jav/articles/event-coverage/2007/10-27-round-1-results)
+[8](/en/articles/event-coverage/2007/10-27-round-8-results) [7](/en/articles/event-coverage/2007/10-27-round-7-results) [6](/en/articles/event-coverage/2007/10-27-round-6-results) [5](/en/articles/event-coverage/2007/10-27-round-5-results) [4](/en/articles/event-coverage/2007/10-27-round-4-results) [3](/en/articles/event-coverage/2007/10-27-round-3-results) [2](/en/articles/event-coverage/2007/10-27-round-2-results) [1](/en/articles/event-coverage/2007/10-27-round-1-results)
 
 Standings
 
-[14](/jav/articles/event-coverage/2007/10-28-round-14-standings) [13](/jav/articles/event-coverage/2007/10-28-round-13-standings) [12](/jav/articles/event-coverage/2007/10-28-round-12-standings) [11](/jav/articles/event-coverage/2007/10-28-round-11-standings) [10](/jav/articles/event-coverage/2007/10-28-round-10-standings) [9](/jav/articles/event-coverage/2007/10-28-round-9-standings)
+[14](/en/articles/event-coverage/2007/10-28-round-14-standings) [13](/en/articles/event-coverage/2007/10-28-round-13-standings) [12](/en/articles/event-coverage/2007/10-28-round-12-standings) [11](/en/articles/event-coverage/2007/10-28-round-11-standings) [10](/en/articles/event-coverage/2007/10-28-round-10-standings) [9](/en/articles/event-coverage/2007/10-28-round-9-standings)
 
-[8](/jav/articles/event-coverage/2007/10-27-round-8-standings) [7](/jav/articles/event-coverage/2007/10-27-round-7-standings) [6](/jav/articles/event-coverage/2007/10-27-round-6-standings) [5](/jav/articles/event-coverage/2007/10-27-round-5-standings) [4](/jav/articles/event-coverage/2007/10-27-round-4-standings) [3](/jav/articles/event-coverage/2007/10-27-round-3-standings) [2](/jav/articles/event-coverage/2007/10-27-round-2-standings) [1](/jav/articles/event-coverage/2007/10-27-round-1-standings)
+[8](/en/articles/event-coverage/2007/10-27-round-8-standings) [7](/en/articles/event-coverage/2007/10-27-round-7-standings) [6](/en/articles/event-coverage/2007/10-27-round-6-standings) [5](/en/articles/event-coverage/2007/10-27-round-5-standings) [4](/en/articles/event-coverage/2007/10-27-round-4-standings) [3](/en/articles/event-coverage/2007/10-27-round-3-standings) [2](/en/articles/event-coverage/2007/10-27-round-2-standings) [1](/en/articles/event-coverage/2007/10-27-round-1-standings)
 
 <table><tbody><tr><td><b>BLOG</b></td>&#10;		</tr></tbody></table>
 

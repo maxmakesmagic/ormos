@@ -82,7 +82,7 @@ Manila, the Pearl of the Orient opens its arms to welcome us this weekend, as th
 
     *by Noel Neo*
 
-*   [Info](/es/articles/event-coverage/2008/08-29-round-2-playerlist): Round 2 Playerlist
+*   [Info](/en/articles/event-coverage/2008/08-29-round-2-playerlist): Round 2 Playerlist
 
     *by Event Coverage Staff*
 
@@ -110,15 +110,15 @@ Manila, the Pearl of the Orient opens its arms to welcome us this weekend, as th
 
 Pairings
 
-[6](/it/articles/event-coverage/2008/08-29-pairings-round-6) [5](/es/events/2008/gpman08/pairings-round-5) [4](/es/events/2008/gpman08/pairings-round-4) [3](/es/events/2008/gpman08/pairings-round-3) [2](/it/articles/event-coverage/2008/08-29-round-2-pairings) [1](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2008-08-29) 
+[6](/en/articles/event-coverage/2008/08-29-pairings-round-6) [5](/en/events/2008/gpman08/pairings-round-5) [4](/en/events/2008/gpman08/pairings-round-4) [3](/en/events/2008/gpman08/pairings-round-3) [2](/en/articles/event-coverage/2008/08-29-round-2-pairings) [1](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2008-08-29) 
 
 Results
 
-[5](/es/events/2008/gpman08/results-round-5) [4](/es/events/2008/gpman08/results-round-4) [3](/it/articles/event-coverage/2008/08-29-results-round-3) [2](/it/articles/event-coverage/2008/08-29-results-round-2) [1](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-1-2008-08-29-0) 
+[5](/en/events/2008/gpman08/results-round-5) [4](/en/events/2008/gpman08/results-round-4) [3](/en/articles/event-coverage/2008/08-29-results-round-3) [2](/en/articles/event-coverage/2008/08-29-results-round-2) [1](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-1-2008-08-29-0) 
 
 Standings
 
-[5](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-5-2008-08-29-0) [4](/es/events/2008/gpman08/standings-round-4) [3](/es/events/2008/gpman08/standings-round-3) [2](/es/events/2008/gpman08/standings-round-2) [1](/es/events/2008/gpman08/standings-round-1) 
+[5](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-5-2008-08-29-0) [4](/en/events/2008/gpman08/standings-round-4) [3](/en/events/2008/gpman08/standings-round-3) [2](/en/events/2008/gpman08/standings-round-2) [1](/en/events/2008/gpman08/standings-round-1) 
 
   
 

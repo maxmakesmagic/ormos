@@ -223,7 +223,7 @@ Aaron Brackmann, 3-0
 
     *by Tim Willoughby*
 
-*   [Round 13](/it/articles/event-coverage/2006/05-06-round-13-pods): Pods
+*   [Round 13](/en/articles/event-coverage/2006/05-06-round-13-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -265,7 +265,7 @@ Aaron Brackmann, 3-0
 
     *by Ted Knutson*
 
-*   [Round 10](/it/articles/event-coverage/2006/05-06-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2006/05-06-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -291,7 +291,7 @@ Aaron Brackmann, 3-0
 
     *by Ted Knutson and Tim Willoughby*
 
-*   [Round 7](/it/articles/event-coverage/2006/05-05-round-7-pods): Pods
+*   [Round 7](/en/articles/event-coverage/2006/05-05-round-7-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -341,7 +341,7 @@ Aaron Brackmann, 3-0
 
     *by Tim Willoughby*
 
-*   [Round 4](/it/articles/event-coverage/2006/05-05-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2006/05-05-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -361,7 +361,7 @@ Aaron Brackmann, 3-0
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2006/05-05-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/05-05-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -379,22 +379,22 @@ Aaron Brackmann, 3-0
 
 ## pairings, results, standings
 
-[Final](/it/articles/event-coverage/2006/05-07-final-standings)
+[Final](/en/articles/event-coverage/2006/05-07-final-standings)
 
 Pairings
 
-[15](/en/articles/event-coverage/2006/05-06-round-15-pairings) [14](/it/articles/event-coverage/2006/05-06-round-14-pairings) [13](/en/articles/event-coverage/2006/05-06-round-13-pairings) [12](/en/articles/event-coverage/2006/05-06-round-12-pairings) [11](/en/articles/event-coverage/2006/05-06-round-11-pairings) [10](/en/articles/event-coverage/2006/05-06-round-10-pairings) [9](/en/articles/event-coverage/2006/05-06-round-9-pairings) [8](https://web.archive.org/web/20220519114707/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2006-05-06)
+[15](/en/articles/event-coverage/2006/05-06-round-15-pairings) [14](/en/articles/event-coverage/2006/05-06-round-14-pairings) [13](/en/articles/event-coverage/2006/05-06-round-13-pairings) [12](/en/articles/event-coverage/2006/05-06-round-12-pairings) [11](/en/articles/event-coverage/2006/05-06-round-11-pairings) [10](/en/articles/event-coverage/2006/05-06-round-10-pairings) [9](/en/articles/event-coverage/2006/05-06-round-9-pairings) [8](https://web.archive.org/web/20220519114707/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2006-05-06)
 
-[7](https://web.archive.org/web/20220516051449/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-05-05) [6](/it/articles/event-coverage/2006/05-05-round-6-pairings) [5](/it/articles/event-coverage/2006/05-05-round-5-pairings) [4](/it/articles/event-coverage/2006/05-05-round-4-pairings) [3](/it/articles/event-coverage/2006/05-05-round-3-pairings) [2](/it/articles/event-coverage/2006/05-05-round-2-pairings) [1](/it/articles/event-coverage/2006/05-05-round-1-pairings)
+[7](https://web.archive.org/web/20220516051449/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-05-05) [6](/en/articles/event-coverage/2006/05-05-round-6-pairings) [5](/en/articles/event-coverage/2006/05-05-round-5-pairings) [4](/en/articles/event-coverage/2006/05-05-round-4-pairings) [3](/en/articles/event-coverage/2006/05-05-round-3-pairings) [2](/en/articles/event-coverage/2006/05-05-round-2-pairings) [1](/en/articles/event-coverage/2006/05-05-round-1-pairings)
 
 Results
 
-[15](https://web.archive.org/web/20220517021718/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-results-2006-05-06) [14](/it/articles/event-coverage/2006/05-06-round-14-results) [13](https://web.archive.org/web/20220518043348/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2006-05-06) [12](https://web.archive.org/web/20220521232926/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2006-05-06) [11](https://web.archive.org/web/20220524132139/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2006-05-06) [10](/en/articles/event-coverage/2006/05-06-round-10-results) [9](/en/articles/event-coverage/2006/05-06-round-9-results) [8](/en/articles/event-coverage/2006/05-06-round-8-results)
+[15](https://web.archive.org/web/20220517021718/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-results-2006-05-06) [14](/en/articles/event-coverage/2006/05-06-round-14-results) [13](https://web.archive.org/web/20220518043348/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2006-05-06) [12](https://web.archive.org/web/20220521232926/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2006-05-06) [11](https://web.archive.org/web/20220524132139/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2006-05-06) [10](/en/articles/event-coverage/2006/05-06-round-10-results) [9](/en/articles/event-coverage/2006/05-06-round-9-results) [8](/en/articles/event-coverage/2006/05-06-round-8-results)
 
-[7](https://web.archive.org/web/20220524070322/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2006-05-05) [6](/it/articles/event-coverage/2006/05-05-round-6-results) [5](/it/articles/event-coverage/2006/05-05-round-5-results) [4](/it/articles/event-coverage/2006/05-05-round-4-results) [3](/it/articles/event-coverage/2006/05-05-round-3-results) [2](/it/articles/event-coverage/2006/05-05-round-2-results) [1](/it/articles/event-coverage/2006/05-05-round-1-results)
+[7](https://web.archive.org/web/20220524070322/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2006-05-05) [6](/en/articles/event-coverage/2006/05-05-round-6-results) [5](/en/articles/event-coverage/2006/05-05-round-5-results) [4](/en/articles/event-coverage/2006/05-05-round-4-results) [3](/en/articles/event-coverage/2006/05-05-round-3-results) [2](/en/articles/event-coverage/2006/05-05-round-2-results) [1](/en/articles/event-coverage/2006/05-05-round-1-results)
 
 Standings
 
-[15](/it/articles/event-coverage/2006/05-06-round-15-standings) [14](/it/articles/event-coverage/2006/05-06-round-14-standings) [13](/it/articles/event-coverage/2006/05-06-round-13-standings) [12](/it/articles/event-coverage/2006/05-06-round-12-standings) [11](/it/articles/event-coverage/2006/05-06-round-11-standings) [10](/it/articles/event-coverage/2006/05-06-round-10-standings) [9](/it/articles/event-coverage/2006/05-06-round-9-standings) [8](/it/articles/event-coverage/2006/05-06-round-8-standings)
+[15](/en/articles/event-coverage/2006/05-06-round-15-standings) [14](/en/articles/event-coverage/2006/05-06-round-14-standings) [13](/en/articles/event-coverage/2006/05-06-round-13-standings) [12](/en/articles/event-coverage/2006/05-06-round-12-standings) [11](/en/articles/event-coverage/2006/05-06-round-11-standings) [10](/en/articles/event-coverage/2006/05-06-round-10-standings) [9](/en/articles/event-coverage/2006/05-06-round-9-standings) [8](/en/articles/event-coverage/2006/05-06-round-8-standings)
 
-[7](/it/articles/event-coverage/2006/05-05-round-7-standings) [6](/it/articles/event-coverage/2006/05-05-round-6-standings) [5](/it/articles/event-coverage/2006/05-05-round-5-standings) [4](/it/articles/event-coverage/2006/05-05-round-4-standings) [3](/it/articles/event-coverage/2006/05-05-round-3-standings) [2](/it/articles/event-coverage/2006/05-05-round-2-standings) [1](/it/articles/event-coverage/2006/05-05-round-1-standings)
+[7](/en/articles/event-coverage/2006/05-05-round-7-standings) [6](/en/articles/event-coverage/2006/05-05-round-6-standings) [5](/en/articles/event-coverage/2006/05-05-round-5-standings) [4](/en/articles/event-coverage/2006/05-05-round-4-standings) [3](/en/articles/event-coverage/2006/05-05-round-3-standings) [2](/en/articles/event-coverage/2006/05-05-round-2-standings) [1](/en/articles/event-coverage/2006/05-05-round-1-standings)

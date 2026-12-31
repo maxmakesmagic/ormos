@@ -135,7 +135,7 @@ Gabriel Tsang, 2-0
 
     *by Josh Bennett*
 
-*   [Player List](/nl/articles/event-coverage/2002/09-07-2002-grand-prix-cleveland-player-list)
+*   [Player List](/en/articles/event-coverage/2002/09-07-2002-grand-prix-cleveland-player-list)
 
     *by Sideboard Staff*
 
@@ -275,14 +275,14 @@ PAIRINGS
 *   [Round 11](/en/articles/event-coverage/2002/09-08-round-11-pairings)
 *   [Round 10](/en/articles/event-coverage/2002/09-08-round-10-pairings)
 *   [Round 9](/en/articles/event-coverage/2002/09-08-round-9-pairings)
-*   [Round 8](/nob/articles/event-coverage/2002/09-07-round-8-pairings)
+*   [Round 8](/en/articles/event-coverage/2002/09-07-round-8-pairings)
 *   [Round 7](/en/articles/event-coverage/2002/09-07-round-7-pairings)
 *   [Round 6](https://web.archive.org/web/20220811144750/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2002-09-07)
 *   [Round 5](/en/articles/event-coverage/2002/09-07-round-5-pairings)
 *   [Round 4](/en/articles/event-coverage/2002/09-07-round-4-pairings)
-*   [Round 3](/nl/articles/event-coverage/2002/09-07-round-3-pairings)
+*   [Round 3](/en/articles/event-coverage/2002/09-07-round-3-pairings)
 *   [Round 2](/en/articles/event-coverage/2002/09-07-round-2-pairings)
-*   [Round 1](/nl/articles/event-coverage/2002/09-07-round-1-pairings)
+*   [Round 1](/en/articles/event-coverage/2002/09-07-round-1-pairings)
 
 RESULTS
 
@@ -292,14 +292,14 @@ RESULTS
 *   [Round 11](/en/articles/event-coverage/2002/09-08-round-11-results)
 *   [Round 10](/en/articles/event-coverage/2002/09-08-round-10-results)
 *   [Round 9](/en/articles/event-coverage/2002/09-08-round-9-results)
-*   [Round 8](/nob/articles/event-coverage/2002/09-07-round-8-results)
+*   [Round 8](/en/articles/event-coverage/2002/09-07-round-8-results)
 *   [Round 7](/en/articles/event-coverage/2002/09-07-round-7-results)
 *   [Round 6](/en/articles/event-coverage/2002/09-07-round-6-results)
 *   [Round 5](/en/articles/event-coverage/2002/09-07-round-5-results)
-*   [Round 4](/nl/articles/event-coverage/2002/09-07-round-4-results)
-*   [Round 3](/nl/articles/event-coverage/2002/09-07-round-3-results)
-*   [Round 2](/nl/articles/event-coverage/2002/09-07-round-2-results)
-*   [Round 1](/nl/articles/event-coverage/2002/09-07-round-1-results)
+*   [Round 4](/en/articles/event-coverage/2002/09-07-round-4-results)
+*   [Round 3](/en/articles/event-coverage/2002/09-07-round-3-results)
+*   [Round 2](/en/articles/event-coverage/2002/09-07-round-2-results)
+*   [Round 1](/en/articles/event-coverage/2002/09-07-round-1-results)
 
 STANDINGS
 

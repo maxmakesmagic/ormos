@@ -53,7 +53,7 @@ render_recovery:
 
 Ben Rubin has won the 2000 Chicago Masters Series, defeating Jon Finkel and getting some revenge for losing to Finkel in the finals of the Magic Invitational two weeks ago. Rubin takes home $25,000.
 
-Follow the Masters on the [brackets](/de/articles/event-coverage/undated/masters-brackets) or go straight to the [Final Standings](/en/articles/event-coverage/undated/final-standings-by-score-11)!
+Follow the Masters on the [brackets](/en/articles/event-coverage/undated/masters-brackets) or go straight to the [Final Standings](/en/articles/event-coverage/undated/final-standings-by-score-11)!
 
 *[Coverage of Pro Tour Chicago](/en/articles/event-coverage/undated/2000-pro-tour-chicago-coverage-2)*
 
@@ -94,7 +94,7 @@ Follow the Masters on the [brackets](/de/articles/event-coverage/undated/masters
 *   [Second Draft Decks](https://web.archive.org/web/20170802113417/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-chicago-masters-second-draft-decklists-2015-10-13)
 *   [First Draft Decks](https://web.archive.org/web/20170802113417/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-chicago-masters-first-draft-decklists-2015-10-13)
 *   [Preview](https://web.archive.org/web/20170802113417/http://magic.wizards.com/en/articles/archive/event-coverage/chicago-masters-previe-2015-10-13)
-*   [Brackets](/de/articles/event-coverage/undated/masters-brackets)
+*   [Brackets](/en/articles/event-coverage/undated/masters-brackets)
 *   [Fact Sheet](https://web.archive.org/web/20170802113417/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-chicago-masters-series-2015-10-13)
 
 ## Pairings, results, standing

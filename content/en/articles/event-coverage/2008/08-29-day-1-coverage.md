@@ -97,7 +97,7 @@ Day one has come to a close here at Grand Prix Manila, with 640 players being cu
 
     *by Noel Neo*
 
-*   [Info](/es/events/2008/gpman08/round-2-playerlist): Round 2 Playerlist
+*   [Info](/en/events/2008/gpman08/round-2-playerlist): Round 2 Playerlist
 
     *by Event Coverage Staff*
 

@@ -90,15 +90,15 @@ If you're a fan of deck lists (and we're guessing you are, since you clicked on 
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101216000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Philadelphia, Pennsylvania](/nob/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Philadelphia, Pennsylvania](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-4)
     *   [Providence, Rhode Island](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
     *   [Villa Park, Illinois](https://web.archive.org/web/20101216000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/paris11ptq/1204villapark)
     *   [Charleston, Massachusetts](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-3)
-    *   [Denver, Colorado](/dan/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [New York City, New York](/cat/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Denver, Colorado](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-5)
+    *   [New York City, New York](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-6)
     *   [Roswell, Georgia](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
-    *   [Roanoke, Virginia](/dan/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2)
-    *   [Wichita, Kansas](/fr/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists)
+    *   [Roanoke, Virginia](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-2-2)
+    *   [Wichita, Kansas](/en/articles/event-coverage/2010/12-15-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-7)
 
 *   **Standard on Magic Online**
     *   [12/7/2010 (Event #1836855)](https://web.archive.org/web/20101216000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1836855)

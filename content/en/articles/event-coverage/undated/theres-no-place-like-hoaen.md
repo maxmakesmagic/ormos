@@ -189,7 +189,7 @@ Elspeth Bracket
 
 Pairings
 
-[9](/en/events/2011/gpmon11/grand-prix-montreal-round-9-elspeth-pairings) [8](/en/events/2011/gpmon11/grand-prix-montreal-round-8-elspeth-pairings) [7](/en/events/2011/gpmon11/grand-prix-montreal-round-7-elspeth-pairings) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-elspeth-pairings) [5](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-5-elspeth-pairings) [4](/it/events/2011/gpmon11/grand-prix-montreal-round-4-elspeth-pairings) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-elspeth-pairings) [2](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-2-elspeth-pairings) [1](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-1-elspeth-pairings)
+[9](/en/events/2011/gpmon11/grand-prix-montreal-round-9-elspeth-pairings) [8](/en/events/2011/gpmon11/grand-prix-montreal-round-8-elspeth-pairings) [7](/en/events/2011/gpmon11/grand-prix-montreal-round-7-elspeth-pairings) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-elspeth-pairings) [5](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-5-elspeth-pairings) [4](/en/events/2011/gpmon11/grand-prix-montreal-round-4-elspeth-pairings) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-elspeth-pairings) [2](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-2-elspeth-pairings) [1](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-1-elspeth-pairings)
 
 Results
 
@@ -197,17 +197,17 @@ Results
 
 Standings
 
-[9](/it/events/2011/gpmon11/grand-prix-montreal-round-9-elspeth-standings) [8](/it/events/2011/gpmon11/grand-prix-montreal-round-8-elspeth-standings) [7](/it/events/2011/gpmon11/grand-prix-montreal-round-7-elspeth-standings) [6](/it/events/2011/gpmon11/grand-prix-montreal-round-6-elspeth-standings) [5](/it/events/2011/gpmon11/grand-prix-montreal-round-5-elspeth-standings) [4](/it/events/2011/gpmon11/grand-prix-montreal-round-4-elspeth-standings) [3](/it/events/2011/gpmon11/grand-prix-montreal-round-3-elspeth-standings) [2](/it/events/2011/gpmon11/grand-prix-montreal-round-2-elspeth-standings) [1](/it/events/2011/gpmon11/grand-prix-montreal-round-1-elspeth-standings)
+[9](/en/events/2011/gpmon11/grand-prix-montreal-round-9-elspeth-standings) [8](/en/events/2011/gpmon11/grand-prix-montreal-round-8-elspeth-standings) [7](/en/events/2011/gpmon11/grand-prix-montreal-round-7-elspeth-standings) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-elspeth-standings) [5](/en/events/2011/gpmon11/grand-prix-montreal-round-5-elspeth-standings) [4](/en/events/2011/gpmon11/grand-prix-montreal-round-4-elspeth-standings) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-elspeth-standings) [2](/en/events/2011/gpmon11/grand-prix-montreal-round-2-elspeth-standings) [1](/en/events/2011/gpmon11/grand-prix-montreal-round-1-elspeth-standings)
 
 Sorin Bracket
 
 Pairings
 
-[9](/fr/articles/event-coverage/2011/09-17-grand-prix-montreal-round-9-sorin-pairings) [8](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-8-sorin-pairings) [7](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-7-sorin-pairings) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-sorin-pairings) [5](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-5-sorin-pairings) [4](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-4-sorin-pairings) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-sorin-pairings) [2](/en/events/2011/gpmon11/grand-prix-montreal-round-2-sorin-pairings) [1](/en/events/2011/gpmon11/grand-prix-montreal-round-1-sorin-pairings)
+[9](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-9-sorin-pairings) [8](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-8-sorin-pairings) [7](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-7-sorin-pairings) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-sorin-pairings) [5](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-5-sorin-pairings) [4](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-4-sorin-pairings) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-sorin-pairings) [2](/en/events/2011/gpmon11/grand-prix-montreal-round-2-sorin-pairings) [1](/en/events/2011/gpmon11/grand-prix-montreal-round-1-sorin-pairings)
 
 Results
 
-[9](/nob/events/2011/gpmon11/grand-prix-montreal-round-9-sorin-results) [8](/en/events/2011/gpmon11/grand-prix-montreal-round-8-sorin-results) [7](/en/events/2011/gpmon11/grand-prix-montreal-round-7-sorin-results) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-sorin-results) [5](/en/events/2011/gpmon11/grand-prix-montreal-round-5-sorin-results) [4](/en/events/2011/gpmon11/grand-prix-montreal-round-4-sorin-results) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-sorin-results) [2](/en/events/2011/gpmon11/grand-prix-montreal-round-2-sorin-results) [1](/en/events/2011/gpmon11/grand-prix-montreal-round-1-sorin-results)
+[9](/en/events/2011/gpmon11/grand-prix-montreal-round-9-sorin-results) [8](/en/events/2011/gpmon11/grand-prix-montreal-round-8-sorin-results) [7](/en/events/2011/gpmon11/grand-prix-montreal-round-7-sorin-results) [6](/en/events/2011/gpmon11/grand-prix-montreal-round-6-sorin-results) [5](/en/events/2011/gpmon11/grand-prix-montreal-round-5-sorin-results) [4](/en/events/2011/gpmon11/grand-prix-montreal-round-4-sorin-results) [3](/en/events/2011/gpmon11/grand-prix-montreal-round-3-sorin-results) [2](/en/events/2011/gpmon11/grand-prix-montreal-round-2-sorin-results) [1](/en/events/2011/gpmon11/grand-prix-montreal-round-1-sorin-results)
 
 Standings
 

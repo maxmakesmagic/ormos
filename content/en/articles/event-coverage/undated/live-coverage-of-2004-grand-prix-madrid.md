@@ -49,7 +49,7 @@ The biggest Grand Prix ever has a fitting ending. What began with a record atten
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Kai Budde</b> (DEU)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>Bernardo Da Costa Cabral</b> (BEL)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>Dirk Hein</b> (DEU)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Raphael Levy</b> (FRA)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>Thomas Gundersen</b> (NOR)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>Aniol Alcaraz</b> (ESP)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>Jaime Marrero</b> (ESP)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>Tommi Lindgren</b> (CHE)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](/es/articles/event-coverage/2004/02-22-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/02-22-final-standings) for complete final standings)
 
 Bernardo Cabral had the feared [Oblivion Stone](https://web.archive.org/web/20201022212959/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone) and the frustrating [Crystal Shard](https://web.archive.org/web/20201022212959/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard), but even his deck was no match for the Juggernaut who was playing a fast white/red beatdown with the game-breaking [Grab the Reins](https://web.archive.org/web/20201022212959/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins).
 
@@ -179,7 +179,7 @@ Bernardo Da Costa Cabral, 2-1
 
     *by Event Coverage Staff*
 
-*   [Round Ten](/it/articles/event-coverage/2004/02-22-round-ten-pods): Pods
+*   [Round Ten](/en/articles/event-coverage/2004/02-22-round-ten-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -187,7 +187,7 @@ Bernardo Da Costa Cabral, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2004/02-22-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/02-22-player-list): Player List
 
     *by Event Coverage Staff*
 
@@ -239,7 +239,7 @@ Bernardo Da Costa Cabral, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2004/02-21-player-list): Player List
+*   [Info](/en/articles/event-coverage/2004/02-21-player-list): Player List
 
     *by Event Coverage Staff*
 
@@ -251,22 +251,22 @@ Bernardo Da Costa Cabral, 2-1
 
     *by Event Coverage Staff*
 
-[Final](/es/articles/event-coverage/2004/02-22-final-standings)
+[Final](/en/articles/event-coverage/2004/02-22-final-standings)
 
 Pairings
 
-[15](/it/articles/event-coverage/2004/02-22-round-15-pairings) [14](https://web.archive.org/web/20220125143053/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2004-02-22) [13](/it/articles/event-coverage/2004/02-22-round-13-pairings) [12](/it/articles/event-coverage/2004/02-22-round-12-pairings) [11](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2004-02-22) [10](/it/articles/event-coverage/2004/02-22-round-10-pairings)
+[15](/en/articles/event-coverage/2004/02-22-round-15-pairings) [14](https://web.archive.org/web/20220125143053/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2004-02-22) [13](/en/articles/event-coverage/2004/02-22-round-13-pairings) [12](/en/articles/event-coverage/2004/02-22-round-12-pairings) [11](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2004-02-22) [10](/en/articles/event-coverage/2004/02-22-round-10-pairings)
 
-[9](/es/articles/event-coverage/2004/02-21-round-9-pairings) [8](/es/articles/event-coverage/2004/02-21-round-8-pairings) [7](/es/articles/event-coverage/2004/02-21-round-7-pairings) [6](/es/articles/event-coverage/2004/02-21-round-6-pairings) [5](/es/articles/event-coverage/2004/02-21-round-5-pairings) [4](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2004-02-21) [3](/es/articles/event-coverage/2004/02-21-round-3-pairings) [2](/es/articles/event-coverage/2004/02-21-round-2-pairings) [1](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2004-02-21)
+[9](/en/articles/event-coverage/2004/02-21-round-9-pairings) [8](/en/articles/event-coverage/2004/02-21-round-8-pairings) [7](/en/articles/event-coverage/2004/02-21-round-7-pairings) [6](/en/articles/event-coverage/2004/02-21-round-6-pairings) [5](/en/articles/event-coverage/2004/02-21-round-5-pairings) [4](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2004-02-21) [3](/en/articles/event-coverage/2004/02-21-round-3-pairings) [2](/en/articles/event-coverage/2004/02-21-round-2-pairings) [1](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2004-02-21)
 
 Results
 
-[15](/en/articles/event-coverage/2004/02-22-round-15-results) [14](/en/articles/event-coverage/2004/02-22-round-14-results) [13](/it/articles/event-coverage/2004/02-22-round-13-results) [12](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2004-02-22) [11](/it/articles/event-coverage/2004/02-22-round-11-results) [10](/it/articles/event-coverage/2004/02-22-round-10-results)
+[15](/en/articles/event-coverage/2004/02-22-round-15-results) [14](/en/articles/event-coverage/2004/02-22-round-14-results) [13](/en/articles/event-coverage/2004/02-22-round-13-results) [12](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2004-02-22) [11](/en/articles/event-coverage/2004/02-22-round-11-results) [10](/en/articles/event-coverage/2004/02-22-round-10-results)
 
-[9](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2004-02-21) [8](/es/articles/event-coverage/2004/02-21-round-8-results) [7](/es/articles/event-coverage/2004/02-21-round-7-results) [6](/es/articles/event-coverage/2004/02-21-round-6-results) [5](/es/articles/event-coverage/2004/02-21-round-5-results) [4](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2004-02-21) [3](/es/articles/event-coverage/2004/02-21-round-3-results) [2](/es/articles/event-coverage/2004/02-21-round-2-results) [1](/es/articles/event-coverage/2004/02-21-round-1-results)
+[9](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2004-02-21) [8](/en/articles/event-coverage/2004/02-21-round-8-results) [7](/en/articles/event-coverage/2004/02-21-round-7-results) [6](/en/articles/event-coverage/2004/02-21-round-6-results) [5](/en/articles/event-coverage/2004/02-21-round-5-results) [4](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2004-02-21) [3](/en/articles/event-coverage/2004/02-21-round-3-results) [2](/en/articles/event-coverage/2004/02-21-round-2-results) [1](/en/articles/event-coverage/2004/02-21-round-1-results)
 
 Standings
 
-[15](/es/articles/event-coverage/2004/02-22-round-15-standings) [14](/es/articles/event-coverage/2004/02-22-round-14-standings) [13](/es/articles/event-coverage/2004/02-22-round-13-standings) [12](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2004-02-22) [11](/es/articles/event-coverage/2004/02-22-round-11-standings) [10](/es/articles/event-coverage/2004/02-22-round-10-standings)
+[15](/en/articles/event-coverage/2004/02-22-round-15-standings) [14](/en/articles/event-coverage/2004/02-22-round-14-standings) [13](/en/articles/event-coverage/2004/02-22-round-13-standings) [12](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2004-02-22) [11](/en/articles/event-coverage/2004/02-22-round-11-standings) [10](/en/articles/event-coverage/2004/02-22-round-10-standings)
 
-[9](/es/articles/event-coverage/2004/02-21-round-9-standings) [8](/es/articles/event-coverage/2004/02-21-round-8-standings) [7](/es/articles/event-coverage/2004/02-21-round-7-standings) [6](/es/articles/event-coverage/2004/02-21-round-6-standings) [5](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2004-02-21) [4](/es/articles/event-coverage/2004/02-21-round-4-standings) [3](/es/articles/event-coverage/2004/02-21-round-3-standings) [2](/es/articles/event-coverage/2004/02-21-round-2-standings) [1](/es/articles/event-coverage/2004/02-21-round-1-standings)
+[9](/en/articles/event-coverage/2004/02-21-round-9-standings) [8](/en/articles/event-coverage/2004/02-21-round-8-standings) [7](/en/articles/event-coverage/2004/02-21-round-7-standings) [6](/en/articles/event-coverage/2004/02-21-round-6-standings) [5](https://web.archive.org/web/20201022212959/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2004-02-21) [4](/en/articles/event-coverage/2004/02-21-round-4-standings) [3](/en/articles/event-coverage/2004/02-21-round-3-standings) [2](/en/articles/event-coverage/2004/02-21-round-2-standings) [1](/en/articles/event-coverage/2004/02-21-round-1-standings)

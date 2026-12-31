@@ -58,7 +58,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Top 8](/dan/articles/event-coverage/2010/07-03-top-8-decklists): Decklists
+    [Top 8](/en/articles/event-coverage/2010/07-03-top-8-decklists): Decklists
 *   *by Bill Stark*
 
     [Saturday, 8:48 p.m.](#9):

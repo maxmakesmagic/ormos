@@ -176,7 +176,7 @@ Michael Peterson 2-1
 
     [Info](/en/articles/feature/2012/02-20-grand-prix-salt-lake-city-event-information): Fact Sheet
 
-[Final](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-final-standings)
+[Final](/en/events/2012/gpslc12/grand-prix-salt-lake-city-final-standings)
 
 Pairings
 
@@ -188,7 +188,7 @@ Results
 
 Standings
 
-[15](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-15-standings) [14](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-14-standings) [13](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-13-standings) [12](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-12-standings) [11](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-11-standings) [10](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-10-standings) [9](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [8](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [7](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [6](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [5](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [4](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [3](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [2](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [1](/nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings)
+[15](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-15-standings) [14](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-14-standings) [13](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-13-standings) [12](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-12-standings) [11](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-11-standings) [10](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-10-standings) [9](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [8](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [7](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [6](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [5](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [4](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [3](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [2](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings) [1](/en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings)
 
 ## INFORMATION
 

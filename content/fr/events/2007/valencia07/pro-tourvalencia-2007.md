@@ -62,7 +62,7 @@ Valence, en Espagne, est le 4ème Pro Tour de la saison 2007. C'est définitivem
 Le Pro Tour Valence se jouera en format Etendu du 12 au 14 octobre 2007. Le tournoi qualificatif de la dernière chance se jouera le jeudi 11 octobre directement sur le site du Pro Tour. Les inscriptions démarreront à 15h00 et le tournoi à 16h00.
 
 *   [Les tournois qualificatifs pour le Pro Tour Valence](/en/events/2007/valencia07-qualifiers/pro-tourvalencia-07-qualifiers)
-*   [Liste des invités au Pro Tour Valence](/cat/events/2007/valencia07-invitations/pro-tourvalencia-2007)
+*   [Liste des invités au Pro Tour Valence](/en/events/2007/valencia07-invitations/pro-tourvalencia-2007-2)
 
 ### Lieu du tournoi
 

@@ -188,7 +188,7 @@ Green Bracket
 
 Pairings
 
-[9](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-9-pairings) [8](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-8-pairings) [7](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-7-pairings) [6](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-6-pairings) [5](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-5-pairings) [4](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-4-pairings) [3](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-3-pairings) [2](/nob/events/2013/gpcha13/grand-prix-charlotte-green-round-2-pairings) [1](/nl/events/2013/gpcha13/grand-prix-charlotte-green-round-1-pairings)
+[9](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-9-pairings) [8](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-8-pairings) [7](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-7-pairings) [6](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-6-pairings) [5](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-5-pairings) [4](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-4-pairings) [3](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-3-pairings) [2](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-2-pairings) [1](/en/events/2013/gpcha13/grand-prix-charlotte-green-round-1-pairings)
 
 Results
 
@@ -202,15 +202,15 @@ Blue Bracket
 
 Pairings
 
-[9](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-9-pairings) [8](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-pairings) [7](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-pairings) [6](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-6-pairings) [5](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-5-pairings) [4](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-4-pairings) [3](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-3-pairings) [2](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-2-pairings) [1](/nl/events/2013/gpcha13/grand-prix-charlotte-blue-round-1-pairings)
+[9](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-9-pairings) [8](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-pairings) [7](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-pairings) [6](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-6-pairings) [5](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-5-pairings) [4](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-4-pairings) [3](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-3-pairings) [2](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-2-pairings) [1](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-1-pairings)
 
 Results
 
-[9](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-9-results) [8](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-results) [7](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-results) [6](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-6-results) [5](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-5-results) [4](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-4-results) [3](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-3-results) [2](/nl/events/2013/gpcha13/grand-prix-charlotte-blue-round-2-results) [1](/nl/events/2013/gpcha13/grand-prix-charlotte-blue-round-1-results)
+[9](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-9-results) [8](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-results) [7](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-results) [6](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-6-results) [5](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-5-results) [4](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-4-results) [3](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-3-results) [2](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-2-results) [1](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-1-results)
 
 Standings
 
-[8](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-standings) [7](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-standings) [6](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-6-standings) [5](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-5-standings) [4](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-4-standings) [3](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-3-standings) [2](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-2-standings) [1](/dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-1-standings)
+[8](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-8-standings) [7](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-standings) [6](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-6-standings) [5](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-5-standings) [4](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-4-standings) [3](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-3-standings) [2](/en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-2-standings) [1](/en/events/2013/gpcha13/grand-prix-charlotte-blue-round-1-standings)
 
 ## Top 8 Player profiles
 

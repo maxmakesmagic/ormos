@@ -100,7 +100,7 @@ render_recovery:
 
     *by Event Coverage Staff*
 
-*   [Day 2 Playerlist](/jav/events/2008/gptai08/day-2-playerlist)
+*   [Day 2 Playerlist](/en/events/2008/gptai08/day-2-playerlist)
 
     *by Event Coverage Staff*
 

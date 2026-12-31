@@ -184,7 +184,7 @@ Lukas Jaklovsky, 2-0
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-final-standings)
+[Final](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-final-standings)
 
 Pairings
 
@@ -196,17 +196,17 @@ Results
 
 Standings
 
-[16](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-16-standings) [15](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-15-standings) [14](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-14-standings) [13](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-13-standings) [12](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-12-standings) [11](/nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-11-standings) [10](/nl/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-10-standings)
+[16](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-16-standings) [15](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-15-standings) [14](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-14-standings) [13](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-13-standings) [12](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-12-standings) [11](/en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-11-standings) [10](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-10-standings)
 
 Yellow Bracket
 
 Pairings
 
-[9](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-pairings) [8](https://web.archive.org/web/20220705095948/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-8-yellow-pairings-2012-10-27) [7](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-7-yellow-pairings) [6](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-6-yellow-pairings) [5](/it/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-yellow-pairings) [4](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-4-yellow-pairings) [3](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-3-yellow-pairings) [2](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-2-yellow-pairings) [1](https://web.archive.org/web/20211022013837/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-yellow-pairings-2012-10-27)
+[9](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-pairings) [8](https://web.archive.org/web/20220705095948/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-8-yellow-pairings-2012-10-27) [7](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-7-yellow-pairings) [6](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-6-yellow-pairings) [5](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-yellow-pairings) [4](/en/events/2012/gpphi12/grand-prix-philadelphia-round-4-yellow-pairings) [3](/en/events/2012/gpphi12/grand-prix-philadelphia-round-3-yellow-pairings) [2](/en/events/2012/gpphi12/grand-prix-philadelphia-round-2-yellow-pairings) [1](https://web.archive.org/web/20211022013837/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-yellow-pairings-2012-10-27)
 
 Results
 
-[9](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-results) [8](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-8-yellow-results) [7](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-7-yellow-results) [6](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-6-yellow-results) [5](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-5-yellow-results) [4](https://web.archive.org/web/20220627215855/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-4-yellow-results-2012-10-27) [3](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-3-yellow-results) [2](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-2-yellow-results) [1](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-yellow-results)
+[9](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-results) [8](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-8-yellow-results) [7](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-7-yellow-results) [6](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-6-yellow-results) [5](/en/events/2012/gpphi12/grand-prix-philadelphia-round-5-yellow-results) [4](https://web.archive.org/web/20220627215855/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-4-yellow-results-2012-10-27) [3](/en/events/2012/gpphi12/grand-prix-philadelphia-round-3-yellow-results) [2](/en/events/2012/gpphi12/grand-prix-philadelphia-round-2-yellow-results) [1](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-yellow-results)
 
 Standings
 
@@ -216,15 +216,15 @@ Blue Bracket
 
 Pairings
 
-[9](/en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-pairings) [8](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-pairings) [7](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-pairings) [6](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-pairings) [5](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-5-blue-pairings) [4](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-pairings) [3](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-pairings) [2](/nob/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-2-blue-pairings) [1](/nob/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-blue-pairings)
+[9](/en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-pairings) [8](/en/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-pairings) [7](/en/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-pairings) [6](/en/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-pairings) [5](/en/events/2012/gpphi12/grand-prix-philadelphia-round-5-blue-pairings) [4](/en/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-pairings) [3](/en/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-pairings) [2](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-2-blue-pairings) [1](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-blue-pairings)
 
 Results
 
-[9](/en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-results) [8](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-results) [7](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-results) [6](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-results) [5](/nl/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-blue-results) [4](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-results) [3](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-results) [2](/nl/events/2012/gpphi12/grand-prix-philadelphia-round-2-blue-results) [1](https://web.archive.org/web/20211018112113/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27)
+[9](/en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-results) [8](/en/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-results) [7](/en/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-results) [6](/en/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-results) [5](/en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-blue-results) [4](/en/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-results) [3](/en/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-results) [2](/en/events/2012/gpphi12/grand-prix-philadelphia-round-2-blue-results) [1](https://web.archive.org/web/20211018112113/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27)
 
 Standings
 
-[9](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-standings) [8](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-standings) [7](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-standings) [6](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-standings) [5](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-5-blue-standings) [4](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-standings) [3](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-standings) [2](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-2-blue-standings) [1](/nob/events/2012/gpphi12/grand-prix-philadelphia-round-1-blue-standings)
+[9](/en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-standings) [8](/en/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-standings) [7](/en/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-standings) [6](/en/events/2012/gpphi12/grand-prix-philadelphia-round-6-blue-standings) [5](/en/events/2012/gpphi12/grand-prix-philadelphia-round-5-blue-standings) [4](/en/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-standings) [3](/en/events/2012/gpphi12/grand-prix-philadelphia-round-3-blue-standings) [2](/en/events/2012/gpphi12/grand-prix-philadelphia-round-2-blue-standings) [1](/en/events/2012/gpphi12/grand-prix-philadelphia-round-1-blue-standings)
 
 ## Top 8 - Player Profiles
 

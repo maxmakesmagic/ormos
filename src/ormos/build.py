@@ -38,7 +38,7 @@ from .html import (
 )
 from .html_cache import HtmlCache
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
-from .media_search import MediaSearchIndex
+from .media_search import MediaSearchIndex, MediaSearchRecord
 from .paths import FileDigest, read_json_lines
 from .podcasts import PodcastLibrary
 from .profiles import read_author_profiles
@@ -287,8 +287,7 @@ class ArchiveBuilder:
                     script=f"/assets/{MEDIA_NOT_FOUND_SCRIPT}",
                 ),
             )
-            self._add_redirects(site, data)
-            site.search_navigation(media_records)
+            self._add_redirects(site, data, media_records)
             self._add_url_lookup(site, data, pages | site.standalone_urls)
             Sitemap(site.output).write(
                 chain(
@@ -438,13 +437,25 @@ class ArchiveBuilder:
             )
 
     @staticmethod
-    def _add_redirects(site: Site, data: Path) -> None:
+    def _add_redirects(
+        site: Site, data: Path, media_records: tuple[MediaSearchRecord, ...] = ()
+    ) -> None:
+        """Build search filters from directory aliases before redirecting old searches."""
         source = data / "redirects.jsonl"
+        pending = []
         if source.is_file():
             for record in read_json_lines(source):
                 kind = record.get("kind") or "old-path"
-                if kind != "old-repo-path":
-                    site.redirect(record["path"], record["target"], kind)
+                if kind == "old-repo-path":
+                    continue
+                target = record["target"]
+                if target in site.paths:
+                    site.redirect(record["path"], target, kind)
+                else:
+                    pending.append((record["path"], target, kind))
+        site.search_navigation(media_records)
+        for path, target, kind in pending:
+            site.redirect(path, target, kind)
         for document in site.entries.values():
             site.redirect(f"/id/{document.id}", document.path, "permanent-id")
         site.write_redirects(site.output / "redirects.jsonl")

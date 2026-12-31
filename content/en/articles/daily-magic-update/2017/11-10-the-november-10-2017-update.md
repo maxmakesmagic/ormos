@@ -126,7 +126,7 @@ There are content creators fervently working on *Unstable* previews right this v
 
 # Deck of the Day
 
-1.  [Standard Temur Tyrant](/dan/events/2021/competitive-standard-constructed-league-2017-11-09/competitive-standard-constructed-league)
+1.  [Standard Temur Tyrant](/en/events/2021/competitive-standard-constructed-league-2017-11-09/competitive-standard-constructed-league)
 
 At first glance, this looks like any other Temur Energy deck. Yawn, right? We've been there before, bought a hat, and own the soundtrack. But then you look closer. [Carnage Tyrant](https://web.archive.org/web/20171110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant)? Well, all right, that's a powerful card. Seems fine. And then—[Onward // Victory](https://web.archive.org/web/20171110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Onward+%2F%2F+Victory)? What in the who now?
 

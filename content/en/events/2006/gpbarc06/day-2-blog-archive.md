@@ -200,7 +200,7 @@ render_recovery:
 
     *by Hanno Terbuyken*
 
-*   [Round 13](/es/events/2006/gpbarc06/round-13-pods): Pods
+*   [Round 13](/en/events/2006/gpbarc06/round-13-pods): Pods
 
     *by Event Coverage Staff*
 

@@ -81,15 +81,15 @@ render_recovery: []
 
 Pairings
 
-[5](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-6) [4](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-13) [3](https://web.archive.org/web/20211022204129/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2) [2](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-6) [1](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-5)
+[5](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-6-2) [4](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-13) [3](https://web.archive.org/web/20211022204129/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2) [2](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-6) [1](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-5)
 
 Results
 
-[4](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-11) [3](https://web.archive.org/web/20220703140806/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-11) [2](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-3) [1](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-7)
+[4](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-11) [3](https://web.archive.org/web/20220703140806/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-11) [2](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-3) [1](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-7)
 
 Standings
 
-[4](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-15) [3](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-5) [2](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-14) [1](/nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-18)
+[4](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-15) [3](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-5-2) [2](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-14) [1](/en/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-18)
 
 ## BLOG
 

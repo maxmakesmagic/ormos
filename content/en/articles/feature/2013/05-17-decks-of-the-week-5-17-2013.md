@@ -76,7 +76,7 @@ Congratulations to Quan Zhou for his win at [Grand Prix Beijing](https://web.arc
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
 *   [Standish, Maine](/en/articles/event-coverage/2013/05-16-pro-tour-theros-qualifier-season-top-8-standard-decklists)
-*   [Syracuse, New York](/dan/articles/event-coverage/2013/05-16-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Syracuse, New York](/en/articles/event-coverage/2013/05-16-pro-tour-theros-qualifier-season-top-8-standard-decklists-2)
 
 *   **Standard on Magic Online**
 

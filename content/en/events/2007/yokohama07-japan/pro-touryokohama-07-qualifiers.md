@@ -91,7 +91,7 @@ The entry fee for all Pro Tour—Yokohama Qualifier tournaments in Japan is ¥2,
 
 ### Invitations and Eligibility
 
-Players already holding an invitation to Pro Tour—Yokohama are prohibited from participating in any Pro Tour—Yokohama Qualifier tournaments, with the exception of Grand Prix tournaments. Players may have earned invitations through performance at a previous Pro Tour, Player's Club membership level, winning a previous Qualifier or Grand Prix tournament, or by being an invited DCI player (valid upon the date of the official ratings invitation announcement for the appropriate Pro Tour). Please refer to the [Pro Tour—Yokohama Fact Sheet](/it/events/2009/yokohama07-invitations/2007-pro-touryokohama) for a list of qualified players.
+Players already holding an invitation to Pro Tour—Yokohama are prohibited from participating in any Pro Tour—Yokohama Qualifier tournaments, with the exception of Grand Prix tournaments. Players may have earned invitations through performance at a previous Pro Tour, Player's Club membership level, winning a previous Qualifier or Grand Prix tournament, or by being an invited DCI player (valid upon the date of the official ratings invitation announcement for the appropriate Pro Tour). Please refer to the [Pro Tour—Yokohama Fact Sheet](/en/events/2009/yokohama07-invitations/2007-pro-touryokohama) for a list of qualified players.
 
 ### Prizes
 

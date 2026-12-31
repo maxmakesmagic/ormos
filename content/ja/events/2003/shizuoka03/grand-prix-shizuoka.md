@@ -49,7 +49,7 @@ render_recovery: []
  2003 年 11 月 8-9 日**
 
 [English Fact Sheet](/en/events/2003/shizuoka03/grand-prix-shizuoka)  
-[グランプリ静岡トライアル日程](/jav/events/2003/shizuoka03/grand-prix-shizuoka-trial-schedule)
+[グランプリ静岡トライアル日程](/en/events/2003/shizuoka03/grand-prix-shizuoka-trial-schedule)
 
 **マジック：ザ・ギャザリング**のグランプリ・トーナメント・シリーズは、プロツアーへの招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。
 

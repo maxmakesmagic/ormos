@@ -546,7 +546,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [World Championships](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage) (Sydney, Australia - Aug., 2002)  
 [European Championship](/en/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)  
 [Canada National Championship](/en/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)  
-[Japan National Championship](/uzb/articles/event-coverage/2002/05-30-2002-japan-nationals) (May 31-June 2, 2002)  
+[Japan National Championship](/en/articles/event-coverage/2002/05-30-2002-japan-nationals-2) (May 31-June 2, 2002)  
 [US National Championship](/en/articles/event-coverage/2002/05-31-2002-us-national-championship-coverage) (May 31-June 2, 2002)  
 [Junior Super Series Championship](/en/articles/event-coverage/2002/05-31-2002-junior-super-series-coverage) (May 31-June 2, 2002)  
 [Magic Invitational](https://web.archive.org/web/20130511054104/http://www.wizards.com/sideboard/event.asp?event=MI01) (Cape Town, South Africa - Oct. 5-7, 2001)  
@@ -572,7 +572,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Nagoya, Japan](/en/articles/event-coverage/2002/05-10-grand-prix-nagoya-coverage) (May 11-12, 2002)  
 [Naples, Italy](/en/articles/event-coverage/2002/04-06-grand-prix-naples-coverage) (Apr. 6-7, 2002)  
 [Kuala Lumpur, Malaysia](/en/articles/event-coverage/2002/03-29-grand-prix-kuala-lumpur-coverage) (Mar. 30-31, 2002)  
-[Barcelona, Spain](/nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)  
+[Barcelona, Spain](/en/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)  
 [Antwerp, Belgium](/en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)  
 [Tampa, Florida](/en/articles/event-coverage/2002/02-23-grand-prix-tampa-coverage) (Feb. 23-24, 2002)  
 [Fukuoka, Japan](/en/articles/event-coverage/2002/02-15-grand-prix-fukuoka-coverage) (Feb. 16-17, 2002)  
@@ -781,12 +781,12 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
  ![](https://i.ormos.uk/ce/a7/cea7f5b60c60edf7d78a530c2c93b20b45da96c99a02924e0d317637e4558418.jpg)
 
 **Championships**  
-[World Championships](/de/events/2004/worlds96/final-standings) (Aug. 14-18, 1996)  
+[World Championships](/en/events/2004/worlds96/final-standings) (Aug. 14-18, 1996)  
    
 **Pro Tours**  
-[New York](/nl/events/2007/ptny96/pro-tour-new-york-1996-results) (Feb. 17-18, 1996)  
-[Los Angeles](/de/events/2005/ptla96/pro-tour-los-angeles-1996-results) (May 3-5, 1996)  
-[Columbus](/nl/events/2007/ptcol96/pro-tour-columbus-1996-results) (Jul. 6-7, 1996)  
+[New York](/en/events/2007/ptny96/pro-tour-new-york-1996-results) (Feb. 17-18, 1996)  
+[Los Angeles](/en/events/2005/ptla96/pro-tour-los-angeles-1996-results-2) (May 3-5, 1996)  
+[Columbus](/en/events/2007/ptcol96/pro-tour-columbus-1996-results) (Jul. 6-7, 1996)  
  
 
 ### 1995 Worlds

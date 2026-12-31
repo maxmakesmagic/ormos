@@ -36,7 +36,7 @@ archive_source:
   sha256: 18f4fde1e2a676f9b826d513f471370ca44612aa07c58e348558388175385cca
 render_recovery: []
 ---
-### [United States](#us) | [Canada](#canada) | [Other](/pt/articles/event-coverage/undated/magic-2014-booster-box-promotion-locations)
+### [United States](#us) | [Canada](#canada) | [Other](/en/articles/event-coverage/undated/magic-2014-booster-box-promotion-locations-2)
 
  
 

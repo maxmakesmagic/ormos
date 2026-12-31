@@ -116,7 +116,7 @@ Tomorrow, we leave the randomness of Sealed deck and enter the ordered world of 
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2007/12-15-day-1-player-list-green): Day 1 Player List (Green)
+*   [Info](/en/articles/event-coverage/2007/12-15-day-1-player-list-green): Day 1 Player List (Green)
 
     *by Event Coverage Staff*
 
@@ -124,7 +124,7 @@ Tomorrow, we leave the randomness of Sealed deck and enter the ordered world of 
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2007/12-15-day-1-player-list-blue): Day 1 Player List (Blue)
+*   [Info](/en/articles/event-coverage/2007/12-15-day-1-player-list-blue): Day 1 Player List (Blue)
 
     *by Event Coverage Staff*
 

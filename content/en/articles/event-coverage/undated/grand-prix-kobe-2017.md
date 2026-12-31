@@ -858,27 +858,27 @@ Ryoichi Tamada
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/tgl/events/2017/gpkob17/final-standings)
+[FINAL STANDINGS](/en/events/2017/gpkob17/final-standings)
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 
 PAIRINGS
 
-DAY ONE:   [1](/tgl/events/2017/gpkob/round-1-pairings)  [2](/tgl/events/2017/gpkob/round-2-pairings)  [3](/tgl/events/2017/gpkob/round-3-pairings)  [4](/tgl/events/2017/gpkob/round-4-pairings)  [5](/tgl/events/2017/gpkob/round-5-pairings)  [6](/tgl/events/2017/gpkob/round-6-pairings)  [7](/tgl/events/2017/gpkob/round-7-pairings)  [8](/tgl/events/2017/gpkob/round-8-pairings)  [9](/tgl/events/2017/gpkob/round-9-pairings) 
+DAY ONE:   [1](/en/events/2017/gpkob/round-1-pairings)  [2](/en/events/2017/gpkob/round-2-pairings)  [3](/en/events/2017/gpkob/round-3-pairings)  [4](/en/events/2017/gpkob/round-4-pairings)  [5](/en/events/2017/gpkob/round-5-pairings)  [6](/en/events/2017/gpkob/round-6-pairings)  [7](/en/events/2017/gpkob/round-7-pairings)  [8](/en/events/2017/gpkob/round-8-pairings)  [9](/en/events/2017/gpkob/round-9-pairings) 
 
-DAY TWO:   [10](/tgl/events/2017/gpkob/round-10-pairings)  [11](/tgl/events/2017/gpkob/round-11-pairings)  [12](/tgl/events/2017/gpkob/round-12-pairings)  [13](/tgl/events/2017/gpkob/round-13-pairings)  [14](/tgl/events/2017/gpkob/round-14-pairings)  [15](/tgl/events/2017/gpkob/round-15-pairings) 
+DAY TWO:   [10](/en/events/2017/gpkob/round-10-pairings)  [11](/en/events/2017/gpkob/round-11-pairings)  [12](/en/events/2017/gpkob/round-12-pairings)  [13](/en/events/2017/gpkob/round-13-pairings)  [14](/en/events/2017/gpkob/round-14-pairings)  [15](/en/events/2017/gpkob/round-15-pairings) 
 
 RESULTS
 
-DAY ONE:   [1](/tgl/events/2017/gpkob/round-1-results)  [2](/tgl/events/2017/gpkob/round-2-results)  [3](/tgl/events/2017/gpkob/round-3-results)  [4](/tgl/events/2017/gpkob/round-4-results)  [5](/tgl/events/2017/gpkob/round-5-results)  [6](/tgl/events/2017/gpkob/round-6-results)  [7](/tgl/events/2017/gpkob/round-7-results)  [8](/tgl/events/2017/gpkob/round-8-results)  [9](/tgl/events/2017/gpkob/round-9-results) 
+DAY ONE:   [1](/en/events/2017/gpkob/round-1-results)  [2](/en/events/2017/gpkob/round-2-results)  [3](/en/events/2017/gpkob/round-3-results)  [4](/en/events/2017/gpkob/round-4-results)  [5](/en/events/2017/gpkob/round-5-results)  [6](/en/events/2017/gpkob/round-6-results)  [7](/en/events/2017/gpkob/round-7-results)  [8](/en/events/2017/gpkob/round-8-results)  [9](/en/events/2017/gpkob/round-9-results) 
 
-DAY TWO:   [10](/tgl/events/2017/gpkob/round-10-results)  [11](/tgl/events/2017/gpkob/round-11-results)  [12](/tgl/events/2017/gpkob/round-12-results)  [13](/tgl/events/2017/gpkob/round-13-results)  [14](/tgl/events/2017/gpkob/round-14-results)  [15](/tgl/events/2017/gpkob/round-15-results) 
+DAY TWO:   [10](/en/events/2017/gpkob/round-10-results)  [11](/en/events/2017/gpkob/round-11-results)  [12](/en/events/2017/gpkob/round-12-results)  [13](/en/events/2017/gpkob/round-13-results)  [14](/en/events/2017/gpkob/round-14-results)  [15](/en/events/2017/gpkob/round-15-results) 
 
 STANDINGS
 
-DAY ONE:   [1](/tgl/events/2017/gpkob/round-1-standings)  [2](/tgl/events/2017/gpkob/round-2-standings)  [3](/tgl/events/2017/gpkob/round-3-standings)  [4](/tgl/events/2017/gpkob/round-4-standings)  [5](/tgl/events/2017/gpkob/round-5-standings)  [6](/tgl/events/2017/gpkob/round-6-standings)  [7](/tgl/events/2017/gpkob/round-7-standings)  [8](/tgl/events/2017/gpkob/round-8-standings)  [9](/tgl/events/2017/gpkob/round-9-standings) 
+DAY ONE:   [1](/en/events/2017/gpkob/round-1-standings)  [2](/en/events/2017/gpkob/round-2-standings)  [3](/en/events/2017/gpkob/round-3-standings)  [4](/en/events/2017/gpkob/round-4-standings)  [5](/en/events/2017/gpkob/round-5-standings)  [6](/en/events/2017/gpkob/round-6-standings)  [7](/en/events/2017/gpkob/round-7-standings)  [8](/en/events/2017/gpkob/round-8-standings)  [9](/en/events/2017/gpkob/round-9-standings) 
 
-DAY TWO:   [10](/tgl/events/2017/gpkob/round-10-standings)  [11](/tgl/events/2017/gpkob/round-11-standings)  [12](/tgl/events/2017/gpkob/round-12-standings)  [13](/tgl/events/2017/gpkob/round-13-standings)  [14](/tgl/events/2017/gpkob/round-14-standings)  [15](/tgl/events/2017/gpkob/round-15-standings) 
+DAY TWO:   [10](/en/events/2017/gpkob/round-10-standings)  [11](/en/events/2017/gpkob/round-11-standings)  [12](/en/events/2017/gpkob/round-12-standings)  [13](/en/events/2017/gpkob/round-13-standings)  [14](/en/events/2017/gpkob/round-14-standings)  [15](/en/events/2017/gpkob/round-15-standings) 
 
 ## GRAND PRIX KOBE DISCUSSION
 

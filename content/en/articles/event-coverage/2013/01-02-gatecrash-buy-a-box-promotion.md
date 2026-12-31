@@ -56,6 +56,6 @@ But hurry, this offer is limited to the first 20 or 30 people per store!
 ![](https://i.ormos.uk/9b/78/9b7816bd0153a987dddb0bfb1929df6c691e17ff091eaa90347b2dfa8c801a8d.jpg)
 
 *   [List of participating stores (North America)](/en/articles/event-coverage/undated/gatecrash-booster-box-promotion-locations)
-*   [List of participating stores (Other)](/it/articles/event-coverage/undated/gatecrash-booster-box-promotion-locations)
+*   [List of participating stores (Other)](/en/articles/event-coverage/undated/gatecrash-booster-box-promotion-locations-2)
 
 \*While Supplies Last.

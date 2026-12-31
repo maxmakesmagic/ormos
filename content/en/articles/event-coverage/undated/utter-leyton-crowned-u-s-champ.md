@@ -218,13 +218,13 @@ David Ochoa
 
 Pairings
 
-[14](/en/events/2010/usnat10/round-14-pairings) [13](/en/events/2010/usnat10/round-13-pairings) [12](/en/events/2010/usnat10/round-12-pairings) [11](/en/articles/event-coverage/2010/08-21-round-11-pairings) [10](/nob/articles/event-coverage/2010/08-21-round-10-pairings) [9](/nob/articles/event-coverage/2010/08-21-round-9-pairings) [8](/nob/articles/event-coverage/2010/08-21-round-8-pairings)
+[14](/en/events/2010/usnat10/round-14-pairings) [13](/en/events/2010/usnat10/round-13-pairings) [12](/en/events/2010/usnat10/round-12-pairings) [11](/en/articles/event-coverage/2010/08-21-round-11-pairings) [10](/en/articles/event-coverage/2010/08-21-round-10-pairings-2) [9](/en/articles/event-coverage/2010/08-21-round-9-pairings) [8](/en/articles/event-coverage/2010/08-21-round-8-pairings)
 
-[7](/en/articles/event-coverage/2010/08-20-round-7-pairings) [6](/en/articles/event-coverage/2010/08-20-round-6-pairings) [5](/en/articles/event-coverage/2010/08-20-round-5-pairings-2) [4](/en/articles/event-coverage/2010/08-20-round-4-pairings) [3](/en/articles/event-coverage/2010/08-20-round-3-pairings) [2](/en/articles/event-coverage/2010/08-20-round-2-pairings) [1](/nl/events/2010/usnat10/round-1-pairings)
+[7](/en/articles/event-coverage/2010/08-20-round-7-pairings) [6](/en/articles/event-coverage/2010/08-20-round-6-pairings) [5](/en/articles/event-coverage/2010/08-20-round-5-pairings-2) [4](/en/articles/event-coverage/2010/08-20-round-4-pairings) [3](/en/articles/event-coverage/2010/08-20-round-3-pairings) [2](/en/articles/event-coverage/2010/08-20-round-2-pairings) [1](/en/events/2010/usnat10/round-1-pairings)
 
 Results
 
-[14](/en/events/2010/usnat10/round-14-results) [13](/en/events/2010/usnat10/round-13-results) [12](/en/events/2010/usnat10/round-12-results) [11](/de/events/2010/usnat10/round-11-results) [10](/de/events/2010/usnat10/round-10-results) [9](/de/events/2010/usnat10/round-9-results) [8](/de/events/2010/usnat10/round-8-results)
+[14](/en/events/2010/usnat10/round-14-results) [13](/en/events/2010/usnat10/round-13-results) [12](/en/events/2010/usnat10/round-12-results) [11](/en/events/2010/usnat10/round-11-results) [10](/en/events/2010/usnat10/round-10-results) [9](/en/events/2010/usnat10/round-9-results) [8](/en/events/2010/usnat10/round-8-results)
 
 [7](/en/articles/event-coverage/2010/08-20-round-7-results) [6](/en/articles/event-coverage/2010/08-20-round-6-results) [5](/en/articles/event-coverage/2010/08-20-round-5-results) [4](/en/articles/event-coverage/2010/08-20-round-4-results) [3](/en/articles/event-coverage/2010/08-20-round-3-results) [2](/en/articles/event-coverage/2010/08-20-round-2-results) [1](/en/articles/event-coverage/2010/08-20-round-1-results)
 

@@ -79,7 +79,7 @@ Invitations to Pro Tour *Avacyn Restored* in Barcelona are going fast! There are
 *   [All](https://web.archive.org/web/20120323000000/https://magic.wizards.com/en/events/coverage/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists)
 *   [Allentown, Pennsylvania](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-16)
 *   [Brooklyn, New York](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-14)
-*   [Cedar Rapids, Iowa](/fr/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists)
+*   [Cedar Rapids, Iowa](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-68)
 *   [Henderson, Nevada](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-32)
 *   [Honolulu, Hawaii](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-52)
 *   [Phoenix, Arizona](/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-9)

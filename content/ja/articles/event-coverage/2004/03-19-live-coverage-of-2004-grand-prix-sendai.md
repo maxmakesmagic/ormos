@@ -51,7 +51,7 @@ render_recovery: []
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>志村 一郎</b> (Japan)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td>2. <b>森田 雅彦</b> (Japan)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td>3. <b>佐々木 裕介</b> (Japan)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td>4. <b>Antoine Ruel</b> (France)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>5. <b>岡本 尋</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>6. <b>山中 稔久</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>7. <b>安富 浩人</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td>8. <b>曽我部 一平</b> (Japan)</td>&#10;			<td>$800</td>&#10;		</tr><tr></tr></tbody></table>
 
-(Click [here](/sna/articles/event-coverage/2004/03-21-final-standings) for complete final standings)
+(Click [here](/en/articles/event-coverage/2004/03-21-final-standings) for complete final standings)
 
 また、海外遠征組からは唯一Antoine Ruel（兄）がベスト4まで勝ち上がっている。マドリードと香港でのグランプリではベスト8進出を惜しいところで逃してしまっていただけに、彼いわく「今回の勝利には格別のものがある」そうだ。ちなみにRuel兄弟は来週のグランプリ・バーミンガム（コロンバスの裏番組）にあわせてヨーロッパに戻るそうである。世界中を飛び回る彼らがはたしてこのシーズンにどのような成果を見せてくれるかも実に楽しみだ。
 
@@ -189,11 +189,11 @@ Antoine Ruel, 2-1
 
     *by 松井 健治*
 
-*   [Round 9](/sna/articles/event-coverage/2004/03-20-round-9-pods): Pods
+*   [Round 9](/en/articles/event-coverage/2004/03-20-round-9-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Info](/sna/articles/event-coverage/2004/03-20-day-2-player-list): Day 2 Player List
+*   [Info](/en/articles/event-coverage/2004/03-20-day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 
@@ -205,7 +205,7 @@ Antoine Ruel, 2-1
 
     *by Event Coverage Staff*
 
-*   [Decks](/dan/articles/event-coverage/2004/03-20-decks): Day 1 Undefeated Decks
+*   [Decks](/en/articles/event-coverage/2004/03-20-decks): Day 1 Undefeated Decks
 
     *by Event Coverage Staff*
 
@@ -245,7 +245,7 @@ Antoine Ruel, 2-1
 
     *by Keita Mori*
 
-*   [Info](/sna/articles/event-coverage/2004/03-19-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2004/03-19-day-1-player-list): Day 1 Player List
 
     *by Sideboard Staff*
 
@@ -259,22 +259,22 @@ Antoine Ruel, 2-1
 
 ## 組合, 結果, 順位
 
-[決勝](/sna/articles/event-coverage/2004/03-21-final-standings)
+[決勝](/en/articles/event-coverage/2004/03-21-final-standings)
 
 組合
 
-[14](/sna/articles/event-coverage/2004/03-21-round-14-pairings) [13](/sna/articles/event-coverage/2004/03-21-round-13-pairings) [12](/sna/articles/event-coverage/2004/03-20-round-12-pairings) [11](/sna/articles/event-coverage/2004/03-20-round-11-pairings) [10](/sna/articles/event-coverage/2004/03-20-round-10-pairings) [9](/sna/articles/event-coverage/2004/03-20-round-9-pairings)
+[14](/en/articles/event-coverage/2004/03-21-round-14-pairings) [13](/en/articles/event-coverage/2004/03-21-round-13-pairings) [12](/en/articles/event-coverage/2004/03-20-round-12-pairings) [11](/en/articles/event-coverage/2004/03-20-round-11-pairings) [10](/en/articles/event-coverage/2004/03-20-round-10-pairings) [9](/en/articles/event-coverage/2004/03-20-round-9-pairings)
 
-[8](/sna/articles/event-coverage/2004/03-20-round-8-pairings) [7](/sna/articles/event-coverage/2004/03-20-round-7-pairings) [6](/sna/articles/event-coverage/2004/03-20-round-6-pairings) [5](/tgl/articles/event-coverage/2004/03-19-round-5-pairings) [4](https://web.archive.org/web/20220629191800/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2004-03-19) [3](/tgl/articles/event-coverage/2004/03-19-round-3-pairings) [2](/tgl/articles/event-coverage/2004/03-19-round-2-pairings) [1](/sna/articles/event-coverage/2004/03-19-round-1-pairings)
+[8](/en/articles/event-coverage/2004/03-20-round-8-pairings) [7](/en/articles/event-coverage/2004/03-20-round-7-pairings) [6](/en/articles/event-coverage/2004/03-20-round-6-pairings) [5](/en/articles/event-coverage/2004/03-19-round-5-pairings) [4](https://web.archive.org/web/20220629191800/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2004-03-19) [3](/en/articles/event-coverage/2004/03-19-round-3-pairings) [2](/en/articles/event-coverage/2004/03-19-round-2-pairings) [1](/en/articles/event-coverage/2004/03-19-round-1-pairings)
 
 結果
 
-[14](/sna/articles/event-coverage/2004/03-21-round-14-results) [13](/sna/articles/event-coverage/2004/03-21-round-13-results) [12](/sna/articles/event-coverage/2004/03-21-round-12-results) [11](/sna/articles/event-coverage/2004/03-20-round-11-results) [10](/sna/articles/event-coverage/2004/03-20-round-10-results) [9](/sna/articles/event-coverage/2004/03-20-round-9-results)
+[14](/en/articles/event-coverage/2004/03-21-round-14-results) [13](/en/articles/event-coverage/2004/03-21-round-13-results) [12](/en/articles/event-coverage/2004/03-21-round-12-results) [11](/en/articles/event-coverage/2004/03-20-round-11-results) [10](/en/articles/event-coverage/2004/03-20-round-10-results) [9](/en/articles/event-coverage/2004/03-20-round-9-results)
 
-[8](/sna/articles/event-coverage/2004/03-20-round-8-results) [7](/sna/articles/event-coverage/2004/03-20-round-7-results) [6](/sna/articles/event-coverage/2004/03-20-round-6-results) [5](/tgl/articles/event-coverage/2004/03-20-round-5-results) [4](/tgl/articles/event-coverage/2004/03-19-round-4-results) [3](/tgl/articles/event-coverage/2004/03-19-round-3-results) [2](/tgl/articles/event-coverage/2004/03-19-round-2-results) [1](/tgl/articles/event-coverage/2004/03-19-round-1-results)
+[8](/en/articles/event-coverage/2004/03-20-round-8-results) [7](/en/articles/event-coverage/2004/03-20-round-7-results) [6](/en/articles/event-coverage/2004/03-20-round-6-results) [5](/en/articles/event-coverage/2004/03-20-round-5-results) [4](/en/articles/event-coverage/2004/03-19-round-4-results) [3](/en/articles/event-coverage/2004/03-19-round-3-results) [2](/en/articles/event-coverage/2004/03-19-round-2-results) [1](/en/articles/event-coverage/2004/03-19-round-1-results)
 
 順位
 
-[14](/sna/articles/event-coverage/2004/03-21-round-14-standings) [13](/sna/articles/event-coverage/2004/03-21-round-13-standings) [12](/sna/articles/event-coverage/2004/03-21-round-12-standings) [11](/sna/articles/event-coverage/2004/03-20-round-11-standings) [10](/sna/articles/event-coverage/2004/03-20-round-10-standings) [9](/sna/articles/event-coverage/2004/03-20-round-9-standings)
+[14](/en/articles/event-coverage/2004/03-21-round-14-standings) [13](/en/articles/event-coverage/2004/03-21-round-13-standings) [12](/en/articles/event-coverage/2004/03-21-round-12-standings) [11](/en/articles/event-coverage/2004/03-20-round-11-standings) [10](/en/articles/event-coverage/2004/03-20-round-10-standings) [9](/en/articles/event-coverage/2004/03-20-round-9-standings)
 
-[8](/sna/articles/event-coverage/2004/03-20-round-8-standings) [7](/sna/articles/event-coverage/2004/03-20-round-7-standings) [6](/sna/articles/event-coverage/2004/03-20-round-6-standings) [5](/sna/articles/event-coverage/2004/03-20-round-5-standings) [4](/sna/articles/event-coverage/2004/03-19-round-4-standings) [3](/sna/articles/event-coverage/2004/03-19-round-3-standings) [2](/sna/articles/event-coverage/2004/03-19-round-2-standings) [1](/sna/articles/event-coverage/2004/03-19-round-1-standings)
+[8](/en/articles/event-coverage/2004/03-20-round-8-standings) [7](/en/articles/event-coverage/2004/03-20-round-7-standings) [6](/en/articles/event-coverage/2004/03-20-round-6-standings) [5](/en/articles/event-coverage/2004/03-20-round-5-standings) [4](/en/articles/event-coverage/2004/03-19-round-4-standings) [3](/en/articles/event-coverage/2004/03-19-round-3-standings) [2](/en/articles/event-coverage/2004/03-19-round-2-standings) [1](/en/articles/event-coverage/2004/03-19-round-1-standings)

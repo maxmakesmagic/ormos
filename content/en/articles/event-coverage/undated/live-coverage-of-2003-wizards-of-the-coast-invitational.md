@@ -51,7 +51,7 @@ He defeated Charlie Catino in the best of 3 format finals 2-0 with Goblins in bo
 
     *by Sideboard Staff*
 
-*   [Standard Decklists](/dan/articles/event-coverage/2003/02-27-standard-decklists): with *Legions*
+*   [Standard Decklists](/en/articles/event-coverage/2003/02-27-standard-decklists): with *Legions*
 
     *by Sideboard Staff*
 

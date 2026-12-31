@@ -64,7 +64,7 @@ render_recovery: []
 
 [Pro Player of the Year Race](/en/articles/event-coverage/undated/2003-2004-player-of-the-year-race) - Rickard Osterberg has the early lead in the 2003-2004 Player of the Year race. *(Updated 11/10/2003)*  
 [Rookie of the Year](/en/articles/event-coverage/undated/2003-2004-rookie-of-the-year-race) - Tomohiro Kaji has the lead for Rookie of the Year. *(Updated 11/10/2003)*  
-[Lifetime Winnings Leaders](/de/articles/event-coverage/undated/lifetime-winnings-leaders) - Everyone who's won more than $25,000 on the Pro Tour. *(Updated 11/10/2003)*\
+[Lifetime Winnings Leaders](/en/articles/event-coverage/undated/lifetime-winnings-leaders-6) - Everyone who's won more than $25,000 on the Pro Tour. *(Updated 11/10/2003)*\
 [Grand Prix Top 8 Lists](/en/articles/event-coverage/undated/grand-prix-top-8-lists) - Top 8 lists from all Grand Prix events. *(Updated 10/6/2003)*\
 [Pro Tour Top 8 Listing](/en/articles/event-coverage/undated/pro-tour-top-8-lists) - A complete list of all Top 8 lists from Pro Tour stops and World Championships. *(Updated 10/6/2003)*\
-[Continental Championship Top 8 Lists](/ind/articles/event-coverage/undated/continental-championship-top-8-lists) - Top 8 lists from all Continental Championships. *(Updated 7/21/03)*
+[Continental Championship Top 8 Lists](/en/articles/event-coverage/undated/continental-championship-top-8-lists-2) - Top 8 lists from all Continental Championships. *(Updated 7/21/03)*

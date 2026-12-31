@@ -141,23 +141,23 @@ Didier Deurloo
 
     *by Event Coverage Staff*
 
-*   [Day 2 Blog Archive](/nl/articles/event-coverage/2005/09-11-day-2-blog-archive) - Unbelievable Stories, Draft 2 Reports, Top Pro Play and much more!
+*   [Day 2 Blog Archive](/en/articles/event-coverage/2005/09-11-day-2-blog-archive) - Unbelievable Stories, Draft 2 Reports, Top Pro Play and much more!
 
     *by Event Coverage Staff*
 
-*   [Round 7](/nl/articles/event-coverage/2005/09-10-round-7-pods): Pods
+*   [Round 7](/en/articles/event-coverage/2005/09-10-round-7-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 4](/nl/articles/event-coverage/2005/09-09-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2005/09-09-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Day 1 Blog Archive](/nl/articles/event-coverage/2005/09-10-day-1-blog-archive) - The State of Standard, Welcome to the Dutch Nationals, Top Pro Play, Draft 1 Reports and much more!
+*   [Day 1 Blog Archive](/en/articles/event-coverage/2005/09-10-day-1-blog-archive) - The State of Standard, Welcome to the Dutch Nationals, Top Pro Play, Draft 1 Reports and much more!
 
     *by Event Coverage Staff*
 
-*   [Info](/nl/articles/event-coverage/2005/09-09-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/09-09-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -171,25 +171,25 @@ Didier Deurloo
 
 ## pairings, results, standings
 
-[Final](/nl/articles/event-coverage/2005/09-11-final-standings)
+[Final](/en/articles/event-coverage/2005/09-11-final-standings)
 
 Pairings
 
-[12](/nl/articles/event-coverage/2005/09-10-round-12-pairings) [11](/nl/articles/event-coverage/2005/09-10-round-11-pairings) [10](/nl/articles/event-coverage/2005/09-10-round-10-pairings) [9](/nl/articles/event-coverage/2005/09-10-round-9-pairings) [8](/nl/articles/event-coverage/2005/09-10-round-8-pairings) [7](/nl/articles/event-coverage/2005/09-10-round-7-pairings) [6](/nl/articles/event-coverage/2005/09-10-round-6-pairings)
+[12](/en/articles/event-coverage/2005/09-10-round-12-pairings) [11](/en/articles/event-coverage/2005/09-10-round-11-pairings) [10](/en/articles/event-coverage/2005/09-10-round-10-pairings) [9](/en/articles/event-coverage/2005/09-10-round-9-pairings) [8](/en/articles/event-coverage/2005/09-10-round-8-pairings) [7](/en/articles/event-coverage/2005/09-10-round-7-pairings) [6](/en/articles/event-coverage/2005/09-10-round-6-pairings)
 
-[5](/nl/articles/event-coverage/2005/09-09-round-5-pairings) [4](/nl/articles/event-coverage/2005/09-09-round-4-pairings) [3](/nl/articles/event-coverage/2005/09-09-round-3-pairings) [2](/nl/articles/event-coverage/2005/09-09-round-2-pairings) [1](/nl/articles/event-coverage/2005/09-09-round-1-pairings)
+[5](/en/articles/event-coverage/2005/09-09-round-5-pairings) [4](/en/articles/event-coverage/2005/09-09-round-4-pairings) [3](/en/articles/event-coverage/2005/09-09-round-3-pairings) [2](/en/articles/event-coverage/2005/09-09-round-2-pairings) [1](/en/articles/event-coverage/2005/09-09-round-1-pairings)
 
 Results
 
-[12](/nl/articles/event-coverage/2005/09-10-round-12-results) [11](/nl/articles/event-coverage/2005/09-10-round-11-results) [10](/nl/articles/event-coverage/2005/09-10-round-10-results) [9](/nl/articles/event-coverage/2005/09-10-round-9-results) [8](/nl/articles/event-coverage/2005/09-10-round-8-results) [7](/nl/articles/event-coverage/2005/09-10-round-7-results) [6](/nl/articles/event-coverage/2005/09-10-round-6-results)
+[12](/en/articles/event-coverage/2005/09-10-round-12-results) [11](/en/articles/event-coverage/2005/09-10-round-11-results) [10](/en/articles/event-coverage/2005/09-10-round-10-results) [9](/en/articles/event-coverage/2005/09-10-round-9-results) [8](/en/articles/event-coverage/2005/09-10-round-8-results) [7](/en/articles/event-coverage/2005/09-10-round-7-results) [6](/en/articles/event-coverage/2005/09-10-round-6-results)
 
-[5](/nl/articles/event-coverage/2005/09-09-round-5-results) [4](/nl/articles/event-coverage/2005/09-09-round-4-results) [3](/nl/articles/event-coverage/2005/09-09-round-3-results) [2](/nl/articles/event-coverage/2005/09-09-round-2-results) [1](/nl/articles/event-coverage/2005/09-09-round-1-results)
+[5](/en/articles/event-coverage/2005/09-09-round-5-results) [4](/en/articles/event-coverage/2005/09-09-round-4-results) [3](/en/articles/event-coverage/2005/09-09-round-3-results) [2](/en/articles/event-coverage/2005/09-09-round-2-results) [1](/en/articles/event-coverage/2005/09-09-round-1-results)
 
 Standings
 
-[12](/nl/articles/event-coverage/2005/09-10-round-12-standings) [11](/nl/articles/event-coverage/2005/09-10-round-11-standings) [10](/nl/articles/event-coverage/2005/09-10-round-10-standings) [9](/nl/articles/event-coverage/2005/09-10-round-9-standings) [8](/nl/articles/event-coverage/2005/09-10-round-8-standings) [7](/nl/articles/event-coverage/2005/09-10-round-7-standings) [6](/nl/articles/event-coverage/2005/09-10-round-6-standings)
+[12](/en/articles/event-coverage/2005/09-10-round-12-standings) [11](/en/articles/event-coverage/2005/09-10-round-11-standings) [10](/en/articles/event-coverage/2005/09-10-round-10-standings) [9](/en/articles/event-coverage/2005/09-10-round-9-standings) [8](/en/articles/event-coverage/2005/09-10-round-8-standings) [7](/en/articles/event-coverage/2005/09-10-round-7-standings) [6](/en/articles/event-coverage/2005/09-10-round-6-standings)
 
-[5](/nl/articles/event-coverage/2005/09-09-round-5-standings) [4](/nl/articles/event-coverage/2005/09-09-round-4-standings) [3](/nl/articles/event-coverage/2005/09-09-round-3-standings) [2](/nl/articles/event-coverage/2005/09-09-round-2-standings) [1](/nl/articles/event-coverage/2005/09-09-round-1-standings)
+[5](/en/articles/event-coverage/2005/09-09-round-5-standings) [4](/en/articles/event-coverage/2005/09-09-round-4-standings) [3](/en/articles/event-coverage/2005/09-09-round-3-standings) [2](/en/articles/event-coverage/2005/09-09-round-2-standings) [1](/en/articles/event-coverage/2005/09-09-round-1-standings)
 
 ## BLOG
 

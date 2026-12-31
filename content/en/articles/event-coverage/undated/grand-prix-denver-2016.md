@@ -974,13 +974,13 @@ PAIRINGS
 
 DAY ONE:   [1](/en/events/2016/gpden16/round-1-pairings)  [2](/en/events/2016/gpden16/round-2-pairings)   [3](/en/events/2016/gpden16/round-3-pairings)   [4](/en/events/2016/gpden16/round-4-pairings)   [5](/en/events/2016/gpden16/round-5-pairings)   [6](/en/events/2016/gpden16/round-6-pairings)   [7](/en/events/2016/gpden16/round-7-pairings)   [8](/en/events/2016/gpden16/round-8-pairings)   [9](/en/events/2016/gpden16/round-9-pairings) 
 
-DAY TWO:   [10](/en/events/2016/gpden16/round-10-pairings)   [11](/en/events/2016/gpden16/round-11-pairings)   [12](/en/events/2016/gpden16/round-12-pairings)   [13](/en/events/2016/gpden16/round-13-pairings)   [14](/en/events/2016/gpden16/round-14-pairings)   [15](/it/events/2016/gpden16/round-15-pairings) 
+DAY TWO:   [10](/en/events/2016/gpden16/round-10-pairings)   [11](/en/events/2016/gpden16/round-11-pairings)   [12](/en/events/2016/gpden16/round-12-pairings)   [13](/en/events/2016/gpden16/round-13-pairings)   [14](/en/events/2016/gpden16/round-14-pairings)   [15](/en/events/2016/gpden16/round-15-pairings) 
 
 RESULTS
 
 DAY ONE:   [1](/en/events/2016/gpden16/round-1-results)   [2](/en/events/2016/gpden16/round-2-results)   [3](/en/events/2016/gpden16/round-3-results)   [4](/en/events/2016/gpden16/round-4-results)   [5](/en/events/2016/gpden16/round-5-results)   [6](/en/events/2016/gpden16/round-6-results)   [7](/en/events/2016/gpden16/round-7-results)   [8](/en/events/2016/gpden16/round-8-results)   [9](/en/events/2016/gpden16/round-9-results) 
 
-DAY TWO:   [10](/en/events/2016/gpden16/round-10-results)   [11](/en/events/2016/gpden16/round-11-results)   [12](/en/events/2016/gpden16/round-12-results)   [13](/en/events/2016/gpden16/round-13-results)   [14](/en/events/2016/gpden16/round-14-results)   [15](/it/events/2016/gpden16/round-15-results) 
+DAY TWO:   [10](/en/events/2016/gpden16/round-10-results)   [11](/en/events/2016/gpden16/round-11-results)   [12](/en/events/2016/gpden16/round-12-results)   [13](/en/events/2016/gpden16/round-13-results)   [14](/en/events/2016/gpden16/round-14-results)   [15](/en/events/2016/gpden16/round-15-results) 
 
 STANDINGS
 

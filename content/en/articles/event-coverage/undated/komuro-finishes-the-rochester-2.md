@@ -253,7 +253,7 @@ Anton Jonsson, 3-1
 
     *by Paul Sottosanti*
 
-*   [Round 4](/it/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya): Pods
+*   [Round 4](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-11): Pods
 
     *by Event Coverage Staff*
 
@@ -273,7 +273,7 @@ Anton Jonsson, 3-1
 
     *by Ted Knutson*
 
-*   [Round 1](/it/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-3): Pods
+*   [Round 1](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-3-2): Pods
 
     *by Event Coverage Staff*
 
@@ -285,7 +285,7 @@ Anton Jonsson, 3-1
 
     *by Brian David-Marshall*
 
-*   [Info](/jav/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-10): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -303,22 +303,22 @@ Anton Jonsson, 3-1
 
 ## pairings, results, standings
 
-[Final](/de/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-4)
+[Final](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-4-2)
 
 Pairings
 
 [15](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-5) [14](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-14) [13](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-20) [12](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-15) [11](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-2) [10](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-17) [9](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-22) [8](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-3)
 
-[7](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-21) [6](/es/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-2) [5](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-7) [4](/it/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-2) [3](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-6) [2](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-5) [1](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-7)
+[7](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-21) [6](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-2-2) [5](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-7-2) [4](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-2-2) [3](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-6) [2](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-5-2) [1](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-7)
 
 Results
 
 [15](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-3) [14](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-2) [13](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-12) [12](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-24) [11](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-16) [10](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-4) [9](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya) [8](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-23)
 
-[7](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-26) [6](/es/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya) [5](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-10) [4](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-12) [3](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya) [2](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-4) [1](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-2)
+[7](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-26) [6](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-28) [5](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-10-2) [4](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-12-2) [3](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-12) [2](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-4-2) [1](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-2-3)
 
 Standings
 
-[15](/de/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-2) [14](/de/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-3) [13](/de/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya) [12](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-11) [11](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-4) [10](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-6) [9](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-9) [8](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-2)
+[15](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-2-2) [14](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-3-2) [13](/en/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya-17) [12](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-11-2) [11](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-4-2) [10](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-6-2) [9](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-9-2) [8](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-2-3)
 
-[7](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-3) [6](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-5) [5](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya) [4](/de/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-8) [3](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-9) [2](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-3) [1](/de/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-8)
+[7](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-3-2) [6](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-5-2) [5](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-29) [4](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-8-2) [3](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-9) [2](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-3-3) [1](/en/articles/event-coverage/2005/01-27-live-coverage-of-2005-pro-tour-nagoya-8)

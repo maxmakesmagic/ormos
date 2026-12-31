@@ -1086,7 +1086,7 @@ Michael Hantz
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 
-[FINAL STANDINGS](/nl/events/2016/gppor16/final-standings) 
+[FINAL STANDINGS](/en/events/2016/gppor16/final-standings) 
 
 Note: final standings reflect the number of players participating in the event, not the number of preregistered players.
 

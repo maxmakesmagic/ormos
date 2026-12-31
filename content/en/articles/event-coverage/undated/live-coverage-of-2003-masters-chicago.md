@@ -205,7 +205,7 @@ Ken Ho, 2-0
 
 Gateway Pairings
 
-[6](/en/articles/event-coverage/2003/01-17-round-6-pairings) [5](/en/articles/event-coverage/2003/01-17-round-5-pairings) [4](/en/articles/event-coverage/2003/01-17-round-4-pairings) [3](/de/articles/event-coverage/2003/01-17-round-3-pairings) [2](/en/articles/event-coverage/2003/01-17-round-2-pairings) [1](/en/articles/event-coverage/2003/01-17-round-1-pairings)
+[6](/en/articles/event-coverage/2003/01-17-round-6-pairings) [5](/en/articles/event-coverage/2003/01-17-round-5-pairings) [4](/en/articles/event-coverage/2003/01-17-round-4-pairings) [3](/en/articles/event-coverage/2003/01-17-round-3-pairings-2) [2](/en/articles/event-coverage/2003/01-17-round-2-pairings) [1](/en/articles/event-coverage/2003/01-17-round-1-pairings)
 
 Gateway Results
 

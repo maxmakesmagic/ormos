@@ -75,7 +75,7 @@ Qualifiers for [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifie
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 
 *   [Austin, Texas](/en/articles/event-coverage/2012/08-14-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-2)
-*   [Burnsville, Minnesota](/dan/articles/event-coverage/2012/08-14-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists)
+*   [Burnsville, Minnesota](/en/articles/event-coverage/2012/08-14-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-7)
 *   [Fayetteville, North Carolina](/en/articles/event-coverage/2012/08-14-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-6)
 *   [Lincoln, Nebraska](/en/articles/event-coverage/2012/08-14-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-4)
 *   [Lindenhurst, Illinois](/en/articles/event-coverage/2012/08-14-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists)

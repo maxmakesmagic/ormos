@@ -134,11 +134,11 @@ Aaron Brackmann, 3-0
 
     *by Event Coverage Staff*
 
-*   [Round 13](/it/articles/event-coverage/2006/05-06-round-13-pods): Pods
+*   [Round 13](/en/articles/event-coverage/2006/05-06-round-13-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 10](/it/articles/event-coverage/2006/05-06-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2006/05-06-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -154,11 +154,11 @@ Aaron Brackmann, 3-0
 
     *by Keita Mori*
 
-*   [Round 7](/it/articles/event-coverage/2006/05-05-round-7-pods): Pods
+*   [Round 7](/en/articles/event-coverage/2006/05-05-round-7-pods): Pods
 
     *by Event Coverage Staff*
 
-*   [Round 4](/it/articles/event-coverage/2006/05-05-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2006/05-05-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -170,7 +170,7 @@ Aaron Brackmann, 3-0
 
     *by Event Coverage Staff*
 
-*   [Info](/es/articles/event-coverage/2006/05-05-day-1-player-list): Day 1 Player List
+*   [Info](/en/articles/event-coverage/2006/05-05-day-1-player-list): Day 1 Player List
 
     *by Event Coverage Staff*
 
@@ -184,25 +184,25 @@ Aaron Brackmann, 3-0
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Takuya Osawa [JPN]</b></td>&#10;			<td>$40,000</td>&#10;		</tr><tr><td>2. <b>Aaron Brackmann [DEU]</b></td>&#10;			<td>$22,000</td>&#10;		</tr><tr><td>3. <b>Shuhei Nakamura [JPN]</b></td>&#10;			<td>$15,000</td>&#10;		</tr><tr><td>4. <b>Christian Huttenberger [DEU]</b></td>&#10;			<td>$14,000</td>&#10;		</tr><tr><td>5. <b>Rasmus Sibast [DNK]</b></td>&#10;			<td>$11,500</td>&#10;		</tr><tr><td>6. <b>Antonino De Rosa [USA]</b></td>&#10;			<td>$11,000</td>&#10;		</tr><tr><td>7. <b>Joe Crosby [USA]</b></td>&#10;			<td>$10,500</td>&#10;		</tr><tr><td>8. <b>Quentin Martin [ENG]</b></td>&#10;			<td>$10,500</td>&#10;		</tr></tbody></table>
 
-[最終](/it/articles/event-coverage/2006/05-07-final-standings)
+[最終](/en/articles/event-coverage/2006/05-07-final-standings)
 
 組合
 
-[15](/en/articles/event-coverage/2006/05-06-round-15-pairings) [14](/it/articles/event-coverage/2006/05-06-round-14-pairings) [13](/en/articles/event-coverage/2006/05-06-round-13-pairings) [12](/en/articles/event-coverage/2006/05-06-round-12-pairings) [11](/en/articles/event-coverage/2006/05-06-round-11-pairings) [10](/en/articles/event-coverage/2006/05-06-round-10-pairings) [9](/en/articles/event-coverage/2006/05-06-round-9-pairings) [8](https://web.archive.org/web/20220519114707/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2006-05-06)
+[15](/en/articles/event-coverage/2006/05-06-round-15-pairings) [14](/en/articles/event-coverage/2006/05-06-round-14-pairings) [13](/en/articles/event-coverage/2006/05-06-round-13-pairings) [12](/en/articles/event-coverage/2006/05-06-round-12-pairings) [11](/en/articles/event-coverage/2006/05-06-round-11-pairings) [10](/en/articles/event-coverage/2006/05-06-round-10-pairings) [9](/en/articles/event-coverage/2006/05-06-round-9-pairings) [8](https://web.archive.org/web/20220519114707/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2006-05-06)
 
-[7](https://web.archive.org/web/20220516051449/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-05-05) [6](/it/articles/event-coverage/2006/05-05-round-6-pairings) [5](/it/articles/event-coverage/2006/05-05-round-5-pairings) [4](/it/articles/event-coverage/2006/05-05-round-4-pairings) [3](/it/articles/event-coverage/2006/05-05-round-3-pairings) [2](/it/articles/event-coverage/2006/05-05-round-2-pairings) [1](/it/articles/event-coverage/2006/05-05-round-1-pairings)
+[7](https://web.archive.org/web/20220516051449/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-05-05) [6](/en/articles/event-coverage/2006/05-05-round-6-pairings) [5](/en/articles/event-coverage/2006/05-05-round-5-pairings) [4](/en/articles/event-coverage/2006/05-05-round-4-pairings) [3](/en/articles/event-coverage/2006/05-05-round-3-pairings) [2](/en/articles/event-coverage/2006/05-05-round-2-pairings) [1](/en/articles/event-coverage/2006/05-05-round-1-pairings)
 
 結果
 
-[15](https://web.archive.org/web/20220517021718/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-results-2006-05-06) [14](/it/articles/event-coverage/2006/05-06-round-14-results) [13](https://web.archive.org/web/20220518043348/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2006-05-06) [12](https://web.archive.org/web/20220521232926/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2006-05-06) [11](https://web.archive.org/web/20220524132139/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2006-05-06) [10](/en/articles/event-coverage/2006/05-06-round-10-results) [9](/en/articles/event-coverage/2006/05-06-round-9-results) [8](/en/articles/event-coverage/2006/05-06-round-8-results)
+[15](https://web.archive.org/web/20220517021718/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-results-2006-05-06) [14](/en/articles/event-coverage/2006/05-06-round-14-results) [13](https://web.archive.org/web/20220518043348/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2006-05-06) [12](https://web.archive.org/web/20220521232926/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2006-05-06) [11](https://web.archive.org/web/20220524132139/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2006-05-06) [10](/en/articles/event-coverage/2006/05-06-round-10-results) [9](/en/articles/event-coverage/2006/05-06-round-9-results) [8](/en/articles/event-coverage/2006/05-06-round-8-results)
 
-[7](https://web.archive.org/web/20220524070322/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2006-05-05) [6](/it/articles/event-coverage/2006/05-05-round-6-results) [5](/it/articles/event-coverage/2006/05-05-round-5-results) [4](/it/articles/event-coverage/2006/05-05-round-4-results) [3](/it/articles/event-coverage/2006/05-05-round-3-results) [2](/it/articles/event-coverage/2006/05-05-round-2-results) [1](/it/articles/event-coverage/2006/05-05-round-1-results)
+[7](https://web.archive.org/web/20220524070322/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2006-05-05) [6](/en/articles/event-coverage/2006/05-05-round-6-results) [5](/en/articles/event-coverage/2006/05-05-round-5-results) [4](/en/articles/event-coverage/2006/05-05-round-4-results) [3](/en/articles/event-coverage/2006/05-05-round-3-results) [2](/en/articles/event-coverage/2006/05-05-round-2-results) [1](/en/articles/event-coverage/2006/05-05-round-1-results)
 
 順位
 
-[15](/it/articles/event-coverage/2006/05-06-round-15-standings) [14](/it/articles/event-coverage/2006/05-06-round-14-standings) [13](/it/articles/event-coverage/2006/05-06-round-13-standings) [12](/it/articles/event-coverage/2006/05-06-round-12-standings) [11](/it/articles/event-coverage/2006/05-06-round-11-standings) [10](/it/articles/event-coverage/2006/05-06-round-10-standings) [9](/it/articles/event-coverage/2006/05-06-round-9-standings) [8](/it/articles/event-coverage/2006/05-06-round-8-standings)
+[15](/en/articles/event-coverage/2006/05-06-round-15-standings) [14](/en/articles/event-coverage/2006/05-06-round-14-standings) [13](/en/articles/event-coverage/2006/05-06-round-13-standings) [12](/en/articles/event-coverage/2006/05-06-round-12-standings) [11](/en/articles/event-coverage/2006/05-06-round-11-standings) [10](/en/articles/event-coverage/2006/05-06-round-10-standings) [9](/en/articles/event-coverage/2006/05-06-round-9-standings) [8](/en/articles/event-coverage/2006/05-06-round-8-standings)
 
-[7](/it/articles/event-coverage/2006/05-05-round-7-standings) [6](/it/articles/event-coverage/2006/05-05-round-6-standings) [5](/it/articles/event-coverage/2006/05-05-round-5-standings) [4](/it/articles/event-coverage/2006/05-05-round-4-standings) [3](/it/articles/event-coverage/2006/05-05-round-3-standings) [2](/it/articles/event-coverage/2006/05-05-round-2-standings) [1](/it/articles/event-coverage/2006/05-05-round-1-standings)
+[7](/en/articles/event-coverage/2006/05-05-round-7-standings) [6](/en/articles/event-coverage/2006/05-05-round-6-standings) [5](/en/articles/event-coverage/2006/05-05-round-5-standings) [4](/en/articles/event-coverage/2006/05-05-round-4-standings) [3](/en/articles/event-coverage/2006/05-05-round-3-standings) [2](/en/articles/event-coverage/2006/05-05-round-2-standings) [1](/en/articles/event-coverage/2006/05-05-round-1-standings)
 
 ……今日は本当にありがとうございました。
 

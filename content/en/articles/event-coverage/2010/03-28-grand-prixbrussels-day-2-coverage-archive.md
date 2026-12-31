@@ -160,7 +160,7 @@ render_recovery:
       
 *   *by Event Coverage Staff*
 
-    [Info](/nl/events/2010/gpbru10/grand-prixbrussels-day-1-blue-playerlist): Day 1 Blue Playerlist
+    [Info](/en/events/2010/gpbru10/grand-prixbrussels-day-1-blue-playerlist): Day 1 Blue Playerlist
       
 *   *by Event Coverage Staff*
 
@@ -168,7 +168,7 @@ render_recovery:
       
 *   *by Event Coverage Staff*
 
-    [Info](/de/events/2010/gpbru10/grand-prixbrussels-day-1-green-playerlist): Day 1 Green Playerlist
+    [Info](/en/events/2010/gpbru10/grand-prixbrussels-day-1-green-playerlist): Day 1 Green Playerlist
       
 *   *by Event Coverage Staff*
 

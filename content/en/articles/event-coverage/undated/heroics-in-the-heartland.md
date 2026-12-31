@@ -134,7 +134,7 @@ Romão, Carlos E 2-0
 
     *by Bill Stark*
 
-*   [Top 8 Decklists](/nob/articles/event-coverage/2008/10-18-top-8-decklists-2)
+*   [Top 8 Decklists](/en/articles/event-coverage/2008/10-18-top-8-decklists-2)
 
     *by Bill Stark*
 
@@ -202,13 +202,13 @@ Pairings
 
 [15](/en/articles/event-coverage/2008/10-18-pairings-round-15) [14](/en/articles/event-coverage/2008/10-18-pairings-round-14) [13](/en/events/2008/gpkc08/pairings-round-13) [12](/en/events/2008/gpkc08/pairings-round-12) [11](/en/events/2008/gpkc08/pairings-round-11) [10](/en/events/2008/gpkc08/pairings-round-10)
 
-[9](/en/articles/event-coverage/2008/10-18-pairings-round-9) [8](/nob/events/2008/gpkc08/pairings-round-8) [7](/en/articles/event-coverage/2008/10-18-pairings-round-7) [6](/en/articles/event-coverage/2008/10-18-pairings-round-6) [5](/en/events/2008/gpkc08/pairings-round-5) [4](/nl/events/2008/gpkc08/pairings-round-4) [3](/en/articles/event-coverage/2008/10-18-pairings-round-3) [2](/en/events/2008/gpkc08/pairings-round-2) [1](/nl/events/2008/gpkc08/pairings-round-1)
+[9](/en/articles/event-coverage/2008/10-18-pairings-round-9) [8](/en/events/2008/gpkc08/pairings-round-8) [7](/en/articles/event-coverage/2008/10-18-pairings-round-7) [6](/en/articles/event-coverage/2008/10-18-pairings-round-6) [5](/en/events/2008/gpkc08/pairings-round-5) [4](/en/events/2008/gpkc08/pairings-round-4) [3](/en/articles/event-coverage/2008/10-18-pairings-round-3) [2](/en/events/2008/gpkc08/pairings-round-2) [1](/en/events/2008/gpkc08/pairings-round-1)
 
 Results
 
 [15](/en/articles/event-coverage/2008/10-18-results-round-15) [14](/en/articles/event-coverage/2008/10-18-results-round-14) [13](/en/articles/event-coverage/2008/10-18-results-round-13) [12](/en/events/2008/gpkc08/results-round-12) [11](/en/events/2008/gpkc08/results-round-11) [10](/en/events/2008/gpkc08/results-round-10)
 
-[9](/en/articles/event-coverage/2008/10-18-results-round-9-2) [8](/en/articles/event-coverage/2008/10-18-results-round-8) [7](https://web.archive.org/web/20220807160653/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-10-18-0) [6](https://web.archive.org/web/20220807221623/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-6-2008-10-18-0) [5](/nl/events/2008/gpkc08/results-round-5) [4](/en/articles/event-coverage/2008/10-18-results-round-4) [3](/nl/events/2008/gpkc08/results-round-3) [2](/nl/events/2008/gpkc08/results-round-2) [1](/nl/events/2008/gpkc08/results-round-1)
+[9](/en/articles/event-coverage/2008/10-18-results-round-9-2) [8](/en/articles/event-coverage/2008/10-18-results-round-8) [7](https://web.archive.org/web/20220807160653/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-10-18-0) [6](https://web.archive.org/web/20220807221623/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-6-2008-10-18-0) [5](/en/events/2008/gpkc08/results-round-5) [4](/en/articles/event-coverage/2008/10-18-results-round-4) [3](/en/events/2008/gpkc08/results-round-3) [2](/en/events/2008/gpkc08/results-round-2) [1](/en/events/2008/gpkc08/results-round-1)
 
 Standings
 

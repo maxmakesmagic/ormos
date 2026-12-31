@@ -28,6 +28,10 @@ The builder adds the label “Archivist:” and excludes the box from search.
 
 ## Language editions
 
+Set `lang` to the language of the page. The original import recorded its guess in `detected_lang` and `metadata_evidence.*.lang_detected`. Keep those fields and the language in each source record.
+
+Read the prose first. For standings, pairings and decklists, use the title, table headings and result labels. Ignore player names, card names and the language of the deck controls. Wizards sometimes served the same table at several language URLs. A different sort order or URL alone does not make a translation.
+
 For a confirmed translation, set `translation_of` to the original article’s permanent ID. For example, [Stämme im Heim](../content/de/articles/makingmagic/2002/09-23-tribals-in-your-court.md) uses `translation_of: xdfv89sn` to link to [Tribal’s in Your Court](../content/en/articles/makingmagic/2002/09-23-tribals-in-your-court.md). Keep each edition’s own ID, language, title, credits and publication date.
 
 Ormos links the editions on each page. Browse lists group only the editions that belong in that list. Each edition stays in the search index for its language.

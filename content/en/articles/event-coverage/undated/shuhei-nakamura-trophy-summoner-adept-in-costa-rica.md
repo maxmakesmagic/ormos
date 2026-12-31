@@ -170,25 +170,25 @@ David Sharfman, 2-1
 
 ## pairings, results, standings
 
-[Final Standings](/es/events/2012/gpcr12/grand-prix-costa-rica-final-standings) 
+[Final Standings](/en/events/2012/gpcr12/grand-prix-costa-rica-final-standings) 
 
 Pairings
 
-[14](/es/events/2012/gpcr12/grand-prix-costa-rica-round-14-pairings) [13](/es/events/2012/gpcr12/grand-prix-costa-rica-round-13-pairings) [12](/es/events/2012/gpcr12/grand-prix-costa-rica-round-12-pairings) [11](/pt/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-11-pairings) [10](/pt/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-10-pairings) [9](/pt/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-9-pairings)
+[14](/en/events/2012/gpcr12/grand-prix-costa-rica-round-14-pairings) [13](/en/events/2012/gpcr12/grand-prix-costa-rica-round-13-pairings) [12](/en/events/2012/gpcr12/grand-prix-costa-rica-round-12-pairings) [11](/en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-11-pairings) [10](/en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-10-pairings) [9](/en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-9-pairings)
 
-[8](/es/events/2012/gpcr12/grand-prix-costa-rica-round-8-pairings) [7](/es/events/2012/gpcr12/grand-prix-costa-rica-round-7-pairings) [6](/es/events/2012/gpcr12/grand-prix-costa-rica-round-6-pairings) [5](/es/events/2012/gpcr12/grand-prix-costa-rica-round-5-pairings) [4](/es/events/2012/gpcr12/grand-prix-costa-rica-round-4-pairings) [3](/es/events/2012/gpcr12/grand-prix-costa-rica-round-3-pairings) [2](/es/events/2012/gpcr12/grand-prix-costa-rica-round-2-pairings) [1](/es/events/2012/gpcr12/grand-prix-costa-rica-round-1-pairings)
+[8](/en/events/2012/gpcr12/grand-prix-costa-rica-round-8-pairings) [7](/en/events/2012/gpcr12/grand-prix-costa-rica-round-7-pairings) [6](/en/events/2012/gpcr12/grand-prix-costa-rica-round-6-pairings) [5](/en/events/2012/gpcr12/grand-prix-costa-rica-round-5-pairings) [4](/en/events/2012/gpcr12/grand-prix-costa-rica-round-4-pairings) [3](/en/events/2012/gpcr12/grand-prix-costa-rica-round-3-pairings) [2](/en/events/2012/gpcr12/grand-prix-costa-rica-round-2-pairings) [1](/en/events/2012/gpcr12/grand-prix-costa-rica-round-1-pairings)
 
 Results
 
 [14](https://web.archive.org/web/20220129052818/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-14-results-2012-09-16) [13](https://web.archive.org/web/20220120212730/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-13-results-2012-09-16) [12](https://web.archive.org/web/20220117155010/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-12-results-2012-09-16) [11](https://web.archive.org/web/20220128220629/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-11-results-2012-09-16) [10](https://web.archive.org/web/20220119150232/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-10-results-2012-09-16) [9](https://web.archive.org/web/20211130161706/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-9-results-2012-09-16)
 
-[8](/es/events/2012/gpcr12/grand-prix-costa-rica-round-8-results) [7](/es/events/2012/gpcr12/grand-prix-costa-rica-round-7-results) [6](/es/events/2012/gpcr12/grand-prix-costa-rica-round-6-results) [5](/es/events/2012/gpcr12/grand-prix-costa-rica-round-5-results) [4](/es/events/2012/gpcr12/grand-prix-costa-rica-round-4-results) [3](/es/events/2012/gpcr12/grand-prix-costa-rica-round-3-results) [2](/es/events/2012/gpcr12/grand-prix-costa-rica-round-2-results) [1](/es/events/2012/gpcr12/grand-prix-costa-rica-round-1-results)
+[8](/en/events/2012/gpcr12/grand-prix-costa-rica-round-8-results) [7](/en/events/2012/gpcr12/grand-prix-costa-rica-round-7-results) [6](/en/events/2012/gpcr12/grand-prix-costa-rica-round-6-results) [5](/en/events/2012/gpcr12/grand-prix-costa-rica-round-5-results) [4](/en/events/2012/gpcr12/grand-prix-costa-rica-round-4-results) [3](/en/events/2012/gpcr12/grand-prix-costa-rica-round-3-results) [2](/en/events/2012/gpcr12/grand-prix-costa-rica-round-2-results) [1](/en/events/2012/gpcr12/grand-prix-costa-rica-round-1-results)
 
 Standings
 
-[14](/es/events/2012/gpcr12/grand-prix-costa-rica-round-14-standings) [13](/es/events/2012/gpcr12/grand-prix-costa-rica-round-13-standings) [12](/es/events/2012/gpcr12/grand-prix-costa-rica-round-12-standings) [11](/es/events/2012/gpcr12/grand-prix-costa-rica-round-11-standings) [10](/es/events/2012/gpcr12/grand-prix-costa-rica-round-10-standings) [9](/es/events/2012/gpcr12/grand-prix-costa-rica-round-9-standings)
+[14](/en/events/2012/gpcr12/grand-prix-costa-rica-round-14-standings) [13](/en/events/2012/gpcr12/grand-prix-costa-rica-round-13-standings) [12](/en/events/2012/gpcr12/grand-prix-costa-rica-round-12-standings) [11](/en/events/2012/gpcr12/grand-prix-costa-rica-round-11-standings) [10](/en/events/2012/gpcr12/grand-prix-costa-rica-round-10-standings) [9](/en/events/2012/gpcr12/grand-prix-costa-rica-round-9-standings)
 
-[8](/es/events/2012/gpcr12/grand-prix-costa-rica-round-8-standings) [7](/es/events/2012/gpcr12/grand-prix-costa-rica-round-7-standings) [6](/es/events/2012/gpcr12/grand-prix-costa-rica-round-6-standings) [5](/es/events/2012/gpcr12/grand-prix-costa-rica-round-5-standings) [4](/es/events/2012/gpcr12/grand-prix-costa-rica-round-4-standings) [3](/es/events/2012/gpcr12/grand-prix-costa-rica-round-3-standings) [2](/es/events/2012/gpcr12/grand-prix-costa-rica-round-2-standings) [1](/es/events/2012/gpcr12/grand-prix-costa-rica-round-1-standings)
+[8](/en/events/2012/gpcr12/grand-prix-costa-rica-round-8-standings) [7](/en/events/2012/gpcr12/grand-prix-costa-rica-round-7-standings) [6](/en/events/2012/gpcr12/grand-prix-costa-rica-round-6-standings) [5](/en/events/2012/gpcr12/grand-prix-costa-rica-round-5-standings) [4](/en/events/2012/gpcr12/grand-prix-costa-rica-round-4-standings) [3](/en/events/2012/gpcr12/grand-prix-costa-rica-round-3-standings) [2](/en/events/2012/gpcr12/grand-prix-costa-rica-round-2-standings) [1](/en/events/2012/gpcr12/grand-prix-costa-rica-round-1-standings)
 
 ## Top 8 - Player Profiles
 

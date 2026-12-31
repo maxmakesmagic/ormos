@@ -421,7 +421,7 @@ A final point of note about the Borderpost cycle is quite what they do to [Maels
 
 ![](https://i.ormos.uk/58/cf/58cf446eb18efa49b7067b100cad4799d7218cd7bfcf62738f5c1775e8444736.jpg) In a format where [Broodmate Dragon](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) s have been ruling the skies thus far, it seemed that the original dragon-master Brian Kibler’s return was aptly timed. Having been lured by the exotic location, Kibler took down a PTQ with a deck sporting, of all things, Cabal Interrogator. Now that he’s here, Brian has a whole new style. Somehow, the trademark flowery shirts and headphones didn’t seem appropriate for Brian coming here where everybody seems to be rocking that look.
 
-Having seen the “[suit up for Berlin](/swe/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)“ campaign, Brian is the latest pro player to be seen on the Tour in a suit, and not a swimsuit either. Kibler, being Kibler, has done it in his own special way.
+Having seen the “[suit up for Berlin](/en/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)“ campaign, Brian is the latest pro player to be seen on the Tour in a suit, and not a swimsuit either. Kibler, being Kibler, has done it in his own special way.
 
 “I was on Rodeo Drive with a couple of friends, and we walked into Bernini’s. When I saw this suit, not only did I know that I needed to have it in my life, but also that I would have to wear it to this Pro Tour.”
 

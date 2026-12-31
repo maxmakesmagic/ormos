@@ -145,7 +145,7 @@ Antoine Ruel, 3-2
 
     *by Kai Budde*
 
-*   [Decks](/cat/articles/event-coverage/2004/05-16-2004-pro-tour-san-diego-top-8-decklists): The Top 8 Decklists
+*   [Decks](/en/articles/event-coverage/2004/05-16-2004-pro-tour-san-diego-top-8-decklists): The Top 8 Decklists
 
     *by Event Coverage Staff*
 
@@ -193,7 +193,7 @@ Antoine Ruel, 3-2
 
     *by Paul Sottosanti*
 
-*   [Round 13](/nob/articles/event-coverage/2004/05-15-round-13-pods): Pods
+*   [Round 13](/en/articles/event-coverage/2004/05-15-round-13-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -237,7 +237,7 @@ Antoine Ruel, 3-2
 
     *by Toby Wachter*
 
-*   [Round 10](/nob/articles/event-coverage/2004/05-15-round-10-pods): Pods
+*   [Round 10](/en/articles/event-coverage/2004/05-15-round-10-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -289,7 +289,7 @@ Antoine Ruel, 3-2
 
     *by Paul Sottosanti*
 
-*   [Round 7](/nob/articles/event-coverage/2004/05-14-round-7-pods): Pods
+*   [Round 7](/en/articles/event-coverage/2004/05-14-round-7-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -333,7 +333,7 @@ Antoine Ruel, 3-2
 
     *by Toby Wachter*
 
-*   [Round 4](/it/articles/event-coverage/2004/05-14-round-4-pods): Pods
+*   [Round 4](/en/articles/event-coverage/2004/05-14-round-4-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -365,7 +365,7 @@ Antoine Ruel, 3-2
 
     *by Toby Wachter*
 
-*   [Round 1](/it/articles/event-coverage/2004/05-14-round-1-pods): Pods
+*   [Round 1](/en/articles/event-coverage/2004/05-14-round-1-pods): Pods
 
     *by Event Coverage Staff*
 
@@ -393,16 +393,16 @@ Pairings
 
 [15](/en/articles/event-coverage/2004/05-15-round-15-pairings) [14](/en/articles/event-coverage/2004/05-15-round-14-pairings) [13](/en/articles/event-coverage/2004/05-15-round-13-pairings) [12](/en/articles/event-coverage/2004/05-15-round-12-pairings) [11](/en/articles/event-coverage/2004/05-15-round-11-pairings) [10](/en/articles/event-coverage/2004/05-15-round-10-pairings) [9](/en/articles/event-coverage/2004/05-15-round-9-pairings) [8](/en/articles/event-coverage/2004/05-15-round-8-pairings)
 
-[7](/en/articles/event-coverage/2004/05-14-round-7-pairings) [6](/de/articles/event-coverage/2004/05-14-round-6-pairings) [5](/nob/articles/event-coverage/2004/05-14-round-5-pairings) [4](/it/articles/event-coverage/2004/05-14-round-4-pairings) [3](/en/articles/event-coverage/2004/05-14-round-3-pairings) [2](/en/articles/event-coverage/2004/05-14-round-2-pairings) [1](/en/articles/event-coverage/2004/05-14-round-1-pairings)
+[7](/en/articles/event-coverage/2004/05-14-round-7-pairings) [6](/en/articles/event-coverage/2004/05-14-round-6-pairings) [5](/en/articles/event-coverage/2004/05-14-round-5-pairings) [4](/en/articles/event-coverage/2004/05-14-round-4-pairings) [3](/en/articles/event-coverage/2004/05-14-round-3-pairings) [2](/en/articles/event-coverage/2004/05-14-round-2-pairings) [1](/en/articles/event-coverage/2004/05-14-round-1-pairings)
 
 Results
 
 [15](/en/articles/event-coverage/2004/05-15-round-15-results) [14](/en/articles/event-coverage/2004/05-15-round-14-results) [13](/en/articles/event-coverage/2004/05-15-round-13-results) [12](/en/articles/event-coverage/2004/05-15-round-12-results) [11](/en/articles/event-coverage/2004/05-15-round-11-results) [10](/en/articles/event-coverage/2004/05-15-round-10-results) [9](/en/articles/event-coverage/2004/05-15-round-9-results) [8](/en/articles/event-coverage/2004/05-15-round-8-results)
 
-[7](/en/articles/event-coverage/2004/05-14-round-7-results) [6](/de/articles/event-coverage/2004/05-14-round-6-results) [5](/nob/articles/event-coverage/2004/05-14-round-5-results) [4](/en/articles/event-coverage/2004/05-14-round-4-results) [3](/en/articles/event-coverage/2004/05-14-round-3-results) [2](/en/articles/event-coverage/2004/05-14-round-2-results) [1](/en/articles/event-coverage/2004/05-14-round-1-results)
+[7](/en/articles/event-coverage/2004/05-14-round-7-results) [6](/en/articles/event-coverage/2004/05-14-round-6-results) [5](/en/articles/event-coverage/2004/05-14-round-5-results) [4](/en/articles/event-coverage/2004/05-14-round-4-results) [3](/en/articles/event-coverage/2004/05-14-round-3-results) [2](/en/articles/event-coverage/2004/05-14-round-2-results) [1](/en/articles/event-coverage/2004/05-14-round-1-results)
 
 Standings
 
 [15](https://web.archive.org/web/20220121045324/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-standings-2004-05-15) [14](/en/articles/event-coverage/2004/05-15-round-14-standings) [13](https://web.archive.org/web/20220127053615/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2004-05-15) [12](https://web.archive.org/web/20220126143516/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2004-05-15) [11](https://web.archive.org/web/20220117203056/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2004-05-15) [10](https://web.archive.org/web/20220122155326/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2004-05-15) [9](https://web.archive.org/web/20220124111903/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2004-05-15) [8](https://web.archive.org/web/20220117204442/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2004-05-15)
 
-[7](https://web.archive.org/web/20200927104808/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2004-05-14) [6](https://web.archive.org/web/20220126061524/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2004-05-14) [5](https://web.archive.org/web/20220125071354/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2004-05-14) [4](https://web.archive.org/web/20220128122342/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2004-05-14) [3](/it/articles/event-coverage/2004/05-14-round-3-standings) [2](/it/articles/event-coverage/2004/05-14-round-2-standings) [1](/it/articles/event-coverage/2004/05-14-round-1-standings)
+[7](https://web.archive.org/web/20200927104808/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2004-05-14) [6](https://web.archive.org/web/20220126061524/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2004-05-14) [5](https://web.archive.org/web/20220125071354/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2004-05-14) [4](https://web.archive.org/web/20220128122342/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2004-05-14) [3](/en/articles/event-coverage/2004/05-14-round-3-standings) [2](/en/articles/event-coverage/2004/05-14-round-2-standings) [1](/en/articles/event-coverage/2004/05-14-round-1-standings)

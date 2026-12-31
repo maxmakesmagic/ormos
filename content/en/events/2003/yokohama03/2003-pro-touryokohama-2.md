@@ -88,7 +88,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Yokohama This infor
 *   **[Artists](#artists)**
 *   **[Side Events](#sides)**
 *   **[Masters Information](/en/events/2002/masters/masters-series-2)**
-*   **[Invitation List](/es/events/2003/yokohama03/2003-pro-touryokohama)**
+*   **[Invitation List](/en/events/2003/yokohama03/2003-pro-touryokohama-3)**
 
 ![](https://i.ormos.uk/f8/05/f80552c09328435d64bac273d5b01dfbd9c8f7565cc01a9573a19e0ce843a9cd.jpg)
 

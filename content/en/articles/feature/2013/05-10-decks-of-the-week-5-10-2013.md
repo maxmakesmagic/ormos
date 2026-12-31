@@ -64,7 +64,7 @@ The *Dragon's Maze* Prerelease on **Magic Online** is going on *right now*! New 
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 
-*   [Mesa, Arizona](/dan/articles/event-coverage/2013/05-09-pro-tour-theros-qualifier-season-top-8-standard-decklists)
+*   [Mesa, Arizona](/en/articles/event-coverage/2013/05-09-pro-tour-theros-qualifier-season-top-8-standard-decklists)
 
 *   **Pro Tour *Theros* **Magic Online** PTQ**
 

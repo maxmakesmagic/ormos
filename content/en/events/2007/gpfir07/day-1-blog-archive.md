@@ -190,7 +190,7 @@ render_recovery:
 
     *by Rich Hagon*
 
-*   [Info](/it/events/2007/gpfir07/day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
+*   [Info](/en/events/2007/gpfir07/day-1-player-list-blue-bracket): Day 1 Player List (Blue Bracket)
 
     *by Event Coverage Staff*
   
