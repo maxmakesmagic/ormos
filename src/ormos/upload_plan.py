@@ -17,6 +17,7 @@ from typing import TextIO
 
 from .paths import FileDigest, read_json_lines, route, site_key
 
+CACHE_CONTROL = "public, max-age=300"
 CONTENT_TYPES = {
     ".css": "text/css",
     ".csv": "text/csv",
@@ -35,13 +36,6 @@ MIME_TYPES = MimeTypes()
 SHA256 = re.compile(r"[a-f0-9]{64}")
 UNSAFE_KEY = re.compile(r"[\\\x00-\x1f\x7f]")
 logger = logging.getLogger(__name__)
-
-
-def _cache_control(content_type: str) -> str:
-    cache = "public, max-age=300"
-    if content_type.partition(";")[0] == "text/html":
-        cache += ", no-transform"
-    return cache
 
 
 def _object_key(key: object) -> str:
@@ -83,7 +77,11 @@ class SiteObject:
             or (redirect is not None and not isinstance(redirect, str))
         ):
             raise ValueError(f"Invalid site object metadata: {key}")
-        cache = row.get("cache_control", _cache_control(content_type))
+        # Older inventories omitted the header and implied no-transform for HTML.
+        default = CACHE_CONTROL
+        if content_type.partition(";")[0] == "text/html":
+            default += ", no-transform"
+        cache = row.get("cache_control", default)
         if not isinstance(cache, str):
             raise ValueError(f"Invalid cache control for site object: {key}")  # noqa: TRY004
         return cls(key, size, digest, content_type, cache, redirect)
@@ -118,7 +116,7 @@ class SiteObject:
             digest.size,
             digest.sha256,
             content_type,
-            _cache_control(content_type),
+            CACHE_CONTROL,
             redirect,
         )
 

@@ -3,12 +3,14 @@
 import json
 import re
 from dataclasses import replace
+from datetime import date
 from pathlib import Path
 
 import pytest
 
 from ormos.content import ArticleSource, Document, Person
 from ormos.paths import site_file, write_new
+from ormos.profiles import AuthorProfile
 from ormos.search import SearchIndex
 from ormos.site import Site
 from ormos.videos import VideoLibrary
@@ -46,6 +48,20 @@ def _write_navigation(
 def _pagination(page: str) -> str:
     start = page.index('<nav class="pagination"')
     return page[start : page.index("</nav>", start)]
+
+
+def _directory_pages(site: Site, path: str) -> list[str]:
+    """Follow the navigation and make sure it reaches every numbered page once."""
+    remaining = {url for url in site.paths if url.startswith(f"{path}/page/")}
+    assert remaining
+    pages = [site_file(site.output, path).read_text()]
+    while link := re.search(r'href="([^"]+)" rel="next"', pages[-1]):
+        assert link[1] == f"{path}/page/{len(pages) + 1}"
+        remaining.remove(link[1])
+        pages.append(site_file(site.output, link[1]).read_text())
+    assert not remaining
+    assert all(page.count('<nav class="pagination"') == 2 for page in pages)
+    return pages
 
 
 def test_random_article_prefixes(tmp_path: Path) -> None:
@@ -538,6 +554,129 @@ def test_articles_landing_page_without_dated_articles(tmp_path: Path) -> None:
 
     assert "Browse 1 archived article." in landing
     assert f'href="{undated.path}"' in archive
+
+
+def test_directory_limit_counts_rendered_utf8_bytes(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Only split pages that exceed the budget, including escaping and multibyte text."""
+    path = "/events/by-event"
+    groups = [(f"/events/series-{i}", "日本語 & " * 40, i) for i in range(20)]
+    Site(tmp_path / "full").groups_page(path, "Events", groups)
+    original = site_file(tmp_path / "full", path).read_bytes()
+    monkeypatch.setattr("ormos.site.MAX_DIRECTORY_BYTES", len(original))
+    Site(tmp_path / "exact").groups_page(path, "Events", groups)
+    assert site_file(tmp_path / "exact", path).read_bytes() == original
+
+    monkeypatch.setattr("ormos.site.MAX_DIRECTORY_BYTES", len(original) - 1)
+    site = Site(tmp_path / "over")
+    site.groups_page(path, "Events", groups)
+    paths = [path, f"{path}/page/2"]
+    assert site.paths == set(paths)
+    links = []
+    for index, url in enumerate(paths, 1):
+        content = site_file(site.output, url).read_bytes()
+        assert len(content) < len(original)
+        html = content.decode()
+        assert f'<link rel="canonical" href="{url}">' in html
+        assert (
+            f'aria-current="page"><span class="visually-hidden">Page </span>{index}'
+            in html
+        )
+        nav = _pagination(html)
+        assert (
+            f'href="{paths[1]}" rel="next"' in nav
+            if index == 1
+            else f'href="{path}" rel="prev"' in nav
+        )
+        links.extend(re.findall(r'href="(/events/series-\d+)"', html))
+    assert links == [href for href, _, _ in groups]
+
+
+def test_oversized_column_keeps_editions_together(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Measure global and localized tables independently after grouping editions."""
+    monkeypatch.setattr("ormos.site.MAX_DIRECTORY_BYTES", 10500)
+    rows = [
+        replace(
+            _document(f"item-{i:02}", "2024-01-01"),
+            path=f"/en/articles/stories/2024/item-{i:02}",
+            title="Story " + "xyz" * 42,
+            column_slug="stories",
+            column="Stories",
+        )
+        for i in range(50)
+    ]
+    translation = replace(
+        rows[-1],
+        lang="fr",
+        id="french",
+        path="/fr/articles/stories/2024/french",
+        translation_of=rows[-1].id,
+    )
+    site = Site(tmp_path)
+    site.column_pages("stories", "Stories", [translation, *reversed(rows)])
+    assert "/fr/articles/stories/page/2" not in site.paths
+    assert (
+        "data-sort-scope" not in site_file(tmp_path, "/fr/articles/stories").read_text()
+    )
+    for path in ("/columns/stories", "/en/articles/stories"):
+        pages = _directory_pages(site, path)
+        assert all(len(page.encode()) <= 10500 for page in pages)
+        assert all("data-sort-scope" in page for page in pages)
+        collected = re.findall(
+            r'<td[^>]*><a href="(/en/articles/[^"]+)"', "".join(pages)
+        )
+        assert collected == [row.path for row in rows]
+        assert (translation.path in pages[-1]) == (path == "/columns/stories")
+
+
+def test_paginated_author_preserves_roles_and_profile(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Keep both roles in order when a page contains writing and translations."""
+    monkeypatch.setattr("ormos.site.MAX_DIRECTORY_BYTES", 12000)
+    person = Person("writer", "Writer")
+    profile = AuthorProfile("A biography", "/en/articles/item-00", date(2020, 1, 1))
+    site = Site(tmp_path, author_profiles={person.slug: profile})
+    records = [
+        replace(
+            _document(f"item-{i:02}", "2024-01-01"),
+            title=f"Item {i} " + "abc" * 60,
+            authors=(person,) if i < 17 else (),
+            translated_by=(person,) if i >= 17 else (),
+        )
+        for i in range(40)
+    ]
+    site.author_navigation(records)
+    for prefix in ("", "/en"):
+        path = f"{prefix}/authors/writer"
+        pages = _directory_pages(site, path)
+        assert all(len(page.encode()) <= 12000 for page in pages)
+        assert all("data-sort-scope" in page for page in pages)
+        assert "A biography" in pages[0] and not any(
+            "A biography" in page for page in pages[1:]
+        )
+        assert any("Written by" in page and "Translated by" in page for page in pages)
+        assert "Written by" not in pages[-1]
+        assert "Translated by" in pages[-1]
+        assert re.findall(r'<td><a href="(/en/articles/[^"]+)"', "".join(pages)) == [
+            doc.path for doc in records
+        ]
+
+
+def test_unsplittable_directory_row(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Reject an indivisible row instead of cutting its HTML or looping forever."""
+    monkeypatch.setattr("ormos.site.MAX_DIRECTORY_BYTES", 4000)
+    site = Site(tmp_path)
+    with pytest.raises(ValueError, match="Directory row exceeds the HTML limit"):
+        site.groups_page(
+            "/events/by-event", "Events", [("/events/huge", "x" * 4000, 1)]
+        )
+    assert not site.paths
 
 
 def test_author_tables_show_all_articles_in_date_order(

@@ -40,7 +40,9 @@
 </section>
 <div class="archive-home-supporters">{{ home_supporters() }}</div>
 {%- else -%}
-<h1>{{ title | escape_html }}</h1>
+<h1>{{ heading | escape_html }}</h1>
+{%- include "pagination.html" -%}
 {{- counted_links(groups, "directory column-directory" if column_directory else "directory") }}
+{%- include "pagination.html" -%}
 {%- endif %}
 {% endblock %}

@@ -3,8 +3,8 @@
 {% from "listings.html" import entries_table %}
 
 {% block content -%}
-<h1>{{ title | escape_html }}</h1>
-{%- if profile %}
+<h1>{{ heading | escape_html }}</h1>
+{%- if profile and index == 1 %}
 <figure class="author-profile" lang="en">
   <blockquote lang="{{ profile.lang }}" cite="{{ profile.source | escape_html }}">{{ profile.bio | escape_html }}</blockquote>
   {%- set archived = profile.source.startswith("https://web.archive.org/") %}
@@ -16,12 +16,14 @@
 <p class="author-credits" lang="en">Also credited as {% if names | length > 1 %}{{ names[:-1] | join(", ") }} and {% endif %}{{ names[-1] }}.</p>
 {%- endif %}
 {%- endif %}
+{%- include "pagination.html" -%}
 {%- if written -%}
-  {% if translations %}<h2>Written by</h2>{% endif %}
-  {{- entries_table(title, written, false, "column", written_editions) }}
+  {% if both_roles %}<h2>Written by</h2>{% endif %}
+  {{- entries_table(heading, written, pages > 1, "column", written_editions) }}
 {%- endif -%}
 {%- if translations -%}
   <h2>Translated by</h2>
-  {{ entries_table("Translated by " ~ title, translations, false, "author", translated_editions) }}
+  {{ entries_table("Translated by " ~ heading, translations, pages > 1, "author", translated_editions) }}
 {%- endif -%}
+{%- include "pagination.html" -%}
 {%- endblock %}
