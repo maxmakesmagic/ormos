@@ -35,10 +35,19 @@ url = "https://pypi.org/simple"
 default = true
 
 [dependency-groups]
+snapshot = [
+    "azure-identity>=1.23",
+    "azure-storage-blob>=12.25",
+    "lxml>=6.0",
+    "zstandard>=0.25",
+]
 deploy = [
+    {include-group = "snapshot"},
     "boto3>=1.44.11",
 ]
 dev = [
+    {include-group = "snapshot"},
+    "types-lxml>=2025.8.25",
     "boto3-stubs[s3]>=1.44.11",
     "mypy>=2.4.1",
     "pytest>=9.2.0",

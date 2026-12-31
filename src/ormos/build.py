@@ -12,6 +12,8 @@ from shutil import copyfile, copyfileobj, copytree
 from tempfile import TemporaryDirectory
 from time import perf_counter
 
+from msgspec import msgpack
+
 from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
 from .column_links import column_urls
 from .content import (
@@ -137,6 +139,7 @@ class ArchiveBuilder:
     require_direct_downloads: bool = False
     html_cache: Path | None = None
     inventory: Path | None = None
+    search_input: Path | None = None
 
     def build(self) -> BuildResult:
         """Render the archive and publish the output after indexing succeeds."""
@@ -173,6 +176,15 @@ class ArchiveBuilder:
             if inventory.exists() or self.inventory.is_symlink():
                 raise FileExistsError(
                     f"Inventory file already exists: {self.inventory}"
+                )
+
+        if self.search_input is not None:
+            target = self.search_input.resolve()
+            if target == output or output in target.parents:
+                raise ValueError("Search input must be outside the site destination")
+            if target.exists() or self.search_input.is_symlink():
+                raise FileExistsError(
+                    f"Search input already exists: {self.search_input}"
                 )
 
         if self.html_cache is not None:
@@ -315,6 +327,10 @@ class ArchiveBuilder:
                 if record.published
             )
             write_search_order(site.output, dates, digests)
+            if self.search_input is not None:
+                self.search_input.parent.mkdir(parents=True, exist_ok=True)
+                with self.search_input.open("xb") as stream:
+                    stream.write(msgpack.encode((searchable, media_records)))
             if records is not None and self.inventory is not None:
                 records.write(
                     self.inventory,
@@ -483,6 +499,11 @@ def main() -> None:
         help="Fail if a Wizards or Wayback download still needs an Ormos file URL",
     )
     parser.add_argument(
+        "--search-input",
+        type=Path,
+        help="Save searchable page metadata and transcripts for the SQLite index",
+    )
+    parser.add_argument(
         "--html-cache", type=Path, help="Directory for reusable Markdown pages"
     )
     parser.add_argument(
@@ -509,6 +530,7 @@ def main() -> None:
         require_direct_downloads=args.require_direct_downloads,
         html_cache=args.html_cache,
         inventory=args.inventory,
+        search_input=args.search_input,
     )
     try:
         result = builder.build()

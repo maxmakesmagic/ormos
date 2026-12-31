@@ -25,6 +25,9 @@ jobs:
   deploy:
     name: Build and deploy archive
     needs: checks
+    permissions:
+      contents: read
+      id-token: write
     runs-on: >-
       ${{
         (github.repository == 'maxmakesmagic/ormos' && github.event.deleted != true && vars.ORMOS_RUNNER)
@@ -78,3 +81,30 @@ jobs:
             ${{ runner.temp }}/upload-plan/removed.ndjson
           if-no-files-found: ignore
           retention-days: 7
+      - name: Build SQLite search indexes
+        if: ${{ steps.deploy.outcome == 'success' }}
+        run: >-
+          uv run --locked --no-sync python -m ormos.sqlite_search
+          "$RUNNER_TEMP/site" "$RUNNER_TEMP/search.msgpack" "$RUNNER_TEMP/search-index"
+      - name: Check main before publishing search
+        if: ${{ steps.deploy.outcome == 'success' }}
+        id: check_search
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/check-main.sh
+      - name: Sign in to Azure with GitHub OIDC
+        if: ${{ steps.check_search.outputs.current == 'true' }}
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Publish SQLite search indexes
+        if: ${{ steps.check_search.outputs.current == 'true' }}
+        env:
+          ACCOUNT: ${{ vars.ORMOS_SEARCH_STORAGE_ACCOUNT }}
+          CONTAINER: ${{ vars.ORMOS_SEARCH_CONTAINER }}
+        run: >-
+          uv run --locked --no-sync python -m ormos.publish_search
+          "$RUNNER_TEMP/search-index" --revision "$GITHUB_SHA"
+          --account "$ACCOUNT" --container "$CONTAINER"

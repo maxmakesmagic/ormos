@@ -6,8 +6,10 @@ from gzip import decompress
 from hashlib import sha256
 from pathlib import Path
 
+from msgspec import msgpack
+
 from ormos.build import ArchiveBuilder
-from ormos.content import ArticleSource
+from ormos.content import ArticleSource, Document
 from ormos.media_search import MediaSearchIndex, MediaSearchRecord
 from ormos.paths import site_file, write_new
 from ormos.podcasts import PodcastLibrary
@@ -170,7 +172,15 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
         (f"/podcasts/{PODCAST}", "Drive to Work", "podcast", "en", PODCAST_TEXT),
     }
 
-    ArchiveBuilder(source, data, site, 1).build()
+    search_input = tmp_path / "search.msgpack"
+    ArchiveBuilder(source, data, site, 1, search_input=search_input).build()
+    pages, transcripts = msgpack.decode(
+        search_input.read_bytes(),
+        type=tuple[list[Document], tuple[MediaSearchRecord, ...]],
+    )
+    assert {page.path for page in pages} == {a.path for a in articles}
+    assert transcripts == records
+    assert not (site / search_input.name).exists()
 
     assert plan.read_bytes() == planned
     assert _article_index(site) == _article_index(baseline)
